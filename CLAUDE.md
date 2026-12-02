@@ -13,6 +13,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
   - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
   - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md` (roteiro + texto oficial das habilidades de `app-aluna/conteudo/habilidades.json` + material de sala de `roteiros/material-sala/<id>.md`)
+  - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` (conserta erros de digitação do JSON, importa, relatório, preparar, NOTAS, commit, push e imprime o próximo prompt; `--sem-push`, `--substituir`)
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
