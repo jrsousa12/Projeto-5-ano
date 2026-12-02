@@ -1,0 +1,380 @@
+{
+  "id": "lp-verbos-3conj",
+  "materia": "portugues",
+  "titulo": "Verbos da 3ª conjugação (-IR)",
+  "habilidades": [
+    "EF05LP05",
+    "EF06LP04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos partir, dividir, abrir e dormir com os verbos da 3ª conjugação!",
+  "objetivos": [
+    "Vou aprender a reconhecer verbos regulares da 3ª conjugação terminados em -ir.",
+    "Vou aprender a identificar presente, pretérito e futuro no modo indicativo com verbos em -ir.",
+    "Vou aprender a reconhecer os modos indicativo, subjuntivo e imperativo em frases do dia a dia.",
+    "Vou aprender a identificar as formas nominais de verbos como partir, dividir, abrir e dormir."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é a 3ª conjugação (-IR)",
+      "texto": "Os verbos da **3ª conjugação** terminam em -ir no infinitivo. Infinitivo é a forma base do verbo, sem flexão de tempo ou pessoa. Verbos regulares como partir, dividir, abrir e dormir seguem esse modelo de terminação.",
+      "exemplo": "Partir na viagem, dividir o lanche, abrir a janela e dormir cedo."
+    },
+    {
+      "titulo": "Indicativo: presente, pretérito e futuro",
+      "texto": "No modo **indicativo**, que expressa certeza, o verbo mostra quando a ação acontece. No presente dizemos 'ela abre'; no pretérito perfeito, 'ela abriu'; no pretérito imperfeito, 'ela abria'; e no futuro do presente, 'ela abrirá'. Observar a terminação ajuda a identificar o tempo verbal.",
+      "exemplo": "Hoje Júlia divide a fruta, ontem ela dividiu e amanhã ela dividirá."
+    },
+    {
+      "titulo": "Subjuntivo e imperativo no dia a dia",
+      "texto": "Além do indicativo, existem os modos **subjuntivo** e **imperativo**. O subjuntivo expressa hipótese, dúvida ou desejo, como em 'se ela partisse' ou 'quando ela partir'. O imperativo expressa ordem, pedido ou conselho, de forma afirmativa ou negativa, como em 'Abre a porta!' ou 'Não durma tarde!'.",
+      "exemplo": "Se você dividisse o bolo, sobraria para todos; então, divida com cuidado."
+    },
+    {
+      "titulo": "Formas nominais dos verbos em -IR",
+      "texto": "As **formas nominais** são o infinitivo, o gerúndio e o particípio. Nos verbos regulares em -ir, o infinitivo termina em -ir, o gerúndio termina em -indo e o particípio termina em -ido. Por exemplo, dormir vira dormindo no gerúndio e dormido no particípio.",
+      "exemplo": "Partir de manhã, partindo com calma e partido na hora certa."
+    },
+    {
+      "titulo": "Pessoa, número e concordância com -IR",
+      "texto": "A **pessoa e o número** mostram quem faz a ação e se há uma ou mais pessoas na frase. O verbo muda para combinar com o sujeito, como em 'Eu abro o caderno' e 'Nós abrimos o caderno'. Conferir quem pratica a ação mantém a frase correta.",
+      "exemplo": "Nós abrimos a janela agora e abriremos na próxima aula."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Diferencie o pretérito perfeito ('dividiu') do futuro do presente ('dividirá') e do pretérito imperfeito ('dividia').",
+    "Lembre-se de que o gerúndio em -ir termina em -indo e o particípio regular termina em -ido.",
+    "Observe a intenção da frase para reconhecer certeza no indicativo, hipótese no subjuntivo ou ordem e pedido no imperativo.",
+    "Ajuste a terminação do verbo quando o sujeito mudar, como de 'eu' para 'nós'."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "3ª conjugação",
+      "significado": "Grupo de verbos que terminam em -ir no infinitivo, como partir, dividir, abrir e dormir."
+    },
+    {
+      "termo": "Indicativo",
+      "significado": "Modo verbal que expressa certeza sobre um fato no presente, no pretérito ou no futuro."
+    },
+    {
+      "termo": "Subjuntivo",
+      "significado": "Modo verbal que expressa hipótese, dúvida ou desejo, como em frases com 'se' ou 'quando'."
+    },
+    {
+      "termo": "Imperativo",
+      "significado": "Modo verbal usado para dar ordem, fazer pedido ou dar conselho, de forma afirmativa ou negativa."
+    },
+    {
+      "termo": "Formas nominais",
+      "significado": "Formas do verbo chamadas infinitivo (-ir), gerúndio (-indo) e particípio (-ido)."
+    }
+  ],
+  "resumao": [
+    "Verbos regulares da 3ª conjugação terminam em -ir no infinitivo.",
+    "Partir, dividir, abrir e dormir são exemplos da 3ª conjugação.",
+    "No indicativo, o verbo mostra presente, pretérito e futuro.",
+    "Subjuntivo indica hipótese ou desejo e imperativo indica ordem ou pedido.",
+    "As formas nominais regulares em -ir terminam em -ir, -indo e -ido."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbos-3conj-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo no infinitivo pertence à 3ª conjugação?",
+      "alternativas": [
+        "partir",
+        "cantar",
+        "vender",
+        "correr"
+      ],
+      "porque": [
+        "Cantar termina em -ar e pertence à 1ª conjugação.",
+        "Vender termina em -er e pertence à 2ª conjugação.",
+        "Correr termina em -er e pertence à 2ª conjugação."
+      ],
+      "explicacao": "A 3ª conjugação reúne os verbos terminados em -ir no infinitivo, como 'partir'. Olhar a terminação ajuda a classificar o verbo.",
+      "dica": "Procure o verbo terminado em -ir."
+    },
+    {
+      "id": "lp-verbos-3conj-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Clara abre a mochila na sala', o verbo 'abre' está no presente do indicativo.",
+      "resposta": true,
+      "explicacao": "Correto. 'Abre' mostra uma ação que ocorre no momento atual, expressa com certeza no modo indicativo."
+    },
+    {
+      "id": "lp-verbos-3conj-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Ontem mamãe ___ a torta em partes iguais.",
+      "alternativas": [
+        "dividiu",
+        "dividirá",
+        "divide"
+      ],
+      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'dividiu'. Observar as pistas de tempo ajuda na escolha."
+    },
+    {
+      "id": "lp-verbos-3conj-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual frase apresenta o verbo 'dividir' no futuro do presente?",
+      "alternativas": [
+        "Mamãe dividirá a torta no lanche.",
+        "Mamãe divide a torta no lanche.",
+        "Mamãe dividia a torta no lanche.",
+        "Mamãe dividindo a torta no lanche."
+      ],
+      "porque": [
+        "Divide está no presente do indicativo.",
+        "Dividia está no pretérito imperfeito do indicativo.",
+        "Dividindo é a forma nominal do gerúndio."
+      ],
+      "explicacao": "A forma 'dividirá' indica uma ação futura no modo indicativo. A terminação marca claramente o futuro do presente."
+    },
+    {
+      "id": "lp-verbos-3conj-q05",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Abra a janela para ventilar a sala', o verbo 'Abra' está no modo imperativo.",
+      "resposta": true,
+      "explicacao": "Sim. 'Abra' expressa pedido ou orientação para a ação, caracterizando o modo imperativo."
+    },
+    {
+      "id": "lp-verbos-3conj-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Eu abro o livro. Nós ___ o livro juntos.",
+      "alternativas": [
+        "abrimos",
+        "abro",
+        "abrem"
+      ],
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'abrimos'. A terminação combina com o sujeito."
+    },
+    {
+      "id": "lp-verbos-3conj-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual é o infinitivo do verbo flexionado em 'dormia'?",
+      "alternativas": [
+        "dormir",
+        "dormindo",
+        "dormido",
+        "dorme"
+      ],
+      "porque": [
+        "Dormindo é o gerúndio do verbo.",
+        "Dormido é o particípio regular do verbo.",
+        "Dorme é forma flexionada no presente do indicativo."
+      ],
+      "explicacao": "A forma 'dormia' vem do infinitivo 'dormir', terminado em -ir. Identificar o infinitivo ajuda a reconhecer a 3ª conjugação."
+    },
+    {
+      "id": "lp-verbos-3conj-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "As formas nominais associadas a 'saímos' são sair no infinitivo e saindo no gerúndio.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O verbo 'sair' pertence à 3ª conjugação e tem gerúndio 'saindo'."
+    },
+    {
+      "id": "lp-verbos-3conj-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "As formas nominais do verbo dormir são dormir, ___ e dormido.",
+      "alternativas": [
+        "dormindo",
+        "dormia",
+        "dormirá"
+      ],
+      "explicacao": "O gerúndio dos verbos regulares em -ir termina em -indo, formando 'dormindo'. Assim, temos infinitivo, gerúndio e particípio."
+    },
+    {
+      "id": "lp-verbos-3conj-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta o verbo no modo subjuntivo, indicando hipótese?",
+      "alternativas": [
+        "Se você dividisse o lanche, todos comeriam.",
+        "Você divide o lanche com a turma.",
+        "Divide o lanche com a turma.",
+        "Você dividiu o lanche com a turma."
+      ],
+      "porque": [
+        "Divide apresenta um fato no presente do indicativo.",
+        "Divide na frase imperativa expressa pedido ou ordem.",
+        "Dividiu apresenta uma ação concluída no indicativo."
+      ],
+      "explicacao": "A forma 'dividisse' acompanhada de 'Se' indica uma hipótese, própria do modo subjuntivo. Isso altera o sentido em relação ao indicativo."
+    },
+    {
+      "id": "lp-verbos-3conj-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma verbal ao tempo do indicativo correspondente:",
+      "pares": [
+        [
+          "ela abre",
+          "Presente"
+        ],
+        [
+          "ela abriu",
+          "Pretérito perfeito"
+        ],
+        [
+          "ela abria",
+          "Pretérito imperfeito"
+        ],
+        [
+          "ela abrirá",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "Cada terminação no indicativo ajuda a situar a ação no tempo. Comparar as formas evita confundir presente, passado e futuro."
+    },
+    {
+      "id": "lp-verbos-3conj-q12",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Não durma com a luz acesa', o verbo 'durma' está no imperativo negativo.",
+      "resposta": true,
+      "explicacao": "Correto. O uso de 'Não' com o verbo expressa orientação ou proibição no imperativo negativo."
+    },
+    {
+      "id": "lp-verbos-3conj-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?",
+      "alternativas": [
+        "Mamãe dividirá a torta.",
+        "Mamãe dividia a torta.",
+        "Mamãe dividisse a torta.",
+        "Mamãe dividindo a torta."
+      ],
+      "porque": [
+        "Dividia indica o pretérito imperfeito, não o futuro do presente.",
+        "Dividisse é forma do pretérito imperfeito do subjuntivo.",
+        "Dividindo é gerúndio e não indica futuro do presente."
+      ],
+      "explicacao": "No futuro do presente, a forma correspondente a 'dividiu' é 'dividirá'. A terminação marca claramente o tempo futuro."
+    },
+    {
+      "id": "lp-verbos-3conj-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "O particípio do verbo abrir é ___.",
+      "alternativas": [
+        "aberto",
+        "abrindo",
+        "abrir"
+      ],
+      "explicacao": "O particípio do verbo 'abrir' é 'aberto', usado junto a verbos auxiliares como em 'tinha aberto'. Reconhecer a forma ajuda na leitura."
+    },
+    {
+      "id": "lp-verbos-3conj-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao modo verbal destacado:",
+      "pares": [
+        [
+          "Pedro abre a caixa de lápis.",
+          "Indicativo"
+        ],
+        [
+          "Se Pedro abrisse a caixa, acharia o lápis.",
+          "Subjuntivo"
+        ],
+        [
+          "Pedro, abre a caixa de lápis!",
+          "Imperativo"
+        ]
+      ],
+      "explicacao": "O mesmo verbo muda de modo conforme a intenção da frase. Ler o contexto ajuda a identificar cada modo."
+    },
+    {
+      "id": "lp-verbos-3conj-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Nós abrimos a porta agora', o verbo 'abrimos' está no presente do indicativo.",
+      "resposta": true,
+      "explicacao": "Sim. 'Abrimos' concorda com 'Nós' na 1ª pessoa do plural e indica a ação no presente."
+    },
+    {
+      "id": "lp-verbos-3conj-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as formas nominais de partir: primeiro infinitivo, depois gerúndio e por último particípio:",
+      "itens": [
+        "partir",
+        "partindo",
+        "partido"
+      ],
+      "explicacao": "A ordem pede infinitivo ('partir'), gerúndio ('partindo') e particípio ('partido'). Cada forma tem sua terminação característica."
+    },
+    {
+      "id": "lp-verbos-3conj-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Qual alternativa apresenta uma frase no subjuntivo com verbo da 3ª conjugação?",
+      "alternativas": [
+        "Quando você partir, mande notícias para nós.",
+        "Você parte cedo na viagem de férias.",
+        "Parte cedo na viagem de férias.",
+        "Você partirá cedo na viagem de férias."
+      ],
+      "porque": [
+        "Parte expressa um fato no presente do indicativo.",
+        "Parte na frase imperativa expressa ordem ou pedido.",
+        "Partirá expressa certeza no futuro do presente do indicativo."
+      ],
+      "explicacao": "A expressão 'Quando você partir' apresenta uma situação futura hipotética no modo subjuntivo. O verbo muda para expressar esse sentido."
+    },
+    {
+      "id": "lp-verbos-3conj-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "No futuro do presente, 'Júlia divide o lanche' vira 'Júlia ___ o lanche'.",
+      "alternativas": [
+        "dividirá",
+        "dividiu",
+        "dividia"
+      ],
+      "explicacao": "A forma 'dividirá' expressa o futuro do presente do indicativo para 'Júlia'. O acento agudo final diferencia o futuro de 'dividiu'."
+    },
+    {
+      "id": "lp-verbos-3conj-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo verbal: primeiro presente, depois pretérito perfeito e por último futuro do presente:",
+      "itens": [
+        "Ana dorme cedo toda noite.",
+        "Ana dormiu cedo ontem à noite.",
+        "Ana dormirá cedo amanhã à noite."
+      ],
+      "explicacao": "A sequência acompanha a linha do tempo: presente ('dorme'), pretérito perfeito ('dormiu') e futuro do presente ('dormirá'). Isso deixa a passagem do tempo clara."
+    }
+  ]
+}
