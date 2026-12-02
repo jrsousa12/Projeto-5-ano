@@ -35,4 +35,4 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - 02/12/2026: depois de registrar um conteúdo do Gemini, o Claude já envia o prompt da próxima etapa (ver CLAUDE.md).
 
 ## Aguardando Gemini
-- lp-verbos-2conj: prompt enviado ao dono em 02/12/2026; ao colar o JSON, seguir o "Ciclo do Gemini". lp-pronomes-tratamento, lp-verbos e lp-verbos-1conj já importados (aguardam aprovação do dono).
+- (próximo da fila): ver "Em paralelo" no PLANO.md. lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj e lp-verbos-2conj já importados (aguardam aprovação do dono).

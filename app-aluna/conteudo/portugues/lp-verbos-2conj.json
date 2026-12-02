@@ -1,0 +1,381 @@
+{
+  "id": "lp-verbos-2conj",
+  "materia": "portugues",
+  "titulo": "Verbos da 2ª conjugação (-ER)",
+  "habilidades": [
+    "EF05LP05",
+    "EF06LP04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos vender, comer, correr e escrever com os verbos da 2ª conjugação!",
+  "objetivos": [
+    "Vou aprender a reconhecer verbos regulares terminados em -er e lembrar que pôr também é da 2ª conjugação.",
+    "Vou aprender a identificar presente, pretérito e futuro no modo indicativo com verbos em -er.",
+    "Vou aprender a reconhecer os modos indicativo, subjuntivo e imperativo em frases do dia a dia.",
+    "Vou aprender a identificar as formas nominais de verbos como vender, comer, correr e escrever."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é a 2ª conjugação (-ER)",
+      "texto": "Os verbos da **2ª conjugação** terminam em -er no infinitivo, como vender, comer, correr e escrever. Infinitivo é a forma original do verbo, sem flexão de tempo ou pessoa. O verbo pôr e seus compostos, como repor, propor, compor e dispor, também pertencem à 2ª conjugação por causa da origem histórica no verbo poer.",
+      "exemplo": "Vender figurinhas, comer fruta, correr no pátio e escrever um conto."
+    },
+    {
+      "titulo": "Indicativo: presente, pretérito e futuro",
+      "texto": "No modo **indicativo**, que expressa certeza, o verbo mostra quando a ação ocorre. No presente dizemos 'ela come'; no pretérito perfeito, 'ela comeu'; no pretérito imperfeito, 'ela comia'; e no futuro do presente, 'ela comerá'. Observar a terminação ajuda a identificar o tempo verbal.",
+      "exemplo": "Hoje Marina escreve a redação, ontem ela escreveu e amanhã ela escreverá."
+    },
+    {
+      "titulo": "Subjuntivo e imperativo no dia a dia",
+      "texto": "Além do indicativo, existem os modos **subjuntivo** e **imperativo**. O subjuntivo expressa hipótese, dúvida ou desejo, como em 'se ela corresse' ou 'quando ela correr'. O imperativo expressa ordem, pedido ou conselho, de forma afirmativa ou negativa, como em 'Come o lanche!' ou 'Não corra no corredor!'.",
+      "exemplo": "Se você escrevesse o recado, todos leriam; então, escreva com letra legível."
+    },
+    {
+      "titulo": "Formas nominais dos verbos em -ER",
+      "texto": "As **formas nominais** são o infinitivo, o gerúndio e o particípio. Nos verbos regulares em -er, o infinitivo termina em -er, o gerúndio termina em -endo e o particípio termina em -ido. Por exemplo, correr vira correndo no gerúndio e corrido no particípio.",
+      "exemplo": "Comer devagar, comendo a maçã e comido na hora do lanche."
+    },
+    {
+      "titulo": "Pessoa, número e concordância com -ER",
+      "texto": "A **pessoa e o número** indicam quem pratica a ação e se há uma ou mais pessoas envolvidas. O verbo muda para combinar com o sujeito, como em 'Eu escrevo o bilhete' e 'Nós escrevemos o bilhete'. Conferir quem faz a ação mantém a frase correta.",
+      "exemplo": "Nós corremos na quadra hoje e correremos na próxima aula."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que o verbo 'pôr' e seus derivados pertencem à 2ª conjugação, e têm assunto próprio para revisão.",
+    "Diferencie o pretérito perfeito ('escreveu') do futuro do presente ('escreverá') e do pretérito imperfeito ('escrevia').",
+    "Confira o gerúndio (-endo) e o particípio (-ido) dos verbos regulares em -er.",
+    "Observe se a frase indica certeza no indicativo, hipótese no subjuntivo ou ordem e pedido no imperativo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "2ª conjugação",
+      "significado": "Grupo de verbos que terminam em -er no infinitivo, além de pôr e seus derivados."
+    },
+    {
+      "termo": "Indicativo",
+      "significado": "Modo verbal que expressa certeza sobre um fato no presente, no pretérito ou no futuro."
+    },
+    {
+      "termo": "Subjuntivo",
+      "significado": "Modo verbal que expressa hipótese, dúvida ou desejo, como em frases com 'se' ou 'quando'."
+    },
+    {
+      "termo": "Imperativo",
+      "significado": "Modo verbal usado para dar ordem, fazer pedido ou dar conselho, de forma afirmativa ou negativa."
+    },
+    {
+      "termo": "Formas nominais",
+      "significado": "Formas do verbo chamadas infinitivo (-er), gerúndio (-endo) e particípio (-ido)."
+    }
+  ],
+  "resumao": [
+    "Verbos regulares da 2ª conjugação terminam em -er no infinitivo.",
+    "Vender, comer, correr e escrever são exemplos da 2ª conjugação.",
+    "O verbo pôr e seus compostos também pertencem à 2ª conjugação.",
+    "No indicativo, o verbo mostra presente, pretérito e futuro.",
+    "Subjuntivo indica hipótese ou desejo e imperativo indica ordem ou pedido.",
+    "As formas nominais regulares em -er terminam em -er, -endo e -ido."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbos-2conj-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo no infinitivo pertence à 2ª conjugação?",
+      "alternativas": [
+        "vender",
+        "cantar",
+        "partir",
+        "pular"
+      ],
+      "porque": [
+        "Cantar termina em -ar e pertence à 1ª conjugação.",
+        "Partir termina em -ir e pertence à 3ª conjugação.",
+        "Pular termina em -ar e pertence à 1ª conjugação."
+      ],
+      "explicacao": "A 2ª conjugação reúne os verbos terminados em -er no infinitivo, como 'vender'. Observar a terminação ajuda a classificar o verbo.",
+      "dica": "Procure o verbo terminado em -er."
+    },
+    {
+      "id": "lp-verbos-2conj-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Helena come uvas no lanche', o verbo 'come' está no presente do indicativo.",
+      "resposta": true,
+      "explicacao": "Correto. 'Come' indica uma ação que ocorre no momento atual, expressa com certeza no modo indicativo."
+    },
+    {
+      "id": "lp-verbos-2conj-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Ontem Lucas ___ uma carta para a avó.",
+      "alternativas": [
+        "escreveu",
+        "escreverá",
+        "escreve"
+      ],
+      "explicacao": "Como a frase começa com 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'escreveu'. As pistas de tempo ajudam na escolha."
+    },
+    {
+      "id": "lp-verbos-2conj-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual frase apresenta o verbo 'correr' no futuro do presente?",
+      "alternativas": [
+        "Beatriz correrá na aula de educação física.",
+        "Beatriz corre na aula de educação física.",
+        "Beatriz corria na aula de educação física.",
+        "Beatriz correndo na aula de educação física."
+      ],
+      "porque": [
+        "Corre está no presente do indicativo.",
+        "Corria está no pretérito imperfeito do indicativo.",
+        "Correndo é a forma nominal do gerúndio."
+      ],
+      "explicacao": "A forma 'correrá' mostra uma ação que ainda vai acontecer no futuro do presente. A terminação indica o tempo futuro com clareza."
+    },
+    {
+      "id": "lp-verbos-2conj-q05",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Escreva o título no alto da folha', o verbo 'Escreva' está no modo imperativo.",
+      "resposta": true,
+      "explicacao": "Sim. 'Escreva' orienta uma ação na forma de pedido ou instrução, característica do modo imperativo."
+    },
+    {
+      "id": "lp-verbos-2conj-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Eu escrevo a história. Nós ___ a história juntos.",
+      "alternativas": [
+        "escrevemos",
+        "escrevo",
+        "escrevem"
+      ],
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'escrevemos'. A concordância deixa a frase correta."
+    },
+    {
+      "id": "lp-verbos-2conj-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual é o infinitivo do verbo destacado em 'O menino encolhe na cadeira'?",
+      "alternativas": [
+        "encolher",
+        "encolhendo",
+        "encolhido",
+        "encolheu"
+      ],
+      "porque": [
+        "Encolhendo é o gerúndio do verbo.",
+        "Encolhido é o particípio do verbo.",
+        "Encolheu é a forma flexionada no pretérito perfeito."
+      ],
+      "explicacao": "O verbo 'encolhe' vem do infinitivo 'encolher', terminado em -er. Reconhecer o infinitivo ajuda a identificar a 2ª conjugação."
+    },
+    {
+      "id": "lp-verbos-2conj-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "O verbo pôr e seus derivados pertencem à 2ª conjugação.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O verbo pôr e compostos como repor, propor, compor e dispor pertencem à 2ª conjugação por sua origem histórica no verbo poer."
+    },
+    {
+      "id": "lp-verbos-2conj-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "As formas nominais ligadas a 'morreu' são morrer no infinitivo e ___ no gerúndio.",
+      "alternativas": [
+        "morrendo",
+        "morrido",
+        "morrerá"
+      ],
+      "explicacao": "O verbo 'morreu' tem infinitivo 'morrer' e gerúndio 'morrendo'. Conferir a terminação facilita identificar a forma nominal."
+    },
+    {
+      "id": "lp-verbos-2conj-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta o verbo no modo subjuntivo, indicando hipótese?",
+      "alternativas": [
+        "Se você comesse a fruta, ficaria forte.",
+        "Você come a fruta no lanche.",
+        "Come a fruta do prato.",
+        "Você comeu a fruta no lanche."
+      ],
+      "porque": [
+        "Come apresenta um fato no presente do indicativo.",
+        "Come na frase imperativa expressa pedido ou ordem.",
+        "Comeu apresenta uma ação concluída no indicativo."
+      ],
+      "explicacao": "A forma 'comesse' acompanhada de 'Se' indica uma hipótese, própria do modo subjuntivo. Isso muda o sentido em relação ao indicativo."
+    },
+    {
+      "id": "lp-verbos-2conj-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma verbal ao tempo do indicativo correspondente:",
+      "pares": [
+        [
+          "ela vende",
+          "Presente"
+        ],
+        [
+          "ela vendeu",
+          "Pretérito perfeito"
+        ],
+        [
+          "ela vendia",
+          "Pretérito imperfeito"
+        ],
+        [
+          "ela venderá",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "Cada terminação no indicativo ajuda a situar o verbo no tempo. Comparar as formas evita trocar passado e futuro."
+    },
+    {
+      "id": "lp-verbos-2conj-q12",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Não corra perto da escada', o verbo 'corra' está no imperativo negativo.",
+      "resposta": true,
+      "explicacao": "Correto. O uso de 'Não' com o verbo expressa uma orientação ou proibição no imperativo negativo."
+    },
+    {
+      "id": "lp-verbos-2conj-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?",
+      "alternativas": [
+        "Mamãe dividirá a torta.",
+        "Mamãe dividia a torta.",
+        "Mamãe dividisse a torta.",
+        "Mamãe dividindo a torta."
+      ],
+      "porque": [
+        "Dividia indica o pretérito imperfeito, não o futuro do presente.",
+        "Dividisse é forma do pretérito imperfeito do subjuntivo.",
+        "Dividindo é gerúndio e não indica futuro do presente."
+      ],
+      "explicacao": "No futuro do presente, a forma correspondente a 'dividiu' é 'dividirá'. A terminação marca claramente o tempo futuro."
+    },
+    {
+      "id": "lp-verbos-2conj-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "O particípio regular do verbo vender é ___.",
+      "alternativas": [
+        "vendido",
+        "vendendo",
+        "vender"
+      ],
+      "explicacao": "Nos verbos regulares da 2ª conjugação, o particípio termina em -ido, formando 'vendido'. Ele costuma aparecer junto a verbos auxiliares."
+    },
+    {
+      "id": "lp-verbos-2conj-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao modo verbal destacado:",
+      "pares": [
+        [
+          "Sofia escreve o bilhete.",
+          "Indicativo"
+        ],
+        [
+          "Se Sofia escrevesse o bilhete, ajudaria.",
+          "Subjuntivo"
+        ],
+        [
+          "Sofia, escreve o bilhete!",
+          "Imperativo"
+        ]
+      ],
+      "explicacao": "O mesmo verbo muda de modo conforme a intenção de quem fala ou escreve. Ler a frase inteira ajuda a reconhecer cada modo."
+    },
+    {
+      "id": "lp-verbos-2conj-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Nós colocamos os pratos na pia', a forma no futuro do presente é 'Nós colocaremos os pratos na pia'.",
+      "resposta": true,
+      "explicacao": "Sim. 'Colocaremos' indica o futuro do presente concordando com 'Nós' na 1ª pessoa do plural."
+    },
+    {
+      "id": "lp-verbos-2conj-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as formas nominais de comer: primeiro infinitivo, depois gerúndio e por último particípio:",
+      "itens": [
+        "comer",
+        "comendo",
+        "comido"
+      ],
+      "explicacao": "A ordem pede infinitivo ('comer'), gerúndio ('comendo') e particípio ('comido'). Cada forma tem uma terminação própria."
+    },
+    {
+      "id": "lp-verbos-2conj-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Qual alternativa apresenta uma frase no subjuntivo com verbo da 2ª conjugação?",
+      "alternativas": [
+        "Quando você escrever o texto, mostre para mim.",
+        "Você escreve o texto com atenção.",
+        "Escreve o texto com atenção.",
+        "Você escreverá o texto com atenção."
+      ],
+      "porque": [
+        "Escreve expressa um fato no presente do indicativo.",
+        "Escreve na frase imperativa expressa ordem ou pedido.",
+        "Escreverá expressa certeza no futuro do presente do indicativo."
+      ],
+      "explicacao": "A frase 'Quando você escrever o texto' apresenta uma condição ou situação futura no modo subjuntivo. O verbo muda para expressar esse sentido."
+    },
+    {
+      "id": "lp-verbos-2conj-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "No futuro do presente, 'Tânia anda depressa' vira 'Tânia ___ depressa'.",
+      "alternativas": [
+        "andará",
+        "andou",
+        "andava"
+      ],
+      "explicacao": "A forma 'andará' expressa o futuro do presente do indicativo para 'Tânia'. O acento agudo final diferencia o futuro de 'andou'."
+    },
+    {
+      "id": "lp-verbos-2conj-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo verbal: primeiro presente, depois pretérito perfeito e por último futuro do presente:",
+      "itens": [
+        "Rafael corre no parque com o cachorro.",
+        "Rafael correu no parque com o cachorro.",
+        "Rafael correrá no parque com o cachorro."
+      ],
+      "explicacao": "A sequência segue a linha do tempo: presente ('corre'), pretérito perfeito ('correu') e futuro do presente ('correrá'). Isso deixa a passagem do tempo clara."
+    }
+  ]
+}
