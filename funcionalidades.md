@@ -1,0 +1,121 @@
+# Funcionalidades de app — catálogo dos outros projetos
+
+Levantamento de **todos** os recursos de aplicativo dos 7 projetos do dono (02/12/2026), para decidir, etapa por etapa, o que entra aqui.
+Coluna **Etapa**: sugestão do Claude (1 = já na base · 2–5 = com as matérias/painel · Depois · ❌ não faz sentido aqui). **O dono decide**: marque ✅ / ❌ / ⏳ na coluna Dono.
+
+Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A** = Animais 8º ano · **LB** = Ler-e-Brincar · **BIO** = Biomas · **OND** = Ondulatória · **FIS** = Plataforma de Física.
+
+## 1. Aplicativo (PWA e uso no aparelho)
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Instalar na tela inicial (botão Instalar + instruções iPhone) | todos | 1 | |
+| Funcionar sem internet (service worker, "rede primeiro") | todos | 1 | |
+| Aviso "Tem novidade no app!" quando sai versão nova | CC, OND | 1 | |
+| Continuar de onde parou (lição, prática, simulado) | CC, 8A, LB, BIO, FIS | 1 | |
+| Botão voltar do celular funcionando nas telas | LB, BIO, FIS | 1 | |
+| Confirmar antes de sair de um exercício | CC, FIS | 1 | |
+| Diálogos próprios (sem `alert`) | BIO | 1 | |
+| Rolar sozinho até a resposta/explicação | LB | 1 | |
+| Visual de tablet ajustado | LB | 1 | |
+| Arquivo único `.html` para mandar por WhatsApp | 8A, LB | Depois | |
+| Página de entrada com 2 apps (aluna / professora) | CC, 9A | 1 | |
+| Tela de fontes de referência | FIS, 8A, BIO | Depois | |
+
+## 2. Perfil, ajustes e acessibilidade
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Nome da aluna (só primeiro nome) e boas-vindas | todos | 1 | |
+| Vários perfis no mesmo aparelho | OND, 8A | 2 | |
+| "Jogar sem salvar" (visitante) | 8A | ❌ | |
+| Tamanho da letra | CC, OND | 1 | |
+| Tema claro / escuro / automático | CC, OND, 8A | 2 | |
+| Sons e vibração (ligar/desligar) | CC, OND, 8A, FIS | 1 | |
+| Tela cheia | 8A | Depois | |
+| 🔊 Ouvir o texto (voz natural, frase por frase, escolher voz) | LB | 1 | |
+| Avatar | OND | Depois | |
+
+## 3. Estudo e conteúdo
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Trilhas/assuntos em ordem, com o próximo liberado | OND, 8A, CC | 1 | |
+| Lições em cartões (exemplo, armadilha, teste rápido) | CC, BIO | 1 | |
+| "Quero ler mais" (texto completo do assunto) | BIO | 1 | |
+| Ao errar: "📖 Reveja: <parte do texto>" | BIO | 1 | |
+| Glossário / palavras-chave | BIO | 1 | |
+| Curiosidade do dia na tela inicial | 8A | 2 | |
+| Flashcards (cartões de revisão) | OND, FIS | 2 | |
+| Ficha da aula / resumão para imprimir com gabarito | OND, CC, FIS | 1 | |
+| Lista de exercícios e prova para imprimir | FIS, CC | 5 | |
+| Animações explicando passo a passo | FIS, 8A | Depois | |
+| Laboratório / simulações interativas | OND, CC | Depois | |
+| Atividades práticas (fazer em casa) | 8A | Depois | |
+| Atividades abertas corrigidas pela professora | OND | Depois | |
+| Diário (registro da aluna) | OND | ❌ | |
+
+## 4. Prática e motores de revisão
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Correção na hora com explicação de cada alternativa errada | todos | 1 | |
+| Nova tentativa depois do erro (com dica) | LB, FIS | 1 | |
+| Questões geradas com números sorteados | CC, FIS | 2 (Mat.) | |
+| Ordem das alternativas sorteada | CC, LB, 8A | 1 | |
+| Memória de questões vistas (prefere inéditas) | CC | 1 | |
+| Caderno de erros (sai com 2 acertos seguidos) | CC, OND, 8A, LB, FIS | 1 | |
+| Revisão espaçada (1, 3, 7 dias) | OND (flashcards) | 1 | |
+| Treino inteligente / adaptativo (erros + não vistas + antigas) | CC, OND, 8A, FIS, 9A | 2 | |
+| Desempenho por tema / habilidade, com "treinar este tema" | 8A, OND, LB | 1 | |
+| Níveis de dificuldade (básico, intermediário, difícil) | CC, 9A, OND | 1 | |
+| Missão do dia (sequência guiada sem menus) | LB, 9A | 2 | |
+| Meta diária de questões | FIS | 2 | |
+| Simulado com tempo, sem correção até o fim | 8A, CC (Modo Chefão) | 2 | |
+| Desafio cronometrado com recorde | OND, FIS | Depois | |
+| Rever perguntas já respondidas (botão Anterior) | FIS | 2 | |
+
+## 5. Motivação (gamificação)
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Estrelas por assunto (até 3) | 8A | 1 | |
+| XP e níveis com nomes temáticos | CC, 9A, 8A, OND | 2 | |
+| Medalhas / selos / conquistas | CC (15), OND (12), 9A (12), LB, BIO | 1 | |
+| Sequência de dias 🔥 (com 1 "folga" por semana) | CC, 9A, LB | 2 | |
+| Sequência de acertos seguidos | 8A | 2 | |
+| Festa ao acertar (animação, confete, som) | LB, FIS | 1 | |
+| Mascote com expressões (Clau) | CC (Pipoca), LB (capivara) | 1 | |
+| Moedas (sem loja) | 9A | ❌ | |
+| Ranking no aparelho | 8A, FIS | ❌ (só 2 alunas) | |
+| Compartilhar resultado (WhatsApp) | 8A, FIS | 2 | |
+| Contagem regressiva para a prova | — (novo) | 1 | |
+
+## 6. Professora e dados
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Relatório da aluna por link (WhatsApp) | CC | 5 (envio já na 1) | |
+| Painel com histórico de várias alunas | CC, 9A | 5 | |
+| Acerto por nível e por habilidade, pontos de atenção, 14 dias, tempo de estudo, erros recentes | CC | 5 | |
+| Tarefas por link (lista ou meta) com situação de volta | CC | 5 | |
+| Relatório para imprimir | CC | 5 | |
+| PIN do painel (criado no 1º acesso, só no aparelho) | OND (PIN em hash) | 5 | |
+| Relatório cifrado com chave | OND | ❌ | |
+| Exportar CSV das notas | OND | Depois | |
+| Snapshot JSON por aluna | 9A | ❌ | |
+| Cópia de segurança por código (levar para outro aparelho) | CC, 8A | 2 | |
+| Editor de questões da professora (criar, ocultar, usar modelo) | 8A, FIS | Depois | |
+| Pistas de comportamento (troca de aba, respostas rápidas) | OND | Depois | |
+| Nuvem opcional (Firebase) | FIS | ❌ (sem banco de dados) | |
+| Exportar para Kahoot | FIS (ideia) | Depois | |
+| Termo LGPD para as famílias | 9A, OND, 8A | 1 | |
+
+## 7. Bastidores (motores do projeto)
+| Recurso | Onde existe | Etapa | Dono |
+|---|---|---|---|
+| Publicação automática no GitHub Pages com conferência | CC, BIO, 8A | 1 | |
+| Validador de conteúdo + motor de teoria (fichas) | todos | 1 | |
+| Roteiro para outra IA + importador | CC, LB, BIO | 0.5 | |
+| Relatório de revisão para o dono (só `revisada` entra) | CC, 8A | 1 | |
+| Catálogo gerado do conteúdo (por habilidade BNCC) | CC, LB | 1 | |
+| Lista offline, versão do cache e ícones gerados | CC, LB, 8A | 1 | |
+| Testes de navegador + testes seletivos | todos | 1 | |
+| Capturas de tela em lote (celular e tablet) | LB | 1 | |
+| Varredura do código (segredos, links, espaços) | CC, LB | 1 | |
+| Motor de item único (ver/alterar uma questão) | LB, FIS | quando precisar | |
+| Desenhos vetorizados de imagens do Gemini | LB | Depois | |
