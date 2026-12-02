@@ -55,9 +55,9 @@ Não há material de sala transcrito para este assunto. Siga a BNCC e o nível d
 ## TIPOS DE QUESTÃO
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
 - `vf`: `afirmacao` + `resposta` (`true` ou `false`).
-- `lacuna`: `enunciado` com `___` no lugar da palavra; `alternativas` como na `multipla` (a primeira é a certa).
-- `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`.
-- `ordenar`: `itens` na **ordem certa** (3 a 6); o app embaralha.
+- `lacuna`: `enunciado` com **UM único** `___` no lugar da palavra ou do número; `alternativas` como na `multipla` (a primeira é a certa). Nunca coloque dois `___` na mesma questão.
+- `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`. **Nenhum item do lado direito pode se repetir** (nem o do lado esquerdo).
+- `ordenar`: `itens` na **ordem certa**, **no mínimo 3 e no máximo 6**; o app embaralha.
 
 Todas as questões têm: `id` (o id do assunto + `-q01`, `-q02`…), `tipo`, `habilidade`, `nivel` (1, 2 ou 3), `explicacao` (1 ou 2 frases que ensinam, mostradas depois de responder) e `dica` (opcional, sem entregar a resposta).
 
@@ -101,4 +101,4 @@ Responda com **exatamente 3 blocos de código JSON**, um para cada assunto, na o
 }
 ```
 
-Antes de responder, revise cada um dos 3 JSONs: (1) é válido; (2) todas as questões têm `habilidade` da lista do respectivo assunto; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões; (6) os ids das questões começam com o id do próprio assunto.
+Antes de responder, revise cada um dos 3 JSONs: (1) é válido; (2) todas as questões têm `habilidade` da lista do respectivo assunto; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões; (6) os ids das questões começam com o id do próprio assunto; (7) cada `lacuna` tem só um `___`; (8) nenhum `ligar` repete item; (9) todo `ordenar` tem de 3 a 6 itens; (10) todas as contas e medidas estão certas.
