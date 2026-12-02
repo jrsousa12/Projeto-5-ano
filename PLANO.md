@@ -58,7 +58,7 @@ Motores de revisão e gamificação entram aos poucos: o mínimo (caderno de err
 - App da aluna completo: boas-vindas, início (contagem para a prova, continuar, revisar hoje), matérias, lição em passos, prática com 5 tipos de questão, resultado, perfil (medalhas, habilidades, ajustes), resumão para imprimir, aviso "construindo", offline e instalável.
 - Motores: revisão espaçada + caderno de erros, montagem da prática, estrelas, 9 medalhas; importador, validador, relatório de revisão, aprovação, índice, lista offline, ícones, comando único `preparar`.
 - Conteúdo: 1 assunto de exemplo (pronomes do caso reto, 20 questões) escrito pelo Claude, **aguardando revisão do dono** (`relatorios/revisao-lp-pronomes-retos.md`).
-- Falta: os outros 7 assuntos de Português (Gemini) e publicar (precisa ir para o `main`).
+- Falta: os outros 7 assuntos de Português (Gemini) e publicar (dono liga o GitHub Pages uma vez).
 
 ## Ideias para a etapa 2 em diante (não aprovadas)
 - Motor gerador de questões de verbos regulares (-AR, -ER, -IR em todos os modos) com sorteio: muitas questões sem escrever uma a uma.

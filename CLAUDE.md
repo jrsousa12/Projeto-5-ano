@@ -7,7 +7,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **O que é**: plataforma de estudo (PWA) para **alunas do 5º ano** revisarem o conteúdo das **avaliações finais (4ª avaliação)**. Mascote: **Clau, a corujinha** 🦉. Hoje são **2 alunas**.
 - **Matérias**: Língua Portuguesa, Matemática, História, Geografia, Ciências e Ensino Religioso. **1ª entrega: só os temas da prova** (ver `MATRIZ.md`); o resto aparece com o aviso "🦉 Ainda estamos construindo isso!".
 - **Base pedagógica**: BNCC, **foco total nas habilidades**. Todo texto, questão e jogo aponta o código da habilidade (ex.: `EF05MA06`). Temas acima do 5º ano (ex.: subjuntivo, sujeito e predicado) usam a habilidade do ano seguinte, adaptada; ver `MATRIZ.md`.
-- **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js` ("rede primeiro"). Publicação automática no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar.yml`: confere a cada envio; publica só no `main`).
+- **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js` ("rede primeiro"). Publicação automática no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar.yml`: confere a cada envio; publica só no ramo principal do repositório).
 - **Comandos úteis** (Node 22; testes de navegador usam o Playwright já instalado):
   - Servidor local: `npm start` → http://localhost:8080 (aluna em `/app-aluna/`; `?previa=1` mostra assuntos ainda não revisados, `?previa=0` desliga)
   - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
@@ -29,7 +29,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - `PLANO.md`: plano completo e etapas · `MATRIZ.md`: temas da prova × habilidades BNCC
   - `funcionalidades.md`: recursos de app dos outros projetos, para decidir o que entra em cada etapa
   - `ideias.md`: jogos e modos dos outros projetos · `NOTAS.md`: decisões tomadas
-- **Próximas tarefas**: ver `PLANO.md`. Etapa 1 feita (02/12); falta o conteúdo de Português (Gemini) e publicar no `main`.
+- **Próximas tarefas**: ver `PLANO.md`. Etapa 1 feita (02/12); falta o conteúdo de Português (Gemini) e publicar (ligar o GitHub Pages).
 - **Público**: o dono é professor e não programa; explicar em português simples.
 - **Idioma**: responder sempre em português do Brasil (PT-BR), inclusive resumos, avisos e mensagens de commit. Texto do app em PT-BR, tom leve e encorajador, com a Clau.
 
