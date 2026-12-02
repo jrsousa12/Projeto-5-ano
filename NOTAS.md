@@ -33,3 +33,6 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - 02/12: o dono é **professor** (não professora): painel em `painel-professor/`, botão "Sou professor".
 
 - 02/12/2026: depois de registrar um conteúdo do Gemini, o Claude já envia o prompt da próxima etapa (ver CLAUDE.md).
+
+## Aguardando Gemini
+- lp-pronomes-tratamento: prompt enviado ao dono em 02/12/2026; ao colar o JSON, seguir o "Ciclo do Gemini" do CLAUDE.md (importar, relatório, commit, enviar o prompt do próximo assunto do PLANO).

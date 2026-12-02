@@ -41,6 +41,11 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **Textos (conteúdo)**: o dono escreve com o **Gemini**. O Claude prepara o **roteiro** (formato exato, regras BNCC, exemplos) e depois **importa e confere** a resposta com motores (validador, relatório de revisão), sem ler os dados inteiros.
 - **Código**: quando o limite semanal do Claude estiver acabando, o Claude escreve o **roteiro/prompt** da parte do código, o dono manda para a outra IA, cola a resposta aqui e o Claude **confere, encaixa e testa**. Avisar o dono quando for a hora de mudar para esse modelo.
 - **Regra permanente (dono, 02/12/2026)**: ao terminar de registrar (importar + relatório) um conteúdo vindo do Gemini, **mostrar na mesma resposta o prompt da próxima etapa** (o `roteiros/prompts/<id>.md` indicado em "Em paralelo" no `PLANO.md`), para o dono colar direto no Gemini. **Colar o texto completo do prompt na resposta (não só o caminho do arquivo)**, para ele copiar daqui (decisão de 02/12/2026).
+- **Ciclo do Gemini (regra permanente do dono, 02/12/2026)**:
+  1. Eu envio o **prompt completo escrito na mensagem** (em bloco de código, nunca só em saída de comando) e **antes do `/clear`** registro aqui/`NOTAS.md` qual é a pendência.
+  2. O dono cola no Gemini, dá `/clear` e cola a resposta (JSON) na conversa nova.
+  3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: ler e implementar no app = salvar em arquivo no scratchpad → `importar.js` → `revisao.js <id>` → `preparar.js --sem-navegador` → commit e push → dizer ao dono para ler o relatório e aprovar (`aprovar.js`) → **mandar o prompt completo da etapa seguinte** e repetir o ciclo.
+  4. Pendência atual: ver "Aguardando Gemini" no fim do `NOTAS.md`.
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 
 > Mantenha esta seção curta. Regras de um domínio vão no `CLAUDE.md` do subdiretório.
