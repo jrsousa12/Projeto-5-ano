@@ -11,8 +11,9 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/12._
 
 ### 👉 Próxima tarefa
-- Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)
-- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
+- Dono: ler os relatórios em `relatorios/` e aprovar ef-campo-taco → `node ferramentas/aprovar.js <id>`
+- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+- **Em paralelo**: Etapa 3: História e Geografia: conteúdo (importado; falta reforçar) — modelo indicado: **Sonnet**.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
@@ -44,7 +45,7 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **História**: ✅ A Constituição Federal (20 q.)
 - **Geografia**: ✅ Climas do Brasil (20 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
-- **Educação Física**: 🔎 Esportes de campo e taco (20 q.)
+- **Educação Física**: 🔎 Esportes de campo e taco (30 q.)
 - **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 
