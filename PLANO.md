@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/12._
 
 ### 👉 Próxima tarefa
-- Etapa 2: Matemática: conteúdo (feito) + questões com números sorteados (falta)
-- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
+- Etapa 3: História e Geografia: conteúdo (importado; falta reforçar)
+- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
@@ -31,7 +31,7 @@ _Atualizado em 02/12._
 | 1 | Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas) | ✅ feito (02/12) | Opus |
 | 1.1 | Publicação no GitHub Pages pelo ramo main | ✅ feito (02/12) | Haiku |
 | 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | ✅ feito (02/12) | Sonnet |
-| 2 | Matemática: conteúdo (feito) + questões com números sorteados (falta) | 🔄 andamento | Opus |
+| 2 | Matemática: conteúdo (feito) + questões com números sorteados (falta; só depois da etapa 3) | ⏳ pendente | Opus |
 | 3 | História e Geografia: conteúdo (importado; falta reforçar) | 🔄 andamento | Sonnet |
 | 4 | Ciências: conteúdo (feito) + ilustrações (falta) | 🔄 andamento | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |

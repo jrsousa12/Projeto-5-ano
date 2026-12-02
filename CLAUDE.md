@@ -12,8 +12,9 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Servidor local: `npm start` → http://localhost:8080 (aluna em `/app-aluna/`; `?previa=1` mostra assuntos ainda não revisados, `?previa=0` desliga)
   - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
   - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
-  - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md` (roteiro + texto oficial das habilidades de `app-aluna/conteudo/habilidades.json` + material de sala de `roteiros/material-sala/<id>.md`)
-  - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` (conserta erros de digitação do JSON, importa, relatório, preparar, NOTAS, commit, push e imprime o próximo prompt; `--sem-push`, `--substituir`)
+  - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md`; **em lote**: `--lote [id1,id2,id3]` (sem ids: os 3 próximos sem conteúdo) → `roteiros/lotes/lote-N.md`
+  - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` aceita 1 ou vários assuntos; descobre onde cada um se encaixa, conserta erros repetidos (lacuna com 2 `___`, `ligar` repetido, `porque` faltando, ids), valida, grava só o novo, relatório, preparar, NOTAS, commit, push e gera o próximo lote. `--analisar` (só diagnóstico), `--substituir`, `--sem-push`
+  - **Gancho captura-gemini** (`.claude/hooks/captura-gemini.mjs`): o dono cola a resposta do Gemini na conversa → o texto vai para `roteiros/respostas/` (fora do Git) com o diagnóstico. **Nunca reescrever o JSON à mão**: rodar o `ciclo.js` no arquivo indicado
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
@@ -45,7 +46,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **Ciclo do Gemini (regra permanente do dono, 02/12/2026)**:
   1. Eu envio o **prompt completo escrito na mensagem** (em bloco de código, nunca só em saída de comando) e **antes do `/clear`** registro aqui/`NOTAS.md` qual é a pendência.
   2. O dono cola no Gemini, dá `/clear` e cola a resposta (JSON) na conversa nova.
-  3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: ler e implementar no app = salvar em arquivo no scratchpad → `importar.js` → `revisao.js <id>` → `preparar.js --sem-navegador` → commit e push → dizer ao dono para ler o relatório e aprovar (`aprovar.js`) → **mandar o prompt completo da etapa seguinte** e repetir o ciclo.
+  3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: o gancho já salvou o arquivo e mostrou o diagnóstico → consertar à mão só o que o diagnóstico marcar (👀/❌) → `node ferramentas/ciclo.js <arquivo>` (faz o resto) → dizer ao dono para ler o relatório e aprovar → **mandar o prompt completo do próximo lote** (o `ciclo.js` imprime).
   4. Pendência atual: ver "Aguardando Gemini" no fim do `NOTAS.md`.
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 

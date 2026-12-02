@@ -25,8 +25,6 @@ Formato do corpo parecido; popularmente chamados de **vermes**. **Nematódeos**:
 ### Equinodermos
 **Exclusivamente marinhos**; corpo geralmente **recoberto de espinhos**. Exemplos: **estrela-do-mar** e **ouriço-do-mar**.
 
-Reaproveitar: ilustrações do Projeto-8-ano (`img/animais/`: abelha, caranguejo, camarão, polvo, caracol, ostra, nematódeo, minhoca etc.).
-
 ### Regras pedagógicas
 1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que foram usados em sala. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
 2. Público: meninas de **10 e 11 anos**. Frases curtas, voz ativa, palavras do dia a dia. Explique cada termo técnico na primeira vez que ele aparecer.
@@ -47,10 +45,10 @@ Reaproveitar: ilustrações do Projeto-8-ano (`img/animais/`: abelha, caranguejo
 
 ### Tipos de questão
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
-- `vf`: `afirmacao` + `resposta` (`true` ou `false`).
-- `lacuna`: `enunciado` com `___` no lugar da palavra; `alternativas` como na `multipla` (a primeira é a certa).
-- `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`.
-- `ordenar`: `itens` na **ordem certa** (3 a 6); o app embaralha.
+- `vf`: `afirmacao` + `resposta` (`true` ou `false`). **Equilíbrio (regra do dono, 02/12/2026): cerca de metade das questões V ou F de cada assunto deve ser FALSA** (com erro típico de aluno), para ninguém acertar só chutando "Verdadeiro".
+- `lacuna`: `enunciado` com **UM único** `___` no lugar da palavra ou do número; `alternativas` como na `multipla` (a primeira é a certa). Nunca coloque dois `___` na mesma questão.
+- `ligar`: `pares` com **3 a 5 pares** `[esquerda, direita]`. **Nenhum item pode se repetir**, nem do lado esquerdo nem do direito.
+- `ordenar`: `itens` na **ordem certa**, **no mínimo 3 e no máximo 6**; o app embaralha.
 
 Todas as questões têm: `id` (o id do assunto + `-q01`, `-q02`…), `tipo`, `habilidade`, `nivel` (1, 2 ou 3), `explicacao` (1 ou 2 frases que ensinam, mostradas depois de responder) e `dica` (opcional, sem entregar a resposta).
 
@@ -94,4 +92,4 @@ Responda **somente** com um bloco JSON válido, sem comentários e sem texto ant
 }
 ```
 
-Antes de responder, revise: (1) o JSON é válido; (2) todas as questões têm `habilidade` da lista acima; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões.
+Antes de responder, revise: (1) o JSON é válido; (2) todas as questões têm `habilidade` da lista acima; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões; (6) os ids das questões começam com o id do assunto; (7) cada `lacuna` tem só um `___`; (8) nenhum `ligar` repete item e todos têm de 3 a 5 pares; (9) todo `ordenar` tem de 3 a 6 itens; (10) cerca de metade das `vf` é falsa; (11) todos os fatos, contas e dados estão corretos.

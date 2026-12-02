@@ -1,9 +1,11 @@
 // Monta o prompt pronto do Gemini para um assunto: roteiro + habilidades (texto oficial) + material de sala.
 // Uso: node ferramentas/prompt-gemini.js <id>      → roteiros/prompts/<id>.md
 //      node ferramentas/prompt-gemini.js --todos   → um arquivo para cada assunto que ainda não tem conteúdo
+//      node ferramentas/prompt-gemini.js --lote [id1,id2,id3] → roteiros/lotes/lote-N.md (sem ids: os 3 próximos sem conteúdo)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, CONTEUDO, materias, lerJson, acharAssunto } from './lib/arquivos.js';
+import { gravarLote, proximosSemConteudo } from './lib/lote.js';
 
 const MATERIAL = join(RAIZ, 'roteiros', 'material-sala');
 const PROMPTS = join(RAIZ, 'roteiros', 'prompts');
@@ -31,7 +33,8 @@ const habilidades = lerJson(join(CONTEUDO, 'habilidades.json'));
 
 function materialDe(id) {
   const ids = [...new Set([id, ...(MATERIAL_EXTRA[id] || [])])];
-  const partes = ids.map((x) => join(MATERIAL, `${x}.md`)).filter(existsSync).map((p) => readFileSync(p, 'utf8').trim());
+  const partes = ids.map((x) => join(MATERIAL, `${x}.md`)).filter(existsSync)
+    .map((p) => readFileSync(p, 'utf8').split('\n').filter((l) => !/^Reaproveitar:/.test(l)).join('\n').trim()); // notas internas não vão ao Gemini
   return partes.length ? partes.join('\n\n') : 'Não há material de sala transcrito para este assunto. Siga a BNCC e o nível do 5º ano.';
 }
 
@@ -62,7 +65,13 @@ function gravar(id) {
 
 if (process.argv[1]?.endsWith('prompt-gemini.js')) {
   const arg = process.argv[2];
-  if (!arg) { console.log('Uso: node ferramentas/prompt-gemini.js <id> | --todos'); process.exit(1); }
+  if (!arg) { console.log('Uso: node ferramentas/prompt-gemini.js <id> | --todos | --lote [id1,id2,id3]'); process.exit(1); }
+  if (arg === '--lote') {
+    const ids = process.argv[3] ? process.argv[3].split(',').map((x) => x.trim()).filter(Boolean) : proximosSemConteudo(3);
+    if (!ids.length) { console.log('Todos os assuntos de materias.json já têm conteúdo: nenhum lote a gerar.'); process.exit(0); }
+    console.log(`OK: ${gravarLote(ids, montarPrompt)} (${ids.join(', ')})`);
+    process.exit(0);
+  }
   const ids = arg === '--todos'
     ? materias().flatMap((m) => m.assuntos.map((a) => a.id)).filter((id) => !acharAssunto(id))
     : [arg];

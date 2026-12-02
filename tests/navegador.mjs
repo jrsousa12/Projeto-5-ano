@@ -12,6 +12,8 @@ const ASSUNTO = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/portugues
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
 const totalLP = MATERIAS.find((m) => m.id === 'portugues').assuntos.length;
 const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
+const INDICE = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
+const ids = (m) => MATERIAS.find((x) => x.id === m).assuntos.map((a) => a.id);
 
 let falhas = 0;
 const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
@@ -46,6 +48,26 @@ async function responder(q, certo) {
   }
 }
 
+// Regra de bloqueio com um índice simulado (Matemática sem conteúdo, Português sem aprovação):
+// continua valendo mesmo quando todo o conteúdo real já estiver pronto e aprovado.
+async function conferirBloqueios() {
+  const falso = { ...INDICE };
+  ids('matematica').forEach((id) => delete falso[id]);
+  ids('portugues').forEach((id) => { if (falso[id]) falso[id] = { ...falso[id], revisada: false }; });
+  const c2 = await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+  await c2.route('**/conteudo/indice.json', (r) => r.fulfill({ json: falso }));
+  const p2 = await c2.newPage();
+  const ver = async (url) => { await p2.goto(`${srv.url}/app-aluna/${url}`); await p2.waitForSelector('.lista-assuntos'); return p2.locator('.assunto.bloqueado').count(); };
+  await p2.goto(`${srv.url}/app-aluna/?previa=1`);
+  await p2.locator('#nome').fill('bia');
+  await p2.getByRole('button', { name: 'Começar!' }).click();
+  await p2.waitForSelector('.grade-materias');
+  conferir(await ver('?previa=1#materia/matematica') === ids('matematica').length, 'assunto sem conteúdo fica bloqueado (em construção)');
+  conferir(await ver('?previa=0#materia/portugues') === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
+  conferir(await ver('?previa=1#materia/portugues') === 0, 'com prévia, assunto não revisado abre');
+  await c2.close();
+}
+
 try {
   await p.goto(`${srv.url}/`);
   conferir(await p.getByText('Sou aluna').isVisible(), 'página de entrada com os 2 cartões');
@@ -60,7 +82,7 @@ try {
 
   await p.locator('.materia', { hasText: 'Matemática' }).click();
   await p.waitForSelector('.lista-assuntos');
-  conferir(await p.locator('.assunto.bloqueado').count() === MATERIAS.find((m) => m.id === 'matematica').assuntos.length, 'Matemática: assuntos em construção bloqueados');
+  conferir(await p.locator('.assunto.bloqueado').count() === ids('matematica').filter((id) => !INDICE[id]).length, 'Matemática: só fica bloqueado o que não tem conteúdo');
   await p.goto(`${srv.url}/app-aluna/#materia/arte`);
   conferir(await p.getByText('Ainda estamos construindo').isVisible(), 'Arte mostra "Ainda estamos construindo"');
 
@@ -104,7 +126,9 @@ try {
   conferir(await p.locator('.folha h1').isVisible(), 'resumão para imprimir');
 
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
-  conferir(await p.locator('.assunto.bloqueado').count() === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
+  await p.waitForSelector('.lista-assuntos');
+  conferir(await p.locator('.assunto.bloqueado').count() === ids('portugues').filter((id) => !INDICE[id]?.revisada).length, 'sem prévia, só os aprovados abrem');
+  await conferirBloqueios();
 
   await p.goto(`${srv.url}/app-aluna/`);
   await p.evaluate(() => navigator.serviceWorker.ready);

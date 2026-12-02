@@ -1,7 +1,8 @@
 # Roteiro para o Gemini — conteúdo de um assunto
 
 **Como usar**: não copie este modelo direto. Rode `node ferramentas/prompt-gemini.js <id>` (ou `--todos`): o motor preenche os campos `{{…}}` com o assunto, o texto oficial das habilidades e o material de sala, e grava o prompt pronto em `roteiros/prompts/<id>.md`. Cole esse arquivo inteiro no Gemini.
-Faça **um assunto por vez**. Cole a resposta num arquivo `.txt` e mande para o Claude, ou cole direto na conversa.
+Também dá para pedir **3 assuntos de uma vez**: `node ferramentas/prompt-gemini.js --lote` (os 3 próximos sem conteúdo) ou `--lote id1,id2,id3` → `roteiros/lotes/lote-N.md`.
+Cole a resposta do Gemini **direto na conversa**: um gancho salva o texto em `roteiros/respostas/` e analisa sozinho onde cada assunto se encaixa; o Claude só roda `node ferramentas/ciclo.js <arquivo>`.
 O Claude roda o importador e o validador, que conferem tudo e geram o relatório para você revisar.
 
 Lista dos assuntos, com o `id` e as habilidades de cada um: `MATRIZ.md` e `app-aluna/conteudo/materias.json`.
@@ -43,9 +44,9 @@ Você é professor do 5º ano do Ensino Fundamental e autor de material didátic
 ### Tipos de questão
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
 - `vf`: `afirmacao` + `resposta` (`true` ou `false`). **Equilíbrio (regra do dono, 02/12/2026): cerca de metade das questões V ou F de cada assunto deve ser FALSA** (com erro típico de aluno), para ninguém acertar só chutando "Verdadeiro".
-- `lacuna`: `enunciado` com `___` no lugar da palavra; `alternativas` como na `multipla` (a primeira é a certa).
-- `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`.
-- `ordenar`: `itens` na **ordem certa** (3 a 6); o app embaralha.
+- `lacuna`: `enunciado` com **UM único** `___` no lugar da palavra ou do número; `alternativas` como na `multipla` (a primeira é a certa). Nunca coloque dois `___` na mesma questão.
+- `ligar`: `pares` com **3 a 5 pares** `[esquerda, direita]`. **Nenhum item pode se repetir**, nem do lado esquerdo nem do direito.
+- `ordenar`: `itens` na **ordem certa**, **no mínimo 3 e no máximo 6**; o app embaralha.
 
 Todas as questões têm: `id` (o id do assunto + `-q01`, `-q02`…), `tipo`, `habilidade`, `nivel` (1, 2 ou 3), `explicacao` (1 ou 2 frases que ensinam, mostradas depois de responder) e `dica` (opcional, sem entregar a resposta).
 
@@ -89,7 +90,7 @@ Responda **somente** com um bloco JSON válido, sem comentários e sem texto ant
 }
 ```
 
-Antes de responder, revise: (1) o JSON é válido; (2) todas as questões têm `habilidade` da lista acima; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões.
+Antes de responder, revise: (1) o JSON é válido; (2) todas as questões têm `habilidade` da lista acima; (3) a primeira alternativa é a correta; (4) `porque` tem uma frase para cada alternativa errada; (5) são 20 questões; (6) os ids das questões começam com o id do assunto; (7) cada `lacuna` tem só um `___`; (8) nenhum `ligar` repete item e todos têm de 3 a 5 pares; (9) todo `ordenar` tem de 3 a 6 itens; (10) cerca de metade das `vf` é falsa; (11) todos os fatos, contas e dados estão corretos.
 
 ## FIM DO PROMPT
 

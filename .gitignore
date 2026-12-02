@@ -3,3 +3,6 @@ node_modules/
 # Nunca subir PIN, chaves ou arquivos locais do painel.
 *.local.*
 pin*.txt
+
+# Respostas do Gemini salvas pelo gancho captura-gemini (temporárias; o conteúdo vai para app-aluna/conteudo).
+roteiros/respostas/

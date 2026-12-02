@@ -24,7 +24,7 @@ export function situacaoAssuntos() {
 }
 
 // Regra da próxima tarefa: primeiro o que o dono precisa aprovar; depois o conteúdo da prova mais próxima;
-// por fim, a primeira etapa que ainda não foi feita.
+// por fim, a primeira etapa em andamento (ou, se não houver, a primeira que ainda não foi feita).
 export function proximaTarefa(ms, etapas, modelos, hoje) {
   const revisar = ms.flatMap((m) => m.assuntos.filter((a) => a.estado === 'revisar').map((a) => a.id));
   const tipo = (t) => ({ tipo: t, ...modelos.tipos[t] });
@@ -38,7 +38,7 @@ export function proximaTarefa(ms, etapas, modelos, hoje) {
     const a = m.assuntos.find((x) => x.estado === 'falta');
     return { texto: `Colar no Gemini \`roteiros/prompts/${a.id}.md\` (${a.titulo}, prova de ${m.nome} em ${dataBonita(m.prova)}) e trazer a resposta para importar`, ...tipo('conteudo') };
   }
-  const e = etapas.find((x) => x.status !== 'feito');
+  const e = etapas.find((x) => x.status === 'andamento') || etapas.find((x) => x.status !== 'feito');
   return e ? { texto: `Etapa ${e.n}: ${e.nome}`, ...tipo(e.tipo) } : { texto: 'Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.', ...tipo('planejamento') };
 }
 
