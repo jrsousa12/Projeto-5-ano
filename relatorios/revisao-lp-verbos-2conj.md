@@ -57,9 +57,9 @@ Qual verbo no infinitivo pertence à 2ª conjugação?
 - **Dica:** Procure o verbo terminado em -er.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-2conj-q02`
-Na frase 'Helena come uvas no lanche', o verbo 'come' está no presente do indicativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 'Come' indica uma ação que ocorre no momento atual, expressa com certeza no modo indicativo.
+Na frase 'Helena come uvas no lanche', o verbo 'come' está no futuro.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Come' está no presente do indicativo.
 
 ### 3. Completar · nível 1 · EF05LP05 · `lp-verbos-2conj-q03`
 Ontem Lucas ___ uma carta para a avó.
@@ -101,9 +101,9 @@ Qual é o infinitivo do verbo destacado em 'O menino encolhe na cadeira'?
 - **Explicação:** O verbo 'encolhe' vem do infinitivo 'encolher', terminado em -er. Reconhecer o infinitivo ajuda a identificar a 2ª conjugação.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-2conj-q08`
-O verbo pôr e seus derivados pertencem à 2ª conjugação.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. O verbo pôr e compostos como repor, propor, compor e dispor pertencem à 2ª conjugação por sua origem histórica no verbo poer.
+O verbo pôr e seus derivados pertencem à 1ª conjugação.
+- **Gabarito:** Falso
+- **Explicação:** Falso. O verbo pôr e seus derivados pertencem à 2ª conjugação.
 
 ### 9. Completar · nível 2 · EF05LP05 · `lp-verbos-2conj-q09`
 As formas nominais ligadas a 'morreu' são morrer no infinitivo e ___ no gerúndio.
@@ -128,9 +128,9 @@ Ligue cada forma verbal ao tempo do indicativo correspondente:
 - **Explicação:** Cada terminação no indicativo ajuda a situar o verbo no tempo. Comparar as formas evita trocar passado e futuro.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06LP04 · `lp-verbos-2conj-q12`
-Na frase 'Não corra perto da escada', o verbo 'corra' está no imperativo negativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O uso de 'Não' com o verbo expressa uma orientação ou proibição no imperativo negativo.
+Na frase 'Não corra perto da escada', o verbo 'corra' está no imperativo afirmativo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Com a palavra 'não', 'corra' está no imperativo negativo.
 
 ### 13. Múltipla escolha · nível 2 · EF05LP05 · `lp-verbos-2conj-q13`
 Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?

@@ -6,7 +6,7 @@
     "EF03LP09",
     "EF04LP07"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como indicar a origem e o lugar de pessoas e coisas com os adjetivos pátrios!",
   "objetivos": [
     "Vou aprender o que são adjetivos pátrios ou gentílicos e como eles indicam lugar e origem.",
@@ -309,9 +309,9 @@
       "tipo": "vf",
       "habilidade": "EF03LP09",
       "nivel": 2,
-      "afirmacao": "Quem nasce no estado de São Paulo é paulista, mas quem nasce na capital paulista é paulistano.",
-      "resposta": true,
-      "explicacao": "Sim. Essa distinção separa o adjetivo do estado (paulista) do adjetivo do município (paulistano)."
+      "afirmacao": "Quem nasce na cidade de São Paulo é paulista, e quem nasce no estado de São Paulo é paulistano.",
+      "resposta": false,
+      "explicacao": "Falso. É o contrário: paulistano é quem nasce na cidade e paulista é quem nasce no estado."
     },
     {
       "id": "lp-adjetivos-patrios-q17",

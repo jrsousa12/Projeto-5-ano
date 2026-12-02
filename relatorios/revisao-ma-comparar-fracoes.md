@@ -54,9 +54,9 @@ Qual fração representa uma quantidade menor que 1 inteiro?
 - **Dica:** Procure a fração com o número de cima menor que o de baixo.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05MA03 · `ma-comparar-fracoes-q02`
-A fração 5/3 é maior que 1 inteiro.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Como 5 é maior que 3, 5/3 ultrapassa 1 inteiro.
+A fração 5/3 é menor que 1 inteiro.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Como 5 é maior que 3, a fração 5/3 é maior que 1 inteiro.
 
 ### 3. Completar · nível 1 · EF05MA04 · `ma-comparar-fracoes-q03`
 A fração 1/2 é equivalente a ___.
@@ -76,9 +76,9 @@ Qual número decimal corresponde à fração 1/2?
 - **Explicação:** Dividindo 1 por 2, encontramos 0,5, que fica na metade entre 0 e 1 na reta numérica.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF05MA05 · `ma-comparar-fracoes-q05`
-Na reta numérica, 0,75 está à direita de 0,5 e é maior que 0,5.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 0,75 é maior que 0,5 e fica mais à direita na reta numérica.
+Na reta numérica, 0,75 está à esquerda de 0,5, pois é menor que 0,5.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 0,75 é maior que 0,5 e fica à direita dele na reta numérica.
 
 ### 6. Completar · nível 1 · EF05MA05 · `ma-comparar-fracoes-q06`
 Comparando 3/8 e 5/8, a fração maior é ___.
@@ -125,9 +125,9 @@ Ligue cada fração a uma fração equivalente a ela:
 - **Explicação:** Frações equivalentes representam a mesma parte do inteiro.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF05MA04 · `ma-comparar-fracoes-q12`
-As frações 2/4 e 3/6 representam a mesma quantidade que 1/2.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Todas elas correspondem à metade do inteiro.
+A fração 3/6 representa uma quantidade maior que 1/2.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 3/6 é equivalente a 1/2: representa exatamente a mesma quantidade.
 
 ### 13. Múltipla escolha · nível 2 · EF05MA05 · `ma-comparar-fracoes-q13`
 Onde fica a fração 3/4 na reta numérica entre 0 e 1?

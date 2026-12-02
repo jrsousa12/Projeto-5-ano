@@ -56,9 +56,9 @@ Qual verbo no infinitivo pertence à 3ª conjugação?
 - **Dica:** Procure o verbo terminado em -ir.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-3conj-q02`
-Na frase 'Clara abre a mochila na sala', o verbo 'abre' está no presente do indicativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 'Abre' mostra uma ação que ocorre no momento atual, expressa com certeza no modo indicativo.
+Na frase 'Clara abre a mochila na sala', o verbo 'abre' está no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Abre' está no presente do indicativo.
 
 ### 3. Completar · nível 1 · EF05LP05 · `lp-verbos-3conj-q03`
 Ontem mamãe ___ a torta em partes iguais.
@@ -78,9 +78,9 @@ Qual frase apresenta o verbo 'dividir' no futuro do presente?
 - **Explicação:** A forma 'dividirá' indica uma ação futura no modo indicativo. A terminação marca claramente o futuro do presente.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF06LP04 · `lp-verbos-3conj-q05`
-Na frase 'Abra a janela para ventilar a sala', o verbo 'Abra' está no modo imperativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 'Abra' expressa pedido ou orientação para a ação, caracterizando o modo imperativo.
+Na frase 'Abra a janela para ventilar a sala', o verbo 'Abra' está no modo indicativo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Abra' expressa um pedido ou ordem, no modo imperativo.
 
 ### 6. Completar · nível 1 · EF05LP05 · `lp-verbos-3conj-q06`
 Eu abro o livro. Nós ___ o livro juntos.
@@ -127,9 +127,9 @@ Ligue cada forma verbal ao tempo do indicativo correspondente:
 - **Explicação:** Cada terminação no indicativo ajuda a situar a ação no tempo. Comparar as formas evita confundir presente, passado e futuro.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06LP04 · `lp-verbos-3conj-q12`
-Na frase 'Não durma com a luz acesa', o verbo 'durma' está no imperativo negativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O uso de 'Não' com o verbo expressa orientação ou proibição no imperativo negativo.
+Na frase 'Não durma com a luz acesa', o verbo 'durma' está no presente do indicativo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Com a palavra 'não', 'durma' está no imperativo negativo.
 
 ### 13. Múltipla escolha · nível 2 · EF05LP05 · `lp-verbos-3conj-q13`
 Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?

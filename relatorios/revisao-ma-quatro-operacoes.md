@@ -54,9 +54,9 @@ Camila comprou um caderno por R$ 14,50 e uma borracha por R$ 2,30. Quanto ela ga
 - **Dica:** Junte os reais e os centavos separadamente.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05MA07 · `ma-quatro-operacoes-q02`
-A diferença entre 250 e 135 é 115.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Fazendo 250 - 135, encontramos 115.
+A diferença entre 250 e 135 é 125.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Fazendo 250 - 135, encontramos 115.
 
 ### 3. Completar · nível 1 · EF05MA08 · `ma-quatro-operacoes-q03`
 Uma caixa tem 8 sucos. Em 5 caixas iguais há ___ sucos.

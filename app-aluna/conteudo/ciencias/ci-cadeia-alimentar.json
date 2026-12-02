@@ -6,7 +6,7 @@
     "EF04CI04",
     "EF03CI04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos ver o que os animais comem e como funciona a cadeia alimentar na natureza!",
   "objetivos": [
     "Vou aprender a classificar animais em herbívoros, carnívoros e onívoros pelo que comem.",
@@ -137,9 +137,9 @@
       "tipo": "vf",
       "habilidade": "EF04CI04",
       "nivel": 1,
-      "afirmacao": "O Sol é a fonte primária de energia ligada à produção de alimentos pelas plantas.",
-      "resposta": true,
-      "explicacao": "Sim. A energia do Sol participa da fotossíntese realizada pelas plantas."
+      "afirmacao": "A fonte primária de energia para a produção de alimentos pelas plantas é o solo.",
+      "resposta": false,
+      "explicacao": "Falso. A fonte primária de energia é o Sol; do solo as plantas tiram nutrientes."
     },
     {
       "id": "ci-cadeia-alimentar-q06",
@@ -241,9 +241,9 @@
       "tipo": "vf",
       "habilidade": "EF04CI04",
       "nivel": 2,
-      "afirmacao": "Na cadeia alimentar, os nutrientes de um ser vivo passam para outro na forma de alimento.",
-      "resposta": true,
-      "explicacao": "Correto. A cadeia alimentar mostra a passagem de nutrientes como alimento entre os seres vivos."
+      "afirmacao": "Na cadeia alimentar, os seres vivos não dependem uns dos outros.",
+      "resposta": false,
+      "explicacao": "Falso. Os seres vivos dependem uns dos outros: os nutrientes passam de um para outro na forma de alimento."
     },
     {
       "id": "ci-cadeia-alimentar-q13",
@@ -304,9 +304,9 @@
       "tipo": "vf",
       "habilidade": "EF03CI04",
       "nivel": 2,
-      "afirmacao": "O gafanhoto e o carneiro são exemplos de animais herbívoros.",
-      "resposta": true,
-      "explicacao": "Sim. Gafanhoto e carneiro alimentam-se de plantas, sendo herbívoros."
+      "afirmacao": "O gafanhoto e o carneiro são exemplos de animais carnívoros.",
+      "resposta": false,
+      "explicacao": "Falso. Gafanhoto e carneiro comem plantas, por isso são herbívoros."
     },
     {
       "id": "ci-cadeia-alimentar-q17",

@@ -54,9 +54,9 @@ Qual adjetivo corresponde à locução adjetiva 'de anjo' em 'amor de anjo'?
 - **Dica:** Pense na palavra ligada à ideia de anjo.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF03LP09 · `lp-locucao-adjetiva-q02`
-A expressão 'de gato' corresponde ao adjetivo 'felino'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 'Felino' é o adjetivo correspondente à locução 'de gato'.
+A expressão 'de gato' corresponde ao adjetivo 'canino'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'De gato' corresponde a 'felino'; 'canino' é o adjetivo de cão.
 
 ### 3. Completar · nível 1 · EF03LP09 · `lp-locucao-adjetiva-q03`
 A locução 'de cão' corresponde ao adjetivo ___.
@@ -76,9 +76,9 @@ Qual locução adjetiva corresponde ao adjetivo 'capilar'?
 - **Explicação:** O adjetivo 'capilar' liga-se a 'de cabelo'.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF03LP09 · `lp-locucao-adjetiva-q05`
-O adjetivo 'renal' corresponde à expressão 'de rim'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 'Renal' é o adjetivo ligado ao rim.
+O adjetivo 'renal' corresponde à expressão 'de fígado'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Renal' liga-se a rim; 'de fígado' corresponde a 'hepático'.
 
 ### 6. Completar · nível 1 · EF03LP09 · `lp-locucao-adjetiva-q06`
 A expressão 'de boi' corresponde ao adjetivo ___.
@@ -125,9 +125,9 @@ Ligue cada expressão à palavra correspondente:
 - **Explicação:** Cada locução ligada ao corpo tem seu adjetivo próprio na língua portuguesa.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF03LP09 · `lp-locucao-adjetiva-q12`
-A palavra 'suíno' corresponde à expressão 'de porco'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 'Suíno' é o adjetivo associado a 'de porco'.
+A palavra 'suíno' corresponde à expressão 'de boi'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Suíno' liga-se a porco; 'de boi' corresponde a 'bovino'.
 
 ### 13. Múltipla escolha · nível 2 · EF03LP09 · `lp-locucao-adjetiva-q13`
 Qual é o adjetivo ligado a 'peixe'?

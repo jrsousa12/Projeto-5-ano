@@ -124,9 +124,9 @@ Ligue cada frase ao seu sujeito:
 - **Explicação:** Cada sujeito indica quem pratica ou vive o que o verbo expressa na frase. Conferir o verbo ajuda a achar o sujeito certo.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF05LP06 · `lp-sujeito-predicado-q12`
-Quando o sujeito muda de 'Ela' para 'Elas' em 'Ela canta bem', o verbo passa para 'cantam'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O verbo acompanha a mudança de número do sujeito do singular para o plural.
+Quando o sujeito muda de 'Ela' para 'Elas' em 'Ela canta bem', o verbo continua 'canta'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. O verbo concorda com o sujeito: 'Elas cantam bem'.
 
 ### 13. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q13`
 Em 'Rafael emprestou o lápis para Júlia', qual parte indica o que foi emprestado?

@@ -58,9 +58,9 @@ Na frase 'Mamãe corta o bolo para o lanche', em que tempo verbal está o verbo 
 - **Dica:** Pense se a ação acontece agora, antes ou depois.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-q02`
-Na frase 'Chovia forte no fim da tarde', o verbo 'chovia' indica um fenômeno da natureza.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Chuva é um fenômeno da natureza e 'chovia' mostra esse evento no pretérito imperfeito do indicativo.
+Na frase 'Chovia forte no fim da tarde', o verbo 'chovia' indica uma ação feita por uma pessoa.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Chovia' indica um fenômeno da natureza.
 
 ### 3. Completar · nível 1 · EF05LP06 · `lp-verbos-q03`
 Eu abro o livro de história. Nós ___ o livro de história.
@@ -101,9 +101,9 @@ Qual forma verbal combina adequadamente com 'As meninas' na frase: 'As meninas _
 - **Explicação:** Como 'As meninas' está no plural, o verbo 'jogam' também vai para o plural. Essa concordância deixa a frase natural e correta.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-q08`
-Na frase 'Mamãe cortará o bolo no aniversário', o verbo está no futuro.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. 'Cortará' expressa uma ação que ainda vai acontecer no futuro.
+Na frase 'Mamãe cortará o bolo no aniversário', o verbo está no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Cortará' está no futuro.
 
 ### 9. Completar · nível 2 · EF05LP05 · `lp-verbos-q09`
 A forma no infinitivo do verbo destacado em 'O medo ___' é aumentar.
@@ -155,9 +155,9 @@ Ligue cada frase ao modo verbal destacado:
 - **Explicação:** Cada modo verbal ajuda a transmitir uma intenção diferente na fala e na escrita. Observar o sentido da frase mostra o modo usado.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF05LP06 · `lp-verbos-q16`
-Na frase 'Tânia anda depressa', a forma no futuro do presente é 'Tânia andará depressa'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 'Andará' expressa o futuro do presente concordando com 'Tânia' na 3ª pessoa do singular.
+Na frase 'Tânia anda depressa', a forma no futuro do presente é 'Tânia andou depressa'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Andou' está no passado; no futuro do presente é 'Tânia andará depressa'.
 
 ### 17. Ordenar · nível 3 · EF05LP05 · `lp-verbos-q17`
 Coloque em ordem as três formas nominais na sequência infinitivo, gerúndio e particípio para o verbo jogar:

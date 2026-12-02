@@ -11,18 +11,17 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar (lp-pronomes-retos, lp-pronomes-obliquos, lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbos-3conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado, lp-am-ao, lp-silaba-tonica, lp-adjetivos-patrios, lp-locucao-adjetiva, ma-quatro-operacoes, ma-comparar-fracoes, ma-operacoes-fracoes, ma-porcentagem, ma-medidas, hi-constituicao, ge-climas-brasil, ci-animais-grupos, ci-invertebrados, ci-vertebrados, ci-cadeia-alimentar) → `node ferramentas/aprovar.js <id>`
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 1.2: Conteúdo de Português (Gemini → importar → revisar → aprovar) — modelo indicado: **Sonnet**.
+- Etapa 2: Matemática: conteúdo (feito) + questões com números sorteados (falta)
+- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 5 dia(s) | 0 de 14 |
-| 08/12 | Matemática | 6 dia(s) | 0 de 5 |
-| 10/12 | História | 8 dia(s) | 0 de 1 |
-| 10/12 | Geografia | 8 dia(s) | 0 de 1 |
-| 14/12 | Ciências | 12 dia(s) | 0 de 4 |
+| 07/12 | Língua Portuguesa | 5 dia(s) | 14 de 14 |
+| 08/12 | Matemática | 6 dia(s) | 5 de 5 |
+| 10/12 | História | 8 dia(s) | 1 de 1 |
+| 10/12 | Geografia | 8 dia(s) | 1 de 1 |
+| 14/12 | Ciências | 12 dia(s) | 4 de 4 |
 
 ### Etapas
 | # | Etapa | Situação | Modelo |
@@ -31,20 +30,20 @@ _Atualizado em 02/12._
 | 0.5 | Roteiro do Gemini, material de sala transcrito e motor de prompts | ✅ feito (02/12) | Opus |
 | 1 | Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas) | ✅ feito (02/12) | Opus |
 | 1.1 | Publicação no GitHub Pages pelo ramo main | ✅ feito (02/12) | Haiku |
-| 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | 🔄 andamento | Sonnet |
-| 2 | Matemática: conteúdo + questões com números sorteados | ⏳ pendente | Opus |
-| 3 | História e Geografia: conteúdo | ⏳ pendente | Sonnet |
-| 4 | Ciências: conteúdo + ilustrações do Projeto-8-ano | ⏳ pendente | Sonnet |
+| 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | ✅ feito (02/12) | Sonnet |
+| 2 | Matemática: conteúdo (feito) + questões com números sorteados (falta) | 🔄 andamento | Opus |
+| 3 | História e Geografia: conteúdo (importado; falta reforçar) | 🔄 andamento | Sonnet |
+| 4 | Ciências: conteúdo (feito) + ilustrações (falta) | 🔄 andamento | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-### Conteúdo (0 no app · 25 aguardando o dono · 0 com prompt pronto)
+### Conteúdo (25 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
-- **Língua Portuguesa**: 🔎 Pronomes pessoais do caso reto (20 q.) · 🔎 Pronomes oblíquos (20 q.) · 🔎 Pronomes de tratamento (20 q.) · 🔎 Verbos: tempo, pessoa e número (20 q.) · 🔎 Verbos da 1ª conjugação (-AR) (20 q.) · 🔎 Verbos da 2ª conjugação (-ER) (20 q.) · 🔎 Verbos da 3ª conjugação (-IR) (20 q.) · 🔎 O verbo pôr e seus derivados (20 q.) · 🔎 Verbos auxiliares: ter, ser, haver e estar (20 q.) · 🔎 Sujeito e predicado (20 q.) · 🔎 Uso de AM e ÃO (20 q.) · 🔎 Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · 🔎 Adjetivos pátrios (20 q.) · 🔎 Locução adjetiva (20 q.)
-- **Matemática**: 🔎 As 4 operações (20 q.) · 🔎 Comparação de frações (20 q.) · 🔎 Adição, subtração e multiplicação de frações (20 q.) · 🔎 Porcentagem (20 q.) · 🔎 Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
-- **História**: 🔎 A Constituição Federal (20 q.)
-- **Geografia**: 🔎 Climas do Brasil (20 q.)
-- **Ciências**: 🔎 Os animais e seus grupos (20 q.) · 🔎 Animais invertebrados (20 q.) · 🔎 Animais vertebrados (20 q.) · 🔎 Alimentação dos animais e cadeia alimentar (20 q.)
+- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (20 q.) · ✅ Verbos da 1ª conjugação (-AR) (20 q.) · ✅ Verbos da 2ª conjugação (-ER) (20 q.) · ✅ Verbos da 3ª conjugação (-IR) (20 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (20 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
+- **Matemática**: ✅ As 4 operações (20 q.) · ✅ Comparação de frações (20 q.) · ✅ Adição, subtração e multiplicação de frações (20 q.) · ✅ Porcentagem (20 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
+- **História**: ✅ A Constituição Federal (20 q.)
+- **Geografia**: ✅ Climas do Brasil (20 q.)
+- **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
 - **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 

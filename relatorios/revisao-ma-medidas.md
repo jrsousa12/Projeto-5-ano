@@ -97,9 +97,9 @@ Quantos minutos há em 1 hora e meia?
 - **Explicação:** 1 hora tem 60 minutos e meia hora tem 30 minutos; somando, temos 90 minutos.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q08`
-2 metros equivalem a 200 centímetros.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. Cada metro tem 100 centímetros, então 2 m = 200 cm.
+2 metros equivalem a 20 centímetros.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Cada metro tem 100 centímetros, então 2 m = 200 cm.
 
 ### 9. Completar · nível 2 · EF04MA22 · `ma-medidas-q09`
 Um jogo começou às 15h30 e durou 50 minutos. Ele terminou às ___.

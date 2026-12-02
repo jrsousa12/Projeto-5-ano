@@ -2,8 +2,11 @@
   "id": "lp-pronomes-retos",
   "materia": "portugues",
   "titulo": "Pronomes pessoais do caso reto",
-  "habilidades": ["EF35LP14", "EF35LP06"],
-  "revisada": false,
+  "habilidades": [
+    "EF35LP14",
+    "EF35LP06"
+  ],
+  "revisada": true,
   "clau": "Uhuu! Hoje vamos descobrir as palavrinhas que trocam de lugar com os nomes. Vem comigo!",
   "objetivos": [
     "Vou aprender o que é um pronome pessoal.",
@@ -11,12 +14,36 @@
     "Vou usar pronomes para não repetir nomes no texto."
   ],
   "cartoes": [
-    { "titulo": "O que é pronome?", "texto": "**Pronome** é a palavra que pode ocupar o lugar de um nome. Ele ajuda a não repetir a mesma palavra muitas vezes.", "exemplo": "Ana chegou cedo. **Ela** trouxe bolo." },
-    { "titulo": "Pronomes pessoais", "texto": "Os **pronomes pessoais** indicam as pessoas da conversa: quem fala, com quem se fala e de quem se fala.", "exemplo": "**Eu** falo, **tu** ouves, **ela** é o assunto." },
-    { "titulo": "As três pessoas", "texto": "A **1ª pessoa** é quem fala. A **2ª pessoa** é com quem se fala. A **3ª pessoa** é de quem ou do que se fala.", "exemplo": "1ª: eu. 2ª: tu. 3ª: ele, ela." },
-    { "titulo": "Singular e plural", "texto": "Cada pessoa tem uma forma no **singular** (uma só) e outra no **plural** (mais de uma).", "exemplo": "Singular: eu, tu, ele/ela. Plural: nós, vós, eles/elas." },
-    { "titulo": "Caso reto", "texto": "Os pronomes do **caso reto** costumam fazer a ação da frase. Eles aparecem antes do verbo, no papel de sujeito.", "exemplo": "**Nós** jogamos bola. **Eles** dançaram." },
-    { "titulo": "E o você?", "texto": "No dia a dia, quase ninguém usa **tu** e **vós** em todo o Brasil. No lugar deles, usamos **você** e **vocês**. Mas na prova é preciso saber a lista completa.", "exemplo": "Você vai à festa? Vocês vão à festa?" }
+    {
+      "titulo": "O que é pronome?",
+      "texto": "**Pronome** é a palavra que pode ocupar o lugar de um nome. Ele ajuda a não repetir a mesma palavra muitas vezes.",
+      "exemplo": "Ana chegou cedo. **Ela** trouxe bolo."
+    },
+    {
+      "titulo": "Pronomes pessoais",
+      "texto": "Os **pronomes pessoais** indicam as pessoas da conversa: quem fala, com quem se fala e de quem se fala.",
+      "exemplo": "**Eu** falo, **tu** ouves, **ela** é o assunto."
+    },
+    {
+      "titulo": "As três pessoas",
+      "texto": "A **1ª pessoa** é quem fala. A **2ª pessoa** é com quem se fala. A **3ª pessoa** é de quem ou do que se fala.",
+      "exemplo": "1ª: eu. 2ª: tu. 3ª: ele, ela."
+    },
+    {
+      "titulo": "Singular e plural",
+      "texto": "Cada pessoa tem uma forma no **singular** (uma só) e outra no **plural** (mais de uma).",
+      "exemplo": "Singular: eu, tu, ele/ela. Plural: nós, vós, eles/elas."
+    },
+    {
+      "titulo": "Caso reto",
+      "texto": "Os pronomes do **caso reto** costumam fazer a ação da frase. Eles aparecem antes do verbo, no papel de sujeito.",
+      "exemplo": "**Nós** jogamos bola. **Eles** dançaram."
+    },
+    {
+      "titulo": "E o você?",
+      "texto": "No dia a dia, quase ninguém usa **tu** e **vós** em todo o Brasil. No lugar deles, usamos **você** e **vocês**. Mas na prova é preciso saber a lista completa.",
+      "exemplo": "Você vai à festa? Vocês vão à festa?"
+    }
   ],
   "fiqueDeOlho": [
     "A lista do caso reto tem seis pessoas: eu, tu, ele/ela, nós, vós, eles/elas.",
@@ -24,11 +51,26 @@
     "Use o pronome para não repetir o nome, mas cuidado para o leitor saber de quem você está falando."
   ],
   "palavrasChave": [
-    { "termo": "Pronome", "significado": "Palavra que ocupa o lugar de um nome." },
-    { "termo": "1ª pessoa", "significado": "Quem fala: eu, nós." },
-    { "termo": "2ª pessoa", "significado": "Com quem se fala: tu, vós." },
-    { "termo": "3ª pessoa", "significado": "De quem se fala: ele, ela, eles, elas." },
-    { "termo": "Caso reto", "significado": "Pronomes que fazem o papel de sujeito da frase." }
+    {
+      "termo": "Pronome",
+      "significado": "Palavra que ocupa o lugar de um nome."
+    },
+    {
+      "termo": "1ª pessoa",
+      "significado": "Quem fala: eu, nós."
+    },
+    {
+      "termo": "2ª pessoa",
+      "significado": "Com quem se fala: tu, vós."
+    },
+    {
+      "termo": "3ª pessoa",
+      "significado": "De quem se fala: ele, ela, eles, elas."
+    },
+    {
+      "termo": "Caso reto",
+      "significado": "Pronomes que fazem o papel de sujeito da frase."
+    }
   ],
   "resumao": [
     "Pronome ocupa o lugar do nome.",
@@ -39,93 +81,340 @@
     "Você e vocês substituem tu e vós no dia a dia."
   ],
   "questoes": [
-    { "id": "lp-pronomes-retos-q01", "tipo": "multipla", "habilidade": "EF35LP14", "nivel": 1,
+    {
+      "id": "lp-pronomes-retos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
       "enunciado": "Qual destas palavras é um pronome pessoal do caso reto?",
-      "alternativas": ["nós", "casa", "correr", "bonito"],
-      "porque": ["Casa é um substantivo: dá nome a um lugar.", "Correr é um verbo: indica ação.", "Bonito é um adjetivo: dá uma característica."],
-      "explicacao": "Nós é pronome do caso reto, 1ª pessoa do plural.", "dica": "Procure a palavra que pode ocupar o lugar de pessoas." },
-    { "id": "lp-pronomes-retos-q02", "tipo": "multipla", "habilidade": "EF35LP14", "nivel": 1,
+      "alternativas": [
+        "nós",
+        "casa",
+        "correr",
+        "bonito"
+      ],
+      "porque": [
+        "Casa é um substantivo: dá nome a um lugar.",
+        "Correr é um verbo: indica ação.",
+        "Bonito é um adjetivo: dá uma característica."
+      ],
+      "explicacao": "Nós é pronome do caso reto, 1ª pessoa do plural.",
+      "dica": "Procure a palavra que pode ocupar o lugar de pessoas."
+    },
+    {
+      "id": "lp-pronomes-retos-q02",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
       "enunciado": "Qual pronome indica a pessoa que está falando?",
-      "alternativas": ["eu", "ele", "vós", "elas"],
-      "porque": ["Ele é a pessoa de quem se fala (3ª pessoa).", "Vós é com quem se fala, no plural (2ª pessoa).", "Elas são as pessoas de quem se fala (3ª pessoa)."],
-      "explicacao": "Eu é a 1ª pessoa do singular: quem fala." },
-    { "id": "lp-pronomes-retos-q03", "tipo": "vf", "habilidade": "EF35LP14", "nivel": 1,
-      "afirmacao": "A palavra 'ela' é um pronome da 3ª pessoa do singular.", "resposta": true,
-      "explicacao": "Ela indica de quem se fala, e é uma só pessoa: 3ª pessoa do singular." },
-    { "id": "lp-pronomes-retos-q04", "tipo": "vf", "habilidade": "EF35LP14", "nivel": 1,
-      "afirmacao": "'Nós' é um pronome da 2ª pessoa do plural.", "resposta": false,
-      "explicacao": "Nós é a 1ª pessoa do plural: quem fala junto com outras pessoas. A 2ª do plural é vós." },
-    { "id": "lp-pronomes-retos-q05", "tipo": "lacuna", "habilidade": "EF35LP06", "nivel": 1,
+      "alternativas": [
+        "eu",
+        "ele",
+        "vós",
+        "elas"
+      ],
+      "porque": [
+        "Ele é a pessoa de quem se fala (3ª pessoa).",
+        "Vós é com quem se fala, no plural (2ª pessoa).",
+        "Elas são as pessoas de quem se fala (3ª pessoa)."
+      ],
+      "explicacao": "Eu é a 1ª pessoa do singular: quem fala."
+    },
+    {
+      "id": "lp-pronomes-retos-q03",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "A palavra 'ela' é um pronome da 3ª pessoa do singular.",
+      "resposta": true,
+      "explicacao": "Ela indica de quem se fala, e é uma só pessoa: 3ª pessoa do singular."
+    },
+    {
+      "id": "lp-pronomes-retos-q04",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "'Nós' é um pronome da 2ª pessoa do plural.",
+      "resposta": false,
+      "explicacao": "Nós é a 1ª pessoa do plural: quem fala junto com outras pessoas. A 2ª do plural é vós."
+    },
+    {
+      "id": "lp-pronomes-retos-q05",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
       "enunciado": "Pedro adora desenhar. ___ desenha todos os dias.",
-      "alternativas": ["Ele", "Ela", "Nós"],
-      "porque": ["Ela se refere a uma menina ou mulher.", "Nós inclui quem fala."],
-      "explicacao": "Ele substitui Pedro e evita repetir o nome." },
-    { "id": "lp-pronomes-retos-q06", "tipo": "lacuna", "habilidade": "EF35LP06", "nivel": 1,
+      "alternativas": [
+        "Ele",
+        "Ela",
+        "Nós"
+      ],
+      "porque": [
+        "Ela se refere a uma menina ou mulher.",
+        "Nós inclui quem fala."
+      ],
+      "explicacao": "Ele substitui Pedro e evita repetir o nome."
+    },
+    {
+      "id": "lp-pronomes-retos-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
       "enunciado": "Júlia e Bia são irmãs. ___ estudam na mesma escola.",
-      "alternativas": ["Elas", "Ela", "Eles"],
-      "porque": ["Ela é singular, e são duas meninas.", "Eles é usado quando há pelo menos um menino no grupo."],
-      "explicacao": "Elas substitui Júlia e Bia: 3ª pessoa do plural, feminino." },
-    { "id": "lp-pronomes-retos-q07", "tipo": "ligar", "habilidade": "EF35LP14", "nivel": 1,
+      "alternativas": [
+        "Elas",
+        "Ela",
+        "Eles"
+      ],
+      "porque": [
+        "Ela é singular, e são duas meninas.",
+        "Eles é usado quando há pelo menos um menino no grupo."
+      ],
+      "explicacao": "Elas substitui Júlia e Bia: 3ª pessoa do plural, feminino."
+    },
+    {
+      "id": "lp-pronomes-retos-q07",
+      "tipo": "ligar",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
       "enunciado": "Ligue cada pronome à sua pessoa.",
-      "pares": [["eu", "1ª pessoa do singular"], ["tu", "2ª pessoa do singular"], ["ele", "3ª pessoa do singular"], ["nós", "1ª pessoa do plural"]],
-      "explicacao": "Singular: eu, tu, ele/ela. Plural: nós, vós, eles/elas." },
-    { "id": "lp-pronomes-retos-q08", "tipo": "multipla", "habilidade": "EF35LP14", "nivel": 1,
+      "pares": [
+        [
+          "eu",
+          "1ª pessoa do singular"
+        ],
+        [
+          "tu",
+          "2ª pessoa do singular"
+        ],
+        [
+          "ele",
+          "3ª pessoa do singular"
+        ],
+        [
+          "nós",
+          "1ª pessoa do plural"
+        ]
+      ],
+      "explicacao": "Singular: eu, tu, ele/ela. Plural: nós, vós, eles/elas."
+    },
+    {
+      "id": "lp-pronomes-retos-q08",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
       "enunciado": "Quantos são os pronomes pessoais do caso reto (contando ele/ela e eles/elas como uma pessoa cada)?",
-      "alternativas": ["6", "3", "4", "8"],
-      "porque": ["3 são as pessoas, mas cada uma tem singular e plural.", "Faltam pessoas nessa conta.", "Passou da conta: são três pessoas no singular e três no plural."],
-      "explicacao": "São seis: eu, tu, ele/ela, nós, vós, eles/elas." },
-    { "id": "lp-pronomes-retos-q09", "tipo": "multipla", "habilidade": "EF35LP06", "nivel": 2,
+      "alternativas": [
+        "6",
+        "3",
+        "4",
+        "8"
+      ],
+      "porque": [
+        "3 são as pessoas, mas cada uma tem singular e plural.",
+        "Faltam pessoas nessa conta.",
+        "Passou da conta: são três pessoas no singular e três no plural."
+      ],
+      "explicacao": "São seis: eu, tu, ele/ela, nós, vós, eles/elas."
+    },
+    {
+      "id": "lp-pronomes-retos-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
       "enunciado": "Em 'Meu avô plantou uma árvore. Ela já está enorme.', a palavra 'Ela' substitui:",
-      "alternativas": ["a árvore", "o avô", "a pessoa que conta", "a terra"],
-      "porque": ["Para o avô usaríamos 'ele'.", "Quem conta usaria 'eu'.", "A terra não aparece na frase."],
-      "explicacao": "Ela retoma 'uma árvore', a última palavra feminina citada que combina com 'enorme'." },
-    { "id": "lp-pronomes-retos-q10", "tipo": "multipla", "habilidade": "EF35LP14", "nivel": 2,
+      "alternativas": [
+        "a árvore",
+        "o avô",
+        "a pessoa que conta",
+        "a terra"
+      ],
+      "porque": [
+        "Para o avô usaríamos 'ele'.",
+        "Quem conta usaria 'eu'.",
+        "A terra não aparece na frase."
+      ],
+      "explicacao": "Ela retoma 'uma árvore', a última palavra feminina citada que combina com 'enorme'."
+    },
+    {
+      "id": "lp-pronomes-retos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
       "enunciado": "Qual frase tem um pronome do caso reto fazendo a ação?",
-      "alternativas": ["Nós cantamos no coral.", "A professora cantou no coral.", "O coral cantou bonito.", "Cantar é divertido."],
-      "porque": ["'A professora' é um nome, não um pronome.", "'O coral' é um nome, não um pronome.", "Não há pronome nessa frase."],
-      "explicacao": "Nós é pronome do caso reto e é quem faz a ação de cantar." },
-    { "id": "lp-pronomes-retos-q11", "tipo": "lacuna", "habilidade": "EF35LP14", "nivel": 2,
+      "alternativas": [
+        "Nós cantamos no coral.",
+        "A professora cantou no coral.",
+        "O coral cantou bonito.",
+        "Cantar é divertido."
+      ],
+      "porque": [
+        "'A professora' é um nome, não um pronome.",
+        "'O coral' é um nome, não um pronome.",
+        "Não há pronome nessa frase."
+      ],
+      "explicacao": "Nós é pronome do caso reto e é quem faz a ação de cantar."
+    },
+    {
+      "id": "lp-pronomes-retos-q11",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
       "enunciado": "___ fomos ao parque no domingo.",
-      "alternativas": ["Nós", "Eles", "Eu"],
-      "porque": ["Com eles, o verbo seria 'foram'.", "Com eu, o verbo seria 'fui'."],
-      "explicacao": "O verbo 'fomos' combina com nós: 1ª pessoa do plural." },
-    { "id": "lp-pronomes-retos-q12", "tipo": "lacuna", "habilidade": "EF35LP14", "nivel": 2,
+      "alternativas": [
+        "Nós",
+        "Eles",
+        "Eu"
+      ],
+      "porque": [
+        "Com eles, o verbo seria 'foram'.",
+        "Com eu, o verbo seria 'fui'."
+      ],
+      "explicacao": "O verbo 'fomos' combina com nós: 1ª pessoa do plural."
+    },
+    {
+      "id": "lp-pronomes-retos-q12",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
       "enunciado": "___ corres muito rápido!",
-      "alternativas": ["Tu", "Ele", "Vós"],
-      "porque": ["Com ele, o verbo seria 'corre'.", "Com vós, o verbo seria 'correis'."],
-      "explicacao": "A terminação '-es' de 'corres' combina com tu: 2ª pessoa do singular." },
-    { "id": "lp-pronomes-retos-q13", "tipo": "vf", "habilidade": "EF35LP14", "nivel": 2,
-      "afirmacao": "No dia a dia, usamos 'você' no lugar de 'tu' em muitas regiões do Brasil.", "resposta": true,
-      "explicacao": "Você e vocês ocupam o lugar de tu e vós na fala de muitos brasileiros." },
-    { "id": "lp-pronomes-retos-q14", "tipo": "vf", "habilidade": "EF35LP14", "nivel": 2,
-      "afirmacao": "'Eles' pode ser usado para um grupo com meninos e meninas.", "resposta": true,
-      "explicacao": "Quando o grupo é misto, a língua portuguesa usa o masculino plural: eles." },
-    { "id": "lp-pronomes-retos-q15", "tipo": "ligar", "habilidade": "EF35LP06", "nivel": 2,
+      "alternativas": [
+        "Tu",
+        "Ele",
+        "Vós"
+      ],
+      "porque": [
+        "Com ele, o verbo seria 'corre'.",
+        "Com vós, o verbo seria 'correis'."
+      ],
+      "explicacao": "A terminação '-es' de 'corres' combina com tu: 2ª pessoa do singular."
+    },
+    {
+      "id": "lp-pronomes-retos-q13",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "No dia a dia, usamos 'você' no lugar de 'tu' em muitas regiões do Brasil.",
+      "resposta": true,
+      "explicacao": "Você e vocês ocupam o lugar de tu e vós na fala de muitos brasileiros."
+    },
+    {
+      "id": "lp-pronomes-retos-q14",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "'Eles' não pode ser usado para um grupo com meninos e meninas; para isso usamos 'elas'.",
+      "resposta": false,
+      "explicacao": "Falso. 'Eles' pode ser usado para um grupo misto, com meninos e meninas."
+    },
+    {
+      "id": "lp-pronomes-retos-q15",
+      "tipo": "ligar",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
       "enunciado": "Ligue cada nome ao pronome que pode substituí-lo.",
-      "pares": [["Lucas", "ele"], ["Marina", "ela"], ["Lucas e Marina", "eles"], ["Marina e Sofia", "elas"]],
-      "explicacao": "O pronome combina com o nome em gênero (masculino ou feminino) e número (um ou mais)." },
-    { "id": "lp-pronomes-retos-q16", "tipo": "ordenar", "habilidade": "EF35LP14", "nivel": 2,
+      "pares": [
+        [
+          "Lucas",
+          "ele"
+        ],
+        [
+          "Marina",
+          "ela"
+        ],
+        [
+          "Lucas e Marina",
+          "eles"
+        ],
+        [
+          "Marina e Sofia",
+          "elas"
+        ]
+      ],
+      "explicacao": "O pronome combina com o nome em gênero (masculino ou feminino) e número (um ou mais)."
+    },
+    {
+      "id": "lp-pronomes-retos-q16",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
       "enunciado": "Coloque os pronomes do singular na ordem: 1ª, 2ª e 3ª pessoa.",
-      "itens": ["eu", "tu", "ele"],
-      "explicacao": "Quem fala (eu), com quem se fala (tu), de quem se fala (ele)." },
-    { "id": "lp-pronomes-retos-q17", "tipo": "multipla", "habilidade": "EF35LP06", "nivel": 2,
+      "itens": [
+        "eu",
+        "tu",
+        "ele"
+      ],
+      "explicacao": "Quem fala (eu), com quem se fala (tu), de quem se fala (ele)."
+    },
+    {
+      "id": "lp-pronomes-retos-q17",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
       "enunciado": "Qual é a melhor forma de evitar a repetição em: 'Rafa ganhou um gato. Rafa deu ao gato o nome de Bolinha.'?",
-      "alternativas": ["Rafa ganhou um gato. Ele deu ao gato o nome de Bolinha.", "Rafa ganhou um gato. Nós demos ao gato o nome de Bolinha.", "Rafa ganhou um gato. Eu dei ao gato o nome de Bolinha.", "Rafa ganhou um gato. Elas deram ao gato o nome de Bolinha."],
-      "porque": ["Nós muda quem fez a ação.", "Eu muda quem fez a ação.", "Elas é plural e feminino; Rafa é uma pessoa só."],
-      "explicacao": "Ele retoma Rafa sem mudar o sentido do texto." },
-    { "id": "lp-pronomes-retos-q18", "tipo": "multipla", "habilidade": "EF35LP14", "nivel": 3,
+      "alternativas": [
+        "Rafa ganhou um gato. Ele deu ao gato o nome de Bolinha.",
+        "Rafa ganhou um gato. Nós demos ao gato o nome de Bolinha.",
+        "Rafa ganhou um gato. Eu dei ao gato o nome de Bolinha.",
+        "Rafa ganhou um gato. Elas deram ao gato o nome de Bolinha."
+      ],
+      "porque": [
+        "Nós muda quem fez a ação.",
+        "Eu muda quem fez a ação.",
+        "Elas é plural e feminino; Rafa é uma pessoa só."
+      ],
+      "explicacao": "Ele retoma Rafa sem mudar o sentido do texto."
+    },
+    {
+      "id": "lp-pronomes-retos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
       "enunciado": "Na frase 'Vós sois corajosos', o pronome 'vós' é da:",
-      "alternativas": ["2ª pessoa do plural", "1ª pessoa do plural", "3ª pessoa do plural", "2ª pessoa do singular"],
-      "porque": ["A 1ª pessoa do plural é nós.", "A 3ª pessoa do plural é eles/elas.", "A 2ª pessoa do singular é tu."],
-      "explicacao": "Vós indica com quem se fala, quando são várias pessoas." },
-    { "id": "lp-pronomes-retos-q19", "tipo": "ordenar", "habilidade": "EF35LP14", "nivel": 3,
+      "alternativas": [
+        "2ª pessoa do plural",
+        "1ª pessoa do plural",
+        "3ª pessoa do plural",
+        "2ª pessoa do singular"
+      ],
+      "porque": [
+        "A 1ª pessoa do plural é nós.",
+        "A 3ª pessoa do plural é eles/elas.",
+        "A 2ª pessoa do singular é tu."
+      ],
+      "explicacao": "Vós indica com quem se fala, quando são várias pessoas."
+    },
+    {
+      "id": "lp-pronomes-retos-q19",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
       "enunciado": "Coloque os pronomes do plural na ordem: 1ª, 2ª e 3ª pessoa.",
-      "itens": ["nós", "vós", "eles"],
-      "explicacao": "Plural: nós (quem fala), vós (com quem se fala), eles/elas (de quem se fala)." },
-    { "id": "lp-pronomes-retos-q20", "tipo": "multipla", "habilidade": "EF35LP06", "nivel": 3,
+      "itens": [
+        "nós",
+        "vós",
+        "eles"
+      ],
+      "explicacao": "Plural: nós (quem fala), vós (com quem se fala), eles/elas (de quem se fala)."
+    },
+    {
+      "id": "lp-pronomes-retos-q20",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
       "enunciado": "'Clara e eu montamos um quebra-cabeça.' Qual pronome pode substituir 'Clara e eu'?",
-      "alternativas": ["Nós", "Elas", "Eles", "Vós"],
-      "porque": ["Elas não inclui quem está falando.", "Eles não inclui quem está falando.", "Vós é com quem se fala, não quem fala."],
-      "explicacao": "Quando o grupo inclui quem fala (eu), o pronome é nós." }
+      "alternativas": [
+        "Nós",
+        "Elas",
+        "Eles",
+        "Vós"
+      ],
+      "porque": [
+        "Elas não inclui quem está falando.",
+        "Eles não inclui quem está falando.",
+        "Vós é com quem se fala, não quem fala."
+      ],
+      "explicacao": "Quando o grupo inclui quem fala (eu), o pronome é nós."
+    }
   ]
 }

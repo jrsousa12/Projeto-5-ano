@@ -6,7 +6,7 @@
     "EF05MA07",
     "EF05MA08"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos praticar adição, subtração, multiplicação e divisão com números naturais e decimais!",
   "objetivos": [
     "Vou aprender a resolver problemas de adição e subtração com números naturais e decimais.",
@@ -97,9 +97,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA07",
       "nivel": 1,
-      "afirmacao": "A diferença entre 250 e 135 é 115.",
-      "resposta": true,
-      "explicacao": "Correto. Fazendo 250 - 135, encontramos 115."
+      "afirmacao": "A diferença entre 250 e 135 é 125.",
+      "resposta": false,
+      "explicacao": "Falso. Fazendo 250 - 135, encontramos 115."
     },
     {
       "id": "ma-quatro-operacoes-q03",

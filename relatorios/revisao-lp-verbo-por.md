@@ -56,9 +56,9 @@ A qual conjugação pertencem o verbo 'pôr' e seus derivados, como repor, propo
 - **Dica:** Pense na origem histórica do verbo a partir de 'poer'.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP06 · `lp-verbo-por-q02`
-Na frase 'Eu ponho a mesa para o jantar', o verbo 'ponho' está no presente do indicativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 'Ponho' é a forma da 1ª pessoa do singular no presente do indicativo para 'eu'.
+Na frase 'Eu ponho a mesa para o jantar', o verbo 'ponho' está no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Ponho' está no presente do indicativo.
 
 ### 3. Completar · nível 1 · EF05LP06 · `lp-verbo-por-q03`
 Ele ___ a carta no correio hoje de manhã.
@@ -100,9 +100,9 @@ Qual forma verbal combina com 'As meninas' no pretérito imperfeito do indicativ
 - **Explicação:** Para 'As meninas' no pretérito imperfeito do indicativo, usamos 'punham'. O verbo concorda no plural e mostra o passado contínuo.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF06LP04 · `lp-verbo-por-q08`
-As formas nominais do verbo pôr são pôr (infinitivo), pondo (gerúndio) e posto (particípio).
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. Essas são as três formas nominais básicas do verbo pôr.
+As formas nominais do verbo pôr são pôr (infinitivo), pondo (particípio) e posto (gerúndio).
+- **Gabarito:** Falso
+- **Explicação:** Falso. As formas são pôr (infinitivo), pondo (gerúndio) e posto (particípio).
 
 ### 9. Completar · nível 2 · EF05LP06 · `lp-verbo-por-q09`
 Elas ___ máscaras de carnaval na festa da escola.
@@ -154,9 +154,9 @@ Ligue cada expressão à sua classificação de pessoa, tempo e modo:
 - **Explicação:** Os derivados de pôr seguem as mesmas regras de flexão do verbo primitivo. Observar as terminações ajuda a identificar cada forma.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF05LP06 · `lp-verbo-por-q16`
-Na frase 'Quando você puser o livro na estante, avise a turma', 'puser' está no futuro do subjuntivo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. A forma 'puser' introduzida por 'Quando' indica uma condição futura no modo subjuntivo.
+Na frase 'Quando você puser o livro na estante, avise a turma', 'puser' está no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Puser' está no futuro do subjuntivo.
 
 ### 17. Ordenar · nível 3 · EF06LP04 · `lp-verbo-por-q17`
 Coloque em ordem as formas nominais do verbo pôr: primeiro infinitivo impessoal, depois gerúndio e por último particípio:

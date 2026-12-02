@@ -5,10 +5,10 @@
     { "n": "0.5", "nome": "Roteiro do Gemini, material de sala transcrito e motor de prompts", "status": "feito", "data": "02/12", "tipo": "planejamento" },
     { "n": "1", "nome": "Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas)", "status": "feito", "data": "02/12", "tipo": "codigo-novo" },
     { "n": "1.1", "nome": "Publicação no GitHub Pages pelo ramo main", "status": "feito", "data": "02/12", "tipo": "ajuste-pequeno" },
-    { "n": "1.2", "nome": "Conteúdo de Português (Gemini → importar → revisar → aprovar)", "status": "andamento", "tipo": "conteudo" },
-    { "n": "2", "nome": "Matemática: conteúdo + questões com números sorteados", "status": "pendente", "tipo": "codigo-novo" },
-    { "n": "3", "nome": "História e Geografia: conteúdo", "status": "pendente", "tipo": "conteudo" },
-    { "n": "4", "nome": "Ciências: conteúdo + ilustrações do Projeto-8-ano", "status": "pendente", "tipo": "conteudo" },
+    { "n": "1.2", "nome": "Conteúdo de Português (Gemini → importar → revisar → aprovar)", "status": "feito", "data": "02/12", "tipo": "conteudo" },
+    { "n": "2", "nome": "Matemática: conteúdo (feito) + questões com números sorteados (falta)", "status": "andamento", "tipo": "codigo-novo" },
+    { "n": "3", "nome": "História e Geografia: conteúdo (importado; falta reforçar)", "status": "andamento", "tipo": "conteudo" },
+    { "n": "4", "nome": "Ciências: conteúdo (feito) + ilustrações (falta)", "status": "andamento", "tipo": "conteudo" },
     { "n": "5", "nome": "Painel do professor (PIN, relatórios por link, tarefas, impressão)", "status": "pendente", "tipo": "codigo-novo" },
     { "n": "6", "nome": "Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas", "status": "pendente", "tipo": "planejamento" }
   ]

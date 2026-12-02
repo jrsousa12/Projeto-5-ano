@@ -59,7 +59,7 @@ Não há material de sala transcrito para este assunto. Siga a BNCC e o nível d
 
 ## TIPOS DE QUESTÃO
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
-- `vf`: `afirmacao` + `resposta` (`true` ou `false`).
+- `vf`: `afirmacao` + `resposta` (`true` ou `false`). **Cerca de METADE das questões V ou F deve ser FALSA** (erro típico de aluno), para não dar para acertar chutando "Verdadeiro".
 - `lacuna`: `enunciado` com `___` no lugar da palavra; `alternativas` como na `multipla` (a primeira é a certa).
 - `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`.
 - `ordenar`: `itens` na **ordem certa** (3 a 6); o app embaralha.

@@ -6,7 +6,7 @@
     "EF05LP05",
     "EF06LP04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos vender, comer, correr e escrever com os verbos da 2ª conjugação!",
   "objetivos": [
     "Vou aprender a reconhecer verbos regulares terminados em -er e lembrar que pôr também é da 2ª conjugação.",
@@ -103,9 +103,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Helena come uvas no lanche', o verbo 'come' está no presente do indicativo.",
-      "resposta": true,
-      "explicacao": "Correto. 'Come' indica uma ação que ocorre no momento atual, expressa com certeza no modo indicativo."
+      "afirmacao": "Na frase 'Helena come uvas no lanche', o verbo 'come' está no futuro.",
+      "resposta": false,
+      "explicacao": "Falso. 'Come' está no presente do indicativo."
     },
     {
       "id": "lp-verbos-2conj-q03",
@@ -185,9 +185,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "O verbo pôr e seus derivados pertencem à 2ª conjugação.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. O verbo pôr e compostos como repor, propor, compor e dispor pertencem à 2ª conjugação por sua origem histórica no verbo poer."
+      "afirmacao": "O verbo pôr e seus derivados pertencem à 1ª conjugação.",
+      "resposta": false,
+      "explicacao": "Falso. O verbo pôr e seus derivados pertencem à 2ª conjugação."
     },
     {
       "id": "lp-verbos-2conj-q09",
@@ -252,9 +252,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 2,
-      "afirmacao": "Na frase 'Não corra perto da escada', o verbo 'corra' está no imperativo negativo.",
-      "resposta": true,
-      "explicacao": "Correto. O uso de 'Não' com o verbo expressa uma orientação ou proibição no imperativo negativo."
+      "afirmacao": "Na frase 'Não corra perto da escada', o verbo 'corra' está no imperativo afirmativo.",
+      "resposta": false,
+      "explicacao": "Falso. Com a palavra 'não', 'corra' está no imperativo negativo."
     },
     {
       "id": "lp-verbos-2conj-q13",

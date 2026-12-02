@@ -6,7 +6,7 @@
     "EF05LP05",
     "EF06LP04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos partir, dividir, abrir e dormir com os verbos da 3ª conjugação!",
   "objetivos": [
     "Vou aprender a reconhecer verbos regulares da 3ª conjugação terminados em -ir.",
@@ -102,9 +102,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Clara abre a mochila na sala', o verbo 'abre' está no presente do indicativo.",
-      "resposta": true,
-      "explicacao": "Correto. 'Abre' mostra uma ação que ocorre no momento atual, expressa com certeza no modo indicativo."
+      "afirmacao": "Na frase 'Clara abre a mochila na sala', o verbo 'abre' está no passado.",
+      "resposta": false,
+      "explicacao": "Falso. 'Abre' está no presente do indicativo."
     },
     {
       "id": "lp-verbos-3conj-q03",
@@ -143,9 +143,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 1,
-      "afirmacao": "Na frase 'Abra a janela para ventilar a sala', o verbo 'Abra' está no modo imperativo.",
-      "resposta": true,
-      "explicacao": "Sim. 'Abra' expressa pedido ou orientação para a ação, caracterizando o modo imperativo."
+      "afirmacao": "Na frase 'Abra a janela para ventilar a sala', o verbo 'Abra' está no modo indicativo.",
+      "resposta": false,
+      "explicacao": "Falso. 'Abra' expressa um pedido ou ordem, no modo imperativo."
     },
     {
       "id": "lp-verbos-3conj-q06",
@@ -251,9 +251,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 2,
-      "afirmacao": "Na frase 'Não durma com a luz acesa', o verbo 'durma' está no imperativo negativo.",
-      "resposta": true,
-      "explicacao": "Correto. O uso de 'Não' com o verbo expressa orientação ou proibição no imperativo negativo."
+      "afirmacao": "Na frase 'Não durma com a luz acesa', o verbo 'durma' está no presente do indicativo.",
+      "resposta": false,
+      "explicacao": "Falso. Com a palavra 'não', 'durma' está no imperativo negativo."
     },
     {
       "id": "lp-verbos-3conj-q13",

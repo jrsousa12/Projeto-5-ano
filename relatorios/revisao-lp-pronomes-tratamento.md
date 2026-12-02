@@ -126,9 +126,9 @@ Ligue cada pronome de tratamento à situação em que ele é mais adequado:
 - **Explicação:** Cada pronome de tratamento combina com uma situação de fala. Escolher bem ajuda a comunicar-se com clareza e respeito.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF35LP14 · `lp-pronomes-tratamento-q12`
-Na frase 'Seu Antônio cuida da horta. O senhor colheu tomates hoje', 'O senhor' retoma 'Seu Antônio'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 'O senhor' retoma 'Seu Antônio' citado na primeira frase e evita repetir o nome logo em seguida.
+Na frase 'Seu Antônio cuida da horta. O senhor colheu tomates hoje', 'O senhor' retoma uma pessoa diferente de 'Seu Antônio'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'O senhor' retoma 'Seu Antônio': é a mesma pessoa.
 
 ### 13. Múltipla escolha · nível 2 · EF35LP14 · `lp-pronomes-tratamento-q13`
 Em qual trecho o pronome de tratamento funciona como recurso anafórico para evitar repetição?

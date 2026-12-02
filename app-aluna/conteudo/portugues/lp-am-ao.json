@@ -6,7 +6,7 @@
     "EF05LP01",
     "EF05LP05"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir quando escrever AM para o passado e ÃO para o futuro!",
   "objetivos": [
     "Vou aprender a escrever verbos terminados em -am para indicar o passado.",
@@ -142,9 +142,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Vocês andaram muito', o verbo 'andaram' indica o passado.",
-      "resposta": true,
-      "explicacao": "Sim. A terminação -am em 'andaram' mostra que a ação aconteceu no passado."
+      "afirmacao": "Na frase 'Vocês andaram muito', o verbo 'andaram' indica o futuro.",
+      "resposta": false,
+      "explicacao": "Falso. A terminação -am em 'andaram' mostra que a ação aconteceu no passado."
     },
     {
       "id": "lp-am-ao-q06",

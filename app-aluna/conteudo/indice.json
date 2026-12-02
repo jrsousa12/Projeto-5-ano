@@ -1,102 +1,102 @@
 {
   "lp-adjetivos-patrios": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-am-ao": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-locucao-adjetiva": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-pronomes-obliquos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-pronomes-retos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-pronomes-tratamento": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-silaba-tonica": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-sujeito-predicado": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbo-por": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbos-1conj": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbos-2conj": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbos-3conj": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbos-auxiliares": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-verbos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-comparar-fracoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-medidas": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-operacoes-fracoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-porcentagem": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-quatro-operacoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "hi-constituicao": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ge-climas-brasil": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ci-animais-grupos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ci-cadeia-alimentar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ci-invertebrados": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ci-vertebrados": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   }
 }

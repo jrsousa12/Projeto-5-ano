@@ -6,7 +6,7 @@
     "EF05LP05",
     "EF05LP06"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos bater asas pelos verbos para deixar tudo afiado para a prova!",
   "objetivos": [
     "Vou aprender a identificar o que o verbo indica e a qual conjugação ele pertence.",
@@ -107,9 +107,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Chovia forte no fim da tarde', o verbo 'chovia' indica um fenômeno da natureza.",
-      "resposta": true,
-      "explicacao": "Correto. Chuva é um fenômeno da natureza e 'chovia' mostra esse evento no pretérito imperfeito do indicativo."
+      "afirmacao": "Na frase 'Chovia forte no fim da tarde', o verbo 'chovia' indica uma ação feita por uma pessoa.",
+      "resposta": false,
+      "explicacao": "Falso. 'Chovia' indica um fenômeno da natureza."
     },
     {
       "id": "lp-verbos-q03",
@@ -187,9 +187,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Mamãe cortará o bolo no aniversário', o verbo está no futuro.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. 'Cortará' expressa uma ação que ainda vai acontecer no futuro."
+      "afirmacao": "Na frase 'Mamãe cortará o bolo no aniversário', o verbo está no passado.",
+      "resposta": false,
+      "explicacao": "Falso. 'Cortará' está no futuro."
     },
     {
       "id": "lp-verbos-q09",
@@ -317,9 +317,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP06",
       "nivel": 2,
-      "afirmacao": "Na frase 'Tânia anda depressa', a forma no futuro do presente é 'Tânia andará depressa'.",
-      "resposta": true,
-      "explicacao": "Sim. 'Andará' expressa o futuro do presente concordando com 'Tânia' na 3ª pessoa do singular."
+      "afirmacao": "Na frase 'Tânia anda depressa', a forma no futuro do presente é 'Tânia andou depressa'.",
+      "resposta": false,
+      "explicacao": "Falso. 'Andou' está no passado; no futuro do presente é 'Tânia andará depressa'."
     },
     {
       "id": "lp-verbos-q17",

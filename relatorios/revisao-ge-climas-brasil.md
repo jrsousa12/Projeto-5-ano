@@ -124,9 +124,9 @@ Ligue cada elemento à sua classificação de paisagem:
 - **Explicação:** Identificar elementos naturais e intervenções humanas ajuda a analisar a paisagem.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06GE05 · `ge-climas-brasil-q12`
-Diferentes formas de relevo podem influenciar a circulação do ar e a umidade de um lugar.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O relevo interage com o clima e com a formação das paisagens.
+O relevo não tem nenhuma influência no clima de um lugar.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Diferentes formas de relevo podem influenciar a circulação do ar e a umidade de um lugar.
 
 ### 13. Múltipla escolha · nível 2 · EF06GE03 · `ge-climas-brasil-q13`
 Qual fator ajuda a explicar a circulação geral da atmosfera e os padrões climáticos?

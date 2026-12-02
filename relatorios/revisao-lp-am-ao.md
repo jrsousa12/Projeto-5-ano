@@ -77,9 +77,9 @@ Qual frase indica uma ação no futuro?
 - **Explicação:** A forma 'acompanharão' termina em -ão e vem com 'amanhã', indicando o futuro.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-am-ao-q05`
-Na frase 'Vocês andaram muito', o verbo 'andaram' indica o passado.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. A terminação -am em 'andaram' mostra que a ação aconteceu no passado.
+Na frase 'Vocês andaram muito', o verbo 'andaram' indica o futuro.
+- **Gabarito:** Falso
+- **Explicação:** Falso. A terminação -am em 'andaram' mostra que a ação aconteceu no passado.
 
 ### 6. Completar · nível 1 · EF05LP01 · `lp-am-ao-q06`
 Aqueles que terminarem esta atividade poder___ ir para o recreio.

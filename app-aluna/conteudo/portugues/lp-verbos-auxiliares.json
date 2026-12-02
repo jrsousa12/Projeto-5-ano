@@ -6,7 +6,7 @@
     "EF05LP05",
     "EF06LP04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos ver como ter, ser, haver e estar ajudam outros verbos na frase!",
   "objetivos": [
     "Vou aprender o que são verbos auxiliares e identificar ter, ser, haver e estar em frases.",
@@ -102,9 +102,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Elas estão jogando vôlei', 'estão' é o verbo auxiliar e 'jogar' é o verbo principal.",
-      "resposta": true,
-      "explicacao": "Correto. O verbo 'estão' auxilia o verbo 'jogar', que aparece no gerúndio 'jogando'."
+      "afirmacao": "Na frase 'Elas estão jogando vôlei', 'estão' é o verbo principal e 'jogando' é o verbo auxiliar.",
+      "resposta": false,
+      "explicacao": "Falso. 'Estão' é o verbo auxiliar e 'jogando' é o verbo principal."
     },
     {
       "id": "lp-verbos-auxiliares-q03",
@@ -143,9 +143,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 1,
-      "afirmacao": "Na frase 'Não tenha medo de ler em voz alta', 'tenha' expressa orientação ou pedido no imperativo.",
-      "resposta": true,
-      "explicacao": "Sim. 'Não tenha' usa o modo imperativo negativo para dar um conselho ou incentivo."
+      "afirmacao": "Na frase 'Não tenha medo de ler em voz alta', 'tenha' indica uma ação já terminada no passado.",
+      "resposta": false,
+      "explicacao": "Falso. 'Tenha' expressa orientação ou pedido, no imperativo."
     },
     {
       "id": "lp-verbos-auxiliares-q06",
@@ -251,9 +251,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 2,
-      "afirmacao": "Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo imperativo.",
-      "resposta": true,
-      "explicacao": "Correto. A forma 'Seja' expressa um conselho ou pedido no modo imperativo."
+      "afirmacao": "Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo indicativo.",
+      "resposta": false,
+      "explicacao": "Falso. 'Seja' expressa um pedido ou conselho, no modo imperativo."
     },
     {
       "id": "lp-verbos-auxiliares-q13",

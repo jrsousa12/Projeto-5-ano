@@ -145,9 +145,9 @@ No dia a dia, usamos 'você' no lugar de 'tu' em muitas regiões do Brasil.
 - **Explicação:** Você e vocês ocupam o lugar de tu e vós na fala de muitos brasileiros.
 
 ### 14. Verdadeiro ou falso · nível 2 · EF35LP14 · `lp-pronomes-retos-q14`
-'Eles' pode ser usado para um grupo com meninos e meninas.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Quando o grupo é misto, a língua portuguesa usa o masculino plural: eles.
+'Eles' não pode ser usado para um grupo com meninos e meninas; para isso usamos 'elas'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Eles' pode ser usado para um grupo misto, com meninos e meninas.
 
 ### 15. Ligar · nível 2 · EF35LP06 · `lp-pronomes-retos-q15`
 Ligue cada nome ao pronome que pode substituí-lo.

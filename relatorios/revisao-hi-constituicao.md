@@ -75,9 +75,9 @@ Qual é a importância de organizar o poder político por meio de leis?
 - **Explicação:** A organização do poder político define funções, regras e limites para o Estado atuar.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF05HI04 · `hi-constituicao-q05`
-Pluralidade significa reconhecer que existem diferentes culturas e modos de viver na sociedade.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Pluralidade envolve a variedade de grupos, costumes e identidades.
+Pluralidade significa que todas as pessoas devem ter os mesmos costumes e o mesmo modo de viver.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Pluralidade é reconhecer e respeitar que existem diferentes culturas e modos de viver na sociedade.
 
 ### 6. Completar · nível 1 · EF05HI02 · `hi-constituicao-q06`
 O ___ reúne leis, instituições e organização política para cuidar da vida coletiva.

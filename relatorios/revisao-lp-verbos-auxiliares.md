@@ -56,9 +56,9 @@ Quais quatro verbos são apresentados como verbos auxiliares no material?
 - **Dica:** Procure o grupo formado por quatro verbos que auxiliam outros.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-auxiliares-q02`
-Na frase 'Elas estão jogando vôlei', 'estão' é o verbo auxiliar e 'jogar' é o verbo principal.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O verbo 'estão' auxilia o verbo 'jogar', que aparece no gerúndio 'jogando'.
+Na frase 'Elas estão jogando vôlei', 'estão' é o verbo principal e 'jogando' é o verbo auxiliar.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Estão' é o verbo auxiliar e 'jogando' é o verbo principal.
 
 ### 3. Completar · nível 1 · EF05LP05 · `lp-verbos-auxiliares-q03`
 Ele ___ trabalhado até tarde na organização da feira.
@@ -78,9 +78,9 @@ Na frase 'Daniel foi dormir', qual verbo auxilia o outro?
 - **Explicação:** O verbo 'foi' funciona como auxiliar acompanhando o verbo principal 'dormir'. Juntos, eles expressam a ação de Daniel.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF06LP04 · `lp-verbos-auxiliares-q05`
-Na frase 'Não tenha medo de ler em voz alta', 'tenha' expressa orientação ou pedido no imperativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 'Não tenha' usa o modo imperativo negativo para dar um conselho ou incentivo.
+Na frase 'Não tenha medo de ler em voz alta', 'tenha' indica uma ação já terminada no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Tenha' expressa orientação ou pedido, no imperativo.
 
 ### 6. Completar · nível 1 · EF05LP05 · `lp-verbos-auxiliares-q06`
 Os amigos ___ correndo para o jogo no pátio.
@@ -127,9 +127,9 @@ Ligue cada forma verbal ao tempo do indicativo correspondente:
 - **Explicação:** Comparar as formas do verbo 'ter' ajuda a identificar presente, pretérito e futuro no indicativo.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06LP04 · `lp-verbos-auxiliares-q12`
-Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo imperativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. A forma 'Seja' expressa um conselho ou pedido no modo imperativo.
+Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo indicativo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Seja' expressa um pedido ou conselho, no modo imperativo.
 
 ### 13. Múltipla escolha · nível 2 · EF05LP05 · `lp-verbos-auxiliares-q13`
 Qual forma corresponde ao pretérito perfeito do indicativo para 'nós' no verbo 'ser'?

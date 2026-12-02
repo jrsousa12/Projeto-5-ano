@@ -6,7 +6,7 @@
     "EF03CI06",
     "EF03CI04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos conhecer os animais vertebrados e os cinco grupos: peixes, anfíbios, répteis, aves e mamíferos!",
   "objetivos": [
     "Vou aprender o que caracteriza os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.",
@@ -243,9 +243,9 @@
       "tipo": "vf",
       "habilidade": "EF03CI06",
       "nivel": 2,
-      "afirmacao": "Os peixes usam nadadeiras para se locomover na água e põem ovos sem casca.",
-      "resposta": true,
-      "explicacao": "Correto. Peixes locomovem-se com nadadeiras e reproduzem-se por ovos sem casca."
+      "afirmacao": "Os peixes respiram por pulmões e põem ovos com casca.",
+      "resposta": false,
+      "explicacao": "Falso. Os peixes não têm pulmões: respiram por brânquias e põem ovos sem casca."
     },
     {
       "id": "ci-vertebrados-q13",

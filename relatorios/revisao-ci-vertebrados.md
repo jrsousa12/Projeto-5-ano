@@ -126,9 +126,9 @@ Ligue cada grupo de vertebrados à sua cobertura corporal principal:
 - **Explicação:** Observar a cobertura do corpo ajuda a diferenciar os grupos de vertebrados.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF03CI06 · `ci-vertebrados-q12`
-Os peixes usam nadadeiras para se locomover na água e põem ovos sem casca.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Peixes locomovem-se com nadadeiras e reproduzem-se por ovos sem casca.
+Os peixes respiram por pulmões e põem ovos com casca.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Os peixes não têm pulmões: respiram por brânquias e põem ovos sem casca.
 
 ### 13. Múltipla escolha · nível 2 · EF03CI06 · `ci-vertebrados-q13`
 Qual animal é citado no material como exemplo de ave?

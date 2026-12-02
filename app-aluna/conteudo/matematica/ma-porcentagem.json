@@ -5,7 +5,7 @@
   "habilidades": [
     "EF05MA06"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos conectar porcentagens como 10%, 25%, 50%, 75% e 100% às frações do dia a dia!",
   "objetivos": [
     "Vou aprender a associar 10%, 25%, 50%, 75% e 100% a frações e partes de um inteiro.",
@@ -182,9 +182,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA06",
       "nivel": 1,
-      "afirmacao": "25% de 20 é igual a 5.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. A quarta parte de 20 é 20 ÷ 4 = 5."
+      "afirmacao": "25% de 20 é igual a 10.",
+      "resposta": false,
+      "explicacao": "Falso. 25% é a quarta parte: 20 ÷ 4 = 5."
     },
     {
       "id": "ma-porcentagem-q09",

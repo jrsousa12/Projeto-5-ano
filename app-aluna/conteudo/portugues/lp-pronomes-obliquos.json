@@ -6,7 +6,7 @@
     "EF35LP14",
     "EF35LP06"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos voar juntos pelos pronomes oblíquos para arrasar na prova!",
   "objetivos": [
     "Vou aprender a identificar pronomes oblíquos em frases e textos curtos.",
@@ -184,9 +184,9 @@
       "tipo": "vf",
       "habilidade": "EF35LP06",
       "nivel": 1,
-      "afirmacao": "Usar pronomes anafóricos ajuda a evitar a repetição excessiva de nomes no texto.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. O pronome anafórico retoma uma palavra já dita e deixa a leitura mais leve e ligada."
+      "afirmacao": "Usar pronomes anafóricos aumenta a repetição de nomes no texto.",
+      "resposta": false,
+      "explicacao": "Falso. Os pronomes anafóricos retomam termos já ditos e ajudam a evitar a repetição."
     },
     {
       "id": "lp-pronomes-obliquos-q09",

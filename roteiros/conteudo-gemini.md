@@ -42,7 +42,7 @@ Você é professor do 5º ano do Ensino Fundamental e autor de material didátic
 
 ### Tipos de questão
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
-- `vf`: `afirmacao` + `resposta` (`true` ou `false`).
+- `vf`: `afirmacao` + `resposta` (`true` ou `false`). **Equilíbrio (regra do dono, 02/12/2026): cerca de metade das questões V ou F de cada assunto deve ser FALSA** (com erro típico de aluno), para ninguém acertar só chutando "Verdadeiro".
 - `lacuna`: `enunciado` com `___` no lugar da palavra; `alternativas` como na `multipla` (a primeira é a certa).
 - `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`.
 - `ordenar`: `itens` na **ordem certa** (3 a 6); o app embaralha.

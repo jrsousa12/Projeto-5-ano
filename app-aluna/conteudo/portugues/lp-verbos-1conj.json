@@ -6,7 +6,7 @@
     "EF05LP05",
     "EF06LP04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos cantar, falar, andar, cortar e desenhar com os verbos em -AR!",
   "objetivos": [
     "Vou aprender a reconhecer verbos regulares da 1ª conjugação terminados em -ar.",
@@ -102,9 +102,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "afirmacao": "Na frase 'Mamãe corta o pão para o café', o verbo 'corta' está no presente do indicativo.",
-      "resposta": true,
-      "explicacao": "Correto. O verbo 'corta' mostra uma ação que acontece no momento atual no modo indicativo."
+      "afirmacao": "Na frase 'Mamãe corta o pão para o café', o verbo 'corta' está no passado.",
+      "resposta": false,
+      "explicacao": "Falso. 'Corta' está no presente do indicativo."
     },
     {
       "id": "lp-verbos-1conj-q03",
@@ -143,9 +143,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 1,
-      "afirmacao": "Na frase 'Desenhe o castelo na folha branca', o verbo 'Desenhe' expressa um pedido ou ordem no imperativo.",
-      "resposta": true,
-      "explicacao": "Sim. O verbo 'Desenhe' orienta a ação de quem ouve ou lê, caracterizando o modo imperativo."
+      "afirmacao": "Na frase 'Desenhe o castelo na folha branca', o verbo 'Desenhe' indica algo que já aconteceu.",
+      "resposta": false,
+      "explicacao": "Falso. 'Desenhe' expressa um pedido ou ordem, no imperativo."
     },
     {
       "id": "lp-verbos-1conj-q06",
@@ -251,9 +251,9 @@
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 2,
-      "afirmacao": "Na frase 'Não fale durante a explicação', o verbo 'fale' está no imperativo negativo.",
-      "resposta": true,
-      "explicacao": "Correto. A frase usa 'Não' junto ao verbo para orientar ou impedir a ação, no imperativo negativo."
+      "afirmacao": "Na frase 'Não fale durante a explicação', o verbo 'fale' está no imperativo afirmativo.",
+      "resposta": false,
+      "explicacao": "Falso. Com a palavra 'não', 'fale' está no imperativo negativo."
     },
     {
       "id": "lp-verbos-1conj-q13",

@@ -152,9 +152,9 @@ Ligue cada expressão à origem correspondente:
 - **Explicação:** Cada adjetivo pátrio indica a procedência do substantivo a que se refere.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q16`
-Quem nasce no estado de São Paulo é paulista, mas quem nasce na capital paulista é paulistano.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Essa distinção separa o adjetivo do estado (paulista) do adjetivo do município (paulistano).
+Quem nasce na cidade de São Paulo é paulista, e quem nasce no estado de São Paulo é paulistano.
+- **Gabarito:** Falso
+- **Explicação:** Falso. É o contrário: paulistano é quem nasce na cidade e paulista é quem nasce no estado.
 
 ### 17. Ordenar · nível 3 · EF04LP07 · `lp-adjetivos-patrios-q17`
 Coloque as palavras em ordem para formar um grupo nominal com concordância no feminino singular:

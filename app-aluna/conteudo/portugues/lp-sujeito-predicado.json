@@ -6,7 +6,7 @@
     "EF05LP06",
     "EF07LP07"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir quem faz a ação e o que se diz sobre isso na frase!",
   "objetivos": [
     "Vou aprender a identificar o sujeito e o predicado nas frases do dia a dia.",
@@ -240,9 +240,9 @@
       "tipo": "vf",
       "habilidade": "EF05LP06",
       "nivel": 2,
-      "afirmacao": "Quando o sujeito muda de 'Ela' para 'Elas' em 'Ela canta bem', o verbo passa para 'cantam'.",
-      "resposta": true,
-      "explicacao": "Correto. O verbo acompanha a mudança de número do sujeito do singular para o plural."
+      "afirmacao": "Quando o sujeito muda de 'Ela' para 'Elas' em 'Ela canta bem', o verbo continua 'canta'.",
+      "resposta": false,
+      "explicacao": "Falso. O verbo concorda com o sujeito: 'Elas cantam bem'."
     },
     {
       "id": "lp-sujeito-predicado-q13",

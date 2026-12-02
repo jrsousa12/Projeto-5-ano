@@ -6,7 +6,7 @@
     "EF03LP06",
     "EF05LP03"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir a sílaba mais forte das palavras para arrasar na acentuação!",
   "objetivos": [
     "Vou aprender a identificar a sílaba tônica nas palavras do dia a dia.",
@@ -144,9 +144,9 @@
       "tipo": "vf",
       "habilidade": "EF03LP06",
       "nivel": 1,
-      "afirmacao": "Na palavra 'paisagem' (pai-sa-gem), a sílaba tônica é 'sa'.",
-      "resposta": true,
-      "explicacao": "Sim. Em pai-sa-gem, a sílaba mais forte é 'sa', na penúltima posição (paroxítona)."
+      "afirmacao": "Na palavra 'paisagem' (pai-sa-gem), a sílaba tônica é 'gem'.",
+      "resposta": false,
+      "explicacao": "Falso. A sílaba tônica de paisagem é 'sa', a penúltima; por isso a palavra é paroxítona."
     },
     {
       "id": "lp-silaba-tonica-q06",

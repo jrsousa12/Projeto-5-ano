@@ -99,9 +99,9 @@ Qual fração representa 75%?
 - **Explicação:** 75% corresponde a três quartos (3/4) do inteiro.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF05MA06 · `ma-porcentagem-q08`
-25% de 20 é igual a 5.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. A quarta parte de 20 é 20 ÷ 4 = 5.
+25% de 20 é igual a 10.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 25% é a quarta parte: 20 ÷ 4 = 5.
 
 ### 9. Completar · nível 2 · EF05MA06 · `ma-porcentagem-q09`
 75% de 20 é igual a ___.

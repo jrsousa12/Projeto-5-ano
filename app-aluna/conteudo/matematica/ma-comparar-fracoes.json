@@ -7,7 +7,7 @@
     "EF05MA04",
     "EF05MA05"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos comparar frações, achar frações equivalentes e usar a reta numérica!",
   "objetivos": [
     "Vou aprender a identificar frações menores e maiores que a unidade e ligá-las à divisão e à reta numérica.",
@@ -98,9 +98,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA03",
       "nivel": 1,
-      "afirmacao": "A fração 5/3 é maior que 1 inteiro.",
-      "resposta": true,
-      "explicacao": "Correto. Como 5 é maior que 3, 5/3 ultrapassa 1 inteiro."
+      "afirmacao": "A fração 5/3 é menor que 1 inteiro.",
+      "resposta": false,
+      "explicacao": "Falso. Como 5 é maior que 3, a fração 5/3 é maior que 1 inteiro."
     },
     {
       "id": "ma-comparar-fracoes-q03",
@@ -139,9 +139,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA05",
       "nivel": 1,
-      "afirmacao": "Na reta numérica, 0,75 está à direita de 0,5 e é maior que 0,5.",
-      "resposta": true,
-      "explicacao": "Sim. 0,75 é maior que 0,5 e fica mais à direita na reta numérica."
+      "afirmacao": "Na reta numérica, 0,75 está à esquerda de 0,5, pois é menor que 0,5.",
+      "resposta": false,
+      "explicacao": "Falso. 0,75 é maior que 0,5 e fica à direita dele na reta numérica."
     },
     {
       "id": "ma-comparar-fracoes-q06",
@@ -243,9 +243,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA04",
       "nivel": 2,
-      "afirmacao": "As frações 2/4 e 3/6 representam a mesma quantidade que 1/2.",
-      "resposta": true,
-      "explicacao": "Correto. Todas elas correspondem à metade do inteiro."
+      "afirmacao": "A fração 3/6 representa uma quantidade maior que 1/2.",
+      "resposta": false,
+      "explicacao": "Falso. 3/6 é equivalente a 1/2: representa exatamente a mesma quantidade."
     },
     {
       "id": "ma-comparar-fracoes-q13",

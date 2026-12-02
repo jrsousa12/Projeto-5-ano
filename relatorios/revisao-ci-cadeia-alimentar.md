@@ -75,9 +75,9 @@ Quais seres vivos atuam como decompositores na cadeia alimentar?
 - **Explicação:** Fungos e bactérias são decompositores e alimentam-se de restos de plantas e animais mortos.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF04CI04 · `ci-cadeia-alimentar-q05`
-O Sol é a fonte primária de energia ligada à produção de alimentos pelas plantas.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. A energia do Sol participa da fotossíntese realizada pelas plantas.
+A fonte primária de energia para a produção de alimentos pelas plantas é o solo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. A fonte primária de energia é o Sol; do solo as plantas tiram nutrientes.
 
 ### 6. Completar · nível 1 · EF03CI04 · `ci-cadeia-alimentar-q06`
 Animais que comem carne de outros animais, como onça, leão e jacaré, são ___.
@@ -124,9 +124,9 @@ Ligue cada animal ao seu tipo de alimentação:
 - **Explicação:** Cavalo come plantas, leão come carne e galinha come plantas e outros animais.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF04CI04 · `ci-cadeia-alimentar-q12`
-Na cadeia alimentar, os nutrientes de um ser vivo passam para outro na forma de alimento.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. A cadeia alimentar mostra a passagem de nutrientes como alimento entre os seres vivos.
+Na cadeia alimentar, os seres vivos não dependem uns dos outros.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Os seres vivos dependem uns dos outros: os nutrientes passam de um para outro na forma de alimento.
 
 ### 13. Múltipla escolha · nível 2 · EF04CI04 · `ci-cadeia-alimentar-q13`
 O que os decompositores fazem na natureza?
@@ -151,9 +151,9 @@ Ligue cada componente da cadeia alimentar à sua função:
 - **Explicação:** Produtores, consumidores e decompositores desempenham papéis complementares na cadeia alimentar.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF03CI04 · `ci-cadeia-alimentar-q16`
-O gafanhoto e o carneiro são exemplos de animais herbívoros.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Gafanhoto e carneiro alimentam-se de plantas, sendo herbívoros.
+O gafanhoto e o carneiro são exemplos de animais carnívoros.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Gafanhoto e carneiro comem plantas, por isso são herbívoros.
 
 ### 17. Ordenar · nível 3 · EF04CI04 · `ci-cadeia-alimentar-q17`
 Coloque em ordem a cadeia alimentar simples apresentada no livro: capim, boi e ser humano:

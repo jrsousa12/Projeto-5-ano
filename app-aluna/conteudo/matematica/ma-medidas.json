@@ -8,7 +8,7 @@
     "EF04MA22",
     "EF04MA23"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos explorar tempo, massa, capacidade, temperatura e área na prática!",
   "objetivos": [
     "Vou aprender a ler intervalos de tempo em horas, minutos e segundos e calcular durações.",
@@ -180,9 +180,9 @@
       "tipo": "vf",
       "habilidade": "EF05MA19",
       "nivel": 1,
-      "afirmacao": "2 metros equivalem a 200 centímetros.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. Cada metro tem 100 centímetros, então 2 m = 200 cm."
+      "afirmacao": "2 metros equivalem a 20 centímetros.",
+      "resposta": false,
+      "explicacao": "Falso. Cada metro tem 100 centímetros, então 2 m = 200 cm."
     },
     {
       "id": "ma-medidas-q09",

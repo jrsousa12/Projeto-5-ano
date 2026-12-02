@@ -79,9 +79,9 @@ Qual palavra proparoxítona está acentuada corretamente?
 - **Explicação:** Médico (mé-di-co) é proparoxítona e leva acento agudo na antepenúltima sílaba.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF03LP06 · `lp-silaba-tonica-q05`
-Na palavra 'paisagem' (pai-sa-gem), a sílaba tônica é 'sa'.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Em pai-sa-gem, a sílaba mais forte é 'sa', na penúltima posição (paroxítona).
+Na palavra 'paisagem' (pai-sa-gem), a sílaba tônica é 'gem'.
+- **Gabarito:** Falso
+- **Explicação:** Falso. A sílaba tônica de paisagem é 'sa', a penúltima; por isso a palavra é paroxítona.
 
 ### 6. Completar · nível 1 · EF03LP06 · `lp-silaba-tonica-q06`
 A palavra 'urubu' tem a sílaba tônica na última sílaba, por isso é uma ___.

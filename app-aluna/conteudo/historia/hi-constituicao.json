@@ -7,7 +7,7 @@
     "EF05HI04",
     "EF05HI05"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos entender como funciona a Constituição Federal e o que significa ser cidadã!",
   "objetivos": [
     "Vou aprender o que é a Constituição Federal e como ela organiza o poder e as regras do país.",
@@ -138,9 +138,9 @@
       "tipo": "vf",
       "habilidade": "EF05HI04",
       "nivel": 1,
-      "afirmacao": "Pluralidade significa reconhecer que existem diferentes culturas e modos de viver na sociedade.",
-      "resposta": true,
-      "explicacao": "Sim. Pluralidade envolve a variedade de grupos, costumes e identidades."
+      "afirmacao": "Pluralidade significa que todas as pessoas devem ter os mesmos costumes e o mesmo modo de viver.",
+      "resposta": false,
+      "explicacao": "Falso. Pluralidade é reconhecer e respeitar que existem diferentes culturas e modos de viver na sociedade."
     },
     {
       "id": "hi-constituicao-q06",

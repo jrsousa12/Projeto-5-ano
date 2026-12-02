@@ -54,9 +54,9 @@ O que diferencia os animais das plantas quanto ao alimento?
 - **Dica:** Pense em como o animal consegue alimento no ambiente.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF02CI04 · `ci-animais-grupos-q02`
-A baleia é um animal aquático e o leão é um animal terrestre.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. A baleia vive na água (aquática) e o leão vive na terra (terrestre).
+A baleia é um animal terrestre e o leão é um animal aquático.
+- **Gabarito:** Falso
+- **Explicação:** Falso. A baleia vive na água (aquática) e o leão vive na terra (terrestre).
 
 ### 3. Completar · nível 1 · EF03CI04 · `ci-animais-grupos-q03`
 Animais como a tartaruga, que se desenvolvem dentro de ovos, são chamados de ___.
@@ -76,9 +76,9 @@ Qual é o nome da ciência que estuda os animais?
 - **Explicação:** A Zoologia é a ciência dedicada ao estudo dos animais.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF03CI04 · `ci-animais-grupos-q05`
-Sapos e rãs vivem parte da vida na água e parte na terra.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Sapos e rãs ocupam tanto o ambiente aquático quanto o terrestre em fases da vida.
+Sapos e rãs vivem a vida inteira dentro da água.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Sapos e rãs vivem parte da vida na água e parte na terra; por isso são anfíbios.
 
 ### 6. Completar · nível 1 · EF03CI04 · `ci-animais-grupos-q06`
 Animais que se desenvolvem dentro do corpo da fêmea, como o cão, são ___.
@@ -125,9 +125,9 @@ Ligue cada animal ao ambiente em que vive:
 - **Explicação:** Cada animal apresenta adaptações ligadas ao ambiente onde vive.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF03CI04 · `ci-animais-grupos-q12`
-Muitos animais comunicam-se por sons, como uivos, grunhidos, berros e latidos.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Sons fazem parte da comunicação de vários animais.
+Os animais não se comunicam por sons; só o ser humano faz isso.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Muitos animais se comunicam por sons, como uivos, grunhidos, berros e latidos.
 
 ### 13. Múltipla escolha · nível 2 · EF03CI06 · `ci-animais-grupos-q13`
 Quais são os dois grandes grupos citados para classificar os animais?

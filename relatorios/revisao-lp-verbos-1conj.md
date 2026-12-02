@@ -56,9 +56,9 @@ Qual verbo pertence à 1ª conjugação no infinitivo?
 - **Dica:** Procure o verbo terminado em -ar.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-verbos-1conj-q02`
-Na frase 'Mamãe corta o pão para o café', o verbo 'corta' está no presente do indicativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. O verbo 'corta' mostra uma ação que acontece no momento atual no modo indicativo.
+Na frase 'Mamãe corta o pão para o café', o verbo 'corta' está no passado.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Corta' está no presente do indicativo.
 
 ### 3. Completar · nível 1 · EF05LP05 · `lp-verbos-1conj-q03`
 Ontem Camila ___ com a professora sobre o trabalho.
@@ -78,9 +78,9 @@ Qual frase apresenta o verbo 'andar' no futuro do presente?
 - **Explicação:** A forma 'andará' indica uma ação futura no modo indicativo. A terminação '-ará' marca o futuro do presente na 3ª pessoa do singular.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF06LP04 · `lp-verbos-1conj-q05`
-Na frase 'Desenhe o castelo na folha branca', o verbo 'Desenhe' expressa um pedido ou ordem no imperativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. O verbo 'Desenhe' orienta a ação de quem ouve ou lê, caracterizando o modo imperativo.
+Na frase 'Desenhe o castelo na folha branca', o verbo 'Desenhe' indica algo que já aconteceu.
+- **Gabarito:** Falso
+- **Explicação:** Falso. 'Desenhe' expressa um pedido ou ordem, no imperativo.
 
 ### 6. Completar · nível 1 · EF05LP05 · `lp-verbos-1conj-q06`
 Eu desenho a casa. Nós ___ a casa juntos.
@@ -127,9 +127,9 @@ Ligue cada forma verbal ao tempo do indicativo correspondente:
 - **Explicação:** Cada terminação do verbo no indicativo ajuda a localizar a ação no tempo. Comparar as formas evita trocar passado e futuro.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06LP04 · `lp-verbos-1conj-q12`
-Na frase 'Não fale durante a explicação', o verbo 'fale' está no imperativo negativo.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. A frase usa 'Não' junto ao verbo para orientar ou impedir a ação, no imperativo negativo.
+Na frase 'Não fale durante a explicação', o verbo 'fale' está no imperativo afirmativo.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Com a palavra 'não', 'fale' está no imperativo negativo.
 
 ### 13. Múltipla escolha · nível 2 · EF05LP05 · `lp-verbos-1conj-q13`
 Ao passar 'Nós andamos depressa na trilha' para o futuro do presente, como fica o verbo?

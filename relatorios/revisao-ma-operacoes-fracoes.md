@@ -53,9 +53,9 @@ Qual é o resultado de 2/7 + 3/7?
 - **Dica:** Some apenas os números de cima e repita o número de baixo.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q02`
-A subtração 5/6 - 2/6 é igual a 3/6.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Subtraímos 5 - 2 = 3 e mantemos o denominador 6.
+A subtração 5/6 - 2/6 é igual a 3/12.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Com denominadores iguais, mantemos o 6: 5/6 - 2/6 = 3/6.
 
 ### 3. Completar · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q03`
 Um quarto de 20 maçãs é igual a ___ maçãs.
@@ -75,9 +75,9 @@ Qual fração é equivalente a 1/2?
 - **Explicação:** Multiplicando numerador e denominador de 1/2 por 2, obtemos 2/4, que é equivalente a 1/2.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q05`
-A terça parte (1/3) de 15 lápis é 5 lápis.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Dividindo 15 lápis em 3 partes iguais, cada parte tem 5 lápis.
+A terça parte (1/3) de 15 lápis é 3 lápis.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Dividindo 15 por 3, cada parte tem 5 lápis.
 
 ### 6. Completar · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q06`
 Na conta 1/5 + 3/5, o resultado é ___.
@@ -124,9 +124,9 @@ Ligue cada fração de quantidade ao seu valor numérico:
 - **Explicação:** Dividir pelo denominador e multiplicar pelo numerador dá o valor exato de cada parte.
 
 ### 12. Verdadeiro ou falso · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q12`
-Na conta 3/4 - 1/4, o resultado é 2/4, que também equivale a 1/2.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Correto. 3/4 - 1/4 = 2/4, e simplificando por 2 temos 1/2.
+Na conta 3/4 - 1/4, o resultado é 2/8.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Mantemos o denominador: 3/4 - 1/4 = 2/4, que equivale a 1/2.
 
 ### 13. Múltipla escolha · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q13`
 Uma jarra tem 24 copos de capacidade e está com 3/4 preenchida. Quantos copos de água há na jarra?

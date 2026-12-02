@@ -72,7 +72,7 @@ Perguntas de abertura: lugares onde se veem animais diferentes dos domésticos (
 
 ## TIPOS DE QUESTÃO
 - `multipla`: `alternativas` com 3 ou 4 opções, **a primeira é sempre a correta** (o app embaralha). Use `porque` para explicar as erradas: uma frase para cada alternativa errada, na mesma ordem (sem a correta).
-- `vf`: `afirmacao` + `resposta` (`true` ou `false`).
+- `vf`: `afirmacao` + `resposta` (`true` ou `false`). **Cerca de METADE das questões V ou F deve ser FALSA** (erro típico de aluno), para não dar para acertar chutando "Verdadeiro".
 - `lacuna`: `enunciado` com **UM único** `___` no lugar da palavra ou do número; `alternativas` como na `multipla` (a primeira é a certa). Nunca coloque dois `___` na mesma questão.
 - `ligar`: `pares` com 3 a 5 pares `[esquerda, direita]`. **Nenhum item do lado direito pode se repetir** (nem o do lado esquerdo).
 - `ordenar`: `itens` na **ordem certa**, **no mínimo 3 e no máximo 6**; o app embaralha.

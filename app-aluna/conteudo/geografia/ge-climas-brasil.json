@@ -7,7 +7,7 @@
     "EF06GE05",
     "EF04GE11"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como o clima, o relevo, a vegetação e as paisagens se conectam no Brasil!",
   "objetivos": [
     "Vou aprender a diferenciar tempo atmosférico e clima e ver como os movimentos do planeta influenciam o clima.",
@@ -242,9 +242,9 @@
       "tipo": "vf",
       "habilidade": "EF06GE05",
       "nivel": 2,
-      "afirmacao": "Diferentes formas de relevo podem influenciar a circulação do ar e a umidade de um lugar.",
-      "resposta": true,
-      "explicacao": "Correto. O relevo interage com o clima e com a formação das paisagens."
+      "afirmacao": "O relevo não tem nenhuma influência no clima de um lugar.",
+      "resposta": false,
+      "explicacao": "Falso. Diferentes formas de relevo podem influenciar a circulação do ar e a umidade de um lugar."
     },
     {
       "id": "ge-climas-brasil-q13",

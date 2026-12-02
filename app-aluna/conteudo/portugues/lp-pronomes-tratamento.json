@@ -5,7 +5,7 @@
   "habilidades": [
     "EF35LP14"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, pessoal! Eu sou a Clau e hoje vamos descobrir como falar com respeito usando os pronomes de tratamento!",
   "objetivos": [
     "Vou aprender a identificar pronomes de tratamento em frases e textos curtos.",
@@ -249,9 +249,9 @@
       "tipo": "vf",
       "habilidade": "EF35LP14",
       "nivel": 2,
-      "afirmacao": "Na frase 'Seu Antônio cuida da horta. O senhor colheu tomates hoje', 'O senhor' retoma 'Seu Antônio'.",
-      "resposta": true,
-      "explicacao": "Sim. 'O senhor' retoma 'Seu Antônio' citado na primeira frase e evita repetir o nome logo em seguida."
+      "afirmacao": "Na frase 'Seu Antônio cuida da horta. O senhor colheu tomates hoje', 'O senhor' retoma uma pessoa diferente de 'Seu Antônio'.",
+      "resposta": false,
+      "explicacao": "Falso. 'O senhor' retoma 'Seu Antônio': é a mesma pessoa."
     },
     {
       "id": "lp-pronomes-tratamento-q13",

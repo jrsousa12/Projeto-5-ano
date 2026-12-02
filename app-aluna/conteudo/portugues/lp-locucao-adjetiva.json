@@ -6,7 +6,7 @@
     "EF03LP09",
     "EF04LP07"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como expressões com 'de' funcionam como adjetivos!",
   "objetivos": [
     "Vou aprender o que é locução adjetiva e como ela equivale a um adjetivo.",
@@ -97,9 +97,9 @@
       "tipo": "vf",
       "habilidade": "EF03LP09",
       "nivel": 1,
-      "afirmacao": "A expressão 'de gato' corresponde ao adjetivo 'felino'.",
-      "resposta": true,
-      "explicacao": "Correto. 'Felino' é o adjetivo correspondente à locução 'de gato'."
+      "afirmacao": "A expressão 'de gato' corresponde ao adjetivo 'canino'.",
+      "resposta": false,
+      "explicacao": "Falso. 'De gato' corresponde a 'felino'; 'canino' é o adjetivo de cão."
     },
     {
       "id": "lp-locucao-adjetiva-q03",
@@ -138,9 +138,9 @@
       "tipo": "vf",
       "habilidade": "EF03LP09",
       "nivel": 1,
-      "afirmacao": "O adjetivo 'renal' corresponde à expressão 'de rim'.",
-      "resposta": true,
-      "explicacao": "Sim. 'Renal' é o adjetivo ligado ao rim."
+      "afirmacao": "O adjetivo 'renal' corresponde à expressão 'de fígado'.",
+      "resposta": false,
+      "explicacao": "Falso. 'Renal' liga-se a rim; 'de fígado' corresponde a 'hepático'."
     },
     {
       "id": "lp-locucao-adjetiva-q06",
@@ -246,9 +246,9 @@
       "tipo": "vf",
       "habilidade": "EF03LP09",
       "nivel": 2,
-      "afirmacao": "A palavra 'suíno' corresponde à expressão 'de porco'.",
-      "resposta": true,
-      "explicacao": "Correto. 'Suíno' é o adjetivo associado a 'de porco'."
+      "afirmacao": "A palavra 'suíno' corresponde à expressão 'de boi'.",
+      "resposta": false,
+      "explicacao": "Falso. 'Suíno' liga-se a porco; 'de boi' corresponde a 'bovino'."
     },
     {
       "id": "lp-locucao-adjetiva-q13",

@@ -78,9 +78,9 @@ Quais animais são exemplos de moluscos sem concha?
 - **Explicação:** O polvo e a lesma são moluscos de corpo mole que não têm concha.
 
 ### 5. Verdadeiro ou falso · nível 1 · EF03CI04 · `ci-invertebrados-q05`
-Os equinodermos são animais exclusivamente marinhos.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Sim. Equinodermos, como a estrela-do-mar e o ouriço-do-mar, vivem no mar.
+Os equinodermos, como a estrela-do-mar, vivem em rios e lagos de água doce.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Os equinodermos são exclusivamente marinhos: vivem apenas no mar.
 
 ### 6. Completar · nível 1 · EF03CI06 · `ci-invertebrados-q06`
 A minhoca tem o corpo cilíndrico dividido em anéis, sendo um ___.

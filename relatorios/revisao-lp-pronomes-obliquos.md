@@ -100,9 +100,9 @@ Qual frase apresenta um pronome oblíquo que indica a quem a ação se dirige?
 - **Explicação:** O pronome 'lhe' indica a pessoa que recebeu a história contada pela avó. Ele torna a frase mais curta e conectada.
 
 ### 8. Verdadeiro ou falso · nível 1 · EF35LP06 · `lp-pronomes-obliquos-q08`
-Usar pronomes anafóricos ajuda a evitar a repetição excessiva de nomes no texto.
-- **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. O pronome anafórico retoma uma palavra já dita e deixa a leitura mais leve e ligada.
+Usar pronomes anafóricos aumenta a repetição de nomes no texto.
+- **Gabarito:** Falso
+- **Explicação:** Falso. Os pronomes anafóricos retomam termos já ditos e ajudam a evitar a repetição.
 
 ### 9. Completar · nível 2 · EF35LP14 · `lp-pronomes-obliquos-q09`
 Marina encontrou as figurinhas e guardou-___ no estojo.

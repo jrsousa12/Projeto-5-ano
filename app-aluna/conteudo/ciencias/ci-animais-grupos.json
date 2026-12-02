@@ -7,7 +7,7 @@
     "EF03CI04",
     "EF02CI04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos explorar o mundo dos animais, seus ambientes, jeitos de se mover e como nascem!",
   "objetivos": [
     "Vou aprender o que caracteriza os animais e como eles se diferenciam das plantas.",
@@ -98,9 +98,9 @@
       "tipo": "vf",
       "habilidade": "EF02CI04",
       "nivel": 1,
-      "afirmacao": "A baleia é um animal aquático e o leão é um animal terrestre.",
-      "resposta": true,
-      "explicacao": "Correto. A baleia vive na água (aquática) e o leão vive na terra (terrestre)."
+      "afirmacao": "A baleia é um animal terrestre e o leão é um animal aquático.",
+      "resposta": false,
+      "explicacao": "Falso. A baleia vive na água (aquática) e o leão vive na terra (terrestre)."
     },
     {
       "id": "ci-animais-grupos-q03",
@@ -139,9 +139,9 @@
       "tipo": "vf",
       "habilidade": "EF03CI04",
       "nivel": 1,
-      "afirmacao": "Sapos e rãs vivem parte da vida na água e parte na terra.",
-      "resposta": true,
-      "explicacao": "Sim. Sapos e rãs ocupam tanto o ambiente aquático quanto o terrestre em fases da vida."
+      "afirmacao": "Sapos e rãs vivem a vida inteira dentro da água.",
+      "resposta": false,
+      "explicacao": "Falso. Sapos e rãs vivem parte da vida na água e parte na terra; por isso são anfíbios."
     },
     {
       "id": "ci-animais-grupos-q06",
@@ -243,9 +243,9 @@
       "tipo": "vf",
       "habilidade": "EF03CI04",
       "nivel": 2,
-      "afirmacao": "Muitos animais comunicam-se por sons, como uivos, grunhidos, berros e latidos.",
-      "resposta": true,
-      "explicacao": "Correto. Sons fazem parte da comunicação de vários animais."
+      "afirmacao": "Os animais não se comunicam por sons; só o ser humano faz isso.",
+      "resposta": false,
+      "explicacao": "Falso. Muitos animais se comunicam por sons, como uivos, grunhidos, berros e latidos."
     },
     {
       "id": "ci-animais-grupos-q13",
