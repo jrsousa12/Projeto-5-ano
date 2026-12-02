@@ -9,6 +9,8 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
 if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const ASSUNTO = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/portugues/lp-pronomes-retos.json', import.meta.url)));
+const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
+const totalLP = MATERIAS.find((m) => m.id === 'portugues').assuntos.length;
 const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
 
 let falhas = 0;
@@ -58,7 +60,7 @@ try {
 
   await p.locator('.materia', { hasText: 'Matemática' }).click();
   await p.waitForSelector('.lista-assuntos');
-  conferir(await p.locator('.assunto.bloqueado').count() === 5, 'Matemática: assuntos em construção bloqueados');
+  conferir(await p.locator('.assunto.bloqueado').count() === MATERIAS.find((m) => m.id === 'matematica').assuntos.length, 'Matemática: assuntos em construção bloqueados');
   await p.goto(`${srv.url}/app-aluna/#materia/arte`);
   conferir(await p.getByText('Ainda estamos construindo').isVisible(), 'Arte mostra "Ainda estamos construindo"');
 
@@ -102,7 +104,8 @@ try {
   conferir(await p.locator('.folha h1').isVisible(), 'resumão para imprimir');
 
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
-  conferir(await p.locator('.assunto.bloqueado').count() === 8, 'sem prévia, assunto não revisado fica bloqueado');
+  conferir(await p.locator('.assunto.bloqueado').count() === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
+  conferir(await p.getByText('Para saber mais').isVisible(), 'assuntos extras em "Para saber mais"');
 
   await p.goto(`${srv.url}/app-aluna/`);
   await p.evaluate(() => navigator.serviceWorker.ready);

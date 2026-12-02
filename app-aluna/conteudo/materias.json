@@ -1,38 +1,268 @@
 {
   "materias": [
-    { "id": "portugues", "nome": "Língua Portuguesa", "icone": "📝", "prova": "2026-12-07",
+    {
+      "id": "portugues",
+      "nome": "Língua Portuguesa",
+      "icone": "📝",
+      "prova": "2026-12-07",
       "assuntos": [
-        { "id": "lp-pronomes-retos", "titulo": "Pronomes pessoais do caso reto", "habilidades": ["EF35LP14", "EF35LP06"] },
-        { "id": "lp-pronomes-obliquos", "titulo": "Pronomes oblíquos", "habilidades": ["EF35LP14", "EF35LP06"] },
-        { "id": "lp-pronomes-tratamento", "titulo": "Pronomes de tratamento", "habilidades": ["EF35LP14"] },
-        { "id": "lp-verbos", "titulo": "Verbos: tempo, pessoa e número", "habilidades": ["EF05LP05", "EF05LP06"] },
-        { "id": "lp-verbos-1conj", "titulo": "Verbos da 1ª conjugação (-AR)", "habilidades": ["EF05LP05", "EF06LP04"] },
-        { "id": "lp-verbos-2conj", "titulo": "Verbos da 2ª conjugação (-ER)", "habilidades": ["EF05LP05", "EF06LP04"] },
-        { "id": "lp-verbos-3conj", "titulo": "Verbos da 3ª conjugação (-IR)", "habilidades": ["EF05LP05", "EF06LP04"] },
-        { "id": "lp-sujeito-predicado", "titulo": "Sujeito e predicado", "habilidades": ["EF05LP06", "EF07LP07"] }
-      ] },
-    { "id": "matematica", "nome": "Matemática", "icone": "🔢", "prova": "2026-12-08",
+        {
+          "id": "lp-pronomes-retos",
+          "titulo": "Pronomes pessoais do caso reto",
+          "habilidades": [
+            "EF35LP14",
+            "EF35LP06"
+          ]
+        },
+        {
+          "id": "lp-pronomes-obliquos",
+          "titulo": "Pronomes oblíquos",
+          "habilidades": [
+            "EF35LP14",
+            "EF35LP06"
+          ]
+        },
+        {
+          "id": "lp-pronomes-tratamento",
+          "titulo": "Pronomes de tratamento",
+          "habilidades": [
+            "EF35LP14"
+          ]
+        },
+        {
+          "id": "lp-verbos",
+          "titulo": "Verbos: tempo, pessoa e número",
+          "habilidades": [
+            "EF05LP05",
+            "EF05LP06"
+          ]
+        },
+        {
+          "id": "lp-verbos-1conj",
+          "titulo": "Verbos da 1ª conjugação (-AR)",
+          "habilidades": [
+            "EF05LP05",
+            "EF06LP04"
+          ]
+        },
+        {
+          "id": "lp-verbos-2conj",
+          "titulo": "Verbos da 2ª conjugação (-ER)",
+          "habilidades": [
+            "EF05LP05",
+            "EF06LP04"
+          ]
+        },
+        {
+          "id": "lp-verbos-3conj",
+          "titulo": "Verbos da 3ª conjugação (-IR)",
+          "habilidades": [
+            "EF05LP05",
+            "EF06LP04"
+          ]
+        },
+        {
+          "id": "lp-verbo-por",
+          "titulo": "O verbo pôr e seus derivados",
+          "habilidades": [
+            "EF06LP04",
+            "EF05LP06"
+          ]
+        },
+        {
+          "id": "lp-verbos-auxiliares",
+          "titulo": "Verbos auxiliares: ter, ser, haver e estar",
+          "habilidades": [
+            "EF05LP05",
+            "EF06LP04"
+          ]
+        },
+        {
+          "id": "lp-sujeito-predicado",
+          "titulo": "Sujeito e predicado",
+          "habilidades": [
+            "EF05LP06",
+            "EF07LP07"
+          ]
+        },
+        {
+          "id": "lp-am-ao",
+          "titulo": "Uso de AM e ÃO",
+          "habilidades": [
+            "EF05LP01",
+            "EF05LP05"
+          ],
+          "prova": false
+        },
+        {
+          "id": "lp-silaba-tonica",
+          "titulo": "Sílaba tônica: oxítonas, paroxítonas e proparoxítonas",
+          "habilidades": [
+            "EF03LP06",
+            "EF05LP03"
+          ],
+          "prova": false
+        },
+        {
+          "id": "lp-adjetivos-patrios",
+          "titulo": "Adjetivos pátrios",
+          "habilidades": [
+            "EF03LP09",
+            "EF04LP07"
+          ],
+          "prova": false
+        },
+        {
+          "id": "lp-locucao-adjetiva",
+          "titulo": "Locução adjetiva",
+          "habilidades": [
+            "EF03LP09",
+            "EF04LP07"
+          ],
+          "prova": false
+        }
+      ]
+    },
+    {
+      "id": "matematica",
+      "nome": "Matemática",
+      "icone": "🔢",
+      "prova": "2026-12-08",
       "assuntos": [
-        { "id": "ma-quatro-operacoes", "titulo": "As 4 operações", "habilidades": ["EF05MA07", "EF05MA08"] },
-        { "id": "ma-comparar-fracoes", "titulo": "Comparação de frações", "habilidades": ["EF05MA03", "EF05MA04", "EF05MA05"] },
-        { "id": "ma-operacoes-fracoes", "titulo": "Adição, subtração e multiplicação de frações", "habilidades": ["EF06MA10", "EF06MA09", "EF05MA04"] },
-        { "id": "ma-porcentagem", "titulo": "Porcentagem", "habilidades": ["EF05MA06"] },
-        { "id": "ma-medidas", "titulo": "Medidas de tempo, massa, capacidade, temperatura e área", "habilidades": ["EF05MA19", "EF05MA20", "EF04MA22", "EF04MA23"] }
-      ] },
-    { "id": "historia", "nome": "História", "icone": "🏛️", "prova": "2026-12-10",
+        {
+          "id": "ma-quatro-operacoes",
+          "titulo": "As 4 operações",
+          "habilidades": [
+            "EF05MA07",
+            "EF05MA08"
+          ]
+        },
+        {
+          "id": "ma-comparar-fracoes",
+          "titulo": "Comparação de frações",
+          "habilidades": [
+            "EF05MA03",
+            "EF05MA04",
+            "EF05MA05"
+          ]
+        },
+        {
+          "id": "ma-operacoes-fracoes",
+          "titulo": "Adição, subtração e multiplicação de frações",
+          "habilidades": [
+            "EF06MA10",
+            "EF06MA09",
+            "EF05MA04"
+          ]
+        },
+        {
+          "id": "ma-porcentagem",
+          "titulo": "Porcentagem",
+          "habilidades": [
+            "EF05MA06"
+          ]
+        },
+        {
+          "id": "ma-medidas",
+          "titulo": "Medidas de tempo, massa, capacidade, temperatura e área",
+          "habilidades": [
+            "EF05MA19",
+            "EF05MA20",
+            "EF04MA22",
+            "EF04MA23"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "historia",
+      "nome": "História",
+      "icone": "🏛️",
+      "prova": "2026-12-10",
       "assuntos": [
-        { "id": "hi-constituicao", "titulo": "A Constituição Federal", "habilidades": ["EF05HI02", "EF05HI04", "EF05HI05"] }
-      ] },
-    { "id": "geografia", "nome": "Geografia", "icone": "🗺️", "prova": "2026-12-10",
+        {
+          "id": "hi-constituicao",
+          "titulo": "A Constituição Federal",
+          "habilidades": [
+            "EF05HI02",
+            "EF05HI04",
+            "EF05HI05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geografia",
+      "nome": "Geografia",
+      "icone": "🗺️",
+      "prova": "2026-12-10",
       "assuntos": [
-        { "id": "ge-climas-brasil", "titulo": "Climas do Brasil", "habilidades": ["EF06GE03", "EF06GE05", "EF04GE11"] }
-      ] },
-    { "id": "ciencias", "nome": "Ciências", "icone": "🔬", "prova": "2026-12-14",
+        {
+          "id": "ge-climas-brasil",
+          "titulo": "Climas do Brasil",
+          "habilidades": [
+            "EF06GE03",
+            "EF06GE05",
+            "EF04GE11"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciencias",
+      "nome": "Ciências",
+      "icone": "🔬",
+      "prova": "2026-12-14",
       "assuntos": [
-        { "id": "ci-invertebrados", "titulo": "Animais invertebrados", "habilidades": ["EF03CI06", "EF03CI04"] },
-        { "id": "ci-vertebrados", "titulo": "Animais vertebrados", "habilidades": ["EF03CI06", "EF03CI04"] }
-      ] },
-    { "id": "religioso", "nome": "Ensino Religioso", "icone": "🕊️", "prova": null, "assuntos": [] },
-    { "id": "arte", "nome": "Arte", "icone": "🎨", "prova": null, "assuntos": [] }
+        {
+          "id": "ci-animais-grupos",
+          "titulo": "Os animais e seus grupos",
+          "habilidades": [
+            "EF03CI06",
+            "EF03CI04",
+            "EF02CI04"
+          ]
+        },
+        {
+          "id": "ci-invertebrados",
+          "titulo": "Animais invertebrados",
+          "habilidades": [
+            "EF03CI06",
+            "EF03CI04"
+          ]
+        },
+        {
+          "id": "ci-vertebrados",
+          "titulo": "Animais vertebrados",
+          "habilidades": [
+            "EF03CI06",
+            "EF03CI04"
+          ]
+        },
+        {
+          "id": "ci-cadeia-alimentar",
+          "titulo": "Alimentação dos animais e cadeia alimentar",
+          "habilidades": [
+            "EF04CI04",
+            "EF03CI04"
+          ],
+          "prova": false
+        }
+      ]
+    },
+    {
+      "id": "religioso",
+      "nome": "Ensino Religioso",
+      "icone": "🕊️",
+      "prova": null,
+      "assuntos": []
+    },
+    {
+      "id": "arte",
+      "nome": "Arte",
+      "icone": "🎨",
+      "prova": null,
+      "assuntos": []
+    }
   ]
 }

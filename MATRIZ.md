@@ -23,7 +23,11 @@ Legenda: ✅ habilidade do 5º ano · ⬆️ habilidade de ano seguinte (o tema 
 | Verbos 1ª conjugação (-AR): indicativo, subjuntivo, imperativo, formas nominais | ✅ EF05LP05 · ⬆️ EF06LP04 (modos indicativo, subjuntivo e imperativo) |
 | Verbos 2ª conjugação (-ER): idem | ✅ EF05LP05 · ⬆️ EF06LP04 |
 | Verbos 3ª conjugação (-IR): idem | ✅ EF05LP05 · ⬆️ EF06LP04 |
+| O verbo pôr e seus derivados (2ª conjugação, todos os modos) — material de sala | ⬆️ EF06LP04 · ✅ EF05LP06 |
+| Verbos auxiliares: ter, ser, haver, estar — material de sala | ✅ EF05LP05 · ⬆️ EF06LP04 |
 | Sujeito e predicado | ✅ EF05LP06 (concordância com o sujeito) · ⬆️ EF07LP07 (estrutura da oração: sujeito e predicado) |
+
+**Para saber mais** (material de sala, não está no roteiro da prova): Uso de AM e ÃO (✅ EF05LP01, EF05LP05) · Sílaba tônica (⬇️ EF03LP06, ✅ EF05LP03) · Adjetivos pátrios e Locução adjetiva (⬇️ EF03LP09, EF04LP07).
 
 Formas nominais (infinitivo, gerúndio, particípio): não aparecem na BNCC; ligar a EF06LP04 (flexões verbais).
 
@@ -57,8 +61,11 @@ A BNCC do 5º ano não tem habilidade específica de climas do Brasil. Pedir ao 
 
 | Assunto da prova | Habilidades BNCC |
 |---|---|
+| Os animais e seus grupos (hábitat, ovíparos × vivíparos, Zoologia) — material de sala | ⬇️ EF03CI06 · EF03CI04 · EF02CI04 |
 | Invertebrados: artrópodes, moluscos, nematódeos, anelídeos, equinodermos | ⬇️ EF03CI06 (agrupar animais por características externas) · ⬇️ EF03CI04 (modo de vida dos animais) · ⬇️ EF02CI04 (características × ambiente) |
 | Vertebrados: peixes, anfíbios, répteis, aves, mamíferos | ⬇️ EF03CI06 · ⬇️ EF03CI04 |
+
+**Para saber mais**: Alimentação dos animais e cadeia alimentar (⬇️ EF04CI04, EF03CI04).
 
 A BNCC do 5º ano não traz classificação dos animais; as habilidades base são do 3º ano. **Reaproveitar** textos e ilustrações do Projeto-8-ano (Animais), simplificados para o 5º ano.
 

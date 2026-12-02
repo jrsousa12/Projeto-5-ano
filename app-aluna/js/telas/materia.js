@@ -8,7 +8,7 @@ export function telaMateria(app, id) {
   const m = materia(id);
   if (!m) { location.hash = '#inicio'; return; }
   const cor = `var(--${m.id})`;
-  const lista = m.assuntos.map((a, n) => {
+  const item = (a, n) => {
     const ok = disponivel(a.id);
     const est = app.estado.assuntos[a.id]?.estrelas || 0;
     const selo = !ok ? '<span class="selo">🛠️ em construção</span>' : emRevisao(a.id) ? '<span class="selo previa">🔎 prévia</span>' : estrelas(est);
@@ -16,11 +16,15 @@ export function telaMateria(app, id) {
     return `<${tag} class="assunto ${ok ? '' : 'bloqueado'}" ${ok ? `href="#assunto/${a.id}"` : ''}>
       <span class="num">${n + 1}</span><span class="txt"><strong>${esc(a.titulo)}</strong>
       <small>${a.habilidades.join(' · ')}</small></span>${selo}</${tag}>`;
-  }).join('');
+  };
+  const daProva = m.assuntos.filter((a) => a.prova !== false);
+  const extras = m.assuntos.filter((a) => a.prova === false);
+  const secao = (titulo, lista, inicio = 0) => (lista.length
+    ? `<h2 class="titulo-secao">${titulo}</h2><div class="lista-assuntos">${lista.map((a, n) => item(a, n + inicio)).join('')}</div>` : '');
 
   app.tela.innerHTML = `${cabecalho(`${m.icone} ${m.nome}`, '#inicio', cor)}
     <section class="materia-tela" style="--cor:${cor}">
     ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
-    ${m.assuntos.length ? `<h2 class="titulo-secao">Assuntos da prova</h2><div class="lista-assuntos">${lista}</div>` : construindo('esta matéria')}
+    ${m.assuntos.length ? secao('Assuntos da prova', daProva) + secao('📚 Para saber mais', extras, daProva.length) : construindo('esta matéria')}
     </section>`;
 }

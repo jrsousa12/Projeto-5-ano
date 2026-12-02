@@ -51,3 +51,8 @@ Formato: **nome** (origem) — como funciona → como usaríamos aqui.
 - **Constituição em cartas** (História): direitos e deveres em cartas para classificar.
 - **Previsão do tempo da Clau** (Geografia): a Clau apresenta o clima de cada região e a aluna adivinha.
 - **Álbum de figurinhas dos animais** (Ciências): cada acerto cola uma figurinha.
+
+## Do material de sala (02/12/2026)
+- **Palavra escondida** (folha "Encontrando palavras"): achar animais e nomes próprios dentro de palavras (SAPATO → pato; SERENATA → Renata) e palavras dentro de palavras (SOLDADO → sol, solda, dado). Jogo de tocar nas letras.
+- **Leitura com cronômetro** (caderno de fluência): texto curto, a aluna lê em voz alta e marca o tempo; meta de tempo e de erros, como no caderno. Ideia para depois (é do 2º ano; adaptar textos ao 5º).
+- **Conjugador do pôr e dos auxiliares**: tabelas do livro viram jogo de completar (gerador automático, sem escrever questão por questão).

@@ -1,6 +1,6 @@
 # Roteiro para o Gemini — conteúdo de um assunto
 
-**Como usar**: copie tudo a partir de "INÍCIO DO PROMPT" e cole no Gemini, trocando os campos entre `<< >>`.
+**Como usar**: não copie este modelo direto. Rode `node ferramentas/prompt-gemini.js <id>` (ou `--todos`): o motor preenche os campos `{{…}}` com o assunto, o texto oficial das habilidades e o material de sala, e grava o prompt pronto em `roteiros/prompts/<id>.md`. Cole esse arquivo inteiro no Gemini.
 Faça **um assunto por vez**. Cole a resposta num arquivo `.txt` e mande para o Claude, ou cole direto na conversa.
 O Claude roda o importador e o validador, que conferem tudo e geram o relatório para você revisar.
 
@@ -13,20 +13,24 @@ Exemplo completo e aprovado do formato: `app-aluna/conteudo/portugues/lp-pronome
 
 Você é professora do 5º ano do Ensino Fundamental e autora de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de UM assunto para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.
 
-**Assunto**: << título do assunto, ex.: Pronomes oblíquos >>
-**id**: << id, ex.: lp-pronomes-obliquos >>
-**Matéria**: << portugues | matematica | historia | geografia | ciencias >>
-**Habilidades BNCC** (códigos e textos): << copie da MATRIZ.md >>
-**O que a professora trabalhou em sala** (opcional): << resumo, páginas do livro, xerox >>
+**Assunto**: {{TITULO}}
+**id**: {{ID}}
+**Matéria**: {{MATERIA}}
+**Habilidades BNCC** (use somente estes códigos no campo `habilidade`):
+{{HABILIDADES}}
+
+### Material trabalhado em sala (base principal)
+{{MATERIAL}}
 
 ### Regras pedagógicas
-1. Público: meninas de **10 e 11 anos**. Frases curtas, voz ativa, palavras do dia a dia. Explique cada termo técnico na primeira vez que ele aparecer.
-2. **Foco nas habilidades**: cada cartão e cada questão trabalha uma das habilidades acima. Coloque o código no campo `habilidade` de cada questão.
-3. Se o tema for de um ano acima do 5º (ex.: modo subjuntivo), ensine só o essencial para a prova, com exemplos muito concretos.
-4. Exemplos com o cotidiano das alunas: escola, família, brincadeiras, animais e lanches. Use nomes variados e brasileiros.
-5. A Clau fala em primeira pessoa só no campo `clau` (curto e animado).
-6. Nada de conteúdo religioso, político-partidário, marcas, violência ou dados pessoais reais.
-7. Confira tudo: gabarito certo, só UMA alternativa correta, nenhuma alternativa repetida e sem pegadinhas injustas.
+1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que a professora usou. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
+2. Público: meninas de **10 e 11 anos**. Frases curtas, voz ativa, palavras do dia a dia. Explique cada termo técnico na primeira vez que ele aparecer.
+3. **Foco nas habilidades**: cada cartão e cada questão trabalha uma das habilidades acima. Coloque o código no campo `habilidade` de cada questão.
+4. Se o tema for de um ano acima do 5º (ex.: modo subjuntivo), ensine só o essencial para a prova, com exemplos muito concretos.
+5. Exemplos com o cotidiano das alunas: escola, família, brincadeiras, animais e lanches. Use nomes variados e brasileiros.
+6. A Clau fala em primeira pessoa só no campo `clau` (curto e animado).
+7. Nada de conteúdo religioso, político-partidário, marcas, violência ou dados pessoais reais.
+8. Confira tudo: gabarito certo, só UMA alternativa correta, nenhuma alternativa repetida e sem pegadinhas injustas.
 
 ### Quantidades
 - `objetivos`: 2 a 4 frases ("Vou aprender a…").

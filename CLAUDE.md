@@ -12,10 +12,11 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Servidor local: `npm start` → http://localhost:8080 (aluna em `/app-aluna/`; `?previa=1` mostra assuntos ainda não revisados, `?previa=0` desliga)
   - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
   - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
+  - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md` (roteiro + texto oficial das habilidades de `app-aluna/conteudo/habilidades.json` + material de sala de `roteiros/material-sala/<id>.md`)
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professora/` (etapa 5) · `ferramentas/` motores · `tests/`.
-- **Gerados (não editar à mão)**: `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
+- **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
 - **Regra de ouro do dono**: **só escrever código quando o dono autorizar** (decisão de 02/12/2026). Planejar e documentar pode; código, não.
 - **Convenções**:
   - Dois apps separados, como no Conta Comigo (Projeto-Sophie) e no 9º ano: `app-aluna/` e `painel-professora/` + página de entrada na raiz.
@@ -24,7 +25,8 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Formato do conteúdo: `roteiros/conteudo-gemini.md` (regras) + exemplo `app-aluna/conteudo/portugues/lp-pronomes-retos.json`. Na `multipla`/`lacuna` a 1ª alternativa é a certa (o app embaralha). Nunca ler os JSON de conteúdo inteiros: usar validador/relatório.
   - Progresso no `localStorage` (`clau-v1`); campo novo entra em `base()` de `js/estado.js` (o `carregar()` mescla). Rodada em andamento: `clau-rodada`.
 - **PIN do painel**: **nunca** gravar o PIN no repositório nem em nenhum arquivo do projeto (nem aqui). A professora cria o PIN no primeiro acesso ao painel; fica só no aparelho dela (hash no `localStorage`). Ver `NOTAS.md`.
-- **Privacidade (LGPD)**: só o primeiro nome da aluna; nada vai para servidor; não registrar nomes de alunas, contatos nem a escola no repositório (o repositório é público).
+- **Privacidade (LGPD)**: só o primeiro nome da aluna; nada vai para servidor; não registrar nomes de alunas, contatos nem a escola no repositório (o repositório é público). **Fotos de folhas e cadernos nunca vão para o Git** (têm nomes): transcrever o conteúdo, sem nomes, em `roteiros/material-sala/`.
+- **Assunto extra** (fora do roteiro da prova): `"prova": false` em `materias.json` → aparece em "📚 Para saber mais".
 - **Documentos do projeto** (ler só o que a tarefa pede):
   - `PLANO.md`: plano completo e etapas · `MATRIZ.md`: temas da prova × habilidades BNCC
   - `funcionalidades.md`: recursos de app dos outros projetos, para decidir o que entra em cada etapa
