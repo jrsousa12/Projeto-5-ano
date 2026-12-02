@@ -43,6 +43,7 @@ body.imprimindo .menu { display: none; }
 .btn.sec { background: var(--papel); color: var(--cor-btn); border: 2px solid var(--cor-btn); box-shadow: none; }
 .btn.grande { width: 100%; font-size: 1.1rem; min-height: 56px; }
 .btn.mini { min-height: 32px; padding: .2rem .7rem; font-size: .85rem; margin-left: .5rem; background: var(--amarelo); color: var(--noite); }
+.btn-ouvir.tocando { background: var(--amarelo); }
 .btn-ouvir { border: 0; background: #eef0fa; border-radius: 50%; width: 44px; height: 44px; font-size: 1.2rem; cursor: pointer; flex: none; }
 
 .cartao { display: block; background: var(--papel); border-radius: var(--raio); padding: 1rem 1.1rem; margin: .8rem 0; box-shadow: var(--sombra); text-decoration: none; border-left: 8px solid var(--noite); }

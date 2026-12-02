@@ -76,7 +76,7 @@ try {
   await foto(p, '01-boasvindas');
   await p.getByRole('button', { name: 'Começar!' }).click();
   await p.waitForSelector('.grade-materias');
-  conferir(await p.locator('.materia').count() === 7, '7 matérias na tela inicial');
+  conferir(await p.locator('.materia').count() === MATERIAS.length, `${MATERIAS.length} matérias na tela inicial`);
   conferir((await p.locator('.balao').first().innerText()).includes('Ana'), 'nome com letra maiúscula na saudação');
   await foto(p, '02-inicio');
 

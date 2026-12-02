@@ -10,7 +10,7 @@ import { telaImprimir } from './telas/imprimir.js';
 import { novasMedalhas } from './motor/medalhas.js';
 import { hoje } from './util/datas.js';
 import { toast } from './comum.js';
-import { falar, calar } from './voz.js';
+import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
 import { registrarSW } from './pwa.js';
 
@@ -56,10 +56,10 @@ const app = {
   },
 };
 
-// Botões 🔊 de qualquer tela (delegação).
+// Botões 🔊 de qualquer tela (delegação): ouvir, pausar e continuar.
 document.addEventListener('click', (ev) => {
   const b = ev.target.closest('[data-ouvir]');
-  if (b) falar(b.dataset.ouvir);
+  if (b) alternar(b);
 });
 
 window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ top: 0 }); });

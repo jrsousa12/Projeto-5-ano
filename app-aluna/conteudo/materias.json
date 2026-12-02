@@ -246,6 +246,22 @@
       ]
     },
     {
+      "id": "educacao-fisica",
+      "nome": "Educação Física",
+      "icone": "⚽",
+      "prova": null,
+      "assuntos": [
+        {
+          "id": "ef-campo-taco",
+          "titulo": "Esportes de campo e taco",
+          "habilidades": [
+            "EF35EF05",
+            "EF35EF06"
+          ]
+        }
+      ]
+    },
+    {
       "id": "religioso",
       "nome": "Ensino Religioso",
       "icone": "🕊️",

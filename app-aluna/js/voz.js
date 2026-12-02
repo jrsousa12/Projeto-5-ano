@@ -14,22 +14,74 @@ function escolherVoz() {
 
 export const temVoz = () => 'speechSynthesis' in window;
 
-export function falar(texto) {
-  if (!temVoz()) return;
+// Leitura em andamento: frases, frase atual, botão que a começou e estado.
+// Pausar = parar e lembrar a frase; continuar = ler de novo a partir dela
+// (o pause() do navegador falha em muitos celulares Android).
+let leitura = { frases: [], i: 0, botao: null, modo: 'parado' };
+let geracao = 0; // descarta avisos de falas canceladas
+
+const ICONES = { parado: ['🔊', 'Ouvir'], falando: ['⏸️', 'Pausar a leitura'], pausado: ['▶️', 'Continuar a leitura'] };
+
+function marcar(modo) {
+  leitura.modo = modo;
+  const b = leitura.botao;
+  if (!b) return;
+  const [icone, rotulo] = ICONES[modo];
+  b.textContent = icone;
+  b.setAttribute('aria-label', rotulo);
+  b.classList.toggle('tocando', modo !== 'parado');
+}
+
+function tocar() {
   speechSynthesis.cancel();
+  const g = ++geracao;
+  const inicio = leitura.i;
+  const resto = leitura.frases.slice(inicio);
   vozEscolhida ||= escolherVoz();
-  const frases = semMarcas(texto).split(/(?<=[.!?])\s+/).filter(Boolean);
-  for (const f of frases) {
+  resto.forEach((f, k) => {
     const u = new SpeechSynthesisUtterance(f);
     u.lang = 'pt-BR';
     u.rate = 0.95;
     if (vozEscolhida) u.voice = vozEscolhida;
+    u.onstart = () => { if (g === geracao) leitura.i = inicio + k; };
+    if (k === resto.length - 1) u.onend = () => { if (g === geracao) marcar('parado'); };
     speechSynthesis.speak(u);
-  }
+  });
+  marcar(resto.length ? 'falando' : 'parado');
+}
+
+export function falar(texto, botao = null) {
+  if (!temVoz()) return;
+  calar();
+  leitura = { frases: semMarcas(texto).split(/(?<=[.!?])\s+/).filter(Boolean), i: 0, botao, modo: 'parado' };
+  tocar();
+}
+
+export function pausar() {
+  if (!temVoz() || leitura.modo !== 'falando') return;
+  geracao++;
+  speechSynthesis.cancel();
+  marcar('pausado');
+}
+
+export function continuar() {
+  if (!temVoz() || leitura.modo !== 'pausado') return;
+  tocar();
 }
 
 export function calar() {
-  if (temVoz()) speechSynthesis.cancel();
+  if (!temVoz()) return;
+  geracao++;
+  speechSynthesis.cancel();
+  marcar('parado');
+  leitura.botao = null;
+}
+
+// Clique num botão 🔊: mesmo botão alterna pausar/continuar; outro botão começa do zero.
+export function alternar(botao) {
+  if (leitura.botao === botao && leitura.modo === 'falando') return pausar();
+  if (leitura.botao === botao && leitura.modo === 'pausado') return continuar();
+  falar(botao.dataset.ouvir, botao);
 }
 
 if (temVoz()) speechSynthesis.onvoiceschanged = () => { vozEscolhida = escolherVoz(); };

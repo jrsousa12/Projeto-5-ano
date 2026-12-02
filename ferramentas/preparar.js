@@ -36,6 +36,7 @@ const rodar = (nome, cmd) => {
 };
 rodar('Testes dos motores', 'node --test tests/*.test.js');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste no navegador', 'node tests/navegador.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste da voz', 'node tests/voz.mjs');
 
 console.log(falhou ? 'FALHOU' : 'TUDO OK');
 process.exit(falhou ? 1 : 0);

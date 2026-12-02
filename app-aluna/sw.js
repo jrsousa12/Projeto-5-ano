@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-b8b657e08e';
+const VERSAO = 'clau-aluna-2f45b1d66b';
 const ARQUIVOS = [
   './',
   './conteudo/ciencias/ci-animais-grupos.json',
