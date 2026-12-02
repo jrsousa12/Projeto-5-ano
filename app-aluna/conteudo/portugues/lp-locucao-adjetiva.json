@@ -1,0 +1,376 @@
+{
+  "id": "lp-locucao-adjetiva",
+  "materia": "portugues",
+  "titulo": "Locução adjetiva",
+  "habilidades": [
+    "EF03LP09",
+    "EF04LP07"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como expressões com 'de' funcionam como adjetivos!",
+  "objetivos": [
+    "Vou aprender o que é locução adjetiva e como ela equivale a um adjetivo.",
+    "Vou aprender a associar partes do corpo a adjetivos como capilar, renal, hepático, nasal e cardíaco.",
+    "Vou aprender a relacionar animais a adjetivos como felino, canino, bovino, equino e apícola."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é locução adjetiva",
+      "texto": "A **locução adjetiva** é uma expressão formada por preposição e substantivo com valor de adjetivo. Preposição é a palavrinha de ligação, como 'de', e substantivo é a palavra que dá nome a seres ou coisas. Por exemplo, 'amor de anjo' equivale ao adjetivo 'angelical'.",
+      "exemplo": "Amor de anjo = amor angelical."
+    },
+    {
+      "titulo": "Partes do corpo e adjetivos correspondentes",
+      "texto": "Muitas locuções ligadas ao corpo têm um **adjetivo correspondente** específico. De cabelo é capilar; de rim é renal; de fígado é hepático; de nariz é nasal; de coração é cardíaco; de boca é bucal ou oral; de garganta é gutural; e de umbigo é umbilical.",
+      "exemplo": "Cuidado bucal ou oral, exame renal e som gutural."
+    },
+    {
+      "titulo": "Animais domésticos e do campo",
+      "texto": "Expressões com nomes de **animais** também correspondem a adjetivos. De gato é felino; de porco é suíno; de boi é bovino; e de cão é canino. Reconhecer essas relações ajuda a entender textos científicos e do dia a dia.",
+      "exemplo": "Instinto felino, faro canino, rebanho bovino e criação suína."
+    },
+    {
+      "titulo": "Outros animais e seus adjetivos",
+      "texto": "Outros **animais** têm adjetivos próprios na língua portuguesa. Peixe corresponde a písceo; pombo a columbino; leão a leonino; abelha a apícola; galinha a galináceo; e cavalo a equino.",
+      "exemplo": "Criação apícola, passeio equino e força leonina."
+    },
+    {
+      "titulo": "Concordância no grupo nominal",
+      "texto": "Quando trocamos a locução adjetiva por um **adjetivo**, ele concorda em gênero e número com o substantivo. Substantivo é o nome do ser ou objeto. Assim, 'exames de rim' vira 'exames renais' e 'criação de abelha' vira 'criação apícola'.",
+      "exemplo": "A saúde bucal importa e os cuidados nasais ajudam na respiração."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que locução adjetiva junta preposição e substantivo com valor de adjetivo, como 'de anjo' = 'angelical'.",
+    "Confira os pares do corpo: capilar (cabelo), renal (rim), hepático (fígado), nasal (nariz), cardíaco (coração), bucal/oral (boca), gutural (garganta) e umbilical (umbigo).",
+    "Confira os pares de animais: felino (gato), suíno (porco), bovino (boi), canino (cão), písceo (peixe), columbino (pombo), leonino (leão), apícola (abelha), galináceo (galinha) e equino (cavalo).",
+    "Ajuste o singular, o plural, o masculino e o feminino quando trocar a locução pelo adjetivo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Locução adjetiva",
+      "significado": "Expressão com preposição e substantivo que funciona como um adjetivo, como 'de anjo' em 'amor de anjo'."
+    },
+    {
+      "termo": "Adjetivo correspondente",
+      "significado": "Adjetivo que resume o sentido de uma locução adjetiva, como 'felino' para 'de gato'."
+    },
+    {
+      "termo": "Preposição",
+      "significado": "Palavra de ligação, como 'de', que ajuda a formar a locução adjetiva."
+    },
+    {
+      "termo": "Concordância nominal",
+      "significado": "Adaptação do adjetivo ao gênero e ao número do substantivo que ele acompanha."
+    }
+  ],
+  "resumao": [
+    "Locução adjetiva é uma expressão com valor de adjetivo, como 'amor de anjo' = 'angelical'.",
+    "De cabelo → capilar; de rim → renal; de fígado → hepático; de nariz → nasal.",
+    "De coração → cardíaco; de boca → bucal ou oral; de garganta → gutural; de umbigo → umbilical.",
+    "De gato → felino; de porco → suíno; de boi → bovino; de cão → canino.",
+    "Peixe → písceo; pombo → columbino; leão → leonino; abelha → apícola; galinha → galináceo; cavalo → equino."
+  ],
+  "questoes": [
+    {
+      "id": "lp-locucao-adjetiva-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual adjetivo corresponde à locução adjetiva 'de anjo' em 'amor de anjo'?",
+      "alternativas": [
+        "angelical",
+        "canino",
+        "bovino",
+        "nasal"
+      ],
+      "porque": [
+        "Canino refere-se a cão, não a anjo.",
+        "Bovino refere-se a boi, não a anjo.",
+        "Nasal refere-se a nariz, não a anjo."
+      ],
+      "explicacao": "A locução 'de anjo' equivale ao adjetivo 'angelical'. Reconhecer essas equivalências ajuda na leitura e na escrita.",
+      "dica": "Pense na palavra ligada à ideia de anjo."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q02",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "A expressão 'de gato' corresponde ao adjetivo 'felino'.",
+      "resposta": true,
+      "explicacao": "Correto. 'Felino' é o adjetivo correspondente à locução 'de gato'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "A locução 'de cão' corresponde ao adjetivo ___.",
+      "alternativas": [
+        "canino",
+        "suíno",
+        "equino"
+      ],
+      "explicacao": "O adjetivo correspondente a 'de cão' é 'canino'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual locução adjetiva corresponde ao adjetivo 'capilar'?",
+      "alternativas": [
+        "de cabelo",
+        "de rim",
+        "de fígado",
+        "de boca"
+      ],
+      "porque": [
+        "De rim corresponde a renal.",
+        "De fígado corresponde a hepático.",
+        "De boca corresponde a bucal ou oral."
+      ],
+      "explicacao": "O adjetivo 'capilar' liga-se a 'de cabelo'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q05",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "O adjetivo 'renal' corresponde à expressão 'de rim'.",
+      "resposta": true,
+      "explicacao": "Sim. 'Renal' é o adjetivo ligado ao rim."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "A expressão 'de boi' corresponde ao adjetivo ___.",
+      "alternativas": [
+        "bovino",
+        "felino",
+        "apícola"
+      ],
+      "explicacao": "O adjetivo correspondente a 'de boi' é 'bovino'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual par relaciona corretamente o animal ao adjetivo?",
+      "alternativas": [
+        "abelha → apícola",
+        "abelha → equino",
+        "cavalo → písceo",
+        "leão → columbino"
+      ],
+      "porque": [
+        "Cavalo liga-se a equino, não a abelha.",
+        "Písceo liga-se a peixe, não a cavalo.",
+        "Columbino liga-se a pombo, não a leão."
+      ],
+      "explicacao": "Abelha corresponde a 'apícola', cavalo a 'equino', peixe a 'písceo' e pombo a 'columbino'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q08",
+      "tipo": "vf",
+      "habilidade": "EF04LP07",
+      "nivel": 1,
+      "afirmacao": "Na expressão 'cuidado bucal', o adjetivo 'bucal' concorda no singular com 'cuidado'.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. 'Bucal' (ou 'oral') refere-se à boca e concorda com 'cuidado'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "O adjetivo 'hepático' relaciona-se à expressão 'de ___'.",
+      "alternativas": [
+        "fígado",
+        "nariz",
+        "umbigo"
+      ],
+      "explicacao": "'Hepático' corresponde a 'de fígado'; 'nasal' refere-se a nariz e 'umbilical' a umbigo."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Qual adjetivo corresponde à locução 'de garganta'?",
+      "alternativas": [
+        "gutural",
+        "cardíaco",
+        "nasal",
+        "suíno"
+      ],
+      "porque": [
+        "Cardíaco refere-se a coração.",
+        "Nasal refere-se a nariz.",
+        "Suíno refere-se a porco."
+      ],
+      "explicacao": "O adjetivo correspondente a 'de garganta' é 'gutural'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q11",
+      "tipo": "ligar",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Ligue cada expressão à palavra correspondente:",
+      "pares": [
+        [
+          "de nariz",
+          "nasal"
+        ],
+        [
+          "de coração",
+          "cardíaco"
+        ],
+        [
+          "de umbigo",
+          "umbilical"
+        ],
+        [
+          "de boca",
+          "bucal ou oral"
+        ]
+      ],
+      "explicacao": "Cada locução ligada ao corpo tem seu adjetivo próprio na língua portuguesa."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q12",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "afirmacao": "A palavra 'suíno' corresponde à expressão 'de porco'.",
+      "resposta": true,
+      "explicacao": "Correto. 'Suíno' é o adjetivo associado a 'de porco'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Qual é o adjetivo ligado a 'peixe'?",
+      "alternativas": [
+        "písceo",
+        "columbino",
+        "leonino",
+        "galináceo"
+      ],
+      "porque": [
+        "Columbino refere-se a pombo.",
+        "Leonino refere-se a leão.",
+        "Galináceo refere-se a galinha."
+      ],
+      "explicacao": "O adjetivo ligado a peixe é 'písceo'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "A palavra 'columbino' relaciona-se ao animal ___.",
+      "alternativas": [
+        "pombo",
+        "leão",
+        "cavalo"
+      ],
+      "explicacao": "'Columbino' é o adjetivo ligado a pombo."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Ligue cada animal ao seu adjetivo:",
+      "pares": [
+        [
+          "leão",
+          "leonino"
+        ],
+        [
+          "galinha",
+          "galináceo"
+        ],
+        [
+          "cavalo",
+          "equino"
+        ]
+      ],
+      "explicacao": "Leão liga-se a leonino, galinha a galináceo e cavalo a equino."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q16",
+      "tipo": "vf",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "afirmacao": "Ao trocar 'cuidados de nariz' por adjetivo no plural, podemos escrever 'cuidados nasais'.",
+      "resposta": true,
+      "explicacao": "Sim. 'Nasais' concorda no masculino plural com 'cuidados'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "Coloque as palavras em ordem para formar um grupo nominal com locução adjetiva:",
+      "itens": [
+        "o",
+        "amor",
+        "de",
+        "anjo"
+      ],
+      "explicacao": "A expressão 'o amor de anjo' reúne artigo, substantivo e locução adjetiva ('de anjo')."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 3,
+      "enunciado": "Qual alternativa reúne apenas adjetivos ligados a animais?",
+      "alternativas": [
+        "felino, canino e equino",
+        "renal, nasal e bucal",
+        "bovino, cardíaco e oral",
+        "capilar, hepático e umbilical"
+      ],
+      "porque": [
+        "Renal, nasal e bucal referem-se a partes do corpo.",
+        "Cardíaco e oral referem-se a partes do corpo.",
+        "Capilar, hepático e umbilical referem-se a partes do corpo."
+      ],
+      "explicacao": "Felino (gato), canino (cão) e equino (cavalo) são adjetivos ligados a animais."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "A expressão 'exames de rim' pode ser substituída por 'exames ___'.",
+      "alternativas": [
+        "renais",
+        "renal",
+        "hepáticos"
+      ],
+      "explicacao": "Como 'exames' está no plural, o adjetivo 'renal' vai para o plural como 'renais'."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF03LP09",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para identificar uma locução adjetiva na frase:",
+      "itens": [
+        "Localize o substantivo que recebe a característica.",
+        "Veja se há uma expressão com preposição e substantivo logo após ele.",
+        "Descubra qual adjetivo expressa a mesma ideia."
+      ],
+      "explicacao": "Achar o substantivo, identificar a expressão com preposição e buscar o adjetivo correspondente facilita a análise."
+    }
+  ]
+}

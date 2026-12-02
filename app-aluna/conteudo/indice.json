@@ -1,4 +1,16 @@
 {
+  "lp-adjetivos-patrios": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "lp-am-ao": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "lp-locucao-adjetiva": {
+    "revisada": false,
+    "questoes": 20
+  },
   "lp-pronomes-obliquos": {
     "revisada": false,
     "questoes": 20

@@ -1,0 +1,375 @@
+{
+  "id": "lp-adjetivos-patrios",
+  "materia": "portugues",
+  "titulo": "Adjetivos pátrios",
+  "habilidades": [
+    "EF03LP09",
+    "EF04LP07"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como indicar a origem e o lugar de pessoas e coisas com os adjetivos pátrios!",
+  "objetivos": [
+    "Vou aprender o que são adjetivos pátrios ou gentílicos e como eles indicam lugar e origem.",
+    "Vou aprender a formar adjetivos pátrios de países, estados e cidades.",
+    "Vou aprender a evitar confusões comuns como paulistano e paulista, ou carioca e fluminense."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são adjetivos pátrios ou gentílicos",
+      "texto": "Os **adjetivos pátrios** ou gentílicos indicam lugar, origem, nacionalidade ou procedência. Adjetivo é a palavra que dá característica ou qualidade a um substantivo. Por exemplo, 'bandeira brasileira' mostra que a bandeira é do Brasil.",
+      "exemplo": "Bandeira brasileira, comida portuguesa e ritmo africano."
+    },
+    {
+      "titulo": "Países e estados brasileiros",
+      "texto": "A **procedência** pode ser de um país ou de um estado. Carro da Alemanha é carro alemão; música do Chile é música chilena; acarajé da Bahia é acarajé baiano. Já quem nasce em Goiás é goiano, no Rio Grande do Sul é gaúcho ou sul-rio-grandense, e no Espírito Santo é capixaba ou espírito-santense.",
+      "exemplo": "Ritmo africano, acarajé baiano e queijo goiano."
+    },
+    {
+      "titulo": "Cidades e estados: atenção às diferenças",
+      "texto": "É importante diferenciar o **adjetivo pátrio do município** do **adjetivo do estado**. Quem nasce na cidade de São Paulo é paulistano; quem nasce no estado de São Paulo é paulista. Quem nasce na cidade do Rio de Janeiro é carioca; quem nasce no estado do Rio de Janeiro é fluminense.",
+      "exemplo": "A cidade de São Paulo tem moradores paulistanos; o estado é paulista."
+    },
+    {
+      "titulo": "Casos especiais como Salvador e Goiânia",
+      "texto": "Alguns lugares têm **nomes próprios específicos** para quem nasce neles. Quem nasce em Goiânia é goianiense. Quem nasce em Salvador, capital da Bahia, é soteropolitano, e não 'salvadorenho' nem 'salvadorês'.",
+      "exemplo": "A festa soteropolitana acontece em Salvador, na Bahia."
+    },
+    {
+      "titulo": "Concordância no grupo nominal",
+      "texto": "O adjetivo pátrio concorda em gênero e número com o **substantivo** e o artigo que o acompanham. Substantivo é a palavra que dá nome a seres, lugares e coisas. Dizemos 'a menina brasileira' ou 'as meninas brasileiras' para manter a frase harmônica.",
+      "exemplo": "A música chilena tocou na festa e as danças gaúchas encantaram a turma."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Não confunda paulistano (cidade de São Paulo) com paulista (estado de São Paulo).",
+    "Não confunda carioca (cidade do Rio de Janeiro) com fluminense (estado do Rio de Janeiro).",
+    "Lembre-se de que quem nasce em Salvador é soteropolitano.",
+    "Atenção: 'santista' é de Santos (SP), e não do Espírito Santo (que é capixaba ou espírito-santense)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Adjetivo pátrio",
+      "significado": "Adjetivo ou gentílico que indica lugar de origem, nacionalidade ou procedência."
+    },
+    {
+      "termo": "Gentílico",
+      "significado": "Outro nome dado ao adjetivo pátrio que indica a origem de alguém ou de algo."
+    },
+    {
+      "termo": "Soteropolitano",
+      "significado": "Adjetivo pátrio de quem nasce em Salvador, capital da Bahia."
+    },
+    {
+      "termo": "Concordância nominal",
+      "significado": "Adaptação do adjetivo ao gênero (masculino/feminino) e ao número (singular/plural) do substantivo."
+    }
+  ],
+  "resumao": [
+    "Adjetivos pátrios indicam lugar, origem, nacionalidade ou procedência.",
+    "Alemanha → alemão; Portugal → português/portuguesa; Chile → chileno/chilena; Bahia → baiano/baiana.",
+    "Salvador → soteropolitano; Goiânia → goianiense; Goiás → goiano.",
+    "Paulistano é da cidade de São Paulo e paulista é do estado.",
+    "Carioca é da cidade do Rio de Janeiro e fluminense é do estado."
+  ],
+  "questoes": [
+    {
+      "id": "lp-adjetivos-patrios-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual é o adjetivo pátrio correspondente a 'comida de Portugal'?",
+      "alternativas": [
+        "comida portuguesa",
+        "comida alemã",
+        "comida chilena",
+        "comida baiana"
+      ],
+      "porque": [
+        "Alemã indica origem da Alemanha, não de Portugal.",
+        "Chilena indica origem do Chile, não de Portugal.",
+        "Baiana indica origem da Bahia, não de Portugal."
+      ],
+      "explicacao": "A expressão 'comida de Portugal' corresponde ao adjetivo pátrio 'portuguesa', concordando no feminino com 'comida'.",
+      "dica": "Pense na palavra ligada ao país Portugal."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q02",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "Na expressão 'bandeira brasileira', o adjetivo 'brasileira' indica a origem ou nacionalidade da bandeira.",
+      "resposta": true,
+      "explicacao": "Correto. 'Brasileira' é um adjetivo pátrio que mostra que a bandeira é do Brasil."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "O carro que veio da Alemanha é um carro ___.",
+      "alternativas": [
+        "alemão",
+        "chileno",
+        "baiano"
+      ],
+      "explicacao": "Quem ou o que vem da Alemanha recebe o adjetivo pátrio 'alemão'."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual é o adjetivo pátrio para 'música do Chile'?",
+      "alternativas": [
+        "música chilena",
+        "música africana",
+        "música portuguesa",
+        "música baiana"
+      ],
+      "porque": [
+        "Africana refere-se à África, não ao Chile.",
+        "Portuguesa refere-se a Portugal, não ao Chile.",
+        "Baiana refere-se à Bahia, não ao Chile."
+      ],
+      "explicacao": "A música originária do Chile é chamada de 'música chilena', com concordância no feminino singular."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q05",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "O adjetivo pátrio de quem nasce em Salvador é soteropolitano.",
+      "resposta": true,
+      "explicacao": "Sim. Quem nasce em Salvador, na Bahia, é soteropolitano."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF04LP07",
+      "nivel": 1,
+      "enunciado": "O acarajé típico da Bahia é o acarajé ___.",
+      "alternativas": [
+        "baiano",
+        "paulistano",
+        "gaúcho"
+      ],
+      "explicacao": "A procedência da Bahia dá o adjetivo pátrio 'baiano', concordando no masculino singular com 'acarajé'."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Como chamamos quem nasce em Goiânia?",
+      "alternativas": [
+        "goianiense",
+        "goiano",
+        "capixaba",
+        "soteropolitano"
+      ],
+      "porque": [
+        "Goiano refere-se ao estado de Goiás, não ao município de Goiânia.",
+        "Capixaba refere-se ao Espírito Santo.",
+        "Soteropolitano refere-se a Salvador."
+      ],
+      "explicacao": "Quem nasce na cidade de Goiânia é goianiense; já quem nasce no estado de Goiás é goiano."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q08",
+      "tipo": "vf",
+      "habilidade": "EF04LP07",
+      "nivel": 1,
+      "afirmacao": "Na frase 'As meninas brasileiras cantaram', o adjetivo 'brasileiras' concorda no plural e no feminino com 'As meninas'.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O artigo, o substantivo e o adjetivo concordam no feminino plural."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Quem nasce no estado do Espírito Santo é chamado de ___.",
+      "alternativas": [
+        "capixaba",
+        "santista",
+        "carioca"
+      ],
+      "explicacao": "Quem nasce no Espírito Santo é capixaba (ou espírito-santense). 'Santista' é de Santos, em São Paulo."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Qual dupla mostra a diferença entre município e estado de São Paulo?",
+      "alternativas": [
+        "paulistano (município) e paulista (estado)",
+        "carioca (município) e goiano (estado)",
+        "baiano (município) e capixaba (estado)",
+        "gaúcho (município) e chileno (estado)"
+      ],
+      "porque": [
+        "Carioca é da cidade do Rio de Janeiro e goiano é do estado de Goiás.",
+        "Baiano é da Bahia e capixaba é do Espírito Santo.",
+        "Gaúcho é do Rio Grande do Sul e chileno é do Chile."
+      ],
+      "explicacao": "Paulistano indica quem nasce na cidade de São Paulo, enquanto paulista indica quem nasce no estado de São Paulo."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q11",
+      "tipo": "ligar",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Ligue cada lugar ao seu adjetivo pátrio:",
+      "pares": [
+        [
+          "Salvador",
+          "soteropolitano"
+        ],
+        [
+          "Goiânia",
+          "goianiense"
+        ],
+        [
+          "Goiás",
+          "goiano"
+        ],
+        [
+          "Rio Grande do Sul",
+          "gaúcho"
+        ]
+      ],
+      "explicacao": "Cada lugar tem seu adjetivo pátrio próprio. Associar nome e origem ajuda a não errar na prova."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q12",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "afirmacao": "A palavra 'santista' é o adjetivo pátrio correto para quem nasce no Espírito Santo.",
+      "resposta": false,
+      "explicacao": "Não. 'Santista' refere-se a Santos (SP); quem nasce no Espírito Santo é capixaba ou espírito-santense."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q13",
+      "tipo": "multipla",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "enunciado": "Qual grupo nominal está com a concordância correta?",
+      "alternativas": [
+        "os ritmos africanos",
+        "as música chilena",
+        "o bandeira brasileira",
+        "os comida portuguesa"
+      ],
+      "porque": [
+        "Em 'as música chilena', falta concordância no plural entre o artigo e o substantivo.",
+        "Em 'o bandeira brasileira', o artigo masculino não concorda com 'bandeira' e 'brasileira'.",
+        "Em 'os comida portuguesa', o artigo masculino plural não concorda com 'comida portuguesa'."
+      ],
+      "explicacao": "Em 'os ritmos africanos', o artigo, o substantivo e o adjetivo pátrio concordam no masculino plural."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Quem nasce na cidade do Rio de Janeiro é ___.",
+      "alternativas": [
+        "carioca",
+        "fluminense",
+        "paulistano"
+      ],
+      "explicacao": "Carioca é quem nasce na cidade do Rio de Janeiro; fluminense é quem nasce no estado."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Ligue cada expressão à origem correspondente:",
+      "pares": [
+        [
+          "ritmo africano",
+          "África"
+        ],
+        [
+          "comida portuguesa",
+          "Portugal"
+        ],
+        [
+          "música chilena",
+          "Chile"
+        ]
+      ],
+      "explicacao": "Cada adjetivo pátrio indica a procedência do substantivo a que se refere."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q16",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "afirmacao": "Quem nasce no estado de São Paulo é paulista, mas quem nasce na capital paulista é paulistano.",
+      "resposta": true,
+      "explicacao": "Sim. Essa distinção separa o adjetivo do estado (paulista) do adjetivo do município (paulistano)."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "Coloque as palavras em ordem para formar um grupo nominal com concordância no feminino singular:",
+      "itens": [
+        "a",
+        "música",
+        "chilena"
+      ],
+      "explicacao": "O artigo 'a', o substantivo 'música' e o adjetivo pátrio 'chilena' concordam no feminino singular."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 3,
+      "enunciado": "Por que não devemos dizer 'salvadorenho' para quem nasce em Salvador?",
+      "alternativas": [
+        "Porque o adjetivo pátrio de Salvador é soteropolitano.",
+        "Porque Salvador não fica na Bahia.",
+        "Porque o adjetivo de Salvador é goianiense.",
+        "Porque cidades não têm adjetivo pátrio."
+      ],
+      "porque": [
+        "Salvador é a capital da Bahia.",
+        "Goianiense refere-se a Goiânia, não a Salvador.",
+        "Municípios e cidades têm adjetivos pátrios próprios."
+      ],
+      "explicacao": "Quem nasce em Salvador é soteropolitano; usar 'salvadorenho' é um erro comum evitado na prova."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "As festas ___ reuniram famílias no Rio Grande do Sul.",
+      "alternativas": [
+        "gaúchas",
+        "gaúcho",
+        "capixabas"
+      ],
+      "explicacao": "Como 'As festas' está no feminino plural, o adjetivo pátrio concorda como 'gaúchas'."
+    },
+    {
+      "id": "lp-adjetivos-patrios-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "Coloque as palavras em ordem para formar um grupo nominal com concordância no masculino singular:",
+      "itens": [
+        "o",
+        "acarajé",
+        "baiano"
+      ],
+      "explicacao": "O artigo 'o', o substantivo 'acarajé' e o adjetivo pátrio 'baiano' concordam no masculino singular."
+    }
+  ]
+}

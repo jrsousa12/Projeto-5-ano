@@ -1,0 +1,377 @@
+{
+  "id": "lp-am-ao",
+  "materia": "portugues",
+  "titulo": "Uso de AM e ÃO",
+  "habilidades": [
+    "EF05LP01",
+    "EF05LP05"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir quando escrever AM para o passado e ÃO para o futuro!",
+  "objetivos": [
+    "Vou aprender a escrever verbos terminados em -am para indicar o passado.",
+    "Vou aprender a escrever verbos terminados em -ão para indicar o futuro.",
+    "Vou aprender a usar palavras de tempo como ontem e amanhã para escolher entre -am e -ão."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Terminação AM indica passado",
+      "texto": "Quando o verbo no final da frase termina em **-am**, ele indica um fato que já aconteceu no passado. Passado é o tempo do que já ocorreu antes de agora. Na fala, o som final pode lembrar o til, mas a escrita correta com -am marca o passado.",
+      "exemplo": "Paulo e Cláudio pescaram poucos peixes ontem."
+    },
+    {
+      "titulo": "Terminação ÃO indica futuro",
+      "texto": "Quando a palavra no final da frase termina em **-ão**, ela indica uma ação que ainda vai acontecer no futuro. Futuro é o tempo do que ainda está por vir. O acento til no -ão mostra que a ação ainda vai ocorrer.",
+      "exemplo": "Os monitores nos acompanharão amanhã."
+    },
+    {
+      "titulo": "Dica das palavras de tempo",
+      "texto": "As **palavras de tempo** na frase dão pistas importantes para a escrita. Palavras como ontem, antes ou na semana passada apontam para o passado com -am. Já palavras como amanhã, depois ou na próxima aula apontam para o futuro com -ão.",
+      "exemplo": "Ontem elas bateram a porta; amanhã elas abrirão a janela."
+    },
+    {
+      "titulo": "Comparando -am e -ão no dia a dia",
+      "texto": "Observar o **sentido da frase** evita trocar -am por -ão na hora da prova. Se o grupo já realizou a atividade, usamos -am. Se o grupo ainda vai realizar a atividade, usamos -ão.",
+      "exemplo": "Eles chegaram cedo ontem e chegarão pontuais amanhã."
+    },
+    {
+      "titulo": "Atenção ao final das frases",
+      "texto": "Muitos verbos terminados em **-am** ou **-ão** aparecem no plural acompanhando grupos de pessoas. Conferir quando a ação acontece ajuda a grafar a terminação certa sem dúvida.",
+      "exemplo": "Lucas, Daniel e Carol chegaram atrasados na aula passada."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que verbos terminados em -am indicam passado e terminados em -ão indicam futuro.",
+    "Use palavras como 'ontem' para confirmar o passado (-am) e 'amanhã' para confirmar o futuro (-ão).",
+    "Não confunda o som final na fala com a escrita certa na prova.",
+    "Leia a frase inteira para saber se a ação já aconteceu ou ainda vai acontecer."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Terminação -am",
+      "significado": "Final de verbo que indica passado, usado quando a ação já aconteceu."
+    },
+    {
+      "termo": "Terminação -ão",
+      "significado": "Final de verbo que indica futuro, usado quando a ação ainda vai acontecer."
+    },
+    {
+      "termo": "Passado",
+      "significado": "Tempo verbal que mostra ações já realizadas antes do momento atual."
+    },
+    {
+      "termo": "Futuro",
+      "significado": "Tempo verbal que mostra ações que ainda vão ocorrer."
+    },
+    {
+      "termo": "Palavras de tempo",
+      "significado": "Expressões como ontem e amanhã que ajudam a identificar o tempo da frase."
+    }
+  ],
+  "resumao": [
+    "Verbos terminados em -am indicam passado.",
+    "Verbos terminados em -ão indicam futuro.",
+    "A palavra 'ontem' ajuda a reconhecer o passado com -am.",
+    "A palavra 'amanhã' ajuda a reconhecer o futuro com -ão.",
+    "Conferir o tempo da frase evita trocar -am por -ão."
+  ],
+  "questoes": [
+    {
+      "id": "lp-am-ao-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Qual terminação verbal indica o passado na escrita?",
+      "alternativas": [
+        "-am",
+        "-ão",
+        "-ei",
+        "-ará"
+      ],
+      "porque": [
+        "A terminação -ão indica o futuro, não o passado.",
+        "A terminação -ei não é o padrão em -am para o passado no plural.",
+        "A terminação -ará indica futuro do presente no singular."
+      ],
+      "explicacao": "Quando a palavra verbal termina em -am, ela indica passado. Essa regra ajuda a escrever corretamente na prova.",
+      "dica": "Pense no final usado quando a ação já aconteceu."
+    },
+    {
+      "id": "lp-am-ao-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "afirmacao": "Quando a palavra verbal termina em -ão, ela indica o futuro.",
+      "resposta": true,
+      "explicacao": "Correto. A terminação -ão marca ações que ainda vão acontecer no futuro."
+    },
+    {
+      "id": "lp-am-ao-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Paulo e Cláudio pescar___ poucos peixes ontem.",
+      "alternativas": [
+        "am",
+        "ão",
+        "em"
+      ],
+      "explicacao": "A palavra 'ontem' mostra que a ação já aconteceu no passado, por isso escrevemos 'pescaram' com -am."
+    },
+    {
+      "id": "lp-am-ao-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual frase indica uma ação no futuro?",
+      "alternativas": [
+        "Os monitores nos acompanharão amanhã.",
+        "Elas bateram a porta ontem.",
+        "Vocês andaram muito no parque.",
+        "Eles chegaram depois da aula."
+      ],
+      "porque": [
+        "Bateram termina em -am e indica o passado.",
+        "Andaram termina em -am e indica o passado.",
+        "Chegaram termina em -am e indica o passado."
+      ],
+      "explicacao": "A forma 'acompanharão' termina em -ão e vem com 'amanhã', indicando o futuro."
+    },
+    {
+      "id": "lp-am-ao-q05",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Vocês andaram muito', o verbo 'andaram' indica o passado.",
+      "resposta": true,
+      "explicacao": "Sim. A terminação -am em 'andaram' mostra que a ação aconteceu no passado."
+    },
+    {
+      "id": "lp-am-ao-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Aqueles que terminarem esta atividade poder___ ir para o recreio.",
+      "alternativas": [
+        "ão",
+        "am",
+        "em"
+      ],
+      "explicacao": "A ação de ir para o recreio ainda vai acontecer após terminar a atividade, indicando o futuro com -ão em 'poderão'."
+    },
+    {
+      "id": "lp-am-ao-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Qual palavra de tempo costuma acompanhar verbos terminados em -am?",
+      "alternativas": [
+        "ontem",
+        "amanhã",
+        "depois de amanhã",
+        "na próxima semana"
+      ],
+      "porque": [
+        "Amanhã aponta para o futuro, associado à terminação -ão.",
+        "Depois de amanhã indica um momento futuro.",
+        "Na próxima semana indica tempo futuro."
+      ],
+      "explicacao": "A palavra 'ontem' ajuda a identificar o passado, combinando com verbos terminados em -am."
+    },
+    {
+      "id": "lp-am-ao-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Por que aquelas crianças não comeram a salada?', o verbo 'comeram' está no passado.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. 'Comeram' termina em -am e refere-se a uma ação no passado."
+    },
+    {
+      "id": "lp-am-ao-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Onde vocês estav___ quando nós chegamos?",
+      "alternativas": [
+        "am",
+        "ão",
+        "em"
+      ],
+      "explicacao": "A frase pergunta sobre um momento passado ('quando nós chegamos'), por isso usamos 'estavam' com -am."
+    },
+    {
+      "id": "lp-am-ao-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "Por que 'correrão' leva til no final?",
+      "alternativas": [
+        "Porque termina em -ão e indica o futuro.",
+        "Porque termina em -am e indica o passado.",
+        "Porque é uma palavra no presente.",
+        "Porque não é um verbo."
+      ],
+      "porque": [
+        "Correrão não é passado; o passado seria 'correram' com -am.",
+        "Não indica o presente.",
+        "Correrão é um verbo flexionado no futuro."
+      ],
+      "explicacao": "A terminação -ão marca o futuro do verbo correr, mostrando que a ação ainda vai acontecer."
+    },
+    {
+      "id": "lp-am-ao-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada verbo à palavra de tempo que combina com ele:",
+      "pares": [
+        [
+          "pescaram",
+          "ontem"
+        ],
+        [
+          "acompanharão",
+          "amanhã"
+        ],
+        [
+          "chegaram",
+          "na aula passada"
+        ],
+        [
+          "poderão",
+          "na próxima semana"
+        ]
+      ],
+      "explicacao": "Verbos em -am combinam com palavras de passado (ontem, na aula passada) e verbos em -ão combinam com palavras de futuro (amanhã, na próxima semana)."
+    },
+    {
+      "id": "lp-am-ao-q12",
+      "tipo": "vf",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Amanhã as meninas cantarão no coral', a terminação -ão indica passado.",
+      "resposta": false,
+      "explicacao": "Não. A terminação -ão em 'cantarão' indica o futuro, reforçado pela palavra 'Amanhã'."
+    },
+    {
+      "id": "lp-am-ao-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Qual forma completa corretamente: 'Lucas, Daniel e Carol chegar___ atrasados outra vez'?",
+      "alternativas": [
+        "am",
+        "ão",
+        "em"
+      ],
+      "porque": [
+        "Com -ão indicaria futuro, o que não combina com o fato já ocorrido.",
+        "A terminação -em não é a forma correta aqui."
+      ],
+      "explicacao": "A frase relata um fato ocorrido, então 'chegaram' termina em -am, indicando o passado."
+    },
+    {
+      "id": "lp-am-ao-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "A palavra 'amanhã' ajuda a identificar o tempo ___, ligado à terminação -ão.",
+      "alternativas": [
+        "futuro",
+        "passado",
+        "presente"
+      ],
+      "explicacao": "Palavras como 'amanhã' indicam o tempo futuro, que aparece em verbos terminados em -ão."
+    },
+    {
+      "id": "lp-am-ao-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "Ligue cada pista de tempo a um verbo que combina com ela:",
+      "pares": [
+        [
+          "ontem",
+          "brincaram"
+        ],
+        [
+          "amanhã",
+          "brincarão"
+        ],
+        [
+          "na semana passada",
+          "chegaram"
+        ]
+      ],
+      "explicacao": "As expressões de tempo orientam se a ação já passou (-am) ou ainda vai acontecer (-ão)."
+    },
+    {
+      "id": "lp-am-ao-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "A palavra 'ontem' é uma pista de tempo que ajuda a escolher -am em vez de -ão.",
+      "resposta": true,
+      "explicacao": "Sim. 'Ontem' aponta para o passado, onde usamos a terminação -am."
+    },
+    {
+      "id": "lp-am-ao-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP01",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para decidir entre -am e -ão ao escrever um verbo:",
+      "itens": [
+        "Leia a frase completa e observe as palavras de tempo.",
+        "Identifique se a ação já aconteceu no passado ou ainda vai acontecer no futuro.",
+        "Escreva -am para o passado ou -ão para o futuro."
+      ],
+      "explicacao": "Ler a frase inteira e observar o tempo da ação garante escolher entre -am e -ão com segurança."
+    },
+    {
+      "id": "lp-am-ao-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Em qual par de frases o primeiro verbo está no passado (-am) e o segundo no futuro (-ão)?",
+      "alternativas": [
+        "Eles estudaram ontem. Eles estudarão amanhã.",
+        "Eles estudarão ontem. Eles estudaram amanhã.",
+        "Eles estudaram amanhã. Eles estudarão ontem.",
+        "Eles estudam ontem. Eles estudaram amanhã."
+      ],
+      "porque": [
+        "Estudarão indica futuro e não combina com 'ontem'; estudaram indica passado.",
+        "A ordem está trocada em relação ao tempo das palavras.",
+        "Estudam está no presente e não segue a ordem pedida."
+      ],
+      "explicacao": "'Estudaram' termina em -am (passado) e 'estudarão' termina em -ão (futuro), combinando com 'ontem' e 'amanhã'."
+    },
+    {
+      "id": "lp-am-ao-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Ontem os alunos brincaram no pátio e amanhã eles brinc___ na quadra.",
+      "alternativas": [
+        "arão",
+        "aram",
+        "em"
+      ],
+      "explicacao": "Com 'amanhã', a ação ainda vai acontecer (futuro), então escrevemos 'brincarão' com -ão. O 'ontem' pede 'brincaram', com -am."
+    },
+    {
+      "id": "lp-am-ao-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo: primeiro o passado, depois o presente e por fim o futuro:",
+      "itens": [
+        "As meninas pintaram o mural ontem.",
+        "As meninas pintam a parede hoje.",
+        "As meninas pintarão o painel amanhã."
+      ],
+      "explicacao": "Primeiro vem 'pintaram' (-am, passado), depois 'pintam' (presente) e por fim 'pintarão' (-ão, futuro), seguindo a linha do tempo."
+    }
+  ]
+}
