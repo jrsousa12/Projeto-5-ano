@@ -1,0 +1,380 @@
+{
+  "id": "ci-invertebrados",
+  "materia": "ciencias",
+  "titulo": "Animais invertebrados",
+  "habilidades": [
+    "EF03CI06",
+    "EF03CI04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir o mundo incrível dos animais invertebrados que não têm vértebras!",
+  "objetivos": [
+    "Vou aprender o que são animais invertebrados e por que eles existem em maior quantidade que os vertebrados.",
+    "Vou aprender a identificar artrópodes, moluscos, nematódeos, anelídeos e equinodermos.",
+    "Vou aprender a reconhecer características externas e modos de vida desses animais no dia a dia."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são animais invertebrados",
+      "texto": "Os **invertebrados** são animais que não têm vértebras, ou seja, não possuem coluna vertebral nem ossos. Na natureza, existem mais animais invertebrados do que vertebrados. Eles têm formas muito variadas e vivem na terra, dentro do solo, no mar e em outros ambientes.",
+      "exemplo": "Abelha, borboleta, minhoca, polvo e estrela-do-mar são invertebrados."
+    },
+    {
+      "titulo": "Artrópodes: corpo articulado",
+      "texto": "Os **artrópodes** têm corpo articulado, com pernas e antenas. Articulado significa formado por partes ligadas que permitem dobrar e mover. O grupo inclui insetos (como abelha, borboleta e formiga), aracnídeos (como aranha e escorpião) e crustáceos (como siri e camarão).",
+      "exemplo": "A abelha e o siri têm o corpo articulado."
+    },
+    {
+      "titulo": "Moluscos: corpo mole com ou sem concha",
+      "texto": "Os **moluscos** têm corpo mole, geralmente protegido por uma concha, como mariscos, ostras e a tridacna. Alguns moluscos não têm concha, como o polvo e a lesma. A tridacna é um molusco gigante que vive no fundo do mar e tem concha.",
+      "exemplo": "O polvo e a lesma são moluscos sem concha; a ostra tem concha."
+    },
+    {
+      "titulo": "Nematódeos e anelídeos: os vermes",
+      "texto": "Nematódeos e anelídeos têm formato de corpo parecido e são chamados popularmente de **vermes**. Os nematódeos têm corpo cilíndrico com extremidades afiladas (pontas finas), como a lombriga. Os anelídeos têm corpo cilíndrico dividido em anéis, como a minhoca.",
+      "exemplo": "A minhoca tem o corpo dividido em anéis; a lombriga tem pontas afiladas."
+    },
+    {
+      "titulo": "Equinodermos: marinhos com espinhos",
+      "texto": "Os **equinodermos** são exclusivamente marinhos, ou seja, vivem apenas no mar. Seu corpo é geralmente recoberto de espinhos. Exemplos desse grupo são a estrela-do-mar e o ouriço-do-mar.",
+      "exemplo": "A estrela-do-mar e o ouriço-do-mar vivem no mar e têm espinhos."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Invertebrados não têm coluna vertebral, vértebras nem ossos.",
+    "Existem mais animais invertebrados que vertebrados na natureza.",
+    "Nematódeos têm extremidades afiladas (lombriga) e anelídeos têm corpo dividido em anéis (minhoca).",
+    "Equinodermos são exclusivamente marinhos, como estrela-do-mar e ouriço-do-mar."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Invertebrados",
+      "significado": "Animais sem coluna vertebral, sem vértebras e sem ossos."
+    },
+    {
+      "termo": "Artrópodes",
+      "significado": "Animais de corpo articulado com pernas e antenas, como insetos, aracnídeos e crustáceos."
+    },
+    {
+      "termo": "Moluscos",
+      "significado": "Animais de corpo mole, geralmente com concha ou sem concha, como polvo e lesma."
+    },
+    {
+      "termo": "Anelídeos",
+      "significado": "Animais de corpo cilíndrico dividido em anéis, como a minhoca."
+    },
+    {
+      "termo": "Equinodermos",
+      "significado": "Animais exclusivamente marinhos, geralmente recobertos de espinhos."
+    }
+  ],
+  "resumao": [
+    "Invertebrados não têm vértebras, coluna vertebral nem ossos.",
+    "Há mais invertebrados que vertebrados na natureza.",
+    "Artrópodes incluem insetos, aracnídeos e crustáceos.",
+    "Moluscos têm corpo mole, podendo ter concha ou não (como polvo e lesma).",
+    "Nematódeos têm pontas afiladas (lombriga) e anelídeos têm anéis (minhoca).",
+    "Equinodermos são exclusivamente marinhos e geralmente têm espinhos."
+  ],
+  "questoes": [
+    {
+      "id": "ci-invertebrados-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Qual é a característica principal dos animais invertebrados?",
+      "alternativas": [
+        "Não têm vértebras, coluna vertebral nem ossos.",
+        "Têm coluna vertebral e crânio ósseo.",
+        "Vivem apenas dentro de gaiolas.",
+        "São sempre maiores que os elefantes."
+      ],
+      "porque": [
+        "Coluna vertebral e crânio caracterizam os vertebrados.",
+        "Invertebrados vivem em vários ambientes naturais, como solo e mar.",
+        "Muitos invertebrados são pequenos, como formigas e abelhas."
+      ],
+      "explicacao": "Invertebrados são animais que não têm vértebras, coluna vertebral nem ossos.",
+      "dica": "Lembre-se do que falta no corpo dos invertebrados."
+    },
+    {
+      "id": "ci-invertebrados-q02",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "afirmacao": "Na natureza, existem mais animais invertebrados do que vertebrados.",
+      "resposta": true,
+      "explicacao": "Correto. Os invertebrados formam a maior parte das espécies de animais."
+    },
+    {
+      "id": "ci-invertebrados-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Abelha, borboleta, aranha e siri pertencem ao grupo dos ___.",
+      "alternativas": [
+        "artrópodes",
+        "equinodermos",
+        "anelídeos"
+      ],
+      "explicacao": "Esses animais têm corpo articulado e fazem parte do grupo dos artrópodes."
+    },
+    {
+      "id": "ci-invertebrados-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Quais animais são exemplos de moluscos sem concha?",
+      "alternativas": [
+        "Polvo e lesma",
+        "Ostra e marisco",
+        "Estrela-do-mar e ouriço-do-mar",
+        "Abelha e formiga"
+      ],
+      "porque": [
+        "Ostras e mariscos possuem concha.",
+        "Estrela-do-mar e ouriço-do-mar são equinodermos.",
+        "Abelha e formiga são artrópodes insetos."
+      ],
+      "explicacao": "O polvo e a lesma são moluscos de corpo mole que não têm concha."
+    },
+    {
+      "id": "ci-invertebrados-q05",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "afirmacao": "Os equinodermos são animais exclusivamente marinhos.",
+      "resposta": true,
+      "explicacao": "Sim. Equinodermos, como a estrela-do-mar e o ouriço-do-mar, vivem no mar."
+    },
+    {
+      "id": "ci-invertebrados-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "A minhoca tem o corpo cilíndrico dividido em anéis, sendo um ___.",
+      "alternativas": [
+        "anelídeo",
+        "equinodermo",
+        "crustáceo"
+      ],
+      "explicacao": "Animais de corpo cilíndrico dividido em anéis, como a minhoca, são anelídeos."
+    },
+    {
+      "id": "ci-invertebrados-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Qual animal é um exemplo de equinodermo?",
+      "alternativas": [
+        "Estrela-do-mar",
+        "Camarão",
+        "Borboleta",
+        "Minhoca"
+      ],
+      "porque": [
+        "Camarão é um artrópode crustáceo.",
+        "Borboleta é um artrópode inseto.",
+        "Minhoca é um anelídeo."
+      ],
+      "explicacao": "A estrela-do-mar e o ouriço-do-mar são exemplos de equinodermos."
+    },
+    {
+      "id": "ci-invertebrados-q08",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "afirmacao": "A abelha e o siri têm o corpo articulado.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Ambos são artrópodes e apresentam corpo articulado."
+    },
+    {
+      "id": "ci-invertebrados-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Os nematódeos têm corpo cilíndrico com as extremidades ___, como a lombriga.",
+      "alternativas": [
+        "afiladas",
+        "cobertas de penas",
+        "com carapaça"
+      ],
+      "explicacao": "A lombriga é um nematódeo com corpo cilíndrico e extremidades afiladas."
+    },
+    {
+      "id": "ci-invertebrados-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Qual grupo reúne corretamente os três subgrupos dos artrópodes citados no livro?",
+      "alternativas": [
+        "Insetos, aracnídeos e crustáceos",
+        "Peixes, aves e mamíferos",
+        "Anfíbios, répteis e moluscos",
+        "Ostras, polvos e lesmas"
+      ],
+      "porque": [
+        "Peixes, aves, mamíferos, anfíbios e répteis são vertebrados.",
+        "Anfíbios e répteis são vertebrados, enquanto moluscos formam outro grupo.",
+        "Ostras, polvos e lesmas são moluscos."
+      ],
+      "explicacao": "Os artrópodes incluem insetos (abelha, borboleta, formiga), aracnídeos (aranha, escorpião) e crustáceos (siri, camarão)."
+    },
+    {
+      "id": "ci-invertebrados-q11",
+      "tipo": "ligar",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Ligue cada animal ao seu grupo de invertebrados:",
+      "pares": [
+        [
+          "Abelha",
+          "Artrópode"
+        ],
+        [
+          "Polvo",
+          "Molusco"
+        ],
+        [
+          "Minhoca",
+          "Anelídeo"
+        ],
+        [
+          "Ouriço-do-mar",
+          "Equinodermo"
+        ]
+      ],
+      "explicacao": "Associar cada animal ao seu grupo facilita reconhecer suas características."
+    },
+    {
+      "id": "ci-invertebrados-q12",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "afirmacao": "A tridacna é um molusco gigante que vive no fundo do mar e tem concha.",
+      "resposta": true,
+      "explicacao": "Correto. A tridacna é um molusco marinho com concha."
+    },
+    {
+      "id": "ci-invertebrados-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Em qual característica os nematódeos e os anelídeos se diferenciam no material?",
+      "alternativas": [
+        "Nematódeos têm extremidades afiladas; anelídeos têm corpo dividido em anéis.",
+        "Nematódeos têm penas; anelídeos têm escamas.",
+        "Nematódeos têm concha; anelídeos têm bico.",
+        "Não há diferença entre eles."
+      ],
+      "porque": [
+        "Nematódeos e anelídeos não têm penas nem escamas.",
+        "Nematódeos e anelídeos não têm concha nem bico.",
+        "Eles têm diferenças: um tem pontas afiladas e o outro tem o corpo dividido em anéis."
+      ],
+      "explicacao": "A lombriga (nematódeo) tem pontas afiladas, enquanto a minhoca (anelídeo) tem corpo dividido em anéis."
+    },
+    {
+      "id": "ci-invertebrados-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "O corpo dos equinodermos é geralmente recoberto de ___.",
+      "alternativas": [
+        "espinhos",
+        "penas",
+        "pelos"
+      ],
+      "explicacao": "Equinodermos, como estrela-do-mar e ouriço-do-mar, costumam ter corpo recoberto de espinhos."
+    },
+    {
+      "id": "ci-invertebrados-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Ligue cada característica ao grupo correspondente:",
+      "pares": [
+        [
+          "Corpo articulado com pernas e antenas",
+          "Artrópodes"
+        ],
+        [
+          "Corpo mole, com ou sem concha",
+          "Moluscos"
+        ],
+        [
+          "Exclusivamente marinhos com espinhos",
+          "Equinodermos"
+        ]
+      ],
+      "explicacao": "Cada grupo de invertebrados apresenta traços marcantes que ajudam a identificá-lo."
+    },
+    {
+      "id": "ci-invertebrados-q16",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "afirmacao": "Todos os moluscos têm concha dura por fora do corpo.",
+      "resposta": false,
+      "explicacao": "Não. A maioria tem concha, mas existem moluscos sem concha, como o polvo e a lesma."
+    },
+    {
+      "id": "ci-invertebrados-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para identificar um animal invertebrado observado na natureza:",
+      "itens": [
+        "Verificar se o animal não possui vértebras, coluna vertebral nem ossos.",
+        "Observar o ambiente onde vive e o formato do corpo.",
+        "Classificar no grupo correspondente, como artrópode, molusco, anelídeo ou equinodermo."
+      ],
+      "explicacao": "Checar a ausência de vértebras e observar corpo e ambiente ajuda a classificar o invertebrado."
+    },
+    {
+      "id": "ci-invertebrados-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Qual alternativa reúne apenas animais citados como exemplos de artrópodes?",
+      "alternativas": [
+        "Abelha, aranha e camarão",
+        "Polvo, ostra e lesma",
+        "Minhoca, lombriga e estrela-do-mar",
+        "Ouriço-do-mar, marisco e tridacna"
+      ],
+      "porque": [
+        "Polvo, ostra e lesma são moluscos.",
+        "Minhoca é anelídeo, lombriga é nematódeo e estrela-do-mar é equinodermo.",
+        "Ouriço-do-mar é equinodermo, e marisco e tridacna são moluscos."
+      ],
+      "explicacao": "Abelha (inseto), aranha (aracnídeo) e camarão (crustáceo) são artrópodes."
+    },
+    {
+      "id": "ci-invertebrados-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "A ___ é um exemplo de nematódeo citado no livro.",
+      "alternativas": [
+        "lombriga",
+        "minhoca",
+        "estrela-do-mar"
+      ],
+      "explicacao": "A lombriga é exemplo de nematódeo; a minhoca é anelídeo e a estrela-do-mar é equinodermo."
+    },
+    {
+      "id": "ci-invertebrados-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF03CI04",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as ações para estudar um invertebrado no ambiente:",
+      "itens": [
+        "Observar o local onde o animal vive, como solo, terra ou mar.",
+        "Notar como o corpo se move e se protege no ambiente.",
+        "Registrar as características do grupo a que ele pertence."
+      ],
+      "explicacao": "Observar o ambiente, o modo de vida e as características externas ajuda a compreender o animal."
+    }
+  ]
+}

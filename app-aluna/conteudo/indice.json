@@ -86,5 +86,17 @@
   "ci-animais-grupos": {
     "revisada": false,
     "questoes": 20
+  },
+  "ci-cadeia-alimentar": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ci-invertebrados": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ci-vertebrados": {
+    "revisada": false,
+    "questoes": 20
   }
 }

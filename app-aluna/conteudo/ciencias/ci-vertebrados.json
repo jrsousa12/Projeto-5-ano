@@ -1,0 +1,374 @@
+{
+  "id": "ci-vertebrados",
+  "materia": "ciencias",
+  "titulo": "Animais vertebrados",
+  "habilidades": [
+    "EF03CI06",
+    "EF03CI04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos conhecer os animais vertebrados e os cinco grupos: peixes, anfíbios, répteis, aves e mamíferos!",
+  "objetivos": [
+    "Vou aprender o que caracteriza os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.",
+    "Vou aprender as características principais de peixes, anfíbios, répteis, aves e mamíferos.",
+    "Vou aprender a comparar como esses animais respiram, se locomovem e se reproduzem."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são animais vertebrados",
+      "texto": "Os **vertebrados** têm coluna vertebral e crânio. A palavra 'vertebrado' vem de vértebras, os pequenos ossos que formam a coluna vertebral e sustentam o resto do esqueleto. O esqueleto é o conjunto de ossos que sustenta os órgãos e, com os músculos, permite o movimento, e a maioria tem membros.",
+      "exemplo": "O esqueleto de um cavalo mostra coluna vertebral, crânio e membros."
+    },
+    {
+      "titulo": "Peixes e anfíbios",
+      "texto": "Os **peixes** são aquáticos, têm corpo coberto de escamas ou pele lisa, usam nadadeiras, põem ovos sem casca e respiram por brânquias, sem pulmões. Os **anfíbios** (como a perereca) têm pele lisa e escorregadia, vivem na água quando filhotes com brânquias, e na terra quando adultos com pulmões e pele, mas dependem da água para reproduzir-se com ovos sem casca.",
+      "exemplo": "A perereca é um anfíbio; peixes nadam com nadadeiras e respiram por brânquias."
+    },
+    {
+      "titulo": "Répteis e aves",
+      "texto": "Os **répteis** (como o jacaré-de-papo-amarelo) costumam ter corpo com escamas, couraça ou carapaça, vivem em sua maioria na terra, respiram por pulmões e põem ovos com casca. As **aves** (como a gaivota) têm corpo coberto de penas, bico, são bípedes (andam sobre dois pés), respiram por pulmões, põem ovos com casca e a maioria pode voar.",
+      "exemplo": "O jacaré-de-papo-amarelo é um réptil e a gaivota é uma ave."
+    },
+    {
+      "titulo": "Mamíferos",
+      "texto": "Os **mamíferos** têm corpo coberto de pelos, respiram por pulmões, desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes. O ser humano também é um mamífero e mama quando é bebê.",
+      "exemplo": "Cães, gatos e seres humanos são mamíferos que mamam quando filhotes ou bebês."
+    },
+    {
+      "titulo": "Comparando grupos de vertebrados",
+      "texto": "Observar cobertura do corpo, respiração e reprodução ajuda a **comparar** os cinco grupos de vertebrados. Escamas, penas, pelos e pele lisa são pistas importantes na leitura e nas provas.",
+      "exemplo": "Aves têm penas; mamíferos têm pelos; peixes têm brânquias."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Vertebrados têm coluna vertebral e crânio; vértebras formam a coluna vertebral.",
+    "Peixes não têm pulmões e respiram por brânquias; anfíbios adultos respiram por pulmões e pela pele.",
+    "Répteis e aves põem ovos com casca; peixes e anfíbios põem ovos sem casca.",
+    "Mamíferos têm pelos e mamam quando filhotes (o ser humano também mama quando é bebê)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Vertebrados",
+      "significado": "Animais que possuem coluna vertebral e crânio."
+    },
+    {
+      "termo": "Esqueleto",
+      "significado": "Conjunto de ossos que sustenta os órgãos e, junto aos músculos, permite o movimento."
+    },
+    {
+      "termo": "Anfíbios",
+      "significado": "Vertebrados de pele lisa e escorregadia que dependem da água para a reprodução, como a perereca."
+    },
+    {
+      "termo": "Mamíferos",
+      "significado": "Vertebrados com pelos, respiração pulmonar, desenvolvimento interno na fêmea e filhotes que mamam."
+    }
+  ],
+  "resumao": [
+    "Vertebrados têm coluna vertebral e crânio.",
+    "Os cinco grupos de vertebrados são peixes, anfíbios, répteis, aves e mamíferos.",
+    "Peixes respiram por brânquias e usam nadadeiras; anfíbios dependem da água para reproduzir-se.",
+    "Répteis têm escamas, couraça ou carapaça e põem ovos com casca.",
+    "Aves têm penas e bico, são bípedes e põem ovos com casca.",
+    "Mamíferos têm pelos e mamam quando filhotes."
+  ],
+  "questoes": [
+    {
+      "id": "ci-vertebrados-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Qual estrutura todos os animais vertebrados possuem em comum?",
+      "alternativas": [
+        "Coluna vertebral e crânio.",
+        "Penas e bico em todo o corpo.",
+        "Carapaça dura e seis pernas.",
+        "Corpo mole sem nenhum osso."
+      ],
+      "porque": [
+        "Penas e bico são característicos das aves, não de todos os vertebrados.",
+        "Carapaça dura e seis pernas descrevem os insetos, que são invertebrados.",
+        "Corpo mole sem nenhum osso descreve invertebrados, não vertebrados."
+      ],
+      "explicacao": "Os vertebrados apresentam coluna vertebral (formada por vértebras) e crânio.",
+      "dica": "Pense na palavra 'vertebrado' e no conjunto de ossos."
+    },
+    {
+      "id": "ci-vertebrados-q02",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "afirmacao": "O esqueleto é o conjunto de ossos que sustenta os órgãos e, junto com os músculos, permite o movimento.",
+      "resposta": true,
+      "explicacao": "Correto. Ossos e músculos atuam juntos para sustentar o corpo e permitir o movimento."
+    },
+    {
+      "id": "ci-vertebrados-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Os peixes não têm pulmões e respiram por ___.",
+      "alternativas": [
+        "brânquias",
+        "penas",
+        "carapaças"
+      ],
+      "explicacao": "Os peixes são aquáticos, não têm pulmões e respiram por brânquias."
+    },
+    {
+      "id": "ci-vertebrados-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "Qual grupo de vertebrados tem corpo coberto de penas e bico?",
+      "alternativas": [
+        "Aves",
+        "Peixes",
+        "Mamíferos",
+        "Anfíbios"
+      ],
+      "porque": [
+        "Peixes têm escamas ou pele lisa e nadadeiras.",
+        "Mamíferos têm pelos e mamam quando filhotes.",
+        "Anfíbios têm pele lisa e escorregadia."
+      ],
+      "explicacao": "As aves têm corpo coberto de penas, bico e costumam ser bípedes."
+    },
+    {
+      "id": "ci-vertebrados-q05",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "afirmacao": "Os mamíferos desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes.",
+      "resposta": true,
+      "explicacao": "Sim. Essa é uma marca dos mamíferos, incluindo o ser humano quando bebê."
+    },
+    {
+      "id": "ci-vertebrados-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "enunciado": "A ___ é um exemplo de anfíbio que depende da água para a reprodução.",
+      "alternativas": [
+        "perereca",
+        "gaivota",
+        "cavalo"
+      ],
+      "explicacao": "A perereca é um anfíbio; anfíbios põem ovos sem casca na água."
+    },
+    {
+      "id": "ci-vertebrados-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "enunciado": "O que significa dizer que as aves são bípedes?",
+      "alternativas": [
+        "Que andam sobre dois pés.",
+        "Que vivem apenas debaixo da terra.",
+        "Que não têm ossos no corpo.",
+        "Que respiram por brânquias."
+      ],
+      "porque": [
+        "Bípede refere-se a andar sobre dois pés, não a viver debaixo da terra.",
+        "Aves são vertebrados e têm ossos.",
+        "Aves respiram por pulmões, não por brânquias."
+      ],
+      "explicacao": "Ser bípede significa andar sobre dois pés."
+    },
+    {
+      "id": "ci-vertebrados-q08",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "afirmacao": "O jacaré-de-papo-amarelo é um exemplo de réptil citado no livro.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O jacaré-de-papo-amarelo pertence ao grupo dos répteis."
+    },
+    {
+      "id": "ci-vertebrados-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Os répteis podem ter corpo coberto de escamas, couraça ou ___.",
+      "alternativas": [
+        "carapaça",
+        "brânquia",
+        "antena"
+      ],
+      "explicacao": "O corpo dos répteis pode apresentar escamas, couraça ou carapaça."
+    },
+    {
+      "id": "ci-vertebrados-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "enunciado": "Como os anfíbios respiram na fase de filhote e na fase adulta segundo o material?",
+      "alternativas": [
+        "Filhotes respiram por brânquias; adultos, por pulmões e pela pele.",
+        "Filhotes respiram por pulmões; adultos, apenas por brânquias.",
+        "Filhotes e adultos não respiram.",
+        "Filhotes respiram por penas e adultos por escamas."
+      ],
+      "porque": [
+        "Na água, os filhotes usam brânquias, e os adultos usam pulmões e pele.",
+        "Anfíbios respiram ativamente em suas fases de vida.",
+        "Anfíbios não têm penas nem escamas como cobertura padrão."
+      ],
+      "explicacao": "Os filhotes dos anfíbios vivem na água e respiram por brânquias; os adultos respiram por pulmões e pela pele."
+    },
+    {
+      "id": "ci-vertebrados-q11",
+      "tipo": "ligar",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Ligue cada grupo de vertebrados à sua cobertura corporal principal:",
+      "pares": [
+        [
+          "Aves",
+          "Penas"
+        ],
+        [
+          "Mamíferos",
+          "Pelos"
+        ],
+        [
+          "Anfíbios",
+          "Pele lisa e escorregadia"
+        ]
+      ],
+      "explicacao": "Observar a cobertura do corpo ajuda a diferenciar os grupos de vertebrados."
+    },
+    {
+      "id": "ci-vertebrados-q12",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "afirmacao": "Os peixes usam nadadeiras para se locomover na água e põem ovos sem casca.",
+      "resposta": true,
+      "explicacao": "Correto. Peixes locomovem-se com nadadeiras e reproduzem-se por ovos sem casca."
+    },
+    {
+      "id": "ci-vertebrados-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Qual animal é citado no material como exemplo de ave?",
+      "alternativas": [
+        "Gaivota",
+        "Perereca",
+        "Jacaré-de-papo-amarelo",
+        "Cavalo"
+      ],
+      "porque": [
+        "Perereca é um anfíbio.",
+        "Jacaré-de-papo-amarelo é um réptil.",
+        "Cavalo é um mamífero."
+      ],
+      "explicacao": "A gaivota é uma ave e, como a maioria das aves, pode voar."
+    },
+    {
+      "id": "ci-vertebrados-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "A palavra 'vertebrado' vem de ___, os pequenos ossos que formam a coluna vertebral.",
+      "alternativas": [
+        "vértebras",
+        "nadadeiras",
+        "antenas"
+      ],
+      "explicacao": "As vértebras formam a coluna vertebral que sustenta o esqueleto."
+    },
+    {
+      "id": "ci-vertebrados-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Ligue cada animal ao seu grupo de vertebrados:",
+      "pares": [
+        [
+          "Perereca",
+          "Anfíbio"
+        ],
+        [
+          "Jacaré-de-papo-amarelo",
+          "Réptil"
+        ],
+        [
+          "Gaivota",
+          "Ave"
+        ]
+      ],
+      "explicacao": "Identificar o grupo de cada animal facilita comparar seus modos de vida."
+    },
+    {
+      "id": "ci-vertebrados-q16",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "afirmacao": "Os anfíbios adultos não precisam da água para a reprodução.",
+      "resposta": false,
+      "explicacao": "Não. Embora adultos vivam na terra, os anfíbios dependem da água para a reprodução e põem ovos sem casca nela."
+    },
+    {
+      "id": "ci-vertebrados-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF03CI04",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as fases do modo de vida de um anfíbio como a perereca:",
+      "itens": [
+        "Nasce e vive na água como filhote respirando por brânquias.",
+        "Passa a viver na terra na fase adulta respirando por pulmões e pela pele.",
+        "Volta a depender da água para a reprodução e põe ovos sem casca."
+      ],
+      "explicacao": "O ciclo dos anfíbios liga a fase aquática inicial à vida terrestre adulta e à reprodução na água."
+    },
+    {
+      "id": "ci-vertebrados-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Quais grupos de vertebrados põem ovos com casca segundo o material?",
+      "alternativas": [
+        "Répteis e aves",
+        "Apenas mamíferos",
+        "Apenas peixes",
+        "Somente invertebrados"
+      ],
+      "porque": [
+        "Mamíferos desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes.",
+        "Peixes põem ovos sem casca.",
+        "Invertebrados não fazem parte dos grupos de vertebrados."
+      ],
+      "explicacao": "Répteis e aves põem ovos com casca, enquanto peixes e anfíbios põem ovos sem casca."
+    },
+    {
+      "id": "ci-vertebrados-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 3,
+      "enunciado": "Assim como outros mamíferos, o ser humano ___ quando é bebê.",
+      "alternativas": [
+        "mama",
+        "põe ovos sem casca",
+        "respira por brânquias"
+      ],
+      "explicacao": "O ser humano é um mamífero e mama quando é bebê."
+    },
+    {
+      "id": "ci-vertebrados-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os grupos de vertebrados citados na sequência do livro: peixes, anfíbios, répteis, aves e mamíferos:",
+      "itens": [
+        "Peixes",
+        "Anfíbios",
+        "Répteis",
+        "Aves",
+        "Mamíferos"
+      ],
+      "explicacao": "Essa é a sequência dos cinco grupos de vertebrados apresentada no material."
+    }
+  ]
+}
