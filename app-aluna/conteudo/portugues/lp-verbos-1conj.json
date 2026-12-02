@@ -1,0 +1,380 @@
+{
+  "id": "lp-verbos-1conj",
+  "materia": "portugues",
+  "titulo": "Verbos da 1ª conjugação (-AR)",
+  "habilidades": [
+    "EF05LP05",
+    "EF06LP04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos cantar, falar, andar, cortar e desenhar com os verbos em -AR!",
+  "objetivos": [
+    "Vou aprender a reconhecer verbos regulares da 1ª conjugação terminados em -ar.",
+    "Vou aprender a identificar presente, pretérito e futuro no modo indicativo com verbos em -ar.",
+    "Vou aprender a observar os modos indicativo, subjuntivo e imperativo em frases do dia a dia.",
+    "Vou aprender a identificar as formas nominais de verbos como cantar, falar, andar, cortar e desenhar."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é a 1ª conjugação (-AR)",
+      "texto": "Os verbos da **1ª conjugação** terminam em -ar na forma do infinitivo. Infinitivo é a forma base do verbo, sem flexão de tempo ou pessoa. Verbos regulares como cantar, falar, andar, cortar e desenhar seguem o mesmo padrão de terminações.",
+      "exemplo": "Cantar na roda, falar com calma e andar no parque."
+    },
+    {
+      "titulo": "Indicativo: presente, pretérito e futuro",
+      "texto": "No modo **indicativo**, que expressa certeza, o verbo mostra quando a ação acontece. No presente, dizemos 'ela fala'; no pretérito perfeito, 'ela falou'; no pretérito imperfeito, 'ela falava'; e no futuro do presente, 'ela falará'. Observar a terminação ajuda a identificar o tempo verbal.",
+      "exemplo": "Hoje Lara corta o papel, ontem ela cortou e amanhã ela cortará."
+    },
+    {
+      "titulo": "Subjuntivo e imperativo no dia a dia",
+      "texto": "Além do indicativo, existem os modos **subjuntivo** e **imperativo**. O subjuntivo expressa hipótese ou desejo, como em 'se ela cantasse' ou 'que ela cante'. O imperativo expressa ordem, pedido ou conselho, como em 'Canta essa música!' ou 'Não fale alto!'.",
+      "exemplo": "Se você desenhasse o mapa, entenderíamos melhor; então, desenhe com capricho."
+    },
+    {
+      "titulo": "Formas nominais dos verbos em -AR",
+      "texto": "As **formas nominais** são o infinitivo, o gerúndio e o particípio. Nos verbos em -ar, o infinitivo termina em -ar, o gerúndio termina em -ando e o particípio termina em -ado. Por exemplo, falar vira falando no gerúndio e falado no particípio.",
+      "exemplo": "Andar na trilha, andando devagar e andado até o fim."
+    },
+    {
+      "titulo": "Terminações e concordância na frase",
+      "texto": "A **terminação** do verbo muda conforme o tempo, o modo e quem faz a ação. Com 'eu', dizemos 'eu desenho'; com 'nós', dizemos 'nós desenhamos' no presente ou 'nós desenharemos' no futuro do presente. Conferir quem pratica a ação mantém a frase correta.",
+      "exemplo": "Nós cantamos no coral hoje e cantaremos na festa da escola."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Preste atenção na diferença entre o pretérito perfeito ('cortou') e o futuro do presente ('cortará').",
+    "Lembre-se de que o gerúndio em -ar termina em -ando e o particípio termina em -ado.",
+    "Observe a intenção da frase para diferenciar certeza no indicativo, hipótese no subjuntivo e ordem ou pedido no imperativo.",
+    "Ajuste a terminação do verbo quando o sujeito mudar, como de 'eu' para 'nós' ou 'elas'."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "1ª conjugação",
+      "significado": "Grupo de verbos que terminam em -ar no infinitivo, como cantar, falar, andar, cortar e desenhar."
+    },
+    {
+      "termo": "Indicativo",
+      "significado": "Modo verbal que expressa certeza sobre um fato no presente, no pretérito ou no futuro."
+    },
+    {
+      "termo": "Subjuntivo",
+      "significado": "Modo verbal que expressa hipótese, dúvida ou desejo, comum em frases com 'se' ou 'que'."
+    },
+    {
+      "termo": "Imperativo",
+      "significado": "Modo verbal usado para dar ordem, fazer pedido ou dar conselho, de forma afirmativa ou negativa."
+    },
+    {
+      "termo": "Formas nominais",
+      "significado": "Formas do verbo chamadas infinitivo (-ar), gerúndio (-ando) e particípio (-ado)."
+    }
+  ],
+  "resumao": [
+    "Verbos da 1ª conjugação terminam em -ar no infinitivo.",
+    "Cantar, falar, andar, cortar e desenhar são exemplos regulares em -ar.",
+    "No indicativo, o verbo mostra presente, pretérito e futuro.",
+    "O subjuntivo indica hipótese ou desejo e o imperativo indica ordem ou pedido.",
+    "As formas nominais em -ar terminam em -ar, -ando e -ado."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbos-1conj-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo pertence à 1ª conjugação no infinitivo?",
+      "alternativas": [
+        "cantar",
+        "vender",
+        "partir",
+        "sorrir"
+      ],
+      "porque": [
+        "Vender termina em -er e pertence à 2ª conjugação.",
+        "Partir termina em -ir e pertence à 3ª conjugação.",
+        "Sorrir termina em -ir e pertence à 3ª conjugação."
+      ],
+      "explicacao": "A 1ª conjugação reúne os verbos terminados em -ar no infinitivo, como 'cantar'. Olhar a terminação ajuda a classificar o verbo.",
+      "dica": "Procure o verbo terminado em -ar."
+    },
+    {
+      "id": "lp-verbos-1conj-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Mamãe corta o pão para o café', o verbo 'corta' está no presente do indicativo.",
+      "resposta": true,
+      "explicacao": "Correto. O verbo 'corta' mostra uma ação que acontece no momento atual no modo indicativo."
+    },
+    {
+      "id": "lp-verbos-1conj-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Ontem Camila ___ com a professora sobre o trabalho.",
+      "alternativas": [
+        "falou",
+        "falará",
+        "fala"
+      ],
+      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que indica o pretérito 'falou'. As pistas de tempo ajudam na escolha correta."
+    },
+    {
+      "id": "lp-verbos-1conj-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual frase apresenta o verbo 'andar' no futuro do presente?",
+      "alternativas": [
+        "Tânia andará depressa até o portão.",
+        "Tânia anda depressa até o portão.",
+        "Tânia andava depressa até o portão.",
+        "Tânia andando depressa até o portão."
+      ],
+      "porque": [
+        "Anda está no presente do indicativo.",
+        "Andava está no pretérito imperfeito do indicativo.",
+        "Andando é a forma nominal do gerúndio."
+      ],
+      "explicacao": "A forma 'andará' indica uma ação futura no modo indicativo. A terminação '-ará' marca o futuro do presente na 3ª pessoa do singular."
+    },
+    {
+      "id": "lp-verbos-1conj-q05",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Desenhe o castelo na folha branca', o verbo 'Desenhe' expressa um pedido ou ordem no imperativo.",
+      "resposta": true,
+      "explicacao": "Sim. O verbo 'Desenhe' orienta a ação de quem ouve ou lê, caracterizando o modo imperativo."
+    },
+    {
+      "id": "lp-verbos-1conj-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Eu desenho a casa. Nós ___ a casa juntos.",
+      "alternativas": [
+        "desenhamos",
+        "desenho",
+        "desenham"
+      ],
+      "explicacao": "Quando o sujeito muda de 'Eu' para 'Nós', o verbo passa para a 1ª pessoa do plural: 'desenhamos'. A terminação combina com o sujeito."
+    },
+    {
+      "id": "lp-verbos-1conj-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual é o infinitivo do verbo destacado em 'A menina olha o céu azul'?",
+      "alternativas": [
+        "olhar",
+        "olhando",
+        "olhado",
+        "olhou"
+      ],
+      "porque": [
+        "Olhando é o gerúndio do verbo.",
+        "Olhado é o particípio do verbo.",
+        "Olhou é a forma flexionada no pretérito perfeito."
+      ],
+      "explicacao": "O verbo 'olha' vem do infinitivo 'olhar', terminado em -ar. Identificar o infinitivo ajuda a reconhecer a 1ª conjugação."
+    },
+    {
+      "id": "lp-verbos-1conj-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "As três formas nominais do verbo falar são falar, falando e falado.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Falar é o infinitivo, falando é o gerúndio e falado é o particípio."
+    },
+    {
+      "id": "lp-verbos-1conj-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "As formas nominais ligadas a 'desenhei' são desenhar no infinitivo e ___ no gerúndio.",
+      "alternativas": [
+        "desenhando",
+        "desenhado",
+        "desenhará"
+      ],
+      "explicacao": "O verbo 'desenhei' pertence à 1ª conjugação, com infinitivo 'desenhar' e gerúndio 'desenhando'. Observar a terminação facilita a resposta."
+    },
+    {
+      "id": "lp-verbos-1conj-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta o verbo no modo subjuntivo, indicando hipótese?",
+      "alternativas": [
+        "Se você cantasse bem, entraria no coral.",
+        "Você canta bem no coral da escola.",
+        "Cante mais alto no coral da escola.",
+        "Você cantou bem no coral da escola."
+      ],
+      "porque": [
+        "Canta apresenta o fato como certeza no indicativo.",
+        "Cante expressa pedido ou ordem no imperativo.",
+        "Cantou apresenta uma ação concluída no indicativo."
+      ],
+      "explicacao": "A forma 'cantasse' acompanhada de 'Se' indica uma hipótese, própria do modo subjuntivo. Isso muda o sentido da frase em relação ao indicativo."
+    },
+    {
+      "id": "lp-verbos-1conj-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma verbal ao tempo do indicativo correspondente:",
+      "pares": [
+        [
+          "ela canta",
+          "Presente"
+        ],
+        [
+          "ela cantou",
+          "Pretérito perfeito"
+        ],
+        [
+          "ela cantava",
+          "Pretérito imperfeito"
+        ],
+        [
+          "ela cantará",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "Cada terminação do verbo no indicativo ajuda a localizar a ação no tempo. Comparar as formas evita trocar passado e futuro."
+    },
+    {
+      "id": "lp-verbos-1conj-q12",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Não fale durante a explicação', o verbo 'fale' está no imperativo negativo.",
+      "resposta": true,
+      "explicacao": "Correto. A frase usa 'Não' junto ao verbo para orientar ou impedir a ação, no imperativo negativo."
+    },
+    {
+      "id": "lp-verbos-1conj-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ao passar 'Nós andamos depressa na trilha' para o futuro do presente, como fica o verbo?",
+      "alternativas": [
+        "andaremos",
+        "andávamos",
+        "andemos",
+        "andando"
+      ],
+      "porque": [
+        "Andávamos indica o pretérito imperfeito do indicativo.",
+        "Andemos expressa desejo ou pedido, não futuro do presente do indicativo.",
+        "Andando é gerúndio e não indica futuro do presente."
+      ],
+      "explicacao": "Na 1ª pessoa do plural ('nós'), o futuro do presente do verbo andar é 'andaremos'. A terminação '-aremos' marca o tempo futuro."
+    },
+    {
+      "id": "lp-verbos-1conj-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "O particípio regular do verbo cortar é ___.",
+      "alternativas": [
+        "cortado",
+        "cortando",
+        "cortar"
+      ],
+      "explicacao": "Nos verbos da 1ª conjugação, o particípio termina em -ado, formando 'cortado'. Ele costuma aparecer acompanhado de verbos auxiliares."
+    },
+    {
+      "id": "lp-verbos-1conj-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao modo verbal destacado:",
+      "pares": [
+        [
+          "Lucas corta as bananas para a vitamina.",
+          "Indicativo"
+        ],
+        [
+          "Se Lucas cortasse as bananas, faria a vitamina.",
+          "Subjuntivo"
+        ],
+        [
+          "Lucas, corta as bananas para a vitamina!",
+          "Imperativo"
+        ]
+      ],
+      "explicacao": "O mesmo verbo 'cortar' muda de modo conforme a intenção da frase. Observar o contexto ajuda a identificar cada modo."
+    },
+    {
+      "id": "lp-verbos-1conj-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Em 'falaste', o infinitivo do verbo é 'falar' e o gerúndio é 'falando'.",
+      "resposta": true,
+      "explicacao": "Sim. 'Falaste' vem do verbo 'falar', que tem infinitivo 'falar' e gerúndio 'falando'."
+    },
+    {
+      "id": "lp-verbos-1conj-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as formas nominais de desenhar: primeiro infinitivo, depois gerúndio e por último particípio:",
+      "itens": [
+        "desenhar",
+        "desenhando",
+        "desenhado"
+      ],
+      "explicacao": "A sequência pede infinitivo ('desenhar'), gerúndio ('desenhando') e particípio ('desenhado'). Cada forma tem sua terminação característica."
+    },
+    {
+      "id": "lp-verbos-1conj-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Qual alternativa apresenta uma frase no subjuntivo com verbo da 1ª conjugação?",
+      "alternativas": [
+        "Tomara que ela cante a música favorita.",
+        "Ela canta a música favorita na sala.",
+        "Canta a música favorita na sala.",
+        "Ela cantará a música favorita na sala."
+      ],
+      "porque": [
+        "Canta indica um fato no presente do indicativo.",
+        "Canta na frase imperativa afirmativa expressa ordem ou pedido.",
+        "Cantará indica certeza no futuro do presente do indicativo."
+      ],
+      "explicacao": "A expressão 'Tomara que ela cante' indica desejo ou possibilidade no modo subjuntivo. O verbo muda a terminação para expressar esse sentido."
+    },
+    {
+      "id": "lp-verbos-1conj-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "No futuro do presente, 'Mamãe corta o bolo' vira 'Mamãe ___ o bolo'.",
+      "alternativas": [
+        "cortará",
+        "cortou",
+        "cortava"
+      ],
+      "explicacao": "A forma 'cortará' indica o futuro do presente do indicativo para 'Mamãe'. Note o acento agudo no final, diferente de 'cortou'."
+    },
+    {
+      "id": "lp-verbos-1conj-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo verbal: primeiro presente, depois pretérito perfeito e por último futuro do presente:",
+      "itens": [
+        "Beatriz fala com a amiga no pátio.",
+        "Beatriz falou com a amiga no pátio.",
+        "Beatriz falará com a amiga no pátio."
+      ],
+      "explicacao": "A ordem acompanha a linha do tempo: presente ('fala'), pretérito perfeito ('falou') e futuro do presente ('falará'). Isso deixa a evolução temporal clara."
+    }
+  ]
+}
