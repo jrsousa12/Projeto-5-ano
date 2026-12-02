@@ -1,0 +1,379 @@
+{
+  "id": "lp-pronomes-tratamento",
+  "materia": "portugues",
+  "titulo": "Pronomes de tratamento",
+  "habilidades": [
+    "EF35LP14"
+  ],
+  "revisada": false,
+  "clau": "Oi, pessoal! Eu sou a Clau e hoje vamos descobrir como falar com respeito usando os pronomes de tratamento!",
+  "objetivos": [
+    "Vou aprender a identificar pronomes de tratamento em frases e textos curtos.",
+    "Vou aprender a escolher o pronome de tratamento adequado para cada pessoa.",
+    "Vou aprender a usar pronomes de tratamento para evitar repetições na escrita."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são pronomes de tratamento",
+      "texto": "Os **pronomes de tratamento** são expressões usadas para falar com alguém de modo respeitoso, carinhoso ou formal. Pronome é a palavra que acompanha ou substitui um nome para evitar repetição. Eles ajudam a mostrar o jeito certo de tratar cada pessoa.",
+      "exemplo": "Você já arrumou a mochila para a aula de hoje?"
+    },
+    {
+      "titulo": "Pronomes de tratamento no dia a dia",
+      "texto": "No cotidiano, usamos expressões como **você**, **senhor**, **senhora** e **vocês**. Escolhemos a forma conforme a intimidade, a idade ou a situação. Falar com educação deixa a conversa mais clara e acolhedora.",
+      "exemplo": "A senhora quer um pedaço do bolo de laranja, vovó?"
+    },
+    {
+      "titulo": "Abreviações comuns na escrita",
+      "texto": "Muitos pronomes de tratamento têm **abreviações**, que são formas curtas de escrever uma palavra. Por exemplo, V. S.ª significa Vossa Senhoria e V. Ex.ª significa Vossa Excelência. Na escola e na família, escrevemos as palavras por inteiro com mais frequência.",
+      "exemplo": "A diretora recebeu a carta enviada a V. S.ª."
+    },
+    {
+      "titulo": "Verbo na terceira pessoa",
+      "texto": "Na escrita padrão, os pronomes de tratamento combinam com o **verbo na terceira pessoa**, mesmo quando falamos direto com alguém. Verbo é a palavra que indica ação, estado ou fenômeno da natureza. Por isso dizemos 'você trouxe' e não 'você trouxeste'.",
+      "exemplo": "O senhor precisa de ajuda com as sacolas do mercado?"
+    },
+    {
+      "titulo": "Pronomes de tratamento como recurso anafórico",
+      "texto": "Um pronome funciona como **recurso anafórico** quando retoma alguém já citado antes no texto. Anafórico é o termo que puxa de volta uma informação anterior para manter a ligação das ideias. Assim, o texto evita repetir o mesmo nome várias vezes.",
+      "exemplo": "Dona Helena chegou cedo à escola. A senhora trouxe o lanche para o grupo."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que 'você' e 'vocês' levam o verbo para a terceira pessoa do singular ou do plural na escrita padrão.",
+    "Use 'senhor' e 'senhora' para demonstrar respeito e cuidado com pessoas mais velhas ou em situações mais formais.",
+    "Observe quem já apareceu antes no texto para saber a quem o pronome de tratamento se refere.",
+    "Na prova, leia a frase inteira para ver se o tratamento combina com a situação e com o verbo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Pronome de tratamento",
+      "significado": "Expressão usada para tratar alguém de acordo com o grau de intimidade, respeito ou formalidade."
+    },
+    {
+      "termo": "Abreviação",
+      "significado": "Forma reduzida de escrever uma palavra ou expressão, como V. S.ª."
+    },
+    {
+      "termo": "Terceira pessoa",
+      "significado": "Forma do verbo usada com pronomes de tratamento como você, o senhor e a senhora."
+    },
+    {
+      "termo": "Recurso anafórico",
+      "significado": "Uso de um pronome para retomar uma pessoa ou ideia já mencionada antes no texto."
+    },
+    {
+      "termo": "Coesão",
+      "significado": "Conexão entre as partes do texto que ajuda a manter o sentido contínuo."
+    }
+  ],
+  "resumao": [
+    "Pronomes de tratamento mostram o tom de respeito ou proximidade na fala e na escrita.",
+    "Você, vocês, senhor e senhora são muito usados no dia a dia.",
+    "Na escrita padrão, o verbo acompanha a terceira pessoa com esses pronomes.",
+    "Um pronome de tratamento pode retomar alguém citado na frase anterior.",
+    "Abreviações como V. S.ª representam formas formais na escrita."
+  ],
+  "questoes": [
+    {
+      "id": "lp-pronomes-tratamento-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual palavra é um pronome de tratamento na frase: 'Você trouxe a corda para pular no recreio'?",
+      "alternativas": [
+        "Você",
+        "trouxe",
+        "corda",
+        "recreio"
+      ],
+      "porque": [
+        "Trouxe é o verbo que indica a ação de levar.",
+        "Corda é o substantivo que nomeia o brinquedo.",
+        "Recreio é o substantivo que indica o momento de descanso."
+      ],
+      "explicacao": "A palavra 'Você' é um pronome de tratamento usado para falar diretamente com a colega. Ela substitui o nome da pessoa na conversa.",
+      "dica": "Procure a palavra usada para chamar a pessoa com quem se fala."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q02",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'O senhor quer água gelada?', a expressão 'O senhor' é um pronome de tratamento.",
+      "resposta": true,
+      "explicacao": "Correto. 'O senhor' é um pronome de tratamento que demonstra respeito ao falar com alguém."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "___ já deu comida para o cachorro hoje, Gabriel?",
+      "alternativas": [
+        "Você",
+        "Ele",
+        "Nós"
+      ],
+      "explicacao": "Como a pergunta fala diretamente com Gabriel, o pronome de tratamento adequado é 'Você'. Ele liga a fala à pessoa que recebe a pergunta."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual frase usa um pronome de tratamento para falar com mais de uma pessoa ao mesmo tempo?",
+      "alternativas": [
+        "Vocês vão ao parque depois da aula?",
+        "Ele vai ao parque depois da aula?",
+        "Eu vou ao parque depois da aula?",
+        "Nós vamos ao parque depois da aula?"
+      ],
+      "porque": [
+        "Ele é um pronome pessoal que indica apenas uma pessoa.",
+        "Eu é um pronome pessoal que indica quem fala.",
+        "Nós é um pronome pessoal que inclui quem fala e outras pessoas."
+      ],
+      "explicacao": "O pronome de tratamento 'Vocês' dirige-se a um grupo de pessoas com quem se fala. Ele ajuda a evitar repetir o nome de cada colega."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q05",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'A senhora escolheu a fruta mais doce', 'A senhora' retoma uma mulher mencionada na conversa.",
+      "resposta": true,
+      "explicacao": "Sim. 'A senhora' é um pronome de tratamento que pode retomar a mulher com quem se fala ou sobre quem se fala com respeito."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "A ___ precisa de ajuda para carregar a caixa de livros, vovó?",
+      "alternativas": [
+        "senhora",
+        "senhor",
+        "vocês"
+      ],
+      "explicacao": "Como a fala se dirige à vovó, usa-se a forma feminina 'senhora'. Isso mantém a concordância com a pessoa tratada."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q07",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Leia: 'Dona Márcia preparou o lanche. A senhora colocou suco na jarra.' Quem 'A senhora' retoma?",
+      "alternativas": [
+        "Dona Márcia",
+        "o lanche",
+        "o suco",
+        "a jarra"
+      ],
+      "porque": [
+        "Lanche é o alimento preparado, não uma pessoa.",
+        "Suco é a bebida colocada na jarra.",
+        "Jarra é o recipiente onde ficou o suco."
+      ],
+      "explicacao": "A expressão 'A senhora' retoma 'Dona Márcia' da frase anterior. Esse recurso evita repetir o nome e mantém a continuidade do texto."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q08",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Usar pronomes de tratamento evita repetir o mesmo nome várias vezes no texto.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Retomar alguém com um pronome de tratamento deixa o texto mais fluido e organizado."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "___ gostaram do passeio na biblioteca da escola, meninas?",
+      "alternativas": [
+        "Vocês",
+        "Você",
+        "Senhor"
+      ],
+      "explicacao": "Como a pergunta fala com 'meninas', no plural, o pronome de tratamento certo é 'Vocês'. Ele também combina com o verbo 'gostaram'."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Qual frase está de acordo com a escrita padrão quanto ao verbo usado com 'você'?",
+      "alternativas": [
+        "Você leu o conto que a professora indicou?",
+        "Você leste o conto que a professora indicou?",
+        "Você lemos o conto que a professora indicou?",
+        "Você ledes o conto que a professora indicou?"
+      ],
+      "porque": [
+        "Leste não combina com 'você' na escrita padrão.",
+        "Lemos é forma da primeira pessoa do plural, não de 'você'.",
+        "Ledes não é forma adequada para 'você' no português padrão."
+      ],
+      "explicacao": "O pronome 'Você' leva o verbo para a terceira pessoa do singular, como em 'Você leu'. Essa combinação mantém a frase correta na escrita."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q11",
+      "tipo": "ligar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Ligue cada pronome de tratamento à situação em que ele é mais adequado:",
+      "pares": [
+        [
+          "você",
+          "Conversa direta e próxima com uma colega de turma."
+        ],
+        [
+          "o senhor",
+          "Fala respeitosa com um homem mais velho ou desconhecido."
+        ],
+        [
+          "a senhora",
+          "Fala respeitosa com uma mulher mais velha ou avó."
+        ],
+        [
+          "vocês",
+          "Fala direta com um grupo de colegas ou amigos."
+        ]
+      ],
+      "explicacao": "Cada pronome de tratamento combina com uma situação de fala. Escolher bem ajuda a comunicar-se com clareza e respeito."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q12",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Seu Antônio cuida da horta. O senhor colheu tomates hoje', 'O senhor' retoma 'Seu Antônio'.",
+      "resposta": true,
+      "explicacao": "Sim. 'O senhor' retoma 'Seu Antônio' citado na primeira frase e evita repetir o nome logo em seguida."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Em qual trecho o pronome de tratamento funciona como recurso anafórico para evitar repetição?",
+      "alternativas": [
+        "Vovó fez biscoitos. A senhora deixou a forma esfriar.",
+        "Vovó fez biscoitos. Vovó fez biscoitos de novo.",
+        "Biscoitos quentes saíram do forno na cozinha.",
+        "A cozinha ficou cheirosa depois do lanche."
+      ],
+      "porque": [
+        "A frase repete 'Vovó fez biscoitos' e não usa pronome de tratamento.",
+        "A frase fala dos biscoitos e não traz pronome de tratamento.",
+        "A frase fala da cozinha e não traz pronome de tratamento."
+      ],
+      "explicacao": "Na segunda frase, 'A senhora' retoma 'Vovó' e evita repetir a palavra. Isso dá continuidade ao texto de forma natural."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "O ___ trouxe o mapa da cidade para a aula de geografia?",
+      "alternativas": [
+        "senhor",
+        "senhora",
+        "vocês"
+      ],
+      "explicacao": "A forma 'senhor' concorda no masculino singular com a pessoa tratada na frase. Ela mostra respeito na pergunta."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q15",
+      "tipo": "ligar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao elemento retomado pelo pronome de tratamento:",
+      "pares": [
+        [
+          "Dona Marta pintou o quadro. A senhora assinou no canto.",
+          "Dona Marta"
+        ],
+        [
+          "Seu Joaquim plantou a muda. O senhor regou a terra.",
+          "Seu Joaquim"
+        ],
+        [
+          "Isabela e Laura chegaram cedo. Vocês trouxeram o jogo?",
+          "Isabela e Laura"
+        ]
+      ],
+      "explicacao": "Observar quem apareceu antes ajuda a identificar quem o pronome substitui. Essa ligação mantém a coerência da leitura."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q16",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Pedro perguntou se você quer jogar amarelinha', 'você' se refere a Pedro.",
+      "resposta": false,
+      "explicacao": "Não. Pedro é quem faz a pergunta, enquanto 'você' indica a pessoa com quem ele fala."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para identificar a quem um pronome de tratamento se refere no texto:",
+      "itens": [
+        "Encontre o pronome de tratamento na frase.",
+        "Observe se ele está no singular ou no plural.",
+        "Volte às frases anteriores do texto.",
+        "Confirme qual pessoa combina com o sentido da história."
+      ],
+      "explicacao": "Seguir esses passos torna a leitura mais atenta. Conferir número e sentido evita trocar quem participa da ação."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Leia: 'A diretora conversou com as alunas sobre o projeto. Em seguida, a senhora explicou as regras.' O que 'a senhora' faz no texto?",
+      "alternativas": [
+        "Retoma a diretora para evitar repetição e manter a continuidade.",
+        "Substitui as regras do projeto explicadas na reunião.",
+        "Indica o horário em que o projeto começou na escola.",
+        "Mostra o nome do projeto escolhido pelas alunas."
+      ],
+      "porque": [
+        "As regras são o que foi explicado, não quem explicou.",
+        "A expressão 'a senhora' não indica horário.",
+        "A expressão 'a senhora' não nomeia o projeto."
+      ],
+      "explicacao": "A expressão 'a senhora' retoma 'A diretora' como recurso anafórico. Isso mantém o texto claro e sem repetições desnecessárias."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Na carta formal enviada à direção, a abreviação ___ representa Vossa Senhoria.",
+      "alternativas": [
+        "V. S.ª",
+        "V. Ex.ª",
+        "Sr."
+      ],
+      "explicacao": "A abreviação 'V. S.ª' corresponde a Vossa Senhoria na escrita formal. Conhecer essas formas ajuda a ler textos variados com segurança."
+    },
+    {
+      "id": "lp-pronomes-tratamento-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as frases para formar um texto curto e coeso com pronome de tratamento:",
+      "itens": [
+        "Dona Lúcia abriu a barraca de frutas na feira.",
+        "Ela separou mangas e bananas bem maduras.",
+        "A senhora sorriu e ofereceu uma amostra às crianças."
+      ],
+      "explicacao": "Primeiro o texto apresenta Dona Lúcia, depois mostra sua ação e por fim usa 'A senhora' para retomá-la. Assim, a história flui com clareza."
+    }
+  ]
+}

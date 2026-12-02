@@ -6,5 +6,9 @@
   "lp-pronomes-retos": {
     "revisada": false,
     "questoes": 20
+  },
+  "lp-pronomes-tratamento": {
+    "revisada": false,
+    "questoes": 20
   }
 }

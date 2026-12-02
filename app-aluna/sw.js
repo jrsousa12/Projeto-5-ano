@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-29107b32ef';
+const VERSAO = 'clau-aluna-8b709431f7';
 const ARQUIVOS = [
   './',
   './conteudo/habilidades.json',
@@ -8,6 +8,7 @@ const ARQUIVOS = [
   './conteudo/materias.json',
   './conteudo/portugues/lp-pronomes-obliquos.json',
   './conteudo/portugues/lp-pronomes-retos.json',
+  './conteudo/portugues/lp-pronomes-tratamento.json',
   './css/base.css',
   './css/imprimir.css',
   './css/questao.css',
