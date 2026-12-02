@@ -1,0 +1,383 @@
+{
+  "id": "lp-verbos",
+  "materia": "portugues",
+  "titulo": "Verbos: tempo, pessoa e número",
+  "habilidades": [
+    "EF05LP05",
+    "EF05LP06"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos bater asas pelos verbos para deixar tudo afiado para a prova!",
+  "objetivos": [
+    "Vou aprender a identificar o que o verbo indica e a qual conjugação ele pertence.",
+    "Vou aprender a reconhecer presente, pretérito e futuro nas frases do dia a dia.",
+    "Vou aprender a flexionar os verbos combinando com quem faz a ação.",
+    "Vou aprender a identificar os modos verbais e as formas nominais de forma simples."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que o verbo indica",
+      "texto": "O **verbo** é a palavra que indica ação, estado ou fenômeno da natureza. Ação mostra o que alguém faz, estado mostra como alguém está e fenômeno da natureza mostra eventos do tempo. Reconhecer esse sentido ajuda a entender a frase.",
+      "exemplo": "A gata dorme no sofá, o céu escureceu e a chuva caiu."
+    },
+    {
+      "titulo": "As três conjugações",
+      "texto": "Os verbos se dividem em três **conjugações** conforme a terminação do infinitivo. Infinitivo é a forma original do verbo, como cantar, vender e partir. A 1ª conjugação termina em -ar, a 2ª em -er e a 3ª em -ir, e o verbo pôr pertence à 2ª conjugação por sua origem histórica.",
+      "exemplo": "Pular é da 1ª conjugação, correr é da 2ª e sorrir é da 3ª."
+    },
+    {
+      "titulo": "Tempos verbais: presente, pretérito e futuro",
+      "texto": "O **tempo verbal** mostra quando a ação acontece. Presente indica o momento atual, pretérito ou passado indica o que já aconteceu e futuro indica o que vai acontecer. No modo indicativo, que expressa certeza, há tempos como presente, pretérito imperfeito, pretérito perfeito e futuro do presente.",
+      "exemplo": "Hoje Lara estuda, ontem ela leu e amanhã ela apresentará o trabalho."
+    },
+    {
+      "titulo": "Pessoa e número na concordância",
+      "texto": "A **pessoa e o número** mostram quem faz a ação e quantas pessoas participam. Singular indica uma pessoa e plural indica mais de uma pessoa. O verbo muda de forma para combinar com o sujeito, como em 'Eu abro' e 'Nós abrimos'.",
+      "exemplo": "Nós colocamos os lanches na lancheira antes de sair."
+    },
+    {
+      "titulo": "Modos verbais e formas nominais",
+      "texto": "Os **modos verbais** mostram a atitude de quem fala: indicativo indica certeza, subjuntivo indica dúvida ou hipótese e imperativo indica ordem ou pedido. Já as formas nominais são infinitivo, gerúndio e particípio. Gerúndio termina em -ndo e particípio geralmente termina em -ado ou -ido.",
+      "exemplo": "Se você estudasse hoje, entenderia melhor; portanto, leia com calma e continue estudando."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Preste atenção na terminação do verbo para diferenciar presente, pretérito perfeito e futuro do presente, como em 'corta', 'cortou' e 'cortará'.",
+    "Combine o verbo com quem faz a ação: 'Eu abro' é diferente de 'Nós abrimos' e 'Vocês abrem'.",
+    "Lembre-se de que o verbo 'pôr' e seus derivados pertencem à 2ª conjugação.",
+    "Observe se a frase indica certeza no indicativo, hipótese no subjuntivo ou pedido e ordem no imperativo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Verbo",
+      "significado": "Palavra que indica ação, estado ou fenômeno da natureza e muda conforme tempo, pessoa e número."
+    },
+    {
+      "termo": "Conjugação",
+      "significado": "Grupo do verbo no infinitivo, dividido em 1ª (-ar), 2ª (-er, incluindo pôr) e 3ª (-ir)."
+    },
+    {
+      "termo": "Tempo verbal",
+      "significado": "Marca que indica quando ocorre a ação, como presente, pretérito ou futuro."
+    },
+    {
+      "termo": "Pessoa e número",
+      "significado": "Indicação de quem pratica a ação no singular ou no plural para combinar com o sujeito."
+    },
+    {
+      "termo": "Modo verbal",
+      "significado": "Forma que expressa certeza (indicativo), dúvida ou possibilidade (subjuntivo) ou ordem e pedido (imperativo)."
+    },
+    {
+      "termo": "Formas nominais",
+      "significado": "Formas do verbo chamadas infinitivo, gerúndio e particípio."
+    }
+  ],
+  "resumao": [
+    "Verbo indica ação, estado ou fenômeno da natureza.",
+    "As conjugações no infinitivo são -ar (1ª), -er (2ª) e -ir (3ª).",
+    "Presente, pretérito e futuro mostram quando a ação acontece.",
+    "O verbo concorda com quem faz a ação no singular ou no plural.",
+    "Indicativo mostra certeza, subjuntivo mostra hipótese e imperativo mostra ordem ou pedido.",
+    "Infinitivo, gerúndio e particípio são as formas nominais do verbo."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Mamãe corta o bolo para o lanche', em que tempo verbal está o verbo 'corta'?",
+      "alternativas": [
+        "Presente",
+        "Pretérito",
+        "Futuro",
+        "Gerúndio"
+      ],
+      "porque": [
+        "Pretérito indica o que já aconteceu antes, como em 'cortou'.",
+        "Futuro indica o que ainda vai acontecer, como em 'cortará'.",
+        "Gerúndio é uma forma nominal terminada em -ndo, como 'cortando'."
+      ],
+      "explicacao": "O verbo 'corta' indica uma ação que acontece no momento atual, ou seja, no presente. Isso ajuda a situar a cena no tempo.",
+      "dica": "Pense se a ação acontece agora, antes ou depois."
+    },
+    {
+      "id": "lp-verbos-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Chovia forte no fim da tarde', o verbo 'chovia' indica um fenômeno da natureza.",
+      "resposta": true,
+      "explicacao": "Correto. Chuva é um fenômeno da natureza e 'chovia' mostra esse evento no pretérito imperfeito do indicativo."
+    },
+    {
+      "id": "lp-verbos-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Eu abro o livro de história. Nós ___ o livro de história.",
+      "alternativas": [
+        "abrimos",
+        "abro",
+        "abrem"
+      ],
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural, formando 'abrimos'. A concordância mantém a frase correta."
+    },
+    {
+      "id": "lp-verbos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo está no infinitivo e pertence à 1ª conjugação?",
+      "alternativas": [
+        "cantar",
+        "vender",
+        "partir",
+        "escrever"
+      ],
+      "porque": [
+        "Vender termina em -er e pertence à 2ª conjugação.",
+        "Partir termina em -ir e pertence à 3ª conjugação.",
+        "Escrever termina em -er e pertence à 2ª conjugação."
+      ],
+      "explicacao": "Os verbos da 1ª conjugação terminam em -ar no infinitivo, como 'cantar'. Identificar a terminação ajuda a classificar o verbo."
+    },
+    {
+      "id": "lp-verbos-q05",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'O cachorro é valente', o verbo 'é' indica um estado.",
+      "resposta": true,
+      "explicacao": "Sim. O verbo 'é' mostra o estado ou a característica do cachorro naquele momento."
+    },
+    {
+      "id": "lp-verbos-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Ontem mamãe ___ o bolo e hoje ela serve para todos.",
+      "alternativas": [
+        "cortou",
+        "cortará",
+        "corta"
+      ],
+      "explicacao": "Como a frase diz 'Ontem', a ação já aconteceu, o que pede o pretérito 'cortou'. Observar as pistas de tempo evita confusão."
+    },
+    {
+      "id": "lp-verbos-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Qual forma verbal combina adequadamente com 'As meninas' na frase: 'As meninas ___ vôlei no pátio'?",
+      "alternativas": [
+        "jogam",
+        "jogo",
+        "joga"
+      ],
+      "porque": [
+        "Jogo combina com 'eu', na 1ª pessoa do singular.",
+        "Joga fica no singular e não concorda com 'As meninas', que é plural."
+      ],
+      "explicacao": "Como 'As meninas' está no plural, o verbo 'jogam' também vai para o plural. Essa concordância deixa a frase natural e correta."
+    },
+    {
+      "id": "lp-verbos-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Mamãe cortará o bolo no aniversário', o verbo está no futuro.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. 'Cortará' expressa uma ação que ainda vai acontecer no futuro."
+    },
+    {
+      "id": "lp-verbos-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "A forma no infinitivo do verbo destacado em 'O medo ___' é aumentar.",
+      "alternativas": [
+        "aumenta",
+        "aumentando",
+        "aumentado"
+      ],
+      "explicacao": "Na frase 'O medo aumenta', o verbo 'aumenta' está no presente do indicativo e tem infinitivo 'aumentar'. Reconhecer a forma base ajuda na análise."
+    },
+    {
+      "id": "lp-verbos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "enunciado": "Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?",
+      "alternativas": [
+        "Mamãe dividirá a torta.",
+        "Mamãe dividia a torta.",
+        "Mamãe dividisse a torta.",
+        "Mamãe dividindo a torta."
+      ],
+      "porque": [
+        "Dividia indica o pretérito imperfeito, não o futuro do presente.",
+        "Dividisse é forma do pretérito imperfeito do subjuntivo, não futuro do presente.",
+        "Dividindo é gerúndio e não forma um tempo verbal sozinho."
+      ],
+      "explicacao": "No futuro do presente, a forma correspondente a 'dividiu' é 'dividirá'. A terminação indica o tempo futuro com clareza."
+    },
+    {
+      "id": "lp-verbos-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada verbo à sua conjugação no infinitivo:",
+      "pares": [
+        [
+          "cantar",
+          "1ª conjugação (-ar)"
+        ],
+        [
+          "vender",
+          "2ª conjugação (-er)"
+        ],
+        [
+          "partir",
+          "3ª conjugação (-ir)"
+        ],
+        [
+          "pôr",
+          "2ª conjugação (origem histórica)"
+        ]
+      ],
+      "explicacao": "As conjugações organizam os verbos conforme seu modelo de terminação. O verbo 'pôr' integra a 2ª conjugação."
+    },
+    {
+      "id": "lp-verbos-q12",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Elas estão jogando vôlei', 'estão' é o verbo auxiliar e 'jogando' é o verbo principal.",
+      "resposta": true,
+      "explicacao": "Correto. O verbo auxiliar 'estão' acompanha o verbo principal 'jogando' para formar a locução verbal."
+    },
+    {
+      "id": "lp-verbos-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "enunciado": "Como fica a frase 'Nós colocamos os pratos na pia' no futuro do presente?",
+      "alternativas": [
+        "Nós colocaremos os pratos na pia.",
+        "Nós colocávamos os pratos na pia.",
+        "Nós coloquemos os pratos na pia.",
+        "Nós colocando os pratos na pia."
+      ],
+      "porque": [
+        "Colocávamos indica o pretérito imperfeito, não o futuro do presente.",
+        "Coloquemos expressa desejo ou ordem, não futuro do presente do indicativo.",
+        "Colocando é gerúndio e não indica futuro do presente."
+      ],
+      "explicacao": "Para 'Nós' no futuro do presente, usamos 'colocaremos'. O verbo mantém a concordância com a 1ª pessoa do plural."
+    },
+    {
+      "id": "lp-verbos-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "As três formas nominais do verbo conversar são conversar, ___ e conversado.",
+      "alternativas": [
+        "conversando",
+        "conversei",
+        "conversará"
+      ],
+      "explicacao": "As formas nominais são o infinitivo (conversar), o gerúndio (conversando) e o particípio (conversado). Cada uma tem uma terminação própria."
+    },
+    {
+      "id": "lp-verbos-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao modo verbal destacado:",
+      "pares": [
+        [
+          "Cortei o bolo.",
+          "Indicativo (certeza)"
+        ],
+        [
+          "Se você cortasse o bolo, comeria.",
+          "Subjuntivo (hipótese)"
+        ],
+        [
+          "Menino, corta isso!",
+          "Imperativo (pedido ou ordem)"
+        ]
+      ],
+      "explicacao": "Cada modo verbal ajuda a transmitir uma intenção diferente na fala e na escrita. Observar o sentido da frase mostra o modo usado."
+    },
+    {
+      "id": "lp-verbos-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Tânia anda depressa', a forma no futuro do presente é 'Tânia andará depressa'.",
+      "resposta": true,
+      "explicacao": "Sim. 'Andará' expressa o futuro do presente concordando com 'Tânia' na 3ª pessoa do singular."
+    },
+    {
+      "id": "lp-verbos-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as três formas nominais na sequência infinitivo, gerúndio e particípio para o verbo jogar:",
+      "itens": [
+        "jogar",
+        "jogando",
+        "jogado"
+      ],
+      "explicacao": "A sequência pede primeiro o infinitivo ('jogar'), depois o gerúndio ('jogando') e por fim o particípio ('jogado'). Conferir a terminação facilita a ordem."
+    },
+    {
+      "id": "lp-verbos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Qual alternativa apresenta corretamente o infinitivo e o gerúndio do verbo 'saímos'?",
+      "alternativas": [
+        "sair / saindo",
+        "saír / saído",
+        "sair / saía",
+        "sair / saíste"
+      ],
+      "porque": [
+        "Saído é particípio, não gerúndio, e 'saír' não leva acento no infinitivo.",
+        "Saía é verbo no pretérito imperfeito, não gerúndio.",
+        "Saíste é verbo flexionado no pretérito perfeito, não gerúndio."
+      ],
+      "explicacao": "O verbo 'saímos' vem do infinitivo 'sair' e tem gerúndio 'saindo'. Identificar a forma base ajuda em qualquer conjugação."
+    },
+    {
+      "id": "lp-verbos-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 3,
+      "enunciado": "Se ela ___ a lição hoje, terá mais tempo para brincar amanhã.",
+      "alternativas": [
+        "fizer",
+        "fez",
+        "faz"
+      ],
+      "explicacao": "Na hipótese introduzida por 'Se', a forma 'fizer' combina com o sentido de condição para o futuro. Isso mantém a frase coerente."
+    },
+    {
+      "id": "lp-verbos-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo verbal: primeiro presente, depois pretérito e por último futuro:",
+      "itens": [
+        "Pedro pinta o desenho na folha.",
+        "Pedro pintou o desenho na folha.",
+        "Pedro pintará o desenho na folha."
+      ],
+      "explicacao": "A sequência começa com 'pinta' no presente, segue com 'pintou' no pretérito e termina com 'pintará' no futuro. A linha do tempo fica bem organizada."
+    }
+  ]
+}

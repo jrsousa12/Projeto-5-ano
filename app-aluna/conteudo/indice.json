@@ -10,5 +10,9 @@
   "lp-pronomes-tratamento": {
     "revisada": false,
     "questoes": 20
+  },
+  "lp-verbos": {
+    "revisada": false,
+    "questoes": 20
   }
 }
