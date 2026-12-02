@@ -44,7 +44,7 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **História**: ✅ A Constituição Federal (20 q.)
 - **Geografia**: ✅ Climas do Brasil (20 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
-- **Educação Física**: ✅ Esportes de campo e taco (30 q.)
+- **Educação Física**: ✅ Esportes de campo e taco (60 q.)
 - **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 

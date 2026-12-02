@@ -29,7 +29,7 @@ export function validarAssunto(a, materias) {
   lista('palavrasChave', 3, 8).forEach((p, i) => { if (!texto(p.termo) || !texto(p.significado)) e(`palavra-chave ${i + 1} incompleta`); });
   lista('resumao', 4, 8).forEach((x, i) => { if (!texto(x)) e(`resumão ${i + 1} vazio`); });
 
-  const qs = lista('questoes', 10, 40);
+  const qs = lista('questoes', 10, 60);
   const ids = new Set();
   qs.forEach((q, i) => {
     const n = q.id || `questão ${i + 1}`;

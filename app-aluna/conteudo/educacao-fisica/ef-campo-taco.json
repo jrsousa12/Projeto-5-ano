@@ -581,6 +581,482 @@
         "Ele volta à casa e marca 1 ponto"
       ],
       "explicacao": "Depois da rebatida, o corredor passa pelas bases em ordem e, ao voltar à casa, marca o ponto."
+    },
+    {
+      "id": "ef-campo-taco-q31",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Quem lança a bola nos esportes de campo e taco?",
+      "alternativas": [
+        "Um jogador do time adversário",
+        "Um colega do mesmo time do rebatedor",
+        "O próprio rebatedor",
+        "A torcida"
+      ],
+      "porque": [
+        "O lançador é do time que defende, não do time do rebatedor.",
+        "O rebatedor fica com o taco, esperando a bola.",
+        "A torcida assiste ao jogo e não joga."
+      ],
+      "explicacao": "A bola é lançada por um jogador do time adversário, que está na defesa.",
+      "dica": "Pense: quem quer dificultar a rebatida?"
+    },
+    {
+      "id": "ef-campo-taco-q32",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "No softbol, a bola é menor do que a do beisebol.",
+      "resposta": false,
+      "explicacao": "No softbol a bola é maior, o campo é menor e a bola é lançada por baixo."
+    },
+    {
+      "id": "ef-campo-taco-q33",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "O time que rebate é o time que ___.",
+      "alternativas": [
+        "ataca",
+        "defende",
+        "descansa",
+        "apita"
+      ],
+      "porque": [
+        "Quem defende é o time que lança e pega a bola.",
+        "Nenhum time descansa durante a jogada.",
+        "Apitar é tarefa do juiz, não de um time."
+      ],
+      "explicacao": "O time que rebate ataca. O outro time lança e pega a bola: é o que defende."
+    },
+    {
+      "id": "ef-campo-taco-q34",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "No beisebol, a última base é a casa, de onde o jogador rebateu.",
+      "resposta": true,
+      "explicacao": "Isso mesmo: o corredor passa pelas bases e volta à casa para marcar o ponto."
+    },
+    {
+      "id": "ef-campo-taco-q35",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Qual é outro nome do jogo de rua com tacos e casinhas?",
+      "alternativas": [
+        "Bets",
+        "Vôlei",
+        "Basquete",
+        "Handebol"
+      ],
+      "porque": [
+        "O vôlei é um esporte de rede.",
+        "O basquete é um esporte de invasão.",
+        "O handebol é um esporte de invasão."
+      ],
+      "explicacao": "O taco, também chamado de bets, é um jogo de rua do Brasil, com duas duplas, dois tacos e duas casinhas."
+    },
+    {
+      "id": "ef-campo-taco-q36",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "No taco (bets), as casinhas podem ser feitas de latas ou garrafas.",
+      "resposta": true,
+      "explicacao": "Certo! As casinhas costumam ser latas ou garrafas, e as regras mudam de um lugar para outro."
+    },
+    {
+      "id": "ef-campo-taco-q37",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "O que significa rebater a bola?",
+      "alternativas": [
+        "Bater na bola para mandá-la longe",
+        "Pegar a bola com as duas mãos",
+        "Chutar a bola para o gol",
+        "Jogar a bola por cima da rede"
+      ],
+      "porque": [
+        "Pegar a bola é função da defesa.",
+        "Chutar para o gol é do futebol.",
+        "Passar por cima da rede é do vôlei."
+      ],
+      "explicacao": "Rebater é bater na bola, com o taco, para mandá-la bem longe."
+    },
+    {
+      "id": "ef-campo-taco-q38",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "O rebatedor é eliminado se errar a rebatida ___ vezes.",
+      "alternativas": [
+        "três",
+        "uma",
+        "cinco",
+        "dez"
+      ],
+      "porque": [
+        "Errar uma vez só não elimina o rebatedor.",
+        "Cinco erros seria demais: ele já foi eliminado antes.",
+        "Dez erros seria demais: ele já foi eliminado antes."
+      ],
+      "explicacao": "Quem erra a rebatida três vezes está eliminado."
+    },
+    {
+      "id": "ef-campo-taco-q39",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "A defesa só consegue eliminar o rebatedor depois que a bola tocar o chão.",
+      "resposta": false,
+      "explicacao": "Se a defesa pegar a bola no ar, antes de tocar o chão, o rebatedor já está eliminado."
+    },
+    {
+      "id": "ef-campo-taco-q40",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Qual esporte de campo e taco usa bola maior e lançada por baixo?",
+      "alternativas": [
+        "Softbol",
+        "Beisebol",
+        "Vôlei",
+        "Futebol"
+      ],
+      "porque": [
+        "No beisebol a bola é menor e o campo é maior.",
+        "O vôlei é um esporte de rede, sem taco.",
+        "O futebol é um esporte de invasão, sem taco."
+      ],
+      "explicacao": "O softbol é parecido com o beisebol, mas tem bola maior, campo menor e lançamento por baixo."
+    },
+    {
+      "id": "ef-campo-taco-q41",
+      "tipo": "ligar",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Ligue cada nome à sua característica.",
+      "pares": [
+        [
+          "Softbol",
+          "Bola maior e campo menor"
+        ],
+        [
+          "Críquete",
+          "Muito jogado na Inglaterra e na Índia"
+        ],
+        [
+          "Tacobol",
+          "Jogo inspirado nos esportes de campo e taco"
+        ],
+        [
+          "Taco (bets)",
+          "Jogo de rua com duas duplas e casinhas"
+        ]
+      ],
+      "explicacao": "Softbol, críquete e beisebol são esportes. O tacobol e o taco (bets) são jogos."
+    },
+    {
+      "id": "ef-campo-taco-q42",
+      "tipo": "vf",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "afirmacao": "Muitas pessoas praticam esporte na praça, no clube ou na escola só para se divertir.",
+      "resposta": true,
+      "explicacao": "Esse é o esporte comunitário ou de lazer. O esporte profissional é o dos atletas que treinam e disputam campeonatos."
+    },
+    {
+      "id": "ef-campo-taco-q43",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "enunciado": "Vizinhos se reúnem aos domingos na praça para jogar softbol, só por diversão. Como esse esporte aparece?",
+      "alternativas": [
+        "De forma comunitária ou de lazer",
+        "De forma profissional",
+        "Como campeonato mundial",
+        "Como treino de atleta"
+      ],
+      "porque": [
+        "Profissional é quando atletas treinam e disputam campeonatos.",
+        "Não há campeonato nenhum nessa história, só diversão.",
+        "Ninguém ali treina como atleta: eles jogam por lazer."
+      ],
+      "explicacao": "Quando pessoas comuns praticam um esporte na praça por lazer, ele aparece de forma comunitária."
+    },
+    {
+      "id": "ef-campo-taco-q44",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Qual estratégia ajuda a defesa a pegar mais bolas?",
+      "alternativas": [
+        "Espalhar-se pelo campo e combinar quem pega a bola",
+        "Ficar todos juntos num canto do campo",
+        "Ficar parados, olhando para o céu",
+        "Deixar a bola cair no chão"
+      ],
+      "porque": [
+        "Todos juntos num canto deixam o resto do campo vazio.",
+        "Ficar parado impede de chegar à bola a tempo.",
+        "Pegar a bola no ar é o que elimina o rebatedor."
+      ],
+      "explicacao": "A defesa se espalha para cobrir o campo e combina quem vai pegar a bola, trabalhando em equipe."
+    },
+    {
+      "id": "ef-campo-taco-q45",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "Na defesa, todos os jogadores devem ficar juntos num canto do campo.",
+      "resposta": false,
+      "explicacao": "A defesa deve se espalhar pelo campo, para cobrir os espaços e pegar a bola onde ela cair."
+    },
+    {
+      "id": "ef-campo-taco-q46",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "A defesa pode eliminar o rebatedor se chegar com a bola na ___ antes dele.",
+      "alternativas": [
+        "base",
+        "rede",
+        "trave",
+        "cesta"
+      ],
+      "porque": [
+        "A rede é do vôlei.",
+        "A trave é do futebol.",
+        "A cesta é do basquete."
+      ],
+      "explicacao": "A defesa elimina o rebatedor se chegar com a bola na base antes dele."
+    },
+    {
+      "id": "ef-campo-taco-q47",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "enunciado": "Por que o tacobol é considerado um jogo?",
+      "alternativas": [
+        "Porque as regras podem ser modificadas e ele visa a diversão",
+        "Porque as regras nunca mudam",
+        "Porque só atletas profissionais jogam",
+        "Porque visa o rendimento nos campeonatos"
+      ],
+      "porque": [
+        "Regras que nunca mudam são do esporte.",
+        "O tacobol é para qualquer pessoa, não só para profissionais.",
+        "Competição e rendimento são objetivos do esporte."
+      ],
+      "explicacao": "No jogo, as regras podem ser modificadas e o objetivo é o lazer e a diversão."
+    },
+    {
+      "id": "ef-campo-taco-q48",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "No beisebol, o jogador marca 1 ponto assim que chega à primeira base.",
+      "resposta": false,
+      "explicacao": "O ponto só vale depois de passar por todas as bases e voltar à casa."
+    },
+    {
+      "id": "ef-campo-taco-q49",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Depois que o time que rebate termina a sua vez, o que acontece?",
+      "alternativas": [
+        "Os times trocam de papel",
+        "O jogo termina na hora",
+        "Os dois times rebatem juntos",
+        "O time que defendia sai do campo"
+      ],
+      "porque": [
+        "O jogo continua, com os times em papéis trocados.",
+        "Os dois times nunca rebatem ao mesmo tempo.",
+        "Os dois times continuam em campo, só trocam de papel."
+      ],
+      "explicacao": "Depois de uma vez, quem atacava passa a defender e quem defendia passa a rebater."
+    },
+    {
+      "id": "ef-campo-taco-q50",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "O trabalho em equipe é importante tanto no ataque quanto na defesa.",
+      "resposta": true,
+      "explicacao": "Quem ataca e quem defende precisa de atenção e de combinar jogadas com os colegas."
+    },
+    {
+      "id": "ef-campo-taco-q51",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Qual habilidade o lançador mais usa?",
+      "alternativas": [
+        "Arremesso",
+        "Rebatida com o taco",
+        "Chute a gol",
+        "Salto em altura"
+      ],
+      "porque": [
+        "Rebater com o taco é função do rebatedor.",
+        "Chutar a gol é do futebol.",
+        "Saltar em altura não é a habilidade principal do lançador."
+      ],
+      "explicacao": "O lançador arremessa a bola, ou seja, lança com as mãos, para o rebatedor."
+    },
+    {
+      "id": "ef-campo-taco-q52",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "O beisebol e o softbol são esportes muito parecidos.",
+      "resposta": true,
+      "explicacao": "Os dois são de campo e taco. No softbol, a bola é maior, o campo é menor e o lançamento é por baixo."
+    },
+    {
+      "id": "ef-campo-taco-q53",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Qual dupla tem só esportes de campo e taco?",
+      "alternativas": [
+        "Beisebol e softbol",
+        "Beisebol e futebol",
+        "Softbol e basquete",
+        "Críquete e vôlei"
+      ],
+      "porque": [
+        "O futebol é um esporte de invasão.",
+        "O basquete é um esporte de invasão.",
+        "O vôlei é um esporte de rede."
+      ],
+      "explicacao": "Beisebol, softbol e críquete são esportes de campo e taco."
+    },
+    {
+      "id": "ef-campo-taco-q54",
+      "tipo": "ligar",
+      "habilidade": "EF35EF06",
+      "nivel": 3,
+      "enunciado": "Ligue cada situação à forma como ela aparece.",
+      "pares": [
+        [
+          "Atletas que treinam e disputam campeonatos",
+          "Esporte profissional"
+        ],
+        [
+          "Vizinhos que jogam softbol na praça aos domingos",
+          "Esporte comunitário ou de lazer"
+        ],
+        [
+          "Crianças que inventam as regras de um tacobol com bola de meia",
+          "Jogo"
+        ]
+      ],
+      "explicacao": "Esporte profissional é o dos atletas. Esporte comunitário é o de lazer. Quando as regras são inventadas e mudam, é jogo."
+    },
+    {
+      "id": "ef-campo-taco-q55",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Pedro rebateu a bola e correu, mas a defesa a pegou no ar, antes de tocar o chão. O que acontece com Pedro?",
+      "alternativas": [
+        "Ele está eliminado",
+        "Ele marca 1 ponto",
+        "Ele rebate de novo, sem perder nada",
+        "Ele troca de time"
+      ],
+      "porque": [
+        "Sem passar por todas as bases, ninguém marca ponto.",
+        "Bola pega no ar elimina o rebatedor.",
+        "Trocar de time não é regra desse esporte."
+      ],
+      "explicacao": "Bola pega no ar, antes de tocar o chão, elimina o rebatedor."
+    },
+    {
+      "id": "ef-campo-taco-q56",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Por que a defesa se espalha pelo campo?",
+      "alternativas": [
+        "Para cobrir mais lugares e ter chance de pegar a bola onde ela cair",
+        "Para que ninguém encoste na bola",
+        "Para o rebatedor correr mais devagar",
+        "Para o rebatedor errar a rebatida"
+      ],
+      "porque": [
+        "Ninguém na defesa quer deixar de encostar na bola.",
+        "O rebatedor corre na velocidade dele, a defesa não o atrasa assim.",
+        "Quem tenta fazer o rebatedor errar é o lançador, não os defensores."
+      ],
+      "explicacao": "Espalhada, a defesa cobre mais espaço do campo e chega mais rápido à bola."
+    },
+    {
+      "id": "ef-campo-taco-q57",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 3,
+      "enunciado": "Marina disse: \"Todo esporte de campo e taco é jogo, porque é divertido.\" Qual é o erro?",
+      "alternativas": [
+        "O esporte tem regras fixas e visa a competição e o rendimento, mesmo sendo divertido",
+        "O esporte nunca é divertido",
+        "O jogo nunca tem regras",
+        "Só o futebol é esporte"
+      ],
+      "porque": [
+        "Esporte também pode ser divertido.",
+        "O jogo tem regras, só que elas podem ser modificadas.",
+        "Beisebol, softbol e críquete também são esportes."
+      ],
+      "explicacao": "Esporte e jogo podem ser divertidos, mas só no esporte as regras não mudam e o objetivo é a competição e o rendimento."
+    },
+    {
+      "id": "ef-campo-taco-q58",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "afirmacao": "Quanto mais perto do rebatedor a bola cair, mais tempo sobra para ele correr.",
+      "resposta": false,
+      "explicacao": "Quanto mais longe a bola vai, mais tempo a defesa leva para pegá-la e mais tempo sobra para correr."
+    },
+    {
+      "id": "ef-campo-taco-q59",
+      "tipo": "ordenar",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem a troca de papéis entre os times.",
+      "itens": [
+        "O time A rebate e o time B defende",
+        "A vez do time A termina",
+        "Os times trocam de papel",
+        "O time B rebate e o time A defende"
+      ],
+      "explicacao": "Primeiro um time ataca; quando a vez dele acaba, os times trocam de papel e o outro time passa a rebater."
+    },
+    {
+      "id": "ef-campo-taco-q60",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Joana disse: \"Se a defesa chegar com a bola na base antes de mim, estou eliminada, mesmo sem ter pegado a bola no ar.\" Joana está certa?",
+      "alternativas": [
+        "Sim, essa é outra forma de eliminar o rebatedor",
+        "Não, só se elimina quando a bola é pega no ar",
+        "Não, a defesa nunca usa as bases",
+        "Sim, mas só se ela errar três vezes"
+      ],
+      "porque": [
+        "Há mais de uma forma de eliminar: pegar no ar, chegar na base antes ou três erros na rebatida.",
+        "A defesa também pode usar as bases para eliminar.",
+        "Os três erros são outra forma de eliminar, não a única."
+      ],
+      "explicacao": "A defesa elimina o rebatedor de três formas: pegando a bola no ar, chegando com a bola na base antes dele ou depois de três rebatidas erradas."
     }
   ]
 }
