@@ -5,6 +5,7 @@ import { execSync } from 'node:child_process';
 import { gerarIndice } from './indice.js';
 import { gerarOffline } from './offline.js';
 import { validarTudo } from './validar.js';
+import { gerarSituacao } from './situacao.js';
 
 const conferir = process.argv.includes('--conferir');
 let falhou = false;
@@ -16,6 +17,11 @@ v.erros.slice(0, 10).forEach((x) => console.log(`   ❌ ${x}`));
 passo('Conteúdo', !v.erros.length, `${v.total} assunto(s), ${v.questoes} questões, ${v.avisos.length} aviso(s)`);
 const off = gerarOffline(conferir);
 passo('Lista offline (sw.js)', off.ok, `${off.total} arquivos`);
+
+// Situação do PLANO.md muda com a data: só é gerada fora do --conferir (o GitHub não falha por isso).
+if (!conferir) {
+  try { gerarSituacao(); passo('Situação do PLANO.md', true, 'atualizada'); } catch (err) { passo('Situação do PLANO.md', false, err.message); }
+}
 
 const rodar = (nome, cmd) => {
   try { execSync(cmd, { stdio: 'pipe' }); passo(nome, true); } catch (err) {

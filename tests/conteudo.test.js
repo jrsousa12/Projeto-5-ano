@@ -48,3 +48,15 @@ test('toda habilidade usada em materias.json tem o texto oficial', async () => {
   const usadas = materias().flatMap((m) => m.assuntos.flatMap((a) => a.habilidades));
   assert.deepEqual(usadas.filter((c) => !textos[c]), []);
 });
+
+test('situação: próxima tarefa e modelo indicado seguem a ordem certa', async () => {
+  const { proximaTarefa } = await import('../ferramentas/situacao.js');
+  const modelos = { tipos: { revisar: { modelo: 'Haiku' }, conteudo: { modelo: 'Sonnet' }, 'codigo-novo': { modelo: 'Opus' }, planejamento: { modelo: 'Opus' } } };
+  const etapas = [{ n: '5', nome: 'Painel', status: 'pendente', tipo: 'codigo-novo' }];
+  const m = (prova, estados) => ({ nome: 'X', prova, assuntos: estados.map((e, i) => ({ id: `a${i}`, titulo: 'T', estado: e })) });
+  assert.equal(proximaTarefa([m('2026-12-07', ['revisar', 'falta'])], etapas, modelos, '2026-12-02').modelo, 'Haiku');
+  const c = proximaTarefa([m('2026-12-08', ['falta']), m('2026-12-07', ['aprovado', 'falta'])], etapas, modelos, '2026-12-02');
+  assert.equal(c.modelo, 'Sonnet');
+  assert.match(c.texto, /a1\.md/);
+  assert.equal(proximaTarefa([m('2026-12-01', ['falta'])], etapas, modelos, '2026-12-02').modelo, 'Opus');
+});

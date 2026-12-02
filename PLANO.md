@@ -1,71 +1,85 @@
 # Plano — Estude com a Clau 🦉
 
-Só o que falta fazer e os planos futuros. Decisões ficam em `NOTAS.md`.
+Decisões ficam em `NOTAS.md`; o histórico do planejamento, em `PLANEJAMENTO-INICIAL.md`.
 Regra: **nenhum código sem autorização do dono.** Cada etapa termina com algo para o dono aprovar.
 
-## Visão
-PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet** (às vezes notebook), offline, com a **Clau** guiando. O professor acompanha pelo **painel sem banco de dados**.
+## Situação agora (automático)
+A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no `preparar.js`).
+Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
-## Arquitetura (igual ao Conta Comigo e ao 9º ano)
-- `index.html` (entrada: **Sou aluna** / **Sou professor**), `app-aluna/`, `painel-professor/`, cada um com `manifest`, `sw.js`, `css/`, `js/`, `icons/`.
-- O painel lê o conteúdo da pasta da aluna (uma cópia só).
-- Progresso no `localStorage` da aluna; **cópia de segurança por código**.
-- **Relatório por link**: aluna → WhatsApp → `painel-professor/#r=<relatório>`; painel guarda histórico das alunas no aparelho do professor.
-- **Tarefas por link**: professor → `app-aluna/#t=<tarefa>`; a situação volta no próximo relatório.
-- **PIN do painel**: criado pelo professor no 1º acesso; guardado só no aparelho (hash). Nunca no Git.
+<!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
+_Atualizado em 02/12._
 
-## App da aluna
-- **Início**: Clau dá boas-vindas, tarefa do professor, "Revisar hoje", contagem para a próxima prova, 6 cartões de matéria.
-- **Matéria**: assuntos da prova em destaque, estrelas e progresso. Matéria/assunto ainda vazio → "🦉 Ainda estamos construindo isso!".
-- **Assunto** (sempre na mesma ordem): 🎯 O que vou aprender (habilidade em linguagem de criança) → 📖 Explicação em cartões → 💡 Fique de olho! → 🔑 Palavras-chave → ✏️ Vamos praticar → 🧠 Resumão.
-- **Simulado da prova** por matéria (tema da data marcada) e simulado geral.
-- **Extras**: 🔊 ouvir o texto (voz do aparelho), ⭐ estrelas e medalhas, 🖨️ imprimir resumão.
-- **Tipos de questão**: múltipla escolha, V ou F, ligar colunas, ordenar, completar lacuna, toque na imagem; Matemática com números sorteados.
+### 👉 Próxima tarefa
+- Dono: ler os relatórios em `relatorios/` e aprovar (lp-pronomes-retos) → `node ferramentas/aprovar.js <id>`
+- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+- **Em paralelo**: Colar no Gemini `roteiros/prompts/lp-pronomes-obliquos.md` (Pronomes oblíquos, prova de Língua Portuguesa em 07/12) e trazer a resposta para importar — modelo indicado: **Sonnet**.
 
-## Motores de revisão (dentro do app)
-1. **Revisão espaçada**: erro volta em 1, 3 e 7 dias → "Revisar hoje".
-2. **Caderno de erros**: sai depois de 2 acertos seguidos.
-3. **Revisão por habilidade**: acha a habilidade mais fraca e monta treino.
-4. **Gerador de simulados**: equilibrado por habilidade, sem repetir.
-5. **Revisão-relâmpago**: cartões rápidos para a véspera.
-
-## Motores de produção (para nós)
-- **Roteiro para o Gemini** (formato exato do conteúdo) → **importador** → **validador** (habilidade, gabarito, explicação, nível) → **relatório de revisão** para o dono (`relatorios/`) → só `revisada: true` entra.
-- **Motor de teoria** (confere alternativas pelas fichas), **matriz BNCC** (cobertura habilidade × assunto), **catálogo**, **lista offline**, **ícones**, **varredura**, **testes seletivos**, comando único antes de publicar.
-
-## Identidade visual
-- Clau: corujinha em SVG feita pelo código, com expressões (normal, explicando, feliz, festa, "tente de novo").
-- Cor por matéria: Português roxo · Matemática azul · Ciências verde · História laranja · Geografia turquesa · Ensino Religioso dourado. Fundo creme, detalhes azul-noite.
-- Estilo caderno escolar, letra grande, cartões arredondados, muitas caixas de destaque.
-
-## Etapas (ordem pelas datas das provas)
-> Atenção: a prova de Português é em **07/12**. Para chegar a tempo, a etapa 1 já sai com Português e as outras matérias entram em seguida, uma por prova.
-
-| # | Etapa | Entrega para aprovar | Quem escreve |
+### Provas
+| Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 0 ✅ | Plano, matriz, funcionalidades | Este arquivo + `MATRIZ.md` + `funcionalidades.md` | Claude |
-| 0.5 ✅ | **Roteiro de conteúdo para o Gemini** (formato + regras BNCC + exemplo pronto) | `roteiros/conteudo-gemini.md` | Claude |
-| 1 ✅ (02/12) | **Base do app + Português** (estrutura PWA, Clau, início, matéria, assunto, prática, aviso "construindo") | Link para testar no celular | Claude (ou outra IA pelo roteiro) |
-| 2 | Matemática (com questões de números sorteados) | Link | idem |
-| 3 | História e Geografia | Link | idem |
-| 4 | Ciências (+ Ensino Religioso, se o tema do trabalho vier) | Link | idem |
-| 5 | Painel do professor (PIN, relatórios, tarefas, impressão) | Link do painel | idem |
-| 6 | Restante das matérias pela BNCC do 5º ano (opção B) + funcionalidades escolhidas | Matriz ampliada | — |
+| 07/12 | Língua Portuguesa | 5 dia(s) | 0 de 14 |
+| 08/12 | Matemática | 6 dia(s) | 0 de 5 |
+| 10/12 | História | 8 dia(s) | 0 de 1 |
+| 10/12 | Geografia | 8 dia(s) | 0 de 1 |
+| 14/12 | Ciências | 12 dia(s) | 0 de 4 |
 
-Motores de revisão e gamificação entram aos poucos: o mínimo (caderno de erros, estrelas, revisão espaçada) já na etapa 1.
+### Etapas
+| # | Etapa | Situação | Modelo |
+|---|---|---|---|
+| 0 | Plano, matriz BNCC, funcionalidades, ideias e protocolo-token | ✅ feito (02/12) | Opus |
+| 0.5 | Roteiro do Gemini, material de sala transcrito e motor de prompts | ✅ feito (02/12) | Opus |
+| 1 | Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas) | ✅ feito (02/12) | Opus |
+| 1.1 | Publicação no GitHub Pages pelo ramo main | ✅ feito (02/12) | Haiku |
+| 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | 🔄 andamento | Sonnet |
+| 2 | Matemática: conteúdo + questões com números sorteados | ⏳ pendente | Opus |
+| 3 | História e Geografia: conteúdo | ⏳ pendente | Sonnet |
+| 4 | Ciências: conteúdo + ilustrações do Projeto-8-ano | ⏳ pendente | Sonnet |
+| 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
+| 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-## Etapa 1 — o que ficou pronto (02/12)
-- App da aluna completo: boas-vindas, início (contagem para a prova, continuar, revisar hoje), matérias, lição em passos, prática com 5 tipos de questão, resultado, perfil (medalhas, habilidades, ajustes), resumão para imprimir, aviso "construindo", offline e instalável.
-- Motores: revisão espaçada + caderno de erros, montagem da prática, estrelas, 9 medalhas; importador, validador, relatório de revisão, aprovação, índice, lista offline, ícones, comando único `preparar`.
-- Conteúdo: 1 assunto de exemplo (pronomes do caso reto, 20 questões) escrito pelo Claude, **aguardando revisão do dono** (`relatorios/revisao-lp-pronomes-retos.md`).
-- Falta: os outros 7 assuntos de Português (Gemini) e publicar (dono liga o GitHub Pages uma vez).
+### Conteúdo (0 no app · 1 aguardando o dono · 24 com prompt pronto)
+Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
+- **Língua Portuguesa**: 🔎 Pronomes pessoais do caso reto (20 q.) · 📝 Pronomes oblíquos · 📝 Pronomes de tratamento · 📝 Verbos: tempo, pessoa e número · 📝 Verbos da 1ª conjugação (-AR) · 📝 Verbos da 2ª conjugação (-ER) · 📝 Verbos da 3ª conjugação (-IR) · 📝 O verbo pôr e seus derivados · 📝 Verbos auxiliares: ter, ser, haver e estar · 📝 Sujeito e predicado · 📝 Uso de AM e ÃO · 📝 Sílaba tônica: oxítonas, paroxítonas e proparoxítonas · 📝 Adjetivos pátrios · 📝 Locução adjetiva
+- **Matemática**: 📝 As 4 operações · 📝 Comparação de frações · 📝 Adição, subtração e multiplicação de frações · 📝 Porcentagem · 📝 Medidas de tempo, massa, capacidade, temperatura e área
+- **História**: 📝 A Constituição Federal
+- **Geografia**: 📝 Climas do Brasil
+- **Ciências**: 📝 Os animais e seus grupos · 📝 Animais invertebrados · 📝 Animais vertebrados · 📝 Alimentação dos animais e cadeia alimentar
+- **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
+<!-- SITUACAO:FIM -->
 
-## Ideias para a etapa 2 em diante (não aprovadas)
-- Motor gerador de questões de verbos regulares (-AR, -ER, -IR em todos os modos) com sorteio: muitas questões sem escrever uma a uma.
-- Desempenho por habilidade com o texto da habilidade (hoje mostra só o código).
+## Como trabalhamos (fluxo que já funciona)
+1. **Material de sala**: o dono manda fotos → o Claude transcreve **sem nomes** em `roteiros/material-sala/<id>.md` (fotos nunca vão para o Git).
+2. **Prompt**: `node ferramentas/prompt-gemini.js --todos` junta roteiro + texto oficial da habilidade BNCC + material de sala → `roteiros/prompts/<id>.md`.
+3. **Gemini**: o dono cola o prompt e traz a resposta (JSON).
+4. **Importar**: `node ferramentas/importar.js <arquivo>` confere e grava (`revisada: false`) → `node ferramentas/revisao.js <id>` gera o relatório.
+5. **Aprovar**: o dono lê `relatorios/revisao-<id>.md` → `node ferramentas/aprovar.js <id>` → aparece para as alunas.
+6. **Publicar**: `node ferramentas/preparar.js` (tudo verde) → commit → envio para o ramo de trabalho e para o `main` → GitHub Actions publica.
+7. **Fim de cada tarefa**: atualizar `ferramentas/fichas/etapas.json` se uma etapa mudou; o `preparar` atualiza a situação acima; dizer ao dono a próxima tarefa e o modelo indicado.
+
+## O que já está pronto
+- **App da aluna (PWA)**: boas-vindas com a Clau, início (contagem para a prova, continuar de onde parou, revisar hoje), 7 matérias com cor própria, lição em passos (objetivos → cartões → fique de olho → palavras-chave → resumão), prática com 5 tipos de questão (múltipla, V ou F, lacuna, ligar, ordenar), resultado com estrelas, perfil (medalhas, habilidades, ajustes de letra, sons e voz), resumão para imprimir, 🔊 ouvir, aviso "Ainda estamos construindo isso!", offline e instalável.
+- **Motores do app**: revisão espaçada (1, 3, 7 dias) + caderno de erros (sai com 2 acertos seguidos), prática que prioriza erros e inéditas, estrelas, 9 medalhas.
+- **Motores de produção**: prompt do Gemini, importador, validador, relatório de revisão, aprovar, índice, lista offline, ícones, situação do plano, comando único `preparar`; testes dos motores e de navegador (celular).
+- **Conteúdo**: 25 assuntos cadastrados (todos caem na prova), texto oficial das habilidades em `app-aluna/conteudo/habilidades.json`, material de sala transcrito de Português e Ciências.
+- **Publicação**: ramo `main` + GitHub Pages ligado pelo dono; conferência automática a cada envio.
+- **Entrada**: "Sou aluna" / "Sou professor" (painel em `painel-professor/`, ainda "em construção").
+
+## Visão e arquitetura
+- PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet**, offline, com a **Clau**. O professor acompanha pelo **painel sem banco de dados**.
+- Dois apps (como Conta Comigo e 9º ano): `app-aluna/` e `painel-professor/`; o painel lê o conteúdo da pasta da aluna.
+- Progresso no `localStorage` da aluna. **Relatório por link** (aluna → WhatsApp → `painel-professor/#r=…`) e **tarefas por link** (professor → `app-aluna/#t=…`).
+- **PIN do painel**: criado pelo professor no 1º acesso; só o hash, só no aparelho. Nunca no Git.
+- Visual: Clau em SVG (normal, feliz, festa, pensando, triste); cor por matéria; estilo caderno escolar, letra grande.
+
+## Ideias para as próximas etapas (não aprovadas)
+- Gerador automático de questões de verbos (regulares -AR/-ER/-IR, pôr e auxiliares, todos os modos), a partir das tabelas do material de sala.
+- Simulado da prova por matéria e geral (tempo, correção no fim); revisão-relâmpago da véspera.
+- Mostrar o texto da habilidade no perfil (hoje só o código).
+- Jogos em `ideias.md`; recursos de app em `funcionalidades.md`.
 
 ## Pendências com o dono
-- Fotos das páginas do livro de Matemática e da xerox de História/Geografia.
+- Revisar e aprovar o exemplo `relatorios/revisao-lp-pronomes-retos.md`.
+- Fotos do livro de Matemática (p. 46–189) e da xerox de História/Geografia.
 - Tema do trabalho de Arte e Religião (14/12).
-- Aprovar: este plano, `MATRIZ.md`, cores e estilo da Clau.
-- Escolher em `funcionalidades.md` o que entra na etapa 1.
+- Escolher em `funcionalidades.md` o que entra depois das provas.

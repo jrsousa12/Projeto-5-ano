@@ -14,6 +14,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
   - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md` (roteiro + texto oficial das habilidades de `app-aluna/conteudo/habilidades.json` + material de sala de `roteiros/material-sala/<id>.md`)
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
+  - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (etapa 5) · `ferramentas/` motores · `tests/`.
 - **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
@@ -31,7 +32,8 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - `PLANO.md`: plano completo e etapas · `MATRIZ.md`: temas da prova × habilidades BNCC
   - `funcionalidades.md`: recursos de app dos outros projetos, para decidir o que entra em cada etapa
   - `ideias.md`: jogos e modos dos outros projetos · `NOTAS.md`: decisões tomadas
-- **Próximas tarefas**: ver `PLANO.md`. Etapa 1 feita (02/12); falta o conteúdo de Português (Gemini) e publicar (ligar o GitHub Pages).
+- **Próximas tarefas**: ver "Situação agora" no `PLANO.md` (automático).
+- **Fim de cada tarefa** (obrigatório): se uma etapa mudou, atualizar `ferramentas/fichas/etapas.json`; rodar `node ferramentas/preparar.js` (atualiza o PLANO); na resposta ao dono, dizer a **próxima tarefa** e o **modelo indicado** que aparecem no PLANO.
 - **Público**: o dono é professor e não programa; explicar em português simples.
 - **Idioma**: responder sempre em português do Brasil (PT-BR), inclusive resumos, avisos e mensagens de commit. Texto do app em PT-BR, tom leve e encorajador, com a Clau.
 

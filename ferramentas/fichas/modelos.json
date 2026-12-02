@@ -1,0 +1,11 @@
+{
+  "_leia": "Qual modelo usar em cada tipo de tarefa (dica da seção 10 do protocolo-token). Calibrar = editar aqui.",
+  "tipos": {
+    "conteudo": { "modelo": "Sonnet", "porque": "importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado" },
+    "revisar": { "modelo": "Haiku", "porque": "só rodar o aprovar.js depois que o dono ler o relatório" },
+    "ajuste-pequeno": { "modelo": "Haiku", "porque": "corrigir um texto, trocar um valor ou uma cor" },
+    "codigo-novo": { "modelo": "Opus", "porque": "funcionalidade nova, várias telas e decisões de arquitetura" },
+    "planejamento": { "modelo": "Opus", "porque": "plano, decisões pedagógicas e de estrutura" },
+    "codigo-outra-ia": { "modelo": "Sonnet", "porque": "limite semanal acabando: o Claude só escreve o roteiro e confere o código da outra IA" }
+  }
+}
