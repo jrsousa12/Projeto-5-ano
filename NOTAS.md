@@ -9,8 +9,8 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Matérias**: Português, Matemática, História, Geografia, Ciências, Ensino Religioso. Primeiro **só os temas da prova** (`MATRIZ.md`); o resto com o aviso "🦉 Ainda estamos construindo isso!".
 - **Conteúdo**: temas do roteiro da escola + opção B (BNCC do 5º ano para completar). BNCC norteia textos e atividades, **foco nas habilidades**. PDF da BNCC enviado pelo dono (não guardado no repositório: 3 MB).
 - **Quem escreve**: textos pelo dono no **Gemini**, a partir do roteiro do Claude; o Claude importa e confere com motores. Código: Claude; se o limite semanal acabar, roteiro para outra IA.
-- **Painel da professora**: sem banco de dados, no modelo do Conta Comigo (relatório e tarefas por link).
-- **PIN do painel**: definido pelo dono, **fica fora do Git**. Solução: a professora digita o PIN no 1º acesso; o painel guarda só o hash no aparelho. O número **não** é anotado em nenhum arquivo do projeto.
+- **Painel do professor**: sem banco de dados, no modelo do Conta Comigo (relatório e tarefas por link).
+- **PIN do painel**: definido pelo dono, **fica fora do Git**. Solução: o professor digita o PIN no 1º acesso; o painel guarda só o hash no aparelho. O número **não** é anotado em nenhum arquivo do projeto.
 - **Extras aprovados**: ouvir em voz alta, estrelas e medalhas, imprimir resumão.
 - **Protocolo-token**: cópia integral de `projeto-plataforma-de-fisica/.claude/skills/protocolo-token/` + barra de contexto.
 - **Regra**: só codar com autorização do dono.
@@ -30,3 +30,4 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - Caderno de fluência (2º ano) e "Encontrando palavras" viraram ideias de jogo (`ideias.md`).
 - Texto oficial das habilidades: `app-aluna/conteudo/habilidades.json` (extraído do PDF da BNCC).
 - 02/12: dono confirmou que os extras **também caem na prova** (AM/ÃO, sílaba tônica, adjetivos pátrios, locução adjetiva, cadeia alimentar): saíram de "Para saber mais". A seção continua no app para assuntos extras futuros.
+- 02/12: o dono é **professor** (não professora): painel em `painel-professor/`, botão "Sou professor".

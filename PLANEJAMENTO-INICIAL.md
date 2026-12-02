@@ -14,7 +14,7 @@ Decisões resumidas também em `NOTAS.md`; plano vivo em `PLANO.md`.
 - Assuntos: enviados em imagem (roteiro da escola). **Opção B também**: BNCC norteia textos e atividades, **foco total nas habilidades**.
 - O Claude escreve e criamos **motores automáticos de revisão**.
 - Uso: celular ou tablet, às vezes notebook.
-- **Painel da professora sem banco de dados**, como nos outros projetos.
+- **Painel do professor sem banco de dados**, como nos outros projetos.
 - Extras: ouvir em voz alta, estrelas e medalhas, imprimir resumão.
 - Mascote: corujinha (símbolo do conhecimento).
 
@@ -22,7 +22,7 @@ Decisões resumidas também em `NOTAS.md`; plano vivo em `PLANO.md`.
 - Fazer **primeiro os temas da prova**; as outras matérias e assuntos depois, com o aviso "🦉 Ainda estamos construindo isso!".
 - Nome: **Estude com a Clau** (a mascote é a Clau).
 - **2 alunas** por enquanto. Uso a partir da próxima semana.
-- **PIN do painel**: definido pelo dono e **nunca no Git** (fica só no aparelho da professora).
+- **PIN do painel**: definido pelo dono e **nunca no Git** (fica só no aparelho do professor).
 - Visitar todos os projetos e trazer **todas** as funcionalidades → `funcionalidades.md` e `ideias.md`.
 - Trazer **integralmente** o protocolo-token da plataforma de Física.
 - Textos escritos pelo dono no **Gemini**; código por outra IA quando o limite semanal do Claude acabar (o Claude escreve o roteiro).

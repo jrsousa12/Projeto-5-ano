@@ -1,4 +1,4 @@
-## Folha "Atividade de Língua Portuguesa: Verbos (5º ano)" — o estilo de questão que a professora usa
+## Folha "Atividade de Língua Portuguesa: Verbos (5º ano)" — o estilo de questão usado em sala
 1. O verbo indica **ação, estado ou fenômeno da natureza**. Relacione: "O cachorro **é** valente." (estado) · "**Chovia** muito no final da tarde." (fenômeno da natureza) · "O menino **caiu** da árvore." (ação)
 2. Os verbos se dividem em três conjugações pela terminação no infinitivo: 1ª (-ar), 2ª (-er), 3ª (-ir). Classifique: cantar, vender, partir, escrever.
 3. Identifique o tempo verbal: Presente, Pretérito (passado) ou Futuro: "Mamãe **corta** o bolo." / "Mamãe **cortou** o bolo." / "Mamãe **cortará** o bolo."

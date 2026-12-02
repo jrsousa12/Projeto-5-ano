@@ -18,7 +18,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Rolar sozinho até a resposta/explicação | LB | 1 | |
 | Visual de tablet ajustado | LB | 1 | |
 | Arquivo único `.html` para mandar por WhatsApp | 8A, LB | Depois | |
-| Página de entrada com 2 apps (aluna / professora) | CC, 9A | 1 | |
+| Página de entrada com 2 apps (aluna / professor) | CC, 9A | 1 | |
 | Tela de fontes de referência | FIS, 8A, BIO | Depois | |
 
 ## 2. Perfil, ajustes e acessibilidade
@@ -49,7 +49,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Animações explicando passo a passo | FIS, 8A | Depois | |
 | Laboratório / simulações interativas | OND, CC | Depois | |
 | Atividades práticas (fazer em casa) | 8A | Depois | |
-| Atividades abertas corrigidas pela professora | OND | Depois | |
+| Atividades abertas corrigidas pelo professor | OND | Depois | |
 | Diário (registro da aluna) | OND | ❌ | |
 
 ## 4. Prática e motores de revisão
@@ -86,7 +86,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Compartilhar resultado (WhatsApp) | 8A, FIS | 2 | |
 | Contagem regressiva para a prova | — (novo) | 1 | |
 
-## 6. Professora e dados
+## 6. Professor e dados
 | Recurso | Onde existe | Etapa | Dono |
 |---|---|---|---|
 | Relatório da aluna por link (WhatsApp) | CC | 5 (envio já na 1) | |
@@ -99,7 +99,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Exportar CSV das notas | OND | Depois | |
 | Snapshot JSON por aluna | 9A | ❌ | |
 | Cópia de segurança por código (levar para outro aparelho) | CC, 8A | 2 | |
-| Editor de questões da professora (criar, ocultar, usar modelo) | 8A, FIS | Depois | |
+| Editor de questões do professor (criar, ocultar, usar modelo) | 8A, FIS | Depois | |
 | Pistas de comportamento (troca de aba, respostas rápidas) | OND | Depois | |
 | Nuvem opcional (Firebase) | FIS | ❌ (sem banco de dados) | |
 | Exportar para Kahoot | FIS (ideia) | Depois | |

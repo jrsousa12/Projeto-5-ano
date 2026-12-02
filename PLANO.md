@@ -4,18 +4,18 @@ Só o que falta fazer e os planos futuros. Decisões ficam em `NOTAS.md`.
 Regra: **nenhum código sem autorização do dono.** Cada etapa termina com algo para o dono aprovar.
 
 ## Visão
-PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet** (às vezes notebook), offline, com a **Clau** guiando. A professora acompanha pelo **painel sem banco de dados**.
+PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet** (às vezes notebook), offline, com a **Clau** guiando. O professor acompanha pelo **painel sem banco de dados**.
 
 ## Arquitetura (igual ao Conta Comigo e ao 9º ano)
-- `index.html` (entrada: **Sou aluna** / **Sou professora**), `app-aluna/`, `painel-professora/`, cada um com `manifest`, `sw.js`, `css/`, `js/`, `icons/`.
+- `index.html` (entrada: **Sou aluna** / **Sou professor**), `app-aluna/`, `painel-professor/`, cada um com `manifest`, `sw.js`, `css/`, `js/`, `icons/`.
 - O painel lê o conteúdo da pasta da aluna (uma cópia só).
 - Progresso no `localStorage` da aluna; **cópia de segurança por código**.
-- **Relatório por link**: aluna → WhatsApp → `painel-professora/#r=<relatório>`; painel guarda histórico das alunas no aparelho da professora.
-- **Tarefas por link**: professora → `app-aluna/#t=<tarefa>`; a situação volta no próximo relatório.
-- **PIN do painel**: criado pela professora no 1º acesso; guardado só no aparelho (hash). Nunca no Git.
+- **Relatório por link**: aluna → WhatsApp → `painel-professor/#r=<relatório>`; painel guarda histórico das alunas no aparelho do professor.
+- **Tarefas por link**: professor → `app-aluna/#t=<tarefa>`; a situação volta no próximo relatório.
+- **PIN do painel**: criado pelo professor no 1º acesso; guardado só no aparelho (hash). Nunca no Git.
 
 ## App da aluna
-- **Início**: Clau dá boas-vindas, tarefa da professora, "Revisar hoje", contagem para a próxima prova, 6 cartões de matéria.
+- **Início**: Clau dá boas-vindas, tarefa do professor, "Revisar hoje", contagem para a próxima prova, 6 cartões de matéria.
 - **Matéria**: assuntos da prova em destaque, estrelas e progresso. Matéria/assunto ainda vazio → "🦉 Ainda estamos construindo isso!".
 - **Assunto** (sempre na mesma ordem): 🎯 O que vou aprender (habilidade em linguagem de criança) → 📖 Explicação em cartões → 💡 Fique de olho! → 🔑 Palavras-chave → ✏️ Vamos praticar → 🧠 Resumão.
 - **Simulado da prova** por matéria (tema da data marcada) e simulado geral.
@@ -49,7 +49,7 @@ PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celu
 | 2 | Matemática (com questões de números sorteados) | Link | idem |
 | 3 | História e Geografia | Link | idem |
 | 4 | Ciências (+ Ensino Religioso, se o tema do trabalho vier) | Link | idem |
-| 5 | Painel da professora (PIN, relatórios, tarefas, impressão) | Link do painel | idem |
+| 5 | Painel do professor (PIN, relatórios, tarefas, impressão) | Link do painel | idem |
 | 6 | Restante das matérias pela BNCC do 5º ano (opção B) + funcionalidades escolhidas | Matriz ampliada | — |
 
 Motores de revisão e gamificação entram aos poucos: o mínimo (caderno de erros, estrelas, revisão espaçada) já na etapa 1.

@@ -1,4 +1,4 @@
-Você é professora do 5º ano do Ensino Fundamental e autora de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de UM assunto para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.
+Você é professor do 5º ano do Ensino Fundamental e autora de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de UM assunto para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.
 
 **Assunto**: O verbo pôr e seus derivados
 **id**: lp-verbo-por
@@ -37,7 +37,7 @@ Pôr é um verbo. O verbo **pôr** e seus compostos, como **repor, propor, compo
 2. Escreva a pessoa, o tempo e o modo: punha (1ª/3ª pessoa do singular, pretérito imperfeito do indicativo) · poríamos (1ª pessoa do plural, futuro do pretérito do indicativo) · reporei (1ª pessoa do singular, futuro do presente do indicativo) · compusesses (2ª pessoa do singular, pretérito imperfeito do subjuntivo)
 3. Imperativo negativo: "Não **ponhas** as bolsas na cama." (2ª sing.) · "Não **ponhamos** os biscoitos na mesa." (1ª pl.) · "Não **ponhais** as tintas no chão." (2ª pl.) · "Não **ponha** o vestido novo." (3ª sing.) · "Não **ponham** as mãos nas obras de arte." (3ª pl.)
 
-## Folha "Atividade de Língua Portuguesa: Verbos (5º ano)" — o estilo de questão que a professora usa
+## Folha "Atividade de Língua Portuguesa: Verbos (5º ano)" — o estilo de questão usado em sala
 1. O verbo indica **ação, estado ou fenômeno da natureza**. Relacione: "O cachorro **é** valente." (estado) · "**Chovia** muito no final da tarde." (fenômeno da natureza) · "O menino **caiu** da árvore." (ação)
 2. Os verbos se dividem em três conjugações pela terminação no infinitivo: 1ª (-ar), 2ª (-er), 3ª (-ir). Classifique: cantar, vender, partir, escrever.
 3. Identifique o tempo verbal: Presente, Pretérito (passado) ou Futuro: "Mamãe **corta** o bolo." / "Mamãe **cortou** o bolo." / "Mamãe **cortará** o bolo."
@@ -60,7 +60,7 @@ Pôr é um verbo. O verbo **pôr** e seus compostos, como **repor, propor, compo
 - Formas nominais: infinitivo (impessoal e pessoal), gerúndio, particípio.
 
 ### Regras pedagógicas
-1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que a professora usou. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
+1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que foram usados em sala. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
 2. Público: meninas de **10 e 11 anos**. Frases curtas, voz ativa, palavras do dia a dia. Explique cada termo técnico na primeira vez que ele aparecer.
 3. **Foco nas habilidades**: cada cartão e cada questão trabalha uma das habilidades acima. Coloque o código no campo `habilidade` de cada questão.
 4. Se o tema for de um ano acima do 5º (ex.: modo subjuntivo), ensine só o essencial para a prova, com exemplos muito concretos.
