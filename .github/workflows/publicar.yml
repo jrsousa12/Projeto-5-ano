@@ -1,4 +1,4 @@
-# Confere tudo a cada envio. No ramo principal do repositório, publica no GitHub Pages se passou.
+# Confere tudo a cada envio. No ramo main, publica no GitHub Pages se passou.
 # Ligar uma vez: Settings → Pages → Build and deployment → Source: GitHub Actions.
 name: Conferir e publicar
 
@@ -32,11 +32,11 @@ jobs:
           mkdir -p _site
           cp -r index.html app-aluna painel-professora _site/
       - uses: actions/upload-pages-artifact@v3
-        if: github.ref_name == github.event.repository.default_branch
+        if: github.ref_name == 'main'
 
   publicar:
     needs: conferir
-    if: github.ref_name == github.event.repository.default_branch
+    if: github.ref_name == 'main'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
