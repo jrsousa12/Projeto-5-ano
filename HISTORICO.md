@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 1e362b2 -->
+<!-- ultimo-commit: d633fbd -->
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -64,3 +64,5 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Educação Física: +30 questões (q31–q60) em ef-campo-taco; limite do validador subiu de 40 para 60 questões por assunto
 - 📦 `1e362b2` Educação Física: mais 30 questões em ef-campo-taco e limite do validador em 60
 - 🔧 Removidas as matérias Arte e Ensino Religioso (pedido do dono)
+- 📦 `d633fbd` Remove as matérias Arte e Ensino Religioso
+- 🔧 Faixa 'Instalar o app' aparece logo ao abrir o link (Android: botão; iPhone: instrução), dispensável por 3 dias

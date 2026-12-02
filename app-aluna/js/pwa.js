@@ -2,7 +2,16 @@
 import { toast } from './comum.js';
 
 let pedido = null;
-window.addEventListener('beforeinstallprompt', (ev) => { ev.preventDefault(); pedido = ev; });
+const ouvintes = [];
+window.addEventListener('beforeinstallprompt', (ev) => {
+  ev.preventDefault();
+  pedido = ev;
+  ouvintes.forEach((f) => f());
+});
+window.addEventListener('appinstalled', () => { pedido = null; document.getElementById('faixa-instalar')?.remove(); });
+
+// Avisa quando o navegador libera a instalação (pode ocorrer depois da tela abrir).
+export const aoPoderInstalar = (f) => { ouvintes.push(f); if (pedido) f(); };
 
 export const podeInstalar = () => Boolean(pedido);
 

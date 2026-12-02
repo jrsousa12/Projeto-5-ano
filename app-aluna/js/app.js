@@ -13,6 +13,7 @@ import { toast } from './comum.js';
 import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
 import { registrarSW } from './pwa.js';
+import { iniciarFaixaInstalar } from './faixa-instalar.js';
 
 const ROTAS = {
   inicio: telaInicio,
@@ -74,4 +75,5 @@ window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ to
   }
   app.rotear();
   registrarSW();
+  iniciarFaixaInstalar();
 })();

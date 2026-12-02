@@ -134,6 +134,14 @@ try {
   await p.evaluate(() => navigator.serviceWorker.ready);
   await p.reload();
   await p.waitForSelector('.grade-materias');
+  // Faixa "Instalar o app": aparece quando o navegador libera a instalação; "✕" a dispensa.
+  await p.evaluate(() => { localStorage.removeItem('clau-instalar-dispensa'); document.getElementById('faixa-instalar')?.remove(); });
+  await p.reload();
+  await p.waitForSelector('.grade-materias');
+  await p.evaluate(() => { const e = new Event('beforeinstallprompt'); e.prompt = () => {}; e.userChoice = Promise.resolve({ outcome: 'dismissed' }); window.dispatchEvent(e); });
+  conferir(await p.locator('#faixa-instalar').isVisible({ timeout: 3000 }), 'faixa "Instalar o app" aparece ao abrir');
+  await p.locator('#fi-fechar').click();
+  conferir(await p.locator('#faixa-instalar').count() === 0, 'faixa some ao dispensar');
   await ctx.setOffline(true);
   await p.reload();
   conferir(await p.locator('.grade-materias').isVisible({ timeout: 5000 }), 'app abre sem internet');

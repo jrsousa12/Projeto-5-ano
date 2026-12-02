@@ -79,3 +79,13 @@ body.imprimindo .menu { display: none; }
 .toast.sai { opacity: 0; }
 @keyframes entra { from { opacity: 0; transform: translate(-50%, 10px); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.faixa-instalar {
+  position: sticky; top: 0; z-index: 15; display: flex; align-items: center; gap: .6rem;
+  padding: .55rem .8rem; padding-top: calc(.55rem + env(safe-area-inset-top));
+  background: var(--noite); color: #fff; font-size: .95rem; box-shadow: var(--sombra);
+}
+.faixa-instalar .fi-icone { font-size: 1.6rem; }
+.faixa-instalar .fi-texto { flex: 1; line-height: 1.25; }
+.faixa-instalar .fi-fechar { background: none; border: 0; color: #fff; font-size: 1.2rem; padding: .3rem .5rem; cursor: pointer; }
+@media print { .faixa-instalar { display: none !important; } }
