@@ -100,7 +100,7 @@
     "questoes": 20
   },
   "ef-campo-taco": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 30
   }
 }

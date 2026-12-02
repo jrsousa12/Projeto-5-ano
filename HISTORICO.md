@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 7ee444a -->
+<!-- ultimo-commit: 7e4d372 -->
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -56,3 +56,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ef-campo-taco (20 questões)
 - 🔧 ef-campo-taco reforçado: 8 cartões mais completos (posições, bases e pontos, eliminação, críquete, taco/bets, esporte profissional × lazer, estratégias) e 30 questões (+10); relatório refeito, aguarda aprovação do dono
 - 📦 `7ee444a` Importa ef-campo-taco (aguarda aprovação)
+- 👍 Aprovado pelo dono: ef-campo-taco
+- ✅ Resolvido: aprovação de ef-campo-taco (assuntos aprovados)
+- 🔧 Aprovado o assunto ef-campo-taco (Educação Física) pelo dono; agora aparece para as alunas
+- 📦 `7e4d372` Ed. Física: campo e taco mais completo (8 cartões, 30 questões)
