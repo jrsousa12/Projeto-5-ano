@@ -11,9 +11,9 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar (lp-pronomes-retos, lp-pronomes-obliquos, lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbos-3conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado, lp-am-ao, lp-silaba-tonica, lp-adjetivos-patrios, lp-locucao-adjetiva, ma-quatro-operacoes, ma-comparar-fracoes, ma-operacoes-fracoes, ma-porcentagem, ma-medidas) → `node ferramentas/aprovar.js <id>`
+- Dono: ler os relatórios em `relatorios/` e aprovar (lp-pronomes-retos, lp-pronomes-obliquos, lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbos-3conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado, lp-am-ao, lp-silaba-tonica, lp-adjetivos-patrios, lp-locucao-adjetiva, ma-quatro-operacoes, ma-comparar-fracoes, ma-operacoes-fracoes, ma-porcentagem, ma-medidas, hi-constituicao, ge-climas-brasil, ci-animais-grupos) → `node ferramentas/aprovar.js <id>`
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Colar no Gemini `roteiros/prompts/hi-constituicao.md` (A Constituição Federal, prova de História em 10/12) e trazer a resposta para importar — modelo indicado: **Sonnet**.
+- **Em paralelo**: Colar no Gemini `roteiros/prompts/ci-invertebrados.md` (Animais invertebrados, prova de Ciências em 14/12) e trazer a resposta para importar — modelo indicado: **Sonnet**.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
@@ -38,13 +38,13 @@ _Atualizado em 02/12._
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-### Conteúdo (0 no app · 19 aguardando o dono · 6 com prompt pronto)
+### Conteúdo (0 no app · 22 aguardando o dono · 3 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
 - **Língua Portuguesa**: 🔎 Pronomes pessoais do caso reto (20 q.) · 🔎 Pronomes oblíquos (20 q.) · 🔎 Pronomes de tratamento (20 q.) · 🔎 Verbos: tempo, pessoa e número (20 q.) · 🔎 Verbos da 1ª conjugação (-AR) (20 q.) · 🔎 Verbos da 2ª conjugação (-ER) (20 q.) · 🔎 Verbos da 3ª conjugação (-IR) (20 q.) · 🔎 O verbo pôr e seus derivados (20 q.) · 🔎 Verbos auxiliares: ter, ser, haver e estar (20 q.) · 🔎 Sujeito e predicado (20 q.) · 🔎 Uso de AM e ÃO (20 q.) · 🔎 Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · 🔎 Adjetivos pátrios (20 q.) · 🔎 Locução adjetiva (20 q.)
 - **Matemática**: 🔎 As 4 operações (20 q.) · 🔎 Comparação de frações (20 q.) · 🔎 Adição, subtração e multiplicação de frações (20 q.) · 🔎 Porcentagem (20 q.) · 🔎 Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
-- **História**: 📝 A Constituição Federal
-- **Geografia**: 📝 Climas do Brasil
-- **Ciências**: 📝 Os animais e seus grupos · 📝 Animais invertebrados · 📝 Animais vertebrados · 📝 Alimentação dos animais e cadeia alimentar
+- **História**: 🔎 A Constituição Federal (20 q.)
+- **Geografia**: 🔎 Climas do Brasil (20 q.)
+- **Ciências**: 🔎 Os animais e seus grupos (20 q.) · 📝 Animais invertebrados · 📝 Animais vertebrados · 📝 Alimentação dos animais e cadeia alimentar
 - **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 

@@ -1,0 +1,372 @@
+{
+  "id": "ci-animais-grupos",
+  "materia": "ciencias",
+  "titulo": "Os animais e seus grupos",
+  "habilidades": [
+    "EF03CI06",
+    "EF03CI04",
+    "EF02CI04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos explorar o mundo dos animais, seus ambientes, jeitos de se mover e como nascem!",
+  "objetivos": [
+    "Vou aprender o que caracteriza os animais e como eles se diferenciam das plantas.",
+    "Vou aprender a identificar hábitat terrestre, aquático e anfíbio, além de locomoção e comunicação.",
+    "Vou aprender a diferenciar ovíparos e vivíparos, invertebrados e vertebrados, e conhecer a Zoologia."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são os animais e como diferem das plantas",
+      "texto": "Os **animais** são seres vivos que nascem, alimentam-se, crescem, podem se reproduzir e morrem. Diferente das plantas, eles não produzem o próprio alimento e precisam se alimentar de outros seres vivos. Podemos ver animais diversos em zoológicos, parques, fazendas e ambientes naturais.",
+      "exemplo": "Uma capivara com os filhotes em seu ambiente natural."
+    },
+    {
+      "titulo": "Hábitat: terrestres, aquáticos e anfíbios",
+      "texto": "O lugar onde o animal vive é o seu **hábitat** ou ambiente natural. Animais terrestres vivem na terra, como boi, jacaré, lobo, serpente e leão; animais aquáticos vivem na água, como peixe, baleia, foca e lula. Alguns, como sapo e rã, vivem parte da vida na água e parte na terra.",
+      "exemplo": "A baleia é aquática, o leão é terrestre e o sapo vive parte na água e parte na terra."
+    },
+    {
+      "titulo": "Locomoção e comunicação dos animais",
+      "texto": "Os animais usam diferentes formas de **locomoção** para se mover: andam, correm, voam, nadam, pulam ou se arrastam. Muitos também se comunicam por sons, como uivos, grunhidos, berros e latidos. O ser humano é um animal, mas se destaca pela fala, escrita, raciocínio complexo e formação de ideias.",
+      "exemplo": "Aves voam, peixes nadam e cães emitem latidos."
+    },
+    {
+      "titulo": "Ovíparos e vivíparos",
+      "texto": "Quanto ao desenvolvimento, **ovíparos** desenvolvem-se dentro de ovos, como a tartaruga. Já **vivíparos** desenvolvem-se dentro do corpo da fêmea, como o cão. Observar como os filhotes se desenvolvem ajuda a entender o modo de vida de cada grupo.",
+      "exemplo": "A tartaruga é ovípara e o cão é vivíparo."
+    },
+    {
+      "titulo": "Invertebrados, vertebrados e Zoologia",
+      "texto": "Os animais dividem-se em **invertebrados** e **vertebrados**, além de apresentarem características externas como pelos, penas, escamas, bico, garras, antenas e patas. O tamanho, a cor e o ambiente de cada animal relacionam-se ao lugar onde vive. A ciência que estuda os animais é a **Zoologia**.",
+      "exemplo": "A Zoologia estuda os grupos de animais e seus modos de vida."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Animais não produzem o próprio alimento; eles se alimentam de outros seres vivos.",
+    "Terrestres vivem na terra, aquáticos na água, e sapos e rãs vivem parte na água e parte na terra.",
+    "Ovíparos desenvolvem-se em ovos (como a tartaruga); vivíparos desenvolvem-se dentro do corpo da fêmea (como o cão).",
+    "A Zoologia é a ciência que estuda os animais."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Hábitat",
+      "significado": "Ambiente natural ou lugar onde o animal vive e se desenvolve."
+    },
+    {
+      "termo": "Ovíparos",
+      "significado": "Animais que se desenvolvem dentro de ovos, como a tartaruga."
+    },
+    {
+      "termo": "Vivíparos",
+      "significado": "Animais que se desenvolvem dentro do corpo da fêmea, como o cão."
+    },
+    {
+      "termo": "Zoologia",
+      "significado": "Ciência que estuda os animais."
+    }
+  ],
+  "resumao": [
+    "Animais são seres vivos que não produzem o próprio alimento.",
+    "Hábitat pode ser terrestre, aquático ou misto entre água e terra (como sapo e rã).",
+    "Animais andam, correm, voam, nadam, pulam ou se arrastam e podem se comunicar por sons.",
+    "Ovíparos nascem de ovos e vivíparos desenvolvem-se dentro do corpo da fêmea.",
+    "A Zoologia é a ciência que estuda os animais."
+  ],
+  "questoes": [
+    {
+      "id": "ci-animais-grupos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02CI04",
+      "nivel": 1,
+      "enunciado": "O que diferencia os animais das plantas quanto ao alimento?",
+      "alternativas": [
+        "Os animais não produzem o próprio alimento e precisam se alimentar de outros seres vivos.",
+        "Todos os animais produzem o próprio alimento como as plantas.",
+        "As plantas latem e uivam como os animais.",
+        "Os animais não precisam de alimento."
+      ],
+      "porque": [
+        "Os animais não produzem o próprio alimento.",
+        "Plantas não emitem sons como latidos ou uivos.",
+        "Animais alimentam-se de outros seres vivos."
+      ],
+      "explicacao": "Os animais não produzem o próprio alimento e obtêm energia alimentando-se de outros seres vivos.",
+      "dica": "Pense em como o animal consegue alimento no ambiente."
+    },
+    {
+      "id": "ci-animais-grupos-q02",
+      "tipo": "vf",
+      "habilidade": "EF02CI04",
+      "nivel": 1,
+      "afirmacao": "A baleia é um animal aquático e o leão é um animal terrestre.",
+      "resposta": true,
+      "explicacao": "Correto. A baleia vive na água (aquática) e o leão vive na terra (terrestre)."
+    },
+    {
+      "id": "ci-animais-grupos-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "enunciado": "Animais como a tartaruga, que se desenvolvem dentro de ovos, são chamados de ___.",
+      "alternativas": [
+        "ovíparos",
+        "vivíparos",
+        "minerais"
+      ],
+      "explicacao": "Os animais que se desenvolvem dentro de ovos são ovíparos."
+    },
+    {
+      "id": "ci-animais-grupos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02CI04",
+      "nivel": 1,
+      "enunciado": "Qual é o nome da ciência que estuda os animais?",
+      "alternativas": [
+        "Zoologia",
+        "Botânica",
+        "Astronomia",
+        "Geometria"
+      ],
+      "porque": [
+        "Botânica estuda as plantas.",
+        "Astronomia estuda astros e espaço.",
+        "Geometria estuda formas e medidas no espaço."
+      ],
+      "explicacao": "A Zoologia é a ciência dedicada ao estudo dos animais."
+    },
+    {
+      "id": "ci-animais-grupos-q05",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "afirmacao": "Sapos e rãs vivem parte da vida na água e parte na terra.",
+      "resposta": true,
+      "explicacao": "Sim. Sapos e rãs ocupam tanto o ambiente aquático quanto o terrestre em fases da vida."
+    },
+    {
+      "id": "ci-animais-grupos-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "enunciado": "Animais que se desenvolvem dentro do corpo da fêmea, como o cão, são ___.",
+      "alternativas": [
+        "vivíparos",
+        "ovíparos",
+        "vegetais"
+      ],
+      "explicacao": "Os animais que se desenvolvem dentro do corpo da fêmea são vivíparos."
+    },
+    {
+      "id": "ci-animais-grupos-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03CI04",
+      "nivel": 1,
+      "enunciado": "Quais são formas de locomoção dos animais citadas no material?",
+      "alternativas": [
+        "Andar, correr, voar, nadar, pular e arrastar-se.",
+        "Apenas ficar parado sem se mover.",
+        "Somente flutuar nas nuvens.",
+        "Apenas crescer sem deslocar-se."
+      ],
+      "porque": [
+        "Muitos animais se deslocam ativamente no ambiente.",
+        "Animais não flutuam nas nuvens.",
+        "A locomoção envolve deslocamento pelo espaço."
+      ],
+      "explicacao": "Os animais deslocam-se de várias maneiras, como andar, correr, voar, nadar, pular ou arrastar-se."
+    },
+    {
+      "id": "ci-animais-grupos-q08",
+      "tipo": "vf",
+      "habilidade": "EF03CI06",
+      "nivel": 1,
+      "afirmacao": "Características externas como pelos, penas, escamas, bico, garras, antenas e patas ajudam a comparar animais.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Observar estruturas externas ajuda a organizar e comparar grupos de animais."
+    },
+    {
+      "id": "ci-animais-grupos-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF02CI04",
+      "nivel": 2,
+      "enunciado": "O lugar onde o animal vive naturalmente é chamado de ___.",
+      "alternativas": [
+        "hábitat",
+        "relógio",
+        "caderno"
+      ],
+      "explicacao": "O hábitat é o ambiente natural onde o animal vive."
+    },
+    {
+      "id": "ci-animais-grupos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "enunciado": "O que distingue o ser humano dos demais animais segundo o material?",
+      "alternativas": [
+        "A capacidade de se comunicar pela fala e pela escrita, raciocinar em problemas complexos e formar ideias.",
+        "Não ser um ser vivo.",
+        "Não precisar de alimento ou água.",
+        "Não pertencer ao reino animal."
+      ],
+      "porque": [
+        "O ser humano é um ser vivo e pertence ao grupo dos animais.",
+        "Todo ser vivo precisa de alimento e água para sobreviver.",
+        "O ser humano é um animal com características próprias de linguagem e raciocínio."
+      ],
+      "explicacao": "O ser humano é um animal que se destaca pela fala, pela escrita, pelo raciocínio complexo e pela formação de ideias."
+    },
+    {
+      "id": "ci-animais-grupos-q11",
+      "tipo": "ligar",
+      "habilidade": "EF02CI04",
+      "nivel": 2,
+      "enunciado": "Ligue cada animal ao ambiente em que vive:",
+      "pares": [
+        [
+          "Baleia",
+          "Aquático"
+        ],
+        [
+          "Leão",
+          "Terrestre"
+        ],
+        [
+          "Sapo",
+          "Água e terra"
+        ]
+      ],
+      "explicacao": "Cada animal apresenta adaptações ligadas ao ambiente onde vive."
+    },
+    {
+      "id": "ci-animais-grupos-q12",
+      "tipo": "vf",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "afirmacao": "Muitos animais comunicam-se por sons, como uivos, grunhidos, berros e latidos.",
+      "resposta": true,
+      "explicacao": "Correto. Sons fazem parte da comunicação de vários animais."
+    },
+    {
+      "id": "ci-animais-grupos-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 2,
+      "enunciado": "Quais são os dois grandes grupos citados para classificar os animais?",
+      "alternativas": [
+        "Invertebrados e vertebrados",
+        "Sólidos e líquidos",
+        "Quentes e frios",
+        "Grandes e pequenos"
+      ],
+      "porque": [
+        "Sólidos e líquidos são estados físicos da matéria.",
+        "Quentes e frios referem-se à temperatura.",
+        "Tamanho não define os dois grandes grupos biológicos citados."
+      ],
+      "explicacao": "Os animais são divididos em dois grandes grupos: invertebrados e vertebrados."
+    },
+    {
+      "id": "ci-animais-grupos-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "enunciado": "A ___ é a ciência que estuda os animais.",
+      "alternativas": [
+        "Zoologia",
+        "História",
+        "Música"
+      ],
+      "explicacao": "A Zoologia estuda os animais, seus grupos e características."
+    },
+    {
+      "id": "ci-animais-grupos-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03CI04",
+      "nivel": 2,
+      "enunciado": "Ligue cada animal a uma característica dele:",
+      "pares": [
+        [
+          "Tartaruga",
+          "Ovíparo (dentro de ovos)"
+        ],
+        [
+          "Cão",
+          "Vivíparo (dentro do corpo da fêmea)"
+        ],
+        [
+          "Baleia",
+          "Aquático"
+        ]
+      ],
+      "explicacao": "Tartaruga é ovípara, cão é vivíparo e baleia vive na água, por isso é aquática."
+    },
+    {
+      "id": "ci-animais-grupos-q16",
+      "tipo": "vf",
+      "habilidade": "EF02CI04",
+      "nivel": 2,
+      "afirmacao": "Podemos observar animais diferentes dos domésticos em zoológicos, parques e fazendas.",
+      "resposta": true,
+      "explicacao": "Sim. Esses espaços permitem conhecer variados animais e seus modos de vida."
+    },
+    {
+      "id": "ci-animais-grupos-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF02CI04",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as etapas do ciclo de vida dos animais citadas na abertura do capítulo:",
+      "itens": [
+        "Nascem e alimentam-se",
+        "Crescem e podem se reproduzir",
+        "Morrem"
+      ],
+      "explicacao": "Como todo ser vivo, o animal nasce, alimenta-se, cresce, pode reproduzir-se e morre."
+    },
+    {
+      "id": "ci-animais-grupos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Por que observar características como penas, pelos, escamas e patas ajuda no estudo dos animais?",
+      "alternativas": [
+        "Porque permite comparar animais e organizar grupos com semelhanças externas.",
+        "Porque impede qualquer comparação entre seres vivos.",
+        "Porque indica que todos os animais têm o mesmo corpo.",
+        "Porque substitui o ambiente onde eles vivem."
+      ],
+      "porque": [
+        "A comparação ajuda justamente a organizar e conhecer os grupos.",
+        "Os animais têm características externas variadas.",
+        "O ambiente continua sendo importante para a vida do animal."
+      ],
+      "explicacao": "Comparar características externas ajuda a agrupar animais e compreender suas adaptações."
+    },
+    {
+      "id": "ci-animais-grupos-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF03CI04",
+      "nivel": 3,
+      "enunciado": "Um animal que se desenvolve dentro de um ovo é classificado como ___.",
+      "alternativas": [
+        "ovíparo",
+        "vivíparo",
+        "terrestre"
+      ],
+      "explicacao": "O desenvolvimento dentro do ovo caracteriza os animais ovíparos."
+    },
+    {
+      "id": "ci-animais-grupos-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF03CI06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as ações para estudar um animal no seu ambiente:",
+      "itens": [
+        "Observar o hábitat e o modo de vida do animal.",
+        "Notar características externas, locomoção e comunicação.",
+        "Agrupar as informações com base na Zoologia."
+      ],
+      "explicacao": "Observar o ambiente, as características e organizar os dados ajuda a estudar os animais."
+    }
+  ]
+}

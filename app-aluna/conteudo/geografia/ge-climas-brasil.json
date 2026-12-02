@@ -1,0 +1,371 @@
+{
+  "id": "ge-climas-brasil",
+  "materia": "geografia",
+  "titulo": "Climas do Brasil",
+  "habilidades": [
+    "EF06GE03",
+    "EF06GE05",
+    "EF04GE11"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir como o clima, o relevo, a vegetação e as paisagens se conectam no Brasil!",
+  "objetivos": [
+    "Vou aprender a diferenciar tempo atmosférico e clima e ver como os movimentos do planeta influenciam o clima.",
+    "Vou aprender a relacionar padrões climáticos, relevo, solo e vegetação.",
+    "Vou aprender a reconhecer paisagens naturais e antrópicas e o papel humano na conservação ou degradação."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Tempo atmosférico e clima",
+      "texto": "O **tempo atmosférico** é o estado momentâneo da atmosfera em um lugar, como um dia chuvoso ou ensolarado. Já o **clima** é o padrão de comportamento do tempo ao longo dos anos. Os movimentos do planeta, como rotação e translação, influenciam a luz solar e a circulação do ar.",
+      "exemplo": "Hoje pode chover à tarde (tempo), mas uma região pode ter clima quente o ano todo."
+    },
+    {
+      "titulo": "Clima, relevo, solo e vegetação",
+      "texto": "Os **padrões climáticos** ligam-se ao relevo, ao solo e à vegetação de cada lugar. Relevo é o conjunto de formas da superfície terrestre, como serras, planaltos e planícies. Chuvas e temperaturas influenciam a umidade do solo e o tipo de plantas que crescem ali.",
+      "exemplo": "Regiões mais quentes e úmidas favorecem vegetações mais densas e verdes."
+    },
+    {
+      "titulo": "Paisagens naturais e antrópicas",
+      "texto": "A **paisagem natural** reúne elementos da natureza pouco alterados, como rios, morros e matas. Já a **paisagem antrópica** mostra as marcas da ação humana, como ruas, pontes, plantações e cidades. Observar a paisagem ajuda a ler o espaço onde vivemos.",
+      "exemplo": "Um rio com mata nas margens é paisagem natural; uma ponte e um bairro formam paisagem antrópica."
+    },
+    {
+      "titulo": "Ação humana: conservação e degradação",
+      "texto": "As atitudes humanas podem ajudar na **conservação** ou provocar a **degradação** das paisagens. Conservação é cuidar e proteger rios, solos e vegetação para o futuro. Degradação ocorre quando há desmatamento, poluição ou mau uso do solo.",
+      "exemplo": "Proteger margens de rios conserva a água; jogar lixo e desmatar degrada o ambiente."
+    },
+    {
+      "titulo": "Olhando para o lugar onde vivemos",
+      "texto": "No dia a dia, percebemos o **ambiente** ao redor da escola, da casa e do bairro. Notar como o clima, os rios e as construções interagem ajuda a cuidar melhor do lugar. Pequenas atitudes diárias fazem diferença na conservação ambiental.",
+      "exemplo": "Observar se há sombra de árvores e rios limpos no bairro ajuda a entender o cuidado ambiental."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Tempo atmosférico muda de um dia para outro; clima é o padrão observado ao longo dos anos.",
+    "Clima, relevo, solo e vegetação se relacionam entre si na formação das paisagens.",
+    "Paisagem natural tem predomínio de elementos naturais; paisagem antrópica mostra transformação humana.",
+    "A ação humana pode tanto conservar quanto degradar o ambiente."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Clima",
+      "significado": "Padrão de comportamento do tempo atmosférico em um lugar ao longo de vários anos."
+    },
+    {
+      "termo": "Relevo",
+      "significado": "Formas da superfície da terra, como planícies, planaltos, serras e vales."
+    },
+    {
+      "termo": "Paisagem antrópica",
+      "significado": "Paisagem modificada pela ação humana, com construções, lavouras ou cidades."
+    },
+    {
+      "termo": "Conservação ambiental",
+      "significado": "Cuidado e proteção dos elementos naturais, como água, solo e vegetação."
+    }
+  ],
+  "resumao": [
+    "Tempo atmosférico é o momento do dia; clima é o padrão ao longo dos anos.",
+    "Os movimentos do planeta influenciam a iluminação e a circulação atmosférica.",
+    "Padrões climáticos, relevo, solo e vegetação estão interligados.",
+    "Paisagens naturais e antrópicas podem ser conservadas ou degradadas pela ação humana."
+  ],
+  "questoes": [
+    {
+      "id": "ge-climas-brasil-q01",
+      "tipo": "multipla",
+      "habilidade": "EF06GE03",
+      "nivel": 1,
+      "enunciado": "Qual é a diferença entre tempo atmosférico e clima?",
+      "alternativas": [
+        "Tempo atmosférico é o estado do dia; clima é o padrão ao longo dos anos.",
+        "Tempo atmosférico nunca muda e clima muda a cada hora.",
+        "Clima é o nome de um tipo de rocha.",
+        "Tempo atmosférico só existe na noite."
+      ],
+      "porque": [
+        "O tempo atmosférico muda de um dia para outro, não é imutável.",
+        "Clima é um padrão de longo prazo, não o nome de uma rocha.",
+        "O tempo atmosférico ocorre tanto de dia quanto de noite."
+      ],
+      "explicacao": "O tempo atmosférico representa as condições momentâneas, enquanto o clima é o padrão de longo prazo.",
+      "dica": "Pense na diferença entre 'hoje está chovendo' e 'o padrão da região ao longo dos anos'."
+    },
+    {
+      "id": "ge-climas-brasil-q02",
+      "tipo": "vf",
+      "habilidade": "EF04GE11",
+      "nivel": 1,
+      "afirmacao": "Uma paisagem antrópica mostra transformações feitas pela ação humana, como cidades e estradas.",
+      "resposta": true,
+      "explicacao": "Correto. Paisagens antrópicas resultam da intervenção humana sobre o espaço."
+    },
+    {
+      "id": "ge-climas-brasil-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF06GE05",
+      "nivel": 1,
+      "enunciado": "Os padrões climáticos ligam-se ao relevo, ao solo e às formações de ___.",
+      "alternativas": [
+        "vegetação",
+        "moedas",
+        "brinquedos"
+      ],
+      "explicacao": "Clima, relevo, solo e vegetação interagem na composição das paisagens geográficas."
+    },
+    {
+      "id": "ge-climas-brasil-q04",
+      "tipo": "multipla",
+      "habilidade": "EF04GE11",
+      "nivel": 1,
+      "enunciado": "Qual atitude ajuda na conservação de uma paisagem com rios e vegetação?",
+      "alternativas": [
+        "Proteger a vegetação das margens e evitar poluição.",
+        "Jogar lixo no rio e derrubar as árvores.",
+        "Deixar o solo exposto sem cobertura vegetal.",
+        "Poluir a água sem tratamento."
+      ],
+      "porque": [
+        "Jogar lixo e desmatar causam degradação ambiental.",
+        "Deixar o solo sem cobertura favorece erosão e perda do solo.",
+        "Poluir a água prejudica a vida e a conservação."
+      ],
+      "explicacao": "Proteger a cobertura vegetal e manter a água limpa são ações de conservação."
+    },
+    {
+      "id": "ge-climas-brasil-q05",
+      "tipo": "vf",
+      "habilidade": "EF06GE03",
+      "nivel": 1,
+      "afirmacao": "Os movimentos do planeta influenciam a distribuição de luz e calor e a circulação da atmosfera.",
+      "resposta": true,
+      "explicacao": "Sim. A dinâmica do planeta está ligada à circulação atmosférica e aos padrões climáticos."
+    },
+    {
+      "id": "ge-climas-brasil-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF04GE11",
+      "nivel": 1,
+      "enunciado": "A ___ ocorre quando a ação humana danifica rios, solos ou vegetação.",
+      "alternativas": [
+        "degradação",
+        "irrigação",
+        "floração"
+      ],
+      "explicacao": "Degradação ambiental é o desgaste ou dano causado ao ambiente."
+    },
+    {
+      "id": "ge-climas-brasil-q07",
+      "tipo": "multipla",
+      "habilidade": "EF06GE05",
+      "nivel": 1,
+      "enunciado": "O que é o relevo de um lugar?",
+      "alternativas": [
+        "As formas da superfície terrestre, como serras, planaltos e planícies.",
+        "Apenas as nuvens no céu.",
+        "Somente a água dos oceanos.",
+        "A temperatura de um termômetro."
+      ],
+      "porque": [
+        "O relevo trata das formas da superfície da Terra.",
+        "Não se refere apenas às nuvens ou à água do mar.",
+        "Não é um termômetro."
+      ],
+      "explicacao": "O relevo reúne as diferentes formas da superfície da Terra e influencia paisagens e climas."
+    },
+    {
+      "id": "ge-climas-brasil-q08",
+      "tipo": "vf",
+      "habilidade": "EF04GE11",
+      "nivel": 1,
+      "afirmacao": "Um rio e uma mata nativa sem construções são exemplos de elementos de paisagem natural.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Rios e vegetação nativa compõem paisagens naturais."
+    },
+    {
+      "id": "ge-climas-brasil-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF06GE03",
+      "nivel": 2,
+      "enunciado": "Quando dizemos que hoje está nublado e choveu de manhã, falamos do ___ atmosférico.",
+      "alternativas": [
+        "tempo",
+        "relevo",
+        "solo"
+      ],
+      "explicacao": "Condições momentâneas de chuva, sol ou nuvens referem-se ao tempo atmosférico."
+    },
+    {
+      "id": "ge-climas-brasil-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06GE05",
+      "nivel": 2,
+      "enunciado": "Como se relacionam clima, solo e vegetação em uma região?",
+      "alternativas": [
+        "O clima influencia chuvas e temperaturas, que afetam o solo e os tipos de vegetação.",
+        "O clima não tem nenhuma relação com plantas ou solo.",
+        "O solo nunca muda conforme o ambiente.",
+        "A vegetação existe sem depender de água ou luz."
+      ],
+      "porque": [
+        "Clima, solo e vegetação interagem diretamente.",
+        "O solo sofre influência de processos climáticos e da cobertura vegetal.",
+        "As plantas dependem de fatores do ambiente, como água e luz."
+      ],
+      "explicacao": "Chuvas, calor, solo e vegetação formam um conjunto interligado nas paisagens."
+    },
+    {
+      "id": "ge-climas-brasil-q11",
+      "tipo": "ligar",
+      "habilidade": "EF04GE11",
+      "nivel": 2,
+      "enunciado": "Ligue cada elemento à sua classificação de paisagem:",
+      "pares": [
+        [
+          "Rio e mata nativa",
+          "Paisagem natural"
+        ],
+        [
+          "Ponte e bairro urbano",
+          "Paisagem antrópica"
+        ],
+        [
+          "Desmatamento e lixo no rio",
+          "Degradação ambiental"
+        ]
+      ],
+      "explicacao": "Identificar elementos naturais e intervenções humanas ajuda a analisar a paisagem."
+    },
+    {
+      "id": "ge-climas-brasil-q12",
+      "tipo": "vf",
+      "habilidade": "EF06GE05",
+      "nivel": 2,
+      "afirmacao": "Diferentes formas de relevo podem influenciar a circulação do ar e a umidade de um lugar.",
+      "resposta": true,
+      "explicacao": "Correto. O relevo interage com o clima e com a formação das paisagens."
+    },
+    {
+      "id": "ge-climas-brasil-q13",
+      "tipo": "multipla",
+      "habilidade": "EF06GE03",
+      "nivel": 2,
+      "enunciado": "Qual fator ajuda a explicar a circulação geral da atmosfera e os padrões climáticos?",
+      "alternativas": [
+        "Os movimentos do planeta e a distribuição da energia solar.",
+        "Apenas a cor das casas de uma cidade.",
+        "A quantidade de livros de uma escola.",
+        "Apenas o som do vento em uma janela."
+      ],
+      "porque": [
+        "A cor das casas não governa a circulação geral da atmosfera.",
+        "A quantidade de livros não influencia o clima.",
+        "O som isolado não explica os padrões climáticos globais."
+      ],
+      "explicacao": "Os movimentos da Terra e o aquecimento desigual ligam-se à circulação atmosférica e ao clima."
+    },
+    {
+      "id": "ge-climas-brasil-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF04GE11",
+      "nivel": 2,
+      "enunciado": "A ___ das áreas verdes ajuda a manter a qualidade do ar e do ambiente.",
+      "alternativas": [
+        "conservação",
+        "destruição",
+        "queima"
+      ],
+      "explicacao": "Conservar áreas verdes protege o solo, a água e a biodiversidade."
+    },
+    {
+      "id": "ge-climas-brasil-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06GE05",
+      "nivel": 2,
+      "enunciado": "Ligue cada termo geográfico ao que ele representa:",
+      "pares": [
+        [
+          "Clima",
+          "Padrão de longo prazo da atmosfera"
+        ],
+        [
+          "Relevo",
+          "Formas da superfície terrestre"
+        ],
+        [
+          "Solo",
+          "Camada superficial onde se fixam raízes"
+        ]
+      ],
+      "explicacao": "Clima, relevo e solo compõem a dinâmica das paisagens naturais."
+    },
+    {
+      "id": "ge-climas-brasil-q16",
+      "tipo": "vf",
+      "habilidade": "EF04GE11",
+      "nivel": 2,
+      "afirmacao": "A ação humana sobre o ambiente pode apenas degradar e nunca conservar.",
+      "resposta": false,
+      "explicacao": "Não. A ação humana pode degradar, mas também pode conservar e recuperar áreas."
+    },
+    {
+      "id": "ge-climas-brasil-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF04GE11",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para observar uma paisagem no ambiente em que você vive:",
+      "itens": [
+        "Observar elementos naturais como relevo, rios e vegetação.",
+        "Identificar marcas da ação humana, como ruas, lavouras ou construções.",
+        "Avaliar sinais de conservação ou degradação daquela área."
+      ],
+      "explicacao": "Observar elementos naturais, intervenções humanas e o estado de conservação ajuda a ler a paisagem."
+    },
+    {
+      "id": "ge-climas-brasil-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06GE05",
+      "nivel": 3,
+      "enunciado": "Por que estudar juntos clima, relevo, solo e vegetação ajuda a entender as paisagens brasileiras?",
+      "alternativas": [
+        "Porque esses elementos atuam juntos e moldam diferentes paisagens.",
+        "Porque cada um existe isolado sem relação com os outros.",
+        "Porque no Brasil só existe um único tipo de paisagem.",
+        "Porque o clima não muda entre regiões."
+      ],
+      "porque": [
+        "Esses elementos interagem entre si na formação das paisagens.",
+        "O Brasil apresenta diversidade de paisagens e climas.",
+        "Os padrões climáticos variam entre diferentes regiões."
+      ],
+      "explicacao": "Clima, relevo, solo e vegetação se conectam e explicam a variedade de paisagens."
+    },
+    {
+      "id": "ge-climas-brasil-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF06GE03",
+      "nivel": 3,
+      "enunciado": "A circulação geral da atmosfera e os padrões climáticos relacionam-se aos ___ do planeta.",
+      "alternativas": [
+        "movimentos",
+        "feriados",
+        "uniformes"
+      ],
+      "explicacao": "Os movimentos do planeta influenciam a iluminação, a circulação atmosférica e os padrões climáticos."
+    },
+    {
+      "id": "ge-climas-brasil-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF04GE11",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as ações de cuidado ambiental em uma área próxima a um rio:",
+      "itens": [
+        "Evitar jogar resíduos perto do rio e das margens.",
+        "Preservar a vegetação que protege o solo e a água.",
+        "Acompanhar a conservação do local ao longo do tempo."
+      ],
+      "explicacao": "Evitar poluição, proteger a vegetação e acompanhar o local favorecem a conservação ambiental."
+    }
+  ]
+}

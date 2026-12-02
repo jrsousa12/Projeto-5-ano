@@ -1,0 +1,371 @@
+{
+  "id": "hi-constituicao",
+  "materia": "historia",
+  "titulo": "A Constituição Federal",
+  "habilidades": [
+    "EF05HI02",
+    "EF05HI04",
+    "EF05HI05"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos entender como funciona a Constituição Federal e o que significa ser cidadã!",
+  "objetivos": [
+    "Vou aprender o que é a Constituição Federal e como ela organiza o poder e as regras do país.",
+    "Vou aprender a ligar cidadania ao respeito à diversidade, à pluralidade e aos direitos humanos.",
+    "Vou aprender a ver a cidadania como uma conquista histórica dos povos e das sociedades."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é a Constituição Federal e o Estado",
+      "texto": "A **Constituição Federal** é a lei principal de um país e organiza como o Estado funciona. Estado é a forma de organização política e social que reúne leis, instituições e território para administrar a vida coletiva. As leis constitucionais definem regras para governantes e cidadãos.",
+      "exemplo": "Na escola, combinados ajudam a conviver; no Brasil, a Constituição reúne as leis principais."
+    },
+    {
+      "titulo": "Organização do poder político",
+      "texto": "Para evitar que todo o poder fique concentrado em uma só pessoa, o **poder político** é organizado com regras e funções divididas. A Constituição estabelece limites para as autoridades e garante que as decisões sigam a lei. Assim, o governo precisa respeitar os direitos previstos.",
+      "exemplo": "Leis claras mostram o que o governo pode fazer e protegem os moradores do país."
+    },
+    {
+      "titulo": "Cidadania, diversidade e direitos humanos",
+      "texto": "A **cidadania** envolve participar da vida em sociedade e ter direitos e deveres. Pluralidade significa a variedade de culturas, costumes e modos de viver que convivem na sociedade. Respeitar a diversidade e os direitos humanos é parte essencial de uma sociedade justa.",
+      "exemplo": "Respeitar colegas de diferentes origens, jeitos de falar e famílias fortalece a cidadania."
+    },
+    {
+      "titulo": "Cidadania como conquista histórica",
+      "texto": "Muitos direitos não existiram desde sempre: a cidadania é uma **conquista histórica**. Ao longo do tempo, grupos e sociedades lutaram por participação, igualdade e proteção. Entender essa história ajuda a valorizar os direitos atuais e a cuidar deles.",
+      "exemplo": "O direito de muitas pessoas participarem de eleições e terem acesso à escola resultou de lutas históricas."
+    },
+    {
+      "titulo": "Convivência democrática no dia a dia",
+      "texto": "Viver em cidadania também aparece nas pequenas escolhas do cotidiano. Ouvir os outros, cumprir regras combinadas e defender o respeito mútuo mantêm a **convivência** saudável. Crianças e jovens também aprendem e exercem cidadania na escola e na comunidade.",
+      "exemplo": "Debater regras de um jogo da turma ouvindo todas as opiniões é um exercício de cidadania."
+    }
+  ],
+  "fiqueDeOlho": [
+    "A Constituição Federal é a lei fundamental que organiza o Estado e os direitos no país.",
+    "Cidadania inclui respeito à diversidade, à pluralidade e aos direitos humanos.",
+    "Direitos de cidadania são conquistas históricas, não surgiram prontos sem luta.",
+    "Organizar o poder político com leis ajuda a proteger a sociedade."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Constituição Federal",
+      "significado": "Lei principal que organiza o Estado, os poderes e os direitos fundamentais no país."
+    },
+    {
+      "termo": "Estado",
+      "significado": "Forma de organização política e social com leis, instituições e regras para a vida coletiva."
+    },
+    {
+      "termo": "Cidadania",
+      "significado": "Condição de quem participa da sociedade com direitos e deveres, ligada ao respeito e à história."
+    },
+    {
+      "termo": "Pluralidade",
+      "significado": "Presença de diferentes culturas, ideias, histórias e modos de vida na sociedade."
+    }
+  ],
+  "resumao": [
+    "A Constituição Federal reúne as leis principais e organiza o Estado.",
+    "O poder político tem regras e limites definidos por lei.",
+    "Cidadania pede respeito à diversidade, à pluralidade e aos direitos humanos.",
+    "A cidadania é uma conquista histórica das sociedades."
+  ],
+  "questoes": [
+    {
+      "id": "hi-constituicao-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "enunciado": "O que é a Constituição Federal em relação às leis de um país?",
+      "alternativas": [
+        "É a lei principal que organiza o Estado e suas regras.",
+        "É um livro apenas de histórias de ficção.",
+        "É a regra válida somente para um jogo de futebol.",
+        "É uma lista de receitas da culinária."
+      ],
+      "porque": [
+        "Ela não é um livro de ficção, mas um documento jurídico fundamental.",
+        "Ela vale para toda a organização do país, não só para um jogo.",
+        "Ela não é um livro de receitas."
+      ],
+      "explicacao": "A Constituição Federal é a lei mais importante do país e organiza o Estado e os direitos básicos.",
+      "dica": "Pense na lei maior que guia a organização do país."
+    },
+    {
+      "id": "hi-constituicao-q02",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
+      "nivel": 1,
+      "afirmacao": "A noção de cidadania liga-se ao respeito à diversidade e aos direitos humanos.",
+      "resposta": true,
+      "explicacao": "Correto. Respeitar diferentes pessoas, culturas e direitos humanos faz parte da cidadania."
+    },
+    {
+      "id": "hi-constituicao-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "enunciado": "Ao longo do tempo, a cidadania foi construída como uma conquista ___ dos povos.",
+      "alternativas": [
+        "histórica",
+        "instantânea",
+        "secreta"
+      ],
+      "explicacao": "Direitos e participação cidadã foram conquistados ao longo da história por diferentes grupos sociais."
+    },
+    {
+      "id": "hi-constituicao-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "enunciado": "Qual é a importância de organizar o poder político por meio de leis?",
+      "alternativas": [
+        "Estabelecer regras e limites para o funcionamento do Estado.",
+        "Impedir que existam normas na sociedade.",
+        "Deixar todas as decisões sem nenhuma regra.",
+        "Substituir todas as escolas por fábricas."
+      ],
+      "porque": [
+        "As leis existem justamente para orientar e organizar a vida em sociedade.",
+        "A organização política busca regras claras, não ausência de normas.",
+        "Isso não tem relação com fechar escolas."
+      ],
+      "explicacao": "A organização do poder político define funções, regras e limites para o Estado atuar."
+    },
+    {
+      "id": "hi-constituicao-q05",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
+      "nivel": 1,
+      "afirmacao": "Pluralidade significa reconhecer que existem diferentes culturas e modos de viver na sociedade.",
+      "resposta": true,
+      "explicacao": "Sim. Pluralidade envolve a variedade de grupos, costumes e identidades."
+    },
+    {
+      "id": "hi-constituicao-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "enunciado": "O ___ reúne leis, instituições e organização política para cuidar da vida coletiva.",
+      "alternativas": [
+        "Estado",
+        "quintal",
+        "estojo"
+      ],
+      "explicacao": "O Estado é a estrutura política e institucional que organiza leis e administração pública."
+    },
+    {
+      "id": "hi-constituicao-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "enunciado": "Por que dizemos que a cidadania é uma conquista histórica?",
+      "alternativas": [
+        "Porque muitos direitos foram ampliados com lutas e mudanças ao longo do tempo.",
+        "Porque todas as leis nasceram iguais há milhões de anos.",
+        "Porque nenhuma pessoa precisou participar da história.",
+        "Porque a história não muda direitos."
+      ],
+      "porque": [
+        "As leis e os direitos mudaram e se ampliaram ao longo da história.",
+        "Diversos movimentos e grupos sociais participaram dessas conquistas.",
+        "As mudanças históricas transformaram o acesso a direitos."
+      ],
+      "explicacao": "A cidadania se ampliou historicamente por meio de mobilizações, debates e mudanças sociais."
+    },
+    {
+      "id": "hi-constituicao-q08",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
+      "nivel": 1,
+      "afirmacao": "Respeitar os direitos humanos ajuda a construir uma convivência mais justa para todos.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Os direitos humanos protegem a dignidade e o respeito entre as pessoas."
+    },
+    {
+      "id": "hi-constituicao-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "Na escola e na comunidade, o respeito à ___ ajuda a incluir colegas de diferentes origens.",
+      "alternativas": [
+        "diversidade",
+        "exclusão",
+        "indiferença"
+      ],
+      "explicacao": "Valorizar a diversidade promove respeito e convivência justa entre diferentes pessoas."
+    },
+    {
+      "id": "hi-constituicao-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "enunciado": "Como a Constituição ajuda a organizar o poder no Estado?",
+      "alternativas": [
+        "Define regras, funções e direitos que orientam governantes e cidadãos.",
+        "Permite que qualquer regra seja ignorada sem consequência.",
+        "Aplica-se apenas a quem mora fora do país.",
+        "Elimina todas as leis locais."
+      ],
+      "porque": [
+        "A Constituição estabelece normas que devem ser respeitadas.",
+        "Ela organiza a vida no país e garante direitos aos cidadãos.",
+        "Ela não elimina as leis, mas serve de base para elas."
+      ],
+      "explicacao": "A Constituição estabelece a estrutura básica do Estado e os direitos fundamentais."
+    },
+    {
+      "id": "hi-constituicao-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "Ligue cada conceito à sua ideia principal:",
+      "pares": [
+        [
+          "Cidadania",
+          "Participação, direitos e deveres na sociedade"
+        ],
+        [
+          "Pluralidade",
+          "Variedade de culturas e modos de vida"
+        ],
+        [
+          "Direitos humanos",
+          "Proteção à dignidade e ao respeito das pessoas"
+        ]
+      ],
+      "explicacao": "Esses conceitos caminham juntos na construção de uma sociedade democrática."
+    },
+    {
+      "id": "hi-constituicao-q12",
+      "tipo": "vf",
+      "habilidade": "EF05HI05",
+      "nivel": 2,
+      "afirmacao": "A conquista de direitos cidadãos aconteceu sempre sem debates ou reivindicações na história.",
+      "resposta": false,
+      "explicacao": "Não. A ampliação de direitos envolveu processos históricos, lutas sociais e debates."
+    },
+    {
+      "id": "hi-constituicao-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "Qual atitude combina com a cidadania ligada aos direitos humanos?",
+      "alternativas": [
+        "Tratar todas as pessoas com respeito e dignidade.",
+        "Excluir alguém por causa de sua origem.",
+        "Ignorar os direitos básicos de outras pessoas.",
+        "Impedir a participação de grupos diversos."
+      ],
+      "porque": [
+        "Excluir alguém fere o respeito à diversidade e à cidadania.",
+        "Ignorar direitos básicos contraria os direitos humanos.",
+        "Impedir a participação nega a pluralidade da sociedade."
+      ],
+      "explicacao": "Tratar todas as pessoas com dignidade e respeito expressa a cidadania e os direitos humanos."
+    },
+    {
+      "id": "hi-constituicao-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "enunciado": "A ___ é a lei fundamental que organiza o Estado brasileiro.",
+      "alternativas": [
+        "Constituição",
+        "receita",
+        "fábula"
+      ],
+      "explicacao": "A Constituição é a lei maior que organiza o Estado e os direitos no país."
+    },
+    {
+      "id": "hi-constituicao-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "enunciado": "Ligue cada termo à sua definição:",
+      "pares": [
+        [
+          "Constituição Federal",
+          "Lei principal do país"
+        ],
+        [
+          "Estado",
+          "Organização política e social com leis"
+        ],
+        [
+          "Cidadania",
+          "Conquista histórica ligada a direitos"
+        ]
+      ],
+      "explicacao": "Relacionar lei, Estado e cidadania ajuda a compreender como a sociedade se organiza."
+    },
+    {
+      "id": "hi-constituicao-q16",
+      "tipo": "vf",
+      "habilidade": "EF05HI05",
+      "nivel": 2,
+      "afirmacao": "Entender a cidadania como conquista histórica mostra que os direitos foram construídos ao longo do tempo.",
+      "resposta": true,
+      "explicacao": "Sim. Os direitos da cidadania resultaram de processos históricos de luta e participação."
+    },
+    {
+      "id": "hi-constituicao-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05HI05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as ideias para explicar a cidadania como conquista histórica:",
+      "itens": [
+        "Grupos e sociedades percebem necessidades e desigualdades.",
+        "Surgem lutas, debates e reivindicações por mais direitos.",
+        "Novas leis e garantias passam a proteger mais cidadãos."
+      ],
+      "explicacao": "A cidadania se amplia quando reivindicações históricas se transformam em direitos reconhecidos."
+    },
+    {
+      "id": "hi-constituicao-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 3,
+      "enunciado": "Por que os mecanismos de organização do poder político importam para a cidadania?",
+      "alternativas": [
+        "Porque organizam regras, limitam abusos e protegem direitos previstos em lei.",
+        "Porque tornam desnecessário o respeito às leis.",
+        "Porque servem apenas para enfeitar documentos.",
+        "Porque apagam a história da sociedade."
+      ],
+      "porque": [
+        "A organização política busca garantir regras e proteger direitos, não dispensar leis.",
+        "Ela tem função prática na sociedade, não apenas decorativa.",
+        "Ela não apaga a história."
+      ],
+      "explicacao": "Regras e limites claros na organização do poder ajudam a proteger os direitos de todos."
+    },
+    {
+      "id": "hi-constituicao-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI04",
+      "nivel": 3,
+      "enunciado": "A cidadania se fortalece quando há respeito à diversidade, à ___ e aos direitos humanos.",
+      "alternativas": [
+        "pluralidade",
+        "desigualdade",
+        "hostilidade"
+      ],
+      "explicacao": "A pluralidade cultural e social faz parte do respeito à diversidade e aos direitos humanos."
+    },
+    {
+      "id": "hi-constituicao-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05HI04",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para agir com cidadania na convivência diária:",
+      "itens": [
+        "Ouvir com atenção pessoas com diferentes histórias e ideias.",
+        "Respeitar os direitos humanos e as regras combinadas.",
+        "Colaborar para manter um ambiente justo para todos."
+      ],
+      "explicacao": "Escuta, respeito aos direitos e cooperação tornam a convivência mais cidadã."
+    }
+  ]
+}
