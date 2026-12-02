@@ -1,0 +1,375 @@
+{
+  "id": "ma-operacoes-fracoes",
+  "materia": "matematica",
+  "titulo": "Adição, subtração e multiplicação de frações",
+  "habilidades": [
+    "EF06MA10",
+    "EF06MA09",
+    "EF05MA04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos somar, subtrair e achar frações de quantidades com muita alegria!",
+  "objetivos": [
+    "Vou aprender a somar e subtrair frações com denominadores iguais e equivalentes.",
+    "Vou aprender a encontrar frações equivalentes para facilitar contas de frações.",
+    "Vou aprender a calcular a fração de uma quantidade no dia a dia."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Somando e subtraindo com mesmo denominador",
+      "texto": "Quando duas frações têm o mesmo **denominador**, mantemos o número de baixo e somamos ou subtraímos apenas os numeradores. Denominador é o número de partes iguais em que o inteiro foi dividido, e numerador é o número de partes consideradas. Essa regra vale para frações positivas no dia a dia.",
+      "exemplo": "2/5 + 1/5 = 3/5 e 4/6 - 1/6 = 3/6."
+    },
+    {
+      "titulo": "Frações equivalentes nas contas",
+      "texto": "As **frações equivalentes** representam a mesma quantidade com números diferentes. Multiplicar ou dividir o numerador e o denominador pelo mesmo número diferente de zero cria uma fração equivalente. Usar frações equivalentes ajuda a deixar os denominadores iguais antes de somar ou subtrair.",
+      "exemplo": "1/2 é equivalente a 2/4, então 2/4 + 1/4 = 3/4."
+    },
+    {
+      "titulo": "Fração de uma quantidade",
+      "texto": "Calcular a **fração de uma quantidade** significa descobrir quanto vale aquela parte de um grupo ou inteiro. Dividimos a quantidade total pelo denominador e multiplicamos o resultado pelo numerador. Em problemas com números naturais, o resultado costuma ser um número natural.",
+      "exemplo": "1/3 de 12 figurinhas: 12 ÷ 3 = 4 figurinhas."
+    },
+    {
+      "titulo": "Mais de uma parte de uma quantidade",
+      "texto": "Quando o numerador é maior que 1, primeiro achamos **uma parte** dividindo pelo denominador. Depois multiplicamos essa parte pelo numerador para ter o total pedido. Conferir a conta passo a passo evita erros na prova.",
+      "exemplo": "2/5 de 20 balas: 20 ÷ 5 = 4 balas por parte, e 2 × 4 = 8 balas."
+    },
+    {
+      "titulo": "Resolvendo problemas com atenção",
+      "texto": "Em cada **problema**, observe se a situação pede juntar partes, tirar partes ou calcular a fração de um total. Ler os números com calma garante escolher a estratégia certa. Com ou sem calculadora, entender o significado da fração é o mais importante.",
+      "exemplo": "Se Marina leu 1/4 de um livro de 40 páginas, ela leu 40 ÷ 4 = 10 páginas."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Na adição e na subtração de frações de mesmo denominador, não some os denominadores.",
+    "Troque frações por equivalentes quando precisar igualar os denominadores.",
+    "Para achar a fração de uma quantidade, divida pelo número de baixo e multiplique pelo de cima.",
+    "Leia com atenção se a pergunta quer a parte usada ou a parte que sobrou."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Denominador",
+      "significado": "Número de baixo da fração que indica em quantas partes iguais o inteiro foi dividido."
+    },
+    {
+      "termo": "Frações equivalentes",
+      "significado": "Frações diferentes que representam a mesma quantidade ou parte do inteiro."
+    },
+    {
+      "termo": "Fração de uma quantidade",
+      "significado": "Valor correspondente a uma parte de um conjunto ou total, achado por divisão e multiplicação."
+    },
+    {
+      "termo": "Numerador",
+      "significado": "Número de cima da fração que indica quantas partes estão sendo consideradas."
+    }
+  ],
+  "resumao": [
+    "Com denominadores iguais, somamos ou subtraímos os numeradores e mantemos o denominador.",
+    "Frações equivalentes mostram a mesma quantidade, como 1/2 e 2/4.",
+    "Para calcular a fração de uma quantidade, divida pelo denominador e multiplique pelo numerador.",
+    "1/4 de 20 é 5, pois 20 ÷ 4 = 5."
+  ],
+  "questoes": [
+    {
+      "id": "ma-operacoes-fracoes-q01",
+      "tipo": "multipla",
+      "habilidade": "EF06MA10",
+      "nivel": 1,
+      "enunciado": "Qual é o resultado de 2/7 + 3/7?",
+      "alternativas": [
+        "5/7",
+        "5/14",
+        "1/7",
+        "6/7"
+      ],
+      "porque": [
+        "5/14 somou os denominadores 7 + 7, o que não deve ser feito.",
+        "1/7 subtraiu os numeradores em vez de somar.",
+        "6/7 somou 1 a mais no numerador."
+      ],
+      "explicacao": "Como os denominadores são iguais (7), somamos os numeradores 2 + 3 = 5 e mantemos o 7, obtendo 5/7.",
+      "dica": "Some apenas os números de cima e repita o número de baixo."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q02",
+      "tipo": "vf",
+      "habilidade": "EF06MA10",
+      "nivel": 1,
+      "afirmacao": "A subtração 5/6 - 2/6 é igual a 3/6.",
+      "resposta": true,
+      "explicacao": "Correto. Subtraímos 5 - 2 = 3 e mantemos o denominador 6."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF06MA09",
+      "nivel": 1,
+      "enunciado": "Um quarto de 20 maçãs é igual a ___ maçãs.",
+      "alternativas": [
+        "5",
+        "4",
+        "15"
+      ],
+      "explicacao": "Para achar 1/4 de 20, dividimos 20 por 4 e encontramos 5 maçãs."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA04",
+      "nivel": 1,
+      "enunciado": "Qual fração é equivalente a 1/2?",
+      "alternativas": [
+        "2/4",
+        "1/4",
+        "3/2",
+        "2/3"
+      ],
+      "porque": [
+        "1/4 é a metade de 1/2, não equivalente.",
+        "3/2 é maior que 1 inteiro, diferente de 1/2.",
+        "2/3 não representa a mesma parte que 1/2."
+      ],
+      "explicacao": "Multiplicando numerador e denominador de 1/2 por 2, obtemos 2/4, que é equivalente a 1/2."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q05",
+      "tipo": "vf",
+      "habilidade": "EF06MA09",
+      "nivel": 1,
+      "afirmacao": "A terça parte (1/3) de 15 lápis é 5 lápis.",
+      "resposta": true,
+      "explicacao": "Sim. Dividindo 15 lápis em 3 partes iguais, cada parte tem 5 lápis."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF06MA10",
+      "nivel": 1,
+      "enunciado": "Na conta 1/5 + 3/5, o resultado é ___.",
+      "alternativas": [
+        "4/5",
+        "4/10",
+        "2/5"
+      ],
+      "explicacao": "Somamos os numeradores 1 + 3 = 4 e conservamos o denominador 5, formando 4/5."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q07",
+      "tipo": "multipla",
+      "habilidade": "EF06MA09",
+      "nivel": 1,
+      "enunciado": "Laura tinha 18 figurinhas e deu 1/3 delas para a irmã. Quantas figurinhas ela deu?",
+      "alternativas": [
+        "6",
+        "3",
+        "12",
+        "9"
+      ],
+      "porque": [
+        "3 é o denominador da fração, não a quantidade de figurinhas.",
+        "12 é o que sobrou (2/3 de 18), não o que ela deu.",
+        "9 seria a metade de 18, não um terço."
+      ],
+      "explicacao": "Calculamos 1/3 de 18 fazendo 18 ÷ 3 = 6 figurinhas."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA04",
+      "nivel": 1,
+      "afirmacao": "As frações 2/6 e 1/3 são equivalentes.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Dividindo 2 e 6 por 2, chegamos a 1/3."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF06MA09",
+      "nivel": 2,
+      "enunciado": "Dois quintos (2/5) de 25 bolinhas correspondem a ___ bolinhas.",
+      "alternativas": [
+        "10",
+        "5",
+        "15"
+      ],
+      "explicacao": "Primeiro achamos 1/5 de 25: 25 ÷ 5 = 5. Depois multiplicamos por 2: 2 × 5 = 10 bolinhas."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06MA10",
+      "nivel": 2,
+      "enunciado": "Qual é o resultado de 1/2 + 1/4?",
+      "alternativas": [
+        "3/4",
+        "2/6",
+        "1/4",
+        "1/2"
+      ],
+      "porque": [
+        "2/6 somou numeradores e denominadores separadamente sem equivalência.",
+        "1/4 é apenas uma das parcelas.",
+        "1/2 é apenas a primeira parcela."
+      ],
+      "explicacao": "Trocamos 1/2 por sua equivalente 2/4 e somamos: 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q11",
+      "tipo": "ligar",
+      "habilidade": "EF06MA09",
+      "nivel": 2,
+      "enunciado": "Ligue cada fração de quantidade ao seu valor numérico:",
+      "pares": [
+        [
+          "1/2 de 16",
+          "8"
+        ],
+        [
+          "1/4 de 12",
+          "3"
+        ],
+        [
+          "1/5 de 30",
+          "6"
+        ],
+        [
+          "2/3 de 15",
+          "10"
+        ]
+      ],
+      "explicacao": "Dividir pelo denominador e multiplicar pelo numerador dá o valor exato de cada parte."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q12",
+      "tipo": "vf",
+      "habilidade": "EF06MA10",
+      "nivel": 2,
+      "afirmacao": "Na conta 3/4 - 1/4, o resultado é 2/4, que também equivale a 1/2.",
+      "resposta": true,
+      "explicacao": "Correto. 3/4 - 1/4 = 2/4, e simplificando por 2 temos 1/2."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q13",
+      "tipo": "multipla",
+      "habilidade": "EF06MA09",
+      "nivel": 2,
+      "enunciado": "Uma jarra tem 24 copos de capacidade e está com 3/4 preenchida. Quantos copos de água há na jarra?",
+      "alternativas": [
+        "18",
+        "6",
+        "8",
+        "12"
+      ],
+      "porque": [
+        "6 é apenas 1/4 de 24.",
+        "8 seria 1/3 de 24.",
+        "12 é a metade (2/4) de 24."
+      ],
+      "explicacao": "Um quarto de 24 é 24 ÷ 4 = 6 copos; três quartos são 3 × 6 = 18 copos."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA04",
+      "nivel": 2,
+      "enunciado": "A fração 2/5 é equivalente a ___.",
+      "alternativas": [
+        "4/10",
+        "3/10",
+        "5/2"
+      ],
+      "explicacao": "Multiplicando numerador e denominador de 2/5 por 2, obtemos 4/10."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06MA10",
+      "nivel": 2,
+      "enunciado": "Ligue cada operação com frações ao seu resultado:",
+      "pares": [
+        [
+          "1/6 + 4/6",
+          "5/6"
+        ],
+        [
+          "7/8 - 3/8",
+          "4/8"
+        ],
+        [
+          "2/4 + 1/4",
+          "3/4"
+        ]
+      ],
+      "explicacao": "Com denominadores iguais, operamos os numeradores e mantemos o denominador."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q16",
+      "tipo": "vf",
+      "habilidade": "EF06MA09",
+      "nivel": 2,
+      "afirmacao": "Para calcular 3/5 de 10, podemos dividir 10 por 5 (dá 2) e multiplicar por 3 (dá 6).",
+      "resposta": true,
+      "explicacao": "Sim. 10 ÷ 5 = 2 e 2 × 3 = 6."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF06MA09",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para calcular a fração de uma quantidade:",
+      "itens": [
+        "Identifique a quantidade total e a fração pedida.",
+        "Divida a quantidade total pelo denominador da fração.",
+        "Multiplique o resultado pelo numerador da fração."
+      ],
+      "explicacao": "Dividir pelo denominador acha uma parte e multiplicar pelo numerador encontra a quantidade desejada."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06MA10",
+      "nivel": 3,
+      "enunciado": "Rafael pintou 1/4 de um painel de manhã e 2/4 à tarde. Que fração do painel ele pintou ao todo?",
+      "alternativas": [
+        "3/4",
+        "1/4",
+        "2/4",
+        "4/4"
+      ],
+      "porque": [
+        "1/4 mostra apenas o que foi pintado de manhã.",
+        "2/4 mostra apenas o que foi pintado à tarde.",
+        "4/4 seria o painel inteiro, mas ele pintou 3 partes de 4."
+      ],
+      "explicacao": "Somamos 1/4 + 2/4 = 3/4 do painel."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF06MA10",
+      "nivel": 3,
+      "enunciado": "Sobraram 5/8 de uma torta e Ana comeu 2/8 da torta. Agora sobrou ___ da torta.",
+      "alternativas": [
+        "3/8",
+        "7/8",
+        "2/8"
+      ],
+      "explicacao": "Subtraímos 5/8 - 2/8 = 3/8 da torta."
+    },
+    {
+      "id": "ma-operacoes-fracoes-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF06MA09",
+      "nivel": 3,
+      "enunciado": "Coloque os valores em ordem crescente: 1/4 de 20, 1/2 de 20 e 3/4 de 20:",
+      "itens": [
+        "5",
+        "10",
+        "15"
+      ],
+      "explicacao": "1/4 de 20 é 5; 1/2 de 20 é 10; e 3/4 de 20 é 15. Em ordem crescente: 5, 10 e 15."
+    }
+  ]
+}
