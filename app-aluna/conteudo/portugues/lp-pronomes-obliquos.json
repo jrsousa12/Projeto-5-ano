@@ -1,0 +1,385 @@
+{
+  "id": "lp-pronomes-obliquos",
+  "materia": "portugues",
+  "titulo": "Pronomes oblíquos",
+  "habilidades": [
+    "EF35LP14",
+    "EF35LP06"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos voar juntos pelos pronomes oblíquos para arrasar na prova!",
+  "objetivos": [
+    "Vou aprender a identificar pronomes oblíquos em frases e textos curtos.",
+    "Vou aprender a usar pronomes oblíquos para evitar repetições de palavras.",
+    "Vou aprender a descobrir a quem o pronome se refere na história."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são pronomes oblíquos",
+      "texto": "Os **pronomes oblíquos** substituem nomes na frase e completam o sentido do verbo. Pronome é a palavra que acompanha ou substitui um nome para evitar repetição. Eles ajudam a frase a ficar leve e bem ligada.",
+      "exemplo": "Camila pegou o livro e guardou-o na mochila."
+    },
+    {
+      "titulo": "Quais são os pronomes oblíquos mais comuns",
+      "texto": "No dia a dia, usamos **me**, **te**, **se**, **o**, **a**, **lhe**, **nos**, **vos**, **os**, **as** e **lhes**. Eles aparecem perto do verbo ou ligados a ele. Cada um ajuda a indicar quem recebe a ação ou a quem ela se dirige.",
+      "exemplo": "Pedro chamou Ana e convidou-a para jogar."
+    },
+    {
+      "titulo": "Pronome anafórico e ligação com o texto",
+      "texto": "Quando um pronome retoma algo que já foi dito antes, ele funciona como **recurso anafórico**. Anafórico é o pronome que puxa de volta uma palavra já citada no texto. Isso evita repetir o mesmo nome várias vezes.",
+      "exemplo": "Comprei uma maçã vermelha e comi-a no recreio."
+    },
+    {
+      "titulo": "Recuperando quem está na frase",
+      "texto": "Para entender bem o texto, precisamos **recuperar relações** entre as partes. Recuperar relações significa descobrir a qual pessoa ou coisa o pronome se refere. Basta olhar para a frase anterior e ver quem entrou na história.",
+      "exemplo": "O cachorro latiu para o carteiro e assustou-o."
+    },
+    {
+      "titulo": "Formas especiais com verbos",
+      "texto": "Alguns pronomes mudam de forma perto de certos verbos para soar bem. As formas **lo**, **la**, **los** e **las** aparecem após verbos terminados em r, s ou z. As formas **no**, **na**, **nos** e **nas** aparecem após verbos com som nasal.",
+      "exemplo": "Vamos fazer o bolo e repartí-lo com a família."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Não confunda o artigo definido 'a' com o pronome oblíquo 'a': o pronome substitui um nome e liga-se à ação do verbo.",
+    "Leia a frase anterior com calma para saber exatamente a quem 'o', 'a', 'lhe' ou 'nos' se referem.",
+    "Cuidado com frases em que o pronome vem antes do verbo, como em 'Me empresta o lápis?', muito comuns na fala diária.",
+    "Na prova, observe se o pronome substitui uma pessoa, um animal ou um objeto que já apareceu antes."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Pronome oblíquo",
+      "significado": "Pronome que substitui um nome e ajuda a completar o sentido do verbo."
+    },
+    {
+      "termo": "Coesão",
+      "significado": "Ligação entre as partes do texto para que as ideias sigam juntas com sentido."
+    },
+    {
+      "termo": "Recurso anafórico",
+      "significado": "Uso de uma palavra, como um pronome, para retomar algo já citado antes no texto."
+    },
+    {
+      "termo": "Substituição pronominal",
+      "significado": "Troca de um nome repetido por um pronome para deixar o texto mais fluido."
+    },
+    {
+      "termo": "Referente",
+      "significado": "Pessoa, animal ou coisa que o pronome representa na frase."
+    }
+  ],
+  "resumao": [
+    "Pronomes oblíquos evitam repetições e ligam as ideias da frase.",
+    "Exemplos frequentes são me, te, se, o, a, lhe, nos, os, as e lhes.",
+    "O pronome anafórico retoma uma palavra que já apareceu antes.",
+    "Voltar ao trecho anterior ajuda a descobrir quem é o referente.",
+    "Em 'lo', 'la', 'no' e 'na', o pronome se ajusta ao verbo."
+  ],
+  "questoes": [
+    {
+      "id": "lp-pronomes-obliquos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual palavra é um pronome oblíquo na frase: 'Luísa achou a boneca e abraçou-a com carinho'?",
+      "alternativas": [
+        "a",
+        "Luísa",
+        "boneca",
+        "carinho"
+      ],
+      "porque": [
+        "Luísa é o nome próprio de quem faz a ação.",
+        "Boneca é o substantivo que nomeia o brinquedo.",
+        "Carinho é o substantivo que indica o modo de abraçar."
+      ],
+      "explicacao": "O pronome oblíquo 'a' aparece ligado ao verbo 'abraçou' e substitui 'a boneca'. Assim, o texto não repete a mesma palavra.",
+      "dica": "Procure a palavra grudada com hífen ao verbo 'abraçou'."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q02",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'O professor nos ajudou na atividade de ciências', a palavra 'nos' é um pronome oblíquo.",
+      "resposta": true,
+      "explicacao": "Sim, 'nos' é um pronome oblíquo e indica que o grupo foi ajudado pelo professor. Ele evita repetir o nome de todas as alunas."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Beatriz ganhou um gato filhote e levou-___ para casa.",
+      "alternativas": [
+        "o",
+        "ele",
+        "lhe"
+      ],
+      "explicacao": "A forma 'o' liga-se ao verbo 'levou' e retoma 'um gato filhote'. Na escrita padrão, 'levou-o' é a construção adequada.",
+      "dica": "O referente é 'um gato filhote', no masculino singular."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
+      "enunciado": "Em 'Sofia preparou um sanduíche e comeu-o no lanche', o pronome 'o' retoma qual palavra?",
+      "alternativas": [
+        "um sanduíche",
+        "Sofia",
+        "lanche",
+        "hora"
+      ],
+      "porque": [
+        "Sofia é quem comeu o sanduíche, não o que foi comido.",
+        "Lanche indica o momento da refeição, e não o alimento comido.",
+        "Hora não aparece na frase e não é o que foi comido."
+      ],
+      "explicacao": "O pronome 'o' substitui 'um sanduíche' para evitar a repetição da palavra na mesma frase. Essa ligação mantém a continuidade do texto."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q05",
+      "tipo": "vf",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
+      "afirmacao": "Em 'Vi a pipa no céu e admirei-a', o pronome 'a' se refere à pipa.",
+      "resposta": true,
+      "explicacao": "Correto. O pronome oblíquo 'a' retoma 'a pipa' mencionada logo antes. Isso evita repetir 'a pipa' no fim da frase."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Rafael abriu a janela e deixou-___ encostada.",
+      "alternativas": [
+        "a",
+        "o",
+        "lhe"
+      ],
+      "explicacao": "A palavra 'janela' é feminina singular, então o pronome oblíquo correspondente é 'a'. Ele evita repetir 'a janela' na frase."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q07",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual frase apresenta um pronome oblíquo que indica a quem a ação se dirige?",
+      "alternativas": [
+        "A avó contou-lhe uma história bonita.",
+        "A avó contou uma história bonita.",
+        "A avó abriu a janela do quarto.",
+        "A avó arrumou os livros na estante."
+      ],
+      "porque": [
+        "A frase não traz pronome oblíquo.",
+        "A frase não traz pronome oblíquo.",
+        "A frase não traz pronome oblíquo."
+      ],
+      "explicacao": "O pronome 'lhe' indica a pessoa que recebeu a história contada pela avó. Ele torna a frase mais curta e conectada."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q08",
+      "tipo": "vf",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
+      "afirmacao": "Usar pronomes anafóricos ajuda a evitar a repetição excessiva de nomes no texto.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O pronome anafórico retoma uma palavra já dita e deixa a leitura mais leve e ligada."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Marina encontrou as figurinhas e guardou-___ no estojo.",
+      "alternativas": [
+        "as",
+        "os",
+        "lhes"
+      ],
+      "explicacao": "Como 'as figurinhas' está no feminino plural, o pronome oblíquo adequado é 'as'. Ele retoma as figurinhas sem repetir a palavra."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Leia: 'Lucas regou as plantas do quintal. Depois, observou-as com atenção.' A quem 'as' se refere?",
+      "alternativas": [
+        "às plantas do quintal",
+        "a Lucas",
+        "ao quintal",
+        "à atenção"
+      ],
+      "porque": [
+        "Lucas é quem regou e observou as plantas.",
+        "Quintal é o lugar onde as plantas ficam.",
+        "Atenção é o modo como Lucas observou."
+      ],
+      "explicacao": "O pronome 'as' na segunda frase retoma 'as plantas do quintal' da primeira frase. Assim, o leitor entende a ligação entre as duas frases."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q11",
+      "tipo": "ligar",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao elemento retomado pelo pronome oblíquo em destaque:",
+      "pares": [
+        [
+          "Peguei o caderno e abri-o.",
+          "o caderno"
+        ],
+        [
+          "Vi a borboleta e fotografei-a.",
+          "a borboleta"
+        ],
+        [
+          "Colhi os morangos e lavei-os.",
+          "os morangos"
+        ],
+        [
+          "Escrevi as cartas e enviei-as.",
+          "as cartas"
+        ]
+      ],
+      "explicacao": "Cada pronome oblíquo concorda em gênero e número com a palavra que ele substitui. Isso ajuda a manter o sentido claro no texto."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q12",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "Em 'Vamos resolver o problema', ao trocar 'o problema' por pronome após o verbo 'resolver', forma-se 'resolvê-lo'.",
+      "resposta": true,
+      "explicacao": "Sim. Quando o verbo termina em 'r' e recebe o pronome 'o', o 'r' desaparece e o pronome vira 'lo', formando 'resolvê-lo'."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Em qual frase o pronome oblíquo ajuda a evitar repetir 'os brinquedos'?",
+      "alternativas": [
+        "Gabriela juntou os brinquedos e arrumou-os na caixa.",
+        "Gabriela juntou os brinquedos e arrumou os brinquedos na caixa.",
+        "Gabriela juntou brinquedos e brincou no tapete.",
+        "Gabriela arrumou a caixa antes do jantar."
+      ],
+      "porque": [
+        "A frase repete 'os brinquedos' e não usa pronome oblíquo.",
+        "A frase não tem pronome oblíquo retomando 'os brinquedos'.",
+        "A frase fala da caixa e do jantar, sem pronome oblíquo."
+      ],
+      "explicacao": "O pronome 'os' substitui 'os brinquedos' na segunda parte da frase. Isso evita a repetição e deixa a frase mais fluida."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "A coelha pulou a cerca e escondeu-___ atrás da árvore.",
+      "alternativas": [
+        "se",
+        "nos",
+        "te"
+      ],
+      "explicacao": "O pronome 'se' indica que a própria coelha realizou a ação de esconder-se. Ele liga a ação ao sujeito da frase."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q15",
+      "tipo": "ligar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Ligue cada pronome oblíquo à função que ele cumpre nestes exemplos:",
+      "pares": [
+        [
+          "me",
+          "Indica a primeira pessoa que fala ou recebe a ação."
+        ],
+        [
+          "o",
+          "Substitui um elemento masculino singular já citado."
+        ],
+        [
+          "as",
+          "Substitui elementos femininos plurais já citados."
+        ],
+        [
+          "lhe",
+          "Indica quem recebe algo na frase."
+        ]
+      ],
+      "explicacao": "Cada pronome oblíquo tem um papel específico para dar clareza ao texto. Reconhecer esse papel ajuda na leitura e na escrita."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q16",
+      "tipo": "vf",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Thiago comprou o suco e bebeu-o', o pronome 'o' retoma 'Thiago'.",
+      "resposta": false,
+      "explicacao": "Não. Thiago bebeu o suco, então o pronome 'o' retoma 'o suco', que foi o item consumido."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para descobrir a quem um pronome oblíquo se refere no texto:",
+      "itens": [
+        "Localize o pronome oblíquo na frase.",
+        "Observe o gênero e o número do pronome.",
+        "Volte às palavras anteriores do texto.",
+        "Confirme qual nome combina com o sentido da frase."
+      ],
+      "explicacao": "Seguir esses passos evita chutes na leitura. Conferir gênero, número e sentido garante a ligação correta com o texto."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Leia: 'Helena e Júlia fizeram um cartaz. Depois, colaram-no no mural.' O que 'no' indica nesse trecho?",
+      "alternativas": [
+        "A retomada do cartaz com forma ajustada ao verbo.",
+        "O nome do mural onde o cartaz foi colado.",
+        "A quantidade de meninas que colaram o cartaz.",
+        "O horário em que o cartaz ficou pronto."
+      ],
+      "porque": [
+        "O mural é o local da colagem, não o que foi retomado por 'no'.",
+        "O pronome 'no' não indica quantidade de pessoas.",
+        "O pronome 'no' não indica horário."
+      ],
+      "explicacao": "A forma 'no' retoma 'um cartaz' após o verbo 'colaram'. Ela mantém a continuidade entre as duas frases sem repetir 'cartaz'."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Vamos ler a história e comentá-___ depois do recreio.",
+      "alternativas": [
+        "la",
+        "a",
+        "lhe"
+      ],
+      "explicacao": "Como o verbo 'comentar' termina em 'r' e 'a história' é feminina singular, usa-se a forma 'la' ligada ao verbo: 'comentá-la'."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as frases para formar um texto curto e coerente com pronome oblíquo:",
+      "itens": [
+        "Clara encontrou uma chave perdida no pátio.",
+        "Ela pegou a chave com cuidado.",
+        "Em seguida, entregou-a à coordenação da escola."
+      ],
+      "explicacao": "A história começa apresentando a chave, mostra a ação de pegar e termina com 'entregou-a' retomando a chave. Assim, a sequência fica clara."
+    }
+  ]
+}
