@@ -1,0 +1,381 @@
+{
+  "id": "lp-silaba-tonica",
+  "materia": "portugues",
+  "titulo": "Sílaba tônica: oxítonas, paroxítonas e proparoxítonas",
+  "habilidades": [
+    "EF03LP06",
+    "EF05LP03"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir a sílaba mais forte das palavras para arrasar na acentuação!",
+  "objetivos": [
+    "Vou aprender a identificar a sílaba tônica nas palavras do dia a dia.",
+    "Vou aprender a classificar palavras em oxítonas, paroxítonas e proparoxítonas.",
+    "Vou aprender a acentuar corretamente palavras oxítonas, paroxítonas e proparoxítonas.",
+    "Vou aprender a reconhecer dígrafos nas palavras estudadas."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é sílaba tônica",
+      "texto": "A **sílaba tônica** é a sílaba falada com mais força em uma palavra. Sílaba é cada pedaço de som que pronunciamos de uma vez. Chamar a palavra em voz alta como se estivéssemos chamando alguém ajuda a ouvir qual sílaba ganha mais força.",
+      "exemplo": "Em sofá (so-fá), a sílaba mais forte é fá."
+    },
+    {
+      "titulo": "Oxítonas, paroxítonas e proparoxítonas",
+      "texto": "Contamos a posição da sílaba tônica de trás para frente. Chamamos de **oxítona** quando a tônica é a última sílaba, **paroxítona** quando é a penúltima e **proparoxítona** quando é a antepenúltima. Podemos usar os números 1 para oxítona, 2 para paroxítona e 3 para proparoxítona.",
+      "exemplo": "Urubu é oxítona (1), espelho é paroxítona (2) e médico é proparoxítona (3)."
+    },
+    {
+      "titulo": "Acentuação e regras das sílabas tônicas",
+      "texto": "A **acentuação gráfica** ajuda a mostrar onde cai a sílaba tônica em várias palavras. Toda proparoxítona recebe acento gráfico, como em fábula (fá-bu-la) e pássaro (pás-sa-ro). Já oxítonas e paroxítonas seguem regras próprias e nem sempre levam acento, como jardim ou astro.",
+      "exemplo": "Café e ginástica levam acento; paisagem e boneca não levam acento."
+    },
+    {
+      "titulo": "Separando sílabas e observando a posição",
+      "texto": "Separar a palavra em **sílabas** deixa mais fácil contar a última, a penúltima e a antepenúltima. Em pirulito (pi-ru-li-to), a tônica é li, na penúltima sílaba, então é paroxítona. Em paisagem (pai-sa-gem), a tônica é sa, na penúltima sílaba.",
+      "exemplo": "Abóbora separa em a-bó-bo-ra e tem tônica em bó (proparoxítona)."
+    },
+    {
+      "titulo": "Dígrafos nas palavras",
+      "texto": "O **dígrafo** acontece quando duas letras representam um único som. Exemplos comuns de dígrafos são rr, ss, lh, nh, ch, qu e gu. Observar os dígrafos ajuda na escrita correta e na leitura atenta das palavras.",
+      "exemplo": "Em ferrugem há rr; em passarinho há ss e nh."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que pássaro é proparoxítona (3) e boneca é paroxítona (2).",
+    "Em paisagem (pai-sa-gem), a sílaba tônica é sa (paroxítona).",
+    "Conte as sílabas de trás para frente: última é oxítona, penúltima é paroxítona e antepenúltima é proparoxítona.",
+    "Repare nos dígrafos como rr, ss, lh, nh e ch ao ler e escrever."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Sílaba tônica",
+      "significado": "Sílaba pronunciada com mais força dentro de uma palavra."
+    },
+    {
+      "termo": "Oxítona",
+      "significado": "Palavra cuja sílaba tônica é a última sílaba, como sofá e urubu."
+    },
+    {
+      "termo": "Paroxítona",
+      "significado": "Palavra cuja sílaba tônica é a penúltima sílaba, como boneca e paisagem."
+    },
+    {
+      "termo": "Proparoxítona",
+      "significado": "Palavra cuja sílaba tônica é a antepenúltima sílaba, como pássaro e médico."
+    },
+    {
+      "termo": "Dígrafo",
+      "significado": "Duas letras que representam um único som, como rr, ss, lh, nh, ch, qu e gu."
+    }
+  ],
+  "resumao": [
+    "Sílaba tônica é a sílaba falada com mais força.",
+    "Oxítona tem a tônica na última sílaba; paroxítona, na penúltima; proparoxítona, na antepenúltima.",
+    "Sofá, café, canguru e jardim são oxítonas.",
+    "Astro, pirulito, paisagem, ferrugem, espelho, fazenda, boneca e folgado são paroxítonas.",
+    "Fábula, óculos, abóbora, médico, pássaro e ginástica são proparoxítonas.",
+    "Dígrafos como rr, ss, lh, nh e ch juntam duas letras para um som."
+  ],
+  "questoes": [
+    {
+      "id": "lp-silaba-tonica-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "enunciado": "Qual palavra é classificada como oxítona (sílaba tônica na última sílaba)?",
+      "alternativas": [
+        "sofá",
+        "astro",
+        "fábula",
+        "boneca"
+      ],
+      "porque": [
+        "Astro (as-tro) tem tônica na penúltima sílaba, sendo paroxítona.",
+        "Fábula (fá-bu-la) tem tônica na antepenúltima sílaba, sendo proparoxítona.",
+        "Boneca (bo-ne-ca) tem tônica na penúltima sílaba, sendo paroxítona."
+      ],
+      "explicacao": "Em sofá (so-fá), a sílaba mais forte é a última ('fá'), o que classifica a palavra como oxítona.",
+      "dica": "Ouça qual palavra tem a última sílaba mais forte."
+    },
+    {
+      "id": "lp-silaba-tonica-q02",
+      "tipo": "vf",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "afirmacao": "A palavra 'pássaro' é uma proparoxítona, pois a sílaba tônica é a antepenúltima.",
+      "resposta": true,
+      "explicacao": "Correto. Em pás-sa-ro, a sílaba mais forte é 'pás' (antepenúltima), por isso é proparoxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "enunciado": "A palavra 'boneca' tem a sílaba tônica na penúltima sílaba, então é uma ___.",
+      "alternativas": [
+        "paroxítona",
+        "oxítona",
+        "proparoxítona"
+      ],
+      "explicacao": "Em bo-ne-ca, a sílaba tônica é 'ne' (penúltima sílaba), classificando a palavra como paroxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP03",
+      "nivel": 1,
+      "enunciado": "Qual palavra proparoxítona está acentuada corretamente?",
+      "alternativas": [
+        "médico",
+        "café",
+        "jardim",
+        "espelho"
+      ],
+      "porque": [
+        "Café é oxítona acentuada, não proparoxítona.",
+        "Jardim é oxítona sem acento gráfico.",
+        "Espelho é paroxítona sem acento gráfico."
+      ],
+      "explicacao": "Médico (mé-di-co) é proparoxítona e leva acento agudo na antepenúltima sílaba."
+    },
+    {
+      "id": "lp-silaba-tonica-q05",
+      "tipo": "vf",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "afirmacao": "Na palavra 'paisagem' (pai-sa-gem), a sílaba tônica é 'sa'.",
+      "resposta": true,
+      "explicacao": "Sim. Em pai-sa-gem, a sílaba mais forte é 'sa', na penúltima posição (paroxítona)."
+    },
+    {
+      "id": "lp-silaba-tonica-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "enunciado": "A palavra 'urubu' tem a sílaba tônica na última sílaba, por isso é uma ___.",
+      "alternativas": [
+        "oxítona",
+        "paroxítona",
+        "proparoxítona"
+      ],
+      "explicacao": "Em u-ru-bu, a sílaba mais forte é a última ('bu'), classificando a palavra como oxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03LP06",
+      "nivel": 1,
+      "enunciado": "Qual palavra apresenta um dígrafo?",
+      "alternativas": [
+        "ferrugem",
+        "sofá",
+        "canguru",
+        "astro"
+      ],
+      "porque": [
+        "Sofá não tem dígrafo.",
+        "Canguru não tem dígrafo.",
+        "Astro não tem dígrafo."
+      ],
+      "explicacao": "A palavra 'ferrugem' traz o dígrafo 'rr', onde duas letras representam um único som."
+    },
+    {
+      "id": "lp-silaba-tonica-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP03",
+      "nivel": 1,
+      "afirmacao": "A palavra 'fábula' é proparoxítona e recebe acento na sílaba 'fá'.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Em fá-bu-la, a sílaba tônica é 'fá' na antepenúltima sílaba."
+    },
+    {
+      "id": "lp-silaba-tonica-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP06",
+      "nivel": 2,
+      "enunciado": "Em 'pirulito' (pi-ru-li-to), a sílaba tônica é 'li', portanto a palavra é ___.",
+      "alternativas": [
+        "paroxítona",
+        "oxítona",
+        "proparoxítona"
+      ],
+      "explicacao": "Como 'li' é a penúltima sílaba de pi-ru-li-to, a palavra é paroxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP03",
+      "nivel": 2,
+      "enunciado": "Qual grupo contém apenas palavras proparoxítonas acentuadas?",
+      "alternativas": [
+        "óculos, abóbora e ginástica",
+        "café, jardim e urubu",
+        "espelho, fazenda e folgado",
+        "paisagem, pirulito e boneca"
+      ],
+      "porque": [
+        "Café, jardim e urubu são oxítonas.",
+        "Espelho, fazenda e folgado são paroxítonas.",
+        "Paisagem, pirulito e boneca são paroxítonas."
+      ],
+      "explicacao": "Óculos, abóbora e ginástica têm a sílaba tônica na antepenúltima posição e recebem acento gráfico."
+    },
+    {
+      "id": "lp-silaba-tonica-q11",
+      "tipo": "ligar",
+      "habilidade": "EF03LP06",
+      "nivel": 2,
+      "enunciado": "Ligue cada palavra à sua classificação de sílaba tônica:",
+      "pares": [
+        [
+          "jardim",
+          "oxítona"
+        ],
+        [
+          "fazenda",
+          "paroxítona"
+        ],
+        [
+          "abóbora",
+          "proparoxítona"
+        ]
+      ],
+      "explicacao": "Jardim é oxítona (tônica na última sílaba); fazenda é paroxítona (penúltima); abóbora é proparoxítona (antepenúltima)."
+    },
+    {
+      "id": "lp-silaba-tonica-q12",
+      "tipo": "vf",
+      "habilidade": "EF03LP06",
+      "nivel": 2,
+      "afirmacao": "A palavra 'folgado' é uma oxítona, pois a sílaba mais forte é 'do'.",
+      "resposta": false,
+      "explicacao": "Não. Em fol-ga-do, a sílaba tônica é 'ga' (penúltima sílaba), então é paroxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP03",
+      "nivel": 2,
+      "enunciado": "Qual palavra oxítona aparece acentuada na folha de sala?",
+      "alternativas": [
+        "café",
+        "espelho",
+        "ginástica",
+        "óculos"
+      ],
+      "porque": [
+        "Espelho é paroxítona.",
+        "Ginástica é proparoxítona.",
+        "Óculos é proparoxítona."
+      ],
+      "explicacao": "Café (ca-fé) é oxítona e leva acento agudo na última sílaba."
+    },
+    {
+      "id": "lp-silaba-tonica-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP06",
+      "nivel": 2,
+      "enunciado": "Na palavra 'ferrugem', as letras 'rr' formam um ___.",
+      "alternativas": [
+        "dígrafo",
+        "hiato",
+        "ditongo"
+      ],
+      "explicacao": "Em 'ferrugem', 'rr' junta duas letras para representar um único som, formando um dígrafo."
+    },
+    {
+      "id": "lp-silaba-tonica-q15",
+      "tipo": "ligar",
+      "habilidade": "EF03LP06",
+      "nivel": 2,
+      "enunciado": "Ligue cada palavra à sua sílaba tônica:",
+      "pares": [
+        [
+          "sofá",
+          "fá"
+        ],
+        [
+          "astro",
+          "as"
+        ],
+        [
+          "paisagem",
+          "sa"
+        ],
+        [
+          "abóbora",
+          "bó"
+        ]
+      ],
+      "explicacao": "Identificar qual sílaba tem mais força ajuda a classificar corretamente a palavra."
+    },
+    {
+      "id": "lp-silaba-tonica-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP03",
+      "nivel": 2,
+      "afirmacao": "A palavra 'ginástica' é proparoxítona e leva acento na sílaba 'nás'.",
+      "resposta": true,
+      "explicacao": "Sim. Em gi-nás-ti-ca, a sílaba tônica é 'nás' (antepenúltima sílaba) e recebe acento agudo."
+    },
+    {
+      "id": "lp-silaba-tonica-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF03LP06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para classificar a sílaba tônica de uma palavra:",
+      "itens": [
+        "Pronuncie a palavra em voz alta e descubra a sílaba mais forte.",
+        "Conte a posição dessa sílaba de trás para frente.",
+        "Classifique como oxítona, paroxítona ou proparoxítona."
+      ],
+      "explicacao": "Ouvir a sílaba mais forte e contar de trás para frente permite classificar a palavra com segurança."
+    },
+    {
+      "id": "lp-silaba-tonica-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03LP06",
+      "nivel": 3,
+      "enunciado": "Em qual alternativa as três palavras têm classificações diferentes (oxítona, paroxítona e proparoxítona)?",
+      "alternativas": [
+        "sofá, boneca e pássaro",
+        "sofá, café e urubu",
+        "astro, espelho e boneca",
+        "fábula, óculos e médico"
+      ],
+      "porque": [
+        "Sofá, café e urubu são todas oxítonas.",
+        "Astro, espelho e boneca são todas paroxítonas.",
+        "Fábula, óculos e médico são todas proparoxítonas."
+      ],
+      "explicacao": "Sofá é oxítona, boneca é paroxítona e pássaro é proparoxítona."
+    },
+    {
+      "id": "lp-silaba-tonica-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP03",
+      "nivel": 3,
+      "enunciado": "A palavra 'paisagem' é paroxítona e não leva acento gráfico, assim como ___.",
+      "alternativas": [
+        "espelho",
+        "médico",
+        "sofá"
+      ],
+      "explicacao": "Espelho é paroxítona e não recebe acento gráfico, semelhante a paisagem."
+    },
+    {
+      "id": "lp-silaba-tonica-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF03LP06",
+      "nivel": 3,
+      "enunciado": "Coloque as palavras na ordem da posição da sílaba tônica de trás para frente: última (oxítona), penúltima (paroxítona) e antepenúltima (proparoxítona):",
+      "itens": [
+        "urubu",
+        "fazenda",
+        "médico"
+      ],
+      "explicacao": "Urubu é oxítona (última), fazenda é paroxítona (penúltima) e médico é proparoxítona (antepenúltima)."
+    }
+  ]
+}

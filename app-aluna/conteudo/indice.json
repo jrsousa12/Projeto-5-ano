@@ -23,6 +23,10 @@
     "revisada": false,
     "questoes": 20
   },
+  "lp-silaba-tonica": {
+    "revisada": false,
+    "questoes": 20
+  },
   "lp-sujeito-predicado": {
     "revisada": false,
     "questoes": 20
@@ -48,6 +52,14 @@
     "questoes": 20
   },
   "lp-verbos": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ma-comparar-fracoes": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ma-quatro-operacoes": {
     "revisada": false,
     "questoes": 20
   }

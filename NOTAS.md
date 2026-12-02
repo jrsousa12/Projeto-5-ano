@@ -40,8 +40,9 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 ## Aguardando Gemini
 - **Prompts em lote** (decisão do dono, 02/12/2026): 3 assuntos num único prompt, resposta em 3 blocos JSON separados. Arquivos em `roteiros/lotes/` (feitos a partir de `roteiros/prompts/`, ainda sem motor; separar os 3 JSON e rodar `ciclo.js` em cada um).
   - `lote-1.md`: lp-am-ao, lp-adjetivos-patrios, lp-locucao-adjetiva — **importado em 02/12/2026, aguardando aprovação do dono**.
-  - `lote-2.md`: lp-silaba-tonica, ma-quatro-operacoes, ma-comparar-fracoes (enviado ao dono; aguardando a resposta).
+  - `lote-2.md`: lp-silaba-tonica, ma-quatro-operacoes, ma-comparar-fracoes — **importado em 02/12/2026, aguardando aprovação do dono**.
   - Depois: lote 3 = ma-operacoes-fracoes, ma-porcentagem, ma-medidas; lote 4 = hi-constituicao, ge-climas-brasil, ci-animais-grupos; lote 5 = ci-invertebrados, ci-vertebrados, ci-cadeia-alimentar.
-- Já importados (aguardam aprovação do dono): lp-am-ao, lp-adjetivos-patrios, lp-locucao-adjetiva, lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
+- Já importados (aguardam aprovação do dono): lp-silaba-tonica, ma-quatro-operacoes, ma-comparar-fracoes, lp-am-ao, lp-adjetivos-patrios, lp-locucao-adjetiva, lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
 - Proposta pendente: virar motor (`prompt-gemini.js --lote id1,id2,id3`), pois o lote é a 2ª vez feito à mão; precisa de autorização do dono (regra do código).
 - 02/12/2026: lote 1 importado. Correções do Claude no JSON do Gemini: lp-am-ao q11 e q15 (ligar com itens repetidos), q20 (ordenar com 2 itens, ganhou o presente) e q19 (2 lacunas); lp-adjetivos-patrios q14 (2 lacunas). Ao revisar, conferir esses itens. Próximo: colar `roteiros/lotes/lote-2.md` no Gemini.
+- 02/12/2026: lote 2 importado. Correção do Claude: lp-silaba-tonica q11 e q15 (ligar com itens repetidos; tirei o par repetido, q15 ganhou abóbora→bó). Matemática sem material de sala: conferir os cálculos nos relatórios. Próximo: colar o lote 3 (ma-operacoes-fracoes, ma-porcentagem, ma-medidas).

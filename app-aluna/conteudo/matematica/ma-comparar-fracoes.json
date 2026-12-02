@@ -1,0 +1,372 @@
+{
+  "id": "ma-comparar-fracoes",
+  "materia": "matematica",
+  "titulo": "Comparação de frações",
+  "habilidades": [
+    "EF05MA03",
+    "EF05MA04",
+    "EF05MA05"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos comparar frações, achar frações equivalentes e usar a reta numérica!",
+  "objetivos": [
+    "Vou aprender a identificar frações menores e maiores que a unidade e ligá-las à divisão e à reta numérica.",
+    "Vou aprender a reconhecer e formar frações equivalentes.",
+    "Vou aprender a comparar e ordenar frações e números decimais na reta numérica."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Frações e a unidade inteira",
+      "texto": "Uma **fração** mostra partes iguais de um todo ou o resultado de uma divisão. Quando o número de cima (numerador) é menor que o de baixo (denominador), a fração é menor que 1 inteiro. Quando o numerador é maior que o denominador, a fração é maior que 1 inteiro.",
+      "exemplo": "3/4 é menor que 1 inteiro; já 5/4 é maior que 1 inteiro."
+    },
+    {
+      "titulo": "A reta numérica com frações",
+      "texto": "Na **reta numérica**, cada intervalo entre dois números inteiros pode ser dividido em partes iguais. Frações menores que 1 ficam entre 0 e 1, e frações maiores que 1 ficam depois do 1. Observar a posição na reta ajuda a ver qual número é maior.",
+      "exemplo": "Na reta de 0 a 1 dividida em 2 partes, 1/2 fica exatamente no meio."
+    },
+    {
+      "titulo": "Frações equivalentes",
+      "texto": "As **frações equivalentes** representam a mesma quantidade ou o mesmo ponto na reta numérica, mesmo escritas com números diferentes. Multiplicar ou dividir o numerador e o denominador pelo mesmo número diferente de zero gera uma fração equivalente.",
+      "exemplo": "1/2 é equivalente a 2/4 e a 3/6."
+    },
+    {
+      "titulo": "Comparando frações e decimais",
+      "texto": "Podemos comparar **frações e decimais** transformando um deles ou observando a reta numérica. Por exemplo, 1/2 é igual a 0,5, e 1/4 é igual a 0,25. Comparar valores no mesmo formato deixa tudo mais claro.",
+      "exemplo": "0,25 é menor que 0,5, então 1/4 é menor que 1/2."
+    },
+    {
+      "titulo": "Ordenando números positivos",
+      "texto": "Ordenar significa colocar em **ordem crescente** (do menor para o maior) ou decrescente. Com o mesmo denominador, a fração de numerador maior é maior. Na reta numérica, o número mais à direita é sempre maior.",
+      "exemplo": "Em 1/5, 2/5 e 4/5, a ordem crescente é 1/5, 2/5 e 4/5."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Fração com numerador menor que o denominador é menor que 1; com numerador maior que o denominador é maior que 1.",
+    "Frações equivalentes ocupam o mesmo lugar na reta numérica.",
+    "Lembre-se de que 1/2 equivale a 0,5 e 1/4 equivale a 0,25.",
+    "Na reta numérica, números mais à direita são maiores."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Fração",
+      "significado": "Representação de partes iguais de um todo ou resultado de divisão, com numerador e denominador."
+    },
+    {
+      "termo": "Frações equivalentes",
+      "significado": "Frações diferentes que representam a mesma quantidade ou o mesmo ponto na reta."
+    },
+    {
+      "termo": "Reta numérica",
+      "significado": "Linha organizada em ordem onde cada ponto representa um número, incluindo frações e decimais."
+    },
+    {
+      "termo": "Comparar e ordenar",
+      "significado": "Verificar qual número é maior ou menor e colocá-los em sequência."
+    }
+  ],
+  "resumao": [
+    "Se o numerador é menor que o denominador, a fração é menor que 1.",
+    "Se o numerador é maior que o denominador, a fração é maior que 1.",
+    "Frações equivalentes mostram a mesma quantidade, como 1/2 e 2/4.",
+    "1/2 equivale a 0,5 e 1/4 equivale a 0,25 na reta numérica.",
+    "Na reta numérica, o número mais à direita é maior."
+  ],
+  "questoes": [
+    {
+      "id": "ma-comparar-fracoes-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA03",
+      "nivel": 1,
+      "enunciado": "Qual fração representa uma quantidade menor que 1 inteiro?",
+      "alternativas": [
+        "2/5",
+        "6/5",
+        "4/3",
+        "7/4"
+      ],
+      "porque": [
+        "6/5 tem numerador maior que o denominador, sendo maior que 1.",
+        "4/3 tem numerador maior que o denominador, sendo maior que 1.",
+        "7/4 tem numerador maior que o denominador, sendo maior que 1."
+      ],
+      "explicacao": "Em 2/5, o numerador 2 é menor que o denominador 5, indicando uma parte menor que 1 inteiro.",
+      "dica": "Procure a fração com o número de cima menor que o de baixo."
+    },
+    {
+      "id": "ma-comparar-fracoes-q02",
+      "tipo": "vf",
+      "habilidade": "EF05MA03",
+      "nivel": 1,
+      "afirmacao": "A fração 5/3 é maior que 1 inteiro.",
+      "resposta": true,
+      "explicacao": "Correto. Como 5 é maior que 3, 5/3 ultrapassa 1 inteiro."
+    },
+    {
+      "id": "ma-comparar-fracoes-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA04",
+      "nivel": 1,
+      "enunciado": "A fração 1/2 é equivalente a ___.",
+      "alternativas": [
+        "2/4",
+        "1/4",
+        "3/2"
+      ],
+      "explicacao": "Multiplicando numerador e denominador de 1/2 por 2, obtemos 2/4, que representa a mesma quantidade."
+    },
+    {
+      "id": "ma-comparar-fracoes-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA05",
+      "nivel": 1,
+      "enunciado": "Qual número decimal corresponde à fração 1/2?",
+      "alternativas": [
+        "0,5",
+        "0,25",
+        "1,5",
+        "0,2"
+      ],
+      "porque": [
+        "0,25 corresponde a 1/4.",
+        "1,5 é maior que 1 inteiro.",
+        "0,2 não é equivalente à metade de 1."
+      ],
+      "explicacao": "Dividindo 1 por 2, encontramos 0,5, que fica na metade entre 0 e 1 na reta numérica."
+    },
+    {
+      "id": "ma-comparar-fracoes-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA05",
+      "nivel": 1,
+      "afirmacao": "Na reta numérica, 0,75 está à direita de 0,5 e é maior que 0,5.",
+      "resposta": true,
+      "explicacao": "Sim. 0,75 é maior que 0,5 e fica mais à direita na reta numérica."
+    },
+    {
+      "id": "ma-comparar-fracoes-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA05",
+      "nivel": 1,
+      "enunciado": "Comparando 3/8 e 5/8, a fração maior é ___.",
+      "alternativas": [
+        "5/8",
+        "3/8",
+        "nenhuma, são iguais"
+      ],
+      "explicacao": "Com o mesmo denominador 8, 5 partes de 8 são maiores que 3 partes de 8."
+    },
+    {
+      "id": "ma-comparar-fracoes-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA04",
+      "nivel": 1,
+      "enunciado": "Qual fração é equivalente a 1/3?",
+      "alternativas": [
+        "2/6",
+        "3/1",
+        "1/6",
+        "4/3"
+      ],
+      "porque": [
+        "3/1 é igual a 3 inteiros.",
+        "1/6 é metade de 1/3, não equivalente.",
+        "4/3 é maior que 1 inteiro."
+      ],
+      "explicacao": "Multiplicando 1 e 3 por 2, encontramos 2/6, que equivale a 1/3."
+    },
+    {
+      "id": "ma-comparar-fracoes-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA03",
+      "nivel": 1,
+      "afirmacao": "A fração 1/4 pode ser vista como 1 dividido em 4 partes iguais.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Uma fração também indica uma divisão em partes iguais."
+    },
+    {
+      "id": "ma-comparar-fracoes-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA05",
+      "nivel": 2,
+      "enunciado": "A fração 1/4 corresponde ao número decimal ___.",
+      "alternativas": [
+        "0,25",
+        "0,5",
+        "0,75"
+      ],
+      "explicacao": "Dividindo 1 por 4, obtemos 0,25."
+    },
+    {
+      "id": "ma-comparar-fracoes-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA05",
+      "nivel": 2,
+      "enunciado": "Qual comparação está correta?",
+      "alternativas": [
+        "1/2 > 1/4",
+        "1/4 > 1/2",
+        "3/4 < 0,5",
+        "0,25 > 0,5"
+      ],
+      "porque": [
+        "1/4 (0,25) é menor que 1/2 (0,5).",
+        "3/4 (0,75) é maior que 0,5.",
+        "0,25 é menor que 0,5."
+      ],
+      "explicacao": "Metade (1/2 = 0,5) é maior que um quarto (1/4 = 0,25)."
+    },
+    {
+      "id": "ma-comparar-fracoes-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05MA04",
+      "nivel": 2,
+      "enunciado": "Ligue cada fração a uma fração equivalente a ela:",
+      "pares": [
+        [
+          "1/2",
+          "3/6"
+        ],
+        [
+          "1/4",
+          "2/8"
+        ],
+        [
+          "2/5",
+          "4/10"
+        ]
+      ],
+      "explicacao": "Frações equivalentes representam a mesma parte do inteiro."
+    },
+    {
+      "id": "ma-comparar-fracoes-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA04",
+      "nivel": 2,
+      "afirmacao": "As frações 2/4 e 3/6 representam a mesma quantidade que 1/2.",
+      "resposta": true,
+      "explicacao": "Correto. Todas elas correspondem à metade do inteiro."
+    },
+    {
+      "id": "ma-comparar-fracoes-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA05",
+      "nivel": 2,
+      "enunciado": "Onde fica a fração 3/4 na reta numérica entre 0 e 1?",
+      "alternativas": [
+        "Entre 0,5 e 1, mais perto de 1",
+        "Antes de 0,25",
+        "Exatamente no 0",
+        "Depois do 2"
+      ],
+      "porque": [
+        "3/4 é igual a 0,75, que fica depois de 0,25.",
+        "3/4 é maior que 0.",
+        "3/4 é menor que 1 inteiro."
+      ],
+      "explicacao": "3/4 equivale a 0,75, ficando entre 0,5 e 1 na reta numérica."
+    },
+    {
+      "id": "ma-comparar-fracoes-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA03",
+      "nivel": 2,
+      "enunciado": "Uma fração com numerador maior que o denominador, como 7/5, é ___ que 1 inteiro.",
+      "alternativas": [
+        "maior",
+        "menor",
+        "igual"
+      ],
+      "explicacao": "Como 7 é maior que 5, 7/5 é maior que 1 inteiro."
+    },
+    {
+      "id": "ma-comparar-fracoes-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05MA05",
+      "nivel": 2,
+      "enunciado": "Ligue cada fração ao seu número decimal correspondente:",
+      "pares": [
+        [
+          "1/2",
+          "0,5"
+        ],
+        [
+          "1/4",
+          "0,25"
+        ],
+        [
+          "3/4",
+          "0,75"
+        ]
+      ],
+      "explicacao": "Conhecer essas equivalências ajuda a comparar frações e decimais na reta numérica."
+    },
+    {
+      "id": "ma-comparar-fracoes-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA05",
+      "nivel": 2,
+      "afirmacao": "Na ordem crescente, 0,25 vem antes de 0,5 e de 0,75.",
+      "resposta": true,
+      "explicacao": "Sim. Do menor para o maior, temos 0,25, depois 0,5 e por fim 0,75."
+    },
+    {
+      "id": "ma-comparar-fracoes-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA05",
+      "nivel": 3,
+      "enunciado": "Coloque os valores em ordem crescente (do menor para o maior): 3/4, 1/4 e 1/2:",
+      "itens": [
+        "1/4",
+        "1/2",
+        "3/4"
+      ],
+      "explicacao": "Em decimais, esses valores são 0,25, 0,5 e 0,75; portanto, a ordem crescente é 1/4, 1/2 e 3/4."
+    },
+    {
+      "id": "ma-comparar-fracoes-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA04",
+      "nivel": 3,
+      "enunciado": "Qual fração NÃO é equivalente a 1/2?",
+      "alternativas": [
+        "2/5",
+        "2/4",
+        "4/8",
+        "5/10"
+      ],
+      "porque": [
+        "2/4 é metade de 4 e equivale a 1/2.",
+        "4/8 é metade de 8 e equivale a 1/2.",
+        "5/10 é metade de 10 e equivale a 1/2."
+      ],
+      "explicacao": "2/5 não equivale a 1/2; já 2/4, 4/8 e 5/10 representam a metade."
+    },
+    {
+      "id": "ma-comparar-fracoes-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA05",
+      "nivel": 3,
+      "enunciado": "Na reta numérica, entre 0,25 e 0,75 fica o valor ___.",
+      "alternativas": [
+        "0,5",
+        "1,0",
+        "0,1"
+      ],
+      "explicacao": "O número 0,5 fica exatamente entre 0,25 e 0,75 na reta numérica."
+    },
+    {
+      "id": "ma-comparar-fracoes-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA03",
+      "nivel": 3,
+      "enunciado": "Coloque as frações em ordem crescente de tamanho em relação a 1 inteiro: 1/3, 3/3 e 4/3:",
+      "itens": [
+        "1/3",
+        "3/3",
+        "4/3"
+      ],
+      "explicacao": "1/3 é menor que 1 inteiro, 3/3 é igual a 1 inteiro e 4/3 é maior que 1 inteiro."
+    }
+  ]
+}

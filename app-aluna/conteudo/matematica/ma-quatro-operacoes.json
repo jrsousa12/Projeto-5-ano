@@ -1,0 +1,376 @@
+{
+  "id": "ma-quatro-operacoes",
+  "materia": "matematica",
+  "titulo": "As 4 operações",
+  "habilidades": [
+    "EF05MA07",
+    "EF05MA08"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos praticar adição, subtração, multiplicação e divisão com números naturais e decimais!",
+  "objetivos": [
+    "Vou aprender a resolver problemas de adição e subtração com números naturais e decimais.",
+    "Vou aprender a resolver problemas de multiplicação e divisão com números naturais e decimais.",
+    "Vou aprender a usar cálculo mental, estimativa e algoritmos para conferir resultados."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Adição e subtração no dia a dia",
+      "texto": "A **adição** junta ou acrescenta quantidades, e a **subtração** tira, compara ou mostra quanto falta. Algoritmo é o passo a passo organizado para calcular no papel. Com números decimais, alinhamos a vírgula décimo embaixo de décimo e centésimo embaixo de centésimo.",
+      "exemplo": "R$ 12,50 + R$ 3,40 = R$ 15,90; 20,00 - 15,90 = 4,10."
+    },
+    {
+      "titulo": "Multiplicação com naturais e decimais",
+      "texto": "A **multiplicação** ajuda quando somamos parcelas iguais ou organizamos grupos. Estimativa é calcular um valor aproximado para checar se a resposta faz sentido. Ao multiplicar um número decimal por um número natural, contamos as casas depois da vírgula no resultado.",
+      "exemplo": "4 pacotes de 1,25 kg formam 5,00 kg (ou 5 kg)."
+    },
+    {
+      "titulo": "Divisão exata e com decimais",
+      "texto": "A **divisão** reparte uma quantidade em partes iguais ou mostra quantos grupos cabem no total. O divisor é o número pelo qual dividimos, e ele nunca pode ser zero. Podemos dividir números naturais e também números decimais por um número natural.",
+      "exemplo": "R$ 18,60 divididos igualmente entre 3 amigas dão R$ 6,20 para cada uma."
+    },
+    {
+      "titulo": "Cálculo mental e estimativa",
+      "texto": "O **cálculo mental** resolve contas de cabeça usando atalhos e decomposição. A estimativa ajuda a prever o tamanho do resultado antes da conta exata. Usar as duas estratégias economiza tempo e evita erros bobos na prova.",
+      "exemplo": "Para somar 198 + 205, podemos pensar perto de 200 + 200 = 400 e ajustar para 403."
+    },
+    {
+      "titulo": "Escolhendo a operação certa no problema",
+      "texto": "Ler o **enunciado** com calma mostra qual operação resolve a situação. Juntar ou acrescentar pede adição; tirar ou achar a diferença pede subtração. Repetir grupos pede multiplicação, e repartir em partes iguais pede divisão.",
+      "exemplo": "Se 6 caixas têm 12 lápis cada uma, fazemos 6 × 12 = 72 lápis."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Na adição e na subtração de números decimais, alinhe sempre a vírgula.",
+    "Na divisão, nunca divida por zero e confira se o resultado faz sentido com o contexto.",
+    "Use a estimativa para ver se o número encontrado não está grande ou pequeno demais.",
+    "Leia a pergunta final do problema antes de fazer a conta."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Adição e subtração",
+      "significado": "Operações que juntam ou comparam quantidades com números naturais ou decimais."
+    },
+    {
+      "termo": "Multiplicação e divisão",
+      "significado": "Operações ligadas a grupos iguais, repetição de parcelas e repartição em partes iguais."
+    },
+    {
+      "termo": "Estimativa",
+      "significado": "Cálculo aproximado usado para conferir se o resultado de uma conta é razoável."
+    },
+    {
+      "termo": "Cálculo mental",
+      "significado": "Resolução de contas sem depender apenas da conta armada no papel."
+    }
+  ],
+  "resumao": [
+    "Adição junta e subtração tira ou compara quantidades.",
+    "Multiplicação organiza grupos iguais e divisão reparte em partes iguais.",
+    "Em contas com decimais, alinhe a vírgula na adição e na subtração.",
+    "O divisor na divisão nunca pode ser zero.",
+    "Estimativa e cálculo mental ajudam a resolver e conferir problemas."
+  ],
+  "questoes": [
+    {
+      "id": "ma-quatro-operacoes-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Camila comprou um caderno por R$ 14,50 e uma borracha por R$ 2,30. Quanto ela gastou ao todo?",
+      "alternativas": [
+        "R$ 16,80",
+        "R$ 12,20",
+        "R$ 17,80",
+        "R$ 15,20"
+      ],
+      "porque": [
+        "R$ 12,20 é a diferença entre os valores, não o total gasto.",
+        "R$ 17,80 soma 1 real a mais na parte decimal.",
+        "R$ 15,20 erra a soma dos centavos e dos reais."
+      ],
+      "explicacao": "Somamos R$ 14,50 + R$ 2,30 alinhando a vírgula, obtendo R$ 16,80.",
+      "dica": "Junte os reais e os centavos separadamente."
+    },
+    {
+      "id": "ma-quatro-operacoes-q02",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "A diferença entre 250 e 135 é 115.",
+      "resposta": true,
+      "explicacao": "Correto. Fazendo 250 - 135, encontramos 115."
+    },
+    {
+      "id": "ma-quatro-operacoes-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA08",
+      "nivel": 1,
+      "enunciado": "Uma caixa tem 8 sucos. Em 5 caixas iguais há ___ sucos.",
+      "alternativas": [
+        "40",
+        "13",
+        "32"
+      ],
+      "explicacao": "Multiplicamos 5 caixas por 8 sucos em cada uma: 5 × 8 = 40 sucos."
+    },
+    {
+      "id": "ma-quatro-operacoes-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "nivel": 1,
+      "enunciado": "Lucas repartiu 36 figurinhas igualmente entre 4 amigos. Quantas figurinhas cada amigo recebeu?",
+      "alternativas": [
+        "9",
+        "8",
+        "32",
+        "40"
+      ],
+      "porque": [
+        "8 vezes 4 é 32, que é menor que 36.",
+        "32 é 36 menos 4, não a divisão por 4.",
+        "40 é 36 mais 4."
+      ],
+      "explicacao": "Dividimos 36 por 4: como 9 × 4 = 36, cada amigo recebeu 9 figurinhas."
+    },
+    {
+      "id": "ma-quatro-operacoes-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "nivel": 1,
+      "afirmacao": "Na divisão, o divisor pode ser qualquer número, inclusive zero.",
+      "resposta": false,
+      "explicacao": "Não. A divisão por zero não é permitida na matemática."
+    },
+    {
+      "id": "ma-quatro-operacoes-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Sofia tinha R$ 10,00 e gastou R$ 6,50 no lanche. Sobraram R$ ___.",
+      "alternativas": [
+        "3,50",
+        "4,50",
+        "16,50"
+      ],
+      "explicacao": "Subtraímos 10,00 - 6,50 = 3,50, restando R$ 3,50."
+    },
+    {
+      "id": "ma-quatro-operacoes-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "nivel": 1,
+      "enunciado": "Qual é o resultado de 3 × 1,5?",
+      "alternativas": [
+        "4,5",
+        "3,5",
+        "1,8",
+        "6,0"
+      ],
+      "porque": [
+        "3,5 ignora parte da multiplicação de 3 × 0,5.",
+        "1,8 soma os valores em vez de multiplicar.",
+        "6,0 é maior do que 3 × 1,5."
+      ],
+      "explicacao": "3 × 1,5 = 4,5, pois três vezes 1 inteiro e meio formam 4 inteiros e meio."
+    },
+    {
+      "id": "ma-quatro-operacoes-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "Para somar 8,25 + 1,75, alinhar a vírgula ajuda a chegar a 10,00.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. 8,25 + 1,75 = 10,00."
+    },
+    {
+      "id": "ma-quatro-operacoes-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA08",
+      "nivel": 2,
+      "enunciado": "Uma fita de 9,6 metros será cortada em 3 pedaços iguais. Cada pedaço terá ___ metros.",
+      "alternativas": [
+        "3,2",
+        "6,6",
+        "28,8"
+      ],
+      "explicacao": "Dividimos 9,6 por 3: 9 dividido por 3 é 3 e 0,6 dividido por 3 é 0,2, resultando em 3,2 metros."
+    },
+    {
+      "id": "ma-quatro-operacoes-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Helena tinha 420 pontos em um jogo. Ganhou 185 pontos na segunda rodada e perdeu 90 na terceira. Quantos pontos ela tem agora?",
+      "alternativas": [
+        "515",
+        "695",
+        "325",
+        "505"
+      ],
+      "porque": [
+        "695 soma os 90 pontos em vez de subtrair.",
+        "325 subtrai os 185 pontos em vez de somar.",
+        "505 erra a conta de subtração no final."
+      ],
+      "explicacao": "Primeiro somamos 420 + 185 = 605; depois subtraímos 605 - 90 = 515 pontos."
+    },
+    {
+      "id": "ma-quatro-operacoes-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Ligue cada conta ao seu resultado:",
+      "pares": [
+        [
+          "15,4 + 2,6",
+          "18,0"
+        ],
+        [
+          "24,5 - 4,5",
+          "20,0"
+        ],
+        [
+          "120 + 80",
+          "200"
+        ],
+        [
+          "300 - 75",
+          "225"
+        ]
+      ],
+      "explicacao": "Conferir a posição das casas decimais e das dezenas ajuda a acertar as contas."
+    },
+    {
+      "id": "ma-quatro-operacoes-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "nivel": 2,
+      "afirmacao": "Para estimar 49 × 6, podemos pensar em 50 × 6 = 300 e saber que o resultado é um pouco menor que 300.",
+      "resposta": true,
+      "explicacao": "Correto. Como 49 está perto de 50, 50 × 6 = 300 é uma ótima estimativa (o valor exato é 294)."
+    },
+    {
+      "id": "ma-quatro-operacoes-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "nivel": 2,
+      "enunciado": "Qual é o resultado de 14,4 ÷ 2?",
+      "alternativas": [
+        "7,2",
+        "12,4",
+        "16,4",
+        "28,8"
+      ],
+      "porque": [
+        "12,4 subtrai 2 em vez de dividir por 2.",
+        "16,4 soma 2 em vez de dividir por 2.",
+        "28,8 multiplica por 2 em vez de dividir por 2."
+      ],
+      "explicacao": "Metade de 14 é 7 e metade de 0,4 é 0,2, logo 14,4 ÷ 2 = 7,2."
+    },
+    {
+      "id": "ma-quatro-operacoes-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Na conta 18,75 - 5,25, o resultado é ___.",
+      "alternativas": [
+        "13,50",
+        "24,00",
+        "12,50"
+      ],
+      "explicacao": "Subtraindo 18,75 - 5,25, obtemos 13,50."
+    },
+    {
+      "id": "ma-quatro-operacoes-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05MA08",
+      "nivel": 2,
+      "enunciado": "Ligue cada operação ao seu resultado:",
+      "pares": [
+        [
+          "6 × 2,5",
+          "15,0"
+        ],
+        [
+          "24 ÷ 6",
+          "4"
+        ],
+        [
+          "12,8 ÷ 4",
+          "3,2"
+        ]
+      ],
+      "explicacao": "Multiplicar e dividir com decimais segue as mesmas regras de agrupamento e repartição."
+    },
+    {
+      "id": "ma-quatro-operacoes-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "afirmacao": "O cálculo mental de 99 + 36 pode ser feito somando 100 + 36 = 136 e tirando 1, chegando a 135.",
+      "resposta": true,
+      "explicacao": "Sim. Essa estratégia facilita a conta rápida mantendo o valor exato de 135."
+    },
+    {
+      "id": "ma-quatro-operacoes-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem os passos para resolver um problema de adição ou subtração com decimais:",
+      "itens": [
+        "Leia o problema e descubra o que está sendo pedido.",
+        "Faça uma estimativa rápida do resultado.",
+        "Monte a conta alinhando a vírgula e calcule.",
+        "Compare o resultado com a estimativa para conferir."
+      ],
+      "explicacao": "Planejar, estimar, calcular alinhando a vírgula e conferir ajuda a evitar erros na prova."
+    },
+    {
+      "id": "ma-quatro-operacoes-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "nivel": 3,
+      "enunciado": "Uma turma arrecadou R$ 96,00 para comprar 8 jogos iguais. Quanto custa cada jogo?",
+      "alternativas": [
+        "R$ 12,00",
+        "R$ 88,00",
+        "R$ 104,00",
+        "R$ 10,00"
+      ],
+      "porque": [
+        "R$ 88,00 é 96 menos 8, não a divisão por 8.",
+        "R$ 104,00 é 96 mais 8.",
+        "R$ 10,00 vezes 8 daria R$ 80,00, que é menor que R$ 96,00."
+      ],
+      "explicacao": "Dividimos R$ 96,00 por 8: como 12 × 8 = 96, cada jogo custa R$ 12,00."
+    },
+    {
+      "id": "ma-quatro-operacoes-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Ana tinha R$ 50,00, comprou um livro por R$ 19,80 e um lanche por R$ 10,20. Sobraram R$ ___.",
+      "alternativas": [
+        "20,00",
+        "30,00",
+        "30,20"
+      ],
+      "explicacao": "Somamos os gastos: 19,80 + 10,20 = 30,00. Depois fazemos 50,00 - 30,00 = 20,00."
+    },
+    {
+      "id": "ma-quatro-operacoes-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA08",
+      "nivel": 3,
+      "enunciado": "Coloque os resultados em ordem crescente (do menor para o maior): 2,5 × 2; 18 ÷ 2; 3,5 × 4:",
+      "itens": [
+        "5,0",
+        "9",
+        "14,0"
+      ],
+      "explicacao": "2,5 × 2 = 5,0; 18 ÷ 2 = 9; e 3,5 × 4 = 14,0. A ordem crescente fica 5,0, 9 e 14,0."
+    }
+  ]
+}
