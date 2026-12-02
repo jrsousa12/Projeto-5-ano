@@ -34,5 +34,9 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 
 - 02/12/2026: depois de registrar um conteúdo do Gemini, o Claude já envia o prompt da próxima etapa (ver CLAUDE.md).
 
+- 02/12/2026: **`ferramentas/ciclo.js`** (autorizado pelo dono para acelerar): um comando faz conserto de erros de digitação do JSON do Gemini (`"nivel 1,`, `"nivel": "2"`), importa, relatório, preparar, NOTAS, commit, push e imprime o próximo prompt. Para (sem gravar) se uma lacuna tiver mais de um `___`. Erros recorrentes do Gemini: `"nivel 1,` sem `":` (q08/q16) e lacuna com dois `___`.
+- 02/12/2026: o dono pode revisar a q07 de `lp-sujeito-predicado` (alternativa "a lição para a turma" pode confundir). Aprovação pendente (`aprovar.js`): lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
+
 ## Aguardando Gemini
 - (próximo da fila): ver "Em paralelo" no PLANO.md. lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbo-por, lp-verbos-auxiliares e lp-sujeito-predicado já importados (aguardam aprovação do dono).
+- Próximo prompt a colar no Gemini: `roteiros/prompts/lp-am-ao.md` (Uso de AM e ÃO); depois rodar `node ferramentas/ciclo.js <arquivo>` com a resposta.
