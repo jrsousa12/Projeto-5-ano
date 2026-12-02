@@ -38,5 +38,9 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - 02/12/2026: o dono pode revisar a q07 de `lp-sujeito-predicado` (alternativa "a lição para a turma" pode confundir). Aprovação pendente (`aprovar.js`): lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
 
 ## Aguardando Gemini
-- (próximo da fila): ver "Em paralelo" no PLANO.md. lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbo-por, lp-verbos-auxiliares e lp-sujeito-predicado já importados (aguardam aprovação do dono).
-- Próximo prompt a colar no Gemini: `roteiros/prompts/lp-am-ao.md` (Uso de AM e ÃO); depois rodar `node ferramentas/ciclo.js <arquivo>` com a resposta.
+- **Prompts em lote** (decisão do dono, 02/12/2026): 3 assuntos num único prompt, resposta em 3 blocos JSON separados. Arquivos em `roteiros/lotes/` (feitos a partir de `roteiros/prompts/`, ainda sem motor; separar os 3 JSON e rodar `ciclo.js` em cada um).
+  - `lote-1.md`: lp-am-ao, lp-adjetivos-patrios, lp-locucao-adjetiva (enviado ao dono; aguardando a resposta do Gemini).
+  - `lote-2.md`: lp-silaba-tonica, ma-quatro-operacoes, ma-comparar-fracoes (enviado ao dono; aguardando a resposta).
+  - Depois: lote 3 = ma-operacoes-fracoes, ma-porcentagem, ma-medidas; lote 4 = hi-constituicao, ge-climas-brasil, ci-animais-grupos; lote 5 = ci-invertebrados, ci-vertebrados, ci-cadeia-alimentar.
+- Já importados (aguardam aprovação do dono): lp-pronomes-tratamento, lp-verbos, lp-verbos-1conj, lp-verbos-2conj, lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
+- Proposta pendente: virar motor (`prompt-gemini.js --lote id1,id2,id3`), pois o lote é a 2ª vez feito à mão; precisa de autorização do dono (regra do código).
