@@ -37,17 +37,19 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **Próximas tarefas**: ver "Situação agora" no `PLANO.md` (automático).
 - **Fim de cada tarefa** (obrigatório): se uma etapa mudou, atualizar `ferramentas/fichas/etapas.json`; rodar `node ferramentas/preparar.js` (atualiza o PLANO); na resposta ao dono, dizer a **próxima tarefa** e o **modelo indicado** que aparecem no PLANO.
 - **Público**: o dono é professor e não programa; explicar em português simples.
+- **V ou F**: cerca de metade falsa em cada assunto (decisão do dono, 02/12/2026); o `validar.js` avisa se desequilibrar.
+- **Material de sala vem aos poucos**: o dono envia por partes; transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou.
 - **Idioma**: responder sempre em português do Brasil (PT-BR), inclusive resumos, avisos e mensagens de commit. Texto do app em PT-BR, tom leve e encorajador, com a Clau.
 
 ### Trabalho com outra IA (economia do limite semanal)
 - **Textos (conteúdo)**: o dono escreve com o **Gemini**. O Claude prepara o **roteiro** (formato exato, regras BNCC, exemplos) e depois **importa e confere** a resposta com motores (validador, relatório de revisão), sem ler os dados inteiros.
 - **Código**: quando o limite semanal do Claude estiver acabando, o Claude escreve o **roteiro/prompt** da parte do código, o dono manda para a outra IA, cola a resposta aqui e o Claude **confere, encaixa e testa**. Avisar o dono quando for a hora de mudar para esse modelo.
-- **Regra permanente (dono, 02/12/2026)**: ao terminar de registrar (importar + relatório) um conteúdo vindo do Gemini, **mostrar na mesma resposta o prompt da próxima etapa** (o `roteiros/prompts/<id>.md` indicado em "Em paralelo" no `PLANO.md`), para o dono colar direto no Gemini. **Colar o texto completo do prompt na resposta (não só o caminho do arquivo)**, para ele copiar daqui (decisão de 02/12/2026).
+- **Regra permanente (dono, 02/12/2026)**: ao terminar de registrar (importar + relatório) um conteúdo vindo do Gemini, **mostrar na mesma resposta o prompt da próxima etapa** (o lote que o `ciclo.js` imprime, ou o `roteiros/prompts/<id>.md` da tarefa), para o dono colar direto no Gemini. **Colar o texto completo do prompt na resposta (não só o caminho do arquivo)**, para ele copiar daqui (decisão de 02/12/2026).
 - **Ciclo do Gemini (regra permanente do dono, 02/12/2026)**:
   1. Eu envio o **prompt completo escrito na mensagem** (em bloco de código, nunca só em saída de comando) e **antes do `/clear`** registro aqui/`NOTAS.md` qual é a pendência.
   2. O dono cola no Gemini, dá `/clear` e cola a resposta (JSON) na conversa nova.
   3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: o gancho já salvou o arquivo e mostrou o diagnóstico → consertar à mão só o que o diagnóstico marcar (👀/❌) → `node ferramentas/ciclo.js <arquivo>` (faz o resto) → dizer ao dono para ler o relatório e aprovar → **mandar o prompt completo do próximo lote** (o `ciclo.js` imprime).
-  4. Pendência atual: ver "Aguardando Gemini" no fim do `NOTAS.md`.
+  4. Pendência atual: ver "Situação" e "Aguardando o dono" no fim do `NOTAS.md` (hoje: etapa 3, reforço de História e Geografia com material que o dono vai enviar aos poucos).
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 
 > Mantenha esta seção curta. Regras de um domínio vão no `CLAUDE.md` do subdiretório.
