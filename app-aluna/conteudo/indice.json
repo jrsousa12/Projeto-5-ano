@@ -98,5 +98,9 @@
   "ci-vertebrados": {
     "revisada": true,
     "questoes": 20
+  },
+  "ef-campo-taco": {
+    "revisada": false,
+    "questoes": 20
   }
 }

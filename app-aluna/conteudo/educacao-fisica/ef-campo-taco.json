@@ -1,0 +1,425 @@
+{
+  "id": "ef-campo-taco",
+  "materia": "educacao-fisica",
+  "titulo": "Esportes de campo e taco",
+  "habilidades": [
+    "EF35EF05",
+    "EF35EF06"
+  ],
+  "revisada": false,
+  "clau": "Pega o taco e prepara o braço! Hoje vamos rebater a bola bem longe. Vem comigo!",
+  "objetivos": [
+    "Vou aprender o que são os esportes de campo e taco.",
+    "Vou conhecer o beisebol, o softbol e o tacobol.",
+    "Vou saber a diferença entre esporte e jogo.",
+    "Vou descobrir as habilidades que esses esportes desenvolvem."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é campo e taco?",
+      "texto": "Nos **esportes de campo e taco**, o objetivo é **rebater a bola o mais longe possível**. A bola é lançada por um jogador do time **adversário**. Para rebater, usamos um **taco**.",
+      "exemplo": "O adversário lança a bola, e Lucas rebate com o taco bem longe."
+    },
+    {
+      "titulo": "Quem ataca e quem defende",
+      "texto": "Um time **rebate**: é o time que ataca. O outro time **lança e pega a bola**: é o time que defende. Depois, os times trocam de papel.",
+      "exemplo": "Primeiro o time azul rebate. Depois, o time vermelho rebate."
+    },
+    {
+      "titulo": "Correr e marcar pontos",
+      "texto": "Depois de rebater, o jogador **corre** para marcar pontos. Enquanto isso, a defesa tenta **pegar a bola** e devolvê-la rápido para impedir o ponto. Quanto mais longe a bola vai, mais tempo sobra para correr.",
+      "exemplo": "Bia rebateu longe e correu enquanto a defesa buscava a bola."
+    },
+    {
+      "titulo": "Exemplos de esportes",
+      "texto": "O **beisebol** e o **softbol** são esportes de campo e taco. Os dois são parecidos. No softbol, a bola é maior e o campo é menor.",
+      "exemplo": "Beisebol e softbol: lançar, rebater, correr e pegar a bola."
+    },
+    {
+      "titulo": "Tacobol: um jogo",
+      "texto": "O **tacobol** é um **jogo** inspirado nesses esportes. Na escola, a turma pode combinar e mudar as regras para todos brincarem juntos.",
+      "exemplo": "A turma combinou: no tacobol de hoje, cada um rebate três vezes."
+    },
+    {
+      "titulo": "Esporte ou jogo?",
+      "texto": "No **esporte**, as regras **não podem ser modificadas**, e o objetivo é a **competição** e o **rendimento**. No **jogo**, as regras **podem ser modificadas**, e o objetivo é o **lazer** e a **diversão**.",
+      "exemplo": "Campeonato de beisebol: esporte. Tacobol no recreio: jogo."
+    },
+    {
+      "titulo": "Habilidades que desenvolvem",
+      "texto": "Esses esportes desenvolvem habilidades como **força**, **arremesso**, **rebatida** e **velocidade**. Também treinam a atenção e o **trabalho em equipe**.",
+      "exemplo": "Força e rebatida para mandar a bola longe; velocidade para correr."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Quem lança a bola é o **adversário**, não um colega do mesmo time.",
+    "Esporte: regras que **não mudam**, competição e rendimento. Jogo: regras que **podem mudar**, lazer e diversão.",
+    "O tacobol é um **jogo**; o beisebol e o softbol são **esportes**.",
+    "Depois de rebater, **solte o taco no chão** com cuidado antes de correr. Nunca jogue o taco!"
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Taco",
+      "significado": "Bastão usado para rebater a bola."
+    },
+    {
+      "termo": "Rebater",
+      "significado": "Bater na bola com o taco para mandá-la longe."
+    },
+    {
+      "termo": "Arremesso",
+      "significado": "Lançamento da bola com as mãos."
+    },
+    {
+      "termo": "Adversário",
+      "significado": "Jogador ou time que joga contra o nosso."
+    },
+    {
+      "termo": "Esporte",
+      "significado": "Prática com regras fixas, que visa a competição e o rendimento."
+    },
+    {
+      "termo": "Jogo",
+      "significado": "Prática com regras que podem ser mudadas, que visa o lazer e a diversão."
+    },
+    {
+      "termo": "Rendimento",
+      "significado": "O resultado, o quanto o jogador ou o time consegue fazer."
+    },
+    {
+      "termo": "Lazer",
+      "significado": "Tempo livre usado para descansar e se divertir."
+    }
+  ],
+  "resumao": [
+    "Nos esportes de campo e taco, o objetivo é rebater a bola o mais longe possível.",
+    "A bola é lançada pelo adversário.",
+    "Um time rebate (ataca) e o outro lança e pega a bola (defende); depois trocam.",
+    "Exemplos de esportes: beisebol e softbol. O tacobol é um jogo.",
+    "Esporte: regras que não podem ser modificadas, visa a competição e o rendimento.",
+    "Jogo: regras que podem ser modificadas, visa o lazer e a diversão.",
+    "Habilidades: força, arremesso, rebatida, velocidade e trabalho em equipe."
+  ],
+  "questoes": [
+    {
+      "id": "ef-campo-taco-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Qual é o objetivo dos esportes de campo e taco?",
+      "alternativas": [
+        "Rebater a bola o mais longe possível",
+        "Chutar a bola para dentro do gol",
+        "Passar a bola por cima da rede",
+        "Acertar a bola dentro da cesta"
+      ],
+      "porque": [
+        "Chutar para o gol é do futebol, um esporte de invasão.",
+        "Passar por cima da rede é do vôlei, um esporte de rede.",
+        "Acertar a cesta é do basquete."
+      ],
+      "explicacao": "Nos esportes de campo e taco, o jogador rebate com o taco a bola lançada pelo adversário, tentando mandá-la bem longe.",
+      "dica": "Pense no nome: o que se faz com o taco?"
+    },
+    {
+      "id": "ef-campo-taco-q02",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "Nos esportes de campo e taco, a bola é lançada pelo adversário.",
+      "resposta": true,
+      "explicacao": "Isso mesmo: um jogador do time adversário lança a bola, e o rebatedor tenta mandá-la longe."
+    },
+    {
+      "id": "ef-campo-taco-q03",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "afirmacao": "O basquete é um exemplo de esporte de campo e taco.",
+      "resposta": false,
+      "explicacao": "O basquete não usa taco. Exemplos de campo e taco são o beisebol e o softbol."
+    },
+    {
+      "id": "ef-campo-taco-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Para rebater a bola, o jogador usa um ___.",
+      "alternativas": [
+        "taco",
+        "gol",
+        "cesto",
+        "apito"
+      ],
+      "porque": [
+        "O gol é onde se marca ponto no futebol.",
+        "O cesto é usado no basquete.",
+        "O apito é do juiz, não serve para rebater."
+      ],
+      "explicacao": "O taco é o bastão usado para rebater a bola."
+    },
+    {
+      "id": "ef-campo-taco-q05",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 1,
+      "enunciado": "Qual destes é um esporte de campo e taco?",
+      "alternativas": [
+        "Beisebol",
+        "Futebol",
+        "Natação",
+        "Judô"
+      ],
+      "porque": [
+        "No futebol se chuta a bola, sem taco.",
+        "Na natação não há bola nem taco.",
+        "O judô é uma luta."
+      ],
+      "explicacao": "O beisebol, assim como o softbol, é um esporte de campo e taco."
+    },
+    {
+      "id": "ef-campo-taco-q06",
+      "tipo": "vf",
+      "habilidade": "EF35EF06",
+      "nivel": 1,
+      "afirmacao": "No jogo, as regras podem ser modificadas.",
+      "resposta": true,
+      "explicacao": "Certo! No jogo, a turma pode combinar e mudar as regras para se divertir."
+    },
+    {
+      "id": "ef-campo-taco-q07",
+      "tipo": "vf",
+      "habilidade": "EF35EF06",
+      "nivel": 1,
+      "afirmacao": "No esporte, os jogadores podem mudar as regras quando quiserem.",
+      "resposta": false,
+      "explicacao": "No esporte, as regras não podem ser modificadas. Quem muda as regras é o jogo."
+    },
+    {
+      "id": "ef-campo-taco-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF06",
+      "nivel": 1,
+      "enunciado": "O jogo visa o lazer e a ___.",
+      "alternativas": [
+        "diversão",
+        "medalha",
+        "competição",
+        "rendimento"
+      ],
+      "porque": [
+        "Medalha é prêmio de competição, ligada ao esporte.",
+        "A competição é o objetivo do esporte.",
+        "O rendimento é o objetivo do esporte."
+      ],
+      "explicacao": "O jogo é para o lazer e a diversão; o esporte visa a competição e o rendimento."
+    },
+    {
+      "id": "ef-campo-taco-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "enunciado": "O que o esporte visa, segundo o que estudamos?",
+      "alternativas": [
+        "A competição e o rendimento",
+        "O lazer e a diversão",
+        "Só brincar no recreio",
+        "Mudar as regras a cada partida"
+      ],
+      "porque": [
+        "Lazer e diversão são o objetivo do jogo.",
+        "Brincar no recreio é jogo, não esporte.",
+        "No esporte, as regras não podem ser modificadas."
+      ],
+      "explicacao": "O esporte tem regras fixas e visa a competição e o rendimento."
+    },
+    {
+      "id": "ef-campo-taco-q10",
+      "tipo": "ligar",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "enunciado": "Ligue cada característica a esporte ou a jogo.",
+      "pares": [
+        [
+          "Regras que não podem ser modificadas",
+          "Esporte"
+        ],
+        [
+          "Regras que podem ser modificadas",
+          "Jogo"
+        ],
+        [
+          "Visa a competição e o rendimento",
+          "Campeonato"
+        ],
+        [
+          "Visa o lazer e a diversão",
+          "Brincadeira"
+        ]
+      ],
+      "explicacao": "Esporte: regras fixas, competição e rendimento (como num campeonato). Jogo: regras que mudam, lazer e diversão (como numa brincadeira)."
+    },
+    {
+      "id": "ef-campo-taco-q11",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 2,
+      "enunciado": "No recreio, a turma jogou tacobol e combinou que cada um rebate três vezes. Isso é um esporte ou um jogo?",
+      "alternativas": [
+        "Jogo, porque as regras foram modificadas pela turma",
+        "Esporte, porque usa taco e bola",
+        "Esporte, porque tem dois times",
+        "Jogo, porque não tem bola"
+      ],
+      "porque": [
+        "Usar taco e bola não decide; o que importa são as regras e o objetivo.",
+        "Ter dois times não decide; jogos também têm times.",
+        "O tacobol tem bola sim."
+      ],
+      "explicacao": "Quando a turma combina e muda as regras para se divertir, é um jogo."
+    },
+    {
+      "id": "ef-campo-taco-q12",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "O tacobol é um esporte com regras que não podem mudar.",
+      "resposta": false,
+      "explicacao": "O tacobol é um jogo: as regras podem ser combinadas e mudadas pela turma."
+    },
+    {
+      "id": "ef-campo-taco-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Qual destas habilidades os esportes de campo e taco desenvolvem?",
+      "alternativas": [
+        "Rebatida",
+        "Nado de costas",
+        "Salto com vara",
+        "Drible com os pés"
+      ],
+      "porque": [
+        "Nado de costas é da natação.",
+        "Salto com vara é do atletismo.",
+        "Driblar com os pés é do futebol."
+      ],
+      "explicacao": "Esses esportes desenvolvem força, arremesso, rebatida, velocidade e outras habilidades."
+    },
+    {
+      "id": "ef-campo-taco-q14",
+      "tipo": "ligar",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Ligue cada habilidade ao momento do jogo em que ela é usada.",
+      "pares": [
+        [
+          "Arremesso",
+          "Lançar a bola para o rebatedor"
+        ],
+        [
+          "Rebatida",
+          "Bater na bola com o taco"
+        ],
+        [
+          "Velocidade",
+          "Correr depois de rebater"
+        ],
+        [
+          "Força",
+          "Mandar a bola bem longe"
+        ]
+      ],
+      "explicacao": "Cada parte do jogo usa uma habilidade: arremessar, rebater, correr e ter força."
+    },
+    {
+      "id": "ef-campo-taco-q15",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "afirmacao": "Nos esportes de campo e taco, os dois times rebatem ao mesmo tempo.",
+      "resposta": false,
+      "explicacao": "Um time rebate (ataca) enquanto o outro lança e pega a bola (defende). Depois, eles trocam."
+    },
+    {
+      "id": "ef-campo-taco-q16",
+      "tipo": "lacuna",
+      "habilidade": "EF35EF05",
+      "nivel": 2,
+      "enunciado": "Enquanto o rebatedor corre, a defesa tenta ___ a bola para impedir o ponto.",
+      "alternativas": [
+        "pegar",
+        "esconder",
+        "chutar",
+        "furar"
+      ],
+      "porque": [
+        "Esconder a bola não faz parte das regras.",
+        "A defesa pega a bola com as mãos, não chuta.",
+        "Furar a bola estragaria o jogo."
+      ],
+      "explicacao": "A defesa pega a bola e a devolve rápido para impedir que o rebatedor marque ponto."
+    },
+    {
+      "id": "ef-campo-taco-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem uma jogada de campo e taco.",
+      "itens": [
+        "O adversário lança a bola",
+        "O rebatedor bate na bola com o taco",
+        "O rebatedor solta o taco no chão",
+        "O rebatedor corre para marcar ponto"
+      ],
+      "explicacao": "Primeiro vem o lançamento, depois a rebatida. O taco vai para o chão com cuidado, e só então o jogador corre."
+    },
+    {
+      "id": "ef-campo-taco-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "enunciado": "Por que é bom rebater a bola bem longe?",
+      "alternativas": [
+        "Porque a defesa demora mais para pegar a bola, e sobra tempo para correr",
+        "Porque a bola longe vale sempre o dobro de pontos",
+        "Porque assim o jogo termina na hora",
+        "Porque o rebatedor não precisa mais correr"
+      ],
+      "porque": [
+        "Não existe regra de ponto em dobro por distância.",
+        "Rebater longe não encerra o jogo.",
+        "Mesmo rebatendo longe, é preciso correr para marcar o ponto."
+      ],
+      "explicacao": "Quanto mais longe a bola vai, mais tempo a defesa leva para buscá-la, e mais o rebatedor consegue correr."
+    },
+    {
+      "id": "ef-campo-taco-q19",
+      "tipo": "vf",
+      "habilidade": "EF35EF05",
+      "nivel": 3,
+      "afirmacao": "Depois de rebater, o jogador deve soltar o taco no chão com cuidado antes de correr.",
+      "resposta": true,
+      "explicacao": "Isso mesmo! Jogar o taco pode machucar um colega. Solte com cuidado e corra."
+    },
+    {
+      "id": "ef-campo-taco-q20",
+      "tipo": "multipla",
+      "habilidade": "EF35EF06",
+      "nivel": 3,
+      "enunciado": "Num campeonato de beisebol, os times seguem regras oficiais e querem vencer. Isso é:",
+      "alternativas": [
+        "Esporte, porque as regras não mudam e visa a competição",
+        "Jogo, porque usa bola",
+        "Jogo, porque todos se divertem",
+        "Esporte, porque as regras podem ser modificadas"
+      ],
+      "porque": [
+        "Usar bola não decide se é jogo ou esporte.",
+        "Diversão pode existir, mas o objetivo do campeonato é competir e vencer.",
+        "No esporte, as regras não podem ser modificadas."
+      ],
+      "explicacao": "Regras oficiais que não mudam e busca pela vitória mostram que é um esporte."
+    }
+  ]
+}

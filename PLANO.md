@@ -37,14 +37,14 @@ _Atualizado em 02/12._
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-### Conteúdo (25 no app · 0 aguardando o dono · 1 com prompt pronto)
+### Conteúdo (25 no app · 1 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
 - **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (20 q.) · ✅ Verbos da 1ª conjugação (-AR) (20 q.) · ✅ Verbos da 2ª conjugação (-ER) (20 q.) · ✅ Verbos da 3ª conjugação (-IR) (20 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (20 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
 - **Matemática**: ✅ As 4 operações (20 q.) · ✅ Comparação de frações (20 q.) · ✅ Adição, subtração e multiplicação de frações (20 q.) · ✅ Porcentagem (20 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
 - **História**: ✅ A Constituição Federal (20 q.)
 - **Geografia**: ✅ Climas do Brasil (20 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
-- **Educação Física**: 📝 Esportes de campo e taco
+- **Educação Física**: 🔎 Esportes de campo e taco (20 q.)
 - **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 

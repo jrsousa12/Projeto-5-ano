@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 3192a9c -->
+<!-- ultimo-commit: ce2e4fa -->
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -52,3 +52,5 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `481be38` Motor de registro: próxima tarefa no topo do CLAUDE.md e do NOTAS.md e HISTORICO.md com tudo o que muda
 - 📦 `3192a9c` Histórico: registra o commit do motor de registro
 - 🔧 Botão de pausar a leitura da Clau: 🔊 vira ⏸️ ao ler e ▶️ quando pausado (continua da frase em que parou); teste em tests/voz.mjs. Nova matéria Educação Física (⚽) com o assunto ef-campo-taco (EF35EF05, EF35EF06) e transcrição do quadro de 16/11.
+- 📦 `ce2e4fa` Botão de pausar a leitura da Clau e nova matéria Educação Física
+- 📥 Importado do Gemini: ef-campo-taco (20 questões)

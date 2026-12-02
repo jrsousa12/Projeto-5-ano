@@ -2,6 +2,16 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "aprovar-ef-campo-taco",
+      "tipo": "revisar",
+      "detalhes": [],
+      "titulo": "aprovação de ef-campo-taco",
+      "aprovar": [
+        "ef-campo-taco"
+      ],
+      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ef-campo-taco → `node ferramentas/aprovar.js <id>`"
+    },
+    {
       "id": "reforco-hi-ge",
       "tipo": "conteudo",
       "texto": "Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)",
