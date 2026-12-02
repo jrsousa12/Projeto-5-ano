@@ -6,6 +6,8 @@ import { gerarIndice } from './indice.js';
 import { gerarOffline } from './offline.js';
 import { validarTudo } from './validar.js';
 import { gerarSituacao } from './situacao.js';
+import { atualizarRegistro } from './registro.js';
+import { sincronizarCommits } from './lib/historico.js';
 
 const conferir = process.argv.includes('--conferir');
 let falhou = false;
@@ -21,6 +23,9 @@ passo('Lista offline (sw.js)', off.ok, `${off.total} arquivos`);
 // Situação do PLANO.md muda com a data: só é gerada fora do --conferir (o GitHub não falha por isso).
 if (!conferir) {
   try { gerarSituacao(); passo('Situação do PLANO.md', true, 'atualizada'); } catch (err) { passo('Situação do PLANO.md', false, err.message); }
+  try { const n = sincronizarCommits(); atualizarRegistro(); passo('Registro (próxima tarefa e HISTORICO.md)', true, `${n} commit(s) novo(s)`); } catch (err) { passo('Registro', false, err.message); }
+} else {
+  passo('Registro (próxima tarefa no CLAUDE.md e NOTAS.md)', atualizarRegistro({ conferir: true }), 'rode node ferramentas/registro.js se falhar');
 }
 
 const rodar = (nome, cmd) => {

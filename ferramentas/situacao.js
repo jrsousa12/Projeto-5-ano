@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, materias, lerJson, assuntosEscritos } from './lib/arquivos.js';
+import { lerPendencias } from './lib/pendencias.js';
 import { hoje as hojeDe, diasEntre, dataBonita } from '../app-aluna/js/util/datas.js';
 
 const FICHAS = join(RAIZ, 'ferramentas', 'fichas');
@@ -48,7 +49,9 @@ export function montarSituacao(hoje = hojeDe()) {
   const ms = situacaoAssuntos();
   const todos = ms.flatMap((m) => m.assuntos);
   const conta = (e) => todos.filter((a) => a.estado === e).length;
-  const prox = proximaTarefa(ms, etapas, modelos, hoje);
+  // A fila do motor de registro manda (fichas/pendencias.json); sem fila, vale a regra automática.
+  const fila = lerPendencias();
+  const prox = fila.length ? { texto: fila[0].texto, tipo: fila[0].tipo, ...modelos.tipos[fila[0].tipo] } : proximaTarefa(ms, etapas, modelos, hoje);
   const l = [INICIO, `_Atualizado em ${dataBonita(hoje)}._`, '', '### 👉 Próxima tarefa',
     `- ${prox.texto}`, `- **Modelo indicado: ${prox.modelo}** (${prox.porque}). Trocar com \`/model\`.`];
   if (prox.tipo === 'revisar') {

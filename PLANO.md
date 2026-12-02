@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/12._
 
 ### 👉 Próxima tarefa
-- Etapa 3: História e Geografia: conteúdo (importado; falta reforçar)
+- Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)
 - **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Provas

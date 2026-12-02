@@ -1,5 +1,10 @@
 # Estude com a Clau — planejamento e guia do projeto
 
+<!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
+> 👉 **Próxima tarefa**: Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12) — modelo **Sonnet**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
+<!-- PROXIMA:FIM -->
+
 Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obrigatório. Comando: `/protocolo-token` (`.claude/skills/protocolo-token/`, cópia integral da plataforma de Física).
 
 ## 0. Contexto do Projeto
@@ -16,6 +21,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` aceita 1 ou vários assuntos; descobre onde cada um se encaixa, conserta erros repetidos (lacuna com 2 `___`, `ligar` repetido, `porque` faltando, ids), valida, grava só o novo, relatório, preparar, NOTAS, commit, push e gera o próximo lote. `--analisar` (só diagnóstico), `--substituir`, `--sem-push`
   - **Gancho captura-gemini** (`.claude/hooks/captura-gemini.mjs`): o dono cola a resposta do Gemini na conversa → o texto vai para `roteiros/respostas/` (fora do Git) com o diagnóstico. **Nunca reescrever o JSON à mão**: rodar o `ciclo.js` no arquivo indicado
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
+  - **Registro (memória do projeto)**: `node ferramentas/registro.js` → fila em `ferramentas/fichas/pendencias.json` (a 1ª = próxima tarefa, no topo do CLAUDE.md e do NOTAS.md); `--resolver <n> "feito"`, `--nova "texto" [--tipo] [--primeiro] [--detalhe]`, `--feito "ajuste"`, `--lista`. Tudo vai para o `HISTORICO.md` (commits entram sozinhos)
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (etapa 5) · `ferramentas/` motores · `tests/`.
@@ -35,7 +41,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - `funcionalidades.md`: recursos de app dos outros projetos, para decidir o que entra em cada etapa
   - `ideias.md`: jogos e modos dos outros projetos · `NOTAS.md`: decisões tomadas
 - **Próximas tarefas**: ver "Situação agora" no `PLANO.md` (automático).
-- **Fim de cada tarefa** (obrigatório): se uma etapa mudou, atualizar `ferramentas/fichas/etapas.json`; rodar `node ferramentas/preparar.js` (atualiza o PLANO); na resposta ao dono, dizer a **próxima tarefa** e o **modelo indicado** que aparecem no PLANO.
+- **Fim de cada tarefa** (obrigatório): registrar com o **motor de registro** (`node ferramentas/registro.js --resolver <n> "o que foi feito"`, ou `--feito "ajuste"`, ou `--nova "pendência"`); se uma etapa mudou, atualizar `ferramentas/fichas/etapas.json`; rodar `node ferramentas/preparar.js` (atualiza PLANO, topo do CLAUDE.md e NOTAS.md e traz os commits ao `HISTORICO.md`); na resposta ao dono, dizer a **próxima tarefa** e o **modelo indicado**.
 - **Público**: o dono é professor e não programa; explicar em português simples.
 - **V ou F**: cerca de metade falsa em cada assunto (decisão do dono, 02/12/2026); o `validar.js` avisa se desequilibrar.
 - **Material de sala vem aos poucos**: o dono envia por partes; transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou.
@@ -49,7 +55,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   1. Eu envio o **prompt completo escrito na mensagem** (em bloco de código, nunca só em saída de comando) e **antes do `/clear`** registro aqui/`NOTAS.md` qual é a pendência.
   2. O dono cola no Gemini, dá `/clear` e cola a resposta (JSON) na conversa nova.
   3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: o gancho já salvou o arquivo e mostrou o diagnóstico → consertar à mão só o que o diagnóstico marcar (👀/❌) → `node ferramentas/ciclo.js <arquivo>` (faz o resto) → dizer ao dono para ler o relatório e aprovar → **mandar o prompt completo do próximo lote** (o `ciclo.js` imprime).
-  4. Pendência atual: ver "Situação" e "Aguardando o dono" no fim do `NOTAS.md` (hoje: etapa 3, reforço de História e Geografia com material que o dono vai enviar aos poucos).
+  4. Pendência atual: bloco "👉 Próxima tarefa" no topo deste arquivo e do `NOTAS.md` (gerado pelo `registro.js`).
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 
 > Mantenha esta seção curta. Regras de um domínio vão no `CLAUDE.md` do subdiretório.

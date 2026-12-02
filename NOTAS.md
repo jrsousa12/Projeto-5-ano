@@ -1,5 +1,24 @@
 # Notas — decisões tomadas
 
+<!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
+## 👉 Próxima tarefa (ler primeiro)
+**Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)**
+- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
+- `ge-climas-brasil` não ensina os tipos de clima do Brasil (equatorial, tropical, semiárido, subtropical…); só tempo × clima, relevo, solo e paisagens.
+- `hi-constituicao` é genérico: falta a Constituição de 1988 e exemplos concretos de direitos.
+- O dono vai enviar o material de aula aos poucos: transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou (sem material: prompt de reforço só com a BNCC).
+- Depois: `node ferramentas/prompt-gemini.js --lote ge-climas-brasil,hi-constituicao`, mandar o texto completo ao dono e importar a resposta com `ciclo.js <arquivo> --substituir`.
+
+### Depois, nesta ordem
+2. Conferir com o dono 3 pontos do conteúdo — modelo **Haiku**
+   - `lp-am-ao` q01: alternativas "-ei" e "-ará" estranhas.
+   - `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
+   - `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
+3. Etapa 2: Matemática com questões de números sorteados (só depois da etapa 3, decisão do dono) — modelo **Opus**
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
+<!-- PROXIMA:FIM -->
+
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
 
 ## 02/12/2026 — planejamento inicial
@@ -36,23 +55,3 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 
 - 02/12/2026: **`ferramentas/ciclo.js`** (autorizado pelo dono para acelerar): um comando faz conserto de erros de digitação do JSON do Gemini (`"nivel 1,`, `"nivel": "2"`), importa, relatório, preparar, NOTAS, commit, push e imprime o próximo prompt. Para (sem gravar) se uma lacuna tiver mais de um `___`. Erros recorrentes do Gemini: `"nivel 1,` sem `":` (q08/q16) e lacuna com dois `___`.
 - 02/12/2026: o dono pode revisar a q07 de `lp-sujeito-predicado` (alternativa "a lição para a turma" pode confundir). Aprovação pendente (`aprovar.js`): lp-verbo-por, lp-verbos-auxiliares, lp-sujeito-predicado.
-
-## Situação em 02/12/2026 (fim da conversa; ler antes de continuar)
-- **No ar (ramo `main`, GitHub Pages)**: os 25 assuntos da 1ª entrega (14 LP, 5 MA, 1 HI, 1 GE, 4 CI), 500 questões, **todos aprovados** (`revisada: true`). V ou F equilibrado (63 V × 61 F).
-- **Ramo de trabalho**: `ccr-a207a4ed-wk888z` = `main` (tudo enviado).
-- **Fluxo novo do Gemini** (ver CLAUDE.md, "Comandos úteis"): o dono cola a resposta na conversa → gancho `captura-gemini` salva em `roteiros/respostas/` e mostra o diagnóstico → Claude roda `node ferramentas/ciclo.js <arquivo>` (nunca reescrever o JSON à mão). Se o aviso "🦉 Resposta do Gemini salva…" não aparecer, o dono abre `/hooks` uma vez ou começa conversa nova. Assunto que já existe só é trocado com `--substituir`.
-
-## Aguardando o dono (próxima conversa)
-- **Etapa 3 (atual; modelo Sonnet): reforçar `ge-climas-brasil` e `hi-constituicao`**, que têm pouco conteúdo (prova de HI e GE em 10/12):
-  - `ge-climas-brasil` não ensina os **tipos de clima do Brasil** (equatorial, tropical, semiárido, subtropical…); só tempo × clima, relevo, solo e paisagens.
-  - `hi-constituicao` é genérico: sem a **Constituição de 1988**, sem exemplos concretos de direitos.
-  - Dono vai **enviar material aos poucos** (opção a: o que a professora deu em aula, transcrito sem nomes em `roteiros/material-sala/<id>.md`). Sem material, opção b: prompt de reforço só com a BNCC.
-  - Depois: gerar o prompt (`prompt-gemini.js <id>` ou `--lote ge-climas-brasil,hi-constituicao`), mandar o texto completo ao dono e importar a resposta com `--substituir`.
-- **Etapa 2 (Matemática com números sorteados)** só depois da etapa 3 (decisão do dono).
-- Conferir com o dono: `lp-am-ao` q01 (alternativas "-ei" e "-ará" estranhas), `ma-medidas` q09 (alternativa "15h80"), `ma-operacoes-fracoes` promete "multiplicação" no título mas não ensina.
-
-## Histórico resumido de 02/12/2026
-- Lotes 1 a 5 (`roteiros/lotes/`) importados. Correções do Claude nos JSON do Gemini: ligar com itens repetidos, ordenar curto, lacuna com 2 `___`, `porque` faltando, histórias incoerentes (ma-operacoes-fracoes q19) — hoje o `ciclo.js` conserta isso sozinho.
-- **V ou F equilibrado** (decisão do dono): 47 afirmações viraram falsas. Regra gravada em `roteiros/conteudo-gemini.md` (vale para todo prompt).
-- **Motores autorizados e feitos**: teste de navegador com índice simulado; aviso de V ou F no `validar.js`; `ciclo.js` com vários assuntos (`lib/blocos.js`, `lib/encaixe.js`, `lib/consertos.js`); `prompt-gemini.js --lote` (`lib/lote.js`); gancho `captura-gemini`; `situacao.js` prioriza a etapa em andamento. Testes guardados: `tests/ciclo.test.js` (19 testes no total).
-- Dica de protocolo: respostas do Gemini são grandes; uma conversa por lote e `/clear` depois.

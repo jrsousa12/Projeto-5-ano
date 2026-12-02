@@ -1,10 +1,10 @@
 // Ciclo do Gemini em um comando, para 1 ou vários assuntos colados juntos:
 // lê → descobre onde cada assunto se encaixa → conserta erros repetidos → valida → grava
-// (só o que é novo ou autorizado) → relatório → preparar → NOTAS → commit e push → próximo lote.
+// (só o que é novo ou autorizado) → relatório → histórico e pendência de aprovação → preparar → commit e push → próximo lote.
 // Uso: node ferramentas/ciclo.js <arquivo.txt|-> [--analisar] [--substituir] [--sem-push]
 //   --analisar   só mostra o diagnóstico (não grava nada)   ("-" lê da entrada padrão)
 //   --substituir permite trocar um assunto que já existe (tira a aprovação dele)
-import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { materias, gravarJson } from './lib/arquivos.js';
@@ -15,6 +15,8 @@ import { consertarAssunto } from './lib/consertos.js';
 import { gerarIndice } from './indice.js';
 import { gravarLote, proximosSemConteudo } from './lib/lote.js';
 import { montarPrompt } from './prompt-gemini.js';
+import { anotar } from './lib/historico.js';
+import { novaPendencia } from './registro.js';
 
 const ASSINATURA = 'Co-Authored-By: Claude <noreply@anthropic.com>';
 const rodar = (cmd, a) => execFileSync(cmd, a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
@@ -82,11 +84,9 @@ if (process.argv[1]?.endsWith('ciclo.js')) {
   try { prep = rodar('node', ['ferramentas/preparar.js', '--sem-navegador']); } catch (e) { console.log((e.stdout || '') + (e.stderr || '')); console.log('❌ preparar falhou (arquivos gravados, sem commit).'); process.exit(1); }
   const resumo = prep.split('\n').filter((x) => /TUDO OK|❌/.test(x)).join(' | ');
 
-  // 3) NOTAS, commit e push.
-  const notas = readFileSync('NOTAS.md', 'utf8');
-  const marca = '- Já importados (aguardam aprovação do dono): ';
-  const novos = ids.filter((id) => !notas.includes(id));
-  if (novos.length) writeFileSync('NOTAS.md', notas.includes(marca) ? notas.replace(marca, `${marca}${novos.join(', ')}, `) : `${notas.trimEnd()}\n${marca}${novos.join(', ')}\n`);
+  // 3) Histórico, pendência de aprovação (no topo do CLAUDE.md e do NOTAS.md), commit e push.
+  anotar(gravar.map((it) => `- 📥 Importado do Gemini: ${it.a.id} (${it.a.questoes.length} questões${it.correcoes.length ? `; ${it.correcoes.length} conserto(s) automático(s)` : ''})`));
+  novaPendencia({ id: `aprovar-${ids.join('-')}`.slice(0, 60), tipo: 'revisar', titulo: `aprovação de ${ids.join(', ')}`, aprovar: ids, texto: '', detalhes: gravar.flatMap((it) => it.pendencias.map((x) => `👀 ${x}`)) }, true);
   rodar('git', ['add', '-A']);
   try { rodar('git', ['commit', '-qm', `Importa ${ids.join(', ')} (aguarda aprovação)\n\n${ASSINATURA}`]); } catch { /* nada novo */ }
   let push = 'sem push';

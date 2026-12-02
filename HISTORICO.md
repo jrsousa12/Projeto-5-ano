@@ -1,0 +1,51 @@
+# Histórico do projeto
+
+Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
+`node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
+Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
+<!-- ultimo-commit: faf7423 -->
+
+## 02/12/2026
+- 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
+- 📦 `a7e4a12` Etapa 1: app da aluna (PWA) com a Clau, motores de revisão e de produção, roteiro do Gemini e planejamento inicial
+- 📦 `8f82161` Publicação: usar o ramo principal do repositório (não existe main)
+- 📦 `9051c65` Material de sala no app: novos assuntos, transcrições e prompts prontos do Gemini
+- 📦 `7a702b1` Publicação pelo ramo main
+- 📦 `7b37db1` Extras do material de sala também caem na prova
+- 📦 `529c56d` Professor, não professora: botão de entrada, pasta do painel e documentos
+- 📦 `338d57f` Roteiro do Gemini: professor e autor
+- 📦 `38cd8e4` Plano atualizado e situação automática com modelo indicado
+- 📦 `4322a25` Importa o assunto Pronomes oblíquos (aguardando aprovação)
+- 📦 `7e355a3` Registra regra: após importar conteúdo do Gemini, enviar o prompt da próxima etapa
+- 📦 `37f854b` Registra regra: enviar o texto completo do prompt na conversa
+- 📦 `371da77` Registra o ciclo do Gemini e a pendência atual
+- 📦 `b8436c1` Importa conteúdo 'Pronomes de tratamento' (aguardando aprovação)
+- 📦 `24c1e50` NOTAS: pendência atual é lp-verbos
+- 📦 `3b9ef98` Importa assunto lp-verbos (20 questões, não revisado)
+- 📦 `1de4b04` Importa lp-verbos-1conj (Gemini) e gera relatório de revisão
+- 📦 `f6e6a9f` Importa lp-verbos-2conj (Gemini) e gera relatório de revisão
+- 📦 `6922153` Importa lp-verbos-3conj (Gemini) e gera relatório de revisão
+- 📦 `e275c59` Importa conteúdo lp-verbo-por (aguarda aprovação)
+- 📦 `7d7877a` Importa conteúdo lp-verbos-auxiliares (aguarda aprovação)
+- 📦 `94456cf` Importa conteúdo lp-sujeito-predicado (aguarda aprovação)
+- 📦 `50f01fa` Importa conteúdo lp-sujeito-predicado (aguarda aprovação)
+- 📦 `dfe334f` Adiciona ferramentas/ciclo.js (ciclo do Gemini em um comando)
+- 📦 `3046e51` Registra decisões e pendências no NOTAS.md (ciclo.js, aprovações, próximo prompt)
+- 📦 `61c581e` Registra prompts em lote (3 assuntos por prompt) em roteiros/lotes e pendências no NOTAS.md
+- 📦 `5b05be4` Importa lote 1 (lp-am-ao, lp-adjetivos-patrios, lp-locucao-adjetiva), aguardam aprovação
+- 📦 `1543422` Importa lote 2 (lp-silaba-tonica, ma-quatro-operacoes, ma-comparar-fracoes), aguardam aprovação
+- 📦 `5c6fd31` Registra lote 3 de prompts
+- 📦 `1c5bb7e` Lote 3: reforça no prompt as regras de lacuna, ligar e ordenar
+- 📦 `4622eda` Importa lote 3 (ma-operacoes-fracoes, ma-porcentagem, ma-medidas) e registra lote 4
+- 📦 `322caf7` Importa ma-operacoes-fracoes (lote 3), aguarda aprovação
+- 📦 `6797335` Importa lote 4 (hi-constituicao, ge-climas-brasil, ci-animais-grupos) e registra lote 5
+- 📦 `8c8a387` Lote 5: remove nota de ilustrações do prompt
+- 📦 `84fec20` Importa lote 5 (ci-invertebrados, ci-vertebrados, ci-cadeia-alimentar), aguardam aprovação
+- 📦 `6c44e11` Equilibra V ou F (50%), aprova os 25 assuntos e atualiza etapas e notas
+- 📦 `e801ce0` Motores do ciclo do Gemini: vários assuntos, encaixe, consertos, lote e gancho de captura
+- 📦 `faf7423` Registra a situação e as pendências no NOTAS.md e no CLAUDE.md antes do /clear
+- 🔧 Lotes 1 a 5 (`roteiros/lotes/`) importados. Correções do Claude nos JSON do Gemini: ligar com itens repetidos, ordenar curto, lacuna com 2 `___`, `porque` faltando, histórias incoerentes (ma-operacoes-fracoes q19) — hoje o `ciclo.js` conserta isso sozinho.
+- 🔧 **V ou F equilibrado** (decisão do dono): 47 afirmações viraram falsas. Regra gravada em `roteiros/conteudo-gemini.md` (vale para todo prompt).
+- 🔧 **Motores autorizados e feitos**: teste de navegador com índice simulado; aviso de V ou F no `validar.js`; `ciclo.js` com vários assuntos (`lib/blocos.js`, `lib/encaixe.js`, `lib/consertos.js`); `prompt-gemini.js --lote` (`lib/lote.js`); gancho `captura-gemini`; `situacao.js` prioriza a etapa em andamento. Testes guardados: `tests/ciclo.test.js` (19 testes no total).
+- 🔧 Dica de protocolo: respostas do Gemini são grandes; uma conversa por lote e `/clear` depois.
+- 🔧 Motor de registro criado (registro.js + lib/historico.js + lib/pendencias.js): fila única de pendências, próxima tarefa no topo do CLAUDE.md e do NOTAS.md, histórico com todos os commits; ligado ao preparar, ciclo, aprovar e PLANO

@@ -1,0 +1,32 @@
+{
+  "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
+  "pendencias": [
+    {
+      "id": "reforco-hi-ge",
+      "tipo": "conteudo",
+      "texto": "Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)",
+      "detalhes": [
+        "`ge-climas-brasil` não ensina os tipos de clima do Brasil (equatorial, tropical, semiárido, subtropical…); só tempo × clima, relevo, solo e paisagens.",
+        "`hi-constituicao` é genérico: falta a Constituição de 1988 e exemplos concretos de direitos.",
+        "O dono vai enviar o material de aula aos poucos: transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou (sem material: prompt de reforço só com a BNCC).",
+        "Depois: `node ferramentas/prompt-gemini.js --lote ge-climas-brasil,hi-constituicao`, mandar o texto completo ao dono e importar a resposta com `ciclo.js <arquivo> --substituir`."
+      ]
+    },
+    {
+      "id": "conferir-3-questoes",
+      "tipo": "ajuste-pequeno",
+      "texto": "Conferir com o dono 3 pontos do conteúdo",
+      "detalhes": [
+        "`lp-am-ao` q01: alternativas \"-ei\" e \"-ará\" estranhas.",
+        "`ma-medidas` q09: alternativa errada \"15h80\" (horário que não existe).",
+        "`ma-operacoes-fracoes`: o título promete \"multiplicação de frações\", mas o conteúdo não ensina."
+      ]
+    },
+    {
+      "id": "etapa-2-matematica",
+      "tipo": "codigo-novo",
+      "texto": "Etapa 2: Matemática com questões de números sorteados (só depois da etapa 3, decisão do dono)",
+      "detalhes": []
+    }
+  ]
+}
