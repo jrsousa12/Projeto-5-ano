@@ -27,7 +27,6 @@ Formato do corpo parecido; popularmente chamados de **vermes**. **Nematódeos**:
 ### Equinodermos
 **Exclusivamente marinhos**; corpo geralmente **recoberto de espinhos**. Exemplos: **estrela-do-mar** e **ouriço-do-mar**.
 
-Reaproveitar: ilustrações do Projeto-8-ano (`img/animais/`: abelha, caranguejo, camarão, polvo, caracol, ostra, nematódeo, minhoca etc.).
 
 ## ASSUNTO 2: Animais vertebrados
 **id**: ci-vertebrados
@@ -54,7 +53,6 @@ Corpo coberto de **penas** · respiram por **pulmões** · põem **ovos com casc
 ### Mamíferos
 Corpo coberto de **pelos** · respiram por **pulmões** · **mamam** quando filhotes · desenvolvem-se **dentro do corpo das fêmeas**. O ser humano também mama quando é bebê.
 
-Reaproveitar: ilustrações do Projeto-8-ano (`img/animais/`: peixe, sapo, jacaré, tartaruga, serpente, pato, harpia, cavalo, cachorro, golfinho etc.).
 
 ## ASSUNTO 3: Alimentação dos animais e cadeia alimentar
 **id**: ci-cadeia-alimentar
