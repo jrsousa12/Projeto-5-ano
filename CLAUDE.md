@@ -40,6 +40,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 ### Trabalho com outra IA (economia do limite semanal)
 - **Textos (conteúdo)**: o dono escreve com o **Gemini**. O Claude prepara o **roteiro** (formato exato, regras BNCC, exemplos) e depois **importa e confere** a resposta com motores (validador, relatório de revisão), sem ler os dados inteiros.
 - **Código**: quando o limite semanal do Claude estiver acabando, o Claude escreve o **roteiro/prompt** da parte do código, o dono manda para a outra IA, cola a resposta aqui e o Claude **confere, encaixa e testa**. Avisar o dono quando for a hora de mudar para esse modelo.
+- **Regra permanente (dono, 02/12/2026)**: ao terminar de registrar (importar + relatório) um conteúdo vindo do Gemini, **mostrar na mesma resposta o prompt da próxima etapa** (o `roteiros/prompts/<id>.md` indicado em "Em paralelo" no `PLANO.md`), para o dono colar direto no Gemini.
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 
 > Mantenha esta seção curta. Regras de um domínio vão no `CLAUDE.md` do subdiretório.

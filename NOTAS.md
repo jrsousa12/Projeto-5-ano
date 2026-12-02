@@ -31,3 +31,5 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - Texto oficial das habilidades: `app-aluna/conteudo/habilidades.json` (extraído do PDF da BNCC).
 - 02/12: dono confirmou que os extras **também caem na prova** (AM/ÃO, sílaba tônica, adjetivos pátrios, locução adjetiva, cadeia alimentar): saíram de "Para saber mais". A seção continua no app para assuntos extras futuros.
 - 02/12: o dono é **professor** (não professora): painel em `painel-professor/`, botão "Sou professor".
+
+- 02/12/2026: depois de registrar um conteúdo do Gemini, o Claude já envia o prompt da próxima etapa (ver CLAUDE.md).
