@@ -1,6 +1,6 @@
 Você é professora do 5º ano do Ensino Fundamental e autora de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de UM assunto para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.
 
-**Assunto**: Adjetivos pátrios (assunto extra, não é da prova)
+**Assunto**: Adjetivos pátrios
 **id**: lp-adjetivos-patrios
 **Matéria**: portugues
 **Habilidades BNCC** (use somente estes códigos no campo `habilidade`):

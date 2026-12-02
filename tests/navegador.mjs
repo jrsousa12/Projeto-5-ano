@@ -105,7 +105,6 @@ try {
 
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
   conferir(await p.locator('.assunto.bloqueado').count() === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
-  conferir(await p.getByText('Para saber mais').isVisible(), 'assuntos extras em "Para saber mais"');
 
   await p.goto(`${srv.url}/app-aluna/`);
   await p.evaluate(() => navigator.serviceWorker.ready);

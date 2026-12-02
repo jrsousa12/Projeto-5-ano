@@ -91,8 +91,7 @@
           "habilidades": [
             "EF05LP01",
             "EF05LP05"
-          ],
-          "prova": false
+          ]
         },
         {
           "id": "lp-silaba-tonica",
@@ -100,8 +99,7 @@
           "habilidades": [
             "EF03LP06",
             "EF05LP03"
-          ],
-          "prova": false
+          ]
         },
         {
           "id": "lp-adjetivos-patrios",
@@ -109,8 +107,7 @@
           "habilidades": [
             "EF03LP09",
             "EF04LP07"
-          ],
-          "prova": false
+          ]
         },
         {
           "id": "lp-locucao-adjetiva",
@@ -118,8 +115,7 @@
           "habilidades": [
             "EF03LP09",
             "EF04LP07"
-          ],
-          "prova": false
+          ]
         }
       ]
     },
@@ -245,8 +241,7 @@
           "habilidades": [
             "EF04CI04",
             "EF03CI04"
-          ],
-          "prova": false
+          ]
         }
       ]
     },

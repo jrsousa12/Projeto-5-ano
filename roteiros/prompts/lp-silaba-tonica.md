@@ -1,6 +1,6 @@
 Você é professora do 5º ano do Ensino Fundamental e autora de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de UM assunto para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.
 
-**Assunto**: Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (assunto extra, não é da prova)
+**Assunto**: Sílaba tônica: oxítonas, paroxítonas e proparoxítonas
 **id**: lp-silaba-tonica
 **Matéria**: portugues
 **Habilidades BNCC** (use somente estes códigos no campo `habilidade`):
