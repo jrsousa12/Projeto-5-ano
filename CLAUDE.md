@@ -10,7 +10,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 ## 0. Contexto do Projeto
 
 - **O que é**: plataforma de estudo (PWA) para **alunas do 5º ano** revisarem o conteúdo das **avaliações finais (4ª avaliação)**. Mascote: **Clau, a corujinha** 🦉. Hoje são **2 alunas**.
-- **Matérias**: Língua Portuguesa, Matemática, História, Geografia, Ciências e Ensino Religioso. **1ª entrega: só os temas da prova** (ver `MATRIZ.md`); o resto aparece com o aviso "🦉 Ainda estamos construindo isso!".
+- **Matérias**: Língua Portuguesa, Matemática, História, Geografia, e Ciências (Arte e Ensino Religioso foram removidos, 02/12/2026). **1ª entrega: só os temas da prova** (ver `MATRIZ.md`); o resto aparece com o aviso "🦉 Ainda estamos construindo isso!".
 - **Base pedagógica**: BNCC, **foco total nas habilidades**. Todo texto, questão e jogo aponta o código da habilidade (ex.: `EF05MA06`). Temas acima do 5º ano (ex.: subjuntivo, sujeito e predicado) usam a habilidade do ano seguinte, adaptada; ver `MATRIZ.md`.
 - **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js` ("rede primeiro"). Publicação automática no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar.yml`: confere a cada envio; publica só no ramo `main`).
 - **Comandos úteis** (Node 22; testes de navegador usam o Playwright já instalado):

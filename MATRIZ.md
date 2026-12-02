@@ -10,7 +10,7 @@ Legenda: ✅ habilidade do 5º ano · ⬆️ habilidade de ano seguinte (o tema 
 | 07/12 (seg) | Língua Portuguesa | 1ª |
 | 08/12 (ter) | Matemática | 2ª |
 | 10/12 (qui) | História e Geografia | 3ª |
-| 14/12 (seg) | Ciências + trabalho de Arte e Religião | 4ª |
+| 14/12 (seg) | Ciências | 4ª |
 
 ## 📝 Língua Portuguesa — 07/12
 
@@ -74,11 +74,6 @@ A BNCC do 5º ano não traz classificação dos animais; as habilidades base sã
 | Assunto | Habilidades BNCC |
 |---|---|
 | Esportes de campo e taco (beisebol, softbol, taco/bets); jogo × esporte; habilidades (força, arremesso, rebatida, velocidade) — quadro de 16/11 | ✅ EF35EF05 (esportes de campo e taco) · ✅ EF35EF06 (diferença entre jogo e esporte) |
-
-## 🙏 Ensino Religioso — 14/12 (trabalho de Arte e Religião)
-
-- Tema do trabalho: **a confirmar com o dono**. Habilidades possíveis do 5º ano: EF05ER01 a EF05ER07 (narrativas, mitos, tradição oral, ritos).
-- Até lá: matéria com o aviso "🦉 Ainda estamos construindo isso!".
 
 ## Demais assuntos de cada matéria (depois das provas)
 Completar pela BNCC do 5º ano (opção B), com o dono aprovando a lista: ver `PLANO.md`, etapa 6.

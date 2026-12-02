@@ -45,7 +45,6 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **Geografia**: ✅ Climas do Brasil (20 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
 - **Educação Física**: ✅ Esportes de campo e taco (60 q.)
-- **Sem assuntos ainda**: Ensino Religioso, Arte (app mostra "Ainda estamos construindo isso!")
 <!-- SITUACAO:FIM -->
 
 ## Como trabalhamos (fluxo que já funciona)
@@ -81,5 +80,4 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 ## Pendências com o dono
 - Revisar e aprovar o exemplo `relatorios/revisao-lp-pronomes-retos.md`.
 - Fotos do livro de Matemática (p. 46–189) e da xerox de História/Geografia.
-- Tema do trabalho de Arte e Religião (14/12).
 - Escolher em `funcionalidades.md` o que entra depois das provas.

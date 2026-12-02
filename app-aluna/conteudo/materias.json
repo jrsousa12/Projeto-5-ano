@@ -260,20 +260,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "religioso",
-      "nome": "Ensino Religioso",
-      "icone": "🕊️",
-      "prova": null,
-      "assuntos": []
-    },
-    {
-      "id": "arte",
-      "nome": "Arte",
-      "icone": "🎨",
-      "prova": null,
-      "assuntos": []
     }
   ]
 }

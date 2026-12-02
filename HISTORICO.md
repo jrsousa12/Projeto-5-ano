@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f2e902a -->
+<!-- ultimo-commit: 1e362b2 -->
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -62,3 +62,5 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `7e4d372` Ed. Física: campo e taco mais completo (8 cartões, 30 questões)
 - 📦 `f2e902a` Aprova ef-campo-taco (Educação Física) e atualiza situação do projeto
 - 🔧 Educação Física: +30 questões (q31–q60) em ef-campo-taco; limite do validador subiu de 40 para 60 questões por assunto
+- 📦 `1e362b2` Educação Física: mais 30 questões em ef-campo-taco e limite do validador em 60
+- 🔧 Removidas as matérias Arte e Ensino Religioso (pedido do dono)
