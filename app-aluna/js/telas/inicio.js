@@ -1,0 +1,64 @@
+// Tela inicial: boas-vindas, contagem para a prova, revisar hoje, continuar e cartões das matérias.
+import { esc } from '../util/html.js';
+import { hoje, diasEntre, dataBonita } from '../util/datas.js';
+import { clauFala } from '../clau.js';
+import { listaMaterias, proximaProva, disponivel } from '../conteudo.js';
+import { paraRevisarHoje } from '../motor/revisao.js';
+import { lerRodada } from '../estado.js';
+
+export function telaBoasVindas(app) {
+  app.tela.innerHTML = `<section class="boasvindas">
+    ${clauFala('Oi! Eu sou a <strong>Clau</strong>, a corujinha que vai estudar com você para as provas! 🦉<br>Como você se chama?', 'feliz', 110)}
+    <form class="form-nome"><label for="nome">Seu primeiro nome</label>
+      <input id="nome" name="nome" maxlength="20" autocomplete="given-name" required placeholder="Digite aqui">
+      <button class="btn grande" type="submit">Começar!</button></form>
+    <p class="nota">Seu progresso fica guardado só neste aparelho.</p></section>`;
+  app.tela.querySelector('form').addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const nome = app.tela.querySelector('#nome').value.trim().split(/\s+/)[0];
+    if (!nome) return;
+    app.estado.nome = nome.charAt(0).toUpperCase() + nome.slice(1);
+    app.salvar();
+    location.hash = '#inicio';
+    app.rotear();
+  });
+}
+
+function contagem() {
+  const d = hoje();
+  const p = proximaProva(d);
+  if (!p) return '';
+  const n = diasEntre(d, p.data);
+  const nomes = p.materias.map((m) => m.nome).join(' e ');
+  const quando = n === 0 ? '<strong>É hoje!</strong> Boa prova! 🍀' : n === 1 ? '<strong>É amanhã!</strong>' : `Faltam <strong>${n} dias</strong>`;
+  return `<a class="cartao contagem" href="#materia/${p.materias[0].id}">📅 ${quando}<br>
+    <span>Prova de ${esc(nomes)} (${dataBonita(p.data)})</span></a>`;
+}
+
+function progressoMateria(m, estado) {
+  const total = m.assuntos.length * 3;
+  const tem = m.assuntos.reduce((s, a) => s + (estado.assuntos[a.id]?.estrelas || 0), 0);
+  return total ? tem / total : 0;
+}
+
+export function telaInicio(app) {
+  const e = app.estado;
+  const revisar = paraRevisarHoje(e, hoje()).length;
+  const rodada = lerRodada();
+  const cartoes = listaMaterias().map((m) => {
+    const prontos = m.assuntos.filter((a) => disponivel(a.id)).length;
+    const p = progressoMateria(m, e);
+    return `<a class="materia" href="#materia/${m.id}" style="--cor:var(--${m.id})">
+      <span class="icone">${m.icone}</span><span class="nome">${esc(m.nome)}</span>
+      <span class="info">${prontos ? `${prontos} de ${m.assuntos.length} assuntos` : '🛠️ em construção'}</span>
+      <span class="mini-barra"><i style="width:${Math.round(p * 100)}%"></i></span></a>`;
+  }).join('');
+
+  app.tela.innerHTML = `<section class="inicio">
+    ${clauFala(`Oi, <strong>${esc(e.nome)}</strong>! Bora estudar? 📚`, 'feliz')}
+    ${contagem()}
+    ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
+    ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
+    <h2 class="titulo-secao">Matérias</h2>
+    <div class="grade-materias">${cartoes}</div></section>`;
+}

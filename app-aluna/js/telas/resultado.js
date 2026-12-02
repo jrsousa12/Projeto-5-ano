@@ -1,0 +1,38 @@
+// Fim da rodada: acertos, estrelas e medalhas novas.
+import { esc } from '../util/html.js';
+import { hoje } from '../util/datas.js';
+import { clauFala } from '../clau.js';
+import { cabecalho, estrelas } from '../comum.js';
+import { registrarRodada } from '../motor/estrelas.js';
+import { somFesta } from '../sons.js';
+
+export function mostrarResultado(app, rodada, cor) {
+  const total = rodada.itens.length;
+  const fracao = total ? rodada.acertos / total : 0;
+  let est = 0;
+  if (rodada.alvo) est = registrarRodada(app.estado, rodada.alvo, rodada.acertos, total, hoje()).estrelas;
+  else app.estado.revisoes++;
+  app.salvar();
+  const novas = app.conferirMedalhas(false);
+
+  const exp = fracao >= 0.7 ? 'festa' : fracao >= 0.5 ? 'feliz' : 'pensando';
+  const frase = fracao >= 0.9 ? 'Incrível! Você está craque nisso!' : fracao >= 0.7 ? 'Muito bem! Está quase lá!'
+    : fracao >= 0.5 ? 'Bom trabalho! Mais um treino e você domina.' : 'Vamos rever a lição e tentar de novo? Eu te ajudo!';
+  if (fracao >= 0.7) somFesta();
+
+  app.tela.innerHTML = `${cabecalho('Resultado', '#inicio', cor)}
+    <section class="resultado" style="--cor:${cor}">
+      ${clauFala(`<strong>${frase}</strong>`, exp, 110)}
+      <p class="nota-grande">${rodada.acertos} de ${total}</p>
+      ${rodada.alvo ? `<p class="centro">${estrelas(est)}</p>` : ''}
+      ${novas.length ? `<div class="medalhas-novas"><h2>Medalha nova!</h2>${novas.map((m) =>
+        `<div class="medalha ganhou"><span>${m.icone}</span><strong>${esc(m.nome)}</strong><small>${esc(m.desc)}</small></div>`).join('')}</div>` : ''}
+      <div class="acoes-final">
+        ${rodada.alvo ? `<a class="btn grande" href="#praticar/${rodada.alvo}" data-nova>🔄 Praticar de novo</a>
+        <a class="btn sec" href="#assunto/${rodada.alvo}">📖 Rever a lição</a>` : ''}
+        <a class="btn sec" href="#inicio">🏠 Início</a>
+      </div>
+    </section>`;
+  // O mesmo endereço não dispara a troca de tela: força a nova rodada.
+  app.tela.querySelector('[data-nova]')?.addEventListener('click', (ev) => { ev.preventDefault(); app.rotear(); });
+}

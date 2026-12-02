@@ -7,20 +7,29 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **O que é**: plataforma de estudo (PWA) para **alunas do 5º ano** revisarem o conteúdo das **avaliações finais (4ª avaliação)**. Mascote: **Clau, a corujinha** 🦉. Hoje são **2 alunas**.
 - **Matérias**: Língua Portuguesa, Matemática, História, Geografia, Ciências e Ensino Religioso. **1ª entrega: só os temas da prova** (ver `MATRIZ.md`); o resto aparece com o aviso "🦉 Ainda estamos construindo isso!".
 - **Base pedagógica**: BNCC, **foco total nas habilidades**. Todo texto, questão e jogo aponta o código da habilidade (ex.: `EF05MA06`). Temas acima do 5º ano (ex.: subjuntivo, sujeito e predicado) usam a habilidade do ano seguinte, adaptada; ver `MATRIZ.md`.
-- **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js`. Publicação automática no GitHub Pages pelo GitHub Actions (a definir na etapa 1).
-- **Comandos úteis**: ainda não há (nenhum código escrito). Registrar aqui cada motor criado.
+- **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js` ("rede primeiro"). Publicação automática no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar.yml`: confere a cada envio; publica só no `main`).
+- **Comandos úteis** (Node 22; testes de navegador usam o Playwright já instalado):
+  - Servidor local: `npm start` → http://localhost:8080 (aluna em `/app-aluna/`; `?previa=1` mostra assuntos ainda não revisados, `?previa=0` desliga)
+  - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
+  - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
+  - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
+  - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
+- **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professora/` (etapa 5) · `ferramentas/` motores · `tests/`.
+- **Gerados (não editar à mão)**: `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
 - **Regra de ouro do dono**: **só escrever código quando o dono autorizar** (decisão de 02/12/2026). Planejar e documentar pode; código, não.
 - **Convenções**:
   - Dois apps separados, como no Conta Comigo (Projeto-Sophie) e no 9º ano: `app-aluna/` e `painel-professora/` + página de entrada na raiz.
   - Conteúdo separado do código, um arquivo por assunto, cada item com `habilidade`, `nivel`, `gabarito` e `explicacao`; só entra no app o que estiver `revisada: true`.
   - Nomes de arquivos, variáveis e comentários em português.
+  - Formato do conteúdo: `roteiros/conteudo-gemini.md` (regras) + exemplo `app-aluna/conteudo/portugues/lp-pronomes-retos.json`. Na `multipla`/`lacuna` a 1ª alternativa é a certa (o app embaralha). Nunca ler os JSON de conteúdo inteiros: usar validador/relatório.
+  - Progresso no `localStorage` (`clau-v1`); campo novo entra em `base()` de `js/estado.js` (o `carregar()` mescla). Rodada em andamento: `clau-rodada`.
 - **PIN do painel**: **nunca** gravar o PIN no repositório nem em nenhum arquivo do projeto (nem aqui). A professora cria o PIN no primeiro acesso ao painel; fica só no aparelho dela (hash no `localStorage`). Ver `NOTAS.md`.
 - **Privacidade (LGPD)**: só o primeiro nome da aluna; nada vai para servidor; não registrar nomes de alunas, contatos nem a escola no repositório (o repositório é público).
 - **Documentos do projeto** (ler só o que a tarefa pede):
   - `PLANO.md`: plano completo e etapas · `MATRIZ.md`: temas da prova × habilidades BNCC
   - `funcionalidades.md`: recursos de app dos outros projetos, para decidir o que entra em cada etapa
   - `ideias.md`: jogos e modos dos outros projetos · `NOTAS.md`: decisões tomadas
-- **Próximas tarefas**: ver `PLANO.md` (etapas 0 a 6). Agora: dono aprovar plano, matriz e roteiro de conteúdo.
+- **Próximas tarefas**: ver `PLANO.md`. Etapa 1 feita (02/12); falta o conteúdo de Português (Gemini) e publicar no `main`.
 - **Público**: o dono é professor e não programa; explicar em português simples.
 - **Idioma**: responder sempre em português do Brasil (PT-BR), inclusive resumos, avisos e mensagens de commit. Texto do app em PT-BR, tom leve e encorajador, com a Clau.
 

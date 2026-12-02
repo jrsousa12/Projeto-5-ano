@@ -1,0 +1,28 @@
+/* Cores e medidas do app. Cada matéria tem a sua cor (usada em tudo daquela matéria). */
+:root {
+  --portugues: #7a5cc0;
+  --matematica: #2f80d1;
+  --historia: #e8743b;
+  --geografia: #1f9e94;
+  --ciencias: #3aa676;
+  --religioso: #c99a1a;
+  --arte: #d64f8a;
+  --revisar: #5b6bb5;
+
+  --noite: #2c3b6e;
+  --fundo: #fbf6ec;
+  --papel: #ffffff;
+  --linha: #e7dcc7;
+  --texto: #2a2a3a;
+  --suave: #6b6b80;
+  --ok: #2e9e62;
+  --ok-fundo: #e5f6ec;
+  --erro: #d9534f;
+  --erro-fundo: #fdecea;
+  --amarelo: #f6c343;
+
+  --escala: 1;
+  --raio: 18px;
+  --sombra: 0 3px 0 rgba(44, 59, 110, .12), 0 6px 18px rgba(44, 59, 110, .08);
+  --fonte: "Nunito", "Baloo 2", ui-rounded, "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+}

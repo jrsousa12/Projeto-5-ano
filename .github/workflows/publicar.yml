@@ -1,0 +1,46 @@
+# Confere tudo a cada envio. No ramo principal (main), publica no GitHub Pages se passou.
+# Ligar uma vez: Settings → Pages → Build and deployment → Source: GitHub Actions.
+name: Conferir e publicar
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  conferir:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar o navegador de teste
+        run: npm install --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
+      - name: Conferir (sem mudar arquivos)
+        run: node ferramentas/preparar.js --conferir
+      - name: Montar o site
+        run: |
+          mkdir -p _site
+          cp -r index.html app-aluna painel-professora _site/
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+
+  publicar:
+    needs: conferir
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4

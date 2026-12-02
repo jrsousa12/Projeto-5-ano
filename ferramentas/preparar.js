@@ -1,0 +1,30 @@
+// Comando único antes de enviar: índice, lista offline, validação e testes.
+// Uso: node ferramentas/preparar.js [--conferir] [--sem-navegador]
+// --conferir não muda arquivos (é o que o GitHub roda).
+import { execSync } from 'node:child_process';
+import { gerarIndice } from './indice.js';
+import { gerarOffline } from './offline.js';
+import { validarTudo } from './validar.js';
+
+const conferir = process.argv.includes('--conferir');
+let falhou = false;
+const passo = (nome, ok, detalhe = '') => { console.log(`${ok ? '✅' : '❌'} ${nome}${detalhe ? `: ${detalhe}` : ''}`); if (!ok) falhou = true; };
+
+passo('Índice do conteúdo', gerarIndice(conferir), conferir ? '' : 'atualizado');
+const v = validarTudo();
+v.erros.slice(0, 10).forEach((x) => console.log(`   ❌ ${x}`));
+passo('Conteúdo', !v.erros.length, `${v.total} assunto(s), ${v.questoes} questões, ${v.avisos.length} aviso(s)`);
+const off = gerarOffline(conferir);
+passo('Lista offline (sw.js)', off.ok, `${off.total} arquivos`);
+
+const rodar = (nome, cmd) => {
+  try { execSync(cmd, { stdio: 'pipe' }); passo(nome, true); } catch (err) {
+    passo(nome, false);
+    console.log(String(err.stdout || '').split('\n').filter((l) => /not ok|❌|Error|falhou/i.test(l)).slice(0, 15).join('\n'));
+  }
+};
+rodar('Testes dos motores', 'node --test tests/*.test.js');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste no navegador', 'node tests/navegador.mjs');
+
+console.log(falhou ? 'FALHOU' : 'TUDO OK');
+process.exit(falhou ? 1 : 0);

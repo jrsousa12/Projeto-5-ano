@@ -1,0 +1,124 @@
+// Teste de ponta a ponta no Chromium, com tela de celular: entrada, boas-vindas, matérias,
+// lição, prática (1 erro + acertos), resultado, construção, revisão, perfil, impressão e offline.
+// Uso: node tests/navegador.mjs   (FOTOS=pasta salva capturas)
+import { createRequire } from 'node:module';
+import { readFileSync, mkdirSync } from 'node:fs';
+import { iniciarServidor } from './ajudantes/servidor.mjs';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const FOTOS = process.env.FOTOS;
+if (FOTOS) mkdirSync(FOTOS, { recursive: true });
+const ASSUNTO = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/portugues/lp-pronomes-retos.json', import.meta.url)));
+const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
+
+let falhas = 0;
+const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
+const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+
+const srv = await iniciarServidor();
+const nav = await chromium.launch();
+const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true });
+const p = await ctx.newPage();
+const errosConsole = [];
+p.on('pageerror', (e) => errosConsole.push(e.message));
+p.on('console', (m) => { if (m.type() === 'error') errosConsole.push(m.text()); });
+
+async function responder(q, certo) {
+  const area = p.locator('.area-resposta');
+  if (q.tipo === 'vf') {
+    const v = certo ? q.resposta : !q.resposta;
+    await area.getByRole('button', { name: v ? 'Verdadeiro' : 'Falso' }).click();
+  } else if (q.tipo === 'multipla' || q.tipo === 'lacuna') {
+    await area.getByRole('button', { name: certo ? q.alternativas[0] : q.alternativas[1], exact: true }).click();
+  } else if (q.tipo === 'ligar') {
+    const pares = certo ? q.pares : q.pares.map(([e], i) => [e, q.pares[(i + 1) % q.pares.length][1]]);
+    for (const [e, d] of pares) {
+      await area.locator('[data-l="e"]', { hasText: new RegExp(`^${e}$`) }).click();
+      await area.locator('[data-l="d"]', { hasText: new RegExp(`^${d}$`) }).click();
+    }
+    await area.getByRole('button', { name: 'Conferir' }).click();
+  } else if (q.tipo === 'ordenar') {
+    const ordem = certo ? q.itens : [...q.itens].reverse();
+    for (const t of ordem) await area.locator('.opcao', { hasText: new RegExp(`^${t}$`) }).click();
+    await area.getByRole('button', { name: 'Conferir' }).click();
+  }
+}
+
+try {
+  await p.goto(`${srv.url}/`);
+  conferir(await p.getByText('Sou aluna').isVisible(), 'página de entrada com os 2 cartões');
+  await p.goto(`${srv.url}/app-aluna/?previa=1`);
+  await p.locator('#nome').fill('ana');
+  await foto(p, '01-boasvindas');
+  await p.getByRole('button', { name: 'Começar!' }).click();
+  await p.waitForSelector('.grade-materias');
+  conferir(await p.locator('.materia').count() === 7, '7 matérias na tela inicial');
+  conferir((await p.locator('.balao').first().innerText()).includes('Ana'), 'nome com letra maiúscula na saudação');
+  await foto(p, '02-inicio');
+
+  await p.locator('.materia', { hasText: 'Matemática' }).click();
+  await p.waitForSelector('.lista-assuntos');
+  conferir(await p.locator('.assunto.bloqueado').count() === 5, 'Matemática: assuntos em construção bloqueados');
+  await p.goto(`${srv.url}/app-aluna/#materia/arte`);
+  conferir(await p.getByText('Ainda estamos construindo').isVisible(), 'Arte mostra "Ainda estamos construindo"');
+
+  await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
+  await foto(p, '03-materia');
+  await p.locator('.assunto', { hasText: 'caso reto' }).click();
+  await p.waitForSelector('.cartao-licao');
+  let passos = 0;
+  while (await p.getByRole('button', { name: 'Próximo →' }).count()) { await p.getByRole('button', { name: 'Próximo →' }).click(); passos++; }
+  conferir(passos === ASSUNTO.cartoes.length + 3, `lição com ${passos + 1} passos`);
+  await foto(p, '04-resumao');
+  await p.locator('.acoes-final').getByRole('link', { name: /praticar/i }).click();
+
+  for (let n = 0; n < 10; n++) {
+    await p.waitForSelector('.area-resposta');
+    const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+    const id = r?.itens[r.i]?.id;
+    const q = porId.get(id);
+    if (!q) { conferir(false, `questão desconhecida na rodada (${id})`); break; }
+    if (n === 0) await foto(p, `05-questao-${q.tipo}`);
+    await responder(q, n !== 0);
+    await p.waitForSelector('.caixa-retorno');
+    if (n === 0) { conferir(await p.locator('.caixa-retorno.erro').isVisible(), 'erro mostra caixa de retorno'); await foto(p, '06-retorno-erro'); }
+    await p.locator('.proxima').click();
+  }
+  await p.waitForSelector('.resultado');
+  conferir((await p.locator('.nota-grande').innerText()) === '9 de 10', 'resultado 9 de 10');
+  conferir((await p.locator('.resultado .estrelas').innerText()).startsWith('★★★'), '3 estrelas com 90%');
+  conferir(await p.locator('.medalhas-novas').isVisible(), 'medalhas novas no resultado');
+  await foto(p, '07-resultado');
+  const est = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')));
+  conferir(Object.keys(est.caderno).length === 1, 'questão errada foi para o caderno de erros');
+  conferir(est.assuntos['lp-pronomes-retos'].lido === true, 'lição marcada como lida');
+
+  await p.goto(`${srv.url}/app-aluna/#revisar`);
+  conferir(await p.getByText('Nada para revisar hoje').isVisible(), 'revisão do dia vazia (erro volta amanhã)');
+  await p.goto(`${srv.url}/app-aluna/#perfil`);
+  conferir(await p.locator('.medalha.ganhou').count() >= 3, 'perfil mostra medalhas ganhas');
+  await foto(p, '08-perfil');
+  await p.goto(`${srv.url}/app-aluna/#imprimir/lp-pronomes-retos`);
+  conferir(await p.locator('.folha h1').isVisible(), 'resumão para imprimir');
+
+  await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
+  conferir(await p.locator('.assunto.bloqueado').count() === 8, 'sem prévia, assunto não revisado fica bloqueado');
+
+  await p.goto(`${srv.url}/app-aluna/`);
+  await p.evaluate(() => navigator.serviceWorker.ready);
+  await p.reload();
+  await p.waitForSelector('.grade-materias');
+  await ctx.setOffline(true);
+  await p.reload();
+  conferir(await p.locator('.grade-materias').isVisible({ timeout: 5000 }), 'app abre sem internet');
+  await ctx.setOffline(false);
+
+  conferir(errosConsole.length === 0, `sem erros no console${errosConsole.length ? `: ${errosConsole.slice(0, 3).join(' | ')}` : ''}`);
+} catch (err) {
+  conferir(false, `parou com erro: ${err.message.split('\n')[0]}`);
+} finally {
+  await nav.close();
+  srv.fechar();
+}
+console.log(falhas ? `FALHOU: ${falhas}` : 'NAVEGADOR OK');
+process.exit(falhas ? 1 : 0);

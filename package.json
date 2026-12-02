@@ -1,0 +1,14 @@
+{
+  "name": "estude-com-a-clau",
+  "private": true,
+  "type": "module",
+  "description": "Estude com a Clau: plataforma de estudo do 5º ano (PWA).",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.js",
+    "navegador": "node tests/navegador.mjs",
+    "validar": "node ferramentas/validar.js",
+    "preparar": "node ferramentas/preparar.js",
+    "conferir": "node ferramentas/preparar.js --conferir"
+  }
+}

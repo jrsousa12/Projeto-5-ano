@@ -1,0 +1,37 @@
+// Relatório de revisão de um assunto para o dono ler: textos, questões, gabaritos e explicações.
+// Uso: node ferramentas/revisao.js <id>   → relatorios/revisao-<id>.md
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { RAIZ, acharAssunto } from './lib/arquivos.js';
+import { respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
+
+const TIPO = { multipla: 'Múltipla escolha', vf: 'Verdadeiro ou falso', lacuna: 'Completar', ligar: 'Ligar', ordenar: 'Ordenar' };
+
+export function relatorio(a) {
+  const l = [`# Revisão: ${a.titulo}`, '', `- id: \`${a.id}\` · matéria: ${a.materia} · habilidades: ${a.habilidades.join(', ')}`,
+    `- Situação: ${a.revisada ? '✅ aprovado' : '🔎 aguardando revisão'} · ${a.questoes.length} questões`, '',
+    `> Clau: ${a.clau}`, '', '## O que vou aprender', ...a.objetivos.map((x) => `- ${x}`), '', '## Cartões'];
+  a.cartoes.forEach((c, i) => l.push(`${i + 1}. **${c.titulo}**: ${c.texto}${c.exemplo ? `\n   - Exemplo: ${c.exemplo}` : ''}`));
+  l.push('', '## Fique de olho', ...a.fiqueDeOlho.map((x) => `- ${x}`), '', '## Palavras-chave',
+    ...a.palavrasChave.map((p) => `- **${p.termo}**: ${p.significado}`), '', '## Resumão', ...a.resumao.map((x) => `- ${x}`), '', '## Questões');
+  a.questoes.forEach((q, i) => {
+    l.push('', `### ${i + 1}. ${TIPO[q.tipo]} · nível ${q.nivel} · ${q.habilidade} · \`${q.id}\``);
+    l.push(q.tipo === 'vf' ? q.afirmacao : q.enunciado);
+    if (q.alternativas) q.alternativas.forEach((x, j) => l.push(`- ${j === 0 ? '✅' : '◻️'} ${x}${j > 0 && q.porque ? ` — _${q.porque[j - 1]}_` : ''}`));
+    l.push(`- **Gabarito:** ${respostaCerta(q)}`, `- **Explicação:** ${q.explicacao}`);
+    if (q.dica) l.push(`- **Dica:** ${q.dica}`);
+  });
+  l.push('', '---', `Para aprovar: \`node ferramentas/aprovar.js ${a.id}\``, '');
+  return l.join('\n');
+}
+
+if (process.argv[1]?.endsWith('revisao.js')) {
+  const id = process.argv[2];
+  const achado = id && acharAssunto(id);
+  if (!achado) { console.log(`❌ Assunto "${id}" não encontrado.`); process.exit(1); }
+  const pasta = join(RAIZ, 'relatorios');
+  mkdirSync(pasta, { recursive: true });
+  const destino = join(pasta, `revisao-${id}.md`);
+  writeFileSync(destino, relatorio(achado.dados));
+  console.log(`OK: relatorios/revisao-${id}.md`);
+}

@@ -1,0 +1,63 @@
+// Perfil: medalhas, desempenho por habilidade, ajustes, instalar e privacidade.
+import { esc } from '../util/html.js';
+import { hoje, sequenciaDias } from '../util/datas.js';
+import { clau } from '../clau.js';
+import { cabecalho, barra, toast } from '../comum.js';
+import { MEDALHAS } from '../motor/medalhas.js';
+import { habilidadesFracas } from '../motor/revisao.js';
+import { listaMaterias } from '../conteudo.js';
+import { podeInstalar, instalar } from '../pwa.js';
+import { ligarSons } from '../sons.js';
+
+function desempenho(e) {
+  const habs = habilidadesFracas(e);
+  if (!habs.length) return '<p class="nota">Faça uma prática para ver seu desempenho aqui.</p>';
+  return `<ul class="desempenho">${habs.map((h) => `<li><span><strong>${h.cod}</strong> · ${Math.round(h.taxa * 100)}% de acertos (${h.total})</span>
+    ${barra(h.taxa)}</li>`).join('')}</ul>`;
+}
+
+function estrelasPorMateria(e) {
+  return listaMaterias().filter((m) => m.assuntos.length).map((m) => {
+    const tem = m.assuntos.reduce((s, a) => s + (e.assuntos[a.id]?.estrelas || 0), 0);
+    return `<li>${m.icone} ${esc(m.nome)}: <strong>${tem}</strong> de ${m.assuntos.length * 3} ★</li>`;
+  }).join('');
+}
+
+export function telaPerfil(app) {
+  const e = app.estado;
+  const a = e.ajustes;
+  const medalhas = MEDALHAS.map((m) => `<div class="medalha ${e.medalhas[m.id] ? 'ganhou' : ''}">
+    <span>${e.medalhas[m.id] ? m.icone : '🔒'}</span><strong>${esc(m.nome)}</strong><small>${esc(m.desc)}</small></div>`).join('');
+
+  app.tela.innerHTML = `${cabecalho('Meu perfil', '#inicio')}
+    <section class="perfil">
+      <div class="perfil-topo">${clau('feliz', 72)}<div><h2>${esc(e.nome)}</h2>
+        <p>🔥 ${sequenciaDias(e.dias, hoje())} dia(s) seguidos · 📒 ${Object.keys(e.caderno).length} no caderno de erros</p></div></div>
+      <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
+      <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
+      <h2 class="titulo-secao">Habilidades (da mais difícil para a mais fácil)</h2>${desempenho(e)}
+      <h2 class="titulo-secao">Ajustes</h2>
+      <div class="ajustes">
+        <label>Tamanho da letra
+          <select id="letra"><option value="1">Normal</option><option value="1.15">Grande</option><option value="1.3">Enorme</option></select></label>
+        <label class="chave"><input type="checkbox" id="sons" ${a.sons ? 'checked' : ''}> Sons e vibração</label>
+        <label class="chave"><input type="checkbox" id="vozAuto" ${a.vozAuto ? 'checked' : ''}> Ler os textos sozinha (voz)</label>
+      </div>
+      ${podeInstalar() ? '<button class="btn grande" id="instalar" type="button">📲 Instalar o app</button>' : ''}
+      <details class="sobre"><summary>📲 Como instalar no celular</summary>
+        <p><b>Android:</b> menu ⋮ do Chrome → "Instalar app" ou "Adicionar à tela inicial".</p>
+        <p><b>iPhone/iPad:</b> botão Compartilhar do Safari → "Adicionar à Tela de Início".</p></details>
+      <details class="sobre"><summary>🔒 Privacidade</summary>
+        <p>O app guarda só o seu primeiro nome e o seu progresso, <b>neste aparelho</b>. Nada é enviado pela internet.
+        Se limpar os dados do navegador, o progresso é apagado.</p></details>
+    </section>`;
+
+  const t = app.tela;
+  t.querySelector('#letra').value = String(a.letra);
+  t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
+  t.querySelector('#sons').addEventListener('change', (ev) => { a.sons = ev.target.checked; ligarSons(a.sons); app.salvar(); });
+  t.querySelector('#vozAuto').addEventListener('change', (ev) => { a.vozAuto = ev.target.checked; app.salvar(); });
+  t.querySelector('#instalar')?.addEventListener('click', async () => {
+    if (await instalar()) toast('App instalado! Procure a Clau na sua tela inicial. 🦉');
+  });
+}

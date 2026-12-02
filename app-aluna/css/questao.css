@@ -1,0 +1,43 @@
+/* Questões: enunciado, opções, ligar, ordenar e caixa de retorno. */
+.placar { display: flex; justify-content: space-between; font-weight: 800; color: var(--suave); }
+.nivel { font-size: .8rem; font-weight: 800; color: var(--cor); background: #f3f0fb; padding: .2rem .6rem; border-radius: 99px; }
+.enunciado { font-size: 1.2rem; font-weight: 700; }
+.selo-vf { font-size: .8rem; color: var(--cor); text-transform: uppercase; letter-spacing: .05em; }
+.lacuna { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--cor); text-align: center; color: var(--cor); }
+.dica { margin: .4rem 0 .8rem; background: #fffbea; border-radius: 12px; padding: .5rem .8rem; }
+.dica summary { cursor: pointer; font-weight: 700; }
+.instrucao { color: var(--suave); font-size: .9rem; margin: 0 0 .5rem; }
+
+.opcoes { display: grid; gap: .6rem; }
+.opcoes-vf { grid-template-columns: 1fr 1fr; }
+.opcao {
+  font: inherit; font-size: 1.08rem; text-align: left; padding: .85rem 1rem; min-height: 54px; cursor: pointer;
+  background: var(--papel); color: var(--texto); border: 3px solid var(--linha); border-radius: 14px; box-shadow: 0 3px 0 var(--linha);
+}
+.opcoes-vf .opcao { text-align: center; font-weight: 800; }
+.opcao:not(:disabled):active { transform: translateY(2px); }
+.opcao.certa { border-color: var(--ok); background: var(--ok-fundo); box-shadow: 0 3px 0 var(--ok); }
+.opcao.errada { border-color: var(--erro); background: var(--erro-fundo); box-shadow: 0 3px 0 var(--erro); animation: treme .3s; }
+.opcao.era-esta { border-color: var(--ok); border-style: dashed; }
+.opcao:disabled { cursor: default; }
+@keyframes treme { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+
+.ligar { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.ligar .col { display: grid; gap: .5rem; align-content: start; }
+.ligar .item { font: inherit; padding: .7rem; min-height: 52px; border-radius: 12px; border: 3px solid var(--linha); background: var(--papel); cursor: pointer; transition: background .2s; }
+.ligar .item[style*="background"] { color: #fff; border-color: transparent; }
+.ligar .item.marcado { outline: 4px solid var(--amarelo); }
+.acoes { display: flex; gap: .6rem; margin-top: .9rem; }
+.acoes .btn { flex: 1; }
+.fila { min-height: 48px; background: #f6f2ff; border-radius: 12px; padding: .6rem .6rem .6rem 2rem; margin: 0 0 .7rem; }
+.fila li { font-weight: 700; margin: .2rem 0; }
+.fila .vazio { list-style: none; color: var(--suave); }
+
+.retorno { margin-top: 1rem; }
+.caixa-retorno { border-radius: var(--raio); padding: 1rem; box-shadow: var(--sombra); animation: entra-ret .3s; }
+.caixa-retorno.ok { background: var(--ok-fundo); border: 3px solid var(--ok); }
+.caixa-retorno.erro { background: var(--erro-fundo); border: 3px solid var(--erro); }
+.retorno-clau { display: flex; align-items: center; gap: .6rem; font-size: 1.2rem; }
+.explicacao { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.caixa-retorno .btn { margin-top: .6rem; }
+@keyframes entra-ret { from { opacity: 0; transform: translateY(8px); } }

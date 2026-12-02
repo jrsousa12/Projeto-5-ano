@@ -1,0 +1,104 @@
+// Rodada de prática de um assunto (#praticar/id) ou revisão do dia (#revisar).
+import { esc, md } from '../util/html.js';
+import { hoje } from '../util/datas.js';
+import { clau, clauFala } from '../clau.js';
+import { assunto, materiaDoAssunto, disponivel } from '../conteudo.js';
+import { cabecalho, barra } from '../comum.js';
+import { montarQuestao, enunciado, textoParaOuvir } from '../questoes/montar.js';
+import { correta, porqueErrou, respostaCerta } from '../questoes/corrigir.js';
+import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
+import { montarPratica } from '../motor/sessao.js';
+import { lerRodada, gravarRodada } from '../estado.js';
+import { botaoOuvir, calar } from '../voz.js';
+import { somAcerto, somErro } from '../sons.js';
+import { mostrarResultado } from './resultado.js';
+
+const ELOGIOS = ['Isso mesmo!', 'Mandou bem!', 'Arrasou!', 'Certinho!', 'Muito bem!'];
+const APOIO = ['Quase! Vamos entender juntas.', 'Tudo bem errar, é assim que se aprende!', 'Não foi dessa vez, mas olha só:'];
+const sortear = (l) => l[Math.floor(Math.random() * l.length)];
+
+async function questoesDe(ids) {
+  const mapa = new Map();
+  for (const aid of new Set(ids.map((x) => x.assunto))) {
+    if (!materiaDoAssunto(aid) || !disponivel(aid)) continue;
+    const a = await assunto(aid);
+    a.questoes.forEach((q) => mapa.set(q.id, { q, aid }));
+  }
+  return mapa;
+}
+
+async function prepararRodada(app, alvo) {
+  const volta = alvo ? `#praticar/${alvo}` : '#revisar';
+  const salva = lerRodada();
+  if (salva && salva.volta === volta) return salva;
+  if (alvo) {
+    const a = await assunto(alvo);
+    const ids = montarPratica(a.questoes, app.estado).map((id) => ({ id, assunto: alvo }));
+    return { volta, titulo: `Praticar: ${a.titulo}`, alvo, itens: ids, i: 0, acertos: 0 };
+  }
+  const itens = paraRevisarHoje(app.estado, hoje()).slice(0, 15);
+  return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0 };
+}
+
+export async function telaPratica(app, alvo = null) {
+  const m = alvo ? materiaDoAssunto(alvo) : null;
+  if (alvo && (!m || !disponivel(alvo))) { location.hash = '#inicio'; return; }
+  const cor = m ? `var(--${m.id})` : 'var(--revisar)';
+  const voltar = alvo ? `#assunto/${alvo}` : '#inicio';
+  const rodada = await prepararRodada(app, alvo);
+  const mapa = await questoesDe(rodada.itens);
+  rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
+
+  if (!rodada.itens.length) {
+    app.tela.innerHTML = cabecalho('Revisão do dia', '#inicio', cor) +
+      clauFala('Nada para revisar hoje! Seu caderno de erros está em dia. 🎉', 'festa');
+    gravarRodada(null);
+    return;
+  }
+  gravarRodada(rodada);
+
+  const desenhar = () => {
+    calar();
+    if (rodada.i >= rodada.itens.length) { gravarRodada(null); mostrarResultado(app, rodada, cor); return; }
+    const { q, aid } = mapa.get(rodada.itens[rodada.i].id);
+    app.tela.innerHTML = `${cabecalho(rodada.titulo, voltar, cor)}
+      <section class="pratica" style="--cor:${cor}">
+        <div class="placar"><span>Questão ${rodada.i + 1} de ${rodada.itens.length}</span><span>✅ ${rodada.acertos}</span></div>
+        ${barra(rodada.i / rodada.itens.length)}
+        <article class="cartao-questao">
+          <div class="cartao-topo"><span class="nivel">Nível ${q.nivel}</span>${botaoOuvir(textoParaOuvir(q))}</div>
+          ${enunciado(q)}
+          ${q.dica ? `<details class="dica"><summary>💡 Ver dica</summary>${md(q.dica)}</details>` : ''}
+          <div class="area-resposta"></div>
+        </article>
+        <div class="retorno" aria-live="polite"></div>
+      </section>`;
+    montarQuestao(q, app.tela.querySelector('.area-resposta'), (resposta, marcar) => {
+      const certa = correta(q, resposta);
+      marcar(certa);
+      registrarResposta(app.estado, q, aid, certa, hoje());
+      if (certa) rodada.acertos++;
+      rodada.i++;
+      gravarRodada(rodada);
+      app.salvar();
+      certa ? somAcerto() : somErro();
+      mostrarRetorno(q, resposta, certa);
+    });
+    if (app.estado.ajustes.vozAuto) app.tela.querySelector('.btn-ouvir')?.click();
+  };
+
+  const mostrarRetorno = (q, resposta, certa) => {
+    const el = app.tela.querySelector('.retorno');
+    const pq = certa ? '' : porqueErrou(q, resposta);
+    el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
+      <div class="retorno-clau">${clau(certa ? 'feliz' : 'triste', 64)}<strong>${certa ? sortear(ELOGIOS) : sortear(APOIO)}</strong></div>
+      ${certa ? '' : `<p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p>`}
+      ${pq ? `<p>${md(pq)}</p>` : ''}
+      <p class="explicacao">${md(q.explicacao)} ${botaoOuvir(q.explicacao)}</p>
+      <button class="btn grande proxima" type="button">${rodada.i >= rodada.itens.length ? 'Ver resultado 🏁' : 'Próxima →'}</button></div>`;
+    el.querySelector('.proxima').addEventListener('click', () => { desenhar(); window.scrollTo({ top: 0 }); });
+    el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  desenhar();
+}

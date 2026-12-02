@@ -1,0 +1,19 @@
+/* Resumão para imprimir em A4. Na tela aparece como uma folha. */
+.folha { background: #fff; padding: 1.2rem 1.4rem; border-radius: 8px; box-shadow: var(--sombra); margin-top: 1rem; }
+.folha header p { margin: 0; color: var(--suave); font-size: .85rem; }
+.folha h1 { font-size: 1.5rem; margin: .2rem 0; }
+.folha h2 { font-size: 1.1rem; margin: 1rem 0 .3rem; border-bottom: 2px solid var(--linha); }
+.folha h3 { font-size: 1rem; margin: .6rem 0 .1rem; }
+.folha p, .folha li, .folha dd { font-size: .95rem; margin: .15rem 0; }
+.folha dt { font-weight: 800; }
+.folha .ex { font-style: italic; }
+.so-tela { margin-top: .5rem; }
+
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; }
+  .topo, .menu, .so-tela, .toast { display: none !important; }
+  .tela { padding: 0; max-width: none; }
+  .folha { box-shadow: none; padding: 0; margin: 0; }
+  .folha h2 { break-after: avoid; }
+}

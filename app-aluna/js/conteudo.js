@@ -1,0 +1,44 @@
+// Carrega o índice das matérias e os assuntos (arquivos JSON em conteudo/).
+import { previaLigada } from './estado.js';
+
+let materias = null;
+let indice = null;
+const cache = new Map();
+
+async function json(caminho) {
+  const r = await fetch(caminho);
+  if (!r.ok) throw new Error(`Não abriu ${caminho}`);
+  return r.json();
+}
+
+export async function iniciarConteudo() {
+  [materias, indice] = await Promise.all([json('conteudo/materias.json'), json('conteudo/indice.json')]);
+  return materias.materias;
+}
+
+export const listaMaterias = () => materias.materias;
+export const materia = (id) => materias.materias.find((m) => m.id === id);
+export const materiaDoAssunto = (aid) => materias.materias.find((m) => m.assuntos.some((a) => a.id === aid));
+
+// Pronto para a aluna: existe e foi revisado (ou o modo prévia está ligado).
+export function disponivel(aid) {
+  const i = indice[aid];
+  return Boolean(i && (i.revisada || previaLigada()));
+}
+export const emRevisao = (aid) => Boolean(indice[aid] && !indice[aid].revisada);
+
+export async function assunto(aid) {
+  if (cache.has(aid)) return cache.get(aid);
+  const m = materiaDoAssunto(aid);
+  const dados = await json(`conteudo/${m.id}/${aid}.json`);
+  cache.set(aid, dados);
+  return dados;
+}
+
+// Próxima prova a partir de hoje (data e matérias do dia).
+export function proximaProva(hoje) {
+  const futuras = materias.materias.filter((m) => m.prova && m.prova >= hoje).sort((a, b) => a.prova.localeCompare(b.prova));
+  if (!futuras.length) return null;
+  const data = futuras[0].prova;
+  return { data, materias: futuras.filter((m) => m.prova === data) };
+}

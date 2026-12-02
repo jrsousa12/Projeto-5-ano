@@ -43,9 +43,9 @@ PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celu
 
 | # | Etapa | Entrega para aprovar | Quem escreve |
 |---|---|---|---|
-| 0 | Plano, matriz, funcionalidades | Este arquivo + `MATRIZ.md` + `funcionalidades.md` | Claude |
-| 0.5 | **Roteiro de conteúdo para o Gemini** (formato + regras BNCC + exemplo pronto) | `roteiros/conteudo-gemini.md` | Claude |
-| 1 | **Base do app + Português** (estrutura PWA, Clau, início, matéria, assunto, prática, aviso "construindo") | Link para testar no celular | Claude (ou outra IA pelo roteiro) |
+| 0 ✅ | Plano, matriz, funcionalidades | Este arquivo + `MATRIZ.md` + `funcionalidades.md` | Claude |
+| 0.5 ✅ | **Roteiro de conteúdo para o Gemini** (formato + regras BNCC + exemplo pronto) | `roteiros/conteudo-gemini.md` | Claude |
+| 1 ✅ (02/12) | **Base do app + Português** (estrutura PWA, Clau, início, matéria, assunto, prática, aviso "construindo") | Link para testar no celular | Claude (ou outra IA pelo roteiro) |
 | 2 | Matemática (com questões de números sorteados) | Link | idem |
 | 3 | História e Geografia | Link | idem |
 | 4 | Ciências (+ Ensino Religioso, se o tema do trabalho vier) | Link | idem |
@@ -53,6 +53,16 @@ PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celu
 | 6 | Restante das matérias pela BNCC do 5º ano (opção B) + funcionalidades escolhidas | Matriz ampliada | — |
 
 Motores de revisão e gamificação entram aos poucos: o mínimo (caderno de erros, estrelas, revisão espaçada) já na etapa 1.
+
+## Etapa 1 — o que ficou pronto (02/12)
+- App da aluna completo: boas-vindas, início (contagem para a prova, continuar, revisar hoje), matérias, lição em passos, prática com 5 tipos de questão, resultado, perfil (medalhas, habilidades, ajustes), resumão para imprimir, aviso "construindo", offline e instalável.
+- Motores: revisão espaçada + caderno de erros, montagem da prática, estrelas, 9 medalhas; importador, validador, relatório de revisão, aprovação, índice, lista offline, ícones, comando único `preparar`.
+- Conteúdo: 1 assunto de exemplo (pronomes do caso reto, 20 questões) escrito pelo Claude, **aguardando revisão do dono** (`relatorios/revisao-lp-pronomes-retos.md`).
+- Falta: os outros 7 assuntos de Português (Gemini) e publicar (precisa ir para o `main`).
+
+## Ideias para a etapa 2 em diante (não aprovadas)
+- Motor gerador de questões de verbos regulares (-AR, -ER, -IR em todos os modos) com sorteio: muitas questões sem escrever uma a uma.
+- Desempenho por habilidade com o texto da habilidade (hoje mostra só o código).
 
 ## Pendências com o dono
 - Fotos das páginas do livro de Matemática e da xerox de História/Geografia.
