@@ -1,0 +1,379 @@
+{
+  "id": "lp-verbo-por",
+  "materia": "portugues",
+  "titulo": "O verbo pôr e seus derivados",
+  "habilidades": [
+    "EF06LP04",
+    "EF05LP06"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir os segredos do verbo pôr e de seus derivados para arrasar na prova!",
+  "objetivos": [
+    "Vou aprender por que o verbo pôr e seus derivados pertencem à 2ª conjugação.",
+    "Vou aprender a flexionar o verbo pôr combinando com quem faz a ação.",
+    "Vou aprender a reconhecer o verbo pôr no presente, pretérito e futuro do indicativo.",
+    "Vou aprender a identificar o verbo pôr no subjuntivo, no imperativo e nas formas nominais."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Por que pôr é da 2ª conjugação",
+      "texto": "O verbo **pôr** e seus derivados, como repor, propor, compor e dispor, pertencem à 2ª conjugação. Conjugação é o grupo do verbo conforme seu modelo de terminação. Eles são da 2ª conjugação porque vêm do antigo verbo poer.",
+      "exemplo": "Pôr o livro na mesa, compor um poema e repor as figurinhas."
+    },
+    {
+      "titulo": "Indicativo: presente, pretérito e futuro",
+      "texto": "No modo **indicativo**, que expressa certeza, o verbo pôr mostra quando a ação ocorre. No presente dizemos 'eu ponho' ou 'ele põe'; no pretérito imperfeito, 'ela punha'; no pretérito perfeito, 'eu pus' ou 'elas puseram'; e no futuro do presente, 'tu porás' ou 'eu porei'. Observar a forma do verbo ajuda a identificar o tempo.",
+      "exemplo": "Eu ponho a mesa hoje, pus o livro ontem e porei os cadernos amanhã."
+    },
+    {
+      "titulo": "Concordância com pessoa e número",
+      "texto": "A **concordância verbal** ajusta o verbo ao sujeito no singular ou no plural. Singular indica uma pessoa e plural indica mais de uma pessoa. Por isso dizemos 'Ele põe a carta' e 'As meninas punham as sandálias'.",
+      "exemplo": "Nós pomos os lanches na cesta e elas puseram as garrafas."
+    },
+    {
+      "titulo": "Imperativo e subjuntivo com pôr",
+      "texto": "Além do indicativo, usamos os modos **imperativo** e **subjuntivo**. O imperativo expressa ordem, pedido ou conselho, como em 'Não ponhas as bolsas na cama' ou 'Não ponham as mãos nas obras de arte'. O subjuntivo expressa hipótese ou condição, como em 'Quando você puser o livro na estante' ou 'se eu pusesse'.",
+      "exemplo": "Não ponha o vestido novo ali e avise quando você puser o caderno."
+    },
+    {
+      "titulo": "Formas nominais do verbo pôr",
+      "texto": "As **formas nominais** do verbo pôr são o infinitivo, o gerúndio e o particípio. No infinitivo impessoal temos pôr, no gerúndio temos pondo e no particípio temos posto. Também existe o infinitivo pessoal, como pormos nós.",
+      "exemplo": "Pôr a toalha, pondo os copos e posto sobre a mesa."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se de que 'pôr' e compostos como repor, propor, compor e dispor pertencem à 2ª conjugação por virem de 'poer'.",
+    "Diferencie 'pus' (pretérito perfeito) de 'pôs' (3ª pessoa do singular do pretérito perfeito) e de 'porei' (futuro do presente).",
+    "No imperativo negativo, formas como 'Não ponhas' e 'Não ponham' orientam ou proíbem uma ação.",
+    "Confira o sujeito da frase para escolher a forma certa no singular ou no plural."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Verbo pôr",
+      "significado": "Verbo da 2ª conjugação, derivado do antigo verbo poer, que origina compostos como repor, propor, compor e dispor."
+    },
+    {
+      "termo": "Indicativo",
+      "significado": "Modo verbal que indica certeza, com tempos como presente, pretérito imperfeito, pretérito perfeito e futuro do presente."
+    },
+    {
+      "termo": "Imperativo",
+      "significado": "Modo verbal usado para dar ordem, fazer pedido ou conselho, nas formas afirmativa ou negativa."
+    },
+    {
+      "termo": "Subjuntivo",
+      "significado": "Modo verbal que expressa hipótese ou condição, como em frases com 'se' ou 'quando'."
+    },
+    {
+      "termo": "Formas nominais",
+      "significado": "Formas do verbo pôr chamadas infinitivo (pôr), gerúndio (pondo) e particípio (posto)."
+    }
+  ],
+  "resumao": [
+    "Pôr e seus derivados (repor, propor, compor, dispor) são da 2ª conjugação.",
+    "A origem histórica do verbo pôr está no antigo verbo poer.",
+    "No presente, temos 'eu ponho', 'ele põe' e 'nós pomos'.",
+    "No pretérito perfeito e no futuro do presente, temos formas como 'eu pus', 'elas puseram' e 'tu porás'.",
+    "No imperativo negativo, usamos 'Não ponhas', 'Não ponha' e 'Não ponham'.",
+    "As formas nominais principais de pôr são pôr, pondo e posto."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbo-por-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "A qual conjugação pertencem o verbo 'pôr' e seus derivados, como repor, propor, compor e dispor?",
+      "alternativas": [
+        "2ª conjugação",
+        "1ª conjugação",
+        "3ª conjugação"
+      ],
+      "porque": [
+        "Eles não terminam em -ar no infinitivo nem seguem a 1ª conjugação.",
+        "Eles não terminam em -ir no infinitivo nem seguem a 3ª conjugação."
+      ],
+      "explicacao": "O verbo 'pôr' e seus compostos pertencem à 2ª conjugação porque vêm do antigo verbo 'poer'. Conhecer essa regra ajuda na classificação.",
+      "dica": "Pense na origem histórica do verbo a partir de 'poer'."
+    },
+    {
+      "id": "lp-verbo-por-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Eu ponho a mesa para o jantar', o verbo 'ponho' está no presente do indicativo.",
+      "resposta": true,
+      "explicacao": "Correto. 'Ponho' é a forma da 1ª pessoa do singular no presente do indicativo para 'eu'."
+    },
+    {
+      "id": "lp-verbo-por-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Ele ___ a carta no correio hoje de manhã.",
+      "alternativas": [
+        "põe",
+        "ponho",
+        "puseram"
+      ],
+      "explicacao": "Para 'Ele' no presente do indicativo, a forma correta do verbo pôr é 'põe'. A concordância combina com a 3ª pessoa do singular."
+    },
+    {
+      "id": "lp-verbo-por-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Qual forma completa corretamente a frase 'Tu ___ os tapetes na sala' no futuro do presente?",
+      "alternativas": [
+        "porás",
+        "punhas",
+        "puseste",
+        "ponhas"
+      ],
+      "porque": [
+        "Punhas é do pretérito imperfeito do indicativo, não do futuro do presente.",
+        "Puseste é do pretérito perfeito do indicativo, não do futuro do presente.",
+        "Ponhas é do imperativo negativo ou do presente do subjuntivo."
+      ],
+      "explicacao": "No futuro do presente do indicativo, a forma correspondente a 'Tu' é 'porás'. A terminação indica o tempo futuro com clareza."
+    },
+    {
+      "id": "lp-verbo-por-q05",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Não ponhas as bolsas na cama', o verbo 'ponhas' está no imperativo negativo.",
+      "resposta": true,
+      "explicacao": "Sim. 'Não ponhas' expressa uma orientação ou proibição na forma negativa do modo imperativo."
+    },
+    {
+      "id": "lp-verbo-por-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Eu ___ o livro na bolsa antes de sair da escola.",
+      "alternativas": [
+        "pus",
+        "ponho",
+        "porei"
+      ],
+      "explicacao": "No pretérito perfeito do indicativo, a forma para 'Eu' é 'pus'. Ela indica uma ação concluída no passado."
+    },
+    {
+      "id": "lp-verbo-por-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Qual forma verbal combina com 'As meninas' no pretérito imperfeito do indicativo?",
+      "alternativas": [
+        "punham",
+        "ponho",
+        "porá",
+        "põe"
+      ],
+      "porque": [
+        "Ponho combina com 'eu' no presente do indicativo.",
+        "Porá fica no singular e indica futuro do presente do indicativo.",
+        "Põe fica no singular e indica presente do indicativo."
+      ],
+      "explicacao": "Para 'As meninas' no pretérito imperfeito do indicativo, usamos 'punham'. O verbo concorda no plural e mostra o passado contínuo."
+    },
+    {
+      "id": "lp-verbo-por-q08",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "As formas nominais do verbo pôr são pôr (infinitivo), pondo (gerúndio) e posto (particípio).",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Essas são as três formas nominais básicas do verbo pôr."
+    },
+    {
+      "id": "lp-verbo-por-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "enunciado": "Elas ___ máscaras de carnaval na festa da escola.",
+      "alternativas": [
+        "puseram",
+        "punham",
+        "porão"
+      ],
+      "explicacao": "A forma 'puseram' corresponde ao pretérito perfeito do indicativo para 'Elas'. Ela indica uma ação concluída no passado."
+    },
+    {
+      "id": "lp-verbo-por-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual alternativa identifica corretamente 'punha' quanto à pessoa, ao tempo e ao modo?",
+      "alternativas": [
+        "1ª ou 3ª pessoa do singular, pretérito imperfeito do indicativo",
+        "1ª pessoa do plural, futuro do pretérito do indicativo",
+        "2ª pessoa do singular, futuro do presente do indicativo",
+        "2ª pessoa do plural, pretérito imperfeito do subjuntivo"
+      ],
+      "porque": [
+        "1ª pessoa do plural no futuro do pretérito seria 'poríamos'.",
+        "2ª pessoa do singular no futuro do presente seria 'porás'.",
+        "2ª pessoa do plural no pretérito imperfeito do subjuntivo seria 'pusésseis'."
+      ],
+      "explicacao": "A forma 'punha' pertence ao pretérito imperfeito do indicativo na 1ª ou na 3ª pessoa do singular. Reconhecer essas marcas ajuda na análise da frase."
+    },
+    {
+      "id": "lp-verbo-por-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma do verbo pôr ao tempo e modo correspondente:",
+      "pares": [
+        [
+          "eu ponho",
+          "Presente do indicativo"
+        ],
+        [
+          "eu pus",
+          "Pretérito perfeito do indicativo"
+        ],
+        [
+          "tu porás",
+          "Futuro do presente do indicativo"
+        ],
+        [
+          "quando você puser",
+          "Futuro do subjuntivo"
+        ]
+      ],
+      "explicacao": "Cada forma do verbo pôr mostra tempo, pessoa ou condição diferente. Comparar as formas evita trocas na escrita."
+    },
+    {
+      "id": "lp-verbo-por-q12",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Não ponham as mãos nas obras de arte', o verbo 'ponham' está no imperativo negativo.",
+      "resposta": true,
+      "explicacao": "Correto. 'Não ponham' dirige-se ao plural no imperativo negativo para orientar o cuidado na exposição."
+    },
+    {
+      "id": "lp-verbo-por-q13",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual forma identifica corretamente 'poríamos' quanto à pessoa, ao tempo e ao modo?",
+      "alternativas": [
+        "1ª pessoa do plural, futuro do pretérito do indicativo",
+        "1ª pessoa do singular, futuro do presente do indicativo",
+        "2ª pessoa do singular, pretérito imperfeito do subjuntivo",
+        "3ª pessoa do plural, pretérito perfeito do indicativo"
+      ],
+      "porque": [
+        "1ª pessoa do singular no futuro do presente seria 'porei' ou 'reporei'.",
+        "2ª pessoa do singular no pretérito imperfeito do subjuntivo seria 'pusesses' ou 'compusesses'.",
+        "3ª pessoa do plural no pretérito perfeito do indicativo seria 'puseram'."
+      ],
+      "explicacao": "A forma 'poríamos' está na 1ª pessoa do plural do futuro do pretérito do indicativo. Ela combina com 'nós'."
+    },
+    {
+      "id": "lp-verbo-por-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Não ___ os biscoitos na mesa antes de lavar as mãos.",
+      "alternativas": [
+        "ponhamos",
+        "ponha",
+        "puseram"
+      ],
+      "explicacao": "No imperativo negativo para a 1ª pessoa do plural ('nós'), usamos 'Não ponhamos'. A forma expressa um pedido ou orientação para o grupo."
+    },
+    {
+      "id": "lp-verbo-por-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada expressão à sua classificação de pessoa, tempo e modo:",
+      "pares": [
+        [
+          "reporei",
+          "1ª pessoa do singular, futuro do presente do indicativo"
+        ],
+        [
+          "compusesses",
+          "2ª pessoa do singular, pretérito imperfeito do subjuntivo"
+        ],
+        [
+          "Não ponha o vestido novo.",
+          "3ª pessoa do singular, imperativo negativo"
+        ]
+      ],
+      "explicacao": "Os derivados de pôr seguem as mesmas regras de flexão do verbo primitivo. Observar as terminações ajuda a identificar cada forma."
+    },
+    {
+      "id": "lp-verbo-por-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Quando você puser o livro na estante, avise a turma', 'puser' está no futuro do subjuntivo.",
+      "resposta": true,
+      "explicacao": "Sim. A forma 'puser' introduzida por 'Quando' indica uma condição futura no modo subjuntivo."
+    },
+    {
+      "id": "lp-verbo-por-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem as formas nominais do verbo pôr: primeiro infinitivo impessoal, depois gerúndio e por último particípio:",
+      "itens": [
+        "pôr",
+        "pondo",
+        "posto"
+      ],
+      "explicacao": "A sequência pede o infinitivo impessoal ('pôr'), depois o gerúndio ('pondo') e por fim o particípio ('posto'). Conferir cada forma ajuda a memorizar."
+    },
+    {
+      "id": "lp-verbo-por-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Em qual alternativa a frase está no imperativo negativo com o verbo pôr?",
+      "alternativas": [
+        "Não ponhais as tintas no chão.",
+        "Ponhais as tintas no chão.",
+        "Ele punha as tintas no chão.",
+        "Eles puseram as tintas no chão."
+      ],
+      "porque": [
+        "Sem 'Não', a forma afirmativa orienta a ação sem negação.",
+        "Punha está no pretérito imperfeito do indicativo.",
+        "Puseram está no pretérito perfeito do indicativo."
+      ],
+      "explicacao": "A frase 'Não ponhais as tintas no chão' apresenta o verbo no imperativo negativo. A negação marca a proibição ou cuidado."
+    },
+    {
+      "id": "lp-verbo-por-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 3,
+      "enunciado": "Se nós ___ as cartas na caixa, ninguém vai perdê-las.",
+      "alternativas": [
+        "puséssemos",
+        "pomos",
+        "poremos"
+      ],
+      "explicacao": "Na hipótese iniciada por 'Se' com 'nós', a forma do pretérito imperfeito do subjuntivo é 'puséssemos'. Isso mantém a coerência da condição."
+    },
+    {
+      "id": "lp-verbo-por-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP06",
+      "nivel": 3,
+      "enunciado": "Coloque as formas do verbo pôr para 'eu' na ordem do tempo no indicativo: presente, pretérito perfeito e futuro do presente:",
+      "itens": [
+        "ponho",
+        "pus",
+        "porei"
+      ],
+      "explicacao": "A sequência segue a ordem presente ('ponho'), pretérito perfeito ('pus') e futuro do presente ('porei') para a 1ª pessoa do singular."
+    }
+  ]
+}
