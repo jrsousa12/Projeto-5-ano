@@ -1,0 +1,380 @@
+{
+  "id": "lp-verbos-auxiliares",
+  "materia": "portugues",
+  "titulo": "Verbos auxiliares: ter, ser, haver e estar",
+  "habilidades": [
+    "EF05LP05",
+    "EF06LP04"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos ver como ter, ser, haver e estar ajudam outros verbos na frase!",
+  "objetivos": [
+    "Vou aprender o que são verbos auxiliares e identificar ter, ser, haver e estar em frases.",
+    "Vou aprender a reconhecer o verbo auxiliar e o verbo principal quando eles trabalham juntos.",
+    "Vou aprender a identificar o tempo verbal no indicativo com esses verbos.",
+    "Vou aprender a observar os modos indicativo, subjuntivo e imperativo com esses verbos."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que são verbos auxiliares",
+      "texto": "Os **verbos auxiliares** são verbos cujas formas ajudam a conjugar outros verbos na frase. Verbo auxiliar acompanha outro verbo, chamado verbo principal, para formar o sentido completo da ação. Estar, ser, haver e ter são verbos auxiliares muito comuns.",
+      "exemplo": "Elas estão jogando vôlei e ele tem trabalhado até tarde."
+    },
+    {
+      "titulo": "Verbo auxiliar e verbo principal",
+      "texto": "Quando dois verbos aparecem juntos, o **verbo auxiliar** muda de tempo, pessoa e número, enquanto o verbo principal traz a ação central. Em 'Elas estão jogando vôlei', 'estão' é o auxiliar e 'jogar' é o verbo principal no gerúndio. Em 'Daniel foi dormir', 'foi' auxilia o verbo 'dormir'.",
+      "exemplo": "Os amigos foram correndo para o jogo e Afonso foi bailar no clube."
+    },
+    {
+      "titulo": "Tempos do indicativo: presente, pretérito e futuro",
+      "texto": "No modo **indicativo**, que expressa certeza, o verbo mostra quando a ação ocorre. Temos formas no presente ('estou', 'sou', 'tenho', 'hei'), no pretérito imperfeito ('estava', 'era', 'tinha', 'havia'), no pretérito perfeito ('esteve', 'foi', 'teve', 'houve') e no futuro do presente ('estarei', 'serei', 'terei', 'haverei'). Observar a forma ajuda a situar o tempo.",
+      "exemplo": "Hoje estamos felizes, ontem estivemos no parque e amanhã estaremos lá de novo."
+    },
+    {
+      "titulo": "Imperativo e subjuntivo com esses verbos",
+      "texto": "Além do indicativo, esses verbos aparecem nos modos **imperativo** e **subjuntivo**. O imperativo expressa ordem, pedido ou conselho, como em 'Seja gentil!' ou 'Não tenha medo!'. O subjuntivo expressa hipótese ou condição, como em 'se eu estivesse' ou 'quando eu tiver'.",
+      "exemplo": "Quando você tiver tempo, leia o livro e não seja apressada."
+    },
+    {
+      "titulo": "Concordância na frase",
+      "texto": "A **concordância** faz o verbo auxiliar combinar com quem pratica a ação no singular ou no plural. Singular indica uma pessoa e plural indica mais de uma pessoa. Por isso dizemos 'Ele tem trabalhado' e 'Os amigos foram correndo'.",
+      "exemplo": "Nós temos estudado bastante e elas estão lendo os cartões."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Identifique qual verbo ajuda e qual verbo indica a ação principal, como em 'estão jogando' e 'foi dormir'.",
+    "Observe a forma do verbo para diferenciar presente ('estou', 'tem'), pretérito ('esteve', 'foi') e futuro ('estarei', 'terá').",
+    "Confira se o verbo combina com o sujeito no singular ou no plural na frase.",
+    "Note a intenção da frase para diferenciar certeza no indicativo, hipótese no subjuntivo e pedido ou ordem no imperativo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Verbos auxiliares",
+      "significado": "Verbos como estar, ser, haver e ter que auxiliam a conjugação de outros verbos na frase."
+    },
+    {
+      "termo": "Verbo principal",
+      "significado": "Verbo que expressa a ação central acompanhada pelo verbo auxiliar."
+    },
+    {
+      "termo": "Indicativo",
+      "significado": "Modo verbal que expressa certeza, com tempos como presente, pretérito imperfeito, pretérito perfeito e futuro do presente."
+    },
+    {
+      "termo": "Imperativo",
+      "significado": "Modo verbal usado para dar ordem, fazer pedido ou conselho, nas formas afirmativa ou negativa."
+    },
+    {
+      "termo": "Subjuntivo",
+      "significado": "Modo verbal que expressa hipótese, dúvida ou condição, comum em frases com 'se' ou 'quando'."
+    }
+  ],
+  "resumao": [
+    "Estar, ser, haver e ter são verbos auxiliares.",
+    "Verbos auxiliares ajudam a conjugar outro verbo na frase.",
+    "Em 'estão jogando', 'estão' é o auxiliar e 'jogar' é o verbo principal.",
+    "No indicativo, identificamos presente, pretérito e futuro.",
+    "Imperativo expressa ordem ou pedido e subjuntivo expressa hipótese ou condição."
+  ],
+  "questoes": [
+    {
+      "id": "lp-verbos-auxiliares-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Quais quatro verbos são apresentados como verbos auxiliares no material?",
+      "alternativas": [
+        "estar, ser, haver e ter",
+        "cantar, vender, partir e escrever",
+        "pôr, repor, compor e dispor",
+        "andar, cortar, falar e desenhar"
+      ],
+      "porque": [
+        "Cantar, vender, partir e escrever são exemplos das três conjugações regulares.",
+        "Pôr, repor, compor e dispor são o verbo pôr e seus derivados.",
+        "Andar, cortar, falar e desenhar são verbos da 1ª conjugação em -ar."
+      ],
+      "explicacao": "Os verbos estar, ser, haver e ter funcionam como verbos auxiliares para ajudar outros verbos na frase. Reconhecer esse grupo ajuda na leitura.",
+      "dica": "Procure o grupo formado por quatro verbos que auxiliam outros."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q02",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Elas estão jogando vôlei', 'estão' é o verbo auxiliar e 'jogar' é o verbo principal.",
+      "resposta": true,
+      "explicacao": "Correto. O verbo 'estão' auxilia o verbo 'jogar', que aparece no gerúndio 'jogando'."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Ele ___ trabalhado até tarde na organização da feira.",
+      "alternativas": [
+        "tem",
+        "terá",
+        "tinha"
+      ],
+      "explicacao": "Na frase do presente, a forma 'tem' acompanha 'trabalhado' para indicar a ação atual. Observar o tempo da frase ajuda na escolha."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Daniel foi dormir', qual verbo auxilia o outro?",
+      "alternativas": [
+        "foi",
+        "dormir",
+        "Daniel",
+        "tarde"
+      ],
+      "porque": [
+        "Dormir é o verbo principal que indica a ação de dormir.",
+        "Daniel é o nome da pessoa que realiza a ação.",
+        "Tarde não aparece na frase e não é verbo."
+      ],
+      "explicacao": "O verbo 'foi' funciona como auxiliar acompanhando o verbo principal 'dormir'. Juntos, eles expressam a ação de Daniel."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q05",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Não tenha medo de ler em voz alta', 'tenha' expressa orientação ou pedido no imperativo.",
+      "resposta": true,
+      "explicacao": "Sim. 'Não tenha' usa o modo imperativo negativo para dar um conselho ou incentivo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Os amigos ___ correndo para o jogo no pátio.",
+      "alternativas": [
+        "foram",
+        "foi",
+        "serão"
+      ],
+      "explicacao": "Como 'Os amigos' está no plural e a ação ocorreu no passado, usamos 'foram' para auxiliar o verbo 'correr'."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual forma verbal está no presente do indicativo para o verbo 'estar' na 1ª pessoa do singular ('eu')?",
+      "alternativas": [
+        "estou",
+        "estive",
+        "estarei",
+        "estava"
+      ],
+      "porque": [
+        "Estive está no pretérito perfeito do indicativo.",
+        "Estarei está no futuro do presente do indicativo.",
+        "Estava está no pretérito imperfeito do indicativo."
+      ],
+      "explicacao": "A forma 'estou' indica a 1ª pessoa do singular no presente do indicativo. Ela mostra o estado ou a situação no momento atual."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q08",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Em 'Afonso foi bailar no clube', 'foi' auxilia o verbo 'bailar'.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. O verbo 'foi' acompanha e auxilia o verbo principal 'bailar' na frase."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Amanhã nós ___ prontos para a apresentação na escola.",
+      "alternativas": [
+        "estaremos",
+        "estávamos",
+        "estamos"
+      ],
+      "explicacao": "A palavra 'Amanhã' aponta para o futuro, exigindo 'estaremos' na 1ª pessoa do plural do futuro do presente."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q10",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta um verbo no modo subjuntivo, indicando hipótese ou condição?",
+      "alternativas": [
+        "Se eu estivesse lá, ajudaria a arrumar a sala.",
+        "Eu estou na sala arrumando os livros.",
+        "Esteja pronta na hora do recreio.",
+        "Eu estive na sala arrumando os livros."
+      ],
+      "porque": [
+        "Estou apresenta um fato no presente do indicativo.",
+        "Esteja expressa pedido ou orientação no modo imperativo.",
+        "Estive apresenta um fato concluído no pretérito perfeito do indicativo."
+      ],
+      "explicacao": "A forma 'estivesse' com 'Se' indica uma situação hipotética no modo subjuntivo. Isso difere da certeza do indicativo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma verbal ao tempo do indicativo correspondente:",
+      "pares": [
+        [
+          "ela tem",
+          "Presente"
+        ],
+        [
+          "ela teve",
+          "Pretérito perfeito"
+        ],
+        [
+          "ela tinha",
+          "Pretérito imperfeito"
+        ],
+        [
+          "ela terá",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "Comparar as formas do verbo 'ter' ajuda a identificar presente, pretérito e futuro no indicativo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q12",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo imperativo.",
+      "resposta": true,
+      "explicacao": "Correto. A forma 'Seja' expressa um conselho ou pedido no modo imperativo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Qual forma corresponde ao pretérito perfeito do indicativo para 'nós' no verbo 'ser'?",
+      "alternativas": [
+        "fomos",
+        "somos",
+        "seremos",
+        "éramos"
+      ],
+      "porque": [
+        "Somos é do presente do indicativo.",
+        "Seremos é do futuro do presente do indicativo.",
+        "Éramos é do pretérito imperfeito do indicativo."
+      ],
+      "explicacao": "A forma 'fomos' indica a 1ª pessoa do plural no pretérito perfeito do indicativo. Ela aponta para uma ação ou estado concluído."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Quando você ___ tempo livre, termine o desenho da tartaruga.",
+      "alternativas": [
+        "tiver",
+        "teve",
+        "tem"
+      ],
+      "explicacao": "Introduzida por 'Quando', a forma 'tiver' expressa uma condição futura no modo subjuntivo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q15",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao modo verbal destacado:",
+      "pares": [
+        [
+          "Nós somos amigos da mesma turma.",
+          "Indicativo"
+        ],
+        [
+          "Se nós fôssemos ao parque, levaríamos a bola.",
+          "Subjuntivo"
+        ],
+        [
+          "Não seja distraída durante a leitura.",
+          "Imperativo"
+        ]
+      ],
+      "explicacao": "Observar a intenção da frase ajuda a distinguir certeza no indicativo, hipótese no subjuntivo e orientação no imperativo."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Ela havia guardado os cadernos antes da chuva', 'havia' funciona como verbo auxiliar.",
+      "resposta": true,
+      "explicacao": "Sim. O verbo 'havia' acompanha o particípio 'guardado' para auxiliar a expressão do passado."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem do tempo verbal para 'eu' com o verbo estar: presente, pretérito perfeito e futuro do presente:",
+      "itens": [
+        "Eu estou na biblioteca agora.",
+        "Eu estive na biblioteca ontem.",
+        "Eu estarei na biblioteca amanhã."
+      ],
+      "explicacao": "A ordem segue o tempo da frase: presente ('estou'), pretérito perfeito ('estive') e futuro do presente ('estarei')."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q18",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Em qual alternativa o verbo aparece no modo subjuntivo com sentido de hipótese?",
+      "alternativas": [
+        "Se ela tivesse cuidado, não derrubaria o suco.",
+        "Ela teve cuidado ao pegar a jarra de suco.",
+        "Tenha cuidado ao pegar a jarra de suco.",
+        "Ela terá cuidado ao pegar a jarra de suco."
+      ],
+      "porque": [
+        "Teve apresenta um fato concluído no pretérito perfeito do indicativo.",
+        "Tenha expressa pedido ou conselho no modo imperativo.",
+        "Terá apresenta uma previsão no futuro do presente do indicativo."
+      ],
+      "explicacao": "A expressão 'Se ela tivesse cuidado' indica uma hipótese no pretérito imperfeito do subjuntivo. Isso mostra uma condição imaginada."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Ontem ___ muitas nuvens escuras antes de começar a garoa.",
+      "alternativas": [
+        "havia",
+        "há",
+        "haverá"
+      ],
+      "explicacao": "Como a frase fala de 'Ontem', a forma 'havia' indica o pretérito imperfeito do indicativo. Ela situa o cenário no passado."
+    },
+    {
+      "id": "lp-verbos-auxiliares-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as formas do verbo 'ter' para 'ela' na ordem do tempo no indicativo: presente, pretérito perfeito e futuro do presente:",
+      "itens": [
+        "tem",
+        "teve",
+        "terá"
+      ],
+      "explicacao": "A sequência segue a linha do tempo para 'ela': presente ('tem'), pretérito perfeito ('teve') e futuro ('terá')."
+    }
+  ]
+}
