@@ -1,0 +1,376 @@
+{
+  "id": "ma-medidas",
+  "materia": "matematica",
+  "titulo": "Medidas de tempo, massa, capacidade, temperatura e área",
+  "habilidades": [
+    "EF05MA19",
+    "EF05MA20",
+    "EF04MA22",
+    "EF04MA23"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos explorar tempo, massa, capacidade, temperatura e área na prática!",
+  "objetivos": [
+    "Vou aprender a ler intervalos de tempo em horas, minutos e segundos e calcular durações.",
+    "Vou aprender a usar unidades usuais de comprimento, massa, capacidade e temperatura em grau Celsius.",
+    "Vou aprender a comparar áreas e perímetros e perceber que eles podem variar de jeitos diferentes."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Intervalos de tempo no cotidiano",
+      "texto": "Medimos o **tempo** em horas, minutos e segundos para organizar tarefas do dia a dia. Sabemos que 1 hora tem 60 minutos e 1 minuto tem 60 segundos. Comparar o horário de início e o de término mostra quanto tempo durou uma atividade.",
+      "exemplo": "Se uma aula começa às 14h15 e termina às 14h50, ela dura 35 minutos."
+    },
+    {
+      "titulo": "Comprimento, massa e capacidade",
+      "texto": "Cada grandeza tem **unidades usuais** para medir o mundo ao redor. Usamos metro e centímetro para comprimento, quilograma e grama para massa, e litro e mililitro para capacidade. Converter entre essas unidades ajuda a resolver problemas de receitas, compras e viagens.",
+      "exemplo": "1 quilograma equivale a 1000 gramas e 1 litro equivale a 1000 mililitros."
+    },
+    {
+      "titulo": "Temperatura em grau Celsius",
+      "texto": "A **temperatura** mede o quão quente ou frio está um ambiente ou corpo, e a unidade usual no Brasil é o grau Celsius (°C). Podemos comparar temperaturas de cidades diferentes ou observar mudanças no clima e no aquecimento global. Números maiores em °C indicam temperatura mais alta.",
+      "exemplo": "28 °C é mais quente que 18 °C."
+    },
+    {
+      "titulo": "Área e perímetro podem variar",
+      "texto": "**Área** é a medida da superfície ocupada por uma figura, e **perímetro** é o contorno total em volta dela. Figuras com o mesmo perímetro podem ter áreas diferentes, e figuras com a mesma área podem ter perímetros diferentes. Investigar isso evita confundir contorno com superfície.",
+      "exemplo": "Um retângulo de 2 cm por 6 cm tem área de 12 cm²; um de 3 cm por 4 cm também tem área de 12 cm², mas perímetros diferentes."
+    },
+    {
+      "titulo": "Atenção à grandeza e à unidade",
+      "texto": "Antes de calcular, confira qual **grandeza** o problema está medindo e qual unidade aparece na resposta. Ler com calma evita somar horas com minutos sem converter ou confundir área com perímetro. Praticar esses passos traz segurança na prova.",
+      "exemplo": "Meia hora corresponde a 30 minutos e meio quilograma corresponde a 500 gramas."
+    }
+  ],
+  "fiqueDeOlho": [
+    "1 hora = 60 minutos; 1 minuto = 60 segundos.",
+    "1 kg = 1000 g e 1 L = 1000 mL.",
+    "Temperatura é medida em grau Celsius (°C); quanto maior o valor em °C, mais quente.",
+    "Área e perímetro são grandezas diferentes: perímetros iguais não garantem áreas iguais, e áreas iguais não garantem perímetros iguais."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Intervalo de tempo",
+      "significado": "Duração entre o início e o término de uma atividade, medida em horas, minutos e segundos."
+    },
+    {
+      "termo": "Grau Celsius (°C)",
+      "significado": "Unidade de medida usada para registrar e comparar temperaturas."
+    },
+    {
+      "termo": "Área",
+      "significado": "Medida da superfície de uma figura plana."
+    },
+    {
+      "termo": "Perímetro",
+      "significado": "Medida do contorno externo de uma figura plana."
+    }
+  ],
+  "resumao": [
+    "1 hora tem 60 minutos e 1 minuto tem 60 segundos.",
+    "1 kg equivale a 1000 g e 1 L equivale a 1000 mL.",
+    "A temperatura é medida em grau Celsius (°C).",
+    "Figuras com mesma área podem ter perímetros diferentes e vice-versa."
+  ],
+  "questoes": [
+    {
+      "id": "ma-medidas-q01",
+      "tipo": "multipla",
+      "habilidade": "EF04MA22",
+      "nivel": 1,
+      "enunciado": "Uma atividade começou às 9h10 e terminou às 9h45. Qual foi a duração da atividade?",
+      "alternativas": [
+        "35 minutos",
+        "55 minutos",
+        "25 minutos",
+        "45 minutos"
+      ],
+      "porque": [
+        "55 minutos soma os minutos em vez de calcular a diferença.",
+        "25 minutos erra a subtração de 45 menos 10.",
+        "45 minutos pega apenas o minuto final sem descontar 9h10."
+      ],
+      "explicacao": "De 9h10 até 9h45 passam-se 45 - 10 = 35 minutos.",
+      "dica": "Calcule a diferença entre o minuto final e o minuto inicial."
+    },
+    {
+      "id": "ma-medidas-q02",
+      "tipo": "vf",
+      "habilidade": "EF04MA23",
+      "nivel": 1,
+      "afirmacao": "A unidade de medida de temperatura associada ao grau Celsius é representada por °C.",
+      "resposta": true,
+      "explicacao": "Correto. O grau Celsius (°C) é a unidade usual para medir temperatura."
+    },
+    {
+      "id": "ma-medidas-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Um pacote de 2 quilogramas de arroz equivale a ___ gramas.",
+      "alternativas": [
+        "2000",
+        "200",
+        "20"
+      ],
+      "explicacao": "Como 1 kg tem 1000 g, 2 kg equivalem a 2 × 1000 = 2000 gramas."
+    },
+    {
+      "id": "ma-medidas-q04",
+      "tipo": "multipla",
+      "habilidade": "EF04MA23",
+      "nivel": 1,
+      "enunciado": "Em um dia de inverno, uma cidade marcou 12 °C de manhã e 21 °C à tarde. Em qual momento estava mais quente?",
+      "alternativas": [
+        "À tarde (21 °C)",
+        "De manhã (12 °C)",
+        "A temperatura ficou igual",
+        "Não é possível comparar"
+      ],
+      "porque": [
+        "12 °C é um valor menor que 21 °C, indicando temperatura mais baixa.",
+        "Os valores 12 °C e 21 °C são diferentes.",
+        "Ambos os registros estão na mesma unidade (°C), permitindo comparar."
+      ],
+      "explicacao": "21 °C é maior que 12 °C, portanto estava mais quente à tarde."
+    },
+    {
+      "id": "ma-medidas-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA20",
+      "nivel": 1,
+      "afirmacao": "Duas figuras com a mesma área podem ter perímetros diferentes.",
+      "resposta": true,
+      "explicacao": "Sim. Ter a mesma medida de superfície não significa ter o mesmo contorno."
+    },
+    {
+      "id": "ma-medidas-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Uma jarra com 1 litro de suco comporta ___ mililitros.",
+      "alternativas": [
+        "1000",
+        "100",
+        "10"
+      ],
+      "explicacao": "1 litro corresponde a 1000 mililitros (1000 mL)."
+    },
+    {
+      "id": "ma-medidas-q07",
+      "tipo": "multipla",
+      "habilidade": "EF04MA22",
+      "nivel": 1,
+      "enunciado": "Quantos minutos há em 1 hora e meia?",
+      "alternativas": [
+        "90 minutos",
+        "60 minutos",
+        "30 minutos",
+        "120 minutos"
+      ],
+      "porque": [
+        "60 minutos é apenas 1 hora.",
+        "30 minutos é apenas meia hora.",
+        "120 minutos corresponde a 2 horas."
+      ],
+      "explicacao": "1 hora tem 60 minutos e meia hora tem 30 minutos; somando, temos 90 minutos."
+    },
+    {
+      "id": "ma-medidas-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "afirmacao": "2 metros equivalem a 200 centímetros.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. Cada metro tem 100 centímetros, então 2 m = 200 cm."
+    },
+    {
+      "id": "ma-medidas-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF04MA22",
+      "nivel": 2,
+      "enunciado": "Um jogo começou às 15h30 e durou 50 minutos. Ele terminou às ___.",
+      "alternativas": [
+        "16h20",
+        "16h00",
+        "15h80"
+      ],
+      "explicacao": "De 15h30 até 16h00 passam-se 30 minutos; mais 20 minutos levam a 16h20."
+    },
+    {
+      "id": "ma-medidas-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA20",
+      "nivel": 2,
+      "enunciado": "O que significa concluir que figuras de perímetros iguais podem ter áreas diferentes?",
+      "alternativas": [
+        "Duas figuras podem ter o mesmo contorno total e ocupar espaços internos diferentes.",
+        "Duas figuras com mesmo contorno sempre têm a mesma superfície.",
+        "Perímetro e área são sempre o mesmo número.",
+        "A área depende apenas da cor da figura."
+      ],
+      "porque": [
+        "Figuras de mesmo perímetro podem ter áreas diferentes.",
+        "Perímetro mede o contorno e área mede a superfície.",
+        "A área mede a extensão da superfície, não a cor."
+      ],
+      "explicacao": "É possível montar figuras com o mesmo perímetro que ocupam áreas diferentes."
+    },
+    {
+      "id": "ma-medidas-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Ligue cada medida à sua equivalência:",
+      "pares": [
+        [
+          "1 kg",
+          "1000 g"
+        ],
+        [
+          "1 L",
+          "1000 mL"
+        ],
+        [
+          "1 m",
+          "100 cm"
+        ],
+        [
+          "1 hora",
+          "60 minutos"
+        ]
+      ],
+      "explicacao": "Conhecer as conversões mais comuns ajuda a resolver problemas de medidas."
+    },
+    {
+      "id": "ma-medidas-q12",
+      "tipo": "vf",
+      "habilidade": "EF04MA23",
+      "nivel": 2,
+      "afirmacao": "Comparar temperaturas de diferentes cidades em °C ajuda a perceber diferenças de clima.",
+      "resposta": true,
+      "explicacao": "Correto. O grau Celsius permite comparar temperaturas entre regiões e acompanhar mudanças climáticas."
+    },
+    {
+      "id": "ma-medidas-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Uma garrafa tem 1500 mL de água. Quantos litros e mililitros isso representa?",
+      "alternativas": [
+        "1 litro e 500 mililitros",
+        "15 litros",
+        "150 mililitros",
+        "5 litros"
+      ],
+      "porque": [
+        "15 litros seriam 15000 mL.",
+        "150 mililitros é menor que 1500 mL.",
+        "5 litros seriam 5000 mL."
+      ],
+      "explicacao": "1000 mL formam 1 litro e sobram 500 mL, resultando em 1 litro e 500 mililitros."
+    },
+    {
+      "id": "ma-medidas-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Meio quilograma de farinha corresponde a ___ gramas.",
+      "alternativas": [
+        "500",
+        "250",
+        "1000"
+      ],
+      "explicacao": "Metade de 1000 gramas é 500 gramas."
+    },
+    {
+      "id": "ma-medidas-q15",
+      "tipo": "ligar",
+      "habilidade": "EF04MA22",
+      "nivel": 2,
+      "enunciado": "Ligue cada intervalo de tempo à sua duração:",
+      "pares": [
+        [
+          "8h00 às 8h25",
+          "25 minutos"
+        ],
+        [
+          "10h15 às 11h15",
+          "1 hora"
+        ],
+        [
+          "1 minuto",
+          "60 segundos"
+        ]
+      ],
+      "explicacao": "Calcular a diferença entre início e fim mostra a duração exata de cada período."
+    },
+    {
+      "id": "ma-medidas-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA20",
+      "nivel": 2,
+      "afirmacao": "Se dois retângulos têm a mesma área, eles são obrigados a ter o mesmo perímetro.",
+      "resposta": false,
+      "explicacao": "Não. Figuras com a mesma área podem ter formatos e perímetros diferentes."
+    },
+    {
+      "id": "ma-medidas-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF04MA23",
+      "nivel": 3,
+      "enunciado": "Coloque as temperaturas em ordem crescente (da mais fria para a mais quente): 30 °C, 15 °C e 22 °C:",
+      "itens": [
+        "15 °C",
+        "22 °C",
+        "30 °C"
+      ],
+      "explicacao": "Em graus Celsius, 15 °C é a menor temperatura, seguida de 22 °C e depois de 30 °C."
+    },
+    {
+      "id": "ma-medidas-q18",
+      "tipo": "multipla",
+      "habilidade": "EF04MA22",
+      "nivel": 3,
+      "enunciado": "Uma leitura começou às 17h40 e terminou às 18h10. Quanto tempo durou a leitura?",
+      "alternativas": [
+        "30 minutos",
+        "70 minutos",
+        "20 minutos",
+        "40 minutos"
+      ],
+      "porque": [
+        "70 minutos soma os valores sem considerar a passagem de 17h40 para 18h10.",
+        "20 minutos conta apenas até 18h00, esquecendo os 10 minutos seguintes.",
+        "40 minutos erra a contagem do intervalo."
+      ],
+      "explicacao": "De 17h40 até 18h00 são 20 minutos, e de 18h00 até 18h10 são mais 10 minutos, totalizando 30 minutos."
+    },
+    {
+      "id": "ma-medidas-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Um recipiente com 2,5 litros de suco equivale a ___ mililitros.",
+      "alternativas": [
+        "2500",
+        "250",
+        "25000"
+      ],
+      "explicacao": "Multiplicamos 2,5 litros por 1000 para passar para mililitros: 2,5 × 1000 = 2500 mL."
+    },
+    {
+      "id": "ma-medidas-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Coloque as massas em ordem crescente (da menor para a maior): 1 kg, 250 g e 500 g:",
+      "itens": [
+        "250 g",
+        "500 g",
+        "1 kg"
+      ],
+      "explicacao": "250 g é menor que 500 g, que é menor que 1 kg (1000 g)."
+    }
+  ]
+}

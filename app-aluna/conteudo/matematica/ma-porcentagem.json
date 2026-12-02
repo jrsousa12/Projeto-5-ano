@@ -1,0 +1,382 @@
+{
+  "id": "ma-porcentagem",
+  "materia": "matematica",
+  "titulo": "Porcentagem",
+  "habilidades": [
+    "EF05MA06"
+  ],
+  "revisada": false,
+  "clau": "Oi, turma! Eu sou a Clau e hoje vamos conectar porcentagens como 10%, 25%, 50%, 75% e 100% às frações do dia a dia!",
+  "objetivos": [
+    "Vou aprender a associar 10%, 25%, 50%, 75% e 100% a frações e partes de um inteiro.",
+    "Vou aprender a calcular porcentagens usando cálculo mental, estratégias pessoais e calculadora.",
+    "Vou aprender a resolver situações de compras, descontos e economia no cotidiano."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que significa porcentagem",
+      "texto": "A **porcentagem** indica uma parte de cada cem, representada pelo símbolo %. Por exemplo, 100% representa o inteiro completo. Conhecer as porcentagens mais usadas ajuda a calcular valores com rapidez.",
+      "exemplo": "100% de 40 figurinhas é o total de 40 figurinhas."
+    },
+    {
+      "titulo": "50% é a metade e 25% é a quarta parte",
+      "texto": "Associar porcentagens a **frações** facilita muito as contas. 50% corresponde à metade (1/2), então dividimos por 2. Já 25% corresponde à quarta parte (1/4), então dividimos por 4.",
+      "exemplo": "50% de 30 é 15; 25% de 40 é 10."
+    },
+    {
+      "titulo": "10% é a décima parte e 75% é três quartos",
+      "texto": "Outra relação muito útil é que 10% corresponde à **décima parte** (1/10), achada dividindo por 10. Já 75% corresponde a **três quartos** (3/4): achamos 25% dividindo por 4 e multiplicamos por 3.",
+      "exemplo": "10% de 80 é 8; 75% de 20 é 3 × 5 = 15."
+    },
+    {
+      "titulo": "Cálculo mental e calculadora na educação financeira",
+      "texto": "Na **educação financeira**, usamos porcentagens em compras, preços e economia. Podemos usar cálculo mental, estratégias próprias ou a calculadora para conferir o resultado. Pensar se o valor é menor que o total ajuda a evitar erros.",
+      "exemplo": "Um desconto de 50% em um jogo de R$ 60,00 economiza R$ 30,00."
+    },
+    {
+      "titulo": "Combinando partes com facilidade",
+      "texto": "Podemos combinar **estratégias pessoais** para achar porcentagens. Como 50% é metade e 25% é a quarta parte, saber 10% também ajuda a calcular outras quantias. Praticar esses atalhos deixa a revisão mais segura.",
+      "exemplo": "10% de 120 é 12; 50% de 120 é 60."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Lembre-se: 10% = décima parte (1/10); 25% = quarta parte (1/4); 50% = metade (1/2); 75% = três quartos (3/4); 100% = inteiro.",
+    "Para achar 50%, divida por 2; para achar 10%, divida por 10.",
+    "Para achar 25%, divida por 4; para achar 75%, ache 1/4 e multiplique por 3.",
+    "Confira se a resposta faz sentido com o valor total da situação."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Porcentagem",
+      "significado": "Forma de indicar partes de um todo usando o símbolo %, ligada a frações e decimais."
+    },
+    {
+      "termo": "Metade (50%)",
+      "significado": "Porcentagem que corresponde à fração 1/2 e pode ser calculada dividindo por 2."
+    },
+    {
+      "termo": "Quarta parte (25%)",
+      "significado": "Porcentagem que corresponde à fração 1/4 e pode ser calculada dividindo por 4."
+    },
+    {
+      "termo": "Três quartos (75%)",
+      "significado": "Porcentagem que corresponde à fração 3/4, achada dividindo por 4 e multiplicando por 3."
+    },
+    {
+      "termo": "Décima parte (10%)",
+      "significado": "Porcentagem que corresponde à fração 1/10 e pode ser calculada dividindo por 10."
+    }
+  ],
+  "resumao": [
+    "10% é a décima parte (dividir por 10).",
+    "25% é a quarta parte (dividir por 4).",
+    "50% é a metade (dividir por 2).",
+    "75% é três quartos (dividir por 4 e multiplicar por 3).",
+    "100% é o inteiro completo."
+  ],
+  "questoes": [
+    {
+      "id": "ma-porcentagem-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "A porcentagem 50% corresponde a qual parte de um inteiro?",
+      "alternativas": [
+        "A metade (1/2)",
+        "A quarta parte (1/4)",
+        "A décima parte (1/10)",
+        "Três quartos (3/4)"
+      ],
+      "porque": [
+        "A quarta parte (1/4) corresponde a 25%.",
+        "A décima parte (1/10) corresponde a 10%.",
+        "Três quartos (3/4) corresponde a 75%."
+      ],
+      "explicacao": "50% equivale à metade do inteiro (1/2), calculada dividindo o valor por 2.",
+      "dica": "Pense na metade de 100%."
+    },
+    {
+      "id": "ma-porcentagem-q02",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "25% corresponde à quarta parte (1/4) de uma quantidade.",
+      "resposta": true,
+      "explicacao": "Correto. 25% é a quarta parte, encontrada dividindo a quantidade por 4."
+    },
+    {
+      "id": "ma-porcentagem-q03",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "A porcentagem 10% corresponde à ___ parte de um inteiro.",
+      "alternativas": [
+        "décima",
+        "metade",
+        "quarta"
+      ],
+      "explicacao": "10% corresponde à décima parte (1/10), obtida dividindo o total por 10."
+    },
+    {
+      "id": "ma-porcentagem-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "Quanto é 50% de 40?",
+      "alternativas": [
+        "20",
+        "10",
+        "30",
+        "40"
+      ],
+      "porque": [
+        "10 é 25% de 40, não 50%.",
+        "30 é 75% de 40, não 50%.",
+        "40 é 100% de 40, o total inteiro."
+      ],
+      "explicacao": "50% é a metade, então 50% de 40 é 40 ÷ 2 = 20."
+    },
+    {
+      "id": "ma-porcentagem-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "100% de uma quantidade representa o inteiro completo.",
+      "resposta": true,
+      "explicacao": "Sim. 100% indica o total inteiro daquela quantidade."
+    },
+    {
+      "id": "ma-porcentagem-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "10% de 90 é igual a ___.",
+      "alternativas": [
+        "9",
+        "45",
+        "18"
+      ],
+      "explicacao": "Para calcular 10% de 90, dividimos 90 por 10, obtendo 9."
+    },
+    {
+      "id": "ma-porcentagem-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "Qual fração representa 75%?",
+      "alternativas": [
+        "3/4",
+        "1/4",
+        "1/2",
+        "1/10"
+      ],
+      "porque": [
+        "1/4 representa 25%.",
+        "1/2 representa 50%.",
+        "1/10 representa 10%."
+      ],
+      "explicacao": "75% corresponde a três quartos (3/4) do inteiro."
+    },
+    {
+      "id": "ma-porcentagem-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "25% de 20 é igual a 5.",
+      "resposta": true,
+      "explicacao": "Verdadeiro. A quarta parte de 20 é 20 ÷ 4 = 5."
+    },
+    {
+      "id": "ma-porcentagem-q09",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "75% de 20 é igual a ___.",
+      "alternativas": [
+        "15",
+        "5",
+        "10"
+      ],
+      "explicacao": "25% de 20 é 5; multiplicando por 3 para ter 75% (3/4), obtemos 15."
+    },
+    {
+      "id": "ma-porcentagem-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Um livro custa R$ 60,00 e está com desconto de 50%. Qual é o valor do desconto?",
+      "alternativas": [
+        "R$ 30,00",
+        "R$ 15,00",
+        "R$ 6,00",
+        "R$ 45,00"
+      ],
+      "porque": [
+        "R$ 15,00 seria 25% de R$ 60,00.",
+        "R$ 6,00 seria 10% de R$ 60,00.",
+        "R$ 45,00 seria 75% de R$ 60,00."
+      ],
+      "explicacao": "50% é a metade: metade de R$ 60,00 é R$ 30,00 de desconto."
+    },
+    {
+      "id": "ma-porcentagem-q11",
+      "tipo": "ligar",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Ligue cada porcentagem à sua fração correspondente:",
+      "pares": [
+        [
+          "10%",
+          "1/10"
+        ],
+        [
+          "25%",
+          "1/4"
+        ],
+        [
+          "50%",
+          "1/2"
+        ],
+        [
+          "75%",
+          "3/4"
+        ]
+      ],
+      "explicacao": "Lembrar a relação entre porcentagens e frações facilita o cálculo mental."
+    },
+    {
+      "id": "ma-porcentagem-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "afirmacao": "Para achar 10% de 150, podemos dividir 150 por 10 e obter 15.",
+      "resposta": true,
+      "explicacao": "Correto. 10% é a décima parte, então 150 ÷ 10 = 15."
+    },
+    {
+      "id": "ma-porcentagem-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Em uma caixa há 80 adesivos e 25% são azuis. Quantos adesivos azuis há na caixa?",
+      "alternativas": [
+        "20",
+        "40",
+        "8",
+        "60"
+      ],
+      "porque": [
+        "40 seria 50% de 80.",
+        "8 seria 10% de 80.",
+        "60 seria 75% de 80."
+      ],
+      "explicacao": "25% é a quarta parte: 80 ÷ 4 = 20 adesivos azuis."
+    },
+    {
+      "id": "ma-porcentagem-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "50% de 100 reais corresponde a ___ reais.",
+      "alternativas": [
+        "50",
+        "25",
+        "75"
+      ],
+      "explicacao": "A metade de 100 reais é 50 reais."
+    },
+    {
+      "id": "ma-porcentagem-q15",
+      "tipo": "ligar",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Ligue cada cálculo de porcentagem de 40 ao seu resultado:",
+      "pares": [
+        [
+          "10% de 40",
+          "4"
+        ],
+        [
+          "25% de 40",
+          "10"
+        ],
+        [
+          "50% de 40",
+          "20"
+        ],
+        [
+          "75% de 40",
+          "30"
+        ]
+      ],
+      "explicacao": "Aplicar as frações 1/10, 1/4, 1/2 e 3/4 sobre 40 dá 4, 10, 20 e 30."
+    },
+    {
+      "id": "ma-porcentagem-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "afirmacao": "75% de uma quantidade é sempre menor que 50% da mesma quantidade.",
+      "resposta": false,
+      "explicacao": "Não. 75% (três quartos) é maior que 50% (metade) para qualquer quantidade positiva."
+    },
+    {
+      "id": "ma-porcentagem-q17",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Coloque em ordem crescente (do menor para o maior): 25% de 120, 50% de 120 e 75% de 120:",
+      "itens": [
+        "30",
+        "60",
+        "90"
+      ],
+      "explicacao": "25% de 120 é 30, 50% de 120 é 60 e 75% de 120 é 90."
+    },
+    {
+      "id": "ma-porcentagem-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Beatriz juntou R$ 200,00 e decidiu guardar 10% para um passeio. Quanto ela vai guardar?",
+      "alternativas": [
+        "R$ 20,00",
+        "R$ 50,00",
+        "R$ 100,00",
+        "R$ 150,00"
+      ],
+      "porque": [
+        "R$ 50,00 seria 25% de R$ 200,00.",
+        "R$ 100,00 seria 50% de R$ 200,00.",
+        "R$ 150,00 seria 75% de R$ 200,00."
+      ],
+      "explicacao": "10% de R$ 200,00 é a décima parte: 200 ÷ 10 = R$ 20,00."
+    },
+    {
+      "id": "ma-porcentagem-q19",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Se uma mochila de R$ 80,00 tem 25% de desconto, o desconto é de R$ ___.",
+      "alternativas": [
+        "20",
+        "40",
+        "60"
+      ],
+      "explicacao": "25% é a quarta parte: 80 ÷ 4 = R$ 20,00 de desconto."
+    },
+    {
+      "id": "ma-porcentagem-q20",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Coloque as porcentagens em ordem crescente de tamanho em relação ao inteiro: 10%, 50% e 100%:",
+      "itens": [
+        "10%",
+        "50%",
+        "100%"
+      ],
+      "explicacao": "10% (décima parte) é menor que 50% (metade), que é menor que 100% (inteiro)."
+    }
+  ]
+}
