@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: faf7423 -->
+<!-- ultimo-commit: 481be38 -->
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -49,3 +49,4 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 **Motores autorizados e feitos**: teste de navegador com índice simulado; aviso de V ou F no `validar.js`; `ciclo.js` com vários assuntos (`lib/blocos.js`, `lib/encaixe.js`, `lib/consertos.js`); `prompt-gemini.js --lote` (`lib/lote.js`); gancho `captura-gemini`; `situacao.js` prioriza a etapa em andamento. Testes guardados: `tests/ciclo.test.js` (19 testes no total).
 - 🔧 Dica de protocolo: respostas do Gemini são grandes; uma conversa por lote e `/clear` depois.
 - 🔧 Motor de registro criado (registro.js + lib/historico.js + lib/pendencias.js): fila única de pendências, próxima tarefa no topo do CLAUDE.md e do NOTAS.md, histórico com todos os commits; ligado ao preparar, ciclo, aprovar e PLANO
+- 📦 `481be38` Motor de registro: próxima tarefa no topo do CLAUDE.md e do NOTAS.md e HISTORICO.md com tudo o que muda
