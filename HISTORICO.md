@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c972f37 -->
+<!-- ultimo-commit: e802396 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -55,6 +55,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `6484fe7` Aprova lp-am-ao (q01 corrigida)
 - ✅ Resolvido: Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — Questões sorteadas ligadas na prática: cada rodada de Matemática traz até 3 com números novos (montarPraticaMista em motor/sessao.js; semente guardada na rodada); erradas voltam na revisão com números novos. Testes: motores e navegador.
 - 📦 `c972f37` Registro: 3 pontos de conteúdo conferidos
+- 📦 `e802396` Etapa 2: questões de Matemática com números sorteados na prática
+- ✅ Resolvido: Etapa 4: ilustrações de Ciências (prova em 14/12) — Ilustrações de Ciências: kit de peças (js/ilustracoes/kit.js: grupos, cadeia, tabela, desenhos SVG) + uma figura por cartão nos 4 assuntos (20 figuras), também no resumão impresso; teste no navegador
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

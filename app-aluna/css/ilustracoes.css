@@ -1,0 +1,37 @@
+/* Ilustrações das lições (peças de js/ilustracoes/kit.js). */
+.ilustra { margin: .8rem 0; padding: .7rem; background: #f3faf6; border: 2px dashed color-mix(in srgb, var(--cor, #3aa676) 45%, #fff); border-radius: 14px; }
+.ilustra figcaption { margin-top: .5rem; font-size: .92rem; font-weight: 700; color: var(--suave); text-align: center; }
+
+.bicho { display: inline-flex; flex-direction: column; align-items: center; min-width: 3.6rem; gap: .1rem; }
+.bicho b { font-size: 2.1rem; line-height: 1.1; font-weight: 400; }
+.bicho small { font-size: .78rem; font-weight: 700; text-align: center; line-height: 1.1; }
+.bicho .il-svg { width: 3.4rem; height: 2.6rem; }
+
+.il-grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: .5rem; }
+.il-grupo { background: #fff; border-radius: 12px; padding: .5rem; text-align: center; box-shadow: 0 2px 0 rgba(0,0,0,.06); }
+.il-grupo > strong { display: block; color: var(--cor, #3aa676); margin-bottom: .3rem; }
+.il-grupo p { margin: .35rem 0 0; font-size: .85rem; }
+.il-bichos { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .5rem; }
+
+.il-cadeia { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .2rem; }
+.il-elo { display: inline-flex; flex-direction: column; align-items: center; background: #fff; border-radius: 12px; padding: .35rem .4rem; max-width: 6.5rem; }
+.il-elo em { font-style: normal; font-size: .72rem; font-weight: 800; color: var(--cor, #3aa676); text-align: center; line-height: 1.1; margin-top: .15rem; }
+.il-seta { font-size: 1.6rem; font-weight: 900; color: var(--cor, #3aa676); }
+.il-volta { margin: .4rem 0 0; text-align: center; font-size: .88rem; font-weight: 700; }
+
+.il-desenhos { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; }
+.il-desenho { display: flex; flex-direction: column; align-items: center; max-width: 100%; flex: 1 1 9rem; }
+.il-desenho .il-svg { width: 100%; max-width: 16rem; height: auto; max-height: 8rem; }
+.il-desenho small { font-size: .85rem; font-weight: 700; text-align: center; }
+.il-svg text { font: 700 11px var(--fonte); fill: #6b5a3a; }
+
+.il-tabela { overflow-x: auto; }
+.il-tabela table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: .76rem; line-height: 1.25; background: #fff; }
+.il-tabela th, .il-tabela td { border: 1px solid var(--linha); padding: .25rem .3rem; overflow-wrap: anywhere; hyphens: auto; text-align: left; vertical-align: top; }
+.il-tabela thead th { background: var(--cor, #3aa676); color: #fff; }
+.il-tabela tbody th { font-size: .8rem; }
+
+@media print {
+  .ilustra { break-inside: avoid; background: none; }
+  .il-tabela thead th { color: #000; background: #eee; }
+}

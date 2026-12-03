@@ -4,6 +4,7 @@ import { clauFala } from '../clau.js';
 import { assunto, materiaDoAssunto, disponivel } from '../conteudo.js';
 import { cabecalho, barra, construindo } from '../comum.js';
 import { botaoOuvir, calar } from '../voz.js';
+import { ilustracao } from '../ilustracoes/index.js';
 
 function passos(a) {
   const lista = [{
@@ -13,7 +14,7 @@ function passos(a) {
   }];
   a.cartoes.forEach((c, i) => lista.push({
     titulo: `📖 ${c.titulo}`,
-    html: `<p class="texto">${md(c.texto)}</p>${c.exemplo ? `<div class="exemplo"><span>Exemplo</span>${md(c.exemplo)}</div>` : ''}`,
+    html: `<p class="texto">${md(c.texto)}</p>${ilustracao(a.id, i)}${c.exemplo ? `<div class="exemplo"><span>Exemplo</span>${md(c.exemplo)}</div>` : ''}`,
     ouvir: `${c.titulo}. ${c.texto} ${c.exemplo ? `Exemplo: ${c.exemplo}` : ''}`,
     rotulo: `Cartão ${i + 1} de ${a.cartoes.length}`,
   }));

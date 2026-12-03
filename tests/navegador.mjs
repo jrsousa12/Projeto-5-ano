@@ -125,6 +125,13 @@ try {
   await foto(p, '08-perfil');
   await p.goto(`${srv.url}/app-aluna/#imprimir/lp-pronomes-retos`);
   conferir(await p.locator('.folha h1').isVisible(), 'resumão para imprimir');
+  // Ilustrações de Ciências (etapa 4): figura no 1º cartão da lição e no resumão impresso.
+  await p.goto(`${srv.url}/app-aluna/#assunto/ci-vertebrados`);
+  await p.getByRole('button', { name: 'Próximo →' }).click();
+  conferir(await p.locator('.cartao-licao .ilustra svg').isVisible(), 'lição de Ciências com ilustração');
+  await p.goto(`${srv.url}/app-aluna/#imprimir/ci-cadeia-alimentar`);
+  await p.waitForSelector('.folha .ilustra');
+  conferir(await p.locator('.folha .ilustra').count() === 5, 'resumão de Ciências com as 5 ilustrações');
 
   // Matemática: a prática mistura 3 questões com números sorteados (motor/sorteio.js).
   await p.goto(`${srv.url}/app-aluna/#praticar/ma-quatro-operacoes`);

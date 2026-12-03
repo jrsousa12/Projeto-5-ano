@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
-- Etapa 4: ilustrações de Ciências (prova em 14/12)
+- Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
@@ -33,8 +33,8 @@ _Atualizado em 03/12._
 | 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | ✅ feito (02/12) | Sonnet |
 | 2 | Matemática: conteúdo do livro + conferidor de contas + questões sorteadas na prática (3 por rodada) | ✅ feito (03/12) | Opus |
 | 3 | História e Geografia: conteúdo reforçado com o material de sala (climas, Constituição e eleições) | ✅ feito (03/12) | Sonnet |
-| 4 | Ciências: conteúdo (feito) + ilustrações (falta) | 🔄 andamento | Sonnet |
-| 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
+| 4 | Ciências: conteúdo + ilustrações (20 figuras, kit de peças) | ✅ feito (03/12) | Sonnet |
+| 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | 🔄 andamento | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
