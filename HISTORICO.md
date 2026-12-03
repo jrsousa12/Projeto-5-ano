@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 20ad969 -->
+<!-- ultimo-commit: ba55b10 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -63,6 +63,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Ciências: ilustrações do projeto Animais (8º ano) no lugar dos emojis: 36 imagens WebP (748 KB) em app-aluna/img/ciencias/; ficaram os esquemas em SVG (coluna vertebral, lesma) e emojis só onde não há ilustração (Sol, plantas, boi, ser humano)
 - 📦 `42c16a0` Registro: histórico atualizado
 - 📦 `20ad969` Ciências: ilustrações do projeto Animais nas lições
+- 📦 `ba55b10` Registro: histórico atualizado
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
