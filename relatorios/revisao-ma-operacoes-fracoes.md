@@ -3,184 +3,188 @@
 - id: `ma-operacoes-fracoes` · matéria: matematica · habilidades: EF06MA10, EF06MA09, EF05MA04
 - Situação: 🔎 aguardando revisão · 20 questões
 
-> Clau: Oi, turma! Eu sou a Clau e hoje vamos somar, subtrair e achar frações de quantidades com muita alegria!
+> Clau: Oi, estrela da matemática! A Clau chegou para mostrar como somar, subtrair e multiplicar frações sem complicação!
 
 ## O que vou aprender
-- Vou aprender a somar e subtrair frações com denominadores iguais e equivalentes.
-- Vou aprender a encontrar frações equivalentes para facilitar contas de frações.
-- Vou aprender a calcular a fração de uma quantidade no dia a dia.
+- Vou aprender a somar e subtrair frações que têm o mesmo denominador.
+- Vou aprender a descobrir quanto falta para completar o inteiro em uma subtração de frações.
+- Vou aprender a multiplicar uma fração por um número natural e entender o significado da palavra de.
 
 ## Cartões
-1. **Somando e subtraindo com mesmo denominador**: Quando duas frações têm o mesmo **denominador**, mantemos o número de baixo e somamos ou subtraímos apenas os numeradores. Denominador é o número de partes iguais em que o inteiro foi dividido, e numerador é o número de partes consideradas. Essa regra vale para frações positivas no dia a dia.
-   - Exemplo: 2/5 + 1/5 = 3/5 e 4/6 - 1/6 = 3/6.
-2. **Frações equivalentes nas contas**: As **frações equivalentes** representam a mesma quantidade com números diferentes. Multiplicar ou dividir o numerador e o denominador pelo mesmo número diferente de zero cria uma fração equivalente. Usar frações equivalentes ajuda a deixar os denominadores iguais antes de somar ou subtrair.
-   - Exemplo: 1/2 é equivalente a 2/4, então 2/4 + 1/4 = 3/4.
-3. **Fração de uma quantidade**: Calcular a **fração de uma quantidade** significa descobrir quanto vale aquela parte de um grupo ou inteiro. Dividimos a quantidade total pelo denominador e multiplicamos o resultado pelo numerador. Em problemas com números naturais, o resultado costuma ser um número natural.
-   - Exemplo: 1/3 de 12 figurinhas: 12 ÷ 3 = 4 figurinhas.
-4. **Mais de uma parte de uma quantidade**: Quando o numerador é maior que 1, primeiro achamos **uma parte** dividindo pelo denominador. Depois multiplicamos essa parte pelo numerador para ter o total pedido. Conferir a conta passo a passo evita erros na prova.
-   - Exemplo: 2/5 de 20 balas: 20 ÷ 5 = 4 balas por parte, e 2 × 4 = 8 balas.
-5. **Resolvendo problemas com atenção**: Em cada **problema**, observe se a situação pede juntar partes, tirar partes ou calcular a fração de um total. Ler os números com calma garante escolher a estratégia certa. Com ou sem calculadora, entender o significado da fração é o mais importante.
-   - Exemplo: Se Marina leu 1/4 de um livro de 40 páginas, ela leu 40 ÷ 4 = 10 páginas.
+1. **Adição de frações com mesmo denominador**: Quando duas frações têm o **mesmo denominador**, para somá-las basta somar os **numeradores** e manter o **denominador** igual. Fazemos isso porque todas as partes têm o mesmo tamanho.
+   - Exemplo: Bento pintou 5/8 de um lote de 8 vasos de manhã e 2/8 à tarde; somando, pintou 5/8 + 2/8 = 7/8 do lote.
+2. **Subtração de frações e o inteiro completo**: Na **subtração de frações** com o mesmo denominador, subtraímos os numeradores e mantemos o denominador. Quando queremos saber quanto falta para terminar algo, representamos o inteiro completo com numerador e denominador iguais.
+   - Exemplo: Como o lote inteiro de 8 vasos é 8/8 e Bento já pintou 7/8, ainda falta pintar 8/8 − 7/8 = 1/8 do lote.
+3. **Multiplicação de fração por número natural**: Multiplicar uma fração por um **número natural** é o mesmo que somar essa fração várias vezes seguidas. Na prática, multiplicamos apenas o **numerador** pelo número natural e mantemos o denominador.
+   - Exemplo: Três amigos comeram 2/8 de um melão cada um; juntos comeram 3 × 2/8 = 2/8 + 2/8 + 2/8 = 6/8 do melão.
+4. **Fração de um número natural**: Em problemas como calcular 1/2 de 3, a palavra **de** significa multiplicação (vezes). Multiplicamos a fração pelo número natural e, quando o numerador passa do denominador, podemos escrever também como inteiro e fração.
+   - Exemplo: Igor precisa de 1/2 de 3 tábuas, ou seja, 1/2 × 3 = 1/2 + 1/2 + 1/2 = 3/2, que também é 1 1/2 (um inteiro e meio) de tábua.
 
 ## Fique de olho
-- Na adição e na subtração de frações de mesmo denominador, não some os denominadores.
-- Troque frações por equivalentes quando precisar igualar os denominadores.
-- Para achar a fração de uma quantidade, divida pelo número de baixo e multiplique pelo de cima.
-- Leia com atenção se a pergunta quer a parte usada ou a parte que sobrou.
+- Na adição e na subtração de frações com o mesmo denominador, nunca some nem subtraia os números de baixo.
+- Na multiplicação de fração por número natural, multiplique só o número de cima (numerador) e repita o de baixo (denominador).
+- Quando o problema pedir quanto falta do total, lembre que 1 inteiro tem numerador e denominador iguais, como 6/6, 8/8 ou 10/10.
 
 ## Palavras-chave
-- **Denominador**: Número de baixo da fração que indica em quantas partes iguais o inteiro foi dividido.
-- **Frações equivalentes**: Frações diferentes que representam a mesma quantidade ou parte do inteiro.
-- **Fração de uma quantidade**: Valor correspondente a uma parte de um conjunto ou total, achado por divisão e multiplicação.
-- **Numerador**: Número de cima da fração que indica quantas partes estão sendo consideradas.
+- **Mesmo denominador**: Frações que têm o número de baixo igual, representando partes do mesmo tamanho.
+- **Inteiro completo**: Fração em que o numerador é igual ao denominador, como 8/8.
+- **Multiplicação por natural**: Repetir a soma de uma fração várias vezes, multiplicando só o numerador.
+- **Um inteiro e meio**: Quantidade escrita como 1 1/2, equivalente à fração 3/2.
 
 ## Resumão
-- Com denominadores iguais, somamos ou subtraímos os numeradores e mantemos o denominador.
-- Frações equivalentes mostram a mesma quantidade, como 1/2 e 2/4.
-- Para calcular a fração de uma quantidade, divida pelo denominador e multiplique pelo numerador.
-- 1/4 de 20 é 5, pois 20 ÷ 4 = 5.
+- Para somar frações de mesmo denominador, somamos os numeradores e mantemos o denominador.
+- Para subtrair frações de mesmo denominador, subtraímos os numeradores e mantemos o denominador.
+- O todo inteiro é representado por uma fração de numerador igual ao denominador, como 8/8.
+- Multiplicar uma fração por um número natural é somar a fração várias vezes, multiplicando só o numerador.
+- Nos problemas, a palavra de significa vezes, como em 1/2 de 3 = 1/2 × 3 = 3/2 ou 1 1/2.
 
 ## Questões
 
 ### 1. Múltipla escolha · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q01`
-Qual é o resultado de 2/7 + 3/7?
-- ✅ 5/7
-- ◻️ 5/14 — _5/14 somou os denominadores 7 + 7, o que não deve ser feito._
-- ◻️ 1/7 — _1/7 subtraiu os numeradores em vez de somar._
-- ◻️ 6/7 — _6/7 somou 1 a mais no numerador._
-- **Gabarito:** 5/7
-- **Explicação:** Como os denominadores são iguais (7), somamos os numeradores 2 + 3 = 5 e mantemos o 7, obtendo 5/7.
-- **Dica:** Some apenas os números de cima e repita o número de baixo.
+Para somar duas frações que têm o mesmo denominador, o que fazemos?
+- ✅ Somamos os numeradores e mantemos o denominador
+- ◻️ Somamos os numeradores e também os denominadores — _Os denominadores nunca devem ser somados nesse tipo de conta._
+- ◻️ Multiplicamos os numeradores e mantemos o denominador — _Na adição não multiplicamos os numeradores._
+- ◻️ Mantemos os numeradores e somamos os denominadores — _O denominador é que deve ser mantido igual._
+- **Gabarito:** Somamos os numeradores e mantemos o denominador
+- **Explicação:** Quando os denominadores são iguais, mantemos o denominador e somamos apenas os numeradores.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q02`
-A subtração 5/6 - 2/6 é igual a 3/12.
+Na conta 2/7 + 3/7, o resultado correto é 5/14, porque somamos os números de cima e os de baixo.
 - **Gabarito:** Falso
-- **Explicação:** Falso. Com denominadores iguais, mantemos o 6: 5/6 - 2/6 = 3/6.
+- **Explicação:** É falso, porque mantemos o denominador 7 e somamos só os numeradores, obtendo 5/7.
 
-### 3. Completar · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q03`
-Um quarto de 20 maçãs é igual a ___ maçãs.
-- ✅ 5
-- ◻️ 4
-- ◻️ 15
-- **Gabarito:** 5
-- **Explicação:** Para achar 1/4 de 20, dividimos 20 por 4 e encontramos 5 maçãs.
+### 3. Múltipla escolha · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q03`
+Júlia ganhou uma barra de chocolate dividida em 6 quadradinhos iguais. Ela comeu 2/6 de manhã e 3/6 à tarde. Que fração da barra ela comeu ao todo?
+- ✅ 5/6
+- ◻️ 5/12 — _Não devemos somar os denominadores 6 + 6._
+- ◻️ 1/6 — _1/6 é o que ainda sobrou da barra, não o que ela comeu._
+- ◻️ 6/6 — _6/6 seria a barra inteira, mas 2 + 3 = 5._
+- **Gabarito:** 5/6
+- **Explicação:** Somando as partes comidas, temos 2/6 + 3/6 = 5/6 da barra de chocolate.
 
-### 4. Múltipla escolha · nível 1 · EF05MA04 · `ma-operacoes-fracoes-q04`
-Qual fração é equivalente a 1/2?
-- ✅ 2/4
-- ◻️ 1/4 — _1/4 é a metade de 1/2, não equivalente._
-- ◻️ 3/2 — _3/2 é maior que 1 inteiro, diferente de 1/2._
-- ◻️ 2/3 — _2/3 não representa a mesma parte que 1/2._
-- **Gabarito:** 2/4
-- **Explicação:** Multiplicando numerador e denominador de 1/2 por 2, obtemos 2/4, que é equivalente a 1/2.
+### 4. Completar · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q04`
+Um bolo inteiro dividido em 8 fatias iguais pode ser representado pela fração ___.
+- ✅ 8/8
+- ◻️ 1/8
+- ◻️ 8/1
+- ◻️ 4/8
+- **Gabarito:** 8/8
+- **Explicação:** Quando pegamos todas as 8 fatias de um bolo dividido em 8 partes, temos o inteiro 8/8.
 
-### 5. Verdadeiro ou falso · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q05`
-A terça parte (1/3) de 15 lápis é 3 lápis.
-- **Gabarito:** Falso
-- **Explicação:** Falso. Dividindo 15 por 3, cada parte tem 5 lápis.
-
-### 6. Completar · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q06`
-Na conta 1/5 + 3/5, o resultado é ___.
-- ✅ 4/5
-- ◻️ 4/10
-- ◻️ 2/5
-- **Gabarito:** 4/5
-- **Explicação:** Somamos os numeradores 1 + 3 = 4 e conservamos o denominador 5, formando 4/5.
-
-### 7. Múltipla escolha · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q07`
-Laura tinha 18 figurinhas e deu 1/3 delas para a irmã. Quantas figurinhas ela deu?
-- ✅ 6
-- ◻️ 3 — _3 é o denominador da fração, não a quantidade de figurinhas._
-- ◻️ 12 — _12 é o que sobrou (2/3 de 18), não o que ela deu._
-- ◻️ 9 — _9 seria a metade de 18, não um terço._
-- **Gabarito:** 6
-- **Explicação:** Calculamos 1/3 de 18 fazendo 18 ÷ 3 = 6 figurinhas.
-
-### 8. Verdadeiro ou falso · nível 1 · EF05MA04 · `ma-operacoes-fracoes-q08`
-As frações 2/6 e 1/3 são equivalentes.
+### 5. Verdadeiro ou falso · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q05`
+Para calcular 7/9 − 2/9, subtraímos os numeradores e mantemos o denominador, obtendo 5/9.
 - **Gabarito:** Verdadeiro
-- **Explicação:** Verdadeiro. Dividindo 2 e 6 por 2, chegamos a 1/3.
+- **Explicação:** Está correto, pois 7 − 2 = 5 e o denominador 9 continua igual.
 
-### 9. Completar · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q09`
-Dois quintos (2/5) de 25 bolinhas correspondem a ___ bolinhas.
-- ✅ 10
-- ◻️ 5
-- ◻️ 15
-- **Gabarito:** 10
-- **Explicação:** Primeiro achamos 1/5 de 25: 25 ÷ 5 = 5. Depois multiplicamos por 2: 2 × 5 = 10 bolinhas.
+### 6. Múltipla escolha · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q06`
+Qual adição representa a multiplicação 3 × 1/5?
+- ✅ 1/5 + 1/5 + 1/5
+- ◻️ 3/5 + 3/5 — _3/5 + 3/5 daria 6/5, que corresponde a 2 × 3/5._
+- ◻️ 1/5 + 3/5 — _1/5 + 3/5 daria 4/5, não 3/5._
+- ◻️ 1/3 + 1/3 + 1/3 — _1/3 + 1/3 + 1/3 representa 3 × 1/3._
+- **Gabarito:** 1/5 + 1/5 + 1/5
+- **Explicação:** Multiplicar 3 × 1/5 significa somar a fração 1/5 três vezes, resultando em 3/5.
 
-### 10. Múltipla escolha · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q10`
-Qual é o resultado de 1/2 + 1/4?
-- ✅ 3/4
-- ◻️ 2/6 — _2/6 somou numeradores e denominadores separadamente sem equivalência._
-- ◻️ 1/4 — _1/4 é apenas uma das parcelas._
-- ◻️ 1/2 — _1/2 é apenas a primeira parcela._
-- **Gabarito:** 3/4
-- **Explicação:** Trocamos 1/2 por sua equivalente 2/4 e somamos: 2/4 + 1/4 = 3/4.
-
-### 11. Ligar · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q11`
-Ligue cada fração de quantidade ao seu valor numérico:
-- **Gabarito:** 1/2 de 16 → 8 · 1/4 de 12 → 3 · 1/5 de 30 → 6 · 2/3 de 15 → 10
-- **Explicação:** Dividir pelo denominador e multiplicar pelo numerador dá o valor exato de cada parte.
-
-### 12. Verdadeiro ou falso · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q12`
-Na conta 3/4 - 1/4, o resultado é 2/8.
+### 7. Verdadeiro ou falso · nível 1 · EF06MA09 · `ma-operacoes-fracoes-q07`
+Para multiplicar 4 × 2/9, devemos multiplicar o 4 pelo numerador 2 e também pelo denominador 9.
 - **Gabarito:** Falso
-- **Explicação:** Falso. Mantemos o denominador: 3/4 - 1/4 = 2/4, que equivale a 1/2.
+- **Explicação:** É falso, pois multiplicamos o número natural apenas pelo numerador (4 × 2 = 8) e mantemos o denominador 9, obtendo 8/9.
 
-### 13. Múltipla escolha · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q13`
-Uma jarra tem 24 copos de capacidade e está com 3/4 preenchida. Quantos copos de água há na jarra?
-- ✅ 18
-- ◻️ 6 — _6 é apenas 1/4 de 24._
-- ◻️ 8 — _8 seria 1/3 de 24._
-- ◻️ 12 — _12 é a metade (2/4) de 24._
-- **Gabarito:** 18
-- **Explicação:** Um quarto de 24 é 24 ÷ 4 = 6 copos; três quartos são 3 × 6 = 18 copos.
+### 8. Ligar · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q08`
+Ligue cada adição ou subtração ao seu resultado.
+- **Gabarito:** 1/5 + 2/5 → 3/5 · 4/7 − 1/7 → 3/7 · 2/9 + 5/9 → 7/9 · 6/8 − 2/8 → 4/8
+- **Explicação:** Em todas essas contas, mantemos o denominador e somamos ou subtraímos apenas os numeradores.
 
-### 14. Completar · nível 2 · EF05MA04 · `ma-operacoes-fracoes-q14`
-A fração 2/5 é equivalente a ___.
-- ✅ 4/10
-- ◻️ 3/10
-- ◻️ 5/2
-- **Gabarito:** 4/10
-- **Explicação:** Multiplicando numerador e denominador de 2/5 por 2, obtemos 4/10.
+### 9. Múltipla escolha · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q09`
+Rafael está montando um álbum com 10 figurinhas. Ele colou 4/10 ontem e 3/10 hoje. Que fração do álbum ainda falta completar?
+- ✅ 3/10
+- ◻️ 7/10 — _7/10 é o total que ele já colou, não o que falta._
+- ◻️ 1/10 — _10/10 − 7/10 dá 3/10, não 1/10._
+- ◻️ 6/10 — _6/10 seria se ele tivesse colado apenas 4/10._
+- **Gabarito:** 3/10
+- **Explicação:** Rafael já colou 4/10 + 3/10 = 7/10; como o álbum inteiro é 10/10, falta 10/10 − 7/10 = 3/10.
+- **Dica:** Primeiro some o que ele já colou e depois tire esse valor de 10/10.
 
-### 15. Ligar · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q15`
-Ligue cada operação com frações ao seu resultado:
-- **Gabarito:** 1/6 + 4/6 → 5/6 · 7/8 - 3/8 → 4/8 · 2/4 + 1/4 → 3/4
-- **Explicação:** Com denominadores iguais, operamos os numeradores e mantemos o denominador.
+### 10. Múltipla escolha · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q10`
+Uma pizza foi cortada em 8 fatias iguais. Quatro amigas comeram 1 fatia cada uma, ou seja, 1/8 da pizza cada. Que fração da pizza elas comeram juntas?
+- ✅ 4/8
+- ◻️ 4/32 — _Não multiplicamos o denominador 8 por 4._
+- ◻️ 5/8 — _4 × 1 = 4, então o numerador fica 4, não 5._
+- ◻️ 1/8 — _1/8 é a quantidade que apenas uma amiga comeu._
+- **Gabarito:** 4/8
+- **Explicação:** Como são 4 amigas comendo 1/8 cada uma, fazemos 4 × 1/8 = 1/8 + 1/8 + 1/8 + 1/8 = 4/8.
 
-### 16. Verdadeiro ou falso · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q16`
-Para calcular 3/5 de 10, podemos dividir 10 por 5 (dá 2) e multiplicar por 3 (dá 6).
+### 11. Completar · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q11`
+Completando a multiplicação 5 × 1/7, encontramos a fração ___.
+- ✅ 5/7
+- ◻️ 5/35
+- ◻️ 6/7
+- ◻️ 1/35
+- **Gabarito:** 5/7
+- **Explicação:** Multiplicamos 5 pelo numerador 1 e mantemos o denominador 7, chegando a 5/7.
+
+### 12. Verdadeiro ou falso · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q12`
+Na matemática, calcular 1/2 de 3 é o mesmo que fazer 1/2 × 3, que dá 3/2.
 - **Gabarito:** Verdadeiro
-- **Explicação:** Sim. 10 ÷ 5 = 2 e 2 × 3 = 6.
+- **Explicação:** Está correto, porque o termo de indica multiplicação, e 1/2 × 3 = 1/2 + 1/2 + 1/2 = 3/2.
 
-### 17. Ordenar · nível 3 · EF06MA09 · `ma-operacoes-fracoes-q17`
-Coloque em ordem os passos para calcular a fração de uma quantidade:
-- **Gabarito:** Identifique a quantidade total e a fração pedida. → Divida a quantidade total pelo denominador da fração. → Multiplique o resultado pelo numerador da fração.
-- **Explicação:** Dividir pelo denominador acha uma parte e multiplicar pelo numerador encontra a quantidade desejada.
+### 13. Ligar · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q13`
+Ligue cada multiplicação ao resultado correto.
+- **Gabarito:** 2 × 3/8 → 6/8 · 3 × 2/7 → 6/7 · 4 × 1/5 → 4/5 · 5 × 1/6 → 5/6
+- **Explicação:** Multiplicando o número natural pelo numerador de cada fração e mantendo o denominador, encontramos esses resultados.
+
+### 14. Múltipla escolha · nível 2 · EF05MA04 · `ma-operacoes-fracoes-q14`
+A fração 3/2 de uma tábua é equivalente a:
+- ✅ 1 1/2 (um inteiro e meio)
+- ◻️ 2 1/2 (dois inteiros e meio) — _Dois inteiros e meio equivalem a 5/2._
+- ◻️ 1 1/3 (um inteiro e um terço) — _Um inteiro e um terço equivale a 4/3._
+- ◻️ 3 inteiros — _3 inteiros equivalem a 6/2._
+- **Gabarito:** 1 1/2 (um inteiro e meio)
+- **Explicação:** Como 2/2 formam 1 inteiro, 3/2 é igual a 2/2 + 1/2, ou seja, 1 1/2.
+
+### 15. Verdadeiro ou falso · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q15`
+Se Ana leu 3/8 de um livro e depois leu mais 4/8, ela já leu o livro inteiro (8/8).
+- **Gabarito:** Falso
+- **Explicação:** É falso, porque 3/8 + 4/8 = 7/8, então ainda falta 1/8 para completar 8/8.
+
+### 16. Ordenar · nível 2 · EF06MA10 · `ma-operacoes-fracoes-q16`
+Ordene os resultados das contas abaixo do menor para o maior.
+- **Gabarito:** 5/9 − 3/9 → 1/9 + 3/9 → 8/9 − 2/9 → 5/9 + 3/9
+- **Explicação:** Os resultados são 2/9, 4/9, 6/9 e 8/9, ficando exatamente nessa ordem crescente.
+
+### 17. Múltipla escolha · nível 3 · EF06MA09 · `ma-operacoes-fracoes-q17`
+Davi tem 5 fitas do mesmo tamanho e vai usar 1/2 de cada fita para fazer laços. Que fração de fita ele usará ao todo?
+- ✅ 5/2, ou 2 1/2 de fita
+- ◻️ 5/10 de fita — _Não multiplicamos o denominador 2 por 5._
+- ◻️ 1/10 de fita — _1/10 seria muito menos que uma única metade._
+- ◻️ 3/2 de fita — _3/2 seria o resultado para 3 fitas, e não 5._
+- **Gabarito:** 5/2, ou 2 1/2 de fita
+- **Explicação:** Calculamos 1/2 de 5, que é 1/2 × 5 = 5/2; como 4/2 formam 2 inteiros, 5/2 equivale a 2 1/2 de fita.
+- **Dica:** Lembre que 1/2 de 5 é o mesmo que 1/2 × 5.
 
 ### 18. Múltipla escolha · nível 3 · EF06MA10 · `ma-operacoes-fracoes-q18`
-Rafael pintou 1/4 de um painel de manhã e 2/4 à tarde. Que fração do painel ele pintou ao todo?
-- ✅ 3/4
-- ◻️ 1/4 — _1/4 mostra apenas o que foi pintado de manhã._
-- ◻️ 2/4 — _2/4 mostra apenas o que foi pintado à tarde._
-- ◻️ 4/4 — _4/4 seria o painel inteiro, mas ele pintou 3 partes de 4._
-- **Gabarito:** 3/4
-- **Explicação:** Somamos 1/4 + 2/4 = 3/4 do painel.
+Uma jarra estava cheia de suco (12/12). No lanche, as meninas beberam 5/12 pela manhã e 4/12 à tarde. Quanto suco ainda sobrou na jarra?
+- ✅ 3/12
+- ◻️ 9/12 — _9/12 foi a quantidade que elas beberam ao todo._
+- ◻️ 1/12 — _12/12 − 9/12 resulta em 3/12, não 1/12._
+- ◻️ 7/12 — _7/12 seria se tivessem bebido apenas 5/12._
+- **Gabarito:** 3/12
+- **Explicação:** Elas beberam 5/12 + 4/12 = 9/12, e tirando do total 12/12 − 9/12, sobram 3/12 na jarra.
 
-### 19. Completar · nível 3 · EF06MA10 · `ma-operacoes-fracoes-q19`
-Sobraram 5/8 de uma torta e Ana comeu 2/8 da torta. Agora sobrou ___ da torta.
-- ✅ 3/8
-- ◻️ 7/8
-- ◻️ 2/8
-- **Gabarito:** 3/8
-- **Explicação:** Subtraímos 5/8 - 2/8 = 3/8 da torta.
+### 19. Completar · nível 3 · EF06MA09 · `ma-operacoes-fracoes-q19`
+Se três cachorrinhos bebem 2/7 de litro de água cada um por dia, juntos eles bebem ___ de litro por dia.
+- ✅ 6/7
+- ◻️ 6/21
+- ◻️ 5/7
+- ◻️ 2/21
+- **Gabarito:** 6/7
+- **Explicação:** Fazendo 3 × 2/7 = 2/7 + 2/7 + 2/7, encontramos 6/7 de litro por dia.
 
-### 20. Ordenar · nível 3 · EF06MA09 · `ma-operacoes-fracoes-q20`
-Coloque os valores em ordem crescente: 1/4 de 20, 1/2 de 20 e 3/4 de 20:
-- **Gabarito:** 5 → 10 → 15
-- **Explicação:** 1/4 de 20 é 5; 1/2 de 20 é 10; e 3/4 de 20 é 15. Em ordem crescente: 5, 10 e 15.
+### 20. Verdadeiro ou falso · nível 3 · EF05MA04 · `ma-operacoes-fracoes-q20`
+Quando duas amigas comem 2/4 e 4/8 de duas tortas do mesmo tamanho, elas comeram quantidades equivalentes, pois 2/4 = 4/8.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Está correto, pois multiplicando 2/4 por 2 em cima e embaixo obtemos a fração equivalente 4/8.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-operacoes-fracoes`

@@ -3,10 +3,19 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: d633fbd -->
+<!-- ultimo-commit: d8a68bf -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
+- 📦 `7e78aec` Gera lote 6 de prompts (ge-climas-brasil e hi-constituicao)
+- 📦 `4bc88b6` Transcreve páginas do livro de Matemática (4 assuntos) sem nomes
+- 📦 `c992dd7` Matemática: regra de usar somente o conteúdo das páginas; gera lotes 7 e 8
+- 📦 `29a98e8` Matemática: pode complementar só com anos iniciais; regera lotes 9 e 10
+- 📦 `d8a68bf` Matemática: corrige lista do que não usar e regera lotes 11 e 12
+- 📥 Importado do Gemini: ma-operacoes-fracoes (20 questões)
+- 📥 Importado do Gemini: ma-comparar-fracoes (20 questões)
+- 📥 Importado do Gemini: ma-quatro-operacoes (20 questões)
+- 📥 Importado do Gemini: ma-medidas (20 questões)
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
@@ -69,3 +78,4 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Removidas as matérias Arte e Ensino Religioso (pedido do dono)
 - 📦 `d633fbd` Remove as matérias Arte e Ensino Religioso
 - 🔧 Faixa 'Instalar o app' aparece logo ao abrir o link (Android: botão; iPhone: instrução), dispensável por 3 dias
+- 📦 `2b1d7a4` Faixa de instalação do app logo ao abrir o link

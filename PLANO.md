@@ -8,7 +8,7 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 02/12._
+_Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
 - Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)
@@ -17,11 +17,11 @@ _Atualizado em 02/12._
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 5 dia(s) | 14 de 14 |
-| 08/12 | Matemática | 6 dia(s) | 5 de 5 |
-| 10/12 | História | 8 dia(s) | 1 de 1 |
-| 10/12 | Geografia | 8 dia(s) | 1 de 1 |
-| 14/12 | Ciências | 12 dia(s) | 4 de 4 |
+| 07/12 | Língua Portuguesa | 4 dia(s) | 14 de 14 |
+| 08/12 | Matemática | 5 dia(s) | 1 de 5 |
+| 10/12 | História | 7 dia(s) | 1 de 1 |
+| 10/12 | Geografia | 7 dia(s) | 1 de 1 |
+| 14/12 | Ciências | 11 dia(s) | 4 de 4 |
 
 ### Etapas
 | # | Etapa | Situação | Modelo |
@@ -37,10 +37,10 @@ _Atualizado em 02/12._
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
+### Conteúdo (22 no app · 4 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
 - **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (20 q.) · ✅ Verbos da 1ª conjugação (-AR) (20 q.) · ✅ Verbos da 2ª conjugação (-ER) (20 q.) · ✅ Verbos da 3ª conjugação (-IR) (20 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (20 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
-- **Matemática**: ✅ As 4 operações (20 q.) · ✅ Comparação de frações (20 q.) · ✅ Adição, subtração e multiplicação de frações (20 q.) · ✅ Porcentagem (20 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
+- **Matemática**: 🔎 As 4 operações (20 q.) · 🔎 Comparação de frações (20 q.) · 🔎 Adição, subtração e multiplicação de frações (20 q.) · ✅ Porcentagem (20 q.) · 🔎 Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
 - **História**: ✅ A Constituição Federal (20 q.)
 - **Geografia**: ✅ Climas do Brasil (20 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)
