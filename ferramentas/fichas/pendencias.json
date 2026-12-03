@@ -2,6 +2,17 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "aprovar-ge-climas-brasil-hi-constituicao",
+      "tipo": "revisar",
+      "detalhes": [],
+      "titulo": "aprovação de ge-climas-brasil, hi-constituicao",
+      "aprovar": [
+        "ge-climas-brasil",
+        "hi-constituicao"
+      ],
+      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ge-climas-brasil, hi-constituicao → `node ferramentas/aprovar.js <id>`"
+    },
+    {
       "id": "reforco-hi-ge",
       "tipo": "conteudo",
       "texto": "Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12)",

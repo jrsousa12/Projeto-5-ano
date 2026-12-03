@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c42fd69 -->
+<!-- ultimo-commit: 6fecfd0 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -36,6 +36,10 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `ad44e35` lp-verbo-por-q09: enunciado reescrito para ter uma só resposta certa
 - 📦 `c42fd69` Aprovados os 4 assuntos de matemática (frações, comparar frações, quatro operações, medidas)
 - 🔧 Material de sala de ge-climas-brasil e hi-constituicao (com eleições) transcrito; lote-9 gerado. Pendência: dono cola a resposta do Gemini → ciclo.js <arquivo> --substituir
+- 📦 `5aa0a86` Material de sala transcrito: climas do Brasil e Constituição/cidadania/eleições
+- 📦 `6fecfd0` Registro: lote-9 gerado (climas e Constituição)
+- 📥 Importado do Gemini: ge-climas-brasil (20 questões)
+- 📥 Importado do Gemini: hi-constituicao (20 questões)
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

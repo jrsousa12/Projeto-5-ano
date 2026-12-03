@@ -7,385 +7,422 @@
     "EF05HI04",
     "EF05HI05"
   ],
-  "revisada": true,
-  "clau": "Oi, turma! Eu sou a Clau e hoje vamos entender como funciona a Constituição Federal e o que significa ser cidadã!",
+  "revisada": false,
+  "clau": "Olá, cidadã! Vamos descobrir como as leis da nossa Constituição protegem os nossos direitos e como funciona a democracia no Brasil!",
   "objetivos": [
-    "Vou aprender o que é a Constituição Federal e como ela organiza o poder e as regras do país.",
-    "Vou aprender a ligar cidadania ao respeito à diversidade, à pluralidade e aos direitos humanos.",
-    "Vou aprender a ver a cidadania como uma conquista histórica dos povos e das sociedades."
+    "Vou aprender a explicar o que é a Constituição Federal de 1988 e por que ela é chamada de Constituição Cidadã.",
+    "Vou aprender a identificar a origem da democracia e diferenciar direitos civis, políticos e sociais.",
+    "Vou aprender a reconhecer os três poderes e como funcionam as eleições gerais no Brasil."
   ],
   "cartoes": [
     {
-      "titulo": "O que é a Constituição Federal e o Estado",
-      "texto": "A **Constituição Federal** é a lei principal de um país e organiza como o Estado funciona. Estado é a forma de organização política e social que reúne leis, instituições e território para administrar a vida coletiva. As leis constitucionais definem regras para governantes e cidadãos.",
-      "exemplo": "Na escola, combinados ajudam a conviver; no Brasil, a Constituição reúne as leis principais."
+      "titulo": "De Atenas até a democracia hoje",
+      "texto": "A palavra **democracia** nasceu na cidade de **Atenas**, na Grécia Antiga, e significa **poder do povo** (*demos* = povo e *kratos* = poder). Antigamente, mulheres, escravizados e estrangeiros ficavam de fora, mas hoje a cidadania no Brasil é **universal**.",
+      "exemplo": "Hoje, todas as pessoas adultas brasileiras podem participar da vida política, sem exclusão por gênero ou origem."
     },
     {
-      "titulo": "Organização do poder político",
-      "texto": "Para evitar que todo o poder fique concentrado em uma só pessoa, o **poder político** é organizado com regras e funções divididas. A Constituição estabelece limites para as autoridades e garante que as decisões sigam a lei. Assim, o governo precisa respeitar os direitos previstos.",
-      "exemplo": "Leis claras mostram o que o governo pode fazer e protegem os moradores do país."
+      "titulo": "Conquistas históricas dos direitos",
+      "texto": "Os direitos que temos hoje foram conquistados ao longo da história, como na **Declaração dos Direitos do Homem** (1789) e na **Declaração Universal dos Direitos Humanos** (1948), criada pela ONU para defender a dignidade de todos.",
+      "exemplo": "O direito de toda criança ir à escola sem sofrer preconceito faz parte dessas conquistas humanas."
     },
     {
-      "titulo": "Cidadania, diversidade e direitos humanos",
-      "texto": "A **cidadania** envolve participar da vida em sociedade e ter direitos e deveres. Pluralidade significa a variedade de culturas, costumes e modos de viver que convivem na sociedade. Respeitar a diversidade e os direitos humanos é parte essencial de uma sociedade justa.",
-      "exemplo": "Respeitar colegas de diferentes origens, jeitos de falar e famílias fortalece a cidadania."
+      "titulo": "A Constituição Cidadã de 1988",
+      "texto": "Promulgada em **5 de outubro de 1988**, a **Constituição Federal** marcou o fim da ditadura militar e a volta da democracia ao Brasil. Elaborada sob a presidência de **Ulysses Guimarães**, ela ganhou o apelido de **Constituição Cidadã** por garantir muitos direitos ao povo.",
+      "exemplo": "A criação do Sistema Único de Saúde (SUS) e a criminalização do racismo estão escritas nessa Constituição."
     },
     {
-      "titulo": "Cidadania como conquista histórica",
-      "texto": "Muitos direitos não existiram desde sempre: a cidadania é uma **conquista histórica**. Ao longo do tempo, grupos e sociedades lutaram por participação, igualdade e proteção. Entender essa história ajuda a valorizar os direitos atuais e a cuidar deles.",
-      "exemplo": "O direito de muitas pessoas participarem de eleições e terem acesso à escola resultou de lutas históricas."
+      "titulo": "Direitos civis, políticos e sociais",
+      "texto": "Nossos direitos se dividem em três grupos: **direitos civis** (liberdade de ir e vir e de expressão), **direitos políticos** (votar e ser votado) e **direitos sociais** (educação, saúde, moradia e trabalho). Junto com os direitos vêm os **deveres**, como respeitar as leis e cuidar da natureza.",
+      "exemplo": "Ter atendimento no posto de saúde é um direito social; cuidar da praça do bairro sem sujar é um dever."
     },
     {
-      "titulo": "Convivência democrática no dia a dia",
-      "texto": "Viver em cidadania também aparece nas pequenas escolhas do cotidiano. Ouvir os outros, cumprir regras combinadas e defender o respeito mútuo mantêm a **convivência** saudável. Crianças e jovens também aprendem e exercem cidadania na escola e na comunidade.",
-      "exemplo": "Debater regras de um jogo da turma ouvindo todas as opiniões é um exercício de cidadania."
+      "titulo": "Como o poder é organizado no Brasil",
+      "texto": "Para ninguém mandar sozinho, o Brasil divide o governo em **três poderes** independentes: **Executivo** (administra e executa as leis), **Legislativo** (cria e aprova as leis) e **Judiciário** (julga conforme as leis). Além disso, algumas regras são **cláusulas pétreas** e não podem ser apagadas.",
+      "exemplo": "O voto secreto e a separação dos três poderes são cláusulas pétreas protegidas pela Constituição."
+    },
+    {
+      "titulo": "As eleições gerais e a urna eletrônica",
+      "texto": "A cada **4 anos**, acontecem as **eleições gerais** para escolher presidente, governadores, senadores e deputados. Na **urna eletrônica**, digitamos os números, conferimos a foto e apertamos o botão **verde (Confirma)** até aparecer a palavra **FIM**.",
+      "exemplo": "Na fila de votação da urna, o primeiro cargo digitado é o de deputado federal e o último é o de presidente."
     }
   ],
   "fiqueDeOlho": [
-    "A Constituição Federal é a lei fundamental que organiza o Estado e os direitos no país.",
-    "Cidadania inclui respeito à diversidade, à pluralidade e aos direitos humanos.",
-    "Direitos de cidadania são conquistas históricas, não surgiram prontos sem luta.",
-    "Organizar o poder político com leis ajuda a proteger a sociedade."
+    "Não confunda o papel dos poderes: o Legislativo cria as leis, o Executivo administra o país ou o estado, e o Judiciário julga.",
+    "Lembre-se de que para jovens de 16 e 17 anos e pessoas analfabetas o voto é facultativo, ou seja, vota quem quiser.",
+    "Na urna eletrônica, cada estado elege 2 vagas para senador nas eleições gerais, e o presidente é sempre o último cargo votado."
   ],
   "palavrasChave": [
     {
       "termo": "Constituição Federal",
-      "significado": "Lei principal que organiza o Estado, os poderes e os direitos fundamentais no país."
+      "significado": "Lei máxima de um país que organiza o governo e garante os direitos e deveres dos cidadãos."
     },
     {
-      "termo": "Estado",
-      "significado": "Forma de organização política e social com leis, instituições e regras para a vida coletiva."
+      "termo": "Democracia",
+      "significado": "Forma de governo em que o poder pertence ao povo, que escolhe seus representantes pelo voto."
     },
     {
-      "termo": "Cidadania",
-      "significado": "Condição de quem participa da sociedade com direitos e deveres, ligada ao respeito e à história."
+      "termo": "Cláusulas pétreas",
+      "significado": "Regras fundamentais da Constituição que não podem ser abolidas nem por mudança na lei."
     },
     {
-      "termo": "Pluralidade",
-      "significado": "Presença de diferentes culturas, ideias, histórias e modos de vida na sociedade."
+      "termo": "Voto facultativo",
+      "significado": "Direito de votar sem obrigação, garantido aos jovens de 16 e 17 anos e aos analfabetos."
+    },
+    {
+      "termo": "Pacto federativo",
+      "significado": "Divisão do poder político e administrativo entre União, Estados, Municípios e Distrito Federal."
     }
   ],
   "resumao": [
-    "A Constituição Federal reúne as leis principais e organiza o Estado.",
-    "O poder político tem regras e limites definidos por lei.",
-    "Cidadania pede respeito à diversidade, à pluralidade e aos direitos humanos.",
-    "A cidadania é uma conquista histórica das sociedades."
+    "A democracia surgiu em Atenas, na Grécia Antiga, e significa poder do povo.",
+    "A Constituição de 1988 é chamada de Constituição Cidadã e marcou o retorno da democracia após a ditadura militar.",
+    "Ela criou o SUS, garantiu direitos trabalhistas, protegeu terras indígenas e quilombolas e tornou o racismo crime inafiançável.",
+    "Os direitos dividem-se em civis, políticos e sociais, sempre acompanhados de deveres com a sociedade.",
+    "O Estado brasileiro organiza-se em três poderes: Executivo, Legislativo e Judiciário.",
+    "Nas eleições gerais, a cada 4 anos, votamos na urna eletrônica do deputado federal até o presidente."
   ],
   "questoes": [
     {
       "id": "hi-constituicao-q01",
       "tipo": "multipla",
-      "habilidade": "EF05HI02",
+      "habilidade": "EF05HI05",
       "nivel": 1,
-      "enunciado": "O que é a Constituição Federal em relação às leis de um país?",
+      "enunciado": "Por que a Constituição Federal brasileira de 1988 ficou conhecida como Constituição Cidadã?",
       "alternativas": [
-        "É a lei principal que organiza o Estado e suas regras.",
-        "É um livro apenas de histórias de ficção.",
-        "É a regra válida somente para um jogo de futebol.",
-        "É uma lista de receitas da culinária."
+        "Porque garantiu muitos direitos civis, sociais e fundamentais após o fim da ditadura militar.",
+        "Porque foi escrita apenas pelos presidentes de outros países da América do Sul.",
+        "Porque proibiu que os trabalhadores tivessem férias, décimo terceiro salário e descanso.",
+        "Porque acabou com o direito de voto para todos os moradores das cidades brasileiras."
       ],
       "porque": [
-        "Ela não é um livro de ficção, mas um documento jurídico fundamental.",
-        "Ela vale para toda a organização do país, não só para um jogo.",
-        "Ela não é um livro de receitas."
+        "Ela foi elaborada no Brasil pela Assembleia Nacional Constituinte, presidida por Ulysses Guimarães.",
+        "Pelo contrário, a Constituição de 1988 ampliou os direitos trabalhistas, como o 13º salário.",
+        "Ela ampliou o direito ao voto, incluindo jovens de 16 e 17 anos e pessoas analfabetas."
       ],
-      "explicacao": "A Constituição Federal é a lei mais importante do país e organiza o Estado e os direitos básicos.",
-      "dica": "Pense na lei maior que guia a organização do país."
+      "explicacao": "Promulgada em 5 de outubro de 1988, ela colocou a dignidade e os direitos das pessoas no centro das leis brasileiras.",
+      "dica": "Pense no motivo pelo qual a palavra 'Cidadã' foi escolhida como apelido."
     },
     {
       "id": "hi-constituicao-q02",
-      "tipo": "vf",
-      "habilidade": "EF05HI04",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
       "nivel": 1,
-      "afirmacao": "A noção de cidadania liga-se ao respeito à diversidade e aos direitos humanos.",
-      "resposta": true,
-      "explicacao": "Correto. Respeitar diferentes pessoas, culturas e direitos humanos faz parte da cidadania."
+      "enunciado": "Onde surgiu a ideia de democracia há mais de 2.500 anos e qual é o significado dessa palavra?",
+      "alternativas": [
+        "Em Atenas, na Grécia Antiga, significando poder do povo.",
+        "Em Roma, na Itália Antiga, significando governo de um único rei.",
+        "Em Brasília, no Brasil, significando lei escrita pelos juízes.",
+        "Em Paris, na França, significando ordem dada pelo exército."
+      ],
+      "porque": [
+        "A palavra vem do grego 'demos' (povo) e 'kratos' (poder), e não do governo de um rei em Roma.",
+        "Brasília foi fundada séculos depois e não é o berço histórico da democracia.",
+        "Paris foi palco da Revolução Francesa em 1789, muito depois do surgimento da democracia grega."
+      ],
+      "explicacao": "A democracia nasceu em Atenas, juntando as palavras gregas 'demos' (povo) e 'kratos' (poder).",
+      "dica": "Lembre-se das duas palavras gregas: 'demos' e 'kratos'."
     },
     {
       "id": "hi-constituicao-q03",
-      "tipo": "lacuna",
-      "habilidade": "EF05HI05",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
       "nivel": 1,
-      "enunciado": "Ao longo do tempo, a cidadania foi construída como uma conquista ___ dos povos.",
-      "alternativas": [
-        "histórica",
-        "instantânea",
-        "secreta"
-      ],
-      "explicacao": "Direitos e participação cidadã foram conquistados ao longo da história por diferentes grupos sociais.",
-      "porque": [
-        "Instantânea quer dizer de um momento para o outro, e a cidadania foi conquistada ao longo do tempo.",
-        "Secreta quer dizer escondida, mas a cidadania foi conquistada em lutas conhecidas. Ela é histórica."
-      ]
+      "afirmacao": "Na Grécia Antiga, a cidadania já era universal, permitindo que mulheres, escravizados e estrangeiros votassem livremente.",
+      "resposta": false,
+      "explicacao": "Em Atenas, a cidadania era muito restrita e deixava mulheres, escravizados e estrangeiros fora das decisões políticas."
     },
     {
       "id": "hi-constituicao-q04",
-      "tipo": "multipla",
+      "tipo": "lacuna",
       "habilidade": "EF05HI02",
       "nivel": 1,
-      "enunciado": "Qual é a importância de organizar o poder político por meio de leis?",
+      "enunciado": "No Brasil, as eleições gerais acontecem a cada ___ anos para escolher quem vai governar o país e os estados.",
       "alternativas": [
-        "Estabelecer regras e limites para o funcionamento do Estado.",
-        "Impedir que existam normas na sociedade.",
-        "Deixar todas as decisões sem nenhuma regra.",
-        "Substituir todas as escolas por fábricas."
+        "4",
+        "2",
+        "6",
+        "10"
       ],
       "porque": [
-        "As leis existem justamente para orientar e organizar a vida em sociedade.",
-        "A organização política busca regras claras, não ausência de normas.",
-        "Isso não tem relação com fechar escolas."
+        "A cada 2 anos ocorrem eleições alternadas, mas as eleições gerais para presidente e governador são a cada 4 anos.",
+        "Seis anos não é o intervalo padrão das eleições gerais brasileiras.",
+        "Dez anos seria um tempo longo demais sem o povo escolher seus representantes."
       ],
-      "explicacao": "A organização do poder político define funções, regras e limites para o Estado atuar."
+      "explicacao": "O mandato de presidente, governador e deputados dura 4 anos, período em que ocorrem as eleições gerais.",
+      "dica": "É o mesmo intervalo de tempo entre uma Copa do Mundo e outra."
     },
     {
       "id": "hi-constituicao-q05",
-      "tipo": "vf",
-      "habilidade": "EF05HI04",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
       "nivel": 1,
-      "afirmacao": "Pluralidade significa que todas as pessoas devem ter os mesmos costumes e o mesmo modo de viver.",
-      "resposta": false,
-      "explicacao": "Falso. Pluralidade é reconhecer e respeitar que existem diferentes culturas e modos de viver na sociedade."
+      "enunciado": "Quais são os três poderes independentes e harmônicos que organizam o Estado brasileiro?",
+      "alternativas": [
+        "Executivo, Legislativo e Judiciário.",
+        "Presidente, Prefeito e Vereador.",
+        "União, Estados e Municípios.",
+        "Direitos Civis, Políticos e Sociais."
+      ],
+      "porque": [
+        "Presidente, prefeito e vereador são cargos políticos, e não os nomes dos três poderes.",
+        "União, Estados e Municípios formam o pacto federativo, que divide o território administrativo.",
+        "Civis, políticos e sociais são os três tipos de direitos dos cidadãos."
+      ],
+      "explicacao": "A divisão entre Executivo, Legislativo e Judiciário evita que todo o poder fique concentrado nas mãos de uma só pessoa.",
+      "dica": "Um executa as leis, outro cria as leis e o terceiro julga."
     },
     {
       "id": "hi-constituicao-q06",
-      "tipo": "lacuna",
-      "habilidade": "EF05HI02",
+      "tipo": "vf",
+      "habilidade": "EF05HI05",
       "nivel": 1,
-      "enunciado": "O ___ reúne leis, instituições e organização política para cuidar da vida coletiva.",
-      "alternativas": [
-        "Estado",
-        "quintal",
-        "estojo"
-      ],
-      "explicacao": "O Estado é a estrutura política e institucional que organiza leis e administração pública.",
-      "porque": [
-        "Quintal é um espaço da casa, e não reúne leis e organização política. Quem faz isso é o Estado.",
-        "Estojo guarda lápis e canetas, e não tem relação com leis. Quem reúne leis e instituições é o Estado."
-      ]
+      "afirmacao": "A Constituição de 1988 criou o Sistema Único de Saúde (SUS), determinando que a saúde é direito de todos e dever do Estado.",
+      "resposta": true,
+      "explicacao": "Com a criação do SUS, o atendimento público de saúde passou a ser um direito universal garantido na lei."
     },
     {
       "id": "hi-constituicao-q07",
-      "tipo": "multipla",
-      "habilidade": "EF05HI05",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI02",
       "nivel": 1,
-      "enunciado": "Por que dizemos que a cidadania é uma conquista histórica?",
+      "enunciado": "Na urna eletrônica, depois de digitar o número do candidato e conferir sua foto na tela, o eleitor aperta o botão verde escrito ___.",
       "alternativas": [
-        "Porque muitos direitos foram ampliados com lutas e mudanças ao longo do tempo.",
-        "Porque todas as leis nasceram iguais há milhões de anos.",
-        "Porque nenhuma pessoa precisou participar da história.",
-        "Porque a história não muda direitos."
+        "Confirma",
+        "Corrige",
+        "Branco",
+        "Anula"
       ],
       "porque": [
-        "As leis e os direitos mudaram e se ampliaram ao longo da história.",
-        "Diversos movimentos e grupos sociais participaram dessas conquistas.",
-        "As mudanças históricas transformaram o acesso a direitos."
+        "O botão Corrige é laranja e serve para apagar os números caso o eleitor tenha digitado errado.",
+        "O botão Branco serve para votar em branco, sem escolher nenhum candidato.",
+        "Não existe um botão escrito Anula na urna eletrônica."
       ],
-      "explicacao": "A cidadania se ampliou historicamente por meio de mobilizações, debates e mudanças sociais."
+      "explicacao": "O botão verde (Confirma) registra a escolha do eleitor na urna eletrônica.",
+      "dica": "Pense na cor verde que indica que está tudo certo para seguir."
     },
     {
       "id": "hi-constituicao-q08",
-      "tipo": "vf",
+      "tipo": "ligar",
       "habilidade": "EF05HI04",
       "nivel": 1,
-      "afirmacao": "Respeitar os direitos humanos ajuda a construir uma convivência mais justa para todos.",
-      "resposta": true,
-      "explicacao": "Verdadeiro. Os direitos humanos protegem a dignidade e o respeito entre as pessoas."
+      "enunciado": "Ligue cada tipo de direito ao seu exemplo correspondente:",
+      "pares": [
+        [
+          "Direitos civis",
+          "Liberdade de ir e vir e de expressão"
+        ],
+        [
+          "Direitos políticos",
+          "Votar e ser votado nas eleições"
+        ],
+        [
+          "Direitos sociais",
+          "Acesso à escola, saúde e moradia"
+        ]
+      ],
+      "explicacao": "Os direitos civis protegem a liberdade individual, os políticos garantem participação no governo e os sociais asseguram bem-estar."
     },
     {
       "id": "hi-constituicao-q09",
-      "tipo": "lacuna",
+      "tipo": "multipla",
       "habilidade": "EF05HI04",
       "nivel": 2,
-      "enunciado": "Na escola e na comunidade, o respeito à ___ ajuda a incluir colegas de diferentes origens.",
+      "enunciado": "Clara tem 16 anos e tirou seu título de eleitor para participar da próxima eleição. De acordo com a Constituição de 1988, como funciona o voto para ela?",
       "alternativas": [
-        "diversidade",
-        "exclusão",
-        "indiferença"
+        "É facultativo, ou seja, ela tem o direito de votar se quiser, mas não é obrigada.",
+        "É totalmente proibido até que ela complete 21 anos de idade.",
+        "É obrigatório, e ela paga multa se não comparecer à seção eleitoral.",
+        "Vale apenas para escolher o síndico do prédio onde sua família mora."
       ],
-      "explicacao": "Valorizar a diversidade promove respeito e convivência justa entre diferentes pessoas.",
       "porque": [
-        "Exclusão é deixar de fora, e o respeito à diversidade faz o contrário: inclui.",
-        "Indiferença é não se importar, e incluir colegas pede respeito à diversidade."
-      ]
+        "A Constituição de 1988 baixou a idade mínima do voto facultativo para 16 anos.",
+        "O voto só passa a ser obrigatório no Brasil a partir dos 18 anos completos.",
+        "O título de eleitor serve para votar nas eleições oficiais do país, estados e municípios."
+      ],
+      "explicacao": "A Constituição Cidadã ampliou a democracia ao tornar o voto facultativo para jovens de 16 e 17 anos e para pessoas analfabetas.",
+      "dica": "Lembre-se do significado da palavra 'facultativo'."
     },
     {
       "id": "hi-constituicao-q10",
       "tipo": "multipla",
       "habilidade": "EF05HI02",
       "nivel": 2,
-      "enunciado": "Como a Constituição ajuda a organizar o poder no Estado?",
+      "enunciado": "Durante as eleições gerais, qual é a principal função de um governador?",
       "alternativas": [
-        "Define regras, funções e direitos que orientam governantes e cidadãos.",
-        "Permite que qualquer regra seja ignorada sem consequência.",
-        "Aplica-se apenas a quem mora fora do país.",
-        "Elimina todas as leis locais."
+        "Administrar o estado, cuidando das escolas estaduais, hospitais estaduais e polícia militar.",
+        "Comandar o Brasil inteiro e decidir a política externa com outros países.",
+        "Julgar processos criminais no Supremo Tribunal Federal em Brasília.",
+        "Escrever sozinho todas as leis que valem para os municípios do país."
       ],
       "porque": [
-        "A Constituição estabelece normas que devem ser respeitadas.",
-        "Ela organiza a vida no país e garante direitos aos cidadãos.",
-        "Ela não elimina as leis, mas serve de base para elas."
+        "Comandar o Brasil inteiro é a função do presidente da República.",
+        "Julgar processos é tarefa do Poder Judiciário, e não do governador.",
+        "Criar leis é função do Poder Legislativo, como deputados e senadores."
       ],
-      "explicacao": "A Constituição estabelece a estrutura básica do Estado e os direitos fundamentais."
+      "explicacao": "O governador chefia o Poder Executivo estadual e cuida dos serviços públicos do seu estado.",
+      "dica": "Observe o nome do cargo: governador cuida de um estado."
     },
     {
       "id": "hi-constituicao-q11",
-      "tipo": "ligar",
+      "tipo": "vf",
       "habilidade": "EF05HI04",
       "nivel": 2,
-      "enunciado": "Ligue cada conceito à sua ideia principal:",
-      "pares": [
-        [
-          "Cidadania",
-          "Participação, direitos e deveres na sociedade"
-        ],
-        [
-          "Pluralidade",
-          "Variedade de culturas e modos de vida"
-        ],
-        [
-          "Direitos humanos",
-          "Proteção à dignidade e ao respeito das pessoas"
-        ]
-      ],
-      "explicacao": "Esses conceitos caminham juntos na construção de uma sociedade democrática."
+      "afirmacao": "Segundo a Constituição Federal de 1988, o racismo passou a ser considerado crime inafiançável no Brasil.",
+      "resposta": true,
+      "explicacao": "Crime inafiançável significa que o acusado não pode pagar fiança em dinheiro para responder em liberdade imediata, reforçando o respeito à igualdade."
     },
     {
       "id": "hi-constituicao-q12",
-      "tipo": "vf",
+      "tipo": "lacuna",
       "habilidade": "EF05HI05",
       "nivel": 2,
-      "afirmacao": "A conquista de direitos cidadãos aconteceu sempre sem debates ou reivindicações na história.",
-      "resposta": false,
-      "explicacao": "Não. A ampliação de direitos envolveu processos históricos, lutas sociais e debates."
+      "enunciado": "Em 1948, após grandes guerras, a ONU publicou a Declaração Universal dos ___ para defender a paz e a dignidade de todas as pessoas no mundo.",
+      "alternativas": [
+        "Direitos Humanos",
+        "Deveres Escolares",
+        "Códigos de Trânsito",
+        "Impostos Federais"
+      ],
+      "porque": [
+        "Deveres escolares são regras internas de cada escola, não um documento mundial da ONU.",
+        "Códigos de trânsito regulam veículos e motoristas em cada país.",
+        "Impostos federais tratam da arrecadação de dinheiro pelo governo."
+      ],
+      "explicacao": "A Declaração Universal dos Direitos Humanos de 1948 serviu de inspiração para muitas leis democráticas, incluindo a Constituição brasileira.",
+      "dica": "É o documento internacional que protege a dignidade de todos os seres humanos."
     },
     {
       "id": "hi-constituicao-q13",
-      "tipo": "multipla",
-      "habilidade": "EF05HI04",
+      "tipo": "vf",
+      "habilidade": "EF05HI02",
       "nivel": 2,
-      "enunciado": "Qual atitude combina com a cidadania ligada aos direitos humanos?",
-      "alternativas": [
-        "Tratar todas as pessoas com respeito e dignidade.",
-        "Excluir alguém por causa de sua origem.",
-        "Ignorar os direitos básicos de outras pessoas.",
-        "Impedir a participação de grupos diversos."
-      ],
-      "porque": [
-        "Excluir alguém fere o respeito à diversidade e à cidadania.",
-        "Ignorar direitos básicos contraria os direitos humanos.",
-        "Impedir a participação nega a pluralidade da sociedade."
-      ],
-      "explicacao": "Tratar todas as pessoas com dignidade e respeito expressa a cidadania e os direitos humanos."
+      "afirmacao": "Nas eleições gerais brasileiras, cada estado elege 2 vagas para senador na votação na urna eletrônica.",
+      "resposta": true,
+      "explicacao": "Na ordem de votação das eleições gerais, o eleitor digita os números para a 1ª vaga e para a 2ª vaga de senador."
     },
     {
       "id": "hi-constituicao-q14",
-      "tipo": "lacuna",
-      "habilidade": "EF05HI02",
+      "tipo": "multipla",
+      "habilidade": "EF05HI04",
       "nivel": 2,
-      "enunciado": "A ___ é a lei fundamental que organiza o Estado brasileiro.",
+      "enunciado": "Lucas exigiu que a prefeitura consertasse a escola pública do bairro, mas no mesmo dia rabiscou o muro da praça. O que Lucas esqueceu sobre cidadania?",
       "alternativas": [
-        "Constituição",
-        "receita",
-        "fábula"
+        "Que direitos e deveres caminham juntos, e cuidar do patrimônio público é um dever de todos.",
+        "Que crianças e adolescentes não têm direito de estudar em escolas públicas.",
+        "Que rabiscar paredes públicas é um direito civil garantido pela Constituição.",
+        "Que apenas os vereadores precisam respeitar as leis da cidade."
       ],
-      "explicacao": "A Constituição é a lei maior que organiza o Estado e os direitos no país.",
       "porque": [
-        "Receita é um modo de preparar comida, e não organiza o Estado. A lei fundamental é a Constituição.",
-        "Fábula é uma história com lição de moral, e não é lei. A lei fundamental é a Constituição."
-      ]
+        "A educação é um direito social garantido a todas as crianças e jovens.",
+        "A liberdade de expressão não permite destruir nem sujar bens públicos.",
+        "Todos os moradores devem cumprir as leis e conservar os espaços coletivos."
+      ],
+      "explicacao": "Direitos e deveres são duas faces da mesma moeda: exigimos nossos direitos, mas também cumprimos o dever de cuidar do bem comum.",
+      "dica": "Lembre-se da regra de que direitos e deveres andam lado a lado."
     },
     {
       "id": "hi-constituicao-q15",
       "tipo": "ligar",
       "habilidade": "EF05HI02",
       "nivel": 2,
-      "enunciado": "Ligue cada termo à sua definição:",
+      "enunciado": "Ligue cada cargo escolhido nas eleições gerais à sua principal função:",
       "pares": [
         [
-          "Constituição Federal",
-          "Lei principal do país"
+          "Presidente",
+          "Autoridade máxima do Brasil que cuida das grandes decisões do país"
         ],
         [
-          "Estado",
-          "Organização política e social com leis"
+          "Governador",
+          "Administra o estado, as escolas estaduais e a polícia militar"
         ],
         [
-          "Cidadania",
-          "Conquista histórica ligada a direitos"
+          "Senador",
+          "Representa o estado no Congresso Nacional criando leis para o Brasil"
+        ],
+        [
+          "Deputado estadual",
+          "Cria leis para o estado e fiscaliza o trabalho do governador"
         ]
       ],
-      "explicacao": "Relacionar lei, Estado e cidadania ajuda a compreender como a sociedade se organiza."
+      "explicacao": "Cada representante eleito atua em uma esfera de governo, seja no país inteiro ou dentro do próprio estado."
     },
     {
       "id": "hi-constituicao-q16",
-      "tipo": "vf",
-      "habilidade": "EF05HI05",
+      "tipo": "ordenar",
+      "habilidade": "EF05HI02",
       "nivel": 2,
-      "afirmacao": "Entender a cidadania como conquista histórica mostra que os direitos foram construídos ao longo do tempo.",
-      "resposta": true,
-      "explicacao": "Sim. Os direitos da cidadania resultaram de processos históricos de luta e participação."
+      "enunciado": "Coloque na ordem certa as etapas para votar na urna eletrônica:",
+      "itens": [
+        "Digitar os números do candidato escolhido no teclado",
+        "Conferir com atenção a foto e o nome do candidato na tela",
+        "Apertar o botão verde (Confirma)",
+        "Aguardar aparecer a palavra FIM na tela da urna"
+      ],
+      "explicacao": "Seguir essa sequência garante que o voto seja registrado corretamente e com segurança."
     },
     {
       "id": "hi-constituicao-q17",
-      "tipo": "ordenar",
-      "habilidade": "EF05HI05",
-      "nivel": 3,
-      "enunciado": "Coloque em ordem as ideias para explicar a cidadania como conquista histórica:",
-      "itens": [
-        "Grupos e sociedades percebem necessidades e desigualdades.",
-        "Surgem lutas, debates e reivindicações por mais direitos.",
-        "Novas leis e garantias passam a proteger mais cidadãos."
-      ],
-      "explicacao": "A cidadania se amplia quando reivindicações históricas se transformam em direitos reconhecidos."
-    },
-    {
-      "id": "hi-constituicao-q18",
       "tipo": "multipla",
       "habilidade": "EF05HI02",
       "nivel": 3,
-      "enunciado": "Por que os mecanismos de organização do poder político importam para a cidadania?",
+      "enunciado": "O que são as chamadas cláusulas pétreas presentes na Constituição Federal de 1988?",
       "alternativas": [
-        "Porque organizam regras, limitam abusos e protegem direitos previstos em lei.",
-        "Porque tornam desnecessário o respeito às leis.",
-        "Porque servem apenas para enfeitar documentos.",
-        "Porque apagam a história da sociedade."
+        "Regras essenciais, como o voto secreto e os direitos individuais, que não podem ser abolidas.",
+        "Leis antigas escritas em pedras na Grécia Antiga que ainda valem no Brasil hoje.",
+        "Multas cobradas de quem deixa de votar nas eleições municipais e gerais.",
+        "Artigos temporários da Constituição que perdem a validade a cada quatro anos."
       ],
       "porque": [
-        "A organização política busca garantir regras e proteger direitos, não dispensar leis.",
-        "Ela tem função prática na sociedade, não apenas decorativa.",
-        "Ela não apaga a história."
+        "O nome 'pétrea' lembra a firmeza da pedra, mas não significa que foram esculpidas na Grécia.",
+        "Multas eleitorais são regras administrativas comuns, não cláusulas pétreas.",
+        "Elas são permanentes e servem justamente para proteger a democracia ao longo do tempo."
       ],
-      "explicacao": "Regras e limites claros na organização do poder ajudam a proteger os direitos de todos."
+      "explicacao": "As cláusulas pétreas blindam os pilares da democracia, como a federação, a separação dos poderes e o voto direto, secreto, universal e periódico.",
+      "dica": "Pense em algo tão firme quanto uma pedra que ninguém pode apagar da Constituição."
+    },
+    {
+      "id": "hi-constituicao-q18",
+      "tipo": "vf",
+      "habilidade": "EF05HI05",
+      "nivel": 3,
+      "afirmacao": "A Constituição de 1988 ignorou os povos indígenas e as comunidades quilombolas, deixando de reconhecer o direito às suas terras.",
+      "resposta": false,
+      "explicacao": "A Constituição de 1988 reconheceu os direitos originários dos povos indígenas sobre suas terras e a posse definitiva dos territórios quilombolas."
     },
     {
       "id": "hi-constituicao-q19",
-      "tipo": "lacuna",
-      "habilidade": "EF05HI04",
+      "tipo": "multipla",
+      "habilidade": "EF05HI05",
       "nivel": 3,
-      "enunciado": "A cidadania se fortalece quando há respeito à diversidade, à ___ e aos direitos humanos.",
+      "enunciado": "Comparando a Declaração dos Direitos do Homem (1789) com a Constituição Brasileira de 1988, o que ambas têm em comum na história da cidadania?",
       "alternativas": [
-        "pluralidade",
-        "desigualdade",
-        "hostilidade"
+        "Ambas nasceram após períodos de autoritarismo para afirmar a liberdade e a igualdade de direitos.",
+        "Ambas foram criadas na cidade de Atenas para organizar as eleições da Grécia Antiga.",
+        "Ambas mantiveram a censura aos jornais para evitar críticas aos governantes.",
+        "Ambas determinaram que apenas homens ricos poderiam participar das decisões políticas."
       ],
-      "explicacao": "A pluralidade cultural e social faz parte do respeito à diversidade e aos direitos humanos.",
       "porque": [
-        "Desigualdade é tratar pessoas de forma injusta, e a cidadania cresce com a pluralidade.",
-        "Hostilidade é agir com raiva contra os outros, e a cidadania se fortalece com a pluralidade."
-      ]
+        "A Declaração de 1789 ocorreu na França e a Constituição de 1988 no Brasil, muito depois da Grécia Antiga.",
+        "Pelo contrário, a Constituição de 1988 extinguiu a censura e garantiu a liberdade de expressão.",
+        "Esses documentos ampliaram a ideia de igualdade, superando privilégios de poucos grupos."
+      ],
+      "explicacao": "A cidadania é uma conquista histórica construída em diferentes épocas para garantir liberdade e direitos contra regimes autoritários.",
+      "dica": "Observe o contexto histórico em que cada um desses documentos foi criado."
     },
     {
       "id": "hi-constituicao-q20",
       "tipo": "ordenar",
-      "habilidade": "EF05HI04",
+      "habilidade": "EF05HI02",
       "nivel": 3,
-      "enunciado": "Coloque em ordem os passos para agir com cidadania na convivência diária:",
+      "enunciado": "Ordene a sequência correta dos cargos que aparecem na tela da urna eletrônica durante as eleições gerais (do primeiro ao último):",
       "itens": [
-        "Ouvir com atenção pessoas com diferentes histórias e ideias.",
-        "Respeitar os direitos humanos e as regras combinadas.",
-        "Colaborar para manter um ambiente justo para todos."
+        "Deputado Federal (4 números)",
+        "Deputado Estadual ou Distrital (5 números)",
+        "Senador 1ª vaga e 2ª vaga (3 números cada)",
+        "Governador (2 números)",
+        "Presidente (2 números)"
       ],
-      "explicacao": "Escuta, respeito aos direitos e cooperação tornam a convivência mais cidadã."
+      "explicacao": "Na colinha das eleições gerais, começamos votando nos deputados, depois nos senadores, no governador e encerramos com o presidente."
     }
   ]
 }

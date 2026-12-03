@@ -76,11 +76,11 @@
     "questoes": 20
   },
   "hi-constituicao": {
-    "revisada": true,
+    "revisada": false,
     "questoes": 20
   },
   "ge-climas-brasil": {
-    "revisada": true,
+    "revisada": false,
     "questoes": 20
   },
   "ci-animais-grupos": {
