@@ -2,7 +2,7 @@
 **Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Do 6º ano ou acima, não use: números decimais, expressões numéricas, propriedades das operações, potência, divisão com divisor de dois algarismos, multiplicação com três ou mais algarismos no 2º fator.
+- Do 6º ano ou acima, não use: potenciação, expressões numéricas com parênteses e várias operações, números negativos, múltiplos e divisores como assunto.
 - Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
 - A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
@@ -11,7 +11,7 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 ### Adição (p. 46 e 47)
 - Tabela de veículos que passaram por uma rodovia: 1ª hora 13 416 · 2ª hora 15 962. a) Quantos veículos nas 2 primeiras horas? 13 416 + 15 962 = **29 378**. Termos: **parcelas** e **soma ou total**. "Adicionei unidades a unidades, dezenas a dezenas e assim por diante. 13 centenas é igual a 1 unidade de milhar mais 3 centenas." b) Se na 3ª hora o número dobrar em relação à 1ª hora, quantos veículos terão passado nas 3 horas? (dobro de 13 416 = 26 832; total 56 210)
 - Calculadora: digite 1 245 e, usando só a tecla + e as teclas de números, obtenha 4 587.
-- Cálculo aproximado, marque com X: João tinha 1 900 reais e recebeu mais 790. Com quantos ficou? (menos de 2 100 / entre 2 100 e 2 500 / mais de 2 600; resposta: 2 690 → "mais de 2 600"; conferir as faixas na foto)
+- Cálculo aproximado, marque com X: João tinha 1 900 reais e recebeu mais 790. Com quantos ficou? (menos de 2 100 / entre 2 100 e 2 500 / mais de 2 600; resposta: 2 690 → "mais de 2 600")
 - Descubra o algarismo de cada símbolo numa adição com círculo, quadrado e triângulo (símbolos iguais = algarismos iguais), resultado 2 751.
 - Dois cálculos para achar o correto (3 407 + 2 876): um não "vai um" (5 12 7 13 = 512 713, errado) e outro faz o "vai um" nas ordens (6 283, correto).
 ### Subtração (p. 48 e 49)

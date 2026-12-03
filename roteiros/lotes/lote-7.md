@@ -14,7 +14,7 @@ Cada assunto vira um JSON independente, com suas próprias habilidades, suas pr�
 **Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Do 6º ano ou acima, não use: números decimais, expressões numéricas, propriedades das operações, potência, divisão com divisor de dois algarismos, multiplicação com três ou mais algarismos no 2º fator.
+- Do 6º ano ou acima, não use: potenciação, expressões numéricas com parênteses e várias operações, números negativos, múltiplos e divisores como assunto.
 - Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
 - A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
@@ -23,7 +23,7 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 ### Adição (p. 46 e 47)
 - Tabela de veículos que passaram por uma rodovia: 1ª hora 13 416 · 2ª hora 15 962. a) Quantos veículos nas 2 primeiras horas? 13 416 + 15 962 = **29 378**. Termos: **parcelas** e **soma ou total**. "Adicionei unidades a unidades, dezenas a dezenas e assim por diante. 13 centenas é igual a 1 unidade de milhar mais 3 centenas." b) Se na 3ª hora o número dobrar em relação à 1ª hora, quantos veículos terão passado nas 3 horas? (dobro de 13 416 = 26 832; total 56 210)
 - Calculadora: digite 1 245 e, usando só a tecla + e as teclas de números, obtenha 4 587.
-- Cálculo aproximado, marque com X: João tinha 1 900 reais e recebeu mais 790. Com quantos ficou? (menos de 2 100 / entre 2 100 e 2 500 / mais de 2 600; resposta: 2 690 → "mais de 2 600"; conferir as faixas na foto)
+- Cálculo aproximado, marque com X: João tinha 1 900 reais e recebeu mais 790. Com quantos ficou? (menos de 2 100 / entre 2 100 e 2 500 / mais de 2 600; resposta: 2 690 → "mais de 2 600")
 - Descubra o algarismo de cada símbolo numa adição com círculo, quadrado e triângulo (símbolos iguais = algarismos iguais), resultado 2 751.
 - Dois cálculos para achar o correto (3 407 + 2 876): um não "vai um" (5 12 7 13 = 512 713, errado) e outro faz o "vai um" nas ordens (6 283, correto).
 ### Subtração (p. 48 e 49)
@@ -52,7 +52,7 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 **Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Do 6º ano ou acima, não use: frações equivalentes como assunto próprio, mínimo múltiplo comum, números mistos, frações na reta numérica, porcentagem.
+- Do 6º ano ou acima, não use: mínimo múltiplo comum (MMC), operações com frações, simplificação de frações, porcentagem.
 - Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
 - A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
@@ -65,7 +65,7 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 ### p. 155
 - 2) Observe as figuras (quadrados e outras formas divididos em partes iguais e pintados), escreva uma fração para cada uma e complete cada par com <, > ou =. Exemplos de pares: 2/4 e 1/4; 2/4 e 4/8; 2/4 e 1/4.
 - 3) Compare os pares de frações e complete com <, > ou =: a) 1/2 e 3/4 · b) 6/24 e 2/8 · c) 3/12 e 5/6 · d) 3/5 e 4/7. (Gabarito: a) < · b) = · c) < · d) >)
-- 4) Analise as informações da tabela "Atividade de lazer de Otávio": Futebol 4/3 de hora · Leitura 3/4 de hora · Pipa 1/2 de hora. a) Em qual atividade Otávio permaneceu por mais tempo? b) Analise as frações de hora em que Otávio participou das atividades acima e escreva-as em ordem crescente: 1/2, 3/4, 4/3. (conferir o valor do futebol na foto)
+- 4) Analise as informações da tabela "Atividade de lazer de Otávio": Futebol 4/3 de hora · Leitura 3/4 de hora · Pipa 1/2 de hora. a) Em qual atividade Otávio permaneceu por mais tempo? b) Analise as frações de hora em que Otávio participou das atividades acima e escreva-as em ordem crescente: 1/2, 3/4, 4/3.
 
 ## ASSUNTO 3: Adição, subtração e multiplicação de frações
 **id**: ma-operacoes-fracoes
@@ -92,7 +92,7 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 - Situação 1: um melão foi dividido em 8 fatias iguais. Três amigos comeram 2 fatias cada um. Cada amigo comeu 2/8. Juntos: 3 vezes 2/8 → **3 × 2/8 = 2/8 + 2/8 + 2/8 = 6/8** do melão.
 - Situação 2: Igor tem 3 tábuas do mesmo comprimento e vai separar a metade delas para uma estante. Calcular 1/2 de 3, ou seja, **1/2 × 3**: 1/2 + 1/2 + 1/2 = 3/2, ou 1 1/2 (um inteiro e meio). "1/2 de 3 é o mesmo que 1/2 × 3 = 3/2 ou 1 1/2." Igor usará 3/2 ou 1 1/2 de tábua.
 - Ideia: "de" = vezes. Multiplicar fração por natural é somar a fração várias vezes (multiplica só o numerador).
-- Itens vizinhos vistos só em parte (cortados na foto): "3) Complete: 5 × 1/7 = …" e "4) Pinte e complete: 2/5 de …"; a ideia é a mesma.
+- Itens vizinhos da página (só o começo aparece): "3) Complete: 5 × 1/7 = …" e "4) Pinte e complete: 2/5 de …"; a ideia é a mesma.
 
 ## REGRAS PEDAGÓGICAS (valem para todos os assuntos)
 1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que foram usados em sala. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
