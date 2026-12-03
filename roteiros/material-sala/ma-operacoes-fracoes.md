@@ -1,3 +1,11 @@
+## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
+Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+- Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
+- As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
+- Fora do conteúdo (não use): adição e subtração com denominadores diferentes, multiplicação de fração por fração, divisão de frações, simplificação, fração de quantidade com divisão (só vale 'fração × número natural' e soma/subtração com mesmo denominador).
+- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+
 ## Livro de Matemática (5º ano) — p. 156 "Adição e subtração" e p. 160 "Multiplicação com fração" (estilo de questão usado em sala)
 ### p. 156 — Adição e subtração de frações (mesmo denominador)
 - Situação: Bento vai pintar um lote de 8 vasos. De manhã pinta 5 vasos e à tarde mais 2. a) Que fração do lote pintará nesse dia? 5 vasos = 5/8 do lote; 2 vasos = 2/8 do lote; **5/8 + 2/8 = 7/8**. b) Quanto ainda faltará pintar? O lote inteiro é 8/8; **8/8 − 7/8 = 1/8** (sobra 1 vaso).

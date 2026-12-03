@@ -1,3 +1,11 @@
+## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
+Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+- Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
+- As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
+- Fora do conteúdo (não use): frações equivalentes como assunto próprio, mínimo múltiplo comum, números mistos, frações na reta numérica, porcentagem.
+- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+
 ## Livro de Matemática (5º ano) — p. 154 e 155 "Comparação de frações" (estilo de questão usado em sala)
 ### p. 154
 - Situação 1: numa aula de Educação Física, os estudantes fazem um treino de corrida. Elias chegou até o meio da pista (1/2), Grazielle correu 3/4 dessa pista e Kleiton alcançou 4/5 da pista. Há um esquema de pista dividida em partes. a) Pinte a parte do caminho que cada estudante percorreu. b) Quem percorreu a maior distância? (Kleiton, 4/5) c) Quem percorreu a menor distância? (Elias, 1/2)

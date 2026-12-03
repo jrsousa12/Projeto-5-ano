@@ -1,3 +1,11 @@
+## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
+Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+- Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
+- As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
+- Fora do conteúdo (não use): números decimais, expressões numéricas, propriedades das operações, potência, divisão com divisor de dois algarismos, multiplicação com três ou mais algarismos no 2º fator.
+- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+
 ## Livro de Matemática (5º ano) — p. 46 a 49, 52 e 55 (estilo de questão usado em sala)
 Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas de situação; cálculo aproximado (estimativa) com alternativas; gráfico de barras.
 ### Adição (p. 46 e 47)

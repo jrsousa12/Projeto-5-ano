@@ -1,3 +1,11 @@
+## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
+Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+- Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
+- As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
+- Fora do conteúdo (não use): perímetro, metro quadrado (m²), quilômetro, metro, centímetro (comprimento), conversões de outras unidades, escala Fahrenheit, medidas de tempo além de hora/meia hora/quarto de hora/minuto/segundo.
+- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+
 ## Livro de Matemática (5º ano) — p. 181, 183, 185, 187, 189 (estilo de questão usado em sala)
 Os problemas são de situação do dia a dia, com respostas curtas e conta ao lado. Os quadros do livro mostram as relações abaixo.
 
