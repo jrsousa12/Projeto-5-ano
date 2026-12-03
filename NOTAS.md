@@ -2,11 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão)**
+**Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas)**
 - Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
-
-### Depois, nesta ordem
-2. Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

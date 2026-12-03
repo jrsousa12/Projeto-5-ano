@@ -1,0 +1,39 @@
+/* Painel do professor (usa tema, base e telas do app da aluna). */
+.tela { padding-bottom: 2rem; }
+.topo { justify-content: flex-start; }
+.topo .btn.mini { margin-left: auto; }
+.entrar { padding-top: 2rem; }
+.form-pin, .form-tarefa { display: grid; gap: .8rem; margin: 1rem 0; }
+.form-pin label, .form-tarefa > label { display: grid; gap: .3rem; font-weight: 700; }
+.form-pin input, .form-tarefa select, .form-tarefa textarea, .link-pronto input, .acoes-linha select {
+  font: inherit; padding: .6rem .8rem; border: 2px solid var(--linha); border-radius: 12px; background: #fff; }
+.form-pin input { font-size: 1.4rem; letter-spacing: .3em; text-align: center; }
+.aviso { color: var(--erro); font-weight: 700; min-height: 1.2em; margin: 0; }
+
+.atalhos { display: grid; gap: .6rem; margin: 1rem 0; }
+.aluna-cartao { border-left-color: var(--portugues); }
+.numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .5rem; margin: .5rem 0 1rem; }
+.numero { background: var(--papel); border-radius: 14px; padding: .6rem; text-align: center; box-shadow: var(--sombra); }
+.numero strong { display: block; font-size: 1.4rem; color: var(--noite); }
+.numero span { font-size: .8rem; color: var(--suave); }
+.dias14 { display: grid; grid-template-columns: repeat(14, 1fr); gap: 3px; margin-bottom: 1rem; }
+.dias14 span { text-align: center; font-size: .7rem; padding: .3rem 0; border-radius: 6px; background: #eee; color: var(--suave); }
+.dias14 span.sim { background: var(--ok); color: #fff; font-weight: 800; }
+.avisos { padding-left: 1.1rem; }
+.avisos li { margin: .3rem 0; }
+.desempenho small { display: block; color: var(--suave); font-size: .78rem; }
+.tabela { width: 100%; border-collapse: collapse; font-size: .85rem; background: #fff; margin-bottom: .8rem; }
+.tabela th, .tabela td { border: 1px solid var(--linha); padding: .3rem .4rem; text-align: left; }
+.tabela thead th { background: #eef0fa; }
+.relatorio h3 { margin: .6rem 0 .3rem; font-size: 1rem; }
+
+.acoes-linha { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .5rem 0 1rem; }
+.escolha-materia { border: 2px solid var(--linha); border-radius: 14px; background: #fff; display: grid; gap: .2rem; }
+.escolha-materia legend { font-weight: 800; padding: 0 .3rem; }
+.escolha-materia .chave { font-weight: 400; }
+.link-pronto { display: grid; gap: .6rem; background: var(--ok-fundo); border-radius: var(--raio); padding: 1rem; margin: 1rem 0; }
+.tarefa-enviada { background: var(--papel); border-radius: 14px; padding: .7rem .9rem; margin: .6rem 0; box-shadow: var(--sombra); }
+.tarefa-enviada p { margin: .1rem 0; }
+.btn.mini-sec { min-height: 36px; padding: .3rem .8rem; font-size: .85rem; }
+.lista-links .cartao { margin: .4rem 0; padding: .7rem 1rem; }
+.so-papel { display: none; }

@@ -71,3 +71,15 @@
 .sobre { background: var(--papel); border-radius: 14px; padding: .8rem 1rem; margin: .6rem 0; }
 .sobre summary { font-weight: 800; cursor: pointer; }
 .construindo { margin-top: 2rem; }
+
+/* Tarefas do professor e envio do relatório. */
+.cartao.tarefa-cartao { background: #fff4d6; border-left: 8px solid var(--amarelo); }
+.tarefa { background: var(--papel); border-radius: var(--raio); padding: 1rem; box-shadow: var(--sombra); margin: 1rem 0; border-top: 8px solid var(--amarelo); }
+.tarefa.completa { border-top-color: var(--ok); }
+.tarefa h2 { margin: 0 0 .3rem; font-size: 1.15rem; }
+.tarefa .recado { font-style: italic; margin: .2rem 0 .4rem; }
+.lista-tarefa { list-style: none; padding: 0; margin: .6rem 0 0; }
+.lista-tarefa li { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding: .45rem 0; border-bottom: 1px dashed var(--linha); }
+.lista-tarefa a { color: var(--texto); font-weight: 700; text-decoration: none; }
+.lista-tarefa li.feito a { color: var(--ok); }
+.enviar-relatorio { display: grid; gap: .5rem; margin: .8rem 0 1.2rem; }

@@ -1,0 +1,27 @@
+/* Folhas para imprimir (A4): exercícios com gabarito e relatório da aluna. */
+.folha-exercicios { background: #fff; padding: 1.2rem 1.4rem; border-radius: 8px; box-shadow: var(--sombra); }
+.folha-exercicios header p { margin: 0; color: var(--suave); font-size: .85rem; }
+.folha-exercicios h1 { font-size: 1.4rem; margin: .2rem 0; }
+.nome-data { margin-top: .6rem !important; color: var(--texto) !important; font-size: 1rem !important; }
+.questoes-papel > li { margin: 1rem 0; break-inside: avoid; }
+.questoes-papel p { margin: .2rem 0; }
+.questoes-papel .dica { font-size: .85rem; color: var(--suave); }
+.questoes-papel .cod { color: var(--suave); font-size: .7rem; }
+.alternativas li { margin: .15rem 0; }
+.linha-lacuna { display: inline-block; width: 7em; border-bottom: 1.5px solid #333; }
+.ligar-papel { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.ligar-papel ul, .sem-marca { list-style: none; padding-left: 0; }
+.gabarito { margin-top: 2rem; padding-top: 1rem; border-top: 2px dashed var(--linha); font-size: .9rem; }
+
+@media print {
+  @page { size: A4; margin: 14mm; }
+  body { background: #fff; }
+  .topo, .so-tela, .toast, .menu { display: none !important; }
+  .so-papel { display: block; }
+  .tela { padding: 0; max-width: none; }
+  .folha-exercicios { box-shadow: none; padding: 0; }
+  .gabarito { break-before: page; border-top: 0; }
+  .numero, .tarefa-enviada { box-shadow: none; border: 1px solid #ccc; }
+  .dias14 span.sim { background: #555 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .titulo-secao { break-after: avoid; }
+}

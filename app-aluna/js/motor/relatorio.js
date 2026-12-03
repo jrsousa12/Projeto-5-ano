@@ -1,0 +1,32 @@
+// Relatório da aluna para o professor (vai por link, #r=...). Formato curto para caber no WhatsApp:
+// { v, n: nome, d: data, a: { assunto: [lido, melhor %, estrelas, rodadas] }, h: { habilidade: [acertos, erros] },
+//   c: { assunto: questões no caderno }, m: medalhas, s: dias estudados (14 dias), r: últimas rodadas, t: tarefas recebidas }
+import { somarDias } from '../util/datas.js';
+
+export const VERSAO_RELATORIO = 1;
+
+export function montarRelatorio(estado, hoje) {
+  const a = {};
+  Object.entries(estado.assuntos).forEach(([id, x]) => {
+    a[id] = [x.lido ? 1 : 0, Math.round((x.melhor || 0) * 100), x.estrelas || 0, x.rodadas || 0];
+  });
+  const h = {};
+  Object.entries(estado.habilidades).forEach(([cod, x]) => { h[cod] = [x.acertos, x.erros]; });
+  const c = {};
+  Object.values(estado.caderno).forEach((x) => { c[x.assunto] = (c[x.assunto] || 0) + 1; });
+  const desde = somarDias(hoje, -13);
+  return {
+    v: VERSAO_RELATORIO,
+    n: estado.nome,
+    d: hoje,
+    a, h, c,
+    m: Object.keys(estado.medalhas).length,
+    s: estado.dias.filter((d) => d >= desde),
+    r: estado.historico.slice(-15).map((x) => [x.data, x.assunto, x.acertos, x.total]),
+    t: Object.keys(estado.tarefas || {}),
+  };
+}
+
+export function relatorioValido(r) {
+  return Boolean(r && r.v === VERSAO_RELATORIO && typeof r.n === 'string' && r.n && typeof r.d === 'string' && r.a && r.h);
+}

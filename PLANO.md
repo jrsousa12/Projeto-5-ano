@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
-- Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão)
+- Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
@@ -34,7 +34,7 @@ _Atualizado em 03/12._
 | 2 | Matemática: conteúdo do livro + conferidor de contas + questões sorteadas na prática (3 por rodada) | ✅ feito (03/12) | Opus |
 | 3 | História e Geografia: conteúdo reforçado com o material de sala (climas, Constituição e eleições) | ✅ feito (03/12) | Sonnet |
 | 4 | Ciências: conteúdo + ilustrações (20 figuras, kit de peças) | ✅ feito (03/12) | Sonnet |
-| 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | 🔄 andamento | Opus |
+| 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ✅ feito (03/12) | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
@@ -62,7 +62,7 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **Motores de produção**: prompt do Gemini, importador, validador, relatório de revisão, aprovar, índice, lista offline, ícones, situação do plano, comando único `preparar`; testes dos motores e de navegador (celular).
 - **Conteúdo**: 25 assuntos cadastrados (todos caem na prova), texto oficial das habilidades em `app-aluna/conteudo/habilidades.json`, material de sala transcrito de Português e Ciências.
 - **Publicação**: ramo `main` + GitHub Pages ligado pelo dono; conferência automática a cada envio.
-- **Entrada**: "Sou aluna" / "Sou professor" (painel em `painel-professor/`, ainda "em construção").
+- **Entrada**: "Sou aluna" / "Sou professor" (painel em `painel-professor/`: PIN, relatórios por link, tarefas por link, exercícios e relatório para imprimir).
 
 ## Visão e arquitetura
 - PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet**, offline, com a **Clau**. O professor acompanha pelo **painel sem banco de dados**.

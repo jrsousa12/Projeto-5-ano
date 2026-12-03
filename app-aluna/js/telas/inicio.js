@@ -5,6 +5,7 @@ import { clauFala } from '../clau.js';
 import { listaMaterias, proximaProva, disponivel } from '../conteudo.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
+import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
 
 export function telaBoasVindas(app) {
   app.tela.innerHTML = `<section class="boasvindas">
@@ -45,6 +46,11 @@ export function telaInicio(app) {
   const e = app.estado;
   const revisar = paraRevisarHoje(e, hoje()).length;
   const rodada = lerRodada();
+  const abertas = tarefasAbertas(e);
+  const tarefa = abertas.length ? (() => {
+    const s = abertas.map((t) => situacaoTarefa(t, estrelasDoEstado(e))).reduce((x, y) => ({ f: x.f + y.feitos, t: x.t + y.total }), { f: 0, t: 0 });
+    return `<a class="cartao tarefa-cartao" href="#tarefas">📌 <strong>Tarefa do professor</strong><br><span>${s.f} de ${s.t} assuntos feitos</span></a>`;
+  })() : '';
   const cartoes = listaMaterias().map((m) => {
     const prontos = m.assuntos.filter((a) => disponivel(a.id)).length;
     const p = progressoMateria(m, e);
@@ -56,6 +62,7 @@ export function telaInicio(app) {
 
   app.tela.innerHTML = `<section class="inicio">
     ${clauFala(`Oi, <strong>${esc(e.nome)}</strong>! Bora estudar? 📚`, 'feliz')}
+    ${tarefa}
     ${contagem()}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}

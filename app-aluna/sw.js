@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-90e3344e87';
+const VERSAO = 'clau-aluna-4a3397908b';
 const ARQUIVOS = [
   './',
   './conteudo/ciencias/ci-animais-grupos.json',
@@ -47,6 +47,7 @@ const ARQUIVOS = [
   './js/clau.js',
   './js/comum.js',
   './js/conteudo.js',
+  './js/enviar-relatorio.js',
   './js/estado.js',
   './js/faixa-instalar.js',
   './js/ilustracoes/ciencias.js',
@@ -58,9 +59,11 @@ const ARQUIVOS = [
   './js/motor/medalhas.js',
   './js/motor/modelos-matematica.js',
   './js/motor/numeros.js',
+  './js/motor/relatorio.js',
   './js/motor/revisao.js',
   './js/motor/sessao.js',
   './js/motor/sorteio.js',
+  './js/motor/tarefas.js',
   './js/pwa.js',
   './js/questoes/corrigir.js',
   './js/questoes/escolha.js',
@@ -75,8 +78,10 @@ const ARQUIVOS = [
   './js/telas/perfil.js',
   './js/telas/pratica.js',
   './js/telas/resultado.js',
+  './js/telas/tarefas.js',
   './js/util/datas.js',
   './js/util/html.js',
+  './js/util/link.js',
   './js/util/sorteio.js',
   './js/voz.js',
   './manifest.json',

@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmx83ni4n",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão)"
-    },
-    {
       "id": "pmx83ni5t",
       "tipo": "codigo-novo",
       "detalhes": [],

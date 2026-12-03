@@ -8,6 +8,7 @@ import { habilidadesFracas } from '../motor/revisao.js';
 import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
 import { ligarSons } from '../sons.js';
+import { botaoRelatorio, ligarRelatorio } from '../enviar-relatorio.js';
 
 function desempenho(e) {
   const habs = habilidadesFracas(e);
@@ -36,6 +37,9 @@ export function telaPerfil(app) {
       <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
       <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
       <h2 class="titulo-secao">Habilidades (da mais difícil para a mais fácil)</h2>${desempenho(e)}
+      <h2 class="titulo-secao">Professor</h2>
+      <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
+      ${botaoRelatorio()}
       <h2 class="titulo-secao">Ajustes</h2>
       <div class="ajustes">
         <label>Tamanho da letra
@@ -48,11 +52,13 @@ export function telaPerfil(app) {
         <p><b>Android:</b> menu ⋮ do Chrome → "Instalar app" ou "Adicionar à tela inicial".</p>
         <p><b>iPhone/iPad:</b> botão Compartilhar do Safari → "Adicionar à Tela de Início".</p></details>
       <details class="sobre"><summary>🔒 Privacidade</summary>
-        <p>O app guarda só o seu primeiro nome e o seu progresso, <b>neste aparelho</b>. Nada é enviado pela internet.
+        <p>O app guarda só o seu primeiro nome e o seu progresso, <b>neste aparelho</b>. Nada é enviado sozinho:
+        o relatório só vai para o professor quando você toca em "Enviar".
         Se limpar os dados do navegador, o progresso é apagado.</p></details>
     </section>`;
 
   const t = app.tela;
+  ligarRelatorio(app, t);
   t.querySelector('#letra').value = String(a.letra);
   t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#sons').addEventListener('change', (ev) => { a.sons = ev.target.checked; ligarSons(a.sons); app.salvar(); });

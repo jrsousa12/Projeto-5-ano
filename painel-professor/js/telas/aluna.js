@@ -1,0 +1,79 @@
+// Relatório de uma aluna: números, 14 dias, pontos de atenção, tarefas, assuntos, habilidades e rodadas.
+// O botão Imprimir usa a mesma tela (css/folha.css esconde os botões no papel).
+import { esc } from '../../../app-aluna/js/util/html.js';
+import { hoje, dataBonita } from '../../../app-aluna/js/util/datas.js';
+import { barra, estrelas } from '../../../app-aluna/js/comum.js';
+import { situacaoTarefa } from '../../../app-aluna/js/motor/tarefas.js';
+import { listaMaterias, textoHabilidade, tituloAssunto, pronto } from '../conteudo.js';
+import { ultimo } from '../armazem.js';
+import { resumo, habilidades, quatorzeDias, pontosDeAtencao } from '../analise.js';
+
+const pct = (x) => (x === null ? '—' : `${Math.round(x * 100)}%`);
+
+function numeros(r) {
+  const s = resumo(r);
+  const caixa = (n, t) => `<div class="numero"><strong>${n}</strong><span>${t}</span></div>`;
+  return `<div class="numeros">${caixa(`★ ${s.estrelas}`, 'estrelas')}${caixa(pct(s.taxa), 'de acertos')}${caixa(s.respondidas, 'questões feitas')}
+    ${caixa(s.rodadas, 'práticas')}${caixa(s.caderno, 'no caderno de erros')}${caixa(r.m || 0, 'medalhas')}</div>
+    <p class="rotulo">Dias de estudo (14 dias até ${dataBonita(r.d)}): ${s.dias}</p>
+    <div class="dias14">${quatorzeDias(r).map((d) => `<span class="${d.estudou ? 'sim' : ''}" title="${dataBonita(d.d)}">${d.d.slice(8)}</span>`).join('')}</div>`;
+}
+
+function tarefas(painel, r) {
+  if (!painel.dados.tarefas.length) return '<p class="nota">Nenhuma tarefa enviada ainda.</p>';
+  return `<ul class="lista-simples">${painel.dados.tarefas.map((t) => {
+    if (!(r.t || []).includes(t.id)) return `<li>📌 ${dataBonita(t.d)} (${t.a.length} assuntos): <i>ainda não abriu o link</i></li>`;
+    const s = situacaoTarefa(t, (aid) => r.a[aid]?.[2] || 0);
+    return `<li>📌 ${dataBonita(t.d)}: <b>${s.feitos} de ${s.total}</b> feitos ${s.completa ? '✅' : ''}
+      ${s.completa ? '' : `<br><small>Falta: ${s.itens.filter((i) => !i.feito).map((i) => esc(tituloAssunto(i.id))).join(', ')}</small>`}</li>`;
+  }).join('')}</ul>`;
+}
+
+function assuntos(r) {
+  return listaMaterias().filter((m) => m.assuntos.some((a) => pronto(a.id))).map((m) => `<h3>${m.icone} ${esc(m.nome)}</h3>
+    <table class="tabela"><thead><tr><th>Assunto</th><th>Lição</th><th>Práticas</th><th>Melhor</th><th>Estrelas</th><th>Caderno</th></tr></thead><tbody>
+    ${m.assuntos.filter((a) => pronto(a.id)).map((a) => {
+    const [lido, melhor, est, rod] = r.a[a.id] || [0, 0, 0, 0];
+    return `<tr><td>${esc(a.titulo)}</td><td>${lido ? '✅' : '—'}</td><td>${rod}</td><td>${rod ? `${melhor}%` : '—'}</td>
+      <td>${estrelas(est)}</td><td>${r.c?.[a.id] || ''}</td></tr>`;
+  }).join('')}</tbody></table>`).join('');
+}
+
+function listaHabilidades(r) {
+  const l = habilidades(r);
+  if (!l.length) return '<p class="nota">Ainda sem prática.</p>';
+  return `<ul class="desempenho">${l.map((h) => `<li><span><strong>${h.cod}</strong> · ${pct(h.taxa)} de acertos (${h.total})</span>
+    ${barra(h.taxa)}<small>${esc(textoHabilidade(h.cod))}</small></li>`).join('')}</ul>`;
+}
+
+export function telaAluna(painel, k) {
+  const al = painel.dados.alunas[k];
+  if (!al) { location.hash = '#inicio'; return; }
+  const r = ultimo(al);
+  const avisos = pontosDeAtencao(r, hoje());
+  const hist = [...al.relatorios].reverse().map((x) => { const s = resumo(x); return `<li>${dataBonita(x.d)}: ★ ${s.estrelas} · ${pct(s.taxa)} · ${s.respondidas} questões</li>`; }).join('');
+  const rodadas = [...(r.r || [])].reverse().map(([d, aid, ac, tot]) => `<li>${dataBonita(d)} · ${esc(tituloAssunto(aid))}: <b>${ac} de ${tot}</b></li>`).join('');
+
+  painel.tela.innerHTML = `<header class="topo"><a class="voltar" href="#inicio" aria-label="Voltar">←</a><h1>👧 ${esc(al.nome)}</h1></header>
+    <div class="so-tela acoes-linha"><button class="btn" type="button" id="imprimir">🖨️ Imprimir relatório</button>
+      <button class="btn sec" type="button" id="apagar">🗑️ Apagar aluna</button></div>
+    <article class="relatorio">
+      <p class="so-papel">Estude com a Clau 🦉 · Relatório de <b>${esc(al.nome)}</b> · ${dataBonita(r.d)}</p>
+      ${numeros(r)}
+      <h2 class="titulo-secao">⚠️ Pontos de atenção</h2>
+      ${avisos.length ? `<ul class="avisos">${avisos.map((a) => `<li>${a}</li>`).join('')}</ul>` : '<p class="nota">Nada preocupante. 👏</p>'}
+      <h2 class="titulo-secao">📌 Tarefas</h2>${tarefas(painel, r)}
+      <h2 class="titulo-secao">📚 Assuntos</h2>${assuntos(r)}
+      <h2 class="titulo-secao">🎯 Habilidades BNCC (da mais difícil para a mais fácil)</h2>${listaHabilidades(r)}
+      <h2 class="titulo-secao">✏️ Últimas práticas</h2>${rodadas ? `<ul class="lista-simples">${rodadas}</ul>` : '<p class="nota">Nenhuma ainda.</p>'}
+      <h2 class="titulo-secao">🗂️ Relatórios recebidos</h2><ul class="lista-simples">${hist}</ul>
+    </article>`;
+  const t = painel.tela;
+  t.querySelector('#imprimir').addEventListener('click', () => window.print());
+  t.querySelector('#apagar').addEventListener('click', () => {
+    if (!confirm(`Apagar os relatórios de ${al.nome} deste aparelho?`)) return;
+    delete painel.dados.alunas[k];
+    painel.gravar();
+    location.hash = '#inicio';
+  });
+}

@@ -1,0 +1,60 @@
+// Painel do professor: PIN, relatórios das alunas (#r=...), tarefas por link e exercícios para imprimir.
+import { ler, gravar, guardarRelatorio } from './armazem.js';
+import { sessaoAberta, abrirSessao } from './pin.js';
+import { iniciarConteudo } from './conteudo.js';
+import { telaEntrar } from './telas/entrar.js';
+import { telaLista } from './telas/lista.js';
+import { telaAluna } from './telas/aluna.js';
+import { telaTarefa } from './telas/tarefa.js';
+import { telaExercicios } from './telas/exercicios.js';
+import { decodificar } from '../../app-aluna/js/util/link.js';
+import { relatorioValido } from '../../app-aluna/js/motor/relatorio.js';
+import { toast } from '../../app-aluna/js/comum.js';
+import { esc } from '../../app-aluna/js/util/html.js';
+
+const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, exercicios: telaExercicios };
+const PENDENTE = 'clau-painel-relatorio';
+
+const painel = {
+  dados: ler(),
+  tela: document.getElementById('tela'),
+  gravar() { gravar(this.dados); },
+  async rotear() {
+    // Relatório chegando por link: guarda até o PIN ser digitado.
+    if (location.hash.startsWith('#r=')) {
+      sessionStorage.setItem(PENDENTE, location.hash.slice(3));
+      history.replaceState(null, '', '#inicio');
+    }
+    if (!sessaoAberta()) { telaEntrar(this, () => { abrirSessao(); this.rotear(); }); return; }
+    const cod = sessionStorage.getItem(PENDENTE);
+    if (cod) {
+      sessionStorage.removeItem(PENDENTE);
+      const r = decodificar(cod);
+      if (relatorioValido(r)) {
+        const k = guardarRelatorio(this.dados, r);
+        this.gravar();
+        toast(`📥 Relatório de <strong>${esc(r.n)}</strong> recebido!`);
+        history.replaceState(null, '', `#aluna/${encodeURIComponent(k)}`);
+      } else toast('Este link de relatório não abriu. Peça à aluna para enviar de novo.');
+    }
+    const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
+    try {
+      await (ROTAS[nome] || telaLista)(this, param && decodeURIComponent(param));
+    } catch (erro) {
+      console.error(erro);
+      this.tela.innerHTML = '<p class="erro-geral">Ops! Algo deu errado. <a href="#inicio">Voltar ao início</a></p>';
+    }
+  },
+};
+
+window.addEventListener('hashchange', () => { painel.rotear(); window.scrollTo({ top: 0 }); });
+
+(async () => {
+  try {
+    await iniciarConteudo();
+  } catch {
+    painel.tela.innerHTML = '<p class="erro-geral">Não consegui abrir o conteúdo. Confira a internet e abra de novo.</p>';
+    return;
+  }
+  painel.rotear();
+})();

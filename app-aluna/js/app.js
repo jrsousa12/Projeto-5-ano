@@ -7,6 +7,9 @@ import { telaAssunto } from './telas/assunto.js';
 import { telaPratica } from './telas/pratica.js';
 import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
+import { telaTarefas } from './telas/tarefas.js';
+import { receberTarefa } from './motor/tarefas.js';
+import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
 import { hoje } from './util/datas.js';
 import { toast } from './comum.js';
@@ -23,6 +26,7 @@ const ROTAS = {
   revisar: (app) => telaPratica(app, null),
   perfil: telaPerfil,
   imprimir: telaImprimir,
+  tarefas: telaTarefas,
 };
 
 const app = {
@@ -43,6 +47,12 @@ const app = {
   async rotear() {
     calar();
     document.body.classList.remove('imprimindo');
+    // Tarefa do professor por link (#t=...): guarda e mostra a lista de tarefas.
+    if (location.hash.startsWith('#t=')) {
+      const t = receberTarefa(this.estado, decodificar(location.hash.slice(3)), hoje());
+      if (t) { this.salvar(); toast('📌 Tarefa nova do professor!'); } else toast('Este link de tarefa não abriu. Peça outro ao professor.');
+      history.replaceState(null, '', this.estado.nome ? '#tarefas' : '#inicio');
+    }
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
     if (!this.estado.nome) { telaBoasVindas(this); return; }
     const tela = ROTAS[nome] || telaInicio;
@@ -63,8 +73,6 @@ document.addEventListener('click', (ev) => {
   if (b) alternar(b);
 });
 
-window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ top: 0 }); });
-
 (async () => {
   app.aplicarAjustes();
   try {
@@ -73,6 +81,8 @@ window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ to
     app.tela.innerHTML = '<p class="erro-geral">Não consegui abrir o conteúdo. Confira a internet e abra o app de novo.</p>';
     return;
   }
+  // Trocar de tela só depois do conteúdo carregado (evita abrir tela sem as matérias).
+  window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ top: 0 }); });
   app.rotear();
   registrarSW();
   iniciarFaixaInstalar();

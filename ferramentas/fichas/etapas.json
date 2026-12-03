@@ -60,8 +60,9 @@
     {
       "n": "5",
       "nome": "Painel do professor (PIN, relatórios por link, tarefas, impressão)",
-      "status": "andamento",
-      "tipo": "codigo-novo"
+      "status": "feito",
+      "tipo": "codigo-novo",
+      "data": "03/12"
     },
     {
       "n": "6",

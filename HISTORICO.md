@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: e802396 -->
+<!-- ultimo-commit: df0a8d5 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -57,6 +57,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `c972f37` Registro: 3 pontos de conteúdo conferidos
 - 📦 `e802396` Etapa 2: questões de Matemática com números sorteados na prática
 - ✅ Resolvido: Etapa 4: ilustrações de Ciências (prova em 14/12) — Ilustrações de Ciências: kit de peças (js/ilustracoes/kit.js: grupos, cadeia, tabela, desenhos SVG) + uma figura por cartão nos 4 assuntos (20 figuras), também no resumão impresso; teste no navegador
+- ✅ Resolvido: Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão) — Painel do professor: PIN criado no 1º acesso (só hash SHA-256 no aparelho, espera após 5 erros), relatório da aluna por link (#r=, botão no Perfil/Tarefas → WhatsApp), lista de alunas com histórico, pontos de atenção, 14 dias, habilidades, tarefas por link (#t=) com situação de volta, relatório e exercícios com gabarito para imprimir; teste tests/painel.mjs
+- 📦 `df0a8d5` Etapa 4: ilustrações nas lições de Ciências (kit de peças + 20 figuras)
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
