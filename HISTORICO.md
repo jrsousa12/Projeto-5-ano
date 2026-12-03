@@ -35,6 +35,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: aprovação de ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas (assuntos aprovados)
 - 📦 `ad44e35` lp-verbo-por-q09: enunciado reescrito para ter uma só resposta certa
 - 📦 `c42fd69` Aprovados os 4 assuntos de matemática (frações, comparar frações, quatro operações, medidas)
+- 🔧 Material de sala de ge-climas-brasil e hi-constituicao (com eleições) transcrito; lote-9 gerado. Pendência: dono cola a resposta do Gemini → ciclo.js <arquivo> --substituir
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
