@@ -11,9 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas → `node ferramentas/aprovar.js <id>`
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 2: Matemática: conteúdo do livro (feito) + conferidor de contas (feito) + motor de questões sorteadas (feito; falta ligar no app) — modelo indicado: **Opus**.
+- Completar 112 porquês das lacunas: 5 lotes em roteiros/porques/ (lote-1 enviado ao Gemini; ao colar a resposta, rodar porques.js --aplicar)
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

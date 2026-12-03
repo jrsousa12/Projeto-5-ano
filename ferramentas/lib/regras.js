@@ -76,6 +76,10 @@ export function avisosAssunto(a) {
   const av = [];
   const qs = a.questoes || [];
   const nivel = (n) => qs.filter((q) => q.nivel === n).length;
+  // Distratores explicados (regra do dono, 03/12/2026): toda lacuna traz o "porque" de cada alternativa errada.
+  // Vira erro depois que as 112 lacunas antigas forem completadas (node ferramentas/porques.js).
+  const semPorque = qs.filter((q) => q.tipo === 'lacuna' && !q.porque).length;
+  if (semPorque) av.push(`${a.id}: ${semPorque} lacuna(s) sem "porque" (distratores sem explicação)`);
   if (qs.length < 20) av.push(`${a.id}: só ${qs.length} questões (meta: 20)`);
   if (!nivel(3)) av.push(`${a.id}: nenhuma questão de nível 3`);
   const tipos = new Set(qs.map((q) => q.tipo));

@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono: ler os relatórios em `relatorios/` e aprovar ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas → `node ferramentas/aprovar.js <id>` — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Completar 112 porquês das lacunas: 5 lotes em roteiros/porques/ (lote-1 enviado ao Gemini; ao colar a resposta, rodar porques.js --aplicar) — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 
@@ -24,6 +24,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Registro (memória do projeto)**: `node ferramentas/registro.js` → fila em `ferramentas/fichas/pendencias.json` (a 1ª = próxima tarefa, no topo do CLAUDE.md e do NOTAS.md); `--resolver <n> "feito"`, `--nova "texto" [--tipo] [--primeiro] [--detalhe]`, `--feito "ajuste"`, `--lista`. Tudo vai para o `HISTORICO.md` (commits entram sozinhos)
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
+  - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`
   - **Matemática**: conferidor de contas `node ferramentas/conferir-contas.js [id]` (recalcula contas dos textos e gabaritos; já roda no `validar`/`ciclo`/relatório) · questões com números sorteados: motor `app-aluna/js/motor/sorteio.js` + contas e erros típicos `contas-sorteadas.js` + situações `modelos-matematica.js` (calibrar aqui) · amostra para o dono ler: `node ferramentas/amostra-sorteio.js [n]` → `relatorios/amostra-sorteio.md`
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (etapa 5) · `ferramentas/` motores · `tests/`.
 - **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.

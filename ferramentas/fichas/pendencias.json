@@ -2,6 +2,12 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmx7o81ql",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Completar 112 porquês das lacunas: 5 lotes em roteiros/porques/ (lote-1 enviado ao Gemini; ao colar a resposta, rodar porques.js --aplicar)"
+    },
+    {
       "id": "aprovar-ma-operacoes-fracoes-ma-comparar-fracoes-ma-quatro-o",
       "tipo": "revisar",
       "detalhes": [],
@@ -40,12 +46,6 @@
       "tipo": "codigo-novo",
       "detalhes": [],
       "texto": "Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas')"
-    },
-    {
-      "id": "pmx7o60pt",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Distratores: 112 lacunas já importadas estão sem 'porque'; com autorização do dono, (a) validar.js passa a exigir porque em multipla/lacuna e (b) prompt do Gemini para completar os porquês"
     }
   ]
 }

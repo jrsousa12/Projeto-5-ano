@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: aaa7f57 -->
+<!-- ultimo-commit: e448377 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -22,6 +22,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Teste do navegador: troca a checagem da matéria Arte (removida) por um assunto sem conteúdo aberto pelo link
 - 🔧 Roteiro do Gemini: regra de distratores (erro típico + porquê) em todas as questões de todas as matérias; porque obrigatório também na lacuna
 - 📦 `aaa7f57` Matemática: motor de questões com números sorteados (erros típicos), amostra para o dono e conserto do teste da Arte
+- ✅ Resolvido: Distratores: 112 lacunas já importadas estão sem 'porque'; com autorização do dono, (a) validar.js passa a exigir porque em multipla/lacuna e (b) prompt do Gemini para completar os porquês — Motor porques.js criado; validar avisa lacunas sem porquê (vira erro após completar)
+- 📦 `e448377` Roteiro do Gemini: distratores de erro típico com porquê em todas as questões
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
