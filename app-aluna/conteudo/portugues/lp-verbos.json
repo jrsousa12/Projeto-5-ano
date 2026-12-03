@@ -122,7 +122,11 @@
         "abro",
         "abrem"
       ],
-      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural, formando 'abrimos'. A concordância mantém a frase correta."
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural, formando 'abrimos'. A concordância mantém a frase correta.",
+      "porque": [
+        "Abro é a forma de eu. Com nós, o verbo é abrimos.",
+        "Abrem é a forma de eles. Com nós, o verbo é abrimos."
+      ]
     },
     {
       "id": "lp-verbos-q04",
@@ -163,7 +167,11 @@
         "cortará",
         "corta"
       ],
-      "explicacao": "Como a frase diz 'Ontem', a ação já aconteceu, o que pede o pretérito 'cortou'. Observar as pistas de tempo evita confusão."
+      "explicacao": "Como a frase diz 'Ontem', a ação já aconteceu, o que pede o pretérito 'cortou'. Observar as pistas de tempo evita confusão.",
+      "porque": [
+        "Cortará é futuro, mas ontem é passado. Use cortou.",
+        "Corta é presente, mas ontem é passado. Use cortou."
+      ]
     },
     {
       "id": "lp-verbos-q07",
@@ -202,7 +210,11 @@
         "aumentando",
         "aumentado"
       ],
-      "explicacao": "Na frase 'O medo aumenta', o verbo 'aumenta' está no presente do indicativo e tem infinitivo 'aumentar'. Reconhecer a forma base ajuda na análise."
+      "explicacao": "Na frase 'O medo aumenta', o verbo 'aumenta' está no presente do indicativo e tem infinitivo 'aumentar'. Reconhecer a forma base ajuda na análise.",
+      "porque": [
+        "Aumentando é o gerúndio, uma forma nominal, e não o verbo conjugado que a frase pede. Use aumenta.",
+        "Aumentado é o particípio, uma forma nominal, e não o verbo conjugado que a frase pede. Use aumenta."
+      ]
     },
     {
       "id": "lp-verbos-q10",
@@ -288,7 +300,11 @@
         "conversei",
         "conversará"
       ],
-      "explicacao": "As formas nominais são o infinitivo (conversar), o gerúndio (conversando) e o particípio (conversado). Cada uma tem uma terminação própria."
+      "explicacao": "As formas nominais são o infinitivo (conversar), o gerúndio (conversando) e o particípio (conversado). Cada uma tem uma terminação própria.",
+      "porque": [
+        "Conversei é a forma de eu no passado, e não uma forma nominal. O gerúndio é conversando.",
+        "Conversará é futuro, e não uma forma nominal. O gerúndio é conversando."
+      ]
     },
     {
       "id": "lp-verbos-q15",
@@ -364,7 +380,11 @@
         "fez",
         "faz"
       ],
-      "explicacao": "Na hipótese introduzida por 'Se', a forma 'fizer' combina com o sentido de condição para o futuro. Isso mantém a frase coerente."
+      "explicacao": "Na hipótese introduzida por 'Se', a forma 'fizer' combina com o sentido de condição para o futuro. Isso mantém a frase coerente.",
+      "porque": [
+        "Fez é passado, mas a frase fala do futuro. Depois de se, use o subjuntivo: fizer.",
+        "Faz é presente do indicativo. Depois de se, use o subjuntivo: fizer."
+      ]
     },
     {
       "id": "lp-verbos-q20",

@@ -111,7 +111,11 @@
         ">",
         "="
       ],
-      "explicacao": "Como 3 é menor que 6 e os denominadores são iguais, 3/8 é menor que 6/8 (3/8 < 6/8)."
+      "explicacao": "Como 3 é menor que 6 e os denominadores são iguais, 3/8 é menor que 6/8 (3/8 < 6/8).",
+      "porque": [
+        "O sinal > quer dizer maior que, mas 3 é menor que 6. Com o mesmo denominador, a menor é 3/8.",
+        "O sinal = é para frações iguais, mas 3/8 e 6/8 têm numeradores diferentes. Então 3/8 < 6/8."
+      ]
     },
     {
       "id": "ma-comparar-fracoes-q04",
@@ -227,7 +231,12 @@
         "2",
         "10"
       ],
-      "explicacao": "Como 5 × 3 = 15, multiplicamos também o 2 por 3, encontrando 6/15."
+      "explicacao": "Como 5 × 3 = 15, multiplicamos também o 2 por 3, encontrando 6/15.",
+      "porque": [
+        "Multiplicar por 5 dá 10/25, e não 2/5 com denominador 15. Divida 15 por 5 para achar o 3.",
+        "Multiplicar por 2 dá 4/10, e não denominador 15. O número certo é 15 ÷ 5 = 3.",
+        "Multiplicar por 10 dá 20/50, e não denominador 15. O número certo é 15 ÷ 5 = 3."
+      ]
     },
     {
       "id": "ma-comparar-fracoes-q11",
@@ -364,7 +373,11 @@
         ">",
         "="
       ],
-      "explicacao": "Como 9/12 é menor que 10/12, concluímos que 3/4 < 5/6."
+      "explicacao": "Como 9/12 é menor que 10/12, concluímos que 3/4 < 5/6.",
+      "porque": [
+        "O sinal > diria que 9/12 é maior que 10/12, mas 9 é menor que 10. Então 3/4 < 5/6.",
+        "O sinal = diria que as frações são iguais, mas 9/12 e 10/12 têm numeradores diferentes. Então 3/4 < 5/6."
+      ]
     },
     {
       "id": "ma-comparar-fracoes-q20",

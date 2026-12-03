@@ -117,7 +117,11 @@
         "dividirá",
         "divide"
       ],
-      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'dividiu'. Observar as pistas de tempo ajuda na escolha."
+      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'dividiu'. Observar as pistas de tempo ajuda na escolha.",
+      "porque": [
+        "Dividirá é futuro, mas ontem é passado. O passado de mamãe é dividiu.",
+        "Divide é presente, mas ontem é passado. O passado de mamãe é dividiu."
+      ]
     },
     {
       "id": "lp-verbos-3conj-q04",
@@ -158,7 +162,11 @@
         "abro",
         "abrem"
       ],
-      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'abrimos'. A terminação combina com o sujeito."
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'abrimos'. A terminação combina com o sujeito.",
+      "porque": [
+        "Abro é a forma de eu. Com nós, o verbo é abrimos.",
+        "Abrem é a forma de eles. Com nós, o verbo é abrimos."
+      ]
     },
     {
       "id": "lp-verbos-3conj-q07",
@@ -199,7 +207,11 @@
         "dormia",
         "dormirá"
       ],
-      "explicacao": "O gerúndio dos verbos regulares em -ir termina em -indo, formando 'dormindo'. Assim, temos infinitivo, gerúndio e particípio."
+      "explicacao": "O gerúndio dos verbos regulares em -ir termina em -indo, formando 'dormindo'. Assim, temos infinitivo, gerúndio e particípio.",
+      "porque": [
+        "Dormia é um verbo conjugado (passado), e não uma forma nominal. O gerúndio é dormindo.",
+        "Dormirá é futuro, e não uma forma nominal. O gerúndio de dormir é dormindo."
+      ]
     },
     {
       "id": "lp-verbos-3conj-q10",
@@ -285,7 +297,11 @@
         "abrindo",
         "abrir"
       ],
-      "explicacao": "O particípio do verbo 'abrir' é 'aberto', usado junto a verbos auxiliares como em 'tinha aberto'. Reconhecer a forma ajuda na leitura."
+      "explicacao": "O particípio do verbo 'abrir' é 'aberto', usado junto a verbos auxiliares como em 'tinha aberto'. Reconhecer a forma ajuda na leitura.",
+      "porque": [
+        "Abrindo é o gerúndio, e não o particípio. O particípio de abrir é aberto.",
+        "Abrir é o infinitivo, e não o particípio. O particípio de abrir é aberto."
+      ]
     },
     {
       "id": "lp-verbos-3conj-q15",
@@ -361,7 +377,11 @@
         "dividiu",
         "dividia"
       ],
-      "explicacao": "A forma 'dividirá' expressa o futuro do presente do indicativo para 'Júlia'. O acento agudo final diferencia o futuro de 'dividiu'."
+      "explicacao": "A forma 'dividirá' expressa o futuro do presente do indicativo para 'Júlia'. O acento agudo final diferencia o futuro de 'dividiu'.",
+      "porque": [
+        "Dividiu é passado, mas a frase pede o futuro do presente. O futuro é dividirá.",
+        "Dividia é passado, e a frase pede o futuro. Use dividirá."
+      ]
     },
     {
       "id": "lp-verbos-3conj-q20",

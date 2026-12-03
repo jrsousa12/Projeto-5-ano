@@ -126,7 +126,12 @@
         "8/1",
         "4/8"
       ],
-      "explicacao": "Quando pegamos todas as 8 fatias de um bolo dividido em 8 partes, temos o inteiro 8/8."
+      "explicacao": "Quando pegamos todas as 8 fatias de um bolo dividido em 8 partes, temos o inteiro 8/8.",
+      "porque": [
+        "1/8 é só uma fatia. O bolo inteiro tem as 8 fatias: 8/8.",
+        "8/1 troca o numerador e o denominador, e vale 8 inteiros. O bolo inteiro é 8/8.",
+        "4/8 é só metade do bolo. O bolo inteiro tem as 8 fatias: 8/8."
+      ]
     },
     {
       "id": "ma-operacoes-fracoes-q05",
@@ -242,7 +247,12 @@
         "6/7",
         "1/35"
       ],
-      "explicacao": "Multiplicamos 5 pelo numerador 1 e mantemos o denominador 7, chegando a 5/7."
+      "explicacao": "Multiplicamos 5 pelo numerador 1 e mantemos o denominador 7, chegando a 5/7.",
+      "porque": [
+        "5/35 vem de multiplicar também o denominador. Na multiplicação por um número natural, só o numerador é multiplicado: 5 × 1 = 5.",
+        "6/7 vem de somar 5 + 1. Aqui é multiplicação: 5 × 1 = 5, então 5/7.",
+        "1/35 multiplica o 5 pelo denominador e esquece o numerador. O certo é 5 × 1 = 5 sobre 7."
+      ]
     },
     {
       "id": "ma-operacoes-fracoes-q12",
@@ -372,7 +382,12 @@
         "5/7",
         "2/21"
       ],
-      "explicacao": "Fazendo 3 × 2/7 = 2/7 + 2/7 + 2/7, encontramos 6/7 de litro por dia."
+      "explicacao": "Fazendo 3 × 2/7 = 2/7 + 2/7 + 2/7, encontramos 6/7 de litro por dia.",
+      "porque": [
+        "6/21 vem de multiplicar também o denominador. Só o numerador é multiplicado: 3 × 2 = 6, e o denominador fica 7.",
+        "5/7 vem de somar 3 + 2. Aqui são 3 cachorrinhos com 2/7 cada: 3 × 2 = 6, então 6/7.",
+        "2/21 multiplica só o denominador. O certo é multiplicar o numerador: 3 × 2 = 6, e o denominador fica 7."
+      ]
     },
     {
       "id": "ma-operacoes-fracoes-q20",

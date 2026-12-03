@@ -118,7 +118,11 @@
         "escreverá",
         "escreve"
       ],
-      "explicacao": "Como a frase começa com 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'escreveu'. As pistas de tempo ajudam na escolha."
+      "explicacao": "Como a frase começa com 'Ontem', a ação já aconteceu, o que pede o pretérito perfeito 'escreveu'. As pistas de tempo ajudam na escolha.",
+      "porque": [
+        "Escreverá é futuro, mas ontem é passado. O passado de Lucas é escreveu.",
+        "Escreve é presente, mas ontem é passado. O passado de Lucas é escreveu."
+      ]
     },
     {
       "id": "lp-verbos-2conj-q04",
@@ -159,7 +163,11 @@
         "escrevo",
         "escrevem"
       ],
-      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'escrevemos'. A concordância deixa a frase correta."
+      "explicacao": "Ao passar de 'Eu' para 'Nós', o verbo vai para a 1ª pessoa do plural: 'escrevemos'. A concordância deixa a frase correta.",
+      "porque": [
+        "Escrevo é a forma de eu. Com nós, o verbo é escrevemos.",
+        "Escrevem é a forma de eles. Com nós, o verbo é escrevemos."
+      ]
     },
     {
       "id": "lp-verbos-2conj-q07",
@@ -200,7 +208,11 @@
         "morrido",
         "morrerá"
       ],
-      "explicacao": "O verbo 'morreu' tem infinitivo 'morrer' e gerúndio 'morrendo'. Conferir a terminação facilita identificar a forma nominal."
+      "explicacao": "O verbo 'morreu' tem infinitivo 'morrer' e gerúndio 'morrendo'. Conferir a terminação facilita identificar a forma nominal.",
+      "porque": [
+        "Morrido é o particípio, e não o gerúndio. O gerúndio termina em -ndo: morrendo.",
+        "Morrerá é futuro, e não uma forma nominal. O gerúndio de morrer é morrendo."
+      ]
     },
     {
       "id": "lp-verbos-2conj-q10",
@@ -286,7 +298,11 @@
         "vendendo",
         "vender"
       ],
-      "explicacao": "Nos verbos regulares da 2ª conjugação, o particípio termina em -ido, formando 'vendido'. Ele costuma aparecer junto a verbos auxiliares."
+      "explicacao": "Nos verbos regulares da 2ª conjugação, o particípio termina em -ido, formando 'vendido'. Ele costuma aparecer junto a verbos auxiliares.",
+      "porque": [
+        "Vendendo é o gerúndio, e não o particípio. O particípio termina em -ido: vendido.",
+        "Vender é o infinitivo, e não o particípio. O particípio de vender é vendido."
+      ]
     },
     {
       "id": "lp-verbos-2conj-q15",
@@ -362,7 +378,11 @@
         "andou",
         "andava"
       ],
-      "explicacao": "A forma 'andará' expressa o futuro do presente do indicativo para 'Tânia'. O acento agudo final diferencia o futuro de 'andou'."
+      "explicacao": "A forma 'andará' expressa o futuro do presente do indicativo para 'Tânia'. O acento agudo final diferencia o futuro de 'andou'.",
+      "porque": [
+        "Andou é passado, mas a frase pede o futuro do presente. O futuro é andará.",
+        "Andava é passado, e a frase pede o futuro. Use andará."
+      ]
     },
     {
       "id": "lp-verbos-2conj-q20",

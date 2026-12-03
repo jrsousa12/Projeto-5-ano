@@ -117,7 +117,11 @@
         "lhe"
       ],
       "explicacao": "A forma 'o' liga-se ao verbo 'levou' e retoma 'um gato filhote'. Na escrita padrão, 'levou-o' é a construção adequada.",
-      "dica": "O referente é 'um gato filhote', no masculino singular."
+      "dica": "O referente é 'um gato filhote', no masculino singular.",
+      "porque": [
+        "Ele é pronome reto e faz o papel de sujeito. Depois do verbo, o objeto pede um pronome oblíquo, como o.",
+        "Lhe substitui quem recebe algo (a ele). Aqui o gato é o que foi levado, então usamos o."
+      ]
     },
     {
       "id": "lp-pronomes-obliquos-q04",
@@ -158,7 +162,11 @@
         "o",
         "lhe"
       ],
-      "explicacao": "A palavra 'janela' é feminina singular, então o pronome oblíquo correspondente é 'a'. Ele evita repetir 'a janela' na frase."
+      "explicacao": "A palavra 'janela' é feminina singular, então o pronome oblíquo correspondente é 'a'. Ele evita repetir 'a janela' na frase.",
+      "porque": [
+        "O é para palavras masculinas, mas janela é feminina. Use a.",
+        "Lhe substitui quem recebe algo, e a janela é o que foi deixado encostado. Use a."
+      ]
     },
     {
       "id": "lp-pronomes-obliquos-q07",
@@ -199,7 +207,11 @@
         "os",
         "lhes"
       ],
-      "explicacao": "Como 'as figurinhas' está no feminino plural, o pronome oblíquo adequado é 'as'. Ele retoma as figurinhas sem repetir a palavra."
+      "explicacao": "Como 'as figurinhas' está no feminino plural, o pronome oblíquo adequado é 'as'. Ele retoma as figurinhas sem repetir a palavra.",
+      "porque": [
+        "Os é para palavras masculinas, mas figurinhas é feminina. Use as.",
+        "Lhes substitui quem recebe algo (a eles). As figurinhas foram guardadas, então use as."
+      ]
     },
     {
       "id": "lp-pronomes-obliquos-q10",
@@ -285,7 +297,11 @@
         "nos",
         "te"
       ],
-      "explicacao": "O pronome 'se' indica que a própria coelha realizou a ação de esconder-se. Ele liga a ação ao sujeito da frase."
+      "explicacao": "O pronome 'se' indica que a própria coelha realizou a ação de esconder-se. Ele liga a ação ao sujeito da frase.",
+      "porque": [
+        "Nos fala de nós (1ª pessoa do plural), mas a coelha é uma só (3ª pessoa). Use se.",
+        "Te fala de você (2ª pessoa), mas a frase fala da coelha (3ª pessoa). Use se."
+      ]
     },
     {
       "id": "lp-pronomes-obliquos-q15",
@@ -366,7 +382,11 @@
         "a",
         "lhe"
       ],
-      "explicacao": "Como o verbo 'comentar' termina em 'r' e 'a história' é feminina singular, usa-se a forma 'la' ligada ao verbo: 'comentá-la'."
+      "explicacao": "Como o verbo 'comentar' termina em 'r' e 'a história' é feminina singular, usa-se a forma 'la' ligada ao verbo: 'comentá-la'.",
+      "porque": [
+        "Com verbo no infinitivo, o r cai e o pronome ganha um l: comentá-la. Escrever comentá-a fica errado.",
+        "Lhe substitui quem recebe algo, mas a história é o que será comentado. Use la."
+      ]
     },
     {
       "id": "lp-pronomes-obliquos-q20",

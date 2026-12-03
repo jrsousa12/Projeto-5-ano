@@ -113,7 +113,11 @@
         "vivíparos",
         "minerais"
       ],
-      "explicacao": "Os animais que se desenvolvem dentro de ovos são ovíparos."
+      "explicacao": "Os animais que se desenvolvem dentro de ovos são ovíparos.",
+      "porque": [
+        "Vivíparos se desenvolvem dentro do corpo da mãe, e a tartaruga nasce de ovo. Ela é ovípara.",
+        "Minerais, como pedras, não são animais. A tartaruga nasce de ovo e é ovípara."
+      ]
     },
     {
       "id": "ci-animais-grupos-q04",
@@ -154,7 +158,11 @@
         "ovíparos",
         "vegetais"
       ],
-      "explicacao": "Os animais que se desenvolvem dentro do corpo da fêmea são vivíparos."
+      "explicacao": "Os animais que se desenvolvem dentro do corpo da fêmea são vivíparos.",
+      "porque": [
+        "Ovíparos nascem de ovos, e o cão se desenvolve dentro da fêmea. Ele é vivíparo.",
+        "Vegetais são plantas, e o cão é um animal. Ele é vivíparo."
+      ]
     },
     {
       "id": "ci-animais-grupos-q07",
@@ -195,7 +203,11 @@
         "relógio",
         "caderno"
       ],
-      "explicacao": "O hábitat é o ambiente natural onde o animal vive."
+      "explicacao": "O hábitat é o ambiente natural onde o animal vive.",
+      "porque": [
+        "Relógio marca as horas, e não é lugar onde um animal vive. O lugar é o hábitat.",
+        "Caderno é objeto escolar, e não é lugar onde um animal vive. O lugar é o hábitat."
+      ]
     },
     {
       "id": "ci-animais-grupos-q10",
@@ -277,7 +289,11 @@
         "História",
         "Música"
       ],
-      "explicacao": "A Zoologia estuda os animais, seus grupos e características."
+      "explicacao": "A Zoologia estuda os animais, seus grupos e características.",
+      "porque": [
+        "História estuda o passado das pessoas, e não os animais. A ciência dos animais é a Zoologia.",
+        "Música estuda os sons, e não os animais. A ciência dos animais é a Zoologia."
+      ]
     },
     {
       "id": "ci-animais-grupos-q15",
@@ -353,7 +369,11 @@
         "vivíparo",
         "terrestre"
       ],
-      "explicacao": "O desenvolvimento dentro do ovo caracteriza os animais ovíparos."
+      "explicacao": "O desenvolvimento dentro do ovo caracteriza os animais ovíparos.",
+      "porque": [
+        "Vivíparo se desenvolve dentro do corpo da mãe, e não em ovo. Quem nasce de ovo é ovíparo.",
+        "Terrestre diz onde o animal vive, e não como ele nasce. Quem nasce de ovo é ovíparo."
+      ]
     },
     {
       "id": "ci-animais-grupos-q20",

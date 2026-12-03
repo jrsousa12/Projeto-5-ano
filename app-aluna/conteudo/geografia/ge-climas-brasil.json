@@ -112,7 +112,11 @@
         "moedas",
         "brinquedos"
       ],
-      "explicacao": "Clima, relevo, solo e vegetação interagem na composição das paisagens geográficas."
+      "explicacao": "Clima, relevo, solo e vegetação interagem na composição das paisagens geográficas.",
+      "porque": [
+        "Moedas não são uma formação natural. O clima se liga à vegetação.",
+        "Brinquedos não são uma formação natural. O clima se liga à vegetação."
+      ]
     },
     {
       "id": "ge-climas-brasil-q04",
@@ -153,7 +157,11 @@
         "irrigação",
         "floração"
       ],
-      "explicacao": "Degradação ambiental é o desgaste ou dano causado ao ambiente."
+      "explicacao": "Degradação ambiental é o desgaste ou dano causado ao ambiente.",
+      "porque": [
+        "Irrigação é levar água às plantações, e não danifica a natureza. O dano é a degradação.",
+        "Floração é quando as plantas florescem, e é algo bom. O dano ao ambiente é a degradação."
+      ]
     },
     {
       "id": "ge-climas-brasil-q07",
@@ -194,7 +202,11 @@
         "relevo",
         "solo"
       ],
-      "explicacao": "Condições momentâneas de chuva, sol ou nuvens referem-se ao tempo atmosférico."
+      "explicacao": "Condições momentâneas de chuva, sol ou nuvens referem-se ao tempo atmosférico.",
+      "porque": [
+        "Relevo é o formato do terreno, e muda muito pouco. Nublado e chuva descrevem o tempo.",
+        "Solo é a terra onde as plantas crescem, e muda muito pouco. Nublado e chuva descrevem o tempo."
+      ]
     },
     {
       "id": "ge-climas-brasil-q10",
@@ -276,7 +288,11 @@
         "destruição",
         "queima"
       ],
-      "explicacao": "Conservar áreas verdes protege o solo, a água e a biodiversidade."
+      "explicacao": "Conservar áreas verdes protege o solo, a água e a biodiversidade.",
+      "porque": [
+        "Destruição das áreas verdes piora o ar, e a frase fala de algo que ajuda. Use conservação.",
+        "Queima das áreas verdes polui o ar, e a frase fala de algo que ajuda. Use conservação."
+      ]
     },
     {
       "id": "ge-climas-brasil-q15",
@@ -352,7 +368,11 @@
         "feriados",
         "uniformes"
       ],
-      "explicacao": "Os movimentos do planeta influenciam a iluminação, a circulação atmosférica e os padrões climáticos."
+      "explicacao": "Os movimentos do planeta influenciam a iluminação, a circulação atmosférica e os padrões climáticos.",
+      "porque": [
+        "Feriados são dias de descanso e não têm ligação com a atmosfera. Use movimentos.",
+        "Uniformes são roupas e não têm ligação com a atmosfera. Use movimentos."
+      ]
     },
     {
       "id": "ge-climas-brasil-q20",

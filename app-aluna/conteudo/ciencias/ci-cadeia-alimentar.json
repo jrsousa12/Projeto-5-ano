@@ -111,7 +111,11 @@
         "herbívoros",
         "carnívoros"
       ],
-      "explicacao": "Onívoros alimentam-se de plantas e de outros animais, como o ser humano, o porco e a galinha."
+      "explicacao": "Onívoros alimentam-se de plantas e de outros animais, como o ser humano, o porco e a galinha.",
+      "porque": [
+        "Herbívoros comem só plantas, mas o porco e a galinha comem plantas e animais. Eles são onívoros.",
+        "Carnívoros comem só carne, mas o porco e a galinha também comem plantas. Eles são onívoros."
+      ]
     },
     {
       "id": "ci-cadeia-alimentar-q04",
@@ -152,7 +156,11 @@
         "herbívoros",
         "produtores"
       ],
-      "explicacao": "Carnívoros alimentam-se de outros animais."
+      "explicacao": "Carnívoros alimentam-se de outros animais.",
+      "porque": [
+        "Herbívoros comem só plantas, e onça e leão comem carne. Eles são carnívoros.",
+        "Produtores são as plantas, que fazem o próprio alimento. Quem come carne é carnívoro."
+      ]
     },
     {
       "id": "ci-cadeia-alimentar-q07",
@@ -193,7 +201,11 @@
         "produtores",
         "decompositores"
       ],
-      "explicacao": "Consumidores primários são os herbívoros que comem plantas."
+      "explicacao": "Consumidores primários são os herbívoros que comem plantas.",
+      "porque": [
+        "Produtores são as plantas, e não comem plantas. Quem se alimenta delas são os consumidores primários.",
+        "Decompositores se alimentam de seres mortos, e não de plantas vivas. Os herbívoros são consumidores primários."
+      ]
     },
     {
       "id": "ci-cadeia-alimentar-q10",
@@ -275,7 +287,11 @@
         "vidro",
         "plástico"
       ],
-      "explicacao": "As plantas absorvem do solo nutrientes ligados à matéria orgânica decomposta."
+      "explicacao": "As plantas absorvem do solo nutrientes ligados à matéria orgânica decomposta.",
+      "porque": [
+        "Vidro não vem de seres que morreram e não nutre as plantas. Os nutrientes vêm do solo.",
+        "Plástico não vem de seres que morreram e não nutre as plantas. Os nutrientes vêm do solo."
+      ]
     },
     {
       "id": "ci-cadeia-alimentar-q15",
@@ -351,7 +367,11 @@
         "locomoção",
         "digestão"
       ],
-      "explicacao": "A fotossíntese é o processo pelo qual as plantas produzem o próprio alimento."
+      "explicacao": "A fotossíntese é o processo pelo qual as plantas produzem o próprio alimento.",
+      "porque": [
+        "Locomoção é se mover, e não produz alimento. As plantas fazem alimento pela fotossíntese.",
+        "Digestão é quebrar o alimento que já foi comido, e as plantas fazem o próprio alimento. Isso é a fotossíntese."
+      ]
     },
     {
       "id": "ci-cadeia-alimentar-q20",

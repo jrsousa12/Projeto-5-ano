@@ -115,7 +115,11 @@
         "metade",
         "quarta"
       ],
-      "explicacao": "10% corresponde à décima parte (1/10), obtida dividindo o total por 10."
+      "explicacao": "10% corresponde à décima parte (1/10), obtida dividindo o total por 10.",
+      "porque": [
+        "A metade é 50%, e não 10%. Dez por cento é uma décima parte (1/10).",
+        "A quarta parte é 25%, e não 10%. Dez por cento é uma décima parte (1/10)."
+      ]
     },
     {
       "id": "ma-porcentagem-q04",
@@ -156,7 +160,11 @@
         "45",
         "18"
       ],
-      "explicacao": "Para calcular 10% de 90, dividimos 90 por 10, obtendo 9."
+      "explicacao": "Para calcular 10% de 90, dividimos 90 por 10, obtendo 9.",
+      "porque": [
+        "45 é 50% de 90. Dez por cento é a décima parte: 90 ÷ 10 = 9.",
+        "18 é 20% de 90. Dez por cento é a décima parte: 90 ÷ 10 = 9."
+      ]
     },
     {
       "id": "ma-porcentagem-q07",
@@ -197,7 +205,11 @@
         "5",
         "10"
       ],
-      "explicacao": "25% de 20 é 5; multiplicando por 3 para ter 75% (3/4), obtemos 15."
+      "explicacao": "25% de 20 é 5; multiplicando por 3 para ter 75% (3/4), obtemos 15.",
+      "porque": [
+        "5 é 25% de 20. Setenta e cinco por cento são 3 quartos: 3 × 5 = 15.",
+        "10 é 50% de 20. Setenta e cinco por cento são 3 quartos: 3 × 5 = 15."
+      ]
     },
     {
       "id": "ma-porcentagem-q10",
@@ -283,7 +295,11 @@
         "25",
         "75"
       ],
-      "explicacao": "A metade de 100 reais é 50 reais."
+      "explicacao": "A metade de 100 reais é 50 reais.",
+      "porque": [
+        "25 reais é 25% de 100. Cinquenta por cento é a metade: 50 reais.",
+        "75 reais é 75% de 100. Cinquenta por cento é a metade: 50 reais."
+      ]
     },
     {
       "id": "ma-porcentagem-q15",
@@ -363,7 +379,11 @@
         "40",
         "60"
       ],
-      "explicacao": "25% é a quarta parte: 80 ÷ 4 = R$ 20,00 de desconto."
+      "explicacao": "25% é a quarta parte: 80 ÷ 4 = R$ 20,00 de desconto.",
+      "porque": [
+        "R$ 40,00 é 50% de 80. Vinte e cinco por cento é a quarta parte: 80 ÷ 4 = 20.",
+        "R$ 60,00 é 75% de 80. Vinte e cinco por cento é a quarta parte: 80 ÷ 4 = 20."
+      ]
     },
     {
       "id": "ma-porcentagem-q20",

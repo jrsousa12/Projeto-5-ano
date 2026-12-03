@@ -117,7 +117,11 @@
         "falará",
         "fala"
       ],
-      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que indica o pretérito 'falou'. As pistas de tempo ajudam na escolha correta."
+      "explicacao": "Como a frase traz 'Ontem', a ação já aconteceu, o que indica o pretérito 'falou'. As pistas de tempo ajudam na escolha correta.",
+      "porque": [
+        "Falará é futuro, mas ontem é passado. O passado de Camila é falou.",
+        "Fala é presente, mas ontem é passado. O passado de Camila é falou."
+      ]
     },
     {
       "id": "lp-verbos-1conj-q04",
@@ -158,7 +162,11 @@
         "desenho",
         "desenham"
       ],
-      "explicacao": "Quando o sujeito muda de 'Eu' para 'Nós', o verbo passa para a 1ª pessoa do plural: 'desenhamos'. A terminação combina com o sujeito."
+      "explicacao": "Quando o sujeito muda de 'Eu' para 'Nós', o verbo passa para a 1ª pessoa do plural: 'desenhamos'. A terminação combina com o sujeito.",
+      "porque": [
+        "Desenho é a forma de eu. Com nós, o verbo é desenhamos.",
+        "Desenham é a forma de eles. Com nós, o verbo é desenhamos."
+      ]
     },
     {
       "id": "lp-verbos-1conj-q07",
@@ -199,7 +207,11 @@
         "desenhado",
         "desenhará"
       ],
-      "explicacao": "O verbo 'desenhei' pertence à 1ª conjugação, com infinitivo 'desenhar' e gerúndio 'desenhando'. Observar a terminação facilita a resposta."
+      "explicacao": "O verbo 'desenhei' pertence à 1ª conjugação, com infinitivo 'desenhar' e gerúndio 'desenhando'. Observar a terminação facilita a resposta.",
+      "porque": [
+        "Desenhado é o particípio, e não o gerúndio. O gerúndio termina em -ndo: desenhando.",
+        "Desenhará é futuro, e não uma forma nominal. O gerúndio de desenhar é desenhando."
+      ]
     },
     {
       "id": "lp-verbos-1conj-q10",
@@ -285,7 +297,11 @@
         "cortando",
         "cortar"
       ],
-      "explicacao": "Nos verbos da 1ª conjugação, o particípio termina em -ado, formando 'cortado'. Ele costuma aparecer acompanhado de verbos auxiliares."
+      "explicacao": "Nos verbos da 1ª conjugação, o particípio termina em -ado, formando 'cortado'. Ele costuma aparecer acompanhado de verbos auxiliares.",
+      "porque": [
+        "Cortando é o gerúndio, e não o particípio. O particípio termina em -ado: cortado.",
+        "Cortar é o infinitivo, e não o particípio. O particípio de cortar é cortado."
+      ]
     },
     {
       "id": "lp-verbos-1conj-q15",
@@ -361,7 +377,11 @@
         "cortou",
         "cortava"
       ],
-      "explicacao": "A forma 'cortará' indica o futuro do presente do indicativo para 'Mamãe'. Note o acento agudo no final, diferente de 'cortou'."
+      "explicacao": "A forma 'cortará' indica o futuro do presente do indicativo para 'Mamãe'. Note o acento agudo no final, diferente de 'cortou'.",
+      "porque": [
+        "Cortou é passado, mas a frase pede o futuro do presente. O futuro é cortará.",
+        "Cortava é passado (o que a mamãe fazia). Para o futuro, use cortará."
+      ]
     },
     {
       "id": "lp-verbos-1conj-q20",

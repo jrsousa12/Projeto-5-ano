@@ -112,7 +112,11 @@
         "suíno",
         "equino"
       ],
-      "explicacao": "O adjetivo correspondente a 'de cão' é 'canino'."
+      "explicacao": "O adjetivo correspondente a 'de cão' é 'canino'.",
+      "porque": [
+        "Suíno é o adjetivo de porco. Para cão, o adjetivo é canino.",
+        "Equino é o adjetivo de cavalo. Para cão, o adjetivo é canino."
+      ]
     },
     {
       "id": "lp-locucao-adjetiva-q04",
@@ -153,7 +157,11 @@
         "felino",
         "apícola"
       ],
-      "explicacao": "O adjetivo correspondente a 'de boi' é 'bovino'."
+      "explicacao": "O adjetivo correspondente a 'de boi' é 'bovino'.",
+      "porque": [
+        "Felino é o adjetivo de gato. Para boi, o adjetivo é bovino.",
+        "Apícola é o adjetivo de abelha. Para boi, o adjetivo é bovino."
+      ]
     },
     {
       "id": "lp-locucao-adjetiva-q07",
@@ -194,7 +202,11 @@
         "nariz",
         "umbigo"
       ],
-      "explicacao": "'Hepático' corresponde a 'de fígado'; 'nasal' refere-se a nariz e 'umbilical' a umbigo."
+      "explicacao": "'Hepático' corresponde a 'de fígado'; 'nasal' refere-se a nariz e 'umbilical' a umbigo.",
+      "porque": [
+        "O adjetivo do nariz é nasal. Hepático refere-se ao fígado.",
+        "O adjetivo do umbigo é umbilical. Hepático refere-se ao fígado."
+      ]
     },
     {
       "id": "lp-locucao-adjetiva-q10",
@@ -280,7 +292,11 @@
         "leão",
         "cavalo"
       ],
-      "explicacao": "'Columbino' é o adjetivo ligado a pombo."
+      "explicacao": "'Columbino' é o adjetivo ligado a pombo.",
+      "porque": [
+        "O adjetivo de leão é leonino. Columbino refere-se ao pombo.",
+        "O adjetivo de cavalo é equino. Columbino refere-se ao pombo."
+      ]
     },
     {
       "id": "lp-locucao-adjetiva-q15",
@@ -357,7 +373,11 @@
         "renal",
         "hepáticos"
       ],
-      "explicacao": "Como 'exames' está no plural, o adjetivo 'renal' vai para o plural como 'renais'."
+      "explicacao": "Como 'exames' está no plural, o adjetivo 'renal' vai para o plural como 'renais'.",
+      "porque": [
+        "A palavra exames está no plural, então o adjetivo também vai para o plural: renais.",
+        "Hepático é o adjetivo de fígado, não de rim. Para rim, o adjetivo é renal."
+      ]
     },
     {
       "id": "lp-locucao-adjetiva-q20",

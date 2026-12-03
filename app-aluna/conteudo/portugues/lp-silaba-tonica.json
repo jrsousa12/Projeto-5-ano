@@ -118,7 +118,11 @@
         "oxítona",
         "proparoxítona"
       ],
-      "explicacao": "Em bo-ne-ca, a sílaba tônica é 'ne' (penúltima sílaba), classificando a palavra como paroxítona."
+      "explicacao": "Em bo-ne-ca, a sílaba tônica é 'ne' (penúltima sílaba), classificando a palavra como paroxítona.",
+      "porque": [
+        "Oxítona tem a sílaba forte na última sílaba. Em bo-NE-ca, a sílaba forte é a penúltima.",
+        "Proparoxítona tem a sílaba forte na antepenúltima. Em bo-NE-ca, ela é a penúltima."
+      ]
     },
     {
       "id": "lp-silaba-tonica-q04",
@@ -159,7 +163,11 @@
         "paroxítona",
         "proparoxítona"
       ],
-      "explicacao": "Em u-ru-bu, a sílaba mais forte é a última ('bu'), classificando a palavra como oxítona."
+      "explicacao": "Em u-ru-bu, a sílaba mais forte é a última ('bu'), classificando a palavra como oxítona.",
+      "porque": [
+        "Paroxítona tem a sílaba forte na penúltima. Em u-ru-BU, ela é a última, então é oxítona.",
+        "Proparoxítona tem a sílaba forte na antepenúltima. Em u-ru-BU, ela é a última."
+      ]
     },
     {
       "id": "lp-silaba-tonica-q07",
@@ -200,7 +208,11 @@
         "oxítona",
         "proparoxítona"
       ],
-      "explicacao": "Como 'li' é a penúltima sílaba de pi-ru-li-to, a palavra é paroxítona."
+      "explicacao": "Como 'li' é a penúltima sílaba de pi-ru-li-to, a palavra é paroxítona.",
+      "porque": [
+        "Oxítona tem a sílaba forte na última. Em pi-ru-LI-to, a sílaba forte é a penúltima.",
+        "Proparoxítona tem a sílaba forte na antepenúltima. Em pi-ru-LI-to, ela é a penúltima."
+      ]
     },
     {
       "id": "lp-silaba-tonica-q10",
@@ -282,7 +294,11 @@
         "hiato",
         "ditongo"
       ],
-      "explicacao": "Em 'ferrugem', 'rr' junta duas letras para representar um único som, formando um dígrafo."
+      "explicacao": "Em 'ferrugem', 'rr' junta duas letras para representar um único som, formando um dígrafo.",
+      "porque": [
+        "Hiato é quando duas vogais ficam em sílabas separadas, como em sa-í-da. Em ferrugem, rr são duas consoantes.",
+        "Ditongo é quando duas vogais ficam na mesma sílaba. Em ferrugem, rr são duas consoantes que formam um só som."
+      ]
     },
     {
       "id": "lp-silaba-tonica-q15",
@@ -362,7 +378,11 @@
         "médico",
         "sofá"
       ],
-      "explicacao": "Espelho é paroxítona e não recebe acento gráfico, semelhante a paisagem."
+      "explicacao": "Espelho é paroxítona e não recebe acento gráfico, semelhante a paisagem.",
+      "porque": [
+        "Médico é proparoxítona, e toda proparoxítona leva acento. Paisagem é paroxítona sem acento.",
+        "Sofá é oxítona terminada em a e leva acento. Espelho é paroxítona sem acento, como paisagem."
+      ]
     },
     {
       "id": "lp-silaba-tonica-q20",

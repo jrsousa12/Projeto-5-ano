@@ -112,7 +112,11 @@
         "chileno",
         "baiano"
       ],
-      "explicacao": "Quem ou o que vem da Alemanha recebe o adjetivo pátrio 'alemão'."
+      "explicacao": "Quem ou o que vem da Alemanha recebe o adjetivo pátrio 'alemão'.",
+      "porque": [
+        "Chileno é quem nasce no Chile, e não na Alemanha. O adjetivo do país do carro é alemão.",
+        "Baiano é quem nasce na Bahia, um estado do Brasil. A Alemanha é outro país."
+      ]
     },
     {
       "id": "lp-adjetivos-patrios-q04",
@@ -153,7 +157,11 @@
         "paulistano",
         "gaúcho"
       ],
-      "explicacao": "A procedência da Bahia dá o adjetivo pátrio 'baiano', concordando no masculino singular com 'acarajé'."
+      "explicacao": "A procedência da Bahia dá o adjetivo pátrio 'baiano', concordando no masculino singular com 'acarajé'.",
+      "porque": [
+        "Paulistano é quem nasce na cidade de São Paulo, não na Bahia.",
+        "Gaúcho é quem nasce no Rio Grande do Sul. Quem nasce na Bahia é baiano."
+      ]
     },
     {
       "id": "lp-adjetivos-patrios-q07",
@@ -194,7 +202,11 @@
         "santista",
         "carioca"
       ],
-      "explicacao": "Quem nasce no Espírito Santo é capixaba (ou espírito-santense). 'Santista' é de Santos, em São Paulo."
+      "explicacao": "Quem nasce no Espírito Santo é capixaba (ou espírito-santense). 'Santista' é de Santos, em São Paulo.",
+      "porque": [
+        "Santista é quem nasce em Santos, uma cidade de São Paulo. O estado do Espírito Santo tem outro adjetivo.",
+        "Carioca é quem nasce na cidade do Rio de Janeiro, e não no Espírito Santo."
+      ]
     },
     {
       "id": "lp-adjetivos-patrios-q10",
@@ -280,7 +292,11 @@
         "fluminense",
         "paulistano"
       ],
-      "explicacao": "Carioca é quem nasce na cidade do Rio de Janeiro; fluminense é quem nasce no estado."
+      "explicacao": "Carioca é quem nasce na cidade do Rio de Janeiro; fluminense é quem nasce no estado.",
+      "porque": [
+        "Fluminense é quem nasce no ESTADO do Rio de Janeiro. Para a CIDADE, o adjetivo é carioca.",
+        "Paulistano é quem nasce na cidade de São Paulo, e não no Rio de Janeiro."
+      ]
     },
     {
       "id": "lp-adjetivos-patrios-q15",
@@ -356,7 +372,11 @@
         "gaúcho",
         "capixabas"
       ],
-      "explicacao": "Como 'As festas' está no feminino plural, o adjetivo pátrio concorda como 'gaúchas'."
+      "explicacao": "Como 'As festas' está no feminino plural, o adjetivo pátrio concorda como 'gaúchas'.",
+      "porque": [
+        "A palavra festas está no plural, então o adjetivo também precisa ir para o plural: gaúchas.",
+        "Capixaba é quem nasce no Espírito Santo. O Rio Grande do Sul é a terra dos gaúchos."
+      ]
     },
     {
       "id": "lp-adjetivos-patrios-q20",

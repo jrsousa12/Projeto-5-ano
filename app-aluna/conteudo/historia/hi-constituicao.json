@@ -112,7 +112,11 @@
         "instantânea",
         "secreta"
       ],
-      "explicacao": "Direitos e participação cidadã foram conquistados ao longo da história por diferentes grupos sociais."
+      "explicacao": "Direitos e participação cidadã foram conquistados ao longo da história por diferentes grupos sociais.",
+      "porque": [
+        "Instantânea quer dizer de um momento para o outro, e a cidadania foi conquistada ao longo do tempo.",
+        "Secreta quer dizer escondida, mas a cidadania foi conquistada em lutas conhecidas. Ela é histórica."
+      ]
     },
     {
       "id": "hi-constituicao-q04",
@@ -153,7 +157,11 @@
         "quintal",
         "estojo"
       ],
-      "explicacao": "O Estado é a estrutura política e institucional que organiza leis e administração pública."
+      "explicacao": "O Estado é a estrutura política e institucional que organiza leis e administração pública.",
+      "porque": [
+        "Quintal é um espaço da casa, e não reúne leis e organização política. Quem faz isso é o Estado.",
+        "Estojo guarda lápis e canetas, e não tem relação com leis. Quem reúne leis e instituições é o Estado."
+      ]
     },
     {
       "id": "hi-constituicao-q07",
@@ -194,7 +202,11 @@
         "exclusão",
         "indiferença"
       ],
-      "explicacao": "Valorizar a diversidade promove respeito e convivência justa entre diferentes pessoas."
+      "explicacao": "Valorizar a diversidade promove respeito e convivência justa entre diferentes pessoas.",
+      "porque": [
+        "Exclusão é deixar de fora, e o respeito à diversidade faz o contrário: inclui.",
+        "Indiferença é não se importar, e incluir colegas pede respeito à diversidade."
+      ]
     },
     {
       "id": "hi-constituicao-q10",
@@ -276,7 +288,11 @@
         "receita",
         "fábula"
       ],
-      "explicacao": "A Constituição é a lei maior que organiza o Estado e os direitos no país."
+      "explicacao": "A Constituição é a lei maior que organiza o Estado e os direitos no país.",
+      "porque": [
+        "Receita é um modo de preparar comida, e não organiza o Estado. A lei fundamental é a Constituição.",
+        "Fábula é uma história com lição de moral, e não é lei. A lei fundamental é a Constituição."
+      ]
     },
     {
       "id": "hi-constituicao-q15",
@@ -352,7 +368,11 @@
         "desigualdade",
         "hostilidade"
       ],
-      "explicacao": "A pluralidade cultural e social faz parte do respeito à diversidade e aos direitos humanos."
+      "explicacao": "A pluralidade cultural e social faz parte do respeito à diversidade e aos direitos humanos.",
+      "porque": [
+        "Desigualdade é tratar pessoas de forma injusta, e a cidadania cresce com a pluralidade.",
+        "Hostilidade é agir com raiva contra os outros, e a cidadania se fortalece com a pluralidade."
+      ]
     },
     {
       "id": "hi-constituicao-q20",

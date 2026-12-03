@@ -118,7 +118,12 @@
         "100",
         "2 000"
       ],
-      "explicacao": "A metade de 1 000 mL é 500 mL, por isso 1/2 L = 500 mL."
+      "explicacao": "A metade de 1 000 mL é 500 mL, por isso 1/2 L = 500 mL.",
+      "porque": [
+        "250 mL é um quarto de litro, e não metade. Metade de 1 000 mL é 500 mL.",
+        "100 mL é um décimo de litro. Metade de 1 000 mL é 500 mL.",
+        "2 000 mL é o dobro de 1 L. Meio litro é a metade: 500 mL."
+      ]
     },
     {
       "id": "ma-medidas-q04",
@@ -253,7 +258,12 @@
         "4",
         "250"
       ],
-      "explicacao": "Multiplicando 4 × 250 mL obtemos 1 000 mL, que é exatamente 1 L grátis."
+      "explicacao": "Multiplicando 4 × 250 mL obtemos 1 000 mL, que é exatamente 1 L grátis.",
+      "porque": [
+        "Duas garrafas dariam 500 mL. Com 4 garrafas, 4 × 250 mL = 1 000 mL = 1 L.",
+        "Quatro litros seria contar 1 L por garrafa, mas só os 250 mL são grátis. 4 × 250 mL = 1 L.",
+        "250 mL é o brinde de uma garrafa só. Com 4, multiplique: 1 000 mL = 1 L."
+      ]
     },
     {
       "id": "ma-medidas-q12",
@@ -379,7 +389,12 @@
         "12",
         "6"
       ],
-      "explicacao": "Os 4 meios quadradinhos formam 2 quadradinhos inteiros; somando 6 + 2, a área total é 8 cm²."
+      "explicacao": "Os 4 meios quadradinhos formam 2 quadradinhos inteiros; somando 6 + 2, a área total é 8 cm².",
+      "porque": [
+        "10 cm² seria contar os 4 meios quadradinhos como inteiros. Dois meios formam 1 inteiro, então valem 2: 6 + 2 = 8.",
+        "12 cm² não bate com nenhuma contagem certa. Os 4 meios valem 2 inteiros, e 6 + 2 = 8.",
+        "6 cm² ignora os meios quadradinhos. Eles também contam: 4 meios valem 2, e 6 + 2 = 8."
+      ]
     },
     {
       "id": "ma-medidas-q20",

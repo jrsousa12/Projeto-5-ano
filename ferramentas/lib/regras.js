@@ -53,7 +53,8 @@ export function validarAssunto(a, materias) {
       if (!Array.isArray(alt) || alt.length < 3 || alt.length > 4) return qe('precisa de 3 ou 4 alternativas');
       if (!alt.every(texto)) qe('alternativa vazia');
       if (!semRepetir(alt)) qe('alternativas repetidas');
-      if (q.porque && q.porque.length !== alt.length - 1) qe('"porque" deve ter uma frase para cada alternativa errada');
+      if (!q.porque) qe('falta "porque": uma frase de explicação para cada alternativa errada (distratores)');
+      else if (q.porque.length !== alt.length - 1) qe('"porque" deve ter uma frase para cada alternativa errada');
       if (q.tipo === 'lacuna' && !/_{2,}/.test(q.enunciado)) qe('lacuna sem ___ no enunciado');
     }
     if (q.tipo === 'ligar') {
@@ -76,10 +77,6 @@ export function avisosAssunto(a) {
   const av = [];
   const qs = a.questoes || [];
   const nivel = (n) => qs.filter((q) => q.nivel === n).length;
-  // Distratores explicados (regra do dono, 03/12/2026): toda lacuna traz o "porque" de cada alternativa errada.
-  // Vira erro depois que as 112 lacunas antigas forem completadas (node ferramentas/porques.js).
-  const semPorque = qs.filter((q) => q.tipo === 'lacuna' && !q.porque).length;
-  if (semPorque) av.push(`${a.id}: ${semPorque} lacuna(s) sem "porque" (distratores sem explicação)`);
   if (qs.length < 20) av.push(`${a.id}: só ${qs.length} questões (meta: 20)`);
   if (!nivel(3)) av.push(`${a.id}: nenhuma questão de nível 3`);
   const tipos = new Set(qs.map((q) => q.tipo));

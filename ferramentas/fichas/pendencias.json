@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmx7o81ql",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Completar 112 porquês das lacunas: 5 lotes em roteiros/porques/ (lote-1 enviado ao Gemini; ao colar a resposta, rodar porques.js --aplicar)"
-    },
-    {
       "id": "aprovar-ma-operacoes-fracoes-ma-comparar-fracoes-ma-quatro-o",
       "tipo": "revisar",
       "detalhes": [],

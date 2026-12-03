@@ -117,7 +117,11 @@
         "terá",
         "tinha"
       ],
-      "explicacao": "Na frase do presente, a forma 'tem' acompanha 'trabalhado' para indicar a ação atual. Observar o tempo da frase ajuda na escolha."
+      "explicacao": "Na frase do presente, a forma 'tem' acompanha 'trabalhado' para indicar a ação atual. Observar o tempo da frase ajuda na escolha.",
+      "porque": [
+        "Terá é futuro, mas a frase fala de um trabalho que vem acontecendo até agora. Use tem.",
+        "Tinha é passado e pede outro fato anterior, que a frase não traz. Aqui o certo é tem."
+      ]
     },
     {
       "id": "lp-verbos-auxiliares-q04",
@@ -158,7 +162,11 @@
         "foi",
         "serão"
       ],
-      "explicacao": "Como 'Os amigos' está no plural e a ação ocorreu no passado, usamos 'foram' para auxiliar o verbo 'correr'."
+      "explicacao": "Como 'Os amigos' está no plural e a ação ocorreu no passado, usamos 'foram' para auxiliar o verbo 'correr'.",
+      "porque": [
+        "Foi está no singular, mas os amigos é plural. O verbo precisa ser foram.",
+        "Serão é futuro, mas os amigos já foram correndo. Para algo que já aconteceu, use foram."
+      ]
     },
     {
       "id": "lp-verbos-auxiliares-q07",
@@ -199,7 +207,11 @@
         "estávamos",
         "estamos"
       ],
-      "explicacao": "A palavra 'Amanhã' aponta para o futuro, exigindo 'estaremos' na 1ª pessoa do plural do futuro do presente."
+      "explicacao": "A palavra 'Amanhã' aponta para o futuro, exigindo 'estaremos' na 1ª pessoa do plural do futuro do presente.",
+      "porque": [
+        "Estávamos é passado, mas amanhã é futuro. Use estaremos.",
+        "Estamos é presente, mas amanhã é futuro. Use estaremos."
+      ]
     },
     {
       "id": "lp-verbos-auxiliares-q10",
@@ -285,7 +297,11 @@
         "teve",
         "tem"
       ],
-      "explicacao": "Introduzida por 'Quando', a forma 'tiver' expressa uma condição futura no modo subjuntivo."
+      "explicacao": "Introduzida por 'Quando', a forma 'tiver' expressa uma condição futura no modo subjuntivo.",
+      "porque": [
+        "Teve é passado, mas a frase fala de um tempo livre que ainda pode vir. Depois de quando, use tiver.",
+        "Tem é presente do indicativo. Depois de quando, para algo que ainda pode acontecer, use tiver."
+      ]
     },
     {
       "id": "lp-verbos-auxiliares-q15",
@@ -361,7 +377,11 @@
         "há",
         "haverá"
       ],
-      "explicacao": "Como a frase fala de 'Ontem', a forma 'havia' indica o pretérito imperfeito do indicativo. Ela situa o cenário no passado."
+      "explicacao": "Como a frase fala de 'Ontem', a forma 'havia' indica o pretérito imperfeito do indicativo. Ela situa o cenário no passado.",
+      "porque": [
+        "Há é presente, mas ontem é passado. Use havia.",
+        "Haverá é futuro, mas ontem é passado. Use havia."
+      ]
     },
     {
       "id": "lp-verbos-auxiliares-q20",

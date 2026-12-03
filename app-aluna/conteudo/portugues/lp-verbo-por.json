@@ -116,7 +116,11 @@
         "ponho",
         "puseram"
       ],
-      "explicacao": "Para 'Ele' no presente do indicativo, a forma correta do verbo pôr é 'põe'. A concordância combina com a 3ª pessoa do singular."
+      "explicacao": "Para 'Ele' no presente do indicativo, a forma correta do verbo pôr é 'põe'. A concordância combina com a 3ª pessoa do singular.",
+      "porque": [
+        "Ponho é a forma de eu. Com o sujeito ele, o verbo é põe.",
+        "Puseram é passado e plural. Com ele e hoje de manhã, fica põe."
+      ]
     },
     {
       "id": "lp-verbo-por-q04",
@@ -157,7 +161,11 @@
         "ponho",
         "porei"
       ],
-      "explicacao": "No pretérito perfeito do indicativo, a forma para 'Eu' é 'pus'. Ela indica uma ação concluída no passado."
+      "explicacao": "No pretérito perfeito do indicativo, a forma para 'Eu' é 'pus'. Ela indica uma ação concluída no passado.",
+      "porque": [
+        "Ponho é presente, mas a frase fala de antes de sair, que já passou. O passado de eu é pus.",
+        "Porei é futuro, e a ação já aconteceu. O passado de eu é pus."
+      ]
     },
     {
       "id": "lp-verbo-por-q07",
@@ -198,7 +206,11 @@
         "punham",
         "porão"
       ],
-      "explicacao": "A forma 'puseram' corresponde ao pretérito perfeito do indicativo para 'Elas'. Ela indica uma ação concluída no passado."
+      "explicacao": "A forma 'puseram' corresponde ao pretérito perfeito do indicativo para 'Elas'. Ela indica uma ação concluída no passado.",
+      "porque": [
+        "Punham é o passado de um costume repetido. Aqui a ação foi um fato da festa, então usamos puseram.",
+        "Porão é futuro, e a festa já aconteceu. O passado de elas é puseram."
+      ]
     },
     {
       "id": "lp-verbo-por-q10",
@@ -284,7 +296,11 @@
         "ponha",
         "puseram"
       ],
-      "explicacao": "No imperativo negativo para a 1ª pessoa do plural ('nós'), usamos 'Não ponhamos'. A forma expressa um pedido ou orientação para o grupo."
+      "explicacao": "No imperativo negativo para a 1ª pessoa do plural ('nós'), usamos 'Não ponhamos'. A forma expressa um pedido ou orientação para o grupo.",
+      "porque": [
+        "Ponha é a forma de você ou ele. Para nós, no imperativo negativo, o certo é ponhamos.",
+        "Puseram é passado e plural de eles. O pedido com nós pede ponhamos."
+      ]
     },
     {
       "id": "lp-verbo-por-q15",
@@ -360,7 +376,11 @@
         "pomos",
         "poremos"
       ],
-      "explicacao": "Na hipótese iniciada por 'Se' com 'nós', a forma do pretérito imperfeito do subjuntivo é 'puséssemos'. Isso mantém a coerência da condição."
+      "explicacao": "Na hipótese iniciada por 'Se' com 'nós', a forma do pretérito imperfeito do subjuntivo é 'puséssemos'. Isso mantém a coerência da condição.",
+      "porque": [
+        "Pomos é presente do indicativo. Depois de se, o verbo pede o subjuntivo: puséssemos.",
+        "Poremos é futuro do indicativo. Depois de se, o verbo pede o subjuntivo: puséssemos."
+      ]
     },
     {
       "id": "lp-verbo-por-q20",

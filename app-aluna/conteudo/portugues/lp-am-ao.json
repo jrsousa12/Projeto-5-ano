@@ -116,7 +116,11 @@
         "ão",
         "em"
       ],
-      "explicacao": "A palavra 'ontem' mostra que a ação já aconteceu no passado, por isso escrevemos 'pescaram' com -am."
+      "explicacao": "A palavra 'ontem' mostra que a ação já aconteceu no passado, por isso escrevemos 'pescaram' com -am.",
+      "porque": [
+        "O -ão indica futuro, mas ontem é passado. Para o passado, usamos -am.",
+        "A terminação -em não serve para o verbo pescar nesse tempo. Para o passado, use -am."
+      ]
     },
     {
       "id": "lp-am-ao-q04",
@@ -157,7 +161,11 @@
         "am",
         "em"
       ],
-      "explicacao": "A ação de ir para o recreio ainda vai acontecer após terminar a atividade, indicando o futuro com -ão em 'poderão'."
+      "explicacao": "A ação de ir para o recreio ainda vai acontecer após terminar a atividade, indicando o futuro com -ão em 'poderão'.",
+      "porque": [
+        "O -am é de passado, mas terminarem pede algo que vai acontecer depois. Para o futuro, use -ão.",
+        "A terminação -em não forma o futuro de poder. Para o futuro, use -ão."
+      ]
     },
     {
       "id": "lp-am-ao-q07",
@@ -198,7 +206,11 @@
         "ão",
         "em"
       ],
-      "explicacao": "A frase pergunta sobre um momento passado ('quando nós chegamos'), por isso usamos 'estavam' com -am."
+      "explicacao": "A frase pergunta sobre um momento passado ('quando nós chegamos'), por isso usamos 'estavam' com -am.",
+      "porque": [
+        "O -ão é de futuro, mas a frase fala de quando chegamos, que já passou. Para o passado, use -am.",
+        "A terminação -em não combina com o verbo estar nesse tempo. Para o passado, use -am."
+      ]
     },
     {
       "id": "lp-am-ao-q10",
@@ -282,7 +294,11 @@
         "passado",
         "presente"
       ],
-      "explicacao": "Palavras como 'amanhã' indicam o tempo futuro, que aparece em verbos terminados em -ão."
+      "explicacao": "Palavras como 'amanhã' indicam o tempo futuro, que aparece em verbos terminados em -ão.",
+      "porque": [
+        "Passado é o que já aconteceu, mas amanhã ainda vai chegar. Por isso o tempo é futuro.",
+        "Presente é o que acontece agora, e amanhã ainda não chegou. Por isso o tempo é futuro."
+      ]
     },
     {
       "id": "lp-am-ao-q15",
@@ -358,7 +374,11 @@
         "aram",
         "em"
       ],
-      "explicacao": "Com 'amanhã', a ação ainda vai acontecer (futuro), então escrevemos 'brincarão' com -ão. O 'ontem' pede 'brincaram', com -am."
+      "explicacao": "Com 'amanhã', a ação ainda vai acontecer (futuro), então escrevemos 'brincarão' com -ão. O 'ontem' pede 'brincaram', com -am.",
+      "porque": [
+        "Brincaram é passado. Como a brincadeira é amanhã, usamos o futuro: brincarão.",
+        "A terminação -em não forma o futuro do indicativo. Para o futuro, escreva brincarão."
+      ]
     },
     {
       "id": "lp-am-ao-q20",

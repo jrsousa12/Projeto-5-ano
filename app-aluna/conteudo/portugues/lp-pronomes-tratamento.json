@@ -115,7 +115,11 @@
         "Ele",
         "Nós"
       ],
-      "explicacao": "Como a pergunta fala diretamente com Gabriel, o pronome de tratamento adequado é 'Você'. Ele liga a fala à pessoa que recebe a pergunta."
+      "explicacao": "Como a pergunta fala diretamente com Gabriel, o pronome de tratamento adequado é 'Você'. Ele liga a fala à pessoa que recebe a pergunta.",
+      "porque": [
+        "Ele é para falar DE alguém. Aqui falamos COM o Gabriel, então usamos Você.",
+        "Nós inclui quem está falando. A pergunta é só para o Gabriel, então use Você."
+      ]
     },
     {
       "id": "lp-pronomes-tratamento-q04",
@@ -156,7 +160,11 @@
         "senhor",
         "vocês"
       ],
-      "explicacao": "Como a fala se dirige à vovó, usa-se a forma feminina 'senhora'. Isso mantém a concordância com a pessoa tratada."
+      "explicacao": "Como a fala se dirige à vovó, usa-se a forma feminina 'senhora'. Isso mantém a concordância com a pessoa tratada.",
+      "porque": [
+        "Senhor é para homens, e a vovó é mulher. Use senhora.",
+        "Vocês é para mais de uma pessoa, mas a pergunta é só para a vovó. Use senhora."
+      ]
     },
     {
       "id": "lp-pronomes-tratamento-q07",
@@ -197,7 +205,11 @@
         "Você",
         "Senhor"
       ],
-      "explicacao": "Como a pergunta fala com 'meninas', no plural, o pronome de tratamento certo é 'Vocês'. Ele também combina com o verbo 'gostaram'."
+      "explicacao": "Como a pergunta fala com 'meninas', no plural, o pronome de tratamento certo é 'Vocês'. Ele também combina com o verbo 'gostaram'.",
+      "porque": [
+        "Você é para uma só pessoa, e a pergunta é para várias meninas. Use Vocês.",
+        "Senhor é tratamento respeitoso para um homem e fica no singular. Para várias meninas, use Vocês."
+      ]
     },
     {
       "id": "lp-pronomes-tratamento-q10",
@@ -283,7 +295,11 @@
         "senhora",
         "vocês"
       ],
-      "explicacao": "A forma 'senhor' concorda no masculino singular com a pessoa tratada na frase. Ela mostra respeito na pergunta."
+      "explicacao": "A forma 'senhor' concorda no masculino singular com a pessoa tratada na frase. Ela mostra respeito na pergunta.",
+      "porque": [
+        "Senhora é para mulheres, e o artigo O pede uma forma masculina. Use senhor.",
+        "Vocês é plural e não combina com O. Para um homem, use senhor."
+      ]
     },
     {
       "id": "lp-pronomes-tratamento-q15",
@@ -360,7 +376,11 @@
         "V. Ex.ª",
         "Sr."
       ],
-      "explicacao": "A abreviação 'V. S.ª' corresponde a Vossa Senhoria na escrita formal. Conhecer essas formas ajuda a ler textos variados com segurança."
+      "explicacao": "A abreviação 'V. S.ª' corresponde a Vossa Senhoria na escrita formal. Conhecer essas formas ajuda a ler textos variados com segurança.",
+      "porque": [
+        "V. Ex.ª é Vossa Excelência, usado para autoridades mais altas. Vossa Senhoria é V. S.ª.",
+        "Sr. é a abreviação de Senhor, e não de Vossa Senhoria. Para Vossa Senhoria, use V. S.ª."
+      ]
     },
     {
       "id": "lp-pronomes-tratamento-q20",

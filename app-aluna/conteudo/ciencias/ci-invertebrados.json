@@ -117,7 +117,11 @@
         "equinodermos",
         "anelídeos"
       ],
-      "explicacao": "Esses animais têm corpo articulado e fazem parte do grupo dos artrópodes."
+      "explicacao": "Esses animais têm corpo articulado e fazem parte do grupo dos artrópodes.",
+      "porque": [
+        "Equinodermos têm o corpo com espinhos, como a estrela-do-mar. Abelha, aranha e siri são artrópodes.",
+        "Anelídeos têm o corpo em anéis, como a minhoca. Abelha, aranha e siri são artrópodes."
+      ]
     },
     {
       "id": "ci-invertebrados-q04",
@@ -158,7 +162,11 @@
         "equinodermo",
         "crustáceo"
       ],
-      "explicacao": "Animais de corpo cilíndrico dividido em anéis, como a minhoca, são anelídeos."
+      "explicacao": "Animais de corpo cilíndrico dividido em anéis, como a minhoca, são anelídeos.",
+      "porque": [
+        "Equinodermos têm espinhos, como a estrela-do-mar. A minhoca tem anéis: é um anelídeo.",
+        "Crustáceos têm carapaça, como o siri. A minhoca tem anéis: é um anelídeo."
+      ]
     },
     {
       "id": "ci-invertebrados-q07",
@@ -199,7 +207,11 @@
         "cobertas de penas",
         "com carapaça"
       ],
-      "explicacao": "A lombriga é um nematódeo com corpo cilíndrico e extremidades afiladas."
+      "explicacao": "A lombriga é um nematódeo com corpo cilíndrico e extremidades afiladas.",
+      "porque": [
+        "Penas só existem nas aves, e a lombriga não é ave. Seu corpo é fino e termina afilado.",
+        "Carapaça é uma casca dura, e a lombriga não tem. Seu corpo termina afilado."
+      ]
     },
     {
       "id": "ci-invertebrados-q10",
@@ -285,7 +297,11 @@
         "penas",
         "pelos"
       ],
-      "explicacao": "Equinodermos, como estrela-do-mar e ouriço-do-mar, costumam ter corpo recoberto de espinhos."
+      "explicacao": "Equinodermos, como estrela-do-mar e ouriço-do-mar, costumam ter corpo recoberto de espinhos.",
+      "porque": [
+        "Penas são de aves, e os equinodermos não são aves. O corpo deles tem espinhos.",
+        "Pelos são de mamíferos, e os equinodermos não são mamíferos. O corpo deles tem espinhos."
+      ]
     },
     {
       "id": "ci-invertebrados-q15",
@@ -361,7 +377,11 @@
         "minhoca",
         "estrela-do-mar"
       ],
-      "explicacao": "A lombriga é exemplo de nematódeo; a minhoca é anelídeo e a estrela-do-mar é equinodermo."
+      "explicacao": "A lombriga é exemplo de nematódeo; a minhoca é anelídeo e a estrela-do-mar é equinodermo.",
+      "porque": [
+        "Minhoca é anelídeo, e não nematódeo. O nematódeo do livro é a lombriga.",
+        "Estrela-do-mar é equinodermo, e não nematódeo. O nematódeo do livro é a lombriga."
+      ]
     },
     {
       "id": "ci-invertebrados-q20",

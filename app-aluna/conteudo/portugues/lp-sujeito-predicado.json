@@ -112,7 +112,11 @@
         "colou",
         "colo"
       ],
-      "explicacao": "Como o sujeito 'As alunas' está no plural, o verbo 'colaram' também vai para o plural. A concordância mantém a frase correta."
+      "explicacao": "Como o sujeito 'As alunas' está no plural, o verbo 'colaram' também vai para o plural. A concordância mantém a frase correta.",
+      "porque": [
+        "Colou está no singular, mas o sujeito, as alunas, é plural. O verbo precisa concordar: colaram.",
+        "Colo é a forma de eu. O sujeito aqui é as alunas, então use colaram."
+      ]
     },
     {
       "id": "lp-sujeito-predicado-q04",
@@ -151,7 +155,11 @@
         "arruma",
         "arrumam"
       ],
-      "explicacao": "Com o sujeito 'Eu', o verbo fica na 1ª pessoa do singular: 'arrumo'. Combinar sujeito e verbo evita erros na escrita."
+      "explicacao": "Com o sujeito 'Eu', o verbo fica na 1ª pessoa do singular: 'arrumo'. Combinar sujeito e verbo evita erros na escrita.",
+      "porque": [
+        "Arruma é a forma de ele ou ela. Com o sujeito eu, o verbo fica arrumo.",
+        "Arrumam é a forma de eles ou elas. Com o sujeito eu, o verbo fica arrumo."
+      ]
     },
     {
       "id": "lp-sujeito-predicado-q07",
@@ -192,7 +200,11 @@
         "o objeto que Thiago ganhou",
         "o lugar onde Thiago mora"
       ],
-      "explicacao": "A expressão 'à avó' mostra a quem Thiago deu o presente. Reconhecer esse complemento ajuda a compreender a relação entre os termos."
+      "explicacao": "A expressão 'à avó' mostra a quem Thiago deu o presente. Reconhecer esse complemento ajuda a compreender a relação entre os termos.",
+      "porque": [
+        "O objeto que Thiago deu é o presente. A avó é quem recebeu, e não o que foi dado.",
+        "O lugar onde Thiago mora não aparece na frase. À avó mostra a pessoa que recebeu o presente."
+      ]
     },
     {
       "id": "lp-sujeito-predicado-q10",
@@ -274,7 +286,11 @@
         "brinca",
         "brinco"
       ],
-      "explicacao": "Como 'As crianças' está no plural, o verbo 'brincam' concorda com o sujeito na 3ª pessoa do plural."
+      "explicacao": "Como 'As crianças' está no plural, o verbo 'brincam' concorda com o sujeito na 3ª pessoa do plural.",
+      "porque": [
+        "Brinca é para um sujeito só, mas as crianças é plural. O verbo precisa ser brincam.",
+        "Brinco é a forma de eu. O sujeito é as crianças, então use brincam."
+      ]
     },
     {
       "id": "lp-sujeito-predicado-q15",
@@ -351,7 +367,11 @@
         "Ela",
         "Eles"
       ],
-      "explicacao": "A terminação '-mos' em 'estudamos' combina com o pronome 'Nós', na 1ª pessoa do plural. Conferir o verbo ajuda a achar o sujeito certo."
+      "explicacao": "A terminação '-mos' em 'estudamos' combina com o pronome 'Nós', na 1ª pessoa do plural. Conferir o verbo ajuda a achar o sujeito certo.",
+      "porque": [
+        "Ela é uma só pessoa, e o verbo estudamos é a forma de nós. O sujeito precisa combinar: Nós.",
+        "Eles pede o verbo estudam. Como o verbo é estudamos, o sujeito certo é Nós."
+      ]
     },
     {
       "id": "lp-sujeito-predicado-q20",

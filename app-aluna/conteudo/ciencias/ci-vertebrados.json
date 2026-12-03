@@ -113,7 +113,11 @@
         "penas",
         "carapaças"
       ],
-      "explicacao": "Os peixes são aquáticos, não têm pulmões e respiram por brânquias."
+      "explicacao": "Os peixes são aquáticos, não têm pulmões e respiram por brânquias.",
+      "porque": [
+        "Penas cobrem o corpo das aves, e não servem para respirar na água. Os peixes respiram por brânquias.",
+        "Carapaças protegem tartarugas, e não servem para respirar. Os peixes respiram por brânquias."
+      ]
     },
     {
       "id": "ci-vertebrados-q04",
@@ -154,7 +158,11 @@
         "gaivota",
         "cavalo"
       ],
-      "explicacao": "A perereca é um anfíbio; anfíbios põem ovos sem casca na água."
+      "explicacao": "A perereca é um anfíbio; anfíbios põem ovos sem casca na água.",
+      "porque": [
+        "Gaivota é ave, e não depende da água para se reproduzir. A perereca é anfíbio.",
+        "Cavalo é mamífero, e não é anfíbio. A perereca é anfíbio."
+      ]
     },
     {
       "id": "ci-vertebrados-q07",
@@ -195,7 +203,11 @@
         "brânquia",
         "antena"
       ],
-      "explicacao": "O corpo dos répteis pode apresentar escamas, couraça ou carapaça."
+      "explicacao": "O corpo dos répteis pode apresentar escamas, couraça ou carapaça.",
+      "porque": [
+        "Brânquia é o órgão de respiração dos peixes, e não cobre o corpo dos répteis. Eles têm carapaça.",
+        "Antena é parte do corpo de insetos, e não cobre o corpo dos répteis. Eles têm carapaça."
+      ]
     },
     {
       "id": "ci-vertebrados-q10",
@@ -277,7 +289,11 @@
         "nadadeiras",
         "antenas"
       ],
-      "explicacao": "As vértebras formam a coluna vertebral que sustenta o esqueleto."
+      "explicacao": "As vértebras formam a coluna vertebral que sustenta o esqueleto.",
+      "porque": [
+        "Nadadeiras são partes do corpo dos peixes, e não são ossos da coluna. A palavra vem de vértebras.",
+        "Antenas são partes do corpo dos insetos, e não são ossos da coluna. A palavra vem de vértebras."
+      ]
     },
     {
       "id": "ci-vertebrados-q15",
@@ -353,7 +369,11 @@
         "põe ovos sem casca",
         "respira por brânquias"
       ],
-      "explicacao": "O ser humano é um mamífero e mama quando é bebê."
+      "explicacao": "O ser humano é um mamífero e mama quando é bebê.",
+      "porque": [
+        "Mamíferos não põem ovos sem casca, e o bebê humano nasce da barriga da mãe e mama.",
+        "Brânquias são de peixes, e o ser humano respira por pulmões. O bebê mama."
+      ]
     },
     {
       "id": "ci-vertebrados-q20",
