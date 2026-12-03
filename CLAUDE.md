@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono: ler os relatórios em `relatorios/` e aprovar ge-climas-brasil, hi-constituicao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Conferir com o dono 3 pontos do conteúdo — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

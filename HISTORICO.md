@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 6fecfd0 -->
+<!-- ultimo-commit: 7ae7797 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -41,6 +41,11 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ge-climas-brasil (20 questões)
 - 📥 Importado do Gemini: hi-constituicao (20 questões)
 - ✅ Resolvido: Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12) — ge-climas-brasil e hi-constituicao (com eleições) reforçados com o material de sala e gravados
+- 👍 Aprovado pelo dono: ge-climas-brasil
+- 👍 Aprovado pelo dono: hi-constituicao
+- ✅ Resolvido: aprovação de ge-climas-brasil, hi-constituicao (assuntos aprovados)
+- 📦 `c21d21f` Importa ge-climas-brasil, hi-constituicao (aguarda aprovação)
+- 📦 `7ae7797` Registro: etapa 3 concluída (climas e Constituição)
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

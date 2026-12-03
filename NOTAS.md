@@ -2,15 +2,14 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler os relatórios em `relatorios/` e aprovar ge-climas-brasil, hi-constituicao → `node ferramentas/aprovar.js <id>`**
-- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+**Conferir com o dono 3 pontos do conteúdo**
+- Modelo indicado: **Haiku** (corrigir um texto, trocar um valor ou uma cor). Trocar com `/model`.
+- `lp-am-ao` q01: alternativas "-ei" e "-ará" estranhas.
+- `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
+- `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
 
 ### Depois, nesta ordem
-2. Conferir com o dono 3 pontos do conteúdo — modelo **Haiku**
-   - `lp-am-ao` q01: alternativas "-ei" e "-ará" estranhas.
-   - `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
-   - `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
-3. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
+2. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
