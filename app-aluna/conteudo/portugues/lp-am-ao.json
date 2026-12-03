@@ -6,7 +6,7 @@
     "EF05LP01",
     "EF05LP05"
   ],
-  "revisada": true,
+  "revisada": false,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos descobrir quando escrever AM para o passado e ÃO para o futuro!",
   "objetivos": [
     "Vou aprender a escrever verbos terminados em -am para indicar o passado.",
@@ -81,19 +81,17 @@
       "tipo": "multipla",
       "habilidade": "EF05LP01",
       "nivel": 1,
-      "enunciado": "Qual terminação verbal indica o passado na escrita?",
+      "enunciado": "Ontem, as crianças brincar___ no pátio. Qual terminação completa a frase?",
       "alternativas": [
+        "-aram",
         "-am",
-        "-ão",
-        "-ei",
-        "-ará"
+        "-arão"
       ],
       "porque": [
-        "A terminação -ão indica o futuro, não o passado.",
-        "A terminação -ei não é o padrão em -am para o passado no plural.",
-        "A terminação -ará indica futuro do presente no singular."
+        "A terminação -am indica o presente: eles brincam hoje.",
+        "A terminação -arão indica o futuro: eles brincarão amanhã."
       ],
-      "explicacao": "Quando a palavra verbal termina em -am, ela indica passado. Essa regra ajuda a escrever corretamente na prova.",
+      "explicacao": "Com ontem, a ação já aconteceu: o passado é -aram (brincaram). -am indica presente e -arão indica futuro.",
       "dica": "Pense no final usado quando a ação já aconteceu."
     },
     {

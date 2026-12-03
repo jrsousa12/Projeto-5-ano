@@ -45,13 +45,12 @@
 ## Questões
 
 ### 1. Múltipla escolha · nível 1 · EF05LP01 · `lp-am-ao-q01`
-Qual terminação verbal indica o passado na escrita?
-- ✅ -am
-- ◻️ -ão — _A terminação -ão indica o futuro, não o passado._
-- ◻️ -ei — _A terminação -ei não é o padrão em -am para o passado no plural._
-- ◻️ -ará — _A terminação -ará indica futuro do presente no singular._
-- **Gabarito:** -am
-- **Explicação:** Quando a palavra verbal termina em -am, ela indica passado. Essa regra ajuda a escrever corretamente na prova.
+Ontem, as crianças brincar___ no pátio. Qual terminação completa a frase?
+- ✅ -aram
+- ◻️ -am — _A terminação -am indica o presente: eles brincam hoje._
+- ◻️ -arão — _A terminação -arão indica o futuro: eles brincarão amanhã._
+- **Gabarito:** -aram
+- **Explicação:** Com ontem, a ação já aconteceu: o passado é -aram (brincaram). -am indica presente e -arão indica futuro.
 - **Dica:** Pense no final usado quando a ação já aconteceu.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF05LP01 · `lp-am-ao-q02`
