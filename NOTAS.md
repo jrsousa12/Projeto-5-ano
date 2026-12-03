@@ -2,14 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Conferir com o dono 3 pontos do conteúdo**
-- Modelo indicado: **Haiku** (corrigir um texto, trocar um valor ou uma cor). Trocar com `/model`.
-- `lp-am-ao` q01: alternativas "-ei" e "-ará" estranhas.
-- `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
-- `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
-
-### Depois, nesta ordem
-2. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
+**Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas')**
+- Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

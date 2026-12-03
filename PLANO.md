@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
-- Conferir com o dono 3 pontos do conteúdo
-- **Modelo indicado: Haiku** (corrigir um texto, trocar um valor ou uma cor). Trocar com `/model`.
+- Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas')
+- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

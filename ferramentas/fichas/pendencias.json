@@ -2,16 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "conferir-3-questoes",
-      "tipo": "ajuste-pequeno",
-      "texto": "Conferir com o dono 3 pontos do conteúdo",
-      "detalhes": [
-        "`lp-am-ao` q01: alternativas \"-ei\" e \"-ará\" estranhas.",
-        "`ma-medidas` q09: alternativa errada \"15h80\" (horário que não existe).",
-        "`ma-operacoes-fracoes`: o título promete \"multiplicação de frações\", mas o conteúdo não ensina."
-      ]
-    },
-    {
       "id": "pmx7nnw50",
       "tipo": "codigo-novo",
       "detalhes": [],
