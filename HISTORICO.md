@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: dda7da4 -->
+<!-- ultimo-commit: aaa7f57 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -20,6 +20,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Etapa 2: Matemática com questões de números sorteados (só depois da etapa 3, decisão do dono) — Motores de Matemática prontos: conferidor de contas (textos e gabaritos; ligado ao validar, ciclo e relatório) e gerador de questões sorteadas com erros típicos (15 modelos das páginas do livro; testado com 2 250 sorteios). Falta ligar no app.
 - 📦 `dda7da4` Matemática: conferidor de contas (textos e gabaritos) ligado ao validador e ao relatório
 - 🔧 Teste do navegador: troca a checagem da matéria Arte (removida) por um assunto sem conteúdo aberto pelo link
+- 🔧 Roteiro do Gemini: regra de distratores (erro típico + porquê) em todas as questões de todas as matérias; porque obrigatório também na lacuna
+- 📦 `aaa7f57` Matemática: motor de questões com números sorteados (erros típicos), amostra para o dono e conserto do teste da Arte
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

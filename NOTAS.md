@@ -16,6 +16,7 @@
    - `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
    - `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
 4. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
+5. Distratores: 112 lacunas já importadas estão sem 'porque'; com autorização do dono, (a) validar.js passa a exigir porque em multipla/lacuna e (b) prompt do Gemini para completar os porquês — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
