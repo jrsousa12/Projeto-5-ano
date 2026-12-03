@@ -1,7 +1,7 @@
 # Revisão: Medidas de tempo, massa, capacidade, temperatura e área
 
 - id: `ma-medidas` · matéria: matematica · habilidades: EF05MA19, EF05MA20, EF04MA22, EF04MA23
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 20 questões
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos desvendar as medidas de tempo, massa, capacidade, temperatura e área para você brilhar na prova!
 
@@ -64,9 +64,9 @@ O aparelho usado para medir a temperatura é o termômetro, e a unidade de medid
 ### 3. Completar · nível 1 · EF05MA19 · `ma-medidas-q03`
 Sabendo que 1 litro tem 1 000 mL, meio litro (1/2 L) equivale a ___ mL.
 - ✅ 500
-- ◻️ 250
-- ◻️ 100
-- ◻️ 2 000
+- ◻️ 250 — _250 mL é um quarto de litro, e não metade. Metade de 1 000 mL é 500 mL._
+- ◻️ 100 — _100 mL é um décimo de litro. Metade de 1 000 mL é 500 mL._
+- ◻️ 2 000 — _2 000 mL é o dobro de 1 L. Meio litro é a metade: 500 mL._
 - **Gabarito:** 500
 - **Explicação:** A metade de 1 000 mL é 500 mL, por isso 1/2 L = 500 mL.
 
@@ -125,9 +125,9 @@ Em um restaurante, cada 100 g de comida custam R$ 5,00. Marina montou um prato d
 ### 11. Completar · nível 2 · EF05MA19 · `ma-medidas-q11`
 Em uma promoção de suco, cada garrafa vem com 1 L mais 250 mL grátis. Comprando 4 garrafas, a pessoa leva ___ L grátis ao todo.
 - ✅ 1
-- ◻️ 2
-- ◻️ 4
-- ◻️ 250
+- ◻️ 2 — _Duas garrafas dariam 500 mL. Com 4 garrafas, 4 × 250 mL = 1 000 mL = 1 L._
+- ◻️ 4 — _Quatro litros seria contar 1 L por garrafa, mas só os 250 mL são grátis. 4 × 250 mL = 1 L._
+- ◻️ 250 — _250 mL é o brinde de uma garrafa só. Com 4, multiplique: 1 000 mL = 1 L._
 - **Gabarito:** 1
 - **Explicação:** Multiplicando 4 × 250 mL obtemos 1 000 mL, que é exatamente 1 L grátis.
 
@@ -182,9 +182,9 @@ Para um piquenique da escola, compraram 1 kg e 400 g de queijo, 2 kg e 900 g de 
 ### 19. Completar · nível 3 · EF05MA19 · `ma-medidas-q19`
 Em um papel quadriculado com quadradinhos de 1 cm de lado, uma figura formada por 6 quadradinhos inteiros e 4 meios quadradinhos tem área igual a ___ cm².
 - ✅ 8
-- ◻️ 10
-- ◻️ 12
-- ◻️ 6
+- ◻️ 10 — _10 cm² seria contar os 4 meios quadradinhos como inteiros. Dois meios formam 1 inteiro, então valem 2: 6 + 2 = 8._
+- ◻️ 12 — _12 cm² não bate com nenhuma contagem certa. Os 4 meios valem 2 inteiros, e 6 + 2 = 8._
+- ◻️ 6 — _6 cm² ignora os meios quadradinhos. Eles também contam: 4 meios valem 2, e 6 + 2 = 8._
 - **Gabarito:** 8
 - **Explicação:** Os 4 meios quadradinhos formam 2 quadradinhos inteiros; somando 6 + 2, a área total é 8 cm².
 

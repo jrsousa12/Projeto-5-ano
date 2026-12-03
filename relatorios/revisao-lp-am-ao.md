@@ -1,7 +1,7 @@
 # Revisão: Uso de AM e ÃO
 
 - id: `lp-am-ao` · matéria: portugues · habilidades: EF05LP01, EF05LP05
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 20 questões
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir quando escrever AM para o passado e ÃO para o futuro!
 
@@ -62,8 +62,8 @@ Quando a palavra verbal termina em -ão, ela indica o futuro.
 ### 3. Completar · nível 1 · EF05LP05 · `lp-am-ao-q03`
 Paulo e Cláudio pescar___ poucos peixes ontem.
 - ✅ am
-- ◻️ ão
-- ◻️ em
+- ◻️ ão — _O -ão indica futuro, mas ontem é passado. Para o passado, usamos -am._
+- ◻️ em — _A terminação -em não serve para o verbo pescar nesse tempo. Para o passado, use -am._
 - **Gabarito:** am
 - **Explicação:** A palavra 'ontem' mostra que a ação já aconteceu no passado, por isso escrevemos 'pescaram' com -am.
 
@@ -84,8 +84,8 @@ Na frase 'Vocês andaram muito', o verbo 'andaram' indica o futuro.
 ### 6. Completar · nível 1 · EF05LP01 · `lp-am-ao-q06`
 Aqueles que terminarem esta atividade poder___ ir para o recreio.
 - ✅ ão
-- ◻️ am
-- ◻️ em
+- ◻️ am — _O -am é de passado, mas terminarem pede algo que vai acontecer depois. Para o futuro, use -ão._
+- ◻️ em — _A terminação -em não forma o futuro de poder. Para o futuro, use -ão._
 - **Gabarito:** ão
 - **Explicação:** A ação de ir para o recreio ainda vai acontecer após terminar a atividade, indicando o futuro com -ão em 'poderão'.
 
@@ -106,8 +106,8 @@ Na frase 'Por que aquelas crianças não comeram a salada?', o verbo 'comeram' e
 ### 9. Completar · nível 2 · EF05LP05 · `lp-am-ao-q09`
 Onde vocês estav___ quando nós chegamos?
 - ✅ am
-- ◻️ ão
-- ◻️ em
+- ◻️ ão — _O -ão é de futuro, mas a frase fala de quando chegamos, que já passou. Para o passado, use -am._
+- ◻️ em — _A terminação -em não combina com o verbo estar nesse tempo. Para o passado, use -am._
 - **Gabarito:** am
 - **Explicação:** A frase pergunta sobre um momento passado ('quando nós chegamos'), por isso usamos 'estavam' com -am.
 
@@ -141,8 +141,8 @@ Qual forma completa corretamente: 'Lucas, Daniel e Carol chegar___ atrasados out
 ### 14. Completar · nível 2 · EF05LP01 · `lp-am-ao-q14`
 A palavra 'amanhã' ajuda a identificar o tempo ___, ligado à terminação -ão.
 - ✅ futuro
-- ◻️ passado
-- ◻️ presente
+- ◻️ passado — _Passado é o que já aconteceu, mas amanhã ainda vai chegar. Por isso o tempo é futuro._
+- ◻️ presente — _Presente é o que acontece agora, e amanhã ainda não chegou. Por isso o tempo é futuro._
 - **Gabarito:** futuro
 - **Explicação:** Palavras como 'amanhã' indicam o tempo futuro, que aparece em verbos terminados em -ão.
 
@@ -173,8 +173,8 @@ Em qual par de frases o primeiro verbo está no passado (-am) e o segundo no fut
 ### 19. Completar · nível 3 · EF05LP05 · `lp-am-ao-q19`
 Ontem os alunos brincaram no pátio e amanhã eles brinc___ na quadra.
 - ✅ arão
-- ◻️ aram
-- ◻️ em
+- ◻️ aram — _Brincaram é passado. Como a brincadeira é amanhã, usamos o futuro: brincarão._
+- ◻️ em — _A terminação -em não forma o futuro do indicativo. Para o futuro, escreva brincarão._
 - **Gabarito:** arão
 - **Explicação:** Com 'amanhã', a ação ainda vai acontecer (futuro), então escrevemos 'brincarão' com -ão. O 'ontem' pede 'brincaram', com -am.
 

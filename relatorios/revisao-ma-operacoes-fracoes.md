@@ -1,7 +1,7 @@
 # Revisão: Adição, subtração e multiplicação de frações
 
 - id: `ma-operacoes-fracoes` · matéria: matematica · habilidades: EF06MA10, EF06MA09, EF05MA04
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 20 questões
 
 > Clau: Oi, estrela da matemática! A Clau chegou para mostrar como somar, subtrair e multiplicar frações sem complicação!
 
@@ -69,9 +69,9 @@ Júlia ganhou uma barra de chocolate dividida em 6 quadradinhos iguais. Ela come
 ### 4. Completar · nível 1 · EF06MA10 · `ma-operacoes-fracoes-q04`
 Um bolo inteiro dividido em 8 fatias iguais pode ser representado pela fração ___.
 - ✅ 8/8
-- ◻️ 1/8
-- ◻️ 8/1
-- ◻️ 4/8
+- ◻️ 1/8 — _1/8 é só uma fatia. O bolo inteiro tem as 8 fatias: 8/8._
+- ◻️ 8/1 — _8/1 troca o numerador e o denominador, e vale 8 inteiros. O bolo inteiro é 8/8._
+- ◻️ 4/8 — _4/8 é só metade do bolo. O bolo inteiro tem as 8 fatias: 8/8._
 - **Gabarito:** 8/8
 - **Explicação:** Quando pegamos todas as 8 fatias de um bolo dividido em 8 partes, temos o inteiro 8/8.
 
@@ -121,9 +121,9 @@ Uma pizza foi cortada em 8 fatias iguais. Quatro amigas comeram 1 fatia cada uma
 ### 11. Completar · nível 2 · EF06MA09 · `ma-operacoes-fracoes-q11`
 Completando a multiplicação 5 × 1/7, encontramos a fração ___.
 - ✅ 5/7
-- ◻️ 5/35
-- ◻️ 6/7
-- ◻️ 1/35
+- ◻️ 5/35 — _5/35 vem de multiplicar também o denominador. Na multiplicação por um número natural, só o numerador é multiplicado: 5 × 1 = 5._
+- ◻️ 6/7 — _6/7 vem de somar 5 + 1. Aqui é multiplicação: 5 × 1 = 5, então 5/7._
+- ◻️ 1/35 — _1/35 multiplica o 5 pelo denominador e esquece o numerador. O certo é 5 × 1 = 5 sobre 7._
 - **Gabarito:** 5/7
 - **Explicação:** Multiplicamos 5 pelo numerador 1 e mantemos o denominador 7, chegando a 5/7.
 
@@ -178,9 +178,9 @@ Uma jarra estava cheia de suco (12/12). No lanche, as meninas beberam 5/12 pela 
 ### 19. Completar · nível 3 · EF06MA09 · `ma-operacoes-fracoes-q19`
 Se três cachorrinhos bebem 2/7 de litro de água cada um por dia, juntos eles bebem ___ de litro por dia.
 - ✅ 6/7
-- ◻️ 6/21
-- ◻️ 5/7
-- ◻️ 2/21
+- ◻️ 6/21 — _6/21 vem de multiplicar também o denominador. Só o numerador é multiplicado: 3 × 2 = 6, e o denominador fica 7._
+- ◻️ 5/7 — _5/7 vem de somar 3 + 2. Aqui são 3 cachorrinhos com 2/7 cada: 3 × 2 = 6, então 6/7._
+- ◻️ 2/21 — _2/21 multiplica só o denominador. O certo é multiplicar o numerador: 3 × 2 = 6, e o denominador fica 7._
 - **Gabarito:** 6/7
 - **Explicação:** Fazendo 3 × 2/7 = 2/7 + 2/7 + 2/7, encontramos 6/7 de litro por dia.
 
