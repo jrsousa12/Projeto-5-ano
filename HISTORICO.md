@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 18f7963 -->
+<!-- ultimo-commit: 42c16a0 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -60,6 +60,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Etapa 5: painel do professor (PIN, relatórios por link, tarefas, impressão) — Painel do professor: PIN criado no 1º acesso (só hash SHA-256 no aparelho, espera após 5 erros), relatório da aluna por link (#r=, botão no Perfil/Tarefas → WhatsApp), lista de alunas com histórico, pontos de atenção, 14 dias, habilidades, tarefas por link (#t=) com situação de volta, relatório e exercícios com gabarito para imprimir; teste tests/painel.mjs
 - 📦 `df0a8d5` Etapa 4: ilustrações nas lições de Ciências (kit de peças + 20 figuras)
 - 📦 `18f7963` Etapa 5: painel do professor (PIN, relatório e tarefas por link, impressão)
+- 🔧 Ciências: ilustrações do projeto Animais (8º ano) no lugar dos emojis: 36 imagens WebP (748 KB) em app-aluna/img/ciencias/; ficaram os esquemas em SVG (coluna vertebral, lesma) e emojis só onde não há ilustração (Sol, plantas, boi, ser humano)
+- 📦 `42c16a0` Registro: histórico atualizado
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

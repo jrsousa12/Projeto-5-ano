@@ -6,6 +6,9 @@
 .bicho b { font-size: 2.1rem; line-height: 1.1; font-weight: 400; }
 .bicho small { font-size: .78rem; font-weight: 700; text-align: center; line-height: 1.1; }
 .bicho .il-svg { width: 3.4rem; height: 2.6rem; }
+.bicho img { width: 4.6rem; height: 4.2rem; object-fit: contain; border-radius: 10px; }
+.il-grupos.grande .bicho img { width: 7rem; height: 6.4rem; }
+.il-desenho img { width: 100%; max-width: 16rem; max-height: 11rem; object-fit: contain; border-radius: 12px; }
 
 .il-grupos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.5rem), 1fr)); gap: .5rem; }
 .il-grupo { background: #fff; border-radius: 12px; padding: .5rem; text-align: center; box-shadow: 0 2px 0 rgba(0,0,0,.06); }
