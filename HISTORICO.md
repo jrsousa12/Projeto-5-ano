@@ -5,6 +5,9 @@ Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **G
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
 <!-- ultimo-commit: d633fbd -->
 
+## 03/12/2026
+- 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
+
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
 - 📦 `a7e4a12` Etapa 1: app da aluna (PWA) com a Clau, motores de revisão e de produção, roteiro do Gemini e planejamento inicial
