@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 437e101 -->
+<!-- ultimo-commit: ad44e35 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -28,6 +28,12 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `df9d537` Distratores: motor porques.js para explicar as alternativas erradas das lacunas
 - 🔧 lp-verbo-por-q09 reescrita: enunciado com um momento único, só 'puseram' serve
 - 📦 `437e101` Distratores: 112 porquês das lacunas escritos; validador agora exige porque em multipla e lacuna
+- 👍 Aprovado pelo dono: ma-operacoes-fracoes
+- 👍 Aprovado pelo dono: ma-comparar-fracoes
+- 👍 Aprovado pelo dono: ma-quatro-operacoes
+- 👍 Aprovado pelo dono: ma-medidas
+- ✅ Resolvido: aprovação de ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas (assuntos aprovados)
+- 📦 `ad44e35` lp-verbo-por-q09: enunciado reescrito para ter uma só resposta certa
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

@@ -56,15 +56,15 @@
     "questoes": 20
   },
   "ma-comparar-fracoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-medidas": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-operacoes-fracoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-porcentagem": {
@@ -72,7 +72,7 @@
     "questoes": 20
   },
   "ma-quatro-operacoes": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "hi-constituicao": {
