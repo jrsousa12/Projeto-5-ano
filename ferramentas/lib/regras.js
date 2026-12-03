@@ -1,5 +1,6 @@
 // Regras do conteúdo de um assunto (usadas pelo validador, pelo importador e pelos testes).
 import { TIPOS } from '../../app-aluna/js/questoes/corrigir.js';
+import { conferirAssunto } from './conferir-contas.js';
 
 const texto = (x) => typeof x === 'string' && x.trim().length > 0;
 const semRepetir = (l) => new Set(l.map((x) => String(x).trim().toLowerCase())).size === l.length;
@@ -85,5 +86,7 @@ export function avisosAssunto(a) {
   if (vf.length >= 2 && Math.abs(verdadeiras - (vf.length - verdadeiras)) > 1) {
     av.push(`${a.id}: V ou F desequilibrado (${verdadeiras} V × ${vf.length - verdadeiras} F; meta: metade falsa)`);
   }
+  // Matemática: o conferidor de contas recalcula textos e gabaritos.
+  if (a.materia === 'matematica') av.push(...conferirAssunto(a).map((x) => `🔢 ${x}`));
   return av;
 }

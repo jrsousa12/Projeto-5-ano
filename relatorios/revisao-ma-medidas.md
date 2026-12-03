@@ -5,6 +5,9 @@
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos desvendar as medidas de tempo, massa, capacidade, temperatura e área para você brilhar na prova!
 
+## 🔢 Conferidor de contas
+- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+
 ## O que vou aprender
 - Vou aprender a calcular intervalos de tempo usando horas, meia hora, um quarto de hora, minutos e segundos.
 - Vou aprender a relacionar e transformar medidas de massa (mg, g, kg, t) e de capacidade (L e mL).

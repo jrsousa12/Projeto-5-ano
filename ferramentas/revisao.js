@@ -4,13 +4,19 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, acharAssunto } from './lib/arquivos.js';
 import { respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
+import { conferirAssunto } from './lib/conferir-contas.js';
 
 const TIPO = { multipla: 'Múltipla escolha', vf: 'Verdadeiro ou falso', lacuna: 'Completar', ligar: 'Ligar', ordenar: 'Ordenar' };
 
 export function relatorio(a) {
   const l = [`# Revisão: ${a.titulo}`, '', `- id: \`${a.id}\` · matéria: ${a.materia} · habilidades: ${a.habilidades.join(', ')}`,
     `- Situação: ${a.revisada ? '✅ aprovado' : '🔎 aguardando revisão'} · ${a.questoes.length} questões`, '',
-    `> Clau: ${a.clau}`, '', '## O que vou aprender', ...a.objetivos.map((x) => `- ${x}`), '', '## Cartões'];
+    `> Clau: ${a.clau}`, ''];
+  if (a.materia === 'matematica') {
+    const contas = conferirAssunto(a);
+    l.push('## 🔢 Conferidor de contas', contas.length ? contas.map((x) => `- ⚠️ ${x}`).join('\n') : '- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.', '');
+  }
+  l.push('## O que vou aprender', ...a.objetivos.map((x) => `- ${x}`), '', '## Cartões');
   a.cartoes.forEach((c, i) => l.push(`${i + 1}. **${c.titulo}**: ${c.texto}${c.exemplo ? `\n   - Exemplo: ${c.exemplo}` : ''}`));
   l.push('', '## Fique de olho', ...a.fiqueDeOlho.map((x) => `- ${x}`), '', '## Palavras-chave',
     ...a.palavrasChave.map((p) => `- **${p.termo}**: ${p.significado}`), '', '## Resumão', ...a.resumao.map((x) => `- ${x}`), '', '## Questões');

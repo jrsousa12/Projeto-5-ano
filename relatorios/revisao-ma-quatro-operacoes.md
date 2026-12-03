@@ -5,6 +5,9 @@
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos turbinar suas contas de adição, subtração, multiplicação e divisão para você arrasar na prova!
 
+## 🔢 Conferidor de contas
+- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+
 ## O que vou aprender
 - Vou aprender a resolver contas armadas de adição e subtração usando as colunas de ordens e trocas.
 - Vou aprender a fazer cálculos aproximados por estimativa e resolver problemas com tabelas e gráficos de barras.

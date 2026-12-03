@@ -5,6 +5,9 @@
 
 > Clau: Olá, campeã! Aqui é a Clau! Vamos descobrir juntos como comparar frações usando desenhos, retas e frações equivalentes!
 
+## 🔢 Conferidor de contas
+- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+
 ## O que vou aprender
 - Vou aprender a comparar frações com o mesmo denominador usando os símbolos <, > e =.
 - Vou aprender a encontrar frações equivalentes multiplicando o numerador e o denominador pelo mesmo número.

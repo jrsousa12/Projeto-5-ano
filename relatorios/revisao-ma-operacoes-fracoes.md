@@ -5,6 +5,9 @@
 
 > Clau: Oi, estrela da matemática! A Clau chegou para mostrar como somar, subtrair e multiplicar frações sem complicação!
 
+## 🔢 Conferidor de contas
+- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+
 ## O que vou aprender
 - Vou aprender a somar e subtrair frações que têm o mesmo denominador.
 - Vou aprender a descobrir quanto falta para completar o inteiro em uma subtração de frações.
