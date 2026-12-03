@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 4d736c7 -->
+<!-- ultimo-commit: 4b1cce4 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -49,6 +49,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Aprovação desfeita: lp-am-ao
 - 📦 `5a3d6ec` Aprova conteúdo: ge-climas-brasil e hi-constituicao
 - 📦 `4d736c7` Relatórios de revisão atualizados (lp-am-ao, ma-medidas, ma-operacoes-fracoes)
+- 👍 Aprovado pelo dono: lp-am-ao
+- 📦 `4b1cce4` Corrige lp-am-ao q01 (passado -aram, presente -am, futuro -arão); aguarda nova aprovação
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
