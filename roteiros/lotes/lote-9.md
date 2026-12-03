@@ -11,12 +11,12 @@ Cada assunto vira um JSON independente, com suas próprias habilidades, suas pr�
 
 ### Material trabalhado em sala (base principal)
 ## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
-Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+**Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Fora do conteúdo (não use): números decimais, expressões numéricas, propriedades das operações, potência, divisão com divisor de dois algarismos, multiplicação com três ou mais algarismos no 2º fator.
-- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
-- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+- Do 6º ano ou acima, não use: números decimais, expressões numéricas, propriedades das operações, potência, divisão com divisor de dois algarismos, multiplicação com três ou mais algarismos no 2º fator.
+- Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
 ## Livro de Matemática (5º ano) — p. 46 a 49, 52 e 55 (estilo de questão usado em sala)
 Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas de situação; cálculo aproximado (estimativa) com alternativas; gráfico de barras.
@@ -49,12 +49,12 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 
 ### Material trabalhado em sala (base principal)
 ## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
-Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+**Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Fora do conteúdo (não use): frações equivalentes como assunto próprio, mínimo múltiplo comum, números mistos, frações na reta numérica, porcentagem.
-- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
-- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+- Do 6º ano ou acima, não use: frações equivalentes como assunto próprio, mínimo múltiplo comum, números mistos, frações na reta numérica, porcentagem.
+- Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
 ## Livro de Matemática (5º ano) — p. 154 e 155 "Comparação de frações" (estilo de questão usado em sala)
 ### p. 154
@@ -77,12 +77,12 @@ Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não com
 
 ### Material trabalhado em sala (base principal)
 ## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
-Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+**Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Fora do conteúdo (não use): adição e subtração com denominadores diferentes, multiplicação de fração por fração, divisão de frações, simplificação, fração de quantidade com divisão (só vale 'fração × número natural' e soma/subtração com mesmo denominador).
-- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
-- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+- Do 6º ano ou acima, não use: adição e subtração com denominadores diferentes, multiplicação de fração por fração, divisão de frações, simplificação, fração de quantidade com divisão (só vale 'fração × número natural' e soma/subtração com mesmo denominador).
+- Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
 ## Livro de Matemática (5º ano) — p. 156 "Adição e subtração" e p. 160 "Multiplicação com fração" (estilo de questão usado em sala)
 ### p. 156 — Adição e subtração de frações (mesmo denominador)

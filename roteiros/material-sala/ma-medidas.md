@@ -1,10 +1,10 @@
 ## ⚠️ REGRA DESTE ASSUNTO (do dono; vale mais que a regra 1 e que a BNCC)
-Use **SOMENTE** o que está nas páginas do livro transcritas abaixo. **Não complete com a BNCC** nem ensine nada que não apareça nelas.
+**Base**: o que está nas páginas do livro transcritas abaixo (siga a risca os termos, regras e exemplos delas). **Pode complementar** só com conteúdo das habilidades BNCC dos **anos iniciais (1º ao 5º ano)** que ajude a entender o mesmo tema. **Conteúdo do 6º ano ou de anos acima NÃO deve ser acrescentado**: o que não estiver nas páginas e for de 6º ano ou superior, deixe de fora, sem completar.
 - Os cartões, termos e explicações devem usar as mesmas palavras, regras e exemplos das páginas.
 - As questões podem **trocar os números e os nomes**, mas devem ter o **mesmo tipo de situação, a mesma conta e o mesmo nível** das páginas. Não crie tipos de problema que não aparecem aqui.
-- Fora do conteúdo (não use): perímetro, metro quadrado (m²), quilômetro, metro, centímetro (comprimento), conversões de outras unidades, escala Fahrenheit, medidas de tempo além de hora/meia hora/quarto de hora/minuto/segundo.
-- Como o material é curto, é normal repetir o mesmo tipo de conta com números diferentes. Não invente assunto novo para "encher" as 20 questões.
-- A habilidade BNCC de cada questão é só o código mais próximo da lista; ela **não amplia** o conteúdo.
+- Do 6º ano ou acima, não use: perímetro, metro quadrado (m²), quilômetro, metro, centímetro (comprimento), conversões de outras unidades, escala Fahrenheit, medidas de tempo além de hora/meia hora/quarto de hora/minuto/segundo.
+- Se o material for curto, repita o mesmo tipo de conta com números diferentes; não invente assunto de 6º ano para "encher" as 20 questões.
+- A habilidade BNCC de cada questão é o código mais próximo da lista; ela não amplia o conteúdo. (Atenção: alguns códigos da lista são do 6º ano porque o livro já traz esse tema; use-os só para o que está nas páginas.)
 
 ## Livro de Matemática (5º ano) — p. 181, 183, 185, 187, 189 (estilo de questão usado em sala)
 Os problemas são de situação do dia a dia, com respostas curtas e conta ao lado. Os quadros do livro mostram as relações abaixo.
