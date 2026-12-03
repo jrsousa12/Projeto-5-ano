@@ -126,6 +126,13 @@ try {
   await p.goto(`${srv.url}/app-aluna/#imprimir/lp-pronomes-retos`);
   conferir(await p.locator('.folha h1').isVisible(), 'resumão para imprimir');
 
+  // Matemática: a prática mistura 3 questões com números sorteados (motor/sorteio.js).
+  await p.goto(`${srv.url}/app-aluna/#praticar/ma-quatro-operacoes`);
+  await p.waitForSelector('.area-resposta');
+  const rm = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+  conferir(rm?.itens.length === 10 && rm.itens.filter((x) => x.id.includes('-qs-')).length === 3, 'prática de Matemática com 3 questões sorteadas');
+  await p.evaluate(() => localStorage.removeItem('clau-rodada'));
+
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
   await p.waitForSelector('.lista-assuntos');
   conferir(await p.locator('.assunto.bloqueado').count() === ids('portugues').filter((id) => !INDICE[id]?.revisada).length, 'sem prévia, só os aprovados abrem');

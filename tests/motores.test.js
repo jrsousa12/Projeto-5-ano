@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { base } from '../app-aluna/js/estado.js';
 import { registrarResposta, paraRevisarHoje, habilidadesFracas } from '../app-aluna/js/motor/revisao.js';
-import { montarPratica } from '../app-aluna/js/motor/sessao.js';
+import { montarPratica, montarPraticaMista, SORTEADAS } from '../app-aluna/js/motor/sessao.js';
 import { estrelasDe, registrarRodada } from '../app-aluna/js/motor/estrelas.js';
 import { novasMedalhas } from '../app-aluna/js/motor/medalhas.js';
 import { correta, porqueErrou, respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
@@ -43,6 +43,17 @@ test('prática: começa pelo caderno e não repete questões', () => {
   assert.equal(new Set(ids).size, 10);
   assert.ok(ids.includes('q7'));
   assert.ok(!ids.includes('q0'));
+});
+
+test('prática mista: até 3 sorteadas + escritas, sem repetir', () => {
+  const escritas = Array.from({ length: 15 }, (_, i) => ({ id: `q${i}` }));
+  const sorteadas = Array.from({ length: 6 }, (_, i) => ({ id: `s${i}` }));
+  const ids = montarPraticaMista(escritas, sorteadas, base(), 10, () => 0.3);
+  assert.equal(ids.length, 10);
+  assert.equal(new Set(ids).size, 10);
+  assert.equal(ids.filter((x) => x.startsWith('s')).length, SORTEADAS);
+  // assunto sem sorteadas: rodada só com escritas
+  assert.equal(montarPraticaMista(escritas, [], base(), 10, () => 0.3).length, 10);
 });
 
 test('estrelas e medalhas', () => {

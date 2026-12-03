@@ -37,8 +37,8 @@ export function montarQuestao(modelo, sorteio) {
   };
 }
 
-// Questões sorteadas de um assunto (uma por modelo, até "quantas").
-export function questoesSorteadas(assunto, { quantas = 3, semente } = {}) {
+// Questões sorteadas de um assunto (uma por modelo, até "quantas"; sem "quantas": todas).
+export function questoesSorteadas(assunto, { quantas = Infinity, semente } = {}) {
   const s = criarSorteio(semente);
   return MODELOS.filter((m) => m.assunto === assunto).slice(0, quantas).map((m) => montarQuestao(m, s));
 }

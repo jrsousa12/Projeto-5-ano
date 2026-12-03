@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 03/12._
 
 ### 👉 Próxima tarefa
-- Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas')
+- Etapa 4: ilustrações de Ciências (prova em 14/12)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
@@ -31,8 +31,8 @@ _Atualizado em 03/12._
 | 1 | Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas) | ✅ feito (02/12) | Opus |
 | 1.1 | Publicação no GitHub Pages pelo ramo main | ✅ feito (02/12) | Haiku |
 | 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | ✅ feito (02/12) | Sonnet |
-| 2 | Matemática: conteúdo do livro (feito) + conferidor de contas (feito) + motor de questões sorteadas (feito; falta ligar no app) | 🔄 andamento | Opus |
-| 3 | História e Geografia: conteúdo (importado; falta reforçar) | 🔄 andamento | Sonnet |
+| 2 | Matemática: conteúdo do livro + conferidor de contas + questões sorteadas na prática (3 por rodada) | ✅ feito (03/12) | Opus |
+| 3 | História e Geografia: conteúdo reforçado com o material de sala (climas, Constituição e eleições) | ✅ feito (03/12) | Sonnet |
 | 4 | Ciências: conteúdo (feito) + ilustrações (falta) | 🔄 andamento | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |

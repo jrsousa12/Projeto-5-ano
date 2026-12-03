@@ -18,3 +18,12 @@ export function montarPratica(questoes, estado, n = TAMANHO, aleatorio = Math.ra
     .map((x) => x.q);
   return embaralhar(ordem, aleatorio).map((q) => q.id);
 }
+
+// Rodada com questões escritas + até SORTEADAS questões de números sorteados (Matemática).
+export const SORTEADAS = 3;
+
+export function montarPraticaMista(escritas, sorteadas, estado, n = TAMANHO, aleatorio = Math.random) {
+  const s = montarPratica(sorteadas, estado, Math.min(SORTEADAS, n), aleatorio);
+  const e = montarPratica(escritas, estado, n - s.length, aleatorio);
+  return embaralhar([...e, ...s], aleatorio);
+}

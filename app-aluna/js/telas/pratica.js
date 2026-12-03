@@ -7,7 +7,8 @@ import { cabecalho, barra } from '../comum.js';
 import { montarQuestao, enunciado, textoParaOuvir } from '../questoes/montar.js';
 import { correta, porqueErrou, respostaCerta } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
-import { montarPratica } from '../motor/sessao.js';
+import { montarPraticaMista } from '../motor/sessao.js';
+import { questoesSorteadas } from '../motor/sorteio.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
@@ -17,12 +18,13 @@ const ELOGIOS = ['Isso mesmo!', 'Mandou bem!', 'Arrasou!', 'Certinho!', 'Muito b
 const APOIO = ['Quase! Vamos entender juntas.', 'Tudo bem errar, é assim que se aprende!', 'Não foi dessa vez, mas olha só:'];
 const sortear = (l) => l[Math.floor(Math.random() * l.length)];
 
-async function questoesDe(ids) {
+// As sorteadas usam a semente da rodada: ao voltar para a rodada, os números são os mesmos.
+async function questoesDe(ids, semente) {
   const mapa = new Map();
   for (const aid of new Set(ids.map((x) => x.assunto))) {
     if (!materiaDoAssunto(aid) || !disponivel(aid)) continue;
     const a = await assunto(aid);
-    a.questoes.forEach((q) => mapa.set(q.id, { q, aid }));
+    [...a.questoes, ...questoesSorteadas(aid, { semente })].forEach((q) => mapa.set(q.id, { q, aid }));
   }
   return mapa;
 }
@@ -30,14 +32,16 @@ async function questoesDe(ids) {
 async function prepararRodada(app, alvo) {
   const volta = alvo ? `#praticar/${alvo}` : '#revisar';
   const salva = lerRodada();
-  if (salva && salva.volta === volta) return salva;
+  if (salva && salva.volta === volta && salva.semente) return salva;
+  const semente = Date.now();
   if (alvo) {
     const a = await assunto(alvo);
-    const ids = montarPratica(a.questoes, app.estado).map((id) => ({ id, assunto: alvo }));
-    return { volta, titulo: `Praticar: ${a.titulo}`, alvo, itens: ids, i: 0, acertos: 0 };
+    const ids = montarPraticaMista(a.questoes, questoesSorteadas(alvo, { semente }), app.estado)
+      .map((id) => ({ id, assunto: alvo }));
+    return { volta, titulo: `Praticar: ${a.titulo}`, alvo, itens: ids, i: 0, acertos: 0, semente };
   }
   const itens = paraRevisarHoje(app.estado, hoje()).slice(0, 15);
-  return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0 };
+  return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0, semente };
 }
 
 export async function telaPratica(app, alvo = null) {
@@ -46,7 +50,7 @@ export async function telaPratica(app, alvo = null) {
   const cor = m ? `var(--${m.id})` : 'var(--revisar)';
   const voltar = alvo ? `#assunto/${alvo}` : '#inicio';
   const rodada = await prepararRodada(app, alvo);
-  const mapa = await questoesDe(rodada.itens);
+  const mapa = await questoesDe(rodada.itens, rodada.semente);
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
 
   if (!rodada.itens.length) {
