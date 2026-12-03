@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: ad44e35 -->
+<!-- ultimo-commit: c42fd69 -->
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
@@ -34,6 +34,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 👍 Aprovado pelo dono: ma-medidas
 - ✅ Resolvido: aprovação de ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas (assuntos aprovados)
 - 📦 `ad44e35` lp-verbo-por-q09: enunciado reescrito para ter uma só resposta certa
+- 📦 `c42fd69` Aprovados os 4 assuntos de matemática (frações, comparar frações, quatro operações, medidas)
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token
