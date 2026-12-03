@@ -40,6 +40,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `6fecfd0` Registro: lote-9 gerado (climas e Constituição)
 - 📥 Importado do Gemini: ge-climas-brasil (20 questões)
 - 📥 Importado do Gemini: hi-constituicao (20 questões)
+- ✅ Resolvido: Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12) — ge-climas-brasil e hi-constituicao (com eleições) reforçados com o material de sala e gravados
 
 ## 02/12/2026
 - 📦 `bee6e60` Planejamento inicial: CLAUDE.md, plano, matriz BNCC, funcionalidades, ideias e protocolo-token

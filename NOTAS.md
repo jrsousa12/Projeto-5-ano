@@ -6,16 +6,11 @@
 - Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Etapa 3: reforçar `ge-climas-brasil` e `hi-constituicao` (prova de História e Geografia em 10/12) — modelo **Sonnet**
-   - `ge-climas-brasil` não ensina os tipos de clima do Brasil (equatorial, tropical, semiárido, subtropical…); só tempo × clima, relevo, solo e paisagens.
-   - `hi-constituicao` é genérico: falta a Constituição de 1988 e exemplos concretos de direitos.
-   - O dono vai enviar o material de aula aos poucos: transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou (sem material: prompt de reforço só com a BNCC).
-   - Depois: `node ferramentas/prompt-gemini.js --lote ge-climas-brasil,hi-constituicao`, mandar o texto completo ao dono e importar a resposta com `ciclo.js <arquivo> --substituir`.
-3. Conferir com o dono 3 pontos do conteúdo — modelo **Haiku**
+2. Conferir com o dono 3 pontos do conteúdo — modelo **Haiku**
    - `lp-am-ao` q01: alternativas "-ei" e "-ará" estranhas.
    - `ma-medidas` q09: alternativa errada "15h80" (horário que não existe).
    - `ma-operacoes-fracoes`: o título promete "multiplicação de frações", mas o conteúdo não ensina.
-4. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
+3. Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas') — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
