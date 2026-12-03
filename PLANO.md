@@ -13,7 +13,7 @@ _Atualizado em 03/12._
 ### 👉 Próxima tarefa
 - Dono: ler os relatórios em `relatorios/` e aprovar ma-operacoes-fracoes, ma-comparar-fracoes, ma-quatro-operacoes, ma-medidas → `node ferramentas/aprovar.js <id>`
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 3: História e Geografia: conteúdo (importado; falta reforçar) — modelo indicado: **Sonnet**.
+- **Em paralelo**: Etapa 2: Matemática: conteúdo do livro (feito) + conferidor de contas (feito) + motor de questões sorteadas (feito; falta ligar no app) — modelo indicado: **Opus**.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
@@ -32,7 +32,7 @@ _Atualizado em 03/12._
 | 1 | Base do app da aluna (PWA, Clau, lição, prática, revisão espaçada, medalhas) | ✅ feito (02/12) | Opus |
 | 1.1 | Publicação no GitHub Pages pelo ramo main | ✅ feito (02/12) | Haiku |
 | 1.2 | Conteúdo de Português (Gemini → importar → revisar → aprovar) | ✅ feito (02/12) | Sonnet |
-| 2 | Matemática: conteúdo (feito) + questões com números sorteados (falta; só depois da etapa 3) | ⏳ pendente | Opus |
+| 2 | Matemática: conteúdo do livro (feito) + conferidor de contas (feito) + motor de questões sorteadas (feito; falta ligar no app) | 🔄 andamento | Opus |
 | 3 | História e Geografia: conteúdo (importado; falta reforçar) | 🔄 andamento | Sonnet |
 | 4 | Ciências: conteúdo (feito) + ilustrações (falta) | 🔄 andamento | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ⏳ pendente | Opus |

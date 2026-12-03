@@ -36,10 +36,10 @@
       ]
     },
     {
-      "id": "etapa-2-matematica",
+      "id": "pmx7nnw50",
       "tipo": "codigo-novo",
-      "texto": "Etapa 2: Matemática com questões de números sorteados (só depois da etapa 3, decisão do dono)",
-      "detalhes": []
+      "detalhes": [],
+      "texto": "Etapa 2: ligar no app as questões com números sorteados (motor pronto; dono lê relatorios/amostra-sorteio.md e decide onde entram: prática, revisão ou 'Treino de contas')"
     }
   ]
 }

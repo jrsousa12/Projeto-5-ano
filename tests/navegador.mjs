@@ -65,6 +65,9 @@ async function conferirBloqueios() {
   conferir(await ver('?previa=1#materia/matematica') === ids('matematica').length, 'assunto sem conteúdo fica bloqueado (em construção)');
   conferir(await ver('?previa=0#materia/portugues') === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
   conferir(await ver('?previa=1#materia/portugues') === 0, 'com prévia, assunto não revisado abre');
+  // Assunto sem conteúdo aberto direto pelo link mostra o aviso da Clau (antes era a matéria Arte, removida em 02/12).
+  await p2.goto(`${srv.url}/app-aluna/?previa=1#assunto/${ids('matematica')[0]}`);
+  conferir(await p2.getByText('Ainda estamos construindo').isVisible(), 'assunto sem conteúdo mostra "Ainda estamos construindo"');
   await c2.close();
 }
 
@@ -83,8 +86,6 @@ try {
   await p.locator('.materia', { hasText: 'Matemática' }).click();
   await p.waitForSelector('.lista-assuntos');
   conferir(await p.locator('.assunto.bloqueado').count() === ids('matematica').filter((id) => !INDICE[id]).length, 'Matemática: só fica bloqueado o que não tem conteúdo');
-  await p.goto(`${srv.url}/app-aluna/#materia/arte`);
-  conferir(await p.getByText('Ainda estamos construindo').isVisible(), 'Arte mostra "Ainda estamos construindo"');
 
   await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
   await foto(p, '03-materia');
