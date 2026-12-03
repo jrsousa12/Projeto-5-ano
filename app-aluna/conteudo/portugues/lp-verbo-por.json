@@ -200,16 +200,16 @@
       "tipo": "lacuna",
       "habilidade": "EF05LP06",
       "nivel": 2,
-      "enunciado": "Elas ___ máscaras de carnaval na festa da escola.",
+      "enunciado": "Ontem, quando a música começou, elas ___ as máscaras de carnaval no rosto.",
       "alternativas": [
         "puseram",
         "punham",
         "porão"
       ],
-      "explicacao": "A forma 'puseram' corresponde ao pretérito perfeito do indicativo para 'Elas'. Ela indica uma ação concluída no passado.",
+      "explicacao": "Puseram é o pretérito perfeito de pôr para elas: a ação aconteceu num momento só, ontem, e já terminou.",
       "porque": [
-        "Punham é o passado de um costume repetido. Aqui a ação foi um fato da festa, então usamos puseram.",
-        "Porão é futuro, e a festa já aconteceu. O passado de elas é puseram."
+        "Punham é o passado de algo repetido ou que durava um tempo. Aqui foi num momento só (quando a música começou), então usamos puseram.",
+        "Porão é futuro, mas a frase fala de ontem. O passado de elas é puseram."
       ]
     },
     {
