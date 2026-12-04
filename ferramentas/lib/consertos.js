@@ -23,6 +23,9 @@ export function consertarAssunto(a, correcoes = [], pendencias = []) {
 
     if ((q.tipo === 'multipla' || q.tipo === 'lacuna') && Array.isArray(q.alternativas) && Array.isArray(q.porque)) {
       const erradas = q.alternativas.length - 1;
+      if (q.porque.length === q.alternativas.length) { // Gemini explica também a certa (1ª): tirar a 1ª, não a última
+        q.porque = q.porque.slice(1); correcoes.push(`${n}: "porque" explicava a certa também (tirei a 1ª frase)`);
+      }
       if (q.porque.length > erradas) { q.porque = q.porque.slice(0, erradas); correcoes.push(`${n}: "porque" com frases a mais (cortei)`); }
       if (q.porque.length < erradas) {
         while (q.porque.length < erradas) q.porque.push('Essa não é a resposta certa: releia a explicação.');

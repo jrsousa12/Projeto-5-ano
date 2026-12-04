@@ -423,6 +423,366 @@
         "Presidente (2 números)"
       ],
       "explicacao": "Na colinha das eleições gerais, começamos votando nos deputados, depois nos senadores, no governador e encerramos com o presidente."
+    },
+    {
+      "id": "hi-constituicao-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "enunciado": "Qual foi o principal acontecimento marcado pela promulgação da **Constituição** de 1988 em 5 de outubro?",
+      "alternativas": [
+        "O fim da ditadura militar e o retorno da democracia.",
+        "A criação da primeira cidade em Atenas na Grécia.",
+        "O início das eleições anuais para escolher prefeitos.",
+        "A assinatura da declaração da ONU após 1948."
+      ],
+      "porque": [
+        "Atenas deu origem à ideia de democracia há mais de 2.500 anos, bem antes da Constituição brasileira de 1988.",
+        "As eleições gerais no Brasil acontecem a cada 4 anos, e não todo ano.",
+        "A Declaração Universal dos Direitos Humanos é de 1948, enquanto a nossa Constituição é de 1988."
+      ],
+      "explicacao": "A **Constituição** de 1988 encerrou o regime militar e marcou a volta da democracia no país. Isso garantiu leis e direitos para os cidadãos.",
+      "dica": "Pense no regime autoritário que existia antes da democracia voltar em 1988.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q22",
+      "tipo": "vf",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "afirmacao": "O **pacto federativo** divide o poder político e administrativo entre União, Estados, Municípios e Distrito Federal.",
+      "resposta": true,
+      "explicacao": "O **pacto federativo** organiza o país nesses níveis de governo. Cada esfera tem responsabilidades para cuidar da população.",
+      "dica": "Lembre-se dos níveis que formam o nosso país no mapa e na administração.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "enunciado": "A Constituição de 1988 foi elaborada pela **Assembleia Nacional Constituinte**, presidida pelo deputado ___.",
+      "alternativas": [
+        "Ulysses Guimarães",
+        "Pedro Álvares",
+        "Tiradentes"
+      ],
+      "porque": [
+        "Pedro Álvares pertence a outro período da história do Brasil, longe da elaboração da Constituição de 1988.",
+        "Tiradentes viveu no período colonial e não presidiu a Assembleia Constituinte de 1988."
+      ],
+      "explicacao": "O deputado **Ulysses Guimarães** presidiu a **Assembleia Nacional Constituinte**. Esse grupo escreveu a Constituição de 1988 após o fim da ditadura militar.",
+      "dica": "O nome começa com U e aparece na folha sobre a Constituição de 1988.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "enunciado": "Na sala de aula, Mariana leu que o **presidente** é a autoridade máxima do Brasil. O que ele cuida no país?",
+      "alternativas": [
+        "Da economia, da segurança nacional e das grandes decisões.",
+        "Apenas das escolas estaduais e da polícia militar.",
+        "Só de criar leis municipais para o bairro da escola.",
+        "Exclusivamente da limpeza das praças e dos parques."
+      ],
+      "porque": [
+        "Cuidar das escolas estaduais e da polícia militar é papel do governador no âmbito estadual.",
+        "Criar leis e cuidar de assuntos locais envolve outras funções e esferas, não apenas o comando geral do país.",
+        "Cuidar de espaços locais e serviços do dia a dia não resume o papel de autoridade máxima nacional."
+      ],
+      "explicacao": "O **presidente** comanda o país e cuida da economia, da segurança nacional e das grandes decisões. Ele é o último cargo votado nas eleições gerais.",
+      "dica": "Compare o alcance do país inteiro com o alcance de um estado.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q25",
+      "tipo": "vf",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "afirmacao": "A **licença-maternidade** garantida pela Constituição de 1988 é de 5 dias, enquanto a licença-paternidade é de 120 dias.",
+      "resposta": false,
+      "explicacao": "Os prazos foram trocados na afirmação. Na Constituição de 1988, a **licença-maternidade** é de 120 dias e a licença-paternidade é de 5 dias.",
+      "dica": "Confira qual prazo é maior e a qual pessoa trabalhadora ele se refere.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI05",
+      "nivel": 1,
+      "enunciado": "A Constituição de 1988 é uma das mais detalhadas do mundo e reúne ___ artigos principais.",
+      "alternativas": [
+        "250",
+        "44",
+        "120"
+      ],
+      "porque": [
+        "O número 44 aparece na jornada semanal de trabalho em horas, e não na quantidade de artigos da Constituição.",
+        "O número 120 aparece nos dias de licença-maternidade, e não no total de artigos principais."
+      ],
+      "explicacao": "A Constituição de 1988 tem **250** artigos principais. Por ser bem detalhada, trata de vários direitos e da organização do Estado.",
+      "dica": "Procure na folha o número que indica a extensão da Constituição.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q27",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
+      "nivel": 1,
+      "afirmacao": "Cuidar do patrimônio público e respeitar as leis fazem parte dos **deveres** de cada cidadão.",
+      "resposta": true,
+      "explicacao": "Direitos e **deveres** caminham juntos na cidadania. Respeitar as leis e cuidar do que é de todos ajuda na convivência.",
+      "dica": "Pense no que cada pessoa deve fazer para manter a escola e a praça bem cuidadas.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05HI02",
+      "nivel": 1,
+      "enunciado": "Depois de apertar o botão verde **Confirma** na urna eletrônica, o que aparece na tela para mostrar que o voto foi guardado?",
+      "alternativas": [
+        "A palavra FIM na tela.",
+        "Um recibo de papel impresso.",
+        "A lista de todos os candidatos.",
+        "O botão vermelho de anular."
+      ],
+      "porque": [
+        "A urna eletrônica mostra o aviso na tela em vez de entregar um papel na mão do eleitor.",
+        "A lista completa de candidatos não é o aviso final que confirma o encerramento do voto.",
+        "O botão de corrigir ou cancelar serve durante o preenchimento, não é a mensagem final de conclusão."
+      ],
+      "explicacao": "Ao apertar o botão verde **Confirma**, o voto é registrado e aparece **FIM** na tela. Assim a pessoa sabe que terminou de votar.",
+      "dica": "Lembre-se da última palavra que encerra a participação na urna.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "enunciado": "Ligue cada cargo das eleições gerais à quantidade de números digitados na **urna eletrônica**:",
+      "pares": [
+        [
+          "Deputado federal",
+          "4 números"
+        ],
+        [
+          "Deputado estadual",
+          "5 números"
+        ],
+        [
+          "Senador",
+          "3 números"
+        ],
+        [
+          "Governador",
+          "2 números"
+        ]
+      ],
+      "explicacao": "Cada cargo na **urna eletrônica** tem uma quantidade própria de dígitos. Conferir os números ajuda a votar no candidato escolhido.",
+      "dica": "Observe a colinha da ordem dos cargos na folha sobre eleições gerais.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q30",
+      "tipo": "multipla",
+      "habilidade": "EF05HI05",
+      "nivel": 2,
+      "enunciado": "A tia de Rafael trabalha com carteira assinada e tem jornada semanal de 44 horas e 13º salário. De onde vêm esses **direitos trabalhistas**?",
+      "alternativas": [
+        "Da Constituição Federal de 1988.",
+        "Das leis da Grécia Antiga.",
+        "Da Declaração de 1789 na França.",
+        "Apenas das regras da escola."
+      ],
+      "porque": [
+        "A Grécia Antiga tratou da origem da democracia em Atenas, não da jornada de 44 horas e do 13º salário.",
+        "A Declaração de 1789 marcou a Revolução Francesa, não os direitos trabalhistas brasileiros da Constituição de 1988.",
+        "As regras da escola organizam a convivência dos alunos, não os direitos dos trabalhadores no país."
+      ],
+      "explicacao": "A Constituição de 1988 garantiu **direitos trabalhistas** como jornada de 44 horas semanais, 13º salário e seguro-desemprego. Essas regras protegem quem trabalha.",
+      "dica": "Veja em qual folha aparece a jornada de 44 horas semanais e o 13º salário.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q31",
+      "tipo": "vf",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "afirmacao": "Na **democracia** de Atenas na Grécia Antiga, mulheres, estrangeiros e pessoas escravizadas participavam livremente das decisões políticas.",
+      "resposta": false,
+      "explicacao": "Em Atenas, a cidadania era bem restrita e excluía esses grupos. Hoje a cidadania busca ser universal, com direitos e deveres para todas as pessoas.",
+      "dica": "Lembre-se de quem podia participar da política na Grécia Antiga segundo a folha.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "enunciado": "Os **deputados** federais e estaduais ajudam a criar e aprovar leis e também ___ o trabalho do presidente e dos governadores.",
+      "alternativas": [
+        "fiscalizam",
+        "julgam",
+        "nomeiam"
+      ],
+      "porque": [
+        "Julgar casos conforme as leis é próprio da função judicial, não a definição dada na folha para os deputados.",
+        "Nomear não é a palavra usada na folha para resumir o controle feito pelos deputados sobre governantes."
+      ],
+      "explicacao": "Além de criar e aprovar leis, os **deputados** fiscalizam o trabalho do presidente e dos governadores. Isso ajuda a acompanhar as ações do governo.",
+      "dica": "Pense na palavra que indica acompanhar e cobrar o trabalho feito.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q33",
+      "tipo": "multipla",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "Na aula de História, Sofia leu que a Constituição de 1988 trouxe um capítulo exclusivo sobre **proteção ambiental**. Qual é a ideia principal desse trecho?",
+      "alternativas": [
+        "A preservação da natureza é um dever coletivo.",
+        "Apenas os animais domésticos precisam de proteção.",
+        "O meio ambiente só importa nas cidades grandes.",
+        "A natureza não precisa de regras para ser cuidada."
+      ],
+      "porque": [
+        "A proteção ambiental envolve o meio ambiente como um todo, não apenas animais domésticos.",
+        "A preservação ecológica vale para todo o território, não só para grandes cidades.",
+        "As leis e o dever coletivo existem justamente para ajudar a proteger o meio ambiente."
+      ],
+      "explicacao": "A Constituição de 1988 dedicou um capítulo exclusivo à **proteção ambiental**. Cuidar da natureza é um dever de toda a sociedade.",
+      "dica": "Lembre-se de quem deve participar da preservação ecológica segundo o material.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q34",
+      "tipo": "ligar",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "Ligue cada conquista histórica ao seu ano ou contexto estudado em sala:",
+      "pares": [
+        [
+          "Declaração dos Direitos do Homem",
+          "Revolução Francesa de 1789"
+        ],
+        [
+          "Declaração Universal dos Direitos Humanos",
+          "Documento da ONU de 1948"
+        ],
+        [
+          "Constituição Cidadã",
+          "Brasil após a ditadura militar"
+        ]
+      ],
+      "explicacao": "Cada documento marcou um passo importante na história da cidadania. Eles ajudaram a ampliar o respeito à dignidade e aos direitos.",
+      "dica": "Associe cada nome ao período ou à organização citada na folha.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q35",
+      "tipo": "vf",
+      "habilidade": "EF05HI02",
+      "nivel": 2,
+      "afirmacao": "O **senador** trabalha no Congresso Nacional, em Brasília, e ajuda a discutir e criar leis que valem para o Brasil todo.",
+      "resposta": true,
+      "explicacao": "O **senador** atua no Congresso Nacional, em Brasília. Ele participa da criação de leis válidas em todo o país.",
+      "dica": "Confira onde fica o Congresso Nacional e qual é o alcance das leis criadas.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF05HI04",
+      "nivel": 2,
+      "enunciado": "A liberdade de expressão e a extinção da censura aos meios de comunicação foram avanços da Constituição de 1988 na área de ___ e sociais.",
+      "alternativas": [
+        "direitos humanos",
+        "regras escolares",
+        "brincadeiras infantis"
+      ],
+      "porque": [
+        "Essas garantias valem para a sociedade e os meios de comunicação em geral, não apenas para regras da escola.",
+        "A liberdade de expressão não se limita a brincadeiras infantis, mas a manifestar ideias sem censura."
+      ],
+      "explicacao": "Acabar com a censura nos meios de comunicação e garantir a liberdade de expressão foram avanços ligados aos **direitos humanos** e sociais. Isso fortaleceu a democracia.",
+      "dica": "Veja o título do tópico que fala do fim da censura e da liberdade de expressão.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q37",
+      "tipo": "multipla",
+      "habilidade": "EF05HI04",
+      "nivel": 3,
+      "enunciado": "Durante uma conversa em família sobre o lanche da tarde, Beatriz lembrou que os **direitos sociais** envolvem necessidades básicas. Qual exemplo faz parte desse grupo?",
+      "alternativas": [
+        "Educação, saúde, moradia e segurança.",
+        "Apenas escolher o sabor do sorvete no domingo.",
+        "Somente ter um cachorro de estimação em casa.",
+        "Decidir o horário do recreio na escola sozinha."
+      ],
+      "porque": [
+        "Escolher o sabor do sorvete é uma preferência pessoal, não um direito social básico.",
+        "Ter um animal de estimação não define o grupo dos direitos sociais estudados na folha.",
+        "A rotina do recreio segue combinados da escola, diferente dos direitos sociais garantidos a todos."
+      ],
+      "explicacao": "Os **direitos sociais** garantem bem-estar e necessidades básicas da população. Educação, saúde, moradia e segurança estão entre os exemplos da folha.",
+      "dica": "Procure na folha os exemplos ligados ao bem-estar e às necessidades básicas.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q38",
+      "tipo": "vf",
+      "habilidade": "EF05HI02",
+      "nivel": 3,
+      "afirmacao": "Nas eleições gerais, os cargos executivos podem ter eleições em dois turnos, e a **urna eletrônica** mostra primeiro o candidato a presidente.",
+      "resposta": false,
+      "explicacao": "A primeira parte está certa, mas a ordem na urna está errada. O último cargo a ser votado na urna eletrônica é o presidente.",
+      "dica": "Lembre-se de qual cargo fica por último na colinha da urna eletrônica.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05HI02",
+      "nivel": 3,
+      "enunciado": "Coloque na ordem da colinha da **urna eletrônica** os seguintes cargos das eleições gerais:",
+      "itens": [
+        "Deputado federal (4 números)",
+        "Deputado estadual (5 números)",
+        "Governador (2 números)",
+        "Presidente (2 números)"
+      ],
+      "explicacao": "Na **urna eletrônica**, o voto começa pelos deputados e termina nos cargos executivos. O presidente é sempre o último a aparecer.",
+      "dica": "Lembre-se de que o presidente vem no final dessa sequência.",
+      "nova": true
+    },
+    {
+      "id": "hi-constituicao-q40",
+      "tipo": "ligar",
+      "habilidade": "EF05HI04",
+      "nivel": 3,
+      "enunciado": "Ligue cada tipo de direito ao que ele garante de acordo com o material de sala:",
+      "pares": [
+        [
+          "Direitos civis",
+          "Liberdade de ir e vir e de religião"
+        ],
+        [
+          "Direitos políticos",
+          "Participar do governo votando e sendo votado"
+        ],
+        [
+          "Direitos sociais",
+          "Bem-estar com educação, saúde e moradia"
+        ]
+      ],
+      "explicacao": "Dividir os direitos em civis, políticos e sociais ajuda a entender como a cidadania protege as pessoas. Cada grupo cobre aspectos diferentes da vida em sociedade.",
+      "dica": "Separe liberdade individual, participação no voto e bem-estar básico.",
+      "nova": true
     }
   ]
 }

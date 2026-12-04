@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar — modelo **Sonnet**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Dono: ler os relatórios em `relatorios/` e aprovar hi-constituicao, ge-climas-brasil → `node ferramentas/aprovar.js <id>` — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

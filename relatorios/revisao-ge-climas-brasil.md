@@ -1,7 +1,8 @@
 # Revisão: Climas do Brasil
 
 - id: `ge-climas-brasil` · matéria: geografia · habilidades: EF06GE03, EF06GE05, EF04GE11
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 40 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, exploradora! Hoje vamos viajar pelo Brasil para descobrir por que faz tanto calor em uns lugares e até cai neve em outros!
 
@@ -200,6 +201,162 @@ Camila leu a previsão do tempo dizendo que amanhã fará sol em Manaus, mas lem
 Ordene as etapas de uma investigação geográfica para descobrir o clima predominante do seu estado usando o material de sala:
 - **Gabarito:** Localizar o seu estado no mapa político do Brasil → Identificar em qual das cinco regiões brasileiras o estado fica → Observar a cor dessa área no mapa de climas do Brasil → Consultar a legenda do mapa para ler o nome e as características do clima
 - **Explicação:** Cruzar o mapa dos estados com a legenda do mapa climático permite identificar corretamente o clima onde vivemos.
+
+### 🆕 21. Múltipla escolha · nível 1 · EF06GE03 · `ge-climas-brasil-q21`
+O que é o **clima** de um lugar segundo o material trabalhado em sala?
+- ✅ Como o tempo se comporta em um lugar por muito tempo.
+- ◻️ A temperatura que aparece no termômetro em uma hora. — _Olhar o termômetro em uma hora mostra o tempo momentâneo, não o padrão de longo prazo do clima._
+- ◻️ A quantidade de nuvens no céu durante o recreio. — _A presença de nuvens durante o recreio é uma observação rápida do tempo, diferente do clima._
+- ◻️ O vento forte que sopra em apenas um dia de chuva. — _Um vento forte em um só dia faz parte do tempo atmosférico, e não do clima da região._
+- **Gabarito:** Como o tempo se comporta em um lugar por muito tempo.
+- **Explicação:** O **clima** mostra como o tempo se comporta em um lugar por muito tempo. Já o tempo muda mais rápido no dia a dia.
+- **Dica:** Pense na diferença entre um dia isolado e um longo período.
+
+### 🆕 22. Verdadeiro ou falso · nível 1 · EF06GE05 · `ge-climas-brasil-q22`
+O clima **Equatorial** fica perto da linha do Equador, tem calor e muita chuva quase o ano todo e aparece bastante na Região Norte.
+- **Gabarito:** Verdadeiro
+- **Explicação:** O clima **Equatorial** tem altas temperaturas, bastante umidade e muita chuva quase o ano todo. Ele é muito comum na Região Norte e também aparece em parte do Centro-Oeste.
+- **Dica:** Lembre-se das características da Região Norte e da proximidade com a linha do Equador.
+
+### 🆕 23. Completar · nível 1 · EF06GE05 · `ge-climas-brasil-q23`
+O clima **Subtropical** predomina na Região Sul e, no inverno, pode ter geada e até ___ em alguns lugares.
+- ✅ neve
+- ◻️ seca — _Longos períodos de seca marcam o clima Tropical Semiárido, e não o inverno frio do clima Subtropical._
+- ◻️ areia — _A palavra areia não descreve o fenômeno do frio intenso no inverno da Região Sul._
+- **Gabarito:** neve
+- **Explicação:** O clima **Subtropical** tem verão quente e inverno mais frio na Região Sul. Em alguns lugares, o inverno pode ter geada e até neve.
+- **Dica:** Pense no fenômeno gelado que cai em alguns pontos do Sul no inverno.
+
+### 🆕 24. Múltipla escolha · nível 1 · EF06GE05 · `ge-climas-brasil-q24`
+Qual clima é típico da Região Nordeste e apresenta pouca chuva com longos períodos de seca?
+- ✅ Tropical Semiárido.
+- ◻️ Tropical Litorâneo. — _O clima Tropical Litorâneo fica perto do mar e é quente e chuvoso, diferente do clima seco do semiárido._
+- ◻️ Subtropical. — _O clima Subtropical fica na Região Sul e tem inverno mais frio, não sendo o clima seco do Nordeste._
+- ◻️ Equatorial. — _O clima Equatorial tem muita chuva durante quase todo o ano, ao contrário do clima semiárido._
+- **Gabarito:** Tropical Semiárido.
+- **Explicação:** O clima **Tropical Semiárido** é típico da Região Nordeste, quente e seco. Ele tem pouca chuva e longos períodos de seca.
+- **Dica:** Procure o nome que inclui a palavra Semiárido.
+
+### 🆕 25. Verdadeiro ou falso · nível 1 · EF06GE05 · `ge-climas-brasil-q25`
+No clima **Tropical**, o verão costuma ser mais fresco e sem chuva, enquanto o inverno é quente e chuvoso.
+- **Gabarito:** Falso
+- **Explicação:** A afirmação inverteu as estações do clima **Tropical**. Nele, o verão é quente e com bastante chuva, e o inverno é mais fresco e quase não chove.
+- **Dica:** Confira qual estação traz bastante chuva e qual é mais seca no clima Tropical.
+
+### 🆕 26. Completar · nível 1 · EF06GE05 · `ge-climas-brasil-q26`
+O clima **Tropical** tem maior predominância na Região ___, onde o ano tem duas estações bem definidas.
+- ✅ Centro-Oeste
+- ◻️ Sul — _A Região Sul tem como clima principal o Subtropical, com verão quente e inverno mais frio._
+- ◻️ Norte — _A Região Norte tem forte presença do clima Equatorial, quente e com muita chuva quase o ano todo._
+- **Gabarito:** Centro-Oeste
+- **Explicação:** O clima **Tropical** aparece na região central do Brasil e tem maior predominância na Região **Centro-Oeste**. Ele reúne um verão quente e chuvoso e um inverno mais fresco e seco.
+- **Dica:** Lembre-se da região central do mapa do Brasil.
+
+### 🆕 27. Verdadeiro ou falso · nível 1 · EF04GE11 · `ge-climas-brasil-q27`
+Pintar um mapa do Brasil com cores diferentes para cada tipo de clima ajuda a visualizar como os climas se espalham pelo país.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Usar cores diferentes no mapa facilita enxergar onde cada clima predomina. Isso ajuda a comparar regiões e estados.
+- **Dica:** Pense na atividade da folha de pintar o mapa por tipo de clima.
+
+### 🆕 28. Múltipla escolha · nível 1 · EF06GE05 · `ge-climas-brasil-q28`
+Lucas e sua família viajaram para o litoral entre o Rio Grande do Norte e o Rio de Janeiro e sentiram calor e chuva. Qual clima predomina nessa faixa?
+- ✅ Tropical Litorâneo.
+- ◻️ Tropical Semiárido. — _O clima Tropical Semiárido é quente e seco, com pouca chuva, diferente dessa faixa litorânea chuvosa._
+- ◻️ Subtropical. — _O clima Subtropical fica na Região Sul, abaixo do Rio de Janeiro, e tem inverno mais frio._
+- ◻️ Equatorial. — _O clima Equatorial é típico da Região Norte e parte do Centro-Oeste, não dessa faixa do litoral._
+- **Gabarito:** Tropical Litorâneo.
+- **Explicação:** O clima **Tropical Litorâneo** predomina em grande parte do litoral, do Rio Grande do Norte até o Rio de Janeiro. Ele é quente e chuvoso.
+- **Dica:** Observe a palavra que lembra o litoral do país.
+
+### 🆕 29. Ligar · nível 2 · EF06GE05 · `ge-climas-brasil-q29`
+Ligue cada clima do Brasil à característica apresentada na atividade da folha:
+- **Gabarito:** Tropical → Verão quente e chuvoso; inverno seco e fresco · Equatorial → Quente e com muita chuva durante quase todo o ano · Subtropical → Verão quente e inverno frio, com chance de geada ou neve · Tropical Semiárido → Pouca chuva e muito calor; longos períodos de seca
+- **Explicação:** Cada tipo de clima tem um jeito próprio de combinar calor, frio, umidade e chuva. Comparar essas marcas ajuda a diferenciar os 6 climas do Brasil.
+- **Dica:** Leia com atenção o comportamento da chuva e da temperatura em cada opção.
+
+### 🆕 30. Múltipla escolha · nível 2 · EF06GE05 · `ge-climas-brasil-q30`
+Em quais estados aparecem áreas mais elevadas com clima **Tropical de Altitude** segundo o texto da aula?
+- ✅ Minas Gerais, São Paulo, norte do Paraná e sul do Mato Grosso do Sul.
+- ◻️ Apenas estados da Região Norte próximos da linha do Equador. — _A proximidade da linha do Equador na Região Norte caracteriza o clima Equatorial, e não o Tropical de Altitude._
+- ◻️ Somente cidades da faixa litorânea entre o Rio Grande do Norte e o Rio de Janeiro. — _A faixa litorânea do Rio Grande do Norte ao Rio de Janeiro corresponde ao clima Tropical Litorâneo._
+- ◻️ Exclusivamente no sul do Rio Grande do Sul onde há neve todo mês. — _O Rio Grande do Sul fica na Região Sul, associada ao clima Subtropical, e não à lista do Tropical de Altitude._
+- **Gabarito:** Minas Gerais, São Paulo, norte do Paraná e sul do Mato Grosso do Sul.
+- **Explicação:** O clima **Tropical de Altitude** aparece em áreas mais elevadas de Minas Gerais, São Paulo, norte do Paraná e sul do Mato Grosso do Sul. Ele é parecido com o tropical, mas o ar é um pouco mais frio.
+- **Dica:** Procure o grupo de estados citados juntos na descrição do clima Tropical de Altitude.
+
+### 🆕 31. Verdadeiro ou falso · nível 2 · EF06GE03 · `ge-climas-brasil-q31`
+O clima **Equatorial** também pode aparecer em parte da Região Centro-Oeste, além de ser muito comum na Região Norte.
+- **Gabarito:** Verdadeiro
+- **Explicação:** O texto informa que o clima **Equatorial** é muito comum na Região Norte e também aparece em parte da Região Centro-Oeste. Ele mantém calor e bastante umidade no ar.
+- **Dica:** Releia a segunda frase da descrição do clima Equatorial.
+
+### 🆕 32. Completar · nível 2 · EF06GE03 · `ge-climas-brasil-q32`
+O clima **Tropical Litorâneo** é quente e chuvoso porque é influenciado pela massa de ar tropical ___.
+- ✅ atlântica
+- ◻️ polar — _A palavra polar não aparece no texto para explicar o clima quente e chuvoso do litoral brasileiro._
+- ◻️ seca — _Uma massa de ar seca não combina com o clima quente e chuvoso do litoral citado na folha._
+- **Gabarito:** atlântica
+- **Explicação:** A massa de ar **tropical atlântica** influencia o clima **Tropical Litorâneo**. Por isso, essa faixa do litoral é quente e chuvosa.
+- **Dica:** Pense no oceano que banha o litoral do Brasil.
+
+### 🆕 33. Múltipla escolha · nível 2 · EF06GE05 · `ge-climas-brasil-q33`
+Na aula de Geografia, Vitória comparou o clima **Tropical de Altitude** com o clima **Tropical**. Qual é a diferença apontada no texto?
+- ✅ No Tropical de Altitude, a temperatura do ar é um pouco mais fria.
+- ◻️ No Tropical de Altitude, não chove em nenhuma época do ano. — _O texto não diz que falta chuva o ano todo nas áreas de clima Tropical de Altitude._
+- ◻️ No Tropical de Altitude, o ar é sempre igual ao do deserto. — _O clima Tropical de Altitude não é descrito como um deserto no material de sala._
+- ◻️ No Tropical de Altitude, não existem diferenças de temperatura. — _A altitude mais elevada faz a temperatura do ar ser um pouco mais fria do que no clima tropical comum._
+- **Gabarito:** No Tropical de Altitude, a temperatura do ar é um pouco mais fria.
+- **Explicação:** O clima **Tropical de Altitude** parece com o clima **Tropical**, mas tem temperatura do ar um pouco mais fria. Isso acontece por causa das áreas mais elevadas.
+- **Dica:** Lembre-se do efeito das áreas altas na temperatura do ar.
+
+### 🆕 34. Ligar · nível 2 · EF06GE05 · `ge-climas-brasil-q34`
+Ligue cada clima da lista à sua descrição de chuva e temperatura na folha:
+- **Gabarito:** Tropical Litorâneo → Quente e chuvoso, regiões próximas ao mar · Tropical de Altitude → Áreas altas, parecido com o tropical, mas mais fresco · Tropical Semiárido → Quente e seco, com pouca chuva
+- **Explicação:** Relacionar cada nome de clima às suas condições de chuva e calor ajuda a não confundir as regiões do Brasil. Cada clima tem um comportamento próprio ao longo do ano.
+- **Dica:** Compare litoral, áreas altas e região seca.
+
+### 🆕 35. Verdadeiro ou falso · nível 2 · EF04GE11 · `ge-climas-brasil-q35`
+Um mapa mudo dos estados ajuda a identificar onde cada estado fica para associar estados, regiões e climas.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Localizar os estados em um mapa mudo facilita relacionar territórios, regiões e tipos de clima. Essa é uma das atividades sugeridas na folha de sala.
+- **Dica:** Pense em como localizar um estado no mapa antes de descobrir seu clima.
+
+### 🆕 36. Completar · nível 2 · EF06GE03 · `ge-climas-brasil-q36`
+A umidade no ar é uma marca importante do clima ___, junto com temperaturas altas quase o ano todo.
+- ✅ Equatorial
+- ◻️ Semiárido — _O clima Tropical Semiárido é marcado por pouca chuva e seca, não por alta umidade constante._
+- ◻️ Subtropical — _O clima Subtropical se destaca pelas duas estações bem marcadas, com verão quente e inverno mais frio._
+- **Gabarito:** Equatorial
+- **Explicação:** O clima **Equatorial** reúne calor, muita chuva quase o ano todo e bastante umidade no ar. Ele é muito comum na Região Norte.
+- **Dica:** Lembre-se do clima da Região Norte perto da linha do Equador.
+
+### 🆕 37. Múltipla escolha · nível 3 · EF06GE03 · `ge-climas-brasil-q37`
+Ao observar o mapa do Brasil com os 6 climas, Pedro notou que a proximidade com a **linha do Equador** e a **altitude** ajudam a explicar por que o clima muda. O que mais influencia essas diferenças no país?
+- ✅ O tamanho do país e a proximidade do mar.
+- ◻️ Apenas o tamanho das quadras das escolas. — _O tamanho das quadras da escola não muda os padrões climáticos de uma região._
+- ◻️ Somente o horário em que toca o sinal do recreio. — _O horário do recreio organiza a rotina escolar e não altera o clima do território._
+- ◻️ A cor do lápis usado para pintar o mapa. — _A cor do lápis apenas representa o mapa na atividade, sem mudar o clima real._
+- **Gabarito:** O tamanho do país e a proximidade do mar.
+- **Explicação:** O clima muda de uma região para outra por causa do tamanho do país, da proximidade do Equador, da altitude e da proximidade do mar. Esses fatores alteram calor, frio e chuva.
+- **Dica:** Veja a resposta da pergunta 10 nas atividades da folha.
+
+### 🆕 38. Verdadeiro ou falso · nível 3 · EF06GE05 · `ge-climas-brasil-q38`
+Como o Brasil tem tamanho pequeno, todo o território apresenta o mesmo clima durante o ano inteiro.
+- **Gabarito:** Falso
+- **Explicação:** O Brasil é um país muito grande, e por isso o clima muda bastante de uma região para outra. Há áreas mais quentes o ano todo, outras mais chuvosas e outras com inverno frio.
+- **Dica:** Compare o tamanho do Brasil com a variedade de climas citada no início do texto.
+
+### 🆕 39. Ordenar · nível 3 · EF06GE05 · `ge-climas-brasil-q39`
+Coloque em ordem, do mais quente e chuvoso quase o ano todo ao clima com inverno mais frio e chance de geada ou neve, estes três climas:
+- **Gabarito:** Equatorial → Tropical → Subtropical
+- **Explicação:** O clima **Equatorial** tem calor e muita chuva quase o ano todo, o **Tropical** alterna verão chuvoso e inverno mais fresco e seco, e o **Subtropical** tem inverno mais frio com chance de geada ou neve.
+- **Dica:** Siga a sequência do calor e umidade constantes até o inverno mais frio.
+
+### 🆕 40. Ligar · nível 3 · EF04GE11 · `ge-climas-brasil-q40`
+Ligue cada elemento ou atividade da folha à forma como ele ajuda a estudar os climas do Brasil:
+- **Gabarito:** Mapa colorido por clima → Mostra onde cada clima aparece usando cores · Caça-palavras dos climas → Ajuda a reconhecer os nomes dos 6 climas · Mapa mudo dos estados → Ajuda a identificar estados e relacionar regiões e climas
+- **Explicação:** Mapas coloridos, mapas mudos e caça-palavras são recursos diferentes para estudar o mesmo assunto. Eles ajudam a fixar nomes, locais e características dos climas.
+- **Dica:** Veja a função de cada atividade listada na folha de sala.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ge-climas-brasil`

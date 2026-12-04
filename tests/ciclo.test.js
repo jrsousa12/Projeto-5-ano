@@ -121,3 +121,12 @@ test('prompt de questões a mais: lista as que já existem e pede só questões'
   assert.ok(p.includes(a.questoes[0].enunciado || a.questoes[0].afirmacao));
   assert.ok(!p.includes('"cartoes"'));
 });
+
+test('consertos: "porque" com uma frase a mais (a da certa, no começo) perde a 1ª, não a última', () => {
+  const a = real();
+  const q = a.questoes.find((x) => x.tipo === 'multipla');
+  q.porque = ['sobre a certa', ...q.porque];
+  const antes = q.porque.slice(1);
+  consertarAssunto(a, [], []);
+  assert.deepEqual(q.porque, antes);
+});

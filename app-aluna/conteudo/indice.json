@@ -77,11 +77,13 @@
   },
   "hi-constituicao": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "ge-climas-brasil": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "ci-animais-grupos": {
     "revisada": true,

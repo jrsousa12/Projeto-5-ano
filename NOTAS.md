@@ -2,8 +2,11 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar**
-- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
+**Dono: ler os relatórios em `relatorios/` e aprovar hi-constituicao, ge-climas-brasil → `node ferramentas/aprovar.js <id>`**
+- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+
+### Depois, nesta ordem
+2. Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar — modelo **Sonnet**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
