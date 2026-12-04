@@ -19,10 +19,8 @@ import { somAcerto, somErro } from '../sons.js';
 import { mostrarResultado } from './resultado.js';
 import { caixaReveja } from '../reveja-botao.js';
 import { ligarSaida } from '../sair-rodada.js';
+import { reacao } from '../motor/clau-falas.js';
 
-const ELOGIOS = ['Isso mesmo!', 'Mandou bem!', 'Arrasou!', 'Certinho!', 'Muito bem!'];
-const APOIO = ['Quase! Vamos entender juntas.', 'Tudo bem errar, é assim que se aprende!', 'Não foi dessa vez, mas olha só:'];
-const sortear = (l) => l[Math.floor(Math.random() * l.length)];
 
 // As sorteadas usam a semente da rodada: ao voltar para a rodada, os números são os mesmos.
 async function questoesDe(ids, semente) {
@@ -107,6 +105,7 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
       marcar(certa);
       registrarResposta(app.estado, q, aid, certa, hoje());
       if (certa) rodada.acertos++;
+      rodada.errosSeg = certa ? 0 : (rodada.errosSeg || 0) + 1;
       rodada.i++;
       gravarRodada(rodada);
       app.salvar();
@@ -119,9 +118,10 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
   const mostrarRetorno = async (q, resposta, certa, aid) => {
     const el = app.tela.querySelector('.retorno');
     const pq = certa ? '' : porqueErrou(q, resposta);
+    const fala = reacao(certa, app.estado.seqAcertos, rodada.errosSeg || 0);
     const reveja = certa ? '' : await caixaReveja(aid, q);
     el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
-      <div class="retorno-clau">${clau(certa ? 'feliz' : 'triste', 64)}<strong>${certa ? sortear(ELOGIOS) : sortear(APOIO)}</strong></div>
+      <div class="retorno-clau">${clau(fala.exp, 64)}<strong>${fala.texto}</strong></div>
       ${certa ? '' : respostaCertaHtml(q)}
       ${pq ? `<p>${md(pq)}</p>` : ''}
       ${explicacaoHtml(q, botaoOuvir(q.explicacao))}

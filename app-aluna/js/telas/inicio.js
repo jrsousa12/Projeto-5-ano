@@ -1,7 +1,8 @@
 // Tela inicial: boas-vindas, contagem para a prova, revisar hoje, continuar e cartões das matérias.
 import { esc } from '../util/html.js';
-import { hoje, diasEntre, dataBonita } from '../util/datas.js';
+import { hoje, diasEntre, dataBonita, sequenciaDias } from '../util/datas.js';
 import { clauFala } from '../clau.js';
+import { saudacao } from '../motor/clau-falas.js';
 import { listaMaterias, proximaProva, disponivel } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
@@ -48,8 +49,15 @@ function progressoMateria(m, estado) {
   return total ? tem / total : 0;
 }
 
+// Quantos dias desde o último estudo (0 se estudou hoje ou se é a primeira vez).
+function diasParada(e, d) {
+  const ultimo = e.dias[e.dias.length - 1];
+  return ultimo ? Math.max(0, diasEntre(ultimo, d)) : 0;
+}
+
 export function telaInicio(app) {
   const e = app.estado;
+  const saud = saudacao(esc(e.nome), diasParada(e, hoje()), sequenciaDias(e.dias, hoje()));
   const revisar = paraRevisarHoje(e, hoje()).length;
   const rodada = lerRodada();
   const abertas = tarefasAbertas(e);
@@ -67,7 +75,7 @@ export function telaInicio(app) {
   }).join('');
 
   app.tela.innerHTML = `<section class="inicio">
-    ${clauFala(`Oi, <strong>${esc(e.nome)}</strong>! Bora estudar? 📚`, 'feliz')}
+    ${clauFala(saud.texto, saud.exp)}
     ${tarefa}
     ${contagem()}
     ${cartaoMissao(e)}

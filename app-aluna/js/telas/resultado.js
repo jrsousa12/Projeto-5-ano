@@ -15,7 +15,7 @@ export function mostrarResultado(app, rodada, cor) {
   app.salvar();
   const novas = app.conferirMedalhas(false);
 
-  const exp = fracao >= 0.7 ? 'festa' : fracao >= 0.5 ? 'feliz' : 'pensando';
+  const exp = novas.length ? 'medalha' : fracao >= 0.7 ? 'festa' : fracao >= 0.5 ? 'feliz' : 'pensando';
   const frase = fracao >= 0.9 ? 'Incrível! Você está craque nisso!' : fracao >= 0.7 ? 'Muito bem! Está quase lá!'
     : fracao >= 0.5 ? 'Bom trabalho! Mais um treino e você domina.' : 'Vamos rever a lição e tentar de novo? Eu te ajudo!';
   if (fracao >= 0.7) somFesta();

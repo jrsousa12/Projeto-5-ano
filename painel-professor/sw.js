@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-1c2ee541cb';
+const VERSAO = 'clau-painel-91d989d1c4';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -85,6 +85,7 @@ const ARQUIVOS = [
   '../app-aluna/img/ciencias/tartaruga.webp',
   '../app-aluna/js/app.js',
   '../app-aluna/js/backup-botoes.js',
+  '../app-aluna/js/clau-pecas.js',
   '../app-aluna/js/clau.js',
   '../app-aluna/js/comum.js',
   '../app-aluna/js/conteudo.js',
@@ -102,6 +103,8 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/backup.js',
   '../app-aluna/js/motor/cartoes.js',
   '../app-aluna/js/motor/casa.js',
+  '../app-aluna/js/motor/clau-falas.js',
+  '../app-aluna/js/motor/clau-visual.js',
   '../app-aluna/js/motor/conjugar.js',
   '../app-aluna/js/motor/contas-sorteadas.js',
   '../app-aluna/js/motor/desafio.js',
@@ -151,6 +154,7 @@ const ARQUIVOS = [
   '../app-aluna/js/util/html.js',
   '../app-aluna/js/util/link.js',
   '../app-aluna/js/util/sorteio.js',
+  '../app-aluna/js/visual-clau.js',
   '../app-aluna/js/voz.js',
   './css/folha.css',
   './css/painel.css',

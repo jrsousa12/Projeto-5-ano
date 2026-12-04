@@ -9,7 +9,7 @@ import { ilustracao } from '../ilustracoes/index.js';
 function passos(a) {
   const lista = [{
     titulo: '🎯 O que vou aprender',
-    html: `${clauFala(md(a.clau || 'Vamos lá!'), 'feliz')}<ul class="objetivos">${a.objetivos.map((o) => `<li>${md(o)}</li>`).join('')}</ul>`,
+    html: `${clauFala(md(a.clau || 'Vamos lá!'), 'lendo')}<ul class="objetivos">${a.objetivos.map((o) => `<li>${md(o)}</li>`).join('')}</ul>`,
     ouvir: [a.clau, ...a.objetivos].join(' '),
   }];
   a.cartoes.forEach((c, i) => lista.push({

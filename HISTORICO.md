@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 91eff63 -->
+<!-- ultimo-commit: 0d8de6f -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -120,6 +120,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `604a007` Aprova 120 questões novas (Matemática e verbos) e ajusta 4 textos de Matemática
 - 📦 `91eff63` Conferidor ignora somas em palavras, V ou F aceita 35%-65% de falsas, motor de amostra de questões e ajustes em 2 textos
 - 🔧 Usabilidade: foco visível, aria (menu e barra), pergunta ao sair da rodada, aviso de internet, backup do progresso em arquivo
+- 📦 `0d8de6f` Usabilidade: foco visível, aria, pergunta ao sair da rodada, aviso de internet e backup do progresso
+- 🔧 Clau melhorada: 5 expressões novas (incentivando, surpresa, dormindo, lendo, medalha), piscar e animações leves, acessórios por medalha (Perfil → Visual da Clau), falas variadas por situação e reação a erros seguidos, saudação por pausa/sequência de dias
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

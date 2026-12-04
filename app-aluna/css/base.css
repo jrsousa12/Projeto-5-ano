@@ -59,10 +59,26 @@ body.imprimindo .menu { display: none; }
 .clau-fala .clau { flex: none; }
 .balao { position: relative; background: var(--papel); border-radius: var(--raio); padding: .8rem 1rem; box-shadow: var(--sombra); font-size: 1.05rem; }
 .balao::before { content: ""; position: absolute; left: -10px; bottom: 18px; border: 10px solid transparent; border-right-color: var(--papel); border-left: 0; }
-.clau-festa .confete { animation: pula .8s ease-in-out infinite alternate; }
-.clau-feliz, .clau-festa { animation: balanca 2.4s ease-in-out infinite; transform-origin: 50% 90%; }
+.clau .confete { animation: pula .8s ease-in-out infinite alternate; }
+.clau-feliz, .clau-festa, .clau-medalha, .clau-incentivando { animation: balanca 2.4s ease-in-out infinite; transform-origin: 50% 90%; }
+.clau-festa, .clau-surpresa { animation-name: balanca, salta; animation-duration: 2.4s, 1.1s; animation-iteration-count: infinite; transform-origin: 50% 90%; }
+.clau-surpresa { animation-name: salta; }
+.clau-dormindo { animation: respira 3.2s ease-in-out infinite; transform-origin: 50% 90%; }
+.clau-dormindo .zzz { animation: sobe 2.4s ease-in-out infinite; }
+.clau .olhos { animation: pisca 5s infinite; transform-box: fill-box; transform-origin: center; }
 @keyframes balanca { 50% { transform: rotate(-4deg); } }
 @keyframes pula { to { transform: translateY(-4px); } }
+@keyframes salta { 0%, 70%, 100% { transform: translateY(0); } 35% { transform: translateY(-5px); } }
+@keyframes respira { 50% { transform: scale(1.03); } }
+@keyframes sobe { 50% { transform: translateY(-3px); opacity: .5; } }
+@keyframes pisca { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.grade-acessorios { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: .6rem; }
+.acessorio { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .5rem .3rem; border: 2px solid transparent; border-radius: var(--raio); background: var(--papel); box-shadow: var(--sombra); font: inherit; color: inherit; cursor: pointer; text-align: center; }
+.acessorio small { color: var(--suave); font-size: .72rem; }
+.acessorio.usando { border-color: var(--noite); }
+.acessorio:disabled { opacity: .65; cursor: default; }
+.acessorio .trava { font-size: 2.2rem; line-height: 56px; }
+html[data-tema="escuro"] .clau .corpo { stroke: #8fa0e0; stroke-width: 1.5; }
 
 .barra { height: 12px; background: var(--roxo-claro); border-radius: 99px; overflow: hidden; margin: .4rem 0 1rem; }
 .barra span { display: block; height: 100%; background: var(--cor, var(--noite)); border-radius: 99px; transition: width .4s; }

@@ -11,6 +11,7 @@ import { ligarSons } from '../sons.js';
 import { TEMAS } from '../tema.js';
 import { backupHtml, ligarBackup } from '../backup-botoes.js';
 import { botaoRelatorio, ligarRelatorio } from '../enviar-relatorio.js';
+import { visualClauHtml, ligarVisualClau } from '../visual-clau.js';
 
 function desempenho(e) {
   const habs = habilidadesFracas(e);
@@ -38,6 +39,7 @@ export function telaPerfil(app) {
         <p>🔥 ${sequenciaDias(e.dias, hoje())} dia(s) seguidos · 📒 ${Object.keys(e.caderno).length} no caderno de erros</p></div></div>
       <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
       <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
+      ${visualClauHtml(e)}
       <h2 class="titulo-secao">Habilidades (da mais difícil para a mais fácil)</h2>${desempenho(e)}
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
@@ -65,6 +67,7 @@ export function telaPerfil(app) {
   const t = app.tela;
   ligarRelatorio(app, t);
   ligarBackup(app, t);
+  ligarVisualClau(app, t);
   t.querySelector('#letra').value = String(a.letra);
   t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#tema').value = a.tema;

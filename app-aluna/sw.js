@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-7b3ff46858';
+const VERSAO = 'clau-aluna-98346ddff3';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -85,6 +85,7 @@ const ARQUIVOS = [
   './index.html',
   './js/app.js',
   './js/backup-botoes.js',
+  './js/clau-pecas.js',
   './js/clau.js',
   './js/comum.js',
   './js/conteudo.js',
@@ -102,6 +103,8 @@ const ARQUIVOS = [
   './js/motor/backup.js',
   './js/motor/cartoes.js',
   './js/motor/casa.js',
+  './js/motor/clau-falas.js',
+  './js/motor/clau-visual.js',
   './js/motor/conjugar.js',
   './js/motor/contas-sorteadas.js',
   './js/motor/desafio.js',
@@ -151,6 +154,7 @@ const ARQUIVOS = [
   './js/util/html.js',
   './js/util/link.js',
   './js/util/sorteio.js',
+  './js/visual-clau.js',
   './js/voz.js',
   './manifest.json',
 ];
