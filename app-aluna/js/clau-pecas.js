@@ -28,10 +28,10 @@ const ASA_D = 'M95 62 q12 20 -3 44 l-5 -7 l-3 8 l-5 -10 l-4 5 q-4 -22 2 -38 z';
 
 export function asas(exp) {
   if (exp === 'festa' || exp === 'surpresa') {
-    return `${asa('M22 70 q-14 -22 -4 -36 q10 14 16 30 z')}${asa('M98 70 q14 -22 4 -36 q-10 14 -16 30 z')}`;
+    return `${asa('M26 72 q-18 -18 -8 -40 l6 5 l2 -8 l5 8 l4 -3 q4 18 1 36 z')}${asa('M94 72 q18 -18 8 -40 l-6 5 l-2 -8 l-5 8 l-4 -3 q-4 18 -1 36 z')}`;
   }
-  if (exp === 'incentivando') return `${asa(ASA_E)}${asa('M96 70 q16 -4 14 -28 q-14 6 -24 22 z')}`;
-  if (exp === 'pensando') return `${asa(ASA_E)}${asa('M96 70 q4 -10 -10 -18 q-8 10 -2 20 z')}`;
+  if (exp === 'incentivando') return `${asa(ASA_E)}${asa('M95 72 q18 -6 15 -32 l-6 4 l-1 -7 l-5 7 l-3 -3 q-8 12 -10 24 z')}`;
+  if (exp === 'pensando') return `${asa(ASA_E)}${asa('M96 72 q6 -12 -10 -22 l-3 6 l-4 -5 q-4 12 0 22 z')}`;
   return `${asa(ASA_E)}${asa(ASA_D)}`;
 }
 
@@ -65,8 +65,8 @@ const LACO = `<path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="${COR
 // Acessórios da cabeça. `laco` é o padrão; os outros trocam o laço (óculos fica junto).
 export const ACESSORIOS = {
   laco: { nome: 'Laço', desenho: LACO },
-  oculos: { nome: 'Óculos', medalha: 'leitora', desenho: `${LACO}<g fill="none" stroke="#222" stroke-width="3"><circle cx="46" cy="50" r="14.5"/><circle cx="74" cy="50" r="14.5"/><path d="M60.5 50 h-1"/></g>` },
+  oculos: { nome: 'Óculos', medalha: 'leitora', desenho: `${LACO}<g stroke="#2a2a33" stroke-width="2.2"><circle cx="46" cy="50" r="13.5" fill="#bfe3ff" fill-opacity=".2"/><circle cx="74" cy="50" r="13.5" fill="#bfe3ff" fill-opacity=".2"/><path d="M59 48 q1 -3 2 0 M32.5 48 l-6 -3 M87.5 48 l6 -3" fill="none" stroke-linecap="round"/></g>` },
   capelo: { nome: 'Capelo', medalha: 'tres-estrelas', desenho: `<path d="M41 22 v9 q19 7 38 0 v-9 z" fill="#2a2a33"/><path d="M26 19 l34 -12 l34 12 l-34 12 z" fill="#222" stroke="#444" stroke-width="1" stroke-linejoin="round"/><path d="M60 19 L88 22 v11" fill="none" stroke="${COR.ouro}" stroke-width="2.5"/><circle cx="88" cy="35" r="3" fill="${COR.ouro}"/>` },
-  coroa: { nome: 'Coroa', medalha: 'cinco-assuntos', desenho: `<path d="M38 32 l4 -18 l9 9 l9 -14 l9 14 l9 -9 l4 18 z" fill="${COR.ouro}" stroke="#d29a12" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="24" r="2.5" fill="${COR.laco}"/>` },
-  faixa: { nome: 'Faixa de campeã', medalha: 'dez-seguidos', desenho: `<path d="M32 34 q28 -12 56 0" fill="none" stroke="#e8433b" stroke-width="6"/><path d="M88 34 l10 -4 l-2 10 z M88 34 l10 8 l-6 4 z" fill="#e8433b"/>` },
+  coroa: { nome: 'Coroa', medalha: 'cinco-assuntos', desenho: `<path d="M34 33 l4 -22 l11 11 l11 -17 l11 17 l11 -11 l4 22 z" fill="${COR.ouro}" stroke="#d29a12" stroke-width="2" stroke-linejoin="round"/><circle cx="38" cy="11" r="2.3" fill="${COR.laco}"/><circle cx="60" cy="5" r="2.3" fill="${COR.laco}"/><circle cx="82" cy="11" r="2.3" fill="${COR.laco}"/><circle cx="60" cy="26" r="2.8" fill="#4cb6a0"/>` },
+  faixa: { nome: 'Faixa de campeã', medalha: 'dez-seguidos', desenho: `<path d="M33 31 q27 -12 54 0" fill="none" stroke="#e8433b" stroke-width="5.5" stroke-linecap="round"/><path d="M86 30 l4 11 l-6 -3 z M86 30 l9 6 l-5 3 z" fill="#e8433b"/>` },
 };
