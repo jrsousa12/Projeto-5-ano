@@ -1,8 +1,21 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Intermediária 3/12 — Jogo de pistas 'Qual clima?' (Geografia) e 'Qual animal?' (Ciências)**
+- Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
+
+### Depois, nesta ordem
+2. Intermediária 4/12 — Ordenar: 'Ordem dos fatos' (Constituição) e 'Monte a cadeia alimentar' (Ciências) — modelo **Opus**
+3. Intermediária 5/12 — Trem das frações (ordenar da menor para a maior) — modelo **Opus**
+4. Intermediária 6/12 — Monte a palavra (radical + terminação do verbo) — modelo **Opus**
+5. Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais) — modelo **Opus**
+6. Difícil 8/12 — Classifique: arrastar o animal para o grupo (Ciências) — modelo **Opus**
+7. Difícil 9/12 — Palavra escondida (achar palavras dentro de palavras) — modelo **Opus**
+8. Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática) — modelo **Opus**
+9. Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática) — modelo **Opus**
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.

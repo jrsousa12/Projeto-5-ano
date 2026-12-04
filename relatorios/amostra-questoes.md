@@ -4,23 +4,17 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q37** (multipla, EF05LP05, nível 3) Analisando as terminações do verbo **cantar** no modo indicativo, qual opção relaciona corretamente a forma verbal ao seu tempo?
-- ✅ cantaria — futuro do pretérito
-- ◻️ cantava — pretérito perfeito — _A terminação -ava em 'cantava' marca o pretérito imperfeito, enquanto o pretérito perfeito é 'cantou'._
-- ◻️ cantará — pretérito mais-que-perfeito — _A terminação -ará em 'cantará' marca o futuro do presente, e não o pretérito mais-que-perfeito (cantara)._
-- ◻️ cantou — futuro do presente — _A terminação -ou em 'cantou' marca o pretérito perfeito (passado), e não o futuro do presente._
-- **Explicação:** Nos verbos da 1ª conjugação, **-aria** marca o **futuro do pretérito** (cantaria), **-ava** o pretérito imperfeito, **-ou** o pretérito perfeito e **-ará** o futuro do presente.
+**lp-verbos-1conj-q24** (multipla, EF05LP05, nível 1) Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?
+- ✅ Presente.
+- ◻️ Pretérito perfeito. — _No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual._
+- ◻️ Futuro do presente. — _No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'._
+- ◻️ Pretérito imperfeito. — _No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'._
+- **Explicação:** O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.
 
-**lp-verbos-1conj-q29** (ligar, EF05LP05, nível 2) Ligue cada forma do verbo **cantar** ao seu tempo do modo indicativo:
-- canto ↔ Presente
-- cantei ↔ Pretérito perfeito
-- cantava ↔ Pretérito imperfeito
-- cantarei ↔ Futuro do presente
-- **Explicação:** As terminações ajudam a identificar cada tempo: **canto** (agora), **cantei** (passado concluído), **cantava** (passado habitual) e **cantarei** (futuro).
+**lp-verbos-1conj-q27** (vf, EF05LP05, nível 1) 
+- O **particípio** regular dos verbos da 1ª conjugação termina em **-ado**, como em falado, cantado e desenhado. → **VERDADEIRO**
+- **Explicação:** Nos verbos regulares terminados em **-ar**, o **particípio** é formado com a terminação **-ado** (falado, cantado, cortado).
 
-**lp-verbos-1conj-q28** (multipla, EF05LP05, nível 1) Qual frase apresenta o verbo **falar** no **pretérito imperfeito** do modo indicativo (ação que acontecia com frequência no passado)?
-- ✅ Beatriz falava baixo quando era pequena.
-- ◻️ Beatriz falou com a diretora ontem. — _A forma 'falou' está no pretérito perfeito (ação terminada), enquanto o pretérito imperfeito termina em -ava (falava)._
-- ◻️ Beatriz falará na feira de ciências. — _A forma 'falará' está no futuro do presente, e não no pretérito imperfeito._
-- ◻️ Beatriz fala muito bem em público. — _A forma 'fala' está no presente do indicativo, indicando algo atual._
-- **Explicação:** Nos verbos da **1ª conjugação**, o **pretérito imperfeito** do indicativo é marcado pelas terminações **-ava** / **-avam** (falava, cantava).
+**lp-verbos-1conj-q31** (vf, EF06LP04, nível 2) 
+- Na frase 'Que você **cante** muito bem no festival amanhã!', o verbo **cante** está no presente do subjuntivo, expressando um desejo. → **VERDADEIRO**
+- **Explicação:** A expressão **Que você...** seguida de **cante** mostra um desejo ou possibilidade no **presente do subjuntivo**.

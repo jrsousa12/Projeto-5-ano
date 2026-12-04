@@ -1,4 +1,59 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmx9dhcgk",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Intermediária 3/12 — Jogo de pistas 'Qual clima?' (Geografia) e 'Qual animal?' (Ciências)"
+    },
+    {
+      "id": "pmx9dhchd",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Intermediária 4/12 — Ordenar: 'Ordem dos fatos' (Constituição) e 'Monte a cadeia alimentar' (Ciências)"
+    },
+    {
+      "id": "pmx9dhci6",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Intermediária 5/12 — Trem das frações (ordenar da menor para a maior)"
+    },
+    {
+      "id": "pmx9dhciz",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Intermediária 6/12 — Monte a palavra (radical + terminação do verbo)"
+    },
+    {
+      "id": "pmx9dhcjs",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais)"
+    },
+    {
+      "id": "pmx9dhckj",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Difícil 8/12 — Classifique: arrastar o animal para o grupo (Ciências)"
+    },
+    {
+      "id": "pmx9dhcla",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Difícil 9/12 — Palavra escondida (achar palavras dentro de palavras)"
+    },
+    {
+      "id": "pmx9dhcm6",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática)"
+    },
+    {
+      "id": "pmx9dhcmx",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática)"
+    }
+  ]
 }

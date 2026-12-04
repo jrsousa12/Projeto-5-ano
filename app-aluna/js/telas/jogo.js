@@ -26,8 +26,10 @@ export async function telaJogo(app, id = '') {
   const voltar = `#materia/${m.id}`;
   const recorde = () => app.estado.recordes?.[id] || 0;
   let relogio = null;
-  // Sai da tela (troca de endereço) → para o relógio.
-  window.addEventListener('hashchange', () => clearInterval(relogio), { once: true });
+  let saiu = false;
+  // Sai da tela (troca de endereço) → para o relógio e a pausa depois da resposta (senão a pergunta
+  // antiga aparece na tela do jogo seguinte).
+  window.addEventListener('hashchange', () => { saiu = true; clearInterval(relogio); }, { once: true });
 
   const inicio = () => {
     app.tela.innerHTML = `${cabecalho(`${j.icone} ${j.titulo}`, voltar, cor)}
@@ -64,7 +66,7 @@ export async function telaJogo(app, id = '') {
         }
         el('.pontos').textContent = pontos;
         travado = true;
-        setTimeout(() => { travado = false; if (Date.now() < fimEm) proximo(); }, certo ? 250 : (j.pausaErro || 1400));
+        setTimeout(() => { travado = false; if (!saiu && Date.now() < fimEm) proximo(); }, certo ? 250 : (j.pausaErro || 1400));
       }));
     };
     proximo();

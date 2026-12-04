@@ -1,6 +1,6 @@
 // Jogos rápidos (60 segundos): "Decida rápido" e contas contra o relógio.
 // Cada jogo sorteia um item: { pergunta, opcoes, certa, explica }. As listas ficam em fichas-jogos.js.
-import { PRONOMES, TONICAS, ANIMAIS, NASCIMENTO } from './fichas-jogos.js';
+import { PRONOMES, TONICAS, ANIMAIS, NASCIMENTO, AM_AO, DIREITO_DEVER } from './fichas-jogos.js';
 import { conjugar, TEMPOS, PREFIXO_SUB, PESSOAS } from './conjugar.js';
 import { VERBOS } from './modelos-verbos.js';
 
@@ -64,6 +64,14 @@ export const JOGOS = [
   {
     id: 'tonica', materia: 'portugues', icone: '🗣️', titulo: 'Oxítona, paroxítona ou proparoxítona?', precisa: ['lp-silaba-tonica'],
     gerar: (s) => { const t = lerTonica(s.escolher(TONICAS)); return { pergunta: `<strong>${t.palavra}</strong>`, opcoes: TIPOS_TONICA, certa: t.tipo, explica: `${t.silabas}: a sílaba forte é a que está em maiúsculas.` }; },
+  },
+  {
+    id: 'am-ao', materia: 'portugues', icone: '⏳', titulo: 'AM ou ÃO?', precisa: ['lp-am-ao'],
+    gerar: (s) => { const [f, t] = s.escolher(listaDe(AM_AO)); const tempo = t === 'AM' ? 'passado' : 'futuro'; return { pergunta: f.replace('___', '<strong>___</strong>'), opcoes: Object.keys(AM_AO), certa: t, explica: `${f.replace('___', t.toLowerCase())} A frase fala do ${tempo}: ${t}.` }; },
+  },
+  {
+    id: 'direito-dever', materia: 'historia', icone: '⚖️', titulo: 'Direito ou dever?', precisa: ['hi-constituicao'],
+    gerar: (s) => { const [a, t] = s.escolher(listaDe(DIREITO_DEVER)); return { pergunta: `<strong>${a[0].toUpperCase() + a.slice(1)}</strong> é um…`, opcoes: Object.keys(DIREITO_DEVER), certa: t, explica: t === 'Direito' ? `${a[0].toUpperCase() + a.slice(1)}: é o que a sociedade e o governo devem nos garantir.` : `${a[0].toUpperCase() + a.slice(1)}: é o que cada um deve cumprir para vivermos bem juntos.` }; },
   },
   {
     id: 'contas', materia: 'matematica', icone: '⏱️', titulo: 'Contas em 60 segundos', precisa: ['ma-quatro-operacoes'],

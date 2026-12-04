@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { base } from '../app-aluna/js/estado.js';
 import { JOGOS, lerTonica, registrarRecorde, paresAnimais, jogosDaMateria } from '../app-aluna/js/motor/jogos.js';
-import { TONICAS, PRONOMES, ANIMAIS, NASCIMENTO } from '../app-aluna/js/motor/fichas-jogos.js';
+import { TONICAS, PRONOMES, ANIMAIS, NASCIMENTO, AM_AO, DIREITO_DEVER } from '../app-aluna/js/motor/fichas-jogos.js';
 import { criarSorteio } from '../app-aluna/js/motor/sorteio.js';
 import { montarBaralho, registrarCartao, contarSabidos } from '../app-aluna/js/motor/cartoes.js';
 import { montarMemoria, formamPar, registrarMemoria } from '../app-aluna/js/motor/memoria.js';
@@ -128,4 +128,17 @@ test('Reveja: quase toda questão do conteúdo aprovado acha um cartão da liç�
     }
   }
   assert.ok(achou / total > 0.95, `${achou} de ${total}`);
+});
+
+test('AM ou ÃO: um só ___, palavra de tempo certa e sem frase repetida; direito ou dever sem repetir', () => {
+  const semRepetir = (l, nome) => assert.equal(new Set(l).size, l.length, nome);
+  const PASSADO = /ontem|passad/i, FUTURO = /amanhã|que vem|próxim|daqui a pouco/i;
+  for (const [t, lista] of Object.entries(AM_AO)) {
+    semRepetir(lista, `am-ao ${t}`);
+    for (const f of lista) {
+      assert.equal(f.split('___').length, 2, f);
+      assert.ok(t === 'AM' ? PASSADO.test(f) && !FUTURO.test(f) : FUTURO.test(f) && !PASSADO.test(f), f);
+    }
+  }
+  semRepetir(Object.values(DIREITO_DEVER).flat(), 'direito-dever');
 });

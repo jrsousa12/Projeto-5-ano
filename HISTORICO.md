@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 1a1ec21 -->
+<!-- ultimo-commit: f0429b1 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -146,6 +146,9 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Figuras dos outros projetos: contorno do Brasil (Biomas) no mapa dos climas, 5 animais do Projeto-8-ano no álbum (todas as 24 figurinhas com ilustração; galinha virou pato) e 4 desenhos de colorir do Ler-e-Brincar (peixe, borboleta, tartaruga, sapo)
 - 🔧 Botão ← Anterior na prática, curiosidade do dia na tela inicial e jogo Mitos ou verdades? (todas as matérias)
 - 📦 `1a1ec21` Traz figuras dos outros projetos: contorno do Brasil no mapa dos climas, animais ilustrados no álbum e desenhos de colorir do Ler-e-Brincar
+- 📦 `f0429b1` Botão ← Anterior na prática, curiosidade do dia na tela inicial e jogo Mitos ou verdades?
+- ✅ Resolvido: Fácil 1/12 — Jogo rápido 'AM ou ÃO?' (Português) — Jogo rápido 'AM ou ÃO?' (24 frases com palavra de tempo) + teste
+- ✅ Resolvido: Fácil 2/12 — Jogo rápido 'Direito ou dever?' (História, Constituição) — Jogo rápido 'Direito ou dever?' (20 itens da folha de cidadania); corrigido defeito: pergunta do jogo anterior aparecia no jogo seguinte
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

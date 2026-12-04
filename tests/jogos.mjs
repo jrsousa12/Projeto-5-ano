@@ -116,6 +116,20 @@ try {
   conferir((await p.locator('.nota-grande').innerText()).startsWith('3'), 'jogo rápido acaba em 60 s com os acertos contados');
   conferir(await p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')).recordes.tonica) === 3, 'recorde gravado');
 
+  // Sair de "AM ou ÃO?" logo depois de um erro e abrir "Direito ou dever?": a pausa antiga não pode
+  // escrever a pergunta do jogo anterior na tela nova.
+  await p.goto(url('jogo/am-ao'));
+  await p.getByRole('button', { name: /Começar/ }).click();
+  await p.waitForSelector('.jogo-opcoes .opcao');
+  const fraseAmAo = await p.locator('.jogo-pergunta').innerText();
+  const errada = /ontem|passad/i.test(fraseAmAo) ? 'ÃO' : 'AM';
+  await p.locator('.jogo-opcoes .opcao', { hasText: new RegExp(`^${errada}$`) }).click();
+  await p.goto(url('jogo/direito-dever'));
+  await p.getByRole('button', { name: /Começar/ }).click();
+  await p.clock.runFor(2000);
+  const opcoesDD = await p.locator('.jogo-opcoes .opcao').allTextContents();
+  conferir(opcoesDD.join() === 'Direito,Dever', 'jogo novo não recebe a pergunta do jogo que ficou para trás');
+
   // Memória de História: achar todos os pares.
   await p.goto(url('memoria/hi-constituicao'));
   await p.waitForSelector('.carta');

@@ -41,3 +41,30 @@ export const NASCIMENTO = {
   Ovíparo: ['galinha', 'pato', 'avestruz', 'tartaruga', 'jacaré', 'sapo', 'borboleta', 'formiga', 'lagartixa', 'pinguim', 'papagaio', 'rã'],
   Vivíparo: ['cachorro', 'gato', 'vaca', 'cavalo', 'baleia', 'golfinho', 'morcego', 'macaco', 'coelho', 'elefante', 'onça', 'ser humano'],
 };
+
+// AM ou ÃO? (lp-am-ao): AM = passado, ÃO = futuro. Cada frase tem uma palavra de tempo (ontem, amanhã…)
+// e um só ___ no lugar da terminação. Conferido no teste (tests/jogos.test.js).
+export const AM_AO = {
+  AM: ['Ontem eles pescar___ muitos peixes.', 'Na semana passada, as meninas dançar___ na festa.',
+    'Ontem à noite, os vizinhos cantar___ parabéns.', 'Vocês andar___ muito no passeio de ontem.',
+    'Ano passado, meus primos viajar___ para a praia.', 'Ontem as crianças comer___ toda a salada.',
+    'No sábado passado, eles jogar___ futebol.', 'Ontem os alunos estudar___ para a prova.',
+    'Na semana passada, as professoras chegar___ cedo.', 'Ontem eles bater___ a porta com força.',
+    'Ontem os pássaros voar___ sobre o lago.', 'No domingo passado, elas assistir___ a um filme.'],
+  ÃO: ['Amanhã eles pescar___ no rio.', 'Na semana que vem, as meninas dançar___ na festa.',
+    'Amanhã os monitores nos acompanhar___ no passeio.', 'No ano que vem, meus primos viajar___ para a praia.',
+    'Amanhã as crianças comer___ bolo de cenoura.', 'No próximo sábado, eles jogar___ futebol.',
+    'Amanhã os alunos estudar___ para a prova.', 'Quem terminar a atividade poder___ ir para o recreio amanhã.',
+    'Na semana que vem, as professoras chegar___ cedo.', 'Amanhã cedo eles sair___ de casa.',
+    'Daqui a pouco, os pássaros voar___ para o ninho.', 'No próximo domingo, elas assistir___ a um filme.'],
+};
+
+// Direito ou dever? (hi-constituicao): "duas faces da mesma moeda" da folha de cidadania.
+export const DIREITO_DEVER = {
+  Direito: ['estudar numa escola de qualidade', 'ter atendimento médico (SUS)', 'ter uma moradia',
+    'ir e vir livremente', 'dizer o que pensa (liberdade de expressão)', 'escolher a sua religião',
+    'ser protegido e ter segurança', 'brincar e ter lazer', 'ter alimentação', 'ser tratado com igualdade'],
+  Dever: ['respeitar as leis', 'proteger a natureza', 'respeitar o próximo', 'cuidar do patrimônio público',
+    'não jogar lixo na rua', 'respeitar as diferenças entre as pessoas', 'cuidar das carteiras da escola',
+    'respeitar as regras do trânsito', 'economizar água', 'não pichar muros e prédios'],
+};
