@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: dd31fbf -->
+<!-- ultimo-commit: ce7f04c -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -100,6 +100,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Dono testar de novo no celular (relâmpago de Português e missão do dia) e dizer se ficou bom — Dono testou de novo no celular: relâmpago e missão do dia resolvidos
 - 📦 `f5323a5` Registra no histórico o commit do service worker
 - 📦 `dd31fbf` Registra: dono confirmou que as telas do celular ficaram boas
+- 🔧 Etapa 7: desafio contra o relógio, atividades em casa, planilhas das notas (CSV) e editor de questões do professor (esconder, criar, modelo, link #e=)
+- 📦 `ce7f04c` Registra no histórico o último commit
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

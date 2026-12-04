@@ -42,3 +42,17 @@
 .carta.termo span { font-weight: 800; font-size: .95rem; }
 .carta.achada { border-color: var(--ok); background: var(--ok-fundo); }
 @media (min-width: 700px) { .grade-memoria { grid-template-columns: repeat(4, 1fr); } .carta { font-size: .9rem; } }
+
+/* Desafio contra o relógio: pergunta de verdade (texto maior que uma palavra) */
+.jogo-pergunta.longa { font-size: 1.15rem; text-align: left; line-height: 1.4; }
+.jogo-pergunta .lacuna { display: inline-block; min-width: 2.5rem; border-bottom: 3px solid var(--cor); text-align: center; }
+.jogo-opcoes .opcao { white-space: normal; }
+
+/* Atividades em casa */
+.atividade { border-left: 6px solid var(--cor); margin: .8rem 0; }
+.atividade h2 { font-size: 1.15rem; margin: 0 0 .4rem; }
+.atividade .cod { color: var(--suave); font-weight: 600; font-size: .75rem; }
+.atividade .passos-casa { padding-left: 1.3rem; margin: .4rem 0; }
+.atividade .passos-casa li { margin: .25rem 0; }
+.atividade .desafio { background: #f4f1ea; border-radius: 10px; padding: .4rem .6rem; }
+.atividade.feita { border-left-color: var(--ok); }

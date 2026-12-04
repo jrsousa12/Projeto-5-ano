@@ -225,7 +225,7 @@ try {
   conferir(await p.locator('#faixa-instalar').count() === 0, 'faixa some ao dispensar');
   await ctx.setOffline(true);
   await p.reload();
-  conferir(await p.locator('.grade-materias').isVisible({ timeout: 5000 }), 'app abre sem internet');
+  conferir(await p.waitForSelector('.grade-materias', { timeout: 5000 }).then(() => true, () => false), 'app abre sem internet');
   await ctx.setOffline(false);
 
   conferir(errosConsole.length === 0, `sem erros no console${errosConsole.length ? `: ${errosConsole.slice(0, 3).join(' | ')}` : ''}`);

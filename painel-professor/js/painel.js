@@ -1,18 +1,19 @@
-// Painel do professor: PIN, relatórios das alunas (#r=...), tarefas por link e exercícios para imprimir.
+// Painel do professor: PIN, relatórios das alunas (#r=...), tarefas por link, exercícios para imprimir e edição de questões.
 import { ler, gravar, guardarRelatorio } from './armazem.js';
 import { sessaoAberta, abrirSessao } from './pin.js';
-import { iniciarConteudo } from './conteudo.js';
+import { iniciarConteudo, definirAjustes } from './conteudo.js';
 import { telaEntrar } from './telas/entrar.js';
 import { telaLista } from './telas/lista.js';
 import { telaAluna } from './telas/aluna.js';
 import { telaTarefa } from './telas/tarefa.js';
 import { telaExercicios } from './telas/exercicios.js';
+import { telaQuestoes } from './telas/questoes.js';
 import { decodificar } from '../../app-aluna/js/util/link.js';
 import { relatorioValido } from '../../app-aluna/js/motor/relatorio.js';
 import { toast } from '../../app-aluna/js/comum.js';
 import { esc } from '../../app-aluna/js/util/html.js';
 
-const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, exercicios: telaExercicios };
+const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, exercicios: telaExercicios, questoes: telaQuestoes };
 const PENDENTE = 'clau-painel-relatorio';
 
 const painel = {
@@ -52,6 +53,7 @@ window.addEventListener('hashchange', () => { painel.rotear(); window.scrollTo({
 (async () => {
   try {
     await iniciarConteudo();
+    definirAjustes(painel.dados.ajustes);
   } catch {
     painel.tela.innerHTML = '<p class="erro-geral">Não consegui abrir o conteúdo. Confira a internet e abra de novo.</p>';
     return;

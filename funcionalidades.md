@@ -48,7 +48,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Lista de exercícios e prova para imprimir | FIS, CC | 5 | |
 | Animações explicando passo a passo | FIS, 8A | Depois | |
 | Laboratório / simulações interativas | OND, CC | Depois | |
-| Atividades práticas (fazer em casa) | 8A | Depois | |
+| Atividades práticas (fazer em casa) | 8A | 7 | ✅ |
 | Atividades abertas corrigidas pelo professor | OND | Depois | |
 | Diário (registro da aluna) | OND | ❌ | |
 
@@ -68,7 +68,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Missão do dia (sequência guiada sem menus) | LB, 9A | 2 | |
 | Meta diária de questões | FIS | 2 | |
 | Simulado com tempo, sem correção até o fim | 8A, CC (Modo Chefão) | 2 | |
-| Desafio cronometrado com recorde | OND, FIS | Depois | |
+| Desafio cronometrado com recorde | OND, FIS | 7 | ✅ |
 | Rever perguntas já respondidas (botão Anterior) | FIS | 2 | |
 
 ## 5. Motivação (gamificação)
@@ -96,10 +96,10 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Relatório para imprimir | CC | 5 | |
 | PIN do painel (criado no 1º acesso, só no aparelho) | OND (PIN em hash) | 5 | |
 | Relatório cifrado com chave | OND | ❌ | |
-| Exportar CSV das notas | OND | Depois | |
+| Exportar CSV das notas | OND | 7 | ✅ |
 | Snapshot JSON por aluna | 9A | ❌ | |
 | Cópia de segurança por código (levar para outro aparelho) | CC, 8A | 2 | |
-| Editor de questões do professor (criar, ocultar, usar modelo) | 8A, FIS | Depois | |
+| Editor de questões do professor (criar, ocultar, usar modelo) | 8A, FIS | 7 | ✅ |
 | Pistas de comportamento (troca de aba, respostas rápidas) | OND | Depois | |
 | Nuvem opcional (Firebase) | FIS | ❌ (sem banco de dados) | |
 | Exportar para Kahoot | FIS (ideia) | Depois | |

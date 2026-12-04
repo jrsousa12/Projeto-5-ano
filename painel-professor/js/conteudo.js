@@ -1,18 +1,25 @@
-// Conteúdo lido da pasta do app da aluna: matérias, índice (o que está aprovado), habilidades e assuntos.
+// Conteúdo lido da pasta do app da aluna: matérias, índice (o que está aprovado), habilidades, assuntos e atividades de casa.
+// assunto() já aplica os ajustes do professor (questões escondidas/criadas); assuntoOriginal() é o arquivo puro.
+import { aplicarAjustes } from '../../app-aluna/js/motor/ajustes-professor.js';
 const BASE = '../app-aluna/conteudo/';
 let materias = [];
 let indice = {};
 let habilidades = {};
+let atividades = [];
+let ajustes = null;
 const cache = new Map();
 
 const json = async (f) => { const r = await fetch(BASE + f); if (!r.ok) throw new Error(f); return r.json(); };
 
 export async function iniciarConteudo() {
-  const [m, i, h] = await Promise.all([json('materias.json'), json('indice.json'), json('habilidades.json')]);
-  materias = m.materias; indice = i; habilidades = h;
+  const [m, i, h, at] = await Promise.all([json('materias.json'), json('indice.json'), json('habilidades.json'),
+    json('atividades.json').then((d) => d.atividades).catch(() => [])]);
+  materias = m.materias; indice = i; habilidades = h; atividades = at;
 }
 
 export const listaMaterias = () => materias;
+export const listaAtividades = () => atividades;
+export function definirAjustes(a) { ajustes = a || null; }
 export const pronto = (aid) => Boolean(indice[aid]?.revisada);
 export const textoHabilidade = (cod) => habilidades[cod] || '';
 
@@ -26,6 +33,11 @@ export function infoAssunto(aid) {
 export const tituloAssunto = (aid) => { const i = infoAssunto(aid); return i ? `${i.m.icone} ${i.a.titulo}` : aid; };
 
 export async function assunto(aid) {
+  const dados = await assuntoOriginal(aid);
+  return ajustes ? { ...dados, questoes: aplicarAjustes(aid, dados.questoes, ajustes) } : dados;
+}
+
+export async function assuntoOriginal(aid) {
   if (!cache.has(aid)) {
     const dados = await json(`${infoAssunto(aid).m.id}/${aid}.json`);
     dados.questoes = dados.questoes.filter((q) => !q.nova); // só as aprovadas

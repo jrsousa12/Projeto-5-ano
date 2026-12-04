@@ -4,7 +4,7 @@ import { esc } from '../../../app-aluna/js/util/html.js';
 import { hoje, dataBonita } from '../../../app-aluna/js/util/datas.js';
 import { barra, estrelas } from '../../../app-aluna/js/comum.js';
 import { situacaoTarefa } from '../../../app-aluna/js/motor/tarefas.js';
-import { listaMaterias, textoHabilidade, tituloAssunto, pronto } from '../conteudo.js';
+import { listaMaterias, textoHabilidade, tituloAssunto, pronto, listaAtividades } from '../conteudo.js';
 import { ultimo } from '../armazem.js';
 import { resumo, habilidades, quatorzeDias, pontosDeAtencao } from '../analise.js';
 
@@ -46,6 +46,17 @@ function listaHabilidades(r) {
     ${barra(h.taxa)}<small>${esc(textoHabilidade(h.cod))}</small></li>`).join('')}</ul>`;
 }
 
+// Recordes dos desafios contra o relógio e atividades de casa feitas (relatórios novos trazem k e f).
+function extras(r, aj) {
+  const rec = listaMaterias().filter((m) => r.k?.[`desafio-${m.id}`] !== undefined).map((m) => `<li>🏁 ${m.icone} ${esc(m.nome)}: <b>${r.k[`desafio-${m.id}`]}</b> acertos em 90 s</li>`);
+  const feitas = new Set(r.f || []);
+  const casa = listaAtividades().filter((x) => feitas.has(x.id)).map((x) => `<li>🏠 ${esc(x.titulo)} <small>(${esc(x.habilidade)})</small></li>`);
+  return `<h2 class="titulo-secao">🏁 Desafios e 🏠 atividades de casa</h2>
+    ${rec.length || casa.length ? `<ul class="lista-simples">${[...rec, ...casa].join('')}</ul>` : '<p class="nota">Nenhum desafio nem atividade de casa ainda.</p>'}
+    ${aj?.id ? `<p class="nota">🛠️ Suas questões (envio de ${dataBonita(aj.d)}): ${r.e === aj.id ? '✅ já recebeu' : '⚠️ ainda não abriu o link'}.</p>` : ''}
+    ${listaAtividades().length ? `<p class="nota">Atividades de casa feitas: ${casa.length} de ${listaAtividades().length}.</p>` : ''}`;
+}
+
 export function telaAluna(painel, k) {
   const al = painel.dados.alunas[k];
   if (!al) { location.hash = '#inicio'; return; }
@@ -64,6 +75,7 @@ export function telaAluna(painel, k) {
       ${avisos.length ? `<ul class="avisos">${avisos.map((a) => `<li>${a}</li>`).join('')}</ul>` : '<p class="nota">Nada preocupante. 👏</p>'}
       <h2 class="titulo-secao">📌 Tarefas</h2>${tarefas(painel, r)}
       <h2 class="titulo-secao">📚 Assuntos</h2>${assuntos(r)}
+      ${extras(r, painel.dados.ajustes)}
       <h2 class="titulo-secao">🎯 Habilidades BNCC (da mais difícil para a mais fácil)</h2>${listaHabilidades(r)}
       <h2 class="titulo-secao">✏️ Últimas práticas</h2>${rodadas ? `<ul class="lista-simples">${rodadas}</ul>` : '<p class="nota">Nenhuma ainda.</p>'}
       <h2 class="titulo-secao">🗂️ Relatórios recebidos</h2><ul class="lista-simples">${hist}</ul>

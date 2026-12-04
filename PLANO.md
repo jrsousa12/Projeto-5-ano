@@ -38,6 +38,7 @@ _Atualizado em 04/12._
 | 5.5 | Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera | ✅ feito (04/12) | Opus |
 | 5.6 | Reforço para as provas: treino de verbos sorteados e questões a mais (História e Geografia) | ✅ feito (04/12) | Opus |
 | 6 | Recursos na ordem das provas: Reveja, cartões, jogos rápidos, memória, missão do dia | ✅ feito (04/12) | Opus |
+| 7 | Desafio contra o relógio, atividades em casa, planilhas das notas e editor de questões do professor | ✅ feito (04/12) | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)

@@ -1,0 +1,131 @@
+{
+  "_leia": "Atividades práticas para fazer em casa (fora da tela). Uma por item: id, materia, assunto, habilidade, titulo, material, passos (3 a 5 frases curtas), desafio (opcional). Aparecem em #casa/<matéria> quando o assunto está liberado. Teste: tests/recursos.test.js.",
+  "atividades": [
+    {
+      "id": "casa-pronomes", "materia": "portugues", "assunto": "lp-pronomes-retos", "habilidade": "EF35LP14",
+      "titulo": "Caça aos pronomes", "material": "Um livro, gibi ou revista, caderno e lápis.",
+      "passos": [
+        "Abra o livro em qualquer página e procure frases com **eu, tu, ele, ela, nós, vós, eles** ou **elas**.",
+        "Copie no caderno **5 frases** que você achou.",
+        "Sublinhe o pronome de cada frase.",
+        "Agora troque o pronome por um nome. Exemplo: **Ela** correu → **A menina** correu."
+      ],
+      "desafio": "Achou algum pronome oblíquo, como **me, te, lhe** ou **nos**? Escreva qual foi!"
+    },
+    {
+      "id": "casa-verbos", "materia": "portugues", "assunto": "lp-verbos", "habilidade": "EF05LP05",
+      "titulo": "Diário dos verbos", "material": "Caderno e lápis de cor.",
+      "passos": [
+        "Escreva uma frase sobre algo que você fez **ontem** (passado).",
+        "Escreva uma frase sobre algo que você está fazendo **hoje** (presente).",
+        "Escreva uma frase sobre algo que você vai fazer **amanhã** (futuro).",
+        "Circule o verbo de cada frase e escreva o infinitivo dele: termina em **-ar, -er** ou **-ir**?"
+      ],
+      "desafio": "Leia as frases para alguém da sua casa e peça para a pessoa dizer o tempo de cada uma."
+    },
+    {
+      "id": "casa-tonica", "materia": "portugues", "assunto": "lp-silaba-tonica", "habilidade": "EF03LP06",
+      "titulo": "Palavras da cozinha", "material": "Caderno, lápis e a ajuda de um adulto na cozinha.",
+      "passos": [
+        "Escreva o nome de **6 coisas** da cozinha (por exemplo: panela, fogão, xícara).",
+        "Separe as sílabas de cada palavra.",
+        "Fale a palavra batendo palma mais forte na sílaba mais forte: essa é a **sílaba tônica**.",
+        "Classifique: a tônica é a última (**oxítona**), a penúltima (**paroxítona**) ou a antepenúltima (**proparoxítona**)?"
+      ],
+      "desafio": "Consegue achar uma proparoxítona na sua casa? Dica: todas têm acento!"
+    },
+    {
+      "id": "casa-sujeito", "materia": "portugues", "assunto": "lp-sujeito-predicado", "habilidade": "EF07LP07",
+      "titulo": "Quem fez o quê?", "material": "Caderno e dois lápis de cor diferentes.",
+      "passos": [
+        "Observe o que as pessoas (ou os bichos) da sua casa estão fazendo.",
+        "Escreva **4 frases** contando o que você viu. Exemplo: **O gato** dormiu no sofá.",
+        "Pinte o **sujeito** (de quem se fala) de uma cor.",
+        "Pinte o **predicado** (o que se diz do sujeito) de outra cor."
+      ]
+    },
+    {
+      "id": "casa-medidas", "materia": "matematica", "assunto": "ma-medidas", "habilidade": "EF05MA19",
+      "titulo": "Detetive das embalagens", "material": "Embalagens da despensa (arroz, leite, sabão, suco…), caderno e lápis.",
+      "passos": [
+        "Pegue **5 embalagens** e procure no rótulo quanto tem dentro.",
+        "Anote cada uma numa tabela: nome, quantidade e unidade (**kg, g, L** ou **mL**).",
+        "Separe as que medem **massa** (kg, g) das que medem **capacidade** (L, mL).",
+        "Transforme: quantos gramas tem 1 kg de arroz? Quantos mililitros tem 1 L de leite?"
+      ],
+      "desafio": "Coloque as embalagens de massa em ordem, da mais leve para a mais pesada."
+    },
+    {
+      "id": "casa-porcentagem", "materia": "matematica", "assunto": "ma-porcentagem", "habilidade": "EF05MA06",
+      "titulo": "Porcentagem no folheto", "material": "Um folheto de mercado ou loja (ou invente preços com um adulto), caderno e lápis.",
+      "passos": [
+        "Escolha **3 produtos** e anote o preço de cada um.",
+        "Calcule **10%** de cada preço: é a décima parte (divida por 10).",
+        "Calcule **50%**: é a metade (divida por 2).",
+        "Se a loja desse **25%** de desconto, quanto custaria cada produto? (25% é a quarta parte.)"
+      ]
+    },
+    {
+      "id": "casa-fracoes", "materia": "matematica", "assunto": "ma-comparar-fracoes", "habilidade": "EF05MA03",
+      "titulo": "Frações no lanche", "material": "Uma fruta, um pão ou um bolo (com um adulto para cortar), caderno e lápis.",
+      "passos": [
+        "Peça para um adulto cortar o lanche em **partes iguais**.",
+        "Desenhe o lanche cortado no caderno.",
+        "Escreva a fração de um pedaço: se foram 4 partes, cada uma é **1/4**.",
+        "Compare: o que é maior, **1/2** ou **1/4** do lanche? Desenhe para mostrar."
+      ],
+      "desafio": "Se você comer 3 pedaços de 4, que fração você comeu? Que fração sobrou?"
+    },
+    {
+      "id": "casa-direitos", "materia": "historia", "assunto": "hi-constituicao", "habilidade": "EF05HI04",
+      "titulo": "Os direitos perto de mim", "material": "Caderno, lápis e um adulto para conversar.",
+      "passos": [
+        "Escreva **3 direitos** que a Constituição garante (por exemplo: educação, saúde e lazer).",
+        "Para cada direito, escreva um lugar do seu bairro onde ele aparece (escola, posto de saúde, praça).",
+        "Pergunte a um adulto: **você vota?** O que ele acha importante numa eleição?",
+        "Escreva uma frase sobre o que você aprendeu com a conversa."
+      ]
+    },
+    {
+      "id": "casa-tempo", "materia": "geografia", "assunto": "ge-climas-brasil", "habilidade": "EF06GE03",
+      "titulo": "Meteorologista por 5 dias", "material": "Caderno, lápis e a previsão do tempo (TV, rádio ou celular de um adulto).",
+      "passos": [
+        "Faça uma tabela com **5 dias**.",
+        "Todo dia, anote a temperatura e se fez **sol, chuva** ou **nublado**.",
+        "No fim, veja: os dias foram mais quentes ou mais frios? Choveu muito?",
+        "Compare com o **clima** da sua região que você estudou. Combina?"
+      ],
+      "desafio": "Lembre: **tempo** é o que acontece hoje; **clima** é o que costuma acontecer ao longo dos anos."
+    },
+    {
+      "id": "casa-safari", "materia": "ciencias", "assunto": "ci-invertebrados", "habilidade": "EF03CI06",
+      "titulo": "Safári no quintal", "material": "Caderno e lápis. Saia com um adulto (quintal, praça ou janela).",
+      "passos": [
+        "Observe os animais por perto: formiga, minhoca, borboleta, passarinho, gato… **Não toque neles!**",
+        "Desenhe **3 animais** que você viu.",
+        "Escreva embaixo de cada um: **vertebrado** (tem coluna) ou **invertebrado** (não tem).",
+        "Escreva também uma característica: tem penas, pelos, escamas, asas ou patas?"
+      ]
+    },
+    {
+      "id": "casa-cadeia", "materia": "ciencias", "assunto": "ci-cadeia-alimentar", "habilidade": "EF04CI04",
+      "titulo": "Monte uma cadeia alimentar", "material": "Folha, lápis de cor e um livro ou adulto para tirar dúvidas.",
+      "passos": [
+        "Escolha um animal de que você gosta.",
+        "Descubra o que ele come e quem come ele.",
+        "Desenhe a cadeia com setas, começando pelo **Sol** e pela **planta** (o produtor).",
+        "Escreva quem é **produtor**, **consumidor** e onde entram os **decompositores**."
+      ]
+    },
+    {
+      "id": "casa-taco", "materia": "educacao-fisica", "assunto": "ef-campo-taco", "habilidade": "EF35EF05",
+      "titulo": "Rebatida no quintal", "material": "Uma bolinha de meia e uma garrafa PET vazia (o taco), com um adulto por perto.",
+      "passos": [
+        "Escolha um lugar aberto e seguro, longe de janelas.",
+        "Uma pessoa joga a bolinha devagar e a outra rebate com a garrafa.",
+        "Depois de rebater, corra até um ponto marcado e volte: isso vale **1 ponto**.",
+        "Troquem de papel e contem quem fez mais pontos."
+      ]
+    }
+  ]
+}

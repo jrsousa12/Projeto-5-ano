@@ -1,11 +1,12 @@
-// Dados do painel, só neste aparelho (localStorage): hash do PIN, relatórios das alunas e tarefas enviadas.
+// Dados do painel, só neste aparelho (localStorage): hash do PIN, relatórios das alunas, tarefas enviadas
+// e ajustes de questões (escondidas/criadas, telas/questoes.js).
 const CHAVE = 'clau-painel';
 
 export function ler() {
   try {
-    return { pin: null, alunas: {}, tarefas: [], ...JSON.parse(localStorage.getItem(CHAVE) || '{}') };
+    return { pin: null, alunas: {}, tarefas: [], ajustes: null, ...JSON.parse(localStorage.getItem(CHAVE) || '{}') };
   } catch {
-    return { pin: null, alunas: {}, tarefas: [] };
+    return { pin: null, alunas: {}, tarefas: [], ajustes: null };
   }
 }
 

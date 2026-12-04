@@ -1,8 +1,11 @@
 // Carrega o índice das matérias e os assuntos (arquivos JSON em conteudo/).
 import { previaLigada } from './estado.js';
+import { aplicarAjustes } from './motor/ajustes-professor.js';
 
 let materias = null;
 let indice = null;
+let atividades = [];
+let ajustes = null; // questões escondidas/criadas pelo professor (estado.professor)
 const cache = new Map();
 
 async function json(caminho) {
@@ -12,11 +15,14 @@ async function json(caminho) {
 }
 
 export async function iniciarConteudo() {
-  [materias, indice] = await Promise.all([json('conteudo/materias.json'), json('conteudo/indice.json')]);
+  [materias, indice, atividades] = await Promise.all([json('conteudo/materias.json'), json('conteudo/indice.json'),
+    json('conteudo/atividades.json').then((d) => d.atividades).catch(() => [])]);
   return materias.materias;
 }
 
 export const listaMaterias = () => materias.materias;
+export const listaAtividades = () => atividades;
+export function definirAjustes(a) { ajustes = a || null; }
 export const materia = (id) => materias.materias.find((m) => m.id === id);
 export const materiaDoAssunto = (aid) => materias.materias.find((m) => m.assuntos.some((a) => a.id === aid));
 
@@ -28,13 +34,15 @@ export function disponivel(aid) {
 export const emRevisao = (aid) => Boolean(indice[aid] && !indice[aid].revisada);
 
 export async function assunto(aid) {
-  if (cache.has(aid)) return cache.get(aid);
-  const m = materiaDoAssunto(aid);
-  const dados = await json(`conteudo/${m.id}/${aid}.json`);
-  // Questões acrescentadas ("nova") só aparecem depois de aprovadas pelo dono, ou no modo prévia.
-  if (!previaLigada()) dados.questoes = dados.questoes.filter((q) => !q.nova);
-  cache.set(aid, dados);
-  return dados;
+  if (!cache.has(aid)) {
+    const m = materiaDoAssunto(aid);
+    const dados = await json(`conteudo/${m.id}/${aid}.json`);
+    // Questões acrescentadas ("nova") só aparecem depois de aprovadas pelo dono, ou no modo prévia.
+    if (!previaLigada()) dados.questoes = dados.questoes.filter((q) => !q.nova);
+    cache.set(aid, dados);
+  }
+  const dados = cache.get(aid);
+  return ajustes ? { ...dados, questoes: aplicarAjustes(aid, dados.questoes, ajustes) } : dados;
 }
 
 // Próxima prova a partir de hoje (data e matérias do dia).

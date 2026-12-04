@@ -18,7 +18,7 @@ test('padrões: ** e *', () => {
 test('escolha: soma regras, texto não testa, arquivo sem regra roda tudo', () => {
   assert.deepEqual(escolherTestes(['NOTAS.md'], mapa).testes, []);
   assert.deepEqual(escolherTestes(['ferramentas/ciclo.js'], mapa).testes, ['motores']);
-  assert.deepEqual(escolherTestes(['painel-professor/js/app.js'], mapa).testes, ['painel']);
+  assert.deepEqual(escolherTestes(['painel-professor/js/app.js'], mapa).testes, ['painel', 'recursos']);
   assert.ok(escolherTestes(['app-aluna/js/voz.js'], mapa).testes.includes('voz'));
   const r = escolherTestes(['package.json'], mapa);
   assert.deepEqual(r.semRegra, ['package.json']);

@@ -40,6 +40,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste da voz', 'node tests
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do painel do professor', 'node tests/painel.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste dos jogos, cartões e missão', 'node tests/jogos.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Telas no celular (nada vaza, sem **)', 'node tests/telas-celular.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste do desafio, casa, editor de questões e planilhas', 'node tests/recursos.mjs');
 
 console.log(falhou ? 'FALHOU' : 'TUDO OK');
 process.exit(falhou ? 1 : 0);

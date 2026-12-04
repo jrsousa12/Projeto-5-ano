@@ -37,3 +37,14 @@
 .btn.mini-sec { min-height: 36px; padding: .3rem .8rem; font-size: .85rem; }
 .lista-links .cartao { margin: .4rem 0; padding: .7rem 1rem; }
 .so-papel { display: none; }
+
+/* Editar questões */
+.form-questao input, .form-questao select, .form-questao textarea { font: inherit; padding: .5rem .7rem; border: 2px solid var(--linha); border-radius: 12px; background: #fff; width: 100%; box-sizing: border-box; }
+.form-questao label { display: grid; gap: .25rem; font-weight: 700; }
+.form-questao .so-multipla, .form-questao .so-vf { display: grid; gap: .6rem; }
+.form-questao[data-tipo="vf"] .so-multipla, .form-questao[data-tipo="multipla"] .so-vf { display: none; }
+.lista-questoes { padding-left: 1.3rem; }
+.lista-questoes li { background: var(--papel); border-radius: 12px; padding: .5rem .7rem; margin: .4rem 0; box-shadow: var(--sombra); overflow-wrap: anywhere; }
+.lista-questoes li small { color: var(--suave); }
+.lista-questoes li.escondida { opacity: .55; text-decoration: line-through; }
+.lista-questoes .acoes-linha { margin: .3rem 0 0; }

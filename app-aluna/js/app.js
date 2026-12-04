@@ -1,6 +1,6 @@
 // Início do app: estado, rotas (#tela/parametro), voz, ajustes e medalhas.
 import { carregar, salvar } from './estado.js';
-import { iniciarConteudo } from './conteudo.js';
+import { iniciarConteudo, definirAjustes } from './conteudo.js';
 import { telaInicio, telaBoasVindas } from './telas/inicio.js';
 import { telaMateria } from './telas/materia.js';
 import { telaAssunto } from './telas/assunto.js';
@@ -13,6 +13,8 @@ import { telaSimulado } from './telas/simulado.js';
 import { telaCartoes } from './telas/cartoes.js';
 import { telaJogo } from './telas/jogo.js';
 import { telaMemoria } from './telas/memoria.js';
+import { telaCasa } from './telas/casa.js';
+import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
@@ -35,6 +37,7 @@ const ROTAS = {
   cartoes: telaCartoes,
   jogo: telaJogo,
   memoria: telaMemoria,
+  casa: telaCasa,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,
@@ -64,6 +67,17 @@ const app = {
       if (t) { this.salvar(); toast('📌 Tarefa nova do professor!'); } else toast('Este link de tarefa não abriu. Peça outro ao professor.');
       history.replaceState(null, '', this.estado.nome ? '#tarefas' : '#inicio');
     }
+    // Questões ajustadas pelo professor (#e=...): substituem os ajustes anteriores.
+    if (location.hash.startsWith('#e=')) {
+      const a = decodificar(location.hash.slice(3));
+      if (ajustesValidos(a)) {
+        this.estado.professor = limparAjustes(a);
+        this.salvar();
+        definirAjustes(this.estado.professor);
+        toast('🛠️ O professor atualizou as questões!');
+      } else toast('Este link do professor não abriu. Peça outro ao professor.');
+      history.replaceState(null, '', '#inicio');
+    }
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
     document.body.dataset.rota = this.estado.nome ? nome : 'boasvindas'; // telas grandes: largura por tela
     if (!this.estado.nome) { telaBoasVindas(this); return; }
@@ -87,6 +101,7 @@ document.addEventListener('click', (ev) => {
 
 (async () => {
   app.aplicarAjustes();
+  definirAjustes(app.estado.professor);
   try {
     await iniciarConteudo();
   } catch {

@@ -59,6 +59,16 @@ try {
   await conferir('início');
   await abrir('perfil', '.perfil-topo'); await conferir('perfil');
   for (const m of MATERIAS) { await abrir(`materia/${m.id}`, '.materia-tela'); await conferir(`matéria ${m.id}`); }
+  // Atividades em casa e desafio contra o relógio de cada matéria (o desafio: 1ª pergunta na tela).
+  for (const m of MATERIAS) {
+    await abrir(`materia/${m.id}`, '.materia-tela');
+    if (!(await p.locator(`a[href="#casa/${m.id}"]`).count())) continue;
+    await abrir(`casa/${m.id}`, '.casa'); await conferir(`casa ${m.id}`);
+    await abrir(`jogo/desafio-${m.id}`, '.jogo');
+    await p.locator('[data-comecar]').click();
+    await p.waitForSelector('.jogo-opcoes .opcao');
+    await conferir(`desafio ${m.id}`);
+  }
 
   for (const a of ASSUNTOS) {
     // Lição: todos os passos.
