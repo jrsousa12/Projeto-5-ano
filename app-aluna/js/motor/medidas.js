@@ -43,7 +43,7 @@ function balanca(al) {
   if (forma === 'soma') {
     const a = entre(2, 6, al) * 100;
     const b = entre(2, 9, al) * 100;
-    return { tipo: 'balanca', alvo: a + b, inicio: 0, pedido: `Duas refeições: uma de **${a} g** e outra de **${b} g**. Ponha os pesos das duas juntas na balança.`,
+    return { tipo: 'balanca', alvo: a + b, inicio: 0, emoji: '🍱', pedido: `Duas refeições: uma de **${a} g** e outra de **${b} g**. Ponha os pesos das duas juntas na balança.`,
       exp: `${a} g + ${b} g = ${milhar(a + b)} g${a + b >= 1000 ? ` (1 kg = 1${NB}000 g)` : ''}.` };
   }
   const kg = entre(1, 3, al);
@@ -52,7 +52,8 @@ function balanca(al) {
   const medida = { 'kg-g': `${kg} kg e ${g} g`, decimal: `${kg},5 kg`, g: `${milhar(alvo)} g` }[forma];
   const exp = forma === 'g' ? `1 kg = 1${NB}000 g. ${milhar(alvo)} g = ${milhar(kg * 1000)} g + ${g} g = ${kg} kg e ${g} g.`
     : `1 kg = 1${NB}000 g${forma === 'decimal' ? ' e meio quilo = 500 g' : ''}. ${medida} = ${milhar(kg * 1000)} g + ${g} g = ${milhar(alvo)} g.`;
-  return { tipo: 'balanca', alvo, inicio: 0, pedido: `A Clau quer **${medida}** de ${escolher(COMPRAS, al)}. Ponha os pesos na balança.`, exp };
+  const compra = escolher(COMPRAS, al);
+  return { tipo: 'balanca', alvo, inicio: 0, emoji: compra.split(' ')[0], pedido: `A Clau quer **${medida}** de ${compra}. Ponha os pesos na balança.`, exp };
 }
 
 const LITROS = [[250, '¼ L (um quarto de litro)', '1 L = 1 000 mL e ¼ L = 250 mL.'], [500, '½ L (meio litro)', '1 L = 1 000 mL e ½ L = 500 mL.'],

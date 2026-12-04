@@ -66,10 +66,15 @@ try {
     } else {
       if (tipo === 'balanca') { // põe um peso a mais e tira tocando no prato
         await p.locator('.med-controles [data-g="100"]').click();
-        await p.locator('.med-prato-pesos [data-k]').first().click();
-        conferir(await p.locator('.med-prato-pesos [data-k]').count() === 0, 'medidas: tocar no peso do prato tira');
+        await p.locator('.med-balanca [data-k]').first().click();
+        conferir(await p.locator('.med-balanca [data-k]').count() === 0, 'medidas: tocar no peso do prato tira');
       }
       await chegar(p, tipo, alvo);
+      if (tipo === 'balanca') {
+        const n = await p.locator('.med-balanca [data-k]').count();
+        conferir(n > 0 && n === (await p.locator('.med-balanca .med-peso-texto').count()), `medidas: os ${n} pesos aparecem em cima do prato`);
+        await foto(p, 'medidas-balanca-pesos');
+      }
       await p.locator('[data-conferir]').click();
       conferir(await p.locator('.caixa-retorno.ok').count() === 1, `medidas (${tipo}): medida certa conta ponto`);
     }

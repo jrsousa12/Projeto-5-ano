@@ -5,7 +5,8 @@
 .med-svg { width: 100%; max-width: 380px; height: auto; }
 .med-jarra { max-width: 240px; }
 .med-termo { max-width: 160px; }
-.med-relogio, .med-balanca { max-width: 260px; }
+.med-relogio { max-width: 260px; }
+.med-balanca { max-width: 360px; }
 .med-corpo { fill: var(--med-corpo); stroke: var(--med-traco); stroke-width: 2; }
 .med-risco { stroke: var(--med-traco); stroke-width: 1.4; }
 .med-num { fill: var(--texto); font: 700 14px var(--fonte); }
@@ -24,13 +25,18 @@
 .med-minuto { stroke-width: 4; stroke: var(--matematica); }
 .med-centro { fill: var(--med-traco); }
 .med-braco { stroke: var(--med-traco); stroke-width: 5; stroke-linecap: round; }
-.med-prato { fill: none; stroke: var(--med-traco); stroke-width: 2; }
+.med-prato { fill: var(--med-prato); stroke: var(--med-traco); stroke-width: 2.5; stroke-linejoin: round; }
+.med-coluna { fill: var(--med-prato); stroke: var(--med-traco); stroke-width: 2; }
+.med-fio { fill: none; stroke: var(--med-traco); stroke-width: 1.5; }
+.med-fiel { fill: var(--erro); }
+.med-peso-svg { cursor: pointer; }
+.med-peso-corpo, .med-peso-alca { fill: var(--med-peso); stroke: var(--med-traco); stroke-width: 1.5; }
+.med-peso-texto { fill: var(--med-peso-texto); font: 800 11px var(--fonte); pointer-events: none; }
+.med-peso-svg:focus-visible .med-peso-corpo { stroke: var(--matematica); stroke-width: 3; }
 .med-controles { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; max-width: 340px; margin: 0 auto .8rem; }
 .med-controles .med-peso { width: 100%; }
 .med-botao { width: 100%; }
-.med-prato-pesos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem; width: 100%;
-  min-height: 3.4rem; margin-top: .4rem; padding: .4rem; border: 3px dashed var(--linha); border-radius: 12px; background: var(--bege); }
-.med-vazio { color: var(--suave); font-size: .9rem; text-align: center; }
+.med-vazio { color: var(--suave); font-size: .9rem; text-align: center; margin: .2rem 0 0; }
 .med-peso { font: inherit; font-weight: 800; cursor: pointer; padding: .55rem .7rem; border-radius: 10px 10px 6px 6px;
   background: var(--med-peso); color: var(--med-peso-texto); border: 2px solid var(--med-traco); }
 .med-peso.grande { padding: .7rem .9rem; }

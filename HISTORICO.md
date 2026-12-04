@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 414121c -->
+<!-- ultimo-commit: faedce8 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -163,6 +163,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática) — Jogo 'Mercadinho da Clau' (#mercadinho, Matemática, EF05MA07/EF05MA08): 6 rodadas; escolher o total da compra (erros típicos: esquecer a quantidade, o vai-um dos centavos ou um item) e montar o troco com cédulas e moedas; tudo em centavos; produtos em motor/fichas-mercadinho.js (calibrar aqui); testes em tests/mercadinho.*
 - 📦 `414121c` Jogo 'Mercadinho da Clau' (Matemática): calcular o total da compra e montar o troco com cédulas e moedas
 - ✅ Resolvido: Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática) — Laboratório de medidas (#medidas): régua, balança, jarra, termômetro e relógio interativos, 10 rodadas, com testes
+- 🔧 Balança do Laboratório de medidas redesenhada: pratos pendurados, produto num prato e os pesos empilhados em cima do outro prato (tocar no peso tira)
+- 📦 `faedce8` Jogo 'Laboratório de medidas' (Matemática): régua, balança, jarra, termômetro e relógio interativos
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

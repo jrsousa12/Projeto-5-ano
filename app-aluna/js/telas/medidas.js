@@ -23,27 +23,31 @@ function instrumento(area, x) {
   return () => v;
 }
 
-// Balança: tocar num peso põe no prato; tocar no peso do prato tira.
-function balanca(area) {
+// Balança: tocar num peso de baixo põe no prato; tocar no peso do prato tira.
+function balanca(area, x) {
   const pesos = [];
   const caixa = area.querySelector('.med-instrumento');
-  caixa.innerHTML = `${DESENHOS.balanca()}<div class="med-prato-pesos" aria-live="polite"></div>`;
-  const prato = caixa.querySelector('.med-prato-pesos');
-  const desenhar = () => {
-    prato.innerHTML = pesos.length ? pesos.map((g, k) => peso(g, `data-k="${k}" aria-label="Tirar ${nomePeso(g)}"`)).join('')
-      : '<span class="med-vazio">Toque nos pesos para pôr no prato</span>';
+  const desenhar = (inclinar = 0) => {
+    caixa.innerHTML = `${DESENHOS.balanca(pesos, x.emoji, inclinar)}<p class="med-vazio" aria-live="polite">${pesos.length
+      ? 'Toque num peso do prato para tirar.' : 'Toque nos pesos abaixo para pôr no prato.'}</p>`;
     area.querySelector('.med-area').dataset.valor = pesos.reduce((a, g) => a + g, 0);
   };
   area.querySelector('.med-controles').innerHTML = PESOS.map((g) => peso(g, `aria-label="Pôr ${nomePeso(g)}"`)).join('');
   area.querySelectorAll('.med-controles [data-g]').forEach((b) => b.addEventListener('click', () => {
     if (pesos.length < MAX_PESOS) { pesos.push(Number(b.dataset.g)); pesos.sort((a, c) => c - a); desenhar(); }
   }));
-  prato.addEventListener('click', (ev) => {
+  const tirar = (ev) => {
     const b = ev.target.closest('[data-k]');
-    if (b && !area.querySelector('.med-area').dataset.travado) { pesos.splice(Number(b.dataset.k), 1); desenhar(); }
-  });
+    if (!b || area.querySelector('.med-area').dataset.travado) return;
+    if (ev.type === 'keydown' && ev.key !== 'Enter' && ev.key !== ' ') return;
+    ev.preventDefault();
+    pesos.splice(Number(b.dataset.k), 1);
+    desenhar();
+  };
+  caixa.addEventListener('click', tirar);
+  caixa.addEventListener('keydown', tirar);
   desenhar();
-  return () => pesos.reduce((a, g) => a + g, 0);
+  return { valor: () => pesos.reduce((a, g) => a + g, 0), inclinar: (v) => desenhar(Math.sign(v - x.alvo) * 8) };
 }
 
 export function telaMedidas(app) {
@@ -57,18 +61,16 @@ export function telaMedidas(app) {
         <p class="med-nome">${NOMES[x.tipo]}</p><p class="pergunta-jogo">${md(x.pedido)}</p>
         <div class="med-instrumento"></div><div class="med-controles"></div>
         <button class="btn grande" type="button" data-conferir>Conferir ✔️</button></div>`;
-      const valor = x.tipo === 'balanca' ? balanca(area) : instrumento(area, x);
+      const inst = x.tipo === 'balanca' ? balanca(area, x) : { valor: instrumento(area, x) };
       area.querySelector('[data-conferir]').addEventListener('click', (ev) => {
-        const v = valor();
+        const v = inst.valor();
         const certa = conferirMedida(x, v);
         const caixa = area.querySelector('.med-area');
         caixa.dataset.travado = '1';
         caixa.classList.add(certa ? 'certa' : 'errada');
         area.querySelectorAll('button').forEach((b) => { b.disabled = true; });
         ev.currentTarget.disabled = true;
-        if (x.tipo === 'balanca') { // agora sim a balança mostra se ficou leve ou pesado
-          area.querySelector('.med-svg').outerHTML = DESENHOS.balanca(Math.sign(v - x.alvo) * 8);
-        }
+        inst.inclinar?.(v); // a balança só agora mostra se ficou leve ou pesado
         responder(certa, md(explicarMedida(x, v)));
       });
     },
