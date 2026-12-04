@@ -2,15 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "aprovar-ma-porcentagem-lp-verbos-2conj",
+      "id": "pmx8dogjo",
       "tipo": "revisar",
       "detalhes": [],
-      "titulo": "aprovação de ma-porcentagem, lp-verbos-2conj",
-      "aprovar": [
-        "ma-porcentagem",
-        "lp-verbos-2conj"
-      ],
-      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ma-porcentagem, lp-verbos-2conj → `node ferramentas/aprovar.js <id>`"
+      "texto": "Dono: ler os relatórios em relatorios/ (revisao-ma-porcentagem.md e revisao-lp-verbos-2conj.md) e dizer 'aprovado' para liberar ma-porcentagem e lp-verbos-2conj (aprovação ainda NÃO feita)"
     },
     {
       "id": "aprovar-lp-verbos-1conj-ma-medidas",
@@ -35,10 +30,10 @@
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>`"
     },
     {
-      "id": "pmx8dc7hc",
+      "id": "pmx8dn5rg",
       "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Colar no Gemini o prompt de questões a mais (lp-verbos-2conj e ma-porcentagem); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-3conj/auxiliares, ma-quatro-operacoes"
+      "texto": "Colar no Gemini o prompt de questões a mais (lp-verbos-3conj e ma-quatro-operacoes); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-auxiliares"
     }
   ]
 }
