@@ -417,8 +417,7 @@
         "A frase apenas conta algo que aconteceu ontem no modo indicativo, sem dar ordem no modo imperativo."
       ],
       "explicacao": "O verbo **ventou** expressa um **fenômeno da natureza**, assim como chover, nevar e trovejar.",
-      "dica": "Pense se alguém fez essa ação ou se ela acontece na natureza.",
-      "nova": true
+      "dica": "Pense se alguém fez essa ação ou se ela acontece na natureza."
     },
     {
       "id": "lp-verbos-q22",
@@ -428,8 +427,7 @@
       "afirmacao": "O verbo **vender** termina em -er no infinitivo e, por isso, pertence à 2ª conjugação.",
       "resposta": true,
       "explicacao": "Verbos terminados em **-ar** são da 1ª conjugação, em **-er** são da **2ª conjugação** e em **-ir** são da 3ª conjugação.",
-      "dica": "Olhe as duas últimas letras do verbo 'vender'.",
-      "nova": true
+      "dica": "Olhe as duas últimas letras do verbo 'vender'."
     },
     {
       "id": "lp-verbos-q23",
@@ -447,8 +445,7 @@
         "A forma 'olhou' está conjugada no passado, e não no infinitivo (o nome do verbo terminado em -ar)."
       ],
       "explicacao": "Passar um verbo para o **infinitivo** é voltar ao seu nome original terminado em -ar, -er ou -ir. De 'olha', temos **olhar**.",
-      "dica": "Diga o nome original do verbo terminado em -ar.",
-      "nova": true
+      "dica": "Diga o nome original do verbo terminado em -ar."
     },
     {
       "id": "lp-verbos-q24",
@@ -468,8 +465,7 @@
         "O verbo 'conversar' termina em -ar, por isso pertence à 1ª conjugação."
       ],
       "explicacao": "A **3ª conjugação** reúne os verbos cujo infinitivo termina em **-ir**, como **partir**, sair e sorrir.",
-      "dica": "Procure o verbo terminado em -ir.",
-      "nova": true
+      "dica": "Procure o verbo terminado em -ir."
     },
     {
       "id": "lp-verbos-q25",
@@ -479,8 +475,7 @@
       "afirmacao": "Na frase 'Amanhã nós jogaremos queimada no pátio', o verbo **jogaremos** está no tempo presente.",
       "resposta": false,
       "explicacao": "A palavra 'amanhã' e a terminação de **jogaremos** mostram que a ação ainda vai acontecer, portanto o verbo está no **futuro**.",
-      "dica": "Observe a palavra 'amanhã' no início da frase.",
-      "nova": true
+      "dica": "Observe a palavra 'amanhã' no início da frase."
     },
     {
       "id": "lp-verbos-q26",
@@ -498,8 +493,7 @@
         "A forma 'escreveu' está no singular e no passado, não combinando com 'nós' no presente."
       ],
       "explicacao": "Na 1ª pessoa do plural (**nós**), o verbo 'escrever' no presente fica **escrevemos**.",
-      "dica": "Mude o verbo para combinar com o pronome 'nós'.",
-      "nova": true
+      "dica": "Mude o verbo para combinar com o pronome 'nós'."
     },
     {
       "id": "lp-verbos-q27",
@@ -509,8 +503,7 @@
       "afirmacao": "Na frase 'A gatinha parece cansada depois de brincar', o verbo **parece** indica um estado.",
       "resposta": true,
       "explicacao": "Verbos como **ser, estar e parecer** mostram o jeito ou a condição do ser, indicando um **estado**.",
-      "dica": "Veja se 'parece' mostra uma ação física ou o estado da gatinha.",
-      "nova": true
+      "dica": "Veja se 'parece' mostra uma ação física ou o estado da gatinha."
     },
     {
       "id": "lp-verbos-q28",
@@ -530,8 +523,7 @@
         "A forma 'encolheu' está no pretérito, e não no infinitivo."
       ],
       "explicacao": "O verbo **encolhe** vem do infinitivo **encolher**, que termina em -er e pertence à 2ª conjugação.",
-      "dica": "Complete a frase: 'O menino vai ___'.",
-      "nova": true
+      "dica": "Complete a frase: 'O menino vai ___'."
     },
     {
       "id": "lp-verbos-q29",
@@ -558,8 +550,7 @@
         ]
       ],
       "explicacao": "O **infinitivo** mostra o verbo terminado em -ar, -er ou -ir, e o **gerúndio** traz a terminação **-ndo**.",
-      "dica": "Observe a primeira sílaba de cada verbo para ligar aos pares certos.",
-      "nova": true
+      "dica": "Observe a primeira sílaba de cada verbo para ligar aos pares certos."
     },
     {
       "id": "lp-verbos-q30",
@@ -579,8 +570,7 @@
         "O verbo 'pôr' faz parte das três conjugações estudadas, encaixando-se na 2ª conjugação por causa da origem 'poer'."
       ],
       "explicacao": "O verbo **pôr** e seus derivados pertencem à **2ª conjugação**, pois na origem da língua portuguesa o verbo se escrevia **poer** (terminado em -er).",
-      "dica": "Lembre-se da explicação da folha sobre a forma antiga do verbo pôr.",
-      "nova": true
+      "dica": "Lembre-se da explicação da folha sobre a forma antiga do verbo pôr."
     },
     {
       "id": "lp-verbos-q31",
@@ -590,8 +580,7 @@
       "afirmacao": "Na frase 'Menina, **guarda** seus brinquedos agora!', o verbo está no **modo imperativo**, pois expressa um pedido ou ordem.",
       "resposta": true,
       "explicacao": "O **modo imperativo** é usado para dar uma ordem, fazer um pedido ou dar um conselho ao interlocutor.",
-      "dica": "Repare se a frase expressa certeza, dúvida ou um pedido/ordem.",
-      "nova": true
+      "dica": "Repare se a frase expressa certeza, dúvida ou um pedido/ordem."
     },
     {
       "id": "lp-verbos-q32",
@@ -609,8 +598,7 @@
         "A forma 'punha' indica o pretérito imperfeito (antigamente eu punha), e não uma ação futura."
       ],
       "explicacao": "No **futuro do presente**, a 1ª pessoa do singular (eu) do verbo **pôr** é **porei**.",
-      "dica": "Pense na palavra 'amanhã': 'Amanhã eu ___'.",
-      "nova": true
+      "dica": "Pense na palavra 'amanhã': 'Amanhã eu ___'."
     },
     {
       "id": "lp-verbos-q33",
@@ -630,8 +618,7 @@
         "A palavra 'alunos' é um substantivo (sujeito da frase), e não um verbo."
       ],
       "explicacao": "Em **estão lendo**, o verbo **estão** acompanha e flexiona tempo e pessoa (verbo auxiliar), enquanto **lendo** traz a ação principal (verbo principal).",
-      "dica": "Veja qual palavra mostra a ação principal que os alunos fazem.",
-      "nova": true
+      "dica": "Veja qual palavra mostra a ação principal que os alunos fazem."
     },
     {
       "id": "lp-verbos-q34",
@@ -654,8 +641,7 @@
         ]
       ],
       "explicacao": "Os verbos podem expressar **ação** (correr), **estado** (estar) ou **fenômeno da natureza** (trovejar).",
-      "dica": "Compare quem faz algo, como alguém se sente e o que acontece no céu.",
-      "nova": true
+      "dica": "Compare quem faz algo, como alguém se sente e o que acontece no céu."
     },
     {
       "id": "lp-verbos-q35",
@@ -665,8 +651,7 @@
       "afirmacao": "Na frase 'Se você **estudasse** mais cedo, poderia brincar agora', o verbo destacado está no modo indicativo porque mostra uma certeza.",
       "resposta": false,
       "explicacao": "A palavra 'Se' e a forma **estudasse** mostram uma hipótese ou possibilidade, característica do **modo subjuntivo**, e não do indicativo.",
-      "dica": "Observe a palavrinha 'Se' no começo da frase.",
-      "nova": true
+      "dica": "Observe a palavrinha 'Se' no começo da frase."
     },
     {
       "id": "lp-verbos-q36",
@@ -684,8 +669,7 @@
         "A forma 'sorrirá' está no futuro do presente, e não no gerúndio."
       ],
       "explicacao": "As três **formas nominais** de sorrir são **sorrir** (infinitivo), **sorrindo** (gerúndio, terminado em -ndo) e **sorrido** (particípio, terminado em -do).",
-      "dica": "Lembre-se da terminação -ndo do gerúndio.",
-      "nova": true
+      "dica": "Lembre-se da terminação -ndo do gerúndio."
     },
     {
       "id": "lp-verbos-q37",
@@ -705,8 +689,7 @@
         "A forma 'põe' combina com 'ele' ou 'ela' no singular, não com 'nós'."
       ],
       "explicacao": "No presente do indicativo, o verbo **pôr** conjugado com **nós** fica **pomos**: 'Nós pomos o caderno na mesa'.",
-      "dica": "Lembre-se de que o verbo pôr com 'nós' no presente é bem curtinho: 'pomos'.",
-      "nova": true
+      "dica": "Lembre-se de que o verbo pôr com 'nós' no presente é bem curtinho: 'pomos'."
     },
     {
       "id": "lp-verbos-q38",
@@ -716,8 +699,7 @@
       "afirmacao": "No modo indicativo, o **pretérito perfeito** indica uma ação concluída no passado (como 'cortei'), enquanto o **pretérito imperfeito** indica uma ação contínua ou habitual no passado (como 'cortava').",
       "resposta": true,
       "explicacao": "O **pretérito perfeito** mostra algo terminado no passado ('cortei'), e o **pretérito imperfeito** mostra algo que acontecia com frequência ou durava no passado ('cortava').",
-      "dica": "Compare 'ontem eu cortei' com 'antigamente eu cortava'.",
-      "nova": true
+      "dica": "Compare 'ontem eu cortei' com 'antigamente eu cortava'."
     },
     {
       "id": "lp-verbos-q39",
@@ -732,8 +714,7 @@
         "nós (1ª pessoa do plural)"
       ],
       "explicacao": "As pessoas do discurso seguem a ordem **eu, tu, ele/ela** no singular e **nós, vós, eles/elas** no plural.",
-      "dica": "Comece por quem fala ('eu') e siga até 'nós'.",
-      "nova": true
+      "dica": "Comece por quem fala ('eu') e siga até 'nós'."
     },
     {
       "id": "lp-verbos-q40",
@@ -760,8 +741,7 @@
         ]
       ],
       "explicacao": "As expressões **se eu...** e **quando eu...** ajudam a reconhecer os tempos do **subjuntivo**, enquanto **cortará** marca certeza futura no **indicativo** e **corta!** dá uma ordem no **imperativo**.",
-      "dica": "Observe as palavras iniciais 'Se eu', 'Quando eu' e o ponto de exclamação no pedido.",
-      "nova": true
+      "dica": "Observe as palavras iniciais 'Se eu', 'Quando eu' e o ponto de exclamação no pedido."
     }
   ]
 }

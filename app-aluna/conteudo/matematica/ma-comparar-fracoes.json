@@ -406,8 +406,7 @@
         "As frações 1/2 e 3/4 representam distâncias diferentes, pois 3/4 é maior que 1/2."
       ],
       "explicacao": "Comparando as partes da pista, **4/5** é a maior fração entre 1/2, 3/4 e 4/5. Portanto, **Kleiton** percorreu a maior distância.",
-      "dica": "Compare quanto falta para cada corredor completar a pista inteira.",
-      "nova": true
+      "dica": "Compare quanto falta para cada corredor completar a pista inteira."
     },
     {
       "id": "ma-comparar-fracoes-q22",
@@ -417,8 +416,7 @@
       "afirmacao": "Comparando as frações 3/4 e 1/4, escrevemos 3/4 > 1/4 porque as duas têm o mesmo denominador e 3 é maior que 1.",
       "resposta": true,
       "explicacao": "Quando duas frações têm o **mesmo denominador**, a maior é aquela que tem o **maior numerador**. Como 3 > 1, temos **3/4 > 1/4**.",
-      "dica": "Observe se os denominadores são iguais e compare os numeradores.",
-      "nova": true
+      "dica": "Observe se os denominadores são iguais e compare os numeradores."
     },
     {
       "id": "ma-comparar-fracoes-q23",
@@ -436,8 +434,7 @@
         "A fração 6/15 é a equivalente de 2/5 (multiplicando por 3), e não a de 1/3."
       ],
       "explicacao": "Multiplicando o numerador e o denominador de 1/3 por 5, encontramos 1 × 5 = 5 e 3 × 5 = 15, ou seja, **5/15**.",
-      "dica": "Multiplique o número de cima e o de baixo de 1/3 por 5.",
-      "nova": true
+      "dica": "Multiplique o número de cima e o de baixo de 1/3 por 5."
     },
     {
       "id": "ma-comparar-fracoes-q24",
@@ -457,8 +454,7 @@
         "Escrever 5/6 < 2/6 afirma que 5/6 é menor que 2/6, o que está invertido."
       ],
       "explicacao": "Com o mesmo denominador 6, comparamos os numeradores: como 2 < 5, concluímos que **2/6 < 5/6**.",
-      "dica": "O sinal < aponta sempre para o número menor.",
-      "nova": true
+      "dica": "O sinal < aponta sempre para o número menor."
     },
     {
       "id": "ma-comparar-fracoes-q25",
@@ -468,8 +464,7 @@
       "afirmacao": "As frações 6/24 e 2/8 representam a mesma quantidade e, por isso, completamos a comparação com o sinal =.",
       "resposta": true,
       "explicacao": "Se multiplicarmos o numerador e o denominador de **2/8** por 3, obtemos **6/24**. Como são frações equivalentes, **6/24 = 2/8**.",
-      "dica": "Veja o que acontece ao multiplicar 2 e 8 por 3.",
-      "nova": true
+      "dica": "Veja o que acontece ao multiplicar 2 e 8 por 3."
     },
     {
       "id": "ma-comparar-fracoes-q26",
@@ -487,8 +482,7 @@
         "Na regra do livro para mesmo denominador, comparamos o numerador (o número de cima), e não a palavra inteiro."
       ],
       "explicacao": "Segundo a regra do livro, quando os **denominadores** são iguais, a maior fração é aquela com o maior **numerador**.",
-      "dica": "Lembre-se do nome do número que fica na parte de cima da fração.",
-      "nova": true
+      "dica": "Lembre-se do nome do número que fica na parte de cima da fração."
     },
     {
       "id": "ma-comparar-fracoes-q27",
@@ -498,8 +492,7 @@
       "afirmacao": "A fração 3/12 é maior que 5/6 porque 12 é maior que 6 no denominador.",
       "resposta": false,
       "explicacao": "Ter um denominador maior significa que o inteiro foi dividido em pedaços menores. Transformando 5/6 em 10/12, vemos que **3/12 < 5/6**.",
-      "dica": "Transforme 5/6 em uma fração equivalente com denominador 12 para comparar.",
-      "nova": true
+      "dica": "Transforme 5/6 em uma fração equivalente com denominador 12 para comparar."
     },
     {
       "id": "ma-comparar-fracoes-q28",
@@ -519,8 +512,7 @@
         "O sinal + serve para somar frações, e não para comparar duas quantidades."
       ],
       "explicacao": "Como 2/4 e 1/4 têm o mesmo denominador 4 e 2 > 1, usamos o sinal de maior: **2/4 > 1/4**.",
-      "dica": "Compare 2 partes de 4 com 1 parte de 4.",
-      "nova": true
+      "dica": "Compare 2 partes de 4 com 1 parte de 4."
     },
     {
       "id": "ma-comparar-fracoes-q29",
@@ -543,8 +535,7 @@
         ]
       ],
       "explicacao": "Usando frações equivalentes de mesmo denominador: 1/2 = 2/4 < 3/4; 2/8 = 6/24; e 3/5 = 21/35 > 20/35 = 4/7.",
-      "dica": "Encontre frações equivalentes com o mesmo denominador antes de escolher o sinal.",
-      "nova": true
+      "dica": "Encontre frações equivalentes com o mesmo denominador antes de escolher o sinal."
     },
     {
       "id": "ma-comparar-fracoes-q30",
@@ -564,8 +555,7 @@
         "Não subtraímos numerador de denominador para comparar frações."
       ],
       "explicacao": "Quando os **denominadores são diferentes**, primeiro achamos **frações equivalentes** com o **mesmo denominador** e depois comparamos os novos numeradores.",
-      "dica": "Releia a regra do livro para comparação com denominadores diferentes.",
-      "nova": true
+      "dica": "Releia a regra do livro para comparação com denominadores diferentes."
     },
     {
       "id": "ma-comparar-fracoes-q31",
@@ -575,8 +565,7 @@
       "afirmacao": "Na tabela de atividades de Otávio, Futebol durou 4/3 de hora e Leitura durou 3/4 de hora. Ele passou mais tempo jogando futebol porque 4/3 é maior que 1 hora inteira.",
       "resposta": true,
       "explicacao": "A fração **4/3** tem numerador maior que o denominador, passando de 1 inteiro (3/3), enquanto **3/4** é menor que 1 inteiro (4/4).",
-      "dica": "Compare cada fração com 1 inteiro.",
-      "nova": true
+      "dica": "Compare cada fração com 1 inteiro."
     },
     {
       "id": "ma-comparar-fracoes-q32",
@@ -594,8 +583,7 @@
         "Os novos numeradores 6 e 5 são diferentes, portanto as frações não são iguais."
       ],
       "explicacao": "Como **6/15 > 5/15**, a fração equivalente a 6/15 também é maior: **2/5 > 1/3**.",
-      "dica": "Mantenha o mesmo sinal usado entre 6/15 e 5/15.",
-      "nova": true
+      "dica": "Mantenha o mesmo sinal usado entre 6/15 e 5/15."
     },
     {
       "id": "ma-comparar-fracoes-q33",
@@ -615,8 +603,7 @@
         "Helena pintou mais pedaços (4), mas cada pedaço vale a metade dos pedaços de Beatriz, resultando na mesma quantidade."
       ],
       "explicacao": "Multiplicando numerador e denominador de **2/4** por 2, obtemos **4/8**. As duas frações representam a metade e são equivalentes: **2/4 = 4/8**.",
-      "dica": "Veja quanto cada menina pintou em relação ao quadrado inteiro.",
-      "nova": true
+      "dica": "Veja quanto cada menina pintou em relação ao quadrado inteiro."
     },
     {
       "id": "ma-comparar-fracoes-q34",
@@ -643,8 +630,7 @@
         ]
       ],
       "explicacao": "Para achar a **fração equivalente** com denominador 12, multiplicamos o numerador e o denominador pelo mesmo número (por 6, 3, 2 e 4, respectivamente).",
-      "dica": "Descubra por qual número o denominador foi multiplicado para virar 12.",
-      "nova": true
+      "dica": "Descubra por qual número o denominador foi multiplicado para virar 12."
     },
     {
       "id": "ma-comparar-fracoes-q35",
@@ -654,8 +640,7 @@
       "afirmacao": "Na reta numérica entre 0 e 1, a fração 1/4 fica mais próxima do 0 do que a fração 3/4.",
       "resposta": true,
       "explicacao": "Dividindo o espaço entre 0 e 1 em 4 partes iguais, **1/4** marca a primeira divisão (mais perto do 0) e **3/4** marca a terceira divisão (mais perto do 1).",
-      "dica": "Imagine o caminho de 0 até 1 dividido em 4 passos iguais.",
-      "nova": true
+      "dica": "Imagine o caminho de 0 até 1 dividido em 4 passos iguais."
     },
     {
       "id": "ma-comparar-fracoes-q36",
@@ -673,8 +658,7 @@
         "Multiplicar 4 por 7 dá 28, mas o denominador 7 foi multiplicado por 5 para virar 35, então fazemos 4 × 5 = 20."
       ],
       "explicacao": "Multiplicando o numerador e o denominador de 4/7 por 5, temos 4 × 5 = 20 e 7 × 5 = 35, formando **20/35**.",
-      "dica": "Multiplique o numerador 4 pelo mesmo número que transformou 7 em 35.",
-      "nova": true
+      "dica": "Multiplique o numerador 4 pelo mesmo número que transformou 7 em 35."
     },
     {
       "id": "ma-comparar-fracoes-q37",
@@ -694,8 +678,7 @@
         "Como 1/2 = 2/4, a metade (1/2) é menor que 3/4, devendo vir em primeiro lugar."
       ],
       "explicacao": "Em denominador 20, as frações equivalentes são **10/20** (1/2), **15/20** (3/4) e **16/20** (4/5). Em ordem crescente, ficam **1/2, 3/4, 4/5**.",
-      "dica": "Transforme as três frações para o denominador 20 para comparar os numeradores.",
-      "nova": true
+      "dica": "Transforme as três frações para o denominador 20 para comparar os numeradores."
     },
     {
       "id": "ma-comparar-fracoes-q38",
@@ -705,8 +688,7 @@
       "afirmacao": "Para comparar 3/12 e 5/6, podemos multiplicar o numerador e o denominador de 5/6 por 2, obtendo 10/12, e concluir que 3/12 > 5/6.",
       "resposta": false,
       "explicacao": "A equivalência 5/6 = 10/12 está certa, mas como 3 < 10, a conclusão correta é **3/12 < 5/6**.",
-      "dica": "Compare 3/12 com 10/12 e confira o lado da abertura do sinal.",
-      "nova": true
+      "dica": "Compare 3/12 com 10/12 e confira o lado da abertura do sinal."
     },
     {
       "id": "ma-comparar-fracoes-q39",
@@ -720,8 +702,7 @@
         "1/2"
       ],
       "explicacao": "A fração **4/3** é maior que 1 inteiro, **3/4** é maior que a metade e **1/2** é exatamente a metade. Do maior para o menor, temos **4/3, 3/4, 1/2**.",
-      "dica": "Comece pela fração que passa de 1 inteiro e termine na metade.",
-      "nova": true
+      "dica": "Comece pela fração que passa de 1 inteiro e termine na metade."
     },
     {
       "id": "ma-comparar-fracoes-q40",
@@ -744,8 +725,7 @@
         ]
       ],
       "explicacao": "Quando o numerador é menor que o denominador (**3/4**), a fração é menor que 1; quando são iguais (**4/4**), vale 1; quando é maior (**4/3**), passa de 1 inteiro.",
-      "dica": "Compare o número de cima com o número de baixo em cada fração.",
-      "nova": true
+      "dica": "Compare o número de cima com o número de baixo em cada fração."
     }
   ]
 }

@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: a692b95 -->
+<!-- ultimo-commit: 02d91d9 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -77,6 +77,11 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-1conj, ma-medidas → `node ferramentas/aprovar.js <id>` — Dono aprovou lp-verbos-1conj e ma-medidas
 - 📦 `53cbdc1` Registra aprovação de ma-porcentagem e lp-verbos-2conj
 - 📦 `a692b95` Atualiza situação do PLANO.md
+- 👍 Aprovado pelo dono: lp-verbos
+- 👍 Aprovado pelo dono: ma-comparar-fracoes
+- ✅ Resolvido: aprovação de lp-verbos, ma-comparar-fracoes (assuntos aprovados)
+- ✅ Resolvido: Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais — Dono aprovou lp-verbos e ma-comparar-fracoes (aprovar.js)
+- 📦 `02d91d9` Registra aprovação de lp-verbos-1conj e ma-medidas
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
