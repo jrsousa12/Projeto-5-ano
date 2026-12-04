@@ -42,3 +42,6 @@ export function questoesSorteadas(assunto, { quantas = Infinity, semente } = {})
   const s = criarSorteio(semente);
   return MODELOS.filter((m) => m.assunto === assunto).slice(0, quantas).map((m) => montarQuestao(m, s));
 }
+
+// Assuntos que têm questões sorteadas (usado pelo "Treino de contas").
+export const assuntosSorteados = () => [...new Set(MODELOS.map((m) => m.assunto))];

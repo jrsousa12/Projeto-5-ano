@@ -2,13 +2,12 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas)**
-- Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
+**Protocolo-token: criar CLAUDE.md curtos nas pastas app-aluna/, ferramentas/ e painel-professor/ (seção 2), quando o da raiz crescer**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Conferência de 03/12/2026: o CLAUDE.md da raiz tem 150/200 linhas; pode esperar.
 
 ### Depois, nesta ordem
-2. Protocolo-token: criar CLAUDE.md curtos nas pastas app-aluna/, ferramentas/ e painel-professor/ (seção 2), quando o da raiz crescer — modelo **Opus**
-   - Conferência de 03/12/2026: o CLAUDE.md da raiz tem 150/200 linhas; pode esperar.
-3. Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8) — modelo **Opus**
+2. Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8) — modelo **Opus**
    - Conferência de 03/12/2026: hoje o preparar roda tudo; ganho pequeno (testes rápidos < 1 s), só o navegador é lento. Depois da prova de 08/12.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._

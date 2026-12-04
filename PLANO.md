@@ -8,20 +8,20 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 03/12._
+_Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas)
-- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
+- Protocolo-token: criar CLAUDE.md curtos nas pastas app-aluna/, ferramentas/ e painel-professor/ (seção 2), quando o da raiz crescer
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 4 dia(s) | 14 de 14 |
-| 08/12 | Matemática | 5 dia(s) | 5 de 5 |
-| 10/12 | História | 7 dia(s) | 1 de 1 |
-| 10/12 | Geografia | 7 dia(s) | 1 de 1 |
-| 14/12 | Ciências | 11 dia(s) | 4 de 4 |
+| 07/12 | Língua Portuguesa | 3 dia(s) | 14 de 14 |
+| 08/12 | Matemática | 4 dia(s) | 5 de 5 |
+| 10/12 | História | 6 dia(s) | 1 de 1 |
+| 10/12 | Geografia | 6 dia(s) | 1 de 1 |
+| 14/12 | Ciências | 10 dia(s) | 4 de 4 |
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

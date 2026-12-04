@@ -20,6 +20,8 @@
 .mini-barra i { display: block; height: 100%; background: #fff; }
 
 .prova { background: var(--papel); border-radius: 12px; padding: .6rem .9rem; display: inline-block; box-shadow: var(--sombra); }
+.btn.treino { flex-direction: column; gap: 0; margin: 1rem 0 .4rem; font-size: 1.2rem; }
+.btn.treino small { font-weight: 600; opacity: .9; font-size: .85rem; }
 .lista-assuntos { display: grid; gap: .7rem; }
 .assunto {
   display: flex; align-items: center; gap: .8rem; background: var(--papel); border-radius: var(--raio); padding: .9rem;

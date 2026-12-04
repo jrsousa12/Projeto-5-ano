@@ -11,7 +11,7 @@ export function mostrarResultado(app, rodada, cor) {
   const fracao = total ? rodada.acertos / total : 0;
   let est = 0;
   if (rodada.alvo) est = registrarRodada(app.estado, rodada.alvo, rodada.acertos, total, hoje()).estrelas;
-  else app.estado.revisoes++;
+  else if (!rodada.treino) app.estado.revisoes++;
   app.salvar();
   const novas = app.conferirMedalhas(false);
 
@@ -30,6 +30,7 @@ export function mostrarResultado(app, rodada, cor) {
       <div class="acoes-final">
         ${rodada.alvo ? `<a class="btn grande" href="#praticar/${rodada.alvo}" data-nova>🔄 Praticar de novo</a>
         <a class="btn sec" href="#assunto/${rodada.alvo}">📖 Rever a lição</a>` : ''}
+        ${rodada.treino ? '<a class="btn grande" href="#treino" data-nova>🔄 Treinar de novo</a>' : ''}
         <a class="btn sec" href="#inicio">🏠 Início</a>
       </div>
     </section>`;

@@ -140,6 +140,17 @@ try {
   conferir(rm?.itens.length === 10 && rm.itens.filter((x) => x.id.includes('-qs-')).length === 3, 'prática de Matemática com 3 questões sorteadas');
   await p.evaluate(() => localStorage.removeItem('clau-rodada'));
 
+  // Treino de contas: botão na Matemática → rodada só de questões sorteadas, de vários assuntos.
+  await p.goto(`${srv.url}/app-aluna/#materia/matematica`);
+  await foto(p, '09-treino-botao');
+  await p.getByRole('link', { name: /Treino de contas/ }).click();
+  await p.waitForSelector('.area-resposta');
+  await foto(p, '10-treino-questao');
+  const rt = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+  conferir(rt?.treino && rt.itens.length === 10 && rt.itens.every((x) => x.id.includes('-qs-'))
+    && new Set(rt.itens.map((x) => x.assunto)).size > 1, 'treino de contas com 10 sorteadas de vários assuntos');
+  await p.evaluate(() => localStorage.removeItem('clau-rodada'));
+
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);
   await p.waitForSelector('.lista-assuntos');
   conferir(await p.locator('.assunto.bloqueado').count() === ids('portugues').filter((id) => !INDICE[id]?.revisada).length, 'sem prévia, só os aprovados abrem');

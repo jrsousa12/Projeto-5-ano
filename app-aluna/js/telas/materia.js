@@ -25,6 +25,8 @@ export function telaMateria(app, id) {
   app.tela.innerHTML = `${cabecalho(`${m.icone} ${m.nome}`, '#inicio', cor)}
     <section class="materia-tela" style="--cor:${cor}">
     ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
+    ${m.id === 'matematica' && m.assuntos.length ? `<a class="btn grande treino" href="#treino">🧮 Treino de contas
+      <small>Números novos a cada vez!</small></a>` : ''}
     ${m.assuntos.length ? secao('Assuntos da prova', daProva) + secao('📚 Para saber mais', extras, daProva.length) : construindo('esta matéria')}
     </section>`;
 }

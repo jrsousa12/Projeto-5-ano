@@ -24,6 +24,7 @@ const ROTAS = {
   assunto: telaAssunto,
   praticar: telaPratica,
   revisar: (app) => telaPratica(app, null),
+  treino: (app) => telaPratica(app, null, true),
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,

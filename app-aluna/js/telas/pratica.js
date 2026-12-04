@@ -1,14 +1,15 @@
-// Rodada de prática de um assunto (#praticar/id) ou revisão do dia (#revisar).
+// Rodada de prática de um assunto (#praticar/id), revisão do dia (#revisar)
+// ou treino de contas (#treino: só questões sorteadas de Matemática).
 import { esc, md } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
-import { assunto, materiaDoAssunto, disponivel } from '../conteudo.js';
+import { assunto, materia, materiaDoAssunto, disponivel } from '../conteudo.js';
 import { cabecalho, barra } from '../comum.js';
 import { montarQuestao, enunciado, textoParaOuvir } from '../questoes/montar.js';
 import { correta, porqueErrou, respostaCerta } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
-import { montarPraticaMista } from '../motor/sessao.js';
-import { questoesSorteadas } from '../motor/sorteio.js';
+import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
+import { questoesSorteadas, assuntosSorteados } from '../motor/sorteio.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
@@ -29,11 +30,21 @@ async function questoesDe(ids, semente) {
   return mapa;
 }
 
-async function prepararRodada(app, alvo) {
-  const volta = alvo ? `#praticar/${alvo}` : '#revisar';
+// Treino de contas: 10 sorteadas de todos os assuntos liberados, primeiro as que ela mais erra.
+function rodadaTreino(app, semente) {
+  const qs = assuntosSorteados().filter(disponivel)
+    .flatMap((aid) => questoesSorteadas(aid, { semente }).map((q) => ({ ...q, aid })));
+  const ids = montarPratica(qs, app.estado);
+  const itens = ids.map((id) => ({ id, assunto: qs.find((q) => q.id === id).aid }));
+  return { volta: '#treino', titulo: '🧮 Treino de contas', alvo: null, treino: true, itens, i: 0, acertos: 0, semente };
+}
+
+async function prepararRodada(app, alvo, treino) {
+  const volta = treino ? '#treino' : alvo ? `#praticar/${alvo}` : '#revisar';
   const salva = lerRodada();
   if (salva && salva.volta === volta && salva.semente) return salva;
   const semente = Date.now();
+  if (treino) return rodadaTreino(app, semente);
   if (alvo) {
     const a = await assunto(alvo);
     const ids = montarPraticaMista(a.questoes, questoesSorteadas(alvo, { semente }), app.estado)
@@ -44,12 +55,12 @@ async function prepararRodada(app, alvo) {
   return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0, semente };
 }
 
-export async function telaPratica(app, alvo = null) {
-  const m = alvo ? materiaDoAssunto(alvo) : null;
+export async function telaPratica(app, alvo = null, treino = false) {
+  const m = treino ? materia('matematica') : alvo ? materiaDoAssunto(alvo) : null;
   if (alvo && (!m || !disponivel(alvo))) { location.hash = '#inicio'; return; }
   const cor = m ? `var(--${m.id})` : 'var(--revisar)';
-  const voltar = alvo ? `#assunto/${alvo}` : '#inicio';
-  const rodada = await prepararRodada(app, alvo);
+  const voltar = treino ? '#materia/matematica' : alvo ? `#assunto/${alvo}` : '#inicio';
+  const rodada = await prepararRodada(app, alvo, treino);
   const mapa = await questoesDe(rodada.itens, rodada.semente);
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
 
