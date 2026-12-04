@@ -35,6 +35,7 @@ _Atualizado em 04/12._
 | 3 | História e Geografia: conteúdo reforçado com o material de sala (climas, Constituição e eleições) | ✅ feito (03/12) | Sonnet |
 | 4 | Ciências: conteúdo + ilustrações (20 figuras, kit de peças) | ✅ feito (03/12) | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ✅ feito (03/12) | Opus |
+| 5.5 | Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera | ✅ feito (04/12) | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
@@ -57,7 +58,7 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 7. **Fim de cada tarefa**: atualizar `ferramentas/fichas/etapas.json` se uma etapa mudou; o `preparar` atualiza a situação acima; dizer ao dono a próxima tarefa e o modelo indicado.
 
 ## O que já está pronto
-- **App da aluna (PWA)**: boas-vindas com a Clau, início (contagem para a prova, continuar de onde parou, revisar hoje), 7 matérias com cor própria, lição em passos (objetivos → cartões → fique de olho → palavras-chave → resumão), prática com 5 tipos de questão (múltipla, V ou F, lacuna, ligar, ordenar), resultado com estrelas, perfil (medalhas, habilidades, ajustes de letra, sons e voz), resumão para imprimir, 🔊 ouvir, aviso "Ainda estamos construindo isso!", offline e instalável.
+- **App da aluna (PWA)**: boas-vindas com a Clau, início (contagem para a prova, continuar de onde parou, revisar hoje), 7 matérias com cor própria, lição em passos (objetivos → cartões → fique de olho → palavras-chave → resumão), prática com 5 tipos de questão (múltipla, V ou F, lacuna, ligar, ordenar), resultado com estrelas, perfil (medalhas, habilidades, ajustes de letra, sons e voz), resumão para imprimir, **simulado** (por matéria e geral, correção no fim) e **revisão-relâmpago** da véspera, 🔊 ouvir, aviso "Ainda estamos construindo isso!", offline e instalável.
 - **Motores do app**: revisão espaçada (1, 3, 7 dias) + caderno de erros (sai com 2 acertos seguidos), prática que prioriza erros e inéditas, estrelas, 9 medalhas.
 - **Motores de produção**: prompt do Gemini, importador, validador, relatório de revisão, aprovar, índice, lista offline, ícones, situação do plano, comando único `preparar`; testes dos motores e de navegador (celular).
 - **Conteúdo**: 25 assuntos cadastrados (todos caem na prova), texto oficial das habilidades em `app-aluna/conteudo/habilidades.json`, material de sala transcrito de Português e Ciências.
@@ -73,7 +74,6 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 
 ## Ideias para as próximas etapas (não aprovadas)
 - Gerador automático de questões de verbos (regulares -AR/-ER/-IR, pôr e auxiliares, todos os modos), a partir das tabelas do material de sala.
-- Simulado da prova por matéria e geral (tempo, correção no fim); revisão-relâmpago da véspera.
 - Mostrar o texto da habilidade no perfil (hoje só o código).
 - Jogos em `ideias.md`; recursos de app em `funcionalidades.md`.
 

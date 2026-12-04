@@ -31,6 +31,7 @@ export function mostrarResultado(app, rodada, cor) {
         ${rodada.alvo ? `<a class="btn grande" href="#praticar/${rodada.alvo}" data-nova>🔄 Praticar de novo</a>
         <a class="btn sec" href="#assunto/${rodada.alvo}">📖 Rever a lição</a>` : ''}
         ${rodada.treino ? '<a class="btn grande" href="#treino" data-nova>🔄 Treinar de novo</a>' : ''}
+        ${rodada.relampago ? `<a class="btn grande" href="#relampago/${rodada.relampago}" data-nova>⚡ Mais um relâmpago</a>` : ''}
         <a class="btn sec" href="#inicio">🏠 Início</a>
       </div>
     </section>`;

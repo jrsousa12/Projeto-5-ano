@@ -1,5 +1,6 @@
 // Rodada de prática de um assunto (#praticar/id), revisão do dia (#revisar)
-// ou treino de contas (#treino: só questões sorteadas de Matemática).
+// treino de contas (#treino: só questões sorteadas de Matemática)
+// ou revisão-relâmpago da véspera (#relampago/materia: caderno de erros + 1 de cada assunto).
 import { esc, md } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
@@ -10,6 +11,8 @@ import { correta, porqueErrou, respostaCerta } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
 import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
 import { questoesSorteadas, assuntosSorteados } from '../motor/sorteio.js';
+import { montarRelampago } from '../motor/simulado.js';
+import { assuntosDaProva, gruposDe } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
@@ -39,11 +42,18 @@ function rodadaTreino(app, semente) {
   return { volta: '#treino', titulo: '🧮 Treino de contas', alvo: null, treino: true, itens, i: 0, acertos: 0, semente };
 }
 
-async function prepararRodada(app, alvo, treino) {
-  const volta = treino ? '#treino' : alvo ? `#praticar/${alvo}` : '#revisar';
+async function rodadaRelampago(app, mid, semente) {
+  const grupos = await gruposDe(assuntosDaProva(mid), semente);
+  const itens = montarRelampago(app.estado, grupos);
+  return { volta: `#relampago/${mid}`, titulo: `⚡ Relâmpago: ${materia(mid).nome}`, alvo: null, relampago: mid, itens, i: 0, acertos: 0, semente };
+}
+
+async function prepararRodada(app, alvo, treino, mid) {
+  const volta = mid ? `#relampago/${mid}` : treino ? '#treino' : alvo ? `#praticar/${alvo}` : '#revisar';
   const salva = lerRodada();
   if (salva && salva.volta === volta && salva.semente) return salva;
   const semente = Date.now();
+  if (mid) return rodadaRelampago(app, mid, semente);
   if (treino) return rodadaTreino(app, semente);
   if (alvo) {
     const a = await assunto(alvo);
@@ -55,12 +65,13 @@ async function prepararRodada(app, alvo, treino) {
   return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0, semente };
 }
 
-export async function telaPratica(app, alvo = null, treino = false) {
-  const m = treino ? materia('matematica') : alvo ? materiaDoAssunto(alvo) : null;
-  if (alvo && (!m || !disponivel(alvo))) { location.hash = '#inicio'; return; }
+// mid: matéria da revisão-relâmpago (rota #relampago/mid).
+export async function telaPratica(app, alvo = null, treino = false, mid = null) {
+  const m = mid ? materia(mid) : treino ? materia('matematica') : alvo ? materiaDoAssunto(alvo) : null;
+  if ((alvo && (!m || !disponivel(alvo))) || (mid && (!m || !assuntosDaProva(mid).length))) { location.hash = '#inicio'; return; }
   const cor = m ? `var(--${m.id})` : 'var(--revisar)';
-  const voltar = treino ? '#materia/matematica' : alvo ? `#assunto/${alvo}` : '#inicio';
-  const rodada = await prepararRodada(app, alvo, treino);
+  const voltar = mid ? `#materia/${mid}` : treino ? '#materia/matematica' : alvo ? `#assunto/${alvo}` : '#inicio';
+  const rodada = await prepararRodada(app, alvo, treino, mid);
   const mapa = await questoesDe(rodada.itens, rodada.semente);
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
 

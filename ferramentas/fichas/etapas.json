@@ -65,6 +65,13 @@
       "data": "03/12"
     },
     {
+      "n": "5.5",
+      "nome": "Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera",
+      "status": "feito",
+      "tipo": "codigo-novo",
+      "data": "04/12"
+    },
+    {
       "n": "6",
       "nome": "Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas",
       "status": "pendente",

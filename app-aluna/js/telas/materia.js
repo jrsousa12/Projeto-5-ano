@@ -2,6 +2,7 @@
 import { esc } from '../util/html.js';
 import { dataBonita } from '../util/datas.js';
 import { materia, disponivel, emRevisao } from '../conteudo.js';
+import { assuntosDaProva } from '../grupos.js';
 import { cabecalho, estrelas, construindo } from '../comum.js';
 
 export function telaMateria(app, id) {
@@ -27,6 +28,9 @@ export function telaMateria(app, id) {
     ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
     ${m.id === 'matematica' && m.assuntos.length ? `<a class="btn grande treino" href="#treino">🧮 Treino de contas
       <small>Números novos a cada vez!</small></a>` : ''}
+    ${assuntosDaProva(m.id).length ? `<div class="acoes-prova">
+      <a class="btn grande simulado-btn" href="#simulado/${m.id}">📝 Simulado<small>Como na prova, correção no fim</small></a>
+      <a class="btn grande relampago-btn" href="#relampago/${m.id}">⚡ Relâmpago<small>Revisão rápida da véspera</small></a></div>` : ''}
     ${m.assuntos.length ? secao('Assuntos da prova', daProva) + secao('📚 Para saber mais', extras, daProva.length) : construindo('esta matéria')}
     </section>`;
 }

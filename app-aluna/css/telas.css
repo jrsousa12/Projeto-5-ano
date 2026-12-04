@@ -85,3 +85,15 @@
 .lista-tarefa a { color: var(--texto); font-weight: 700; text-decoration: none; }
 .lista-tarefa li.feito a { color: var(--ok); }
 .enviar-relatorio { display: grid; gap: .5rem; margin: .8rem 0 1.2rem; }
+/* Simulado e revisão-relâmpago */
+.acoes-prova { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .4rem 0 1rem; }
+.acoes-prova .btn { flex-direction: column; gap: 0; font-size: 1.1rem; padding: .7rem .5rem; }
+.acoes-prova .btn small { font-weight: 600; opacity: .9; font-size: .78rem; }
+.cartao.relampago { background: #fff4d6; border-left-color: var(--amarelo); }
+.cartao.simulado-geral { border-left-color: var(--revisar); margin-top: 1.2rem; }
+.caixa-retorno.guardada { background: var(--papel); border: 3px solid var(--cor); text-align: center; }
+.por-assunto { list-style: none; padding: 0; margin: 0 0 1rem; }
+.por-assunto li { display: flex; gap: .5rem; align-items: center; justify-content: space-between; background: var(--papel); border-radius: var(--raio); padding: .6rem .8rem; margin: .4rem 0; box-shadow: var(--sombra); }
+.por-assunto li span { flex: 1; }
+.por-assunto li.fraco { border-left: 6px solid var(--erro); }
+.correcao-item { background: var(--papel); border-radius: var(--raio); padding: .8rem 1rem; margin: .6rem 0; box-shadow: var(--sombra); border-top: 6px solid var(--erro); }

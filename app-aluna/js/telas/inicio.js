@@ -3,6 +3,7 @@ import { esc } from '../util/html.js';
 import { hoje, diasEntre, dataBonita } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { listaMaterias, proximaProva, disponivel } from '../conteudo.js';
+import { assuntosDaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
@@ -32,8 +33,12 @@ function contagem() {
   const n = diasEntre(d, p.data);
   const nomes = p.materias.map((m) => m.nome).join(' e ');
   const quando = n === 0 ? '<strong>É hoje!</strong> Boa prova! 🍀' : n === 1 ? '<strong>É amanhã!</strong>' : `Faltam <strong>${n} dias</strong>`;
+  // Na véspera e no dia da prova: atalho para a revisão-relâmpago de cada matéria.
+  const relampago = n <= 1 ? p.materias.filter((m) => assuntosDaProva(m.id).length).map((m) =>
+    `<a class="cartao relampago" href="#relampago/${m.id}">⚡ <strong>Revisão-relâmpago</strong><br>
+    <span>${esc(m.nome)}: seus erros + uma questão de cada assunto</span></a>`).join('') : '';
   return `<a class="cartao contagem" href="#materia/${p.materias[0].id}">📅 ${quando}<br>
-    <span>Prova de ${esc(nomes)} (${dataBonita(p.data)})</span></a>`;
+    <span>Prova de ${esc(nomes)} (${dataBonita(p.data)})</span></a>${relampago}`;
 }
 
 function progressoMateria(m, estado) {
@@ -67,5 +72,7 @@ export function telaInicio(app) {
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
     <h2 class="titulo-secao">Matérias</h2>
-    <div class="grade-materias">${cartoes}</div></section>`;
+    <div class="grade-materias">${cartoes}</div>
+    ${assuntosDaProva('geral').length ? `<a class="cartao simulado-geral" href="#simulado/geral">📝 <strong>Simulado geral</strong><br>
+    <span>20 questões de todas as matérias da prova</span></a>` : ''}</section>`;
 }

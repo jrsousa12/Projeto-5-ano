@@ -8,6 +8,7 @@ import { telaPratica } from './telas/pratica.js';
 import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
 import { telaTarefas } from './telas/tarefas.js';
+import { telaSimulado } from './telas/simulado.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
@@ -25,6 +26,8 @@ const ROTAS = {
   praticar: telaPratica,
   revisar: (app) => telaPratica(app, null),
   treino: (app) => telaPratica(app, null, true),
+  relampago: (app, mid) => telaPratica(app, null, false, mid),
+  simulado: telaSimulado,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,

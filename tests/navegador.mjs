@@ -14,6 +14,10 @@ const totalLP = MATERIAS.find((m) => m.id === 'portugues').assuntos.length;
 const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
 const INDICE = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
 const ids = (m) => MATERIAS.find((x) => x.id === m).assuntos.map((a) => a.id);
+// Todas as questões de Português (para responder o simulado e a revisão-relâmpago).
+const lerAssunto = (id) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/portugues/${id}.json`, import.meta.url)));
+const assuntosLP = ids('portugues').filter((id) => INDICE[id]?.revisada).length;
+const questoesLP = new Map(ids('portugues').filter((id) => INDICE[id]?.revisada).flatMap((id) => lerAssunto(id).questoes.map((q) => [q.id, q])));
 
 let falhas = 0;
 const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
@@ -27,6 +31,9 @@ const errosConsole = [];
 p.on('pageerror', (e) => errosConsole.push(e.message));
 p.on('console', (m) => { if (m.type() === 'error') errosConsole.push(m.text()); });
 
+// Texto exato da opção (escapa parênteses, ponto de interrogação etc.).
+const exato = (t) => new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
+
 async function responder(q, certo) {
   const area = p.locator('.area-resposta');
   if (q.tipo === 'vf') {
@@ -37,13 +44,13 @@ async function responder(q, certo) {
   } else if (q.tipo === 'ligar') {
     const pares = certo ? q.pares : q.pares.map(([e], i) => [e, q.pares[(i + 1) % q.pares.length][1]]);
     for (const [e, d] of pares) {
-      await area.locator('[data-l="e"]', { hasText: new RegExp(`^${e}$`) }).click();
-      await area.locator('[data-l="d"]', { hasText: new RegExp(`^${d}$`) }).click();
+      await area.locator('[data-l="e"]', { hasText: exato(e) }).click();
+      await area.locator('[data-l="d"]', { hasText: exato(d) }).click();
     }
     await area.getByRole('button', { name: 'Conferir' }).click();
   } else if (q.tipo === 'ordenar') {
     const ordem = certo ? q.itens : [...q.itens].reverse();
-    for (const t of ordem) await area.locator('.opcao', { hasText: new RegExp(`^${t}$`) }).click();
+    for (const t of ordem) await area.locator('.opcao', { hasText: exato(t) }).click();
     await area.getByRole('button', { name: 'Conferir' }).click();
   }
 }
@@ -149,6 +156,40 @@ try {
   const rt = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
   conferir(rt?.treino && rt.itens.length === 10 && rt.itens.every((x) => x.id.includes('-qs-'))
     && new Set(rt.itens.map((x) => x.assunto)).size > 1, 'treino de contas com 10 sorteadas de vários assuntos');
+  await p.evaluate(() => localStorage.removeItem('clau-rodada'));
+
+  // Simulado (etapa 6): 20 questões de vários assuntos, sem correção na hora; correção no fim.
+  await p.goto(`${srv.url}/app-aluna/#inicio`);
+  conferir(await p.locator('.cartao.simulado-geral').isVisible(), 'início mostra o simulado geral');
+  await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
+  await p.getByRole('link', { name: /Simulado/ }).click();
+  for (let n = 0; n < 20; n++) {
+    await p.waitForSelector('.area-resposta');
+    const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+    const q = questoesLP.get(r?.itens[r.i]?.id);
+    if (!q) { conferir(false, `simulado: questão desconhecida (${r?.itens[r.i]?.id})`); break; }
+    if (n === 0) conferir(r.itens.length === 20 && new Set(r.itens.map((x) => x.assunto)).size === assuntosLP, 'simulado com 20 questões de todos os assuntos');
+    if (n === 0) await foto(p, '11-simulado-questao');
+    await responder(q, n !== 0);
+    await p.waitForSelector('.caixa-retorno.guardada');
+    if (n === 0) conferir(await p.locator('.opcao.certa, .opcao.errada, .caixa-retorno.erro').count() === 0, 'simulado não mostra se acertou');
+    await p.locator('.proxima').click();
+  }
+  await p.waitForSelector('.simulado-fim');
+  conferir((await p.locator('.nota-grande').innerText()) === '19 de 20', 'correção do simulado: 19 de 20');
+  conferir(await p.locator('.correcao-item').count() === 1, 'correção mostra a questão errada');
+  conferir(await p.locator('.por-assunto li').count() > 1, 'acerto por assunto no fim do simulado');
+  await foto(p, '12-simulado-correcao');
+
+  // Revisão-relâmpago: o erro do simulado + 1 questão de cada assunto que faltou.
+  await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
+  await p.getByRole('link', { name: /Relâmpago/ }).click();
+  await p.waitForSelector('.area-resposta');
+  await foto(p, '13-relampago');
+  const rr = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+  const cad = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('clau-v1')).caderno));
+  conferir(rr?.relampago === 'portugues' && new Set(rr.itens.map((x) => x.assunto)).size === assuntosLP
+    && cad.every((id) => !questoesLP.has(id) || rr.itens.some((x) => x.id === id)), 'relâmpago com o caderno de erros + 1 de cada assunto');
   await p.evaluate(() => localStorage.removeItem('clau-rodada'));
 
   await p.goto(`${srv.url}/app-aluna/?previa=0#materia/portugues`);

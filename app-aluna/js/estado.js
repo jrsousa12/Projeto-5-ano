@@ -6,7 +6,7 @@ export function base() {
     nome: '',
     ajustes: { letra: 1, sons: true, vozAuto: false },
     assuntos: {}, questoes: {}, caderno: {}, habilidades: {}, medalhas: {},
-    dias: [], historico: [], tarefas: {},
+    dias: [], historico: [], tarefas: {}, simulados: [],
     seqAcertos: 0, maiorSeq: 0, cadernoLimpos: 0, revisoes: 0, impressoes: 0,
   };
 }

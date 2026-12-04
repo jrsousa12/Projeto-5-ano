@@ -4,6 +4,7 @@
 - **Questões**: um tipo por arquivo em `js/questoes/`; resposta certa só pela regra única `corrigir.js`.
 - **Motores** (`js/motor/`): revisão espaçada, sessão/prática, estrelas, medalhas, tarefas, relatório.
 - **Matemática sorteada**: motor `sorteio.js` + contas e erros típicos `contas-sorteadas.js` + situações `modelos-matematica.js` (**calibrar aqui**, não no motor).
+- **Simulado e relâmpago**: motor `motor/simulado.js` (montar e resumo) + `grupos.js` (questões por assunto); telas `telas/simulado.js` (+ `simulado-correcao.js`); relâmpago usa `telas/pratica.js` (`#relampago/materia`). Histórico em `estado.simulados`.
 - **Progresso**: `localStorage` `clau-v1`; campo novo entra em `base()` de `js/estado.js` (o `carregar()` mescla). Rodada em andamento: `clau-rodada`.
 - **Links**: relatório (aluna → professor, `#r=`) e tarefa (professor → aluna, `#t=`) em `js/util/link.js`; o painel reaproveita estes módulos.
 - **Ilustrações**: `js/ilustracoes/` (kit de peças em `kit.js`). Ícones da Clau: `js/clau.js` → `node ferramentas/icones.js`.

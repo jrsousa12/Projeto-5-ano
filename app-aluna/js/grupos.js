@@ -1,0 +1,19 @@
+// Questões agrupadas por assunto, para o simulado e a revisão-relâmpago.
+import { listaMaterias, materia, assunto, disponivel } from './conteudo.js';
+import { questoesSorteadas } from './motor/sorteio.js';
+
+// Assuntos da prova liberados de uma matéria, ou de todas ('geral').
+export function assuntosDaProva(mid) {
+  const ms = mid === 'geral' ? listaMaterias().filter((m) => m.prova) : [materia(mid)].filter(Boolean);
+  return ms.flatMap((m) => m.assuntos).filter((a) => a.prova !== false && disponivel(a.id)).map((a) => a.id);
+}
+
+// [{ aid, questoes }] com as questões escritas + as sorteadas (mesma semente = mesmos números).
+export async function gruposDe(aids, semente) {
+  return Promise.all(aids.map(async (aid) => {
+    const a = await assunto(aid);
+    return { aid, questoes: [...a.questoes, ...questoesSorteadas(aid, { semente })] };
+  }));
+}
+
+export const nomeDoAlvo = (mid) => (mid === 'geral' ? 'Todas as matérias' : materia(mid)?.nome || '');
