@@ -157,7 +157,9 @@ self.addEventListener('activate', (ev) => {
 
 self.addEventListener('fetch', (ev) => {
   if (ev.request.method !== 'GET' || new URL(ev.request.url).origin !== location.origin) return;
-  ev.respondWith(fetch(ev.request)
+  // cache: 'no-cache' → sempre pergunta ao servidor se o arquivo mudou (sem isso, o navegador
+  // reaproveitava a cópia antiga por até 10 minutos depois de publicar uma correção).
+  ev.respondWith(fetch(ev.request, { cache: 'no-cache' })
     .then((r) => {
       if (r.ok) { const copia = r.clone(); caches.open(VERSAO).then((c) => c.put(ev.request, copia)); }
       return r;

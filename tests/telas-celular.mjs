@@ -1,6 +1,6 @@
 // Varredura de tela de celular (390 px): nenhuma tela pode "vazar" para o lado (rolagem horizontal)
 // nem mostrar ** do negrito. Passa por início, perfil, cada matéria, cada passo de cada lição,
-// TODAS as questões (montadas + correção com a explicação), cartões, memória e jogos.
+// TODAS as questões (montadas + correção com a explicação), cartões, memória, jogos e o relâmpago de cada matéria.
 // Uso: node tests/telas-celular.mjs   (FOTOS=pasta salva captura de cada problema)
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
@@ -35,6 +35,19 @@ async function conferir(onde) {
     problemas.push(`${onde}: ${falhas.join(', ')}`);
     if (FOTOS) await p.screenshot({ path: `${FOTOS}/${problemas.length}.png`, fullPage: true });
   }
+}
+// Responde qualquer coisa (quase sempre errado) em qualquer tipo de questão.
+async function errar() {
+  const area = p.locator('.area-resposta');
+  if (await area.locator('.ligar').count()) {
+    const e = area.locator('[data-l="e"]');
+    const d = area.locator('[data-l="d"]');
+    for (let i = 0; i < await e.count(); i++) { await e.nth(i).click(); await d.nth(i).click(); }
+    await area.getByRole('button', { name: 'Conferir' }).click();
+  } else if (await area.locator('.fila').count()) {
+    while (await area.locator('.opcoes .opcao').count()) await area.locator('.opcoes .opcao').first().click();
+    await area.getByRole('button', { name: 'Conferir' }).click();
+  } else await area.locator('.opcao').last().click();
 }
 const abrir = async (h, sel) => { await p.goto(`${srv.url}/app-aluna/?previa=0#${h}`); await p.waitForSelector(sel); };
 
@@ -87,6 +100,17 @@ try {
     await conferir(`jogo ${j.id}`);
   }
   await abrir('memoria/animais', '.carta'); await conferir('memória dos animais');
+  // Relâmpago de verdade (questões escritas + sorteadas, "Reveja" e "porquê"), errando de propósito.
+  for (const m of MATERIAS.filter((x) => x.prova)) {
+    await abrir(`relampago/${m.id}`, '.area-resposta');
+    for (let n = 0; n < 40 && !(await p.locator('.resultado').count()); n++) {
+      await errar();
+      await p.waitForSelector('.caixa-retorno');
+      await conferir(`relâmpago ${m.id}, questão ${n + 1} (correção)`);
+      await p.locator('.proxima').click();
+      await p.waitForSelector('.area-resposta, .resultado');
+    }
+  }
 } catch (err) {
   problemas.push(`parou com erro: ${err.message.split('\n')[0]}`);
 } finally {

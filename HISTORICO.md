@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 23a27a0 -->
+<!-- ultimo-commit: 33e1693 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -94,6 +94,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js) — Dono testou no celular: missão encurtada ~40% (6 cartões, 3 questões, meta de 6; passos lado a lado); corrigido o texto que vazava para o lado na explicação (relâmpago, prática, simulado) e os ** à mostra em ligar, ordenar, alternativas, resposta certa e gabarito do painel; teste novo tests/telas-celular.mjs varre todas as telas e as 800 questões em 390 px
 - 📦 `92e91c4` Registra no histórico o commit da etapa 6
 - 📦 `23a27a0` Missão do dia mais curta e telas do celular corrigidas (explicação vazando e ** à mostra)
+- 🔧 Relâmpago ainda vazando no celular do dono: nos testes (390, 352 e 320 px, letra até Enorme) nada vaza com a versão nova; provável cópia antiga guardada no celular. O app agora sempre confere com o servidor se o arquivo mudou (sw.js: cache no-cache); varredura de celular passa também pelo relâmpago real de cada matéria, errando cada questão
+- 📦 `33e1693` Registra no histórico o commit das correções do celular
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
