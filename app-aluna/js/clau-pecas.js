@@ -66,7 +66,7 @@ const LACO = `<path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="${COR
 export const ACESSORIOS = {
   laco: { nome: 'Laço', desenho: LACO },
   oculos: { nome: 'Óculos', medalha: 'leitora', desenho: `${LACO}<g fill="none" stroke="#222" stroke-width="3"><circle cx="46" cy="50" r="14.5"/><circle cx="74" cy="50" r="14.5"/><path d="M60.5 50 h-1"/></g>` },
-  capelo: { nome: 'Capelo', medalha: 'tres-estrelas', desenho: `<path d="M28 26 l32 -14 l32 14 l-32 14 z" fill="#222"/><path d="M44 34 v10 q16 8 32 0 v-10" fill="#333"/><path d="M60 26 L90 28 v14" fill="none" stroke="${COR.ouro}" stroke-width="2.5"/><circle cx="90" cy="44" r="3" fill="${COR.ouro}"/>` },
+  capelo: { nome: 'Capelo', medalha: 'tres-estrelas', desenho: `<path d="M41 22 v9 q19 7 38 0 v-9 z" fill="#2a2a33"/><path d="M26 19 l34 -12 l34 12 l-34 12 z" fill="#222" stroke="#444" stroke-width="1" stroke-linejoin="round"/><path d="M60 19 L88 22 v11" fill="none" stroke="${COR.ouro}" stroke-width="2.5"/><circle cx="88" cy="35" r="3" fill="${COR.ouro}"/>` },
   coroa: { nome: 'Coroa', medalha: 'cinco-assuntos', desenho: `<path d="M38 32 l4 -18 l9 9 l9 -14 l9 14 l9 -9 l4 18 z" fill="${COR.ouro}" stroke="#d29a12" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="24" r="2.5" fill="${COR.laco}"/>` },
   faixa: { nome: 'Faixa de campeã', medalha: 'dez-seguidos', desenho: `<path d="M32 34 q28 -12 56 0" fill="none" stroke="#e8433b" stroke-width="6"/><path d="M88 34 l10 -4 l-2 10 z M88 34 l10 8 l-6 4 z" fill="#e8433b"/>` },
 };
