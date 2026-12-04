@@ -1,0 +1,39 @@
+/* Laboratório de medidas (#medidas): régua, balança, jarra, termômetro e relógio (telas/medidas-desenhos.js) */
+.med-nome { text-align: center; font-weight: 800; color: var(--cor); margin: .2rem 0; }
+.med-instrumento { display: flex; flex-direction: column; align-items: center; margin: .4rem 0 .6rem; padding: .6rem;
+  background: var(--papel); border: 2px solid var(--linha); border-radius: var(--raio); }
+.med-svg { width: 100%; max-width: 380px; height: auto; }
+.med-jarra { max-width: 240px; }
+.med-termo { max-width: 160px; }
+.med-relogio, .med-balanca { max-width: 260px; }
+.med-corpo { fill: var(--med-corpo); stroke: var(--med-traco); stroke-width: 2; }
+.med-risco { stroke: var(--med-traco); stroke-width: 1.4; }
+.med-num { fill: var(--texto); font: 700 14px var(--fonte); }
+.med-num.pequeno { font-size: 12px; }
+.med-num.grande { font-size: 17px; }
+.med-unid { fill: var(--suave); font: 700 12px var(--fonte); }
+.med-fita { fill: var(--amarelo); stroke: var(--med-traco); stroke-width: 1.5; }
+.med-guia { stroke: var(--erro); stroke-width: 2; stroke-dasharray: 4 3; }
+.med-vidro, .med-alca { fill: none; stroke: var(--med-traco); stroke-width: 4; stroke-linejoin: round; }
+.med-agua { fill: var(--med-agua); transition: y .25s, height .25s; }
+.med-tubo { fill: var(--med-corpo); stroke: var(--med-traco); stroke-width: 2; }
+.med-bulbo, .med-mercurio { fill: var(--med-termo); }
+.med-mercurio { transition: y .2s, height .2s; }
+.med-hora, .med-minuto { stroke: var(--med-traco); stroke-linecap: round; }
+.med-hora { stroke-width: 7; }
+.med-minuto { stroke-width: 4; stroke: var(--matematica); }
+.med-centro { fill: var(--med-traco); }
+.med-braco { stroke: var(--med-traco); stroke-width: 5; stroke-linecap: round; }
+.med-prato { fill: none; stroke: var(--med-traco); stroke-width: 2; }
+.med-controles { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; max-width: 340px; margin: 0 auto .8rem; }
+.med-controles .med-peso { width: 100%; }
+.med-botao { width: 100%; }
+.med-prato-pesos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem; width: 100%;
+  min-height: 3.4rem; margin-top: .4rem; padding: .4rem; border: 3px dashed var(--linha); border-radius: 12px; background: var(--bege); }
+.med-vazio { color: var(--suave); font-size: .9rem; text-align: center; }
+.med-peso { font: inherit; font-weight: 800; cursor: pointer; padding: .55rem .7rem; border-radius: 10px 10px 6px 6px;
+  background: var(--med-peso); color: var(--med-peso-texto); border: 2px solid var(--med-traco); }
+.med-peso.grande { padding: .7rem .9rem; }
+.med-peso:disabled { cursor: default; opacity: .75; }
+.med-area.certa .med-instrumento { border-color: var(--ok); background: var(--ok-fundo); }
+.med-area.errada .med-instrumento { border-color: var(--erro); background: var(--erro-fundo); }

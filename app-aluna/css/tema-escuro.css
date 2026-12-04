@@ -24,6 +24,12 @@
   --cedula-texto: #e2f5e8;
   --moeda: #8a7330;
   --moeda-texto: #fff3cf;
+  --med-corpo: #3b3a33;
+  --med-traco: #d8dbe8;
+  --med-agua: #3d86b8;
+  --med-termo: #f0645c;
+  --med-peso: #5b6275;
+  --med-peso-texto: #f2f3f8;
   --sombra: 0 3px 0 rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .25);
 }
 /* Texto na cor da matéria: um pouco mais claro para ler bem no fundo escuro. */

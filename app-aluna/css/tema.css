@@ -32,6 +32,12 @@
   --cedula-texto: #1e3d2a;
   --moeda: #f1d27a;
   --moeda-texto: #5a4300;
+  --med-corpo: #fdf3d8;          /* Laboratório de medidas */
+  --med-traco: #3a3a4a;
+  --med-agua: #7cc3ee;
+  --med-termo: #e0473f;
+  --med-peso: #c9ced9;
+  --med-peso-texto: #2a2a3a;
 
   --escala: 1;
   --raio: 18px;

@@ -1,11 +1,4 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": [
-    {
-      "id": "pmx9dhcmx",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática)"
-    }
-  ]
+  "pendencias": []
 }

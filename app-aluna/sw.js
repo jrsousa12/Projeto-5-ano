@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-543baaeab9';
+const VERSAO = 'clau-aluna-9b5614a87d';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -38,6 +38,7 @@ const ARQUIVOS = [
   './css/ilustracoes.css',
   './css/imprimir.css',
   './css/jogos.css',
+  './css/medidas.css',
   './css/questao.css',
   './css/telas-grandes.css',
   './css/telas.css',
@@ -139,6 +140,7 @@ const ARQUIVOS = [
   './js/motor/jogos.js',
   './js/motor/loja.js',
   './js/motor/medalhas.js',
+  './js/motor/medidas.js',
   './js/motor/memoria.js',
   './js/motor/mercadinho.js',
   './js/motor/missao.js',
@@ -186,6 +188,8 @@ const ARQUIVOS = [
   './js/telas/jogo.js',
   './js/telas/jogos-matematica.js',
   './js/telas/materia.js',
+  './js/telas/medidas-desenhos.js',
+  './js/telas/medidas.js',
   './js/telas/memoria.js',
   './js/telas/mercadinho.js',
   './js/telas/monte-palavra.js',

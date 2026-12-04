@@ -17,6 +17,7 @@ const EXTRAS = {
     { href: '#loja', texto: '🛍️ Loja da porcentagem', precisa: ['ma-porcentagem'] },
     { href: '#ordem/fracoes', texto: '🚂 Trem das frações', precisa: ['ma-comparar-fracoes'] },
     { href: '#mercadinho', texto: '🛒 Mercadinho da Clau', precisa: ['ma-quatro-operacoes'] },
+    { href: '#medidas', texto: '🔬 Laboratório de medidas', precisa: ['ma-medidas'] },
   ],
   historia: [{ href: '#ordem/fatos', texto: '📜 Ordem dos fatos', precisa: ['hi-constituicao'] }],
   geografia: [{ href: '#climas', texto: '🗺️ Mapa dos climas', precisa: ['ge-climas-brasil'] },
