@@ -28,7 +28,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`
   - **Matemática**: conferidor de contas `node ferramentas/conferir-contas.js [id]` (recalcula contas dos textos e gabaritos; já roda no `validar`/`ciclo`/relatório) · números sorteados: ver `app-aluna/CLAUDE.md` · amostra para o dono ler: `node ferramentas/amostra-sorteio.js [n]` → `relatorios/amostra-sorteio.md`
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (PIN, relatório `#r=`, tarefas `#t=`, exercícios para imprimir; reaproveita `app-aluna/js`) · `ferramentas/` motores · `tests/`.
-- **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
+- **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js` e do `painel-professor/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
 - **Publicar no `main` (autorização permanente do dono, 04/12/2026)**: sempre que for preciso subir ao `main`, subir sem perguntar (`git push origin HEAD:main`, depois do `preparar` verde).
 - **Regra de ouro do dono**: **só escrever código quando o dono autorizar** (decisão de 02/12/2026). Planejar e documentar pode; código, não.
 - **Convenções**:

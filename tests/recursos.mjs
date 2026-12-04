@@ -1,5 +1,6 @@
 // Teste no navegador dos recursos de 04/12: desafio contra o relógio (relógio adiantado), atividades em casa,
-// editor de questões do professor (esconder, criar, modelo, link #e=) e planilhas do painel.
+// editor de questões do professor (esconder, criar, modelo, link #e=), planilhas do painel,
+// colar o link do relatório e o painel instalável (manifesto e abre sem internet).
 // Uso: node tests/recursos.mjs (FOTOS=pasta salva capturas)
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
@@ -111,6 +112,28 @@ try {
   conferir(csv.startsWith('﻿Aluna;') && csv.includes('Ana;') && csv.includes('A Constituição Federal'), 'planilha das notas baixada');
   const [baixa2] = await Promise.all([prof.waitForEvent('download'), prof.getByRole('button', { name: '📊 Planilha das habilidades' }).click()]);
   conferir(readFileSync(await baixa2.path(), 'utf8').includes('EF05HI'), 'planilha das habilidades baixada');
+
+  // Colar o link do relatório (painel instalado no iPhone não recebe o link direto).
+  prof.once('dialog', (d) => d.accept(linkRel));
+  await prof.locator('.sobre summary').click();
+  await prof.locator('#colar-relatorio').click();
+  await prof.waitForSelector('.relatorio');
+  conferir((await prof.locator('.topo h1').innerText()).includes('Ana'), 'colar o link do relatório abre o relatório');
+
+  // Painel como aplicativo: manifesto e abre sem internet (service worker ligado).
+  const ctxOff = await nav.newContext({ viewport: { width: 390, height: 844 } });
+  const off = await ctxOff.newPage();
+  off.on('pageerror', (e) => erros.push(e.message));
+  await off.goto(`${srv.url}/painel-professor/`);
+  const man = await off.evaluate(async () => (await fetch(document.querySelector('link[rel="manifest"]').href)).json());
+  conferir(man.short_name === 'Painel Clau' && man.display === 'standalone', 'painel tem manifesto de aplicativo');
+  await off.evaluate(() => navigator.serviceWorker.ready);
+  await off.reload();
+  await off.waitForSelector('#pin');
+  await ctxOff.setOffline(true);
+  await off.reload();
+  conferir(await off.waitForSelector('#pin', { timeout: 5000 }).then(() => true, () => false), 'painel abre sem internet');
+  await ctxOff.close();
   conferir(erros.length === 0, `sem erros no console${erros.length ? `: ${erros.slice(0, 3).join(' | ')}` : ''}`);
 } catch (err) {
   conferir(false, `parou com erro: ${err.message.split('\n')[0]}`);

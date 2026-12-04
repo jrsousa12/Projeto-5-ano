@@ -1,9 +1,13 @@
-// Gera a lista ARQUIVOS e a VERSAO (impressão digital do app) no app-aluna/sw.js.
+// Gera a lista ARQUIVOS e a VERSAO (impressão digital) dos service workers:
+// app-aluna/sw.js (arquivos do app) e painel-professor/sw.js (arquivos do painel + os do app que ele reaproveita).
 // Uso: node ferramentas/offline.js [--conferir]
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { createHash } from 'node:crypto';
-import { APP } from './lib/arquivos.js';
+import { APP, RAIZ } from './lib/arquivos.js';
+
+const PAINEL = join(RAIZ, 'painel-professor');
+const fora = (p) => p.endsWith('sw.js') || p.endsWith('.svg~') || p.endsWith('CLAUDE.md');
 
 function listar(pasta) {
   return readdirSync(pasta).flatMap((f) => {
@@ -12,13 +16,16 @@ function listar(pasta) {
   });
 }
 
-export function gerarOffline(conferir = false) {
-  const swCaminho = join(APP, 'sw.js');
-  const arquivos = listar(APP).filter((p) => !p.endsWith('sw.js') && !p.endsWith('.svg~')).map((p) => relative(APP, p).split('\\').join('/')).sort();
+// fontes: pastas cujos arquivos entram na lista, com o caminho visto a partir da pasta do sw.js.
+function gerarSw(pastaSw, prefixo, fontes, conferir) {
+  const swCaminho = join(pastaSw, 'sw.js');
+  const arquivos = fontes.flatMap((pasta) => listar(pasta).filter((p) => !fora(p)))
+    .map((p) => ({ p, url: relative(pastaSw, p).split('\\').join('/') }))
+    .sort((a, b) => a.url.localeCompare(b.url));
   const hash = createHash('sha256');
-  arquivos.forEach((a) => hash.update(a).update(readFileSync(join(APP, a))));
-  const versao = `clau-aluna-${hash.digest('hex').slice(0, 10)}`;
-  const lista = ['./', ...arquivos.map((a) => `./${a}`)];
+  arquivos.forEach((a) => hash.update(a.url).update(readFileSync(a.p)));
+  const versao = `${prefixo}${hash.digest('hex').slice(0, 10)}`;
+  const lista = ['./', ...arquivos.map((a) => (a.url.startsWith('..') ? a.url : `./${a.url}`))];
   const sw = readFileSync(swCaminho, 'utf8');
   const novo = sw
     .replace(/const VERSAO = '[^']*';/, `const VERSAO = '${versao}';`)
@@ -29,8 +36,15 @@ export function gerarOffline(conferir = false) {
   return { ok: true, versao, total: lista.length };
 }
 
+export function gerarOffline(conferir = false) {
+  const aluna = gerarSw(APP, 'clau-aluna-', [APP], conferir);
+  // O painel usa js, css, ícones e conteúdo do app da aluna (não a página nem o manifesto dela).
+  const painel = gerarSw(PAINEL, 'clau-painel-', [PAINEL, ...['js', 'css', 'icons', 'conteudo', 'img'].map((p) => join(APP, p))], conferir);
+  return { ok: aluna.ok && painel.ok, total: aluna.total, painel: painel.total, versao: aluna.versao };
+}
+
 if (process.argv[1]?.endsWith('offline.js')) {
   const r = gerarOffline(process.argv.includes('--conferir'));
-  console.log(r.ok ? `Offline OK: ${r.total} arquivos, ${r.versao}` : 'sw.js desatualizado: rode node ferramentas/offline.js');
+  console.log(r.ok ? `Offline OK: app ${r.total} arquivos, painel ${r.painel}` : 'sw.js desatualizado: rode node ferramentas/offline.js');
   process.exit(r.ok ? 0 : 1);
 }

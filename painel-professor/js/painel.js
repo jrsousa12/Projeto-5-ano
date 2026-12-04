@@ -12,6 +12,8 @@ import { decodificar } from '../../app-aluna/js/util/link.js';
 import { relatorioValido } from '../../app-aluna/js/motor/relatorio.js';
 import { toast } from '../../app-aluna/js/comum.js';
 import { esc } from '../../app-aluna/js/util/html.js';
+import { registrarSW } from '../../app-aluna/js/pwa.js';
+import { iniciarFaixaInstalar } from '../../app-aluna/js/faixa-instalar.js';
 
 const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, exercicios: telaExercicios, questoes: telaQuestoes };
 const PENDENTE = 'clau-painel-relatorio';
@@ -59,4 +61,11 @@ window.addEventListener('hashchange', () => { painel.rotear(); window.scrollTo({
     return;
   }
   painel.rotear();
+  registrarSW();
+  iniciarFaixaInstalar({
+    chave: 'clau-painel-instalar-dispensa',
+    android: '<b>Instale o painel</b> como aplicativo: abre mais rápido, até sem internet!',
+    ios: '<b>Instale o painel!</b> Toque em <b>Compartilhar</b> ⬆️ e depois em <b>"Adicionar à Tela de Início"</b>.',
+    pronto: 'Painel instalado! Procure o “Painel Clau” na tela inicial. 👨‍🏫',
+  });
 })();

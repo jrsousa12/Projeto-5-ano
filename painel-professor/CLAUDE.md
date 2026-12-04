@@ -6,6 +6,7 @@
 - **Relatório** chega por link `#r=`; **tarefa** sai por link `#t=` (formato em `app-aluna/js/util/link.js`).
 - **Editar questões** (`#questoes`, `telas/questoes.js` + `questao-form.js`): esconder, criar (múltipla ou V/F), usar como modelo; fica em `dados.ajustes` e vai às alunas por link `#e=` (regras em `app-aluna/js/motor/ajustes-professor.js`). `conteudo.assunto()` já aplica os ajustes (exercícios para imprimir); `assuntoOriginal()` é o arquivo puro.
 - **Planilhas** (`js/planilha.js`): CSV com `;` das notas por assunto e das habilidades, botões no início.
+- **Aplicativo instalável** (04/12, dono): `manifest.json` + `sw.js` ("rede primeiro"; `ARQUIVOS`/`VERSAO` **gerados** por `ferramentas/offline.js`, com os js/css/ícones/conteúdo do app da aluna). Registro e faixa "Instalar" reaproveitam `app-aluna/js/pwa.js` e `faixa-instalar.js` (com textos próprios). No iPhone o app instalado tem armazenamento separado do Safari: botão "📥 Colar o link do relatório" no início.
 - **Reaproveita** `app-aluna/js` (conteúdo, motores, questões); não copiar código de lá.
 - **Privacidade**: só o primeiro nome da aluna; nada de nomes, contatos ou escola no repositório.
 - **Testes**: `node tests/painel.mjs`.

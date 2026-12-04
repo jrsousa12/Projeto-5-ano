@@ -18,7 +18,7 @@ const v = validarTudo();
 v.erros.slice(0, 10).forEach((x) => console.log(`   ❌ ${x}`));
 passo('Conteúdo', !v.erros.length, `${v.total} assunto(s), ${v.questoes} questões, ${v.avisos.length} aviso(s)`);
 const off = gerarOffline(conferir);
-passo('Lista offline (sw.js)', off.ok, `${off.total} arquivos`);
+passo('Lista offline (sw.js)', off.ok, `app ${off.total} arquivos · painel ${off.painel}`);
 
 // Situação do PLANO.md muda com a data: só é gerada fora do --conferir (o GitHub não falha por isso).
 if (!conferir) {
