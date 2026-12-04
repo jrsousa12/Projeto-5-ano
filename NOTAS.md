@@ -1,12 +1,8 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa (ler primeiro)
-**Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8)**
-- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
-- Conferência de 03/12/2026: hoje o preparar roda tudo; ganho pequeno (testes rápidos < 1 s), só o navegador é lento. Depois da prova de 08/12.
-
-_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
+## 👉 Próxima tarefa
+Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.

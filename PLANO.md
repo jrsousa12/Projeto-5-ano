@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8)
+- Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

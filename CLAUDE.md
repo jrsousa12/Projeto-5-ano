@@ -1,8 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8) — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
-> Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
+> 👉 **Próxima tarefa**: nenhuma pendência registrada (ver `PLANO.md`).
 <!-- PROXIMA:FIM -->
 
 Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obrigatório. Comando: `/protocolo-token` (`.claude/skills/protocolo-token/`, cópia integral da plataforma de Física).
@@ -17,6 +16,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Servidor local: `npm start` → http://localhost:8080 (aluna em `/app-aluna/`; `?previa=1` mostra assuntos ainda não revisados, `?previa=0` desliga)
   - **Antes de cada commit**: `node ferramentas/preparar.js` (índice, lista offline, validação, testes dos motores e de navegador). `--conferir` não muda arquivos (é o que o GitHub roda); `--sem-navegador` pula o Chromium.
   - Testes rápidos: `npm test` (motores e conteúdo, < 1 s) · navegador: `node tests/navegador.mjs` (`FOTOS=pasta` salva capturas)
+  - **Testes seletivos** (no meio da tarefa): `node ferramentas/testes-ligados.js` roda só os testes ligados ao que mudou (mapa em `ferramentas/fichas/mapa-testes.json`; `--mostrar` só lista; `--desde <ref>`). Teste novo entra no mapa na hora. Suíte completa: `preparar.js`
   - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md`; **em lote**: `--lote [id1,id2,id3]` (sem ids: os 3 próximos sem conteúdo) → `roteiros/lotes/lote-N.md`
   - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` aceita 1 ou vários assuntos; descobre onde cada um se encaixa, conserta erros repetidos (lacuna com 2 `___`, `ligar` repetido, `porque` faltando, ids), valida, grava só o novo, relatório, preparar, NOTAS, commit, push e gera o próximo lote. `--analisar` (só diagnóstico), `--substituir`, `--sem-push`
   - **Gancho captura-gemini** (`.claude/hooks/captura-gemini.mjs`): o dono cola a resposta do Gemini na conversa → o texto vai para `roteiros/respostas/` (fora do Git) com o diagnóstico. **Nunca reescrever o JSON à mão**: rodar o `ciclo.js` no arquivo indicado

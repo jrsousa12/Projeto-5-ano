@@ -1,13 +1,4 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": [
-    {
-      "id": "pmx84vddk",
-      "tipo": "planejamento",
-      "detalhes": [
-        "Conferência de 03/12/2026: hoje o preparar roda tudo; ganho pequeno (testes rápidos < 1 s), só o navegador é lento. Depois da prova de 08/12."
-      ],
-      "texto": "Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8)"
-    }
-  ]
+  "pendencias": []
 }

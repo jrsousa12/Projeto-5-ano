@@ -3,12 +3,14 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 5eddb93 -->
+<!-- ultimo-commit: db37d1f -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
 - ✅ Resolvido: Protocolo-token: criar CLAUDE.md curtos nas pastas app-aluna/, ferramentas/ e painel-professor/ (seção 2), quando o da raiz crescer — CLAUDE.md curtos criados em app-aluna/, ferramentas/ e painel-professor/ (seção 2); detalhes de sorteio e estado saíram da raiz
 - 📦 `5eddb93` Treino de contas na Matemática: rodada só de questões sorteadas
+- ✅ Resolvido: Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8) — Testes seletivos: ficha fichas/mapa-testes.json + motor ferramentas/testes-ligados.js (roda só os testes ligados ao que mudou) + tests/mapa-testes.test.js (avisa teste novo fora do mapa)
+- 📦 `db37d1f` Protocolo-token: CLAUDE.md curtos em app-aluna/, ferramentas/ e painel-professor/
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
