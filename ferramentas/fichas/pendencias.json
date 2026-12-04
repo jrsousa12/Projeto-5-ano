@@ -1,4 +1,57 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmx9a67vc",
+      "tipo": "codigo-novo",
+      "detalhes": [
+        "Hoje só existe o atalho da revisão-relâmpago na tela inicial (inicio.js). Prioridade: prova de Português em 07/12."
+      ],
+      "texto": "Plano da véspera: no dia anterior à prova, o app monta Resumão + Revisão-relâmpago + simulado curto em sequência guiada"
+    },
+    {
+      "id": "pmx9a67wa",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Caça ao sujeito (Português): tocar no sujeito e no predicado da frase; frases geradas por motor"
+    },
+    {
+      "id": "pmx9a67xc",
+      "tipo": "codigo-novo",
+      "detalhes": [
+        "Reaproveitar motor/conjugar.js e verbos-irregulares.js; só falta a tela."
+      ],
+      "texto": "Conjugador da Clau (Português): escolher verbo, tempo e modo e ver a tabela com a terminação colorida"
+    },
+    {
+      "id": "pmx9a67yd",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Álbum de figurinhas dos animais (Ciências): cada acerto cola uma figurinha; cartas de espécies viram coleção"
+    },
+    {
+      "id": "pmx9a67zd",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Prêmio colorível: ao terminar uma matéria, a aluna pinta a Clau ou um animal (usa os acessórios novos)"
+    },
+    {
+      "id": "pmx9a680c",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Clau muda conforme o horário e a prova (ex.: óculos de leitura na véspera)"
+    },
+    {
+      "id": "pmx9a6818",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Pizza das frações e Loja da porcentagem (Matemática): jogos interativos"
+    },
+    {
+      "id": "pmx9a682f",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Mapa dos climas do Brasil (Geografia): tocar na região e ver o clima"
+    }
+  ]
 }
