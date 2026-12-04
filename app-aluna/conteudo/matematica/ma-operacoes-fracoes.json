@@ -416,8 +416,7 @@
         "Multiplicar 3 × 4 resulta em 12/9, mas juntar as duas partes pede uma adição de numeradores."
       ],
       "explicacao": "Para somar frações com o **mesmo denominador**, somamos os numeradores e mantemos o denominador: 3/9 + 4/9 = 7/9.",
-      "dica": "Some os números de cima e repita o número de baixo.",
-      "nova": true
+      "dica": "Some os números de cima e repita o número de baixo."
     },
     {
       "id": "ma-operacoes-fracoes-q22",
@@ -427,8 +426,7 @@
       "afirmacao": "Na subtração 8/11 − 3/11, o resultado é 5/11 porque subtraímos os numeradores e mantemos o denominador.",
       "resposta": true,
       "explicacao": "Quando os denominadores são iguais, fazemos 8 − 3 = 5 no **numerador** e repetimos o 11 no **denominador**, obtendo 5/11.",
-      "dica": "Confira se apenas os números de cima foram subtraídos.",
-      "nova": true
+      "dica": "Confira se apenas os números de cima foram subtraídos."
     },
     {
       "id": "ma-operacoes-fracoes-q23",
@@ -446,8 +444,7 @@
         "Somar 3 + 2 dá 5/10, mas cada uma das 3 irmãs comeu 2/10, então fazemos 2/10 + 2/10 + 2/10 = 6/10."
       ],
       "explicacao": "Multiplicar fração por **número natural** é somar a fração várias vezes: 3 × 2/10 = 2/10 + 2/10 + 2/10 = 6/10.",
-      "dica": "Some 2/10 três vezes ou multiplique apenas o numerador por 3.",
-      "nova": true
+      "dica": "Some 2/10 três vezes ou multiplique apenas o numerador por 3."
     },
     {
       "id": "ma-operacoes-fracoes-q24",
@@ -467,8 +464,7 @@
         "Subtrair 12 − 12 embaixo zeraria o denominador, mas na subtração de frações o denominador 12 permanece igual."
       ],
       "explicacao": "O canteiro inteiro corresponde a 12/12. Fazendo 12/12 − 5/12, encontramos **7/12** que ainda faltam regar.",
-      "dica": "Represente o canteiro inteiro como 12/12 e tire 5/12.",
-      "nova": true
+      "dica": "Represente o canteiro inteiro como 12/12 e tire 5/12."
     },
     {
       "id": "ma-operacoes-fracoes-q25",
@@ -478,8 +474,7 @@
       "afirmacao": "Para calcular 4 × 1/6, somamos 1/6 quatro vezes e encontramos 4/24.",
       "resposta": false,
       "explicacao": "Somando 1/6 quatro vezes (1/6 + 1/6 + 1/6 + 1/6), o **denominador** 6 não muda e o resultado correto é **4/6**.",
-      "dica": "Veja se o denominador deve ser somado ou mantido.",
-      "nova": true
+      "dica": "Veja se o denominador deve ser somado ou mantido."
     },
     {
       "id": "ma-operacoes-fracoes-q26",
@@ -497,8 +492,7 @@
         "Usar o sinal de menos mudaria o sentido da expressão; 'de' significa vezes, formando 1/4 × 5."
       ],
       "explicacao": "Quando aparece a palavra **de** entre uma fração e um número natural, trocamos por vezes: 1/4 de 5 = 1/4 × 5.",
-      "dica": "Lembre-se do significado da palavra 'de' na multiplicação com fração.",
-      "nova": true
+      "dica": "Lembre-se do significado da palavra 'de' na multiplicação com fração."
     },
     {
       "id": "ma-operacoes-fracoes-q27",
@@ -508,8 +502,7 @@
       "afirmacao": "Um pacote inteiro com 7 biscoitos iguais pode ser escrito como a fração 7/7.",
       "resposta": true,
       "explicacao": "Quando todas as 7 partes iguais de um todo estão juntas, temos o inteiro completo representado por **7/7**.",
-      "dica": "Pense em quantos biscoitos formam o pacote inteiro.",
-      "nova": true
+      "dica": "Pense em quantos biscoitos formam o pacote inteiro."
     },
     {
       "id": "ma-operacoes-fracoes-q28",
@@ -529,8 +522,7 @@
         "Existem 3 parcelas iguais a 2/5, e não 5 parcelas; por isso multiplicamos por 3."
       ],
       "explicacao": "Somar três parcelas iguais a 2/5 é o mesmo que multiplicar 3 × 2/5, o que dá **6/5**.",
-      "dica": "Conte quantas vezes a fração 2/5 aparece somada.",
-      "nova": true
+      "dica": "Conte quantas vezes a fração 2/5 aparece somada."
     },
     {
       "id": "ma-operacoes-fracoes-q29",
@@ -557,8 +549,7 @@
         ]
       ],
       "explicacao": "Em todas as contas, mantemos o **denominador** 10 e fazemos a adição ou subtração apenas entre os **numeradores**.",
-      "dica": "Observe o sinal de mais ou de menos nos números de cima.",
-      "nova": true
+      "dica": "Observe o sinal de mais ou de menos nos números de cima."
     },
     {
       "id": "ma-operacoes-fracoes-q30",
@@ -578,8 +569,7 @@
         "Somar os denominadores 10 + 10 = 20 está incorreto, pois o denominador permanece 10."
       ],
       "explicacao": "No dia, Lucas pintou 3/10 + 4/10 = 7/10 da cerca. Do inteiro 10/10, ainda falta pintar 10/10 − 7/10 = **3/10**.",
-      "dica": "Primeiro some o que ele pintou no dia e depois tire do total 10/10.",
-      "nova": true
+      "dica": "Primeiro some o que ele pintou no dia e depois tire do total 10/10."
     },
     {
       "id": "ma-operacoes-fracoes-q31",
@@ -589,8 +579,7 @@
       "afirmacao": "Camila tem 4 folhas de cartolina e vai usar 1/2 de cada folha para um cartaz. Calculando 1/2 de 4, ela usará 4/2 de folha.",
       "resposta": true,
       "explicacao": "Calcular 1/2 de 4 é fazer 1/2 × 4 = 1/2 + 1/2 + 1/2 + 1/2 = **4/2** de folha.",
-      "dica": "Troque '1/2 de 4' por '1/2 × 4' e multiplique o numerador.",
-      "nova": true
+      "dica": "Troque '1/2 de 4' por '1/2 × 4' e multiplique o numerador."
     },
     {
       "id": "ma-operacoes-fracoes-q32",
@@ -608,8 +597,7 @@
         "Somar 2 + 4 resulta em 6/5, mas a operação indicada é multiplicação: 2 × 4 = 8, dando 8/5."
       ],
       "explicacao": "Na multiplicação 2/5 × 4, multiplicamos o **numerador** 2 por 4 e mantemos o **denominador** 5, chegando a **8/5**.",
-      "dica": "Multiplique o número de cima por 4 e mantenha o 5 embaixo.",
-      "nova": true
+      "dica": "Multiplique o número de cima por 4 e mantenha o 5 embaixo."
     },
     {
       "id": "ma-operacoes-fracoes-q33",
@@ -629,8 +617,7 @@
         "Três inteiros e meio equivalem a 7/2, enquanto 5/2 corresponde a dois inteiros e meio (2 1/2)."
       ],
       "explicacao": "Como 2/2 formam 1 inteiro, 4/2 formam 2 inteiros e ainda sobra 1/2. Assim, **5/2** equivale a **2 1/2**.",
-      "dica": "Junte as metades de duas em duas para formar cada inteiro.",
-      "nova": true
+      "dica": "Junte as metades de duas em duas para formar cada inteiro."
     },
     {
       "id": "ma-operacoes-fracoes-q34",
@@ -657,8 +644,7 @@
         ]
       ],
       "explicacao": "Para multiplicar um **número natural** por uma fração, multiplicamos o número natural pelo **numerador** e conservamos o **denominador**.",
-      "dica": "Multiplique apenas o número de cima da fração.",
-      "nova": true
+      "dica": "Multiplique apenas o número de cima da fração."
     },
     {
       "id": "ma-operacoes-fracoes-q35",
@@ -668,8 +654,7 @@
       "afirmacao": "Se Bento pintou 4/8 de um painel e Clara pintou 1/2 de um painel do mesmo tamanho, os dois pintaram quantidades equivalentes.",
       "resposta": true,
       "explicacao": "Como 4 é a metade de 8, a fração **4/8** representa exatamente a metade do painel, sendo equivalente a **1/2**.",
-      "dica": "Compare 4 fatias de 8 com a metade do inteiro.",
-      "nova": true
+      "dica": "Compare 4 fatias de 8 com a metade do inteiro."
     },
     {
       "id": "ma-operacoes-fracoes-q36",
@@ -687,8 +672,7 @@
         "Subtrair 5 − 3 dá 2/11, mas precisamos tirar do inteiro 11/11 a soma 8/11, o que deixa 3/11."
       ],
       "explicacao": "A equipe já percorreu 3/11 + 5/11 = 8/11. Subtraindo do percurso inteiro (11/11), restam 11/11 − 8/11 = **3/11**.",
-      "dica": "Some os dois trechos feitos e subtraia de 11/11.",
-      "nova": true
+      "dica": "Some os dois trechos feitos e subtraia de 11/11."
     },
     {
       "id": "ma-operacoes-fracoes-q37",
@@ -708,8 +692,7 @@
         "O valor 4/12 não considera a fatia extra comida por Pedro, pois 12/12 − 9/12 resulta em 3/12."
       ],
       "explicacao": "Os amigos comeram 4 × 2/12 = 8/12 e Pedro comeu 1/12, somando 9/12. Do melão inteiro (12/12), sobraram 12/12 − 9/12 = **3/12**.",
-      "dica": "Calcule 4 × 2/12, some 1/12 e tire esse total de 12/12.",
-      "nova": true
+      "dica": "Calcule 4 × 2/12, some 1/12 e tire esse total de 12/12."
     },
     {
       "id": "ma-operacoes-fracoes-q38",
@@ -719,8 +702,7 @@
       "afirmacao": "Calcular 1/2 de 5 dá 5/2, que é menor que 2 inteiros porque o denominador é 2.",
       "resposta": false,
       "explicacao": "Como 4/2 já formam 2 inteiros, **5/2** equivale a **2 1/2** (dois inteiros e meio), portanto é maior que 2 inteiros.",
-      "dica": "Transforme 5/2 em inteiros e metades para comparar com 2.",
-      "nova": true
+      "dica": "Transforme 5/2 em inteiros e metades para comparar com 2."
     },
     {
       "id": "ma-operacoes-fracoes-q39",
@@ -735,8 +717,7 @@
         "5/9 + 3/9"
       ],
       "explicacao": "Calculando cada expressão, obtemos **2/9**, **4/9**, **6/9** e **8/9**. Com o mesmo denominador 9, basta ordenar os numeradores do menor para o maior.",
-      "dica": "Resolva cada conta primeiro para comparar os numeradores.",
-      "nova": true
+      "dica": "Resolva cada conta primeiro para comparar os numeradores."
     },
     {
       "id": "ma-operacoes-fracoes-q40",
@@ -763,8 +744,7 @@
         ]
       ],
       "explicacao": "Identificar se o problema junta partes diferentes, tira do inteiro ou repete partes iguais ajuda a escolher entre **adição**, **subtração** e **multiplicação**.",
-      "dica": "Observe quando a mesma fração se repete e quando duas partes diferentes são somadas.",
-      "nova": true
+      "dica": "Observe quando a mesma fração se repete e quando duas partes diferentes são somadas."
     }
   ]
 }

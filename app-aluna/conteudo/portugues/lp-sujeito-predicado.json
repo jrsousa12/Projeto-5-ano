@@ -405,8 +405,7 @@
         "Dormiu é o verbo que mostra a ação, não o sujeito que praticou essa ação."
       ],
       "explicacao": "O **sujeito** indica de quem ou do que se fala na oração. Em 'A gatinha dormiu no sofá', o sujeito é A gatinha.",
-      "dica": "Pergunte quem dormiu no sofá.",
-      "nova": true
+      "dica": "Pergunte quem dormiu no sofá."
     },
     {
       "id": "lp-sujeito-predicado-q22",
@@ -416,8 +415,7 @@
       "afirmacao": "Na frase 'Os pássaros cantam cedo', o verbo 'cantam' combina no plural com o sujeito 'Os pássaros'.",
       "resposta": true,
       "explicacao": "Quando o **sujeito** está no plural ('Os pássaros'), o verbo também vai para o plural ('cantam'). Isso é concordância verbal.",
-      "dica": "Veja se o sujeito e o verbo estão ambos no plural.",
-      "nova": true
+      "dica": "Veja se o sujeito e o verbo estão ambos no plural."
     },
     {
       "id": "lp-sujeito-predicado-q23",
@@ -435,8 +433,7 @@
         "A forma 'fizeram' combina com eles ou elas, e não com 'Você e eu'."
       ],
       "explicacao": "O **sujeito** 'Você e eu' junta quem fala e com quem se fala. Por isso, o verbo fica em 'fizemos'.",
-      "dica": "Troque 'Você e eu' por 'nós' para ouvir como o verbo soa.",
-      "nova": true
+      "dica": "Troque 'Você e eu' por 'nós' para ouvir como o verbo soa."
     },
     {
       "id": "lp-sujeito-predicado-q24",
@@ -456,8 +453,7 @@
         "Lucas pintou junta o sujeito com o verbo, deixando de fora o restante da informação do predicado."
       ],
       "explicacao": "O **predicado** traz o verbo e o que se informa sobre o sujeito. Na frase, ele é 'pintou o desenho'.",
-      "dica": "Procure o trecho que começa no verbo 'pintou'.",
-      "nova": true
+      "dica": "Procure o trecho que começa no verbo 'pintou'."
     },
     {
       "id": "lp-sujeito-predicado-q25",
@@ -467,8 +463,7 @@
       "afirmacao": "Na frase 'As meninas gosta de brincar de amarelinha', o verbo está de acordo com o sujeito plural.",
       "resposta": false,
       "explicacao": "A frase apresenta um erro de concordância porque o sujeito 'As meninas' está no plural. O correto é 'As meninas gostam de brincar de amarelinha'.",
-      "dica": "Repare se o verbo ganhou o final do plural para combinar com 'As meninas'.",
-      "nova": true
+      "dica": "Repare se o verbo ganhou o final do plural para combinar com 'As meninas'."
     },
     {
       "id": "lp-sujeito-predicado-q26",
@@ -486,8 +481,7 @@
         "A forma 'treino' combina com o pronome 'eu', e não com 'Elas'."
       ],
       "explicacao": "O pronome 'Elas' pede o verbo no plural para manter a **concordância**. Assim, escrevemos 'Elas treinam'.",
-      "dica": "Observe o plural no pronome 'Elas'.",
-      "nova": true
+      "dica": "Observe o plural no pronome 'Elas'."
     },
     {
       "id": "lp-sujeito-predicado-q27",
@@ -497,8 +491,7 @@
       "afirmacao": "Na frase 'Clara leu um livro de aventuras', a expressão 'um livro de aventuras' completa o verbo 'leu'.",
       "resposta": true,
       "explicacao": "O verbo 'leu' precisa de um **complemento** para dizer o que foi lido. Aqui, 'um livro de aventuras' completa o sentido do verbo.",
-      "dica": "Faça a pergunta 'leu o quê?' para o verbo.",
-      "nova": true
+      "dica": "Faça a pergunta 'leu o quê?' para o verbo."
     },
     {
       "id": "lp-sujeito-predicado-q28",
@@ -518,8 +511,7 @@
         "A forma 'guardei' corresponde a 'eu', e não a 'Tu'."
       ],
       "explicacao": "A **flexão** do verbo muda conforme o sujeito da oração. Com 'Tu', no passado, usamos 'guardaste'.",
-      "dica": "Observe qual verbo combina diretamente com o pronome 'Tu'.",
-      "nova": true
+      "dica": "Observe qual verbo combina diretamente com o pronome 'Tu'."
     },
     {
       "id": "lp-sujeito-predicado-q29",
@@ -542,8 +534,7 @@
         ]
       ],
       "explicacao": "Identificar o **sujeito** ajuda a separar quem realiza ou sofre a ação do resto da frase. Ele pode ter uma ou mais palavras.",
-      "dica": "Descubra quem ou o que faz a ação em cada oração.",
-      "nova": true
+      "dica": "Descubra quem ou o que faz a ação em cada oração."
     },
     {
       "id": "lp-sujeito-predicado-q30",
@@ -563,8 +554,7 @@
         "Enviou é o verbo da ação, e não o complemento que responde para quem."
       ],
       "explicacao": "Em 'Pedro enviou uma mensagem aos primos', o verbo tem dois complementos. 'Aos primos' mostra para quem a ação foi dirigida.",
-      "dica": "Pergunte: enviou uma mensagem a quem?",
-      "nova": true
+      "dica": "Pergunte: enviou uma mensagem a quem?"
     },
     {
       "id": "lp-sujeito-predicado-q31",
@@ -574,8 +564,7 @@
       "afirmacao": "Se trocarmos o sujeito de 'A menina pulou corda' para 'As meninas', o verbo muda para 'pularam corda'.",
       "resposta": true,
       "explicacao": "Ao passar o **sujeito** para o plural ('As meninas'), o verbo também passa para o plural ('pularam'). Isso mantém a concordância correta.",
-      "dica": "Veja como o verbo se ajusta quando 'A menina' vira 'As meninas'.",
-      "nova": true
+      "dica": "Veja como o verbo se ajusta quando 'A menina' vira 'As meninas'."
     },
     {
       "id": "lp-sujeito-predicado-q32",
@@ -593,8 +582,7 @@
         "A forma 'arrumei' concorda com o pronome 'eu', e não com 'Os irmãos'."
       ],
       "explicacao": "Como o **sujeito** 'Os irmãos' está no plural, o verbo também fica no plural: 'arrumaram'. Assim a frase fica bem construída.",
-      "dica": "Lembre-se de que 'Os irmãos' indica mais de uma pessoa.",
-      "nova": true
+      "dica": "Lembre-se de que 'Os irmãos' indica mais de uma pessoa."
     },
     {
       "id": "lp-sujeito-predicado-q33",
@@ -614,8 +602,7 @@
         "Para os netos é apenas o complemento que indica para quem o lanche foi feito."
       ],
       "explicacao": "O **predicado** reúne o verbo e seus complementos, contando o que aconteceu com o sujeito. Aqui, é 'preparou um lanche saboroso para os netos'.",
-      "dica": "Separe primeiro o sujeito 'A avó'; o que sobra é o predicado.",
-      "nova": true
+      "dica": "Separe primeiro o sujeito 'A avó'; o que sobra é o predicado."
     },
     {
       "id": "lp-sujeito-predicado-q34",
@@ -638,8 +625,7 @@
         ]
       ],
       "explicacao": "Cada pronome pede uma forma diferente do verbo para manter a **concordância**. Treinar esses pares ajuda a escrever sem tropeços.",
-      "dica": "Leia cada pronome em voz alta junto com a forma do verbo.",
-      "nova": true
+      "dica": "Leia cada pronome em voz alta junto com a forma do verbo."
     },
     {
       "id": "lp-sujeito-predicado-q35",
@@ -649,8 +635,7 @@
       "afirmacao": "Na frase 'Beatriz abraçou o cachorrinho', 'o cachorrinho' é o sujeito da oração.",
       "resposta": false,
       "explicacao": "O sujeito da frase é 'Beatriz', pois ela quem realizou o abraço. 'O cachorrinho' é o complemento que recebeu a ação.",
-      "dica": "Pergunte quem abraçou o cachorrinho.",
-      "nova": true
+      "dica": "Pergunte quem abraçou o cachorrinho."
     },
     {
       "id": "lp-sujeito-predicado-q36",
@@ -668,8 +653,7 @@
         "A ação principal indicada pelo verbo da frase é entregar, e não escrever."
       ],
       "explicacao": "Em 'Helena entregou o bilhete à diretora', 'o bilhete' completa o verbo 'entregou'. Ele mostra o que passou pela ação de entregar.",
-      "dica": "Olhe para o verbo principal da frase: 'entregou'.",
-      "nova": true
+      "dica": "Olhe para o verbo principal da frase: 'entregou'."
     },
     {
       "id": "lp-sujeito-predicado-q37",
@@ -689,8 +673,7 @@
         "Aqui o pronome 'Eu' concorda corretamente com a forma verbal 'guardei'."
       ],
       "explicacao": "A **concordância verbal** exige que o verbo combine em número e pessoa com o sujeito. 'Nós gosta' quebra essa combinação.",
-      "dica": "Procure a frase em que o verbo não combina com o pronome ou o sujeito.",
-      "nova": true
+      "dica": "Procure a frase em que o verbo não combina com o pronome ou o sujeito."
     },
     {
       "id": "lp-sujeito-predicado-q38",
@@ -700,8 +683,7 @@
       "afirmacao": "Na frase 'Chegaram cedo os alunos do quinto ano', o sujeito aparece depois do verbo.",
       "resposta": true,
       "explicacao": "O **sujeito** nem sempre vem no começo da frase. Aqui, 'os alunos do quinto ano' vem depois do verbo 'chegaram'.",
-      "dica": "Pergunte: quem chegou cedo?",
-      "nova": true
+      "dica": "Pergunte: quem chegou cedo?"
     },
     {
       "id": "lp-sujeito-predicado-q39",
@@ -716,8 +698,7 @@
         "da escola"
       ],
       "explicacao": "A ordem direta começa pelo **sujeito** ('A turma'), segue com o verbo ('organizou') e traz o complemento ('a festa da escola'). Isso deixa a frase clara.",
-      "dica": "Comece com quem realizou a ação e termine com o que foi organizado.",
-      "nova": true
+      "dica": "Comece com quem realizou a ação e termine com o que foi organizado."
     },
     {
       "id": "lp-sujeito-predicado-q40",
@@ -740,8 +721,7 @@
         ]
       ],
       "explicacao": "Analisar a estrutura básica da oração ajuda a entender quem age e como o verbo se completa. Assim fica mais fácil ler e escrever textos.",
-      "dica": "Separe quem deu, o que foi dado e quem recebeu.",
-      "nova": true
+      "dica": "Separe quem deu, o que foi dado e quem recebeu."
     }
   ]
 }

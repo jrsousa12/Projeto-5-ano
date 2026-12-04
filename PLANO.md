@@ -11,9 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar lp-sujeito-predicado, ma-operacoes-fracoes → `node ferramentas/aprovar.js <id>`
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas — modelo indicado: **Opus**.
+- Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações)
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

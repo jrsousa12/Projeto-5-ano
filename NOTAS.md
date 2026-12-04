@@ -2,11 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler os relatórios em `relatorios/` e aprovar lp-sujeito-predicado, ma-operacoes-fracoes → `node ferramentas/aprovar.js <id>`**
-- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-
-### Depois, nesta ordem
-2. Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações) — modelo **Opus**
+**Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações)**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
