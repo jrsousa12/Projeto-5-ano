@@ -1,12 +1,13 @@
 # Revisão: As 4 operações
 
 - id: `ma-quatro-operacoes` · matéria: matematica · habilidades: EF05MA07, EF05MA08
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 40 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos turbinar suas contas de adição, subtração, multiplicação e divisão para você arrasar na prova!
 
 ## 🔢 Conferidor de contas
-- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+- ⚠️ ma-quatro-operacoes q24: a explicação chega em 0, que é a alternativa errada "0" (gabarito: "84")
 
 ## O que vou aprender
 - Vou aprender a resolver contas armadas de adição e subtração usando as colunas de ordens e trocas.
@@ -79,9 +80,9 @@ Laura tinha 1 800 figurinhas e ganhou mais 890 da sua prima. Fazendo um cálculo
 ### 4. Completar · nível 1 · EF05MA08 · `ma-quatro-operacoes-q04`
 Na multiplicação 24 × 15 = 360, o resultado 360 recebe o nome de ___.
 - ✅ produto
-- ◻️ soma
-- ◻️ quociente
-- ◻️ resto
+- ◻️ soma — _Soma é o resultado da adição. O resultado da multiplicação é o produto._
+- ◻️ quociente — _Quociente é o resultado da divisão. O resultado da multiplicação é o produto._
+- ◻️ resto — _Resto é o que sobra numa divisão. O resultado da multiplicação é o produto._
 - **Gabarito:** produto
 - **Explicação:** Na multiplicação, os números multiplicados (24 e 15) são os fatores e o resultado (360) é o produto.
 
@@ -131,9 +132,9 @@ Helena queria comprar uma bicicleta de 3 425 reais, mas pagou 2 718 reais na pro
 ### 11. Completar · nível 2 · EF05MA07 · `ma-quatro-operacoes-q11`
 Beatriz digitou 1 320 na calculadora e quer chegar a 4 655 usando apenas a tecla + e os números. Ela deve somar ___.
 - ✅ 3 335
-- ◻️ 3 235
-- ◻️ 3 345
-- ◻️ 5 975
+- ◻️ 3 235 — _3 235 erra a conta de subtração: 4 655 − 1 320 dá 3 335. Confira as centenas._
+- ◻️ 3 345 — _3 345 erra a conta de subtração: 4 655 − 1 320 dá 3 335. Confira as dezenas._
+- ◻️ 5 975 — _5 975 vem de somar 4 655 + 1 320. Para saber o que falta, subtraia: 4 655 − 1 320 = 3 335._
 - **Gabarito:** 3 335
 - **Explicação:** Para descobrir quanto falta de 1 320 até 4 655, fazemos 4 655 − 1 320 = 3 335.
 
@@ -193,11 +194,167 @@ Coloque na ordem certa os passos para dividir 187 ÷ 5 pelo algoritmo usual.
 ### 20. Completar · nível 3 · EF05MA07 · `ma-quatro-operacoes-q20`
 Lucas digitou 14 200 na calculadora e quer fazer aparecer 2 450 usando apenas a tecla − e os números. Ele deve subtrair ___.
 - ✅ 11 750
-- ◻️ 12 750
-- ◻️ 11 850
-- ◻️ 16 650
+- ◻️ 12 750 — _12 750 erra a conta: 14 200 − 2 450 dá 11 750. Confira a troca no milhar._
+- ◻️ 11 850 — _11 850 erra a conta: 14 200 − 2 450 dá 11 750. Confira as centenas._
+- ◻️ 16 650 — _16 650 vem de somar 14 200 + 2 450. Para diminuir, subtraia: 14 200 − 2 450 = 11 750._
 - **Gabarito:** 11 750
 - **Explicação:** Calculando 14 200 − 2 450, descobrimos que ele precisa subtrair 11 750 para restar 2 450 no visor.
+
+### 🆕 21. Múltipla escolha · nível 1 · EF05MA07 · `ma-quatro-operacoes-q21`
+Na adição **14 250 + 23 415 = 37 665**, como são chamados os números **14 250** e **23 415**?
+- ✅ Parcelas.
+- ◻️ Fatores. — _Fatores são os termos da multiplicação, enquanto na adição cada número somado é uma parcela._
+- ◻️ Minuendo e subtraendo. — _Minuendo e subtraendo são os termos da subtração, e não da adição._
+- ◻️ Dividendo e divisor. — _Dividendo e divisor são termos da divisão, e não da adição._
+- **Gabarito:** Parcelas.
+- **Explicação:** Na adição, os números que somamos são as **parcelas** e o resultado é a **soma ou total**.
+- **Dica:** Lembre-se dos termos da adição estudados no livro.
+
+### 🆕 22. Verdadeiro ou falso · nível 1 · EF05MA07 · `ma-quatro-operacoes-q22`
+Na subtração **38 750 − 14 220 = 24 530**, o número **38 750** é o **minuendo**.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Na subtração, o número do qual tiramos é o **minuendo** (38 750), o que tiramos é o **subtraendo** (14 220) e o resultado é o **resto ou diferença** (24 530).
+- **Dica:** Confira qual termo fica em cima na subtração armada.
+
+### 🆕 23. Completar · nível 1 · EF05MA08 · `ma-quatro-operacoes-q23`
+Na multiplicação **32 × 12 = 384**, os números **32** e **12** são chamados de ___.
+- ✅ fatores
+- ◻️ parcelas — _Parcelas são os termos da adição, enquanto na multiplicação os números multiplicados são os fatores._
+- ◻️ divisores — _Divisores são termos da divisão, e não da multiplicação._
+- **Gabarito:** fatores
+- **Explicação:** Na multiplicação, os números que multiplicamos chamam-se **fatores** e o resultado chama-se **produto**.
+- **Dica:** Veja como o livro chama os números antes do sinal de vezes.
+
+### 🆕 24. Múltipla escolha · nível 1 · EF05MA08 · `ma-quatro-operacoes-q24`
+Na divisão **84 ÷ 4 = 21** (com resto **0**), qual número é o **dividendo**?
+- ✅ 84
+- ◻️ 4 — _O número 4 é o divisor (por quanto dividimos), enquanto 84 é a quantidade total a dividir (dividendo)._
+- ◻️ 21 — _O número 21 é o quociente (resultado da divisão), e não o dividendo._
+- ◻️ 0 — _O número 0 é o resto da divisão, e não o dividendo._
+- **Gabarito:** 84
+- **Explicação:** Na divisão, o **dividendo** é o total que vai ser dividido (**84**), o **divisor** é **4**, o **quociente** é **21** e o **resto** é **0**.
+- **Dica:** Procure a quantidade total que está sendo dividida.
+
+### 🆕 25. Verdadeiro ou falso · nível 1 · EF05MA07 · `ma-quatro-operacoes-q25`
+Na adição **2 408 + 1 796**, se somarmos sem fazer o 'vai um' nas ordens, o resultado correto é **4 204**.
+- **Gabarito:** Falso
+- **Explicação:** Sem fazer o 'vai um' nas ordens, o cálculo fica errado; somando corretamente unidade com unidade, dezena com dezena, centena com centena e unidade de milhar com unidade de milhar, obtemos **4 204** (e não somando sem reagrupar).
+- **Dica:** Reagrupe as ordens quando passar de 9 em uma coluna (UM, C, D, U).
+
+### 🆕 26. Completar · nível 1 · EF05MA07 · `ma-quatro-operacoes-q26`
+Uma tabela mostra que passaram **11 240** pessoas por um parque na 1ª hora e **13 515** na 2ª hora. Nas duas primeiras horas passaram ___ pessoas.
+- ✅ 24 755
+- ◻️ 2 275 — _O valor 2 275 resulta de subtrair 13 515 − 11 240 em vez de somar as duas horas._
+- ◻️ 24 750 — _O valor 24 750 erra na soma das unidades (0 + 5 = 5)._
+- **Gabarito:** 24 755
+- **Explicação:** Somamos as duas parcelas: **11 240 + 13 515 = 24 755** pessoas.
+- **Dica:** Some 11 240 e 13 515 coluna por coluna.
+
+### 🆕 27. Verdadeiro ou falso · nível 1 · EF05MA08 · `ma-quatro-operacoes-q27`
+Na divisão **139 ÷ 4** do livro, **1 centena ÷ 4** não forma centena no quociente, então trocamos **1 centena** por dezenas e continuamos dividindo.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Como **1** é menor que **4**, não há centena inteira no quociente; transformamos **1 centena** em **10 dezenas** e juntamos com as dezenas seguintes.
+- **Dica:** Lembre-se do algoritmo usual da divisão de 139 por 4 no livro.
+
+### 🆕 28. Múltipla escolha · nível 1 · EF05MA07 · `ma-quatro-operacoes-q28`
+Sofia tinha **2 100 reais** e recebeu mais **890 reais**. Fazendo um cálculo aproximado, com quantos reais ela ficou?
+- ✅ Mais de 2 800 reais.
+- ◻️ Menos de 2 200 reais. — _Menos de 2 200 reais ignora os 890 reais recebidos a mais._
+- ◻️ Entre 2 200 e 2 500 reais. — _Entre 2 200 e 2 500 reais subestima a soma de 2 100 + 890, que dá 2 990._
+- ◻️ Exatamente 2 000 reais. — _Exatamente 2 000 reais é menor até que os 2 100 reais que Sofia já tinha._
+- **Gabarito:** Mais de 2 800 reais.
+- **Explicação:** Somando **2 100 + 890 = 2 990 reais**, o valor fica **mais de 2 800 reais**.
+- **Dica:** Estime 2 100 + 890 e compare com as faixas das alternativas.
+
+### 🆕 29. Ligar · nível 2 · EF05MA07 · `ma-quatro-operacoes-q29`
+Ligue cada termo matemático à operação a que ele pertence no livro:
+- **Gabarito:** Parcelas e soma ou total → Adição · Minuendo, subtraendo e resto ou diferença → Subtração · Fatores e produto → Multiplicação · Dividendo, divisor, quociente e resto → Divisão
+- **Explicação:** Cada uma das quatro operações tem seus próprios nomes de termos: **adição**, **subtração**, **multiplicação** e **divisão**.
+- **Dica:** Associe cada conjunto de palavras ao nome da conta.
+
+### 🆕 30. Múltipla escolha · nível 2 · EF05MA07 · `ma-quatro-operacoes-q30`
+A escola levou **1 800** lápis para uma gincana e usou **1 120** nas duas primeiras provas. Foram usados mais ou menos da metade dos lápis?
+- ✅ Mais da metade, pois a metade de 1 800 é 900.
+- ◻️ Menos da metade, pois 1 120 é menor que 900. — _O número 1 120 é maior que 900, e não menor._
+- ◻️ Exatamente a metade, pois 1 800 ÷ 2 = 1 120. — _A metade de 1 800 é 900, e não 1 120._
+- ◻️ Menos da metade, pois sobraram 680 lápis. — _Embora sobrem 680 lápis, os 1 120 usados passam de 900 (a metade)._
+- **Gabarito:** Mais da metade, pois a metade de 1 800 é 900.
+- **Explicação:** A metade de **1 800** é **900**; como **1 120** é maior que **900**, foram usados **mais da metade** dos lápis.
+- **Dica:** Calcule primeiro a metade de 1 800 e compare com 1 120.
+
+### 🆕 31. Verdadeiro ou falso · nível 2 · EF05MA07 · `ma-quatro-operacoes-q31`
+Na subtração **35 420 − 18 765**, quando não dá para tirar **7 centenas** de **4 centenas**, trocamos **1 unidade de milhar** por **10 centenas**.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Assim como no exemplo do livro, trocamos **1 unidade de milhar** por **10 centenas**, ficando com **14 centenas** para subtrair **7 centenas**.
+- **Dica:** Lembre-se da troca de 1 unidade de milhar por 10 centenas na subtração.
+
+### 🆕 32. Completar · nível 2 · EF05MA07 · `ma-quatro-operacoes-q32`
+Luísa digitou **1 500** na calculadora e quer que apareça **4 835** usando apenas a tecla **+** e os números. Ela deve somar ___.
+- ✅ 3 335
+- ◻️ 6 335 — _Somar 6 335 daria 7 835, pois houve confusão entre somar e subtrair para achar a parcela que falta._
+- ◻️ 3 235 — _Somar 3 235 daria 4 735, errando na casa das centenas (5 + 2 = 7, e não 8)._
+- **Gabarito:** 3 335
+- **Explicação:** Para descobrir quanto falta somar a **1 500** para chegar a **4 835**, fazemos **4 835 − 1 500 = 3 335**.
+- **Dica:** Subtraia 1 500 de 4 835 para achar o valor a somar.
+
+### 🆕 33. Múltipla escolha · nível 2 · EF05MA08 · `ma-quatro-operacoes-q33`
+Uma monitora guiou **12** grupos de **135** visitantes ao longo do ano. Quantas pessoas ela guiou ao todo?
+- ✅ 1 620 pessoas.
+- ◻️ 675 pessoas. — _O valor 675 é apenas 5 × 135, esquecendo o restante da multiplicação por 12._
+- ◻️ 1 470 pessoas. — _O valor 1 470 resulta de somar 135 + 1 335 sem alinhar corretamente as dezenas._
+- ◻️ 1 890 pessoas. — _O valor 1 890 erra na soma das parcelas parciais de 2 × 135 e 10 × 135._
+- **Gabarito:** 1 620 pessoas.
+- **Explicação:** Multiplicamos **135 × 2 = 270** e **135 × 10 = 1 350**; somando **270 + 1 350**, obtemos **1 620 pessoas**.
+- **Dica:** Multiplique 135 por 2, depois por 10 e some os dois resultados.
+
+### 🆕 34. Ligar · nível 2 · EF05MA08 · `ma-quatro-operacoes-q34`
+Ligue cada multiplicação ao seu produto correto:
+- **Gabarito:** 176 × 41 → 7 216 · 46 × 61 → 2 806 · 324 × 26 → 8 424
+- **Explicação:** As multiplicações das atividades do livro resultam em **7 216**, **2 806** e **8 424**, respectivamente.
+- **Dica:** Calcule cada produto na conta armada com atenção às dezenas.
+
+### 🆕 35. Verdadeiro ou falso · nível 2 · EF05MA07 · `ma-quatro-operacoes-q35`
+Uma ciclista completou **2 950** metros de uma prova; na 2ª etapa pedalou **1 850** metros, então a 1ª etapa teve **menos de 800 m**.
+- **Gabarito:** Falso
+- **Explicação:** Subtraindo **2 950 − 1 850**, encontramos **1 100 m** na 1ª etapa, que é maior que **800 m** (e não menor que 800 m).
+- **Dica:** Subtraia 1 850 de 2 950 para achar a distância da 1ª etapa.
+
+### 🆕 36. Completar · nível 2 · EF05MA07 · `ma-quatro-operacoes-q36`
+Rafael digitou **15 400** na calculadora e quer fazer aparecer **3 250** usando apenas a tecla **−** e os números. Ele deve subtrair ___.
+- ✅ 12 150
+- ◻️ 18 650 — _O valor 18 650 resulta de somar 15 400 + 3 250 em vez de subtrair para achar o que foi retirado._
+- ◻️ 12 250 — _O valor 12 250 erra na casa das centenas (400 − 250 = 150, e não 250)._
+- **Gabarito:** 12 150
+- **Explicação:** Para descobrir quanto tirar de **15 400** e chegar a **3 250**, calculamos **15 400 − 3 250 = 12 150**.
+- **Dica:** Faça 15 400 − 3 250 para encontrar o subtraendo.
+
+### 🆕 37. Múltipla escolha · nível 3 · EF05MA07 · `ma-quatro-operacoes-q37`
+Um gráfico de barras mostra o público de um teatro: em 2022 foram **3 120** pessoas, em 2023 foram **3 890** e em 2024 foram **3 410**. Quantas pessoas foram ao todo nos três anos?
+- ✅ 10 420 pessoas.
+- ◻️ 7 010 pessoas. — _O valor 7 010 soma apenas dois dos anos (3 120 + 3 890), deixando o terceiro ano de fora._
+- ◻️ 10 320 pessoas. — _O valor 10 320 erra no reagrupamento das dezenas e centenas ao somar os três valores._
+- ◻️ 480 pessoas. — _O valor 480 é apenas a diferença entre 2023 e 2024 (3 890 − 3 410), e não o total dos três anos._
+- **Gabarito:** 10 420 pessoas.
+- **Explicação:** Somamos os três anos: **3 120 + 3 890 + 3 410 = 10 420 pessoas** no total.
+- **Dica:** Some os três valores do gráfico: 3 120, 3 890 e 3 410.
+
+### 🆕 38. Verdadeiro ou falso · nível 3 · EF05MA08 · `ma-quatro-operacoes-q38`
+Na divisão **139 ÷ 4** por estimativa, estimando **30** grupos de **4** (**30 × 4 = 120**), sobram **19**, cabem mais **4** grupos de **4** (**4 × 4 = 16**, restam **3**), resultando em quociente **34** e resto **3**.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Somamos as estimativas parciais do quociente (**30 + 4 = 34**) e mantemos o último resto (**3**), confirmando **139 ÷ 4 = 34** com resto **3**.
+- **Dica:** Confira o exemplo de estimativa da divisão no livro.
+
+### 🆕 39. Ordenar · nível 3 · EF05MA08 · `ma-quatro-operacoes-q39`
+Coloque na ordem certa os passos para calcular **142 × 14** no modelo do livro:
+- **Gabarito:** Multiplicar 142 por 4 unidades (4 × 2 = 8, 4 × 40 = 160, 4 × 100 = 400), obtendo 568. → Multiplicar 142 por 10 (1 dezena), obtendo 1 420. → Somar os resultados parciais: 568 + 1 420 = 1 988.
+- **Explicação:** Primeiro multiplicamos pelas unidades (**4 × 142 = 568**), depois pelas dezenas (**10 × 142 = 1 420**) e por fim somamos (**568 + 1 420 = 1 988**).
+- **Dica:** Siga a ordem: unidades, dezenas e soma final.
+
+### 🆕 40. Ligar · nível 3 · EF05MA07 · `ma-quatro-operacoes-q40`
+Ligue cada operação com números do livro ao seu resultado exato:
+- **Gabarito:** 13 416 + 15 962 → 29 378 · 49 468 − 46 734 → 2 734 · 142 × 14 → 1 988 · 49 468 − 4 362 → 45 106
+- **Explicação:** Cada conta segue o procedimento do livro: **13 416 + 15 962 = 29 378**, **49 468 − 46 734 = 2 734**, **142 × 14 = 1 988** e **49 468 − 4 362 = 45 106**.
+- **Dica:** Confira cada conta na folha ou nas páginas indicadas do livro.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-quatro-operacoes`

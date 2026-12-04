@@ -395,6 +395,369 @@
         "Ana dormirá cedo amanhã à noite."
       ],
       "explicacao": "A sequência acompanha a linha do tempo: presente ('dorme'), pretérito perfeito ('dormiu') e futuro do presente ('dormirá'). Isso deixa a passagem do tempo clara."
+    },
+    {
+      "id": "lp-verbos-3conj-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo abaixo pertence à **3ª conjugação** no infinitivo?",
+      "alternativas": [
+        "partir",
+        "vender",
+        "cantar",
+        "comer"
+      ],
+      "porque": [
+        "O verbo 'vender' termina em -er no infinitivo, por isso pertence à 2ª conjugação.",
+        "O verbo 'cantar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação.",
+        "O verbo 'comer' termina em -er no infinitivo, por isso pertence à 2ª conjugação."
+      ],
+      "explicacao": "Os verbos terminados em **-ir** no infinitivo, como **partir**, **dividir**, **abrir** e **dormir**, pertencem à **3ª conjugação**.",
+      "dica": "Observe as duas últimas letras do verbo no infinitivo.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q22",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Amanhã Camila **partirá** cedo para o sítio', o verbo destacado indica futuro.",
+      "resposta": true,
+      "explicacao": "A palavra 'amanhã' e a terminação **-á** em **partirá** mostram que a ação vai acontecer depois, no **futuro do presente** do modo indicativo.",
+      "dica": "Veja se a viagem acontece hoje, ontem ou amanhã.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Completando o quadro de formas nominais: do verbo **abriu**, o infinitivo é abrir e o gerúndio é ___.",
+      "alternativas": [
+        "abrindo",
+        "aberto",
+        "abriu"
+      ],
+      "porque": [
+        "A forma 'aberto' é o particípio irregular de abrir, enquanto o gerúndio termina em -ndo (abrindo).",
+        "A forma 'abriu' está no pretérito perfeito do indicativo, e não no gerúndio."
+      ],
+      "explicacao": "O **gerúndio** dos verbos da **3ª conjugação** termina em **-indo**: de abrir, formamos **abrindo**.",
+      "dica": "Lembre-se da terminação -indo do gerúndio.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Os gatinhos **dormem** no tapete da sala', em que tempo do modo indicativo está o verbo destacado?",
+      "alternativas": [
+        "Presente.",
+        "Pretérito perfeito.",
+        "Futuro do presente.",
+        "Pretérito imperfeito."
+      ],
+      "porque": [
+        "No pretérito perfeito, o verbo seria 'dormiram' (passado concluído), enquanto 'dormem' indica o agora.",
+        "No futuro do presente, o verbo seria 'dormirão' (ação futura), e não 'dormem'.",
+        "No pretérito imperfeito, o verbo seria 'dormiam' (passado habitual), e não 'dormem'."
+      ],
+      "explicacao": "A forma **dormem** expressa um fato que ocorre no momento atual, pertencendo ao **presente** do modo indicativo.",
+      "dica": "Pense se os gatinhos estão dormindo agora ou em outro tempo.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q25",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Ontem Lucas **dividiu** os biscoitos com a irmã', o verbo destacado está no futuro do presente.",
+      "resposta": false,
+      "explicacao": "A palavra 'ontem' e a terminação **-iu** em **dividiu** indicam um fato passado concluído, ou seja, **pretérito perfeito** do indicativo.",
+      "dica": "Repare na palavra 'ontem' e na terminação -iu.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "enunciado": "Para dar um pedido no modo imperativo afirmativo: 'Beatriz, ___ a janela da cozinha, por favor!'",
+      "alternativas": [
+        "abra",
+        "abriu",
+        "abria"
+      ],
+      "porque": [
+        "A forma 'abriu' está no pretérito perfeito do indicativo (relata fato passado), e não no imperativo.",
+        "A forma 'abria' está no pretérito imperfeito do indicativo, não servindo para fazer um pedido direto."
+      ],
+      "explicacao": "No **modo imperativo afirmativo**, usamos **abra** (para você) para expressar pedido, ordem ou conselho.",
+      "dica": "Escolha a forma verbal usada para pedir diretamente a alguém.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q27",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "As formas nominais associadas a **dormia** são **dormir** no infinitivo e **dormindo** no gerúndio.",
+      "resposta": true,
+      "explicacao": "Do verbo **dormia** (pretérito imperfeito de **dormir**), temos o **infinitivo dormir** e o **gerúndio dormindo**.",
+      "dica": "Confira o quadro de formas nominais do livro.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Reescrevendo 'Eu **divido** o lanche' para a 1ª pessoa do plural (**nós**), como fica o verbo?",
+      "alternativas": [
+        "dividimos",
+        "dividem",
+        "dividiam",
+        "dividiremos"
+      ],
+      "porque": [
+        "A forma 'dividem' combina com a 3ª pessoa do plural (eles/elas), e não com 'nós'.",
+        "A forma 'dividiam' está no pretérito imperfeito do indicativo (passado), e não no presente.",
+        "A forma 'dividiremos' está no futuro do presente, e não no presente do indicativo."
+      ],
+      "explicacao": "Com **nós** no **presente do indicativo**, os verbos regulares em **-ir** terminam em **-imos**: **nós dividimos**.",
+      "dica": "Veja a terminação usada com 'nós' no presente de partir e abrir.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma do verbo **partir** ao seu tempo do modo indicativo:",
+      "pares": [
+        [
+          "parto",
+          "Presente"
+        ],
+        [
+          "parti",
+          "Pretérito perfeito"
+        ],
+        [
+          "partia",
+          "Pretérito imperfeito"
+        ],
+        [
+          "partirei",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "Cada tempo do **indicativo** marca um momento diferente: **parto** (agora), **parti** (passado concluído), **partia** (passado habitual) e **partirei** (futuro).",
+      "dica": "Relacione cada forma verbal com 'hoje', 'ontem', 'antigamente' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q30",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta um verbo da 3ª conjugação no **imperativo negativo** (dando proibição com 'não')?",
+      "alternativas": [
+        "Não abras a porta para estranhos.",
+        "Você abriu a porta devagar.",
+        "Se você abrisse a porta, o vento entraria.",
+        "Abre a caderneta na página dez!"
+      ],
+      "porque": [
+        "A forma 'abriu' está no pretérito perfeito do indicativo, contando um fato ocorrido no passado.",
+        "A forma 'abrisse' está no pretérito imperfeito do subjuntivo (indica hipótese com 'se').",
+        "A forma 'Abre' está no imperativo afirmativo, pois não há negação proibindo a ação."
+      ],
+      "explicacao": "O **imperativo negativo** usa **não** acompanhado da flexão proibitiva, como em **não abras**, **não abra** ou **não durma**.",
+      "dica": "Procure a frase que traz 'Não' proibindo a ação.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q31",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Antigamente as meninas **dividiam** os figurinos', o verbo destacado está no pretérito imperfeito do indicativo.",
+      "resposta": true,
+      "explicacao": "A expressão 'antigamente' e a terminação **-iam** em **dividiam** indicam uma ação contínua ou habitual no passado: **pretérito imperfeito** do indicativo.",
+      "dica": "Lembre-se de que o pretérito imperfeito mostra ações habituais no passado.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "No modo subjuntivo, para indicar desejo ou possibilidade no presente com 'que': 'Espero que a turma ___ bem na prova.'",
+      "alternativas": [
+        "parta",
+        "partiu",
+        "partirá"
+      ],
+      "porque": [
+        "A forma 'partiu' está no pretérito perfeito do indicativo (certeza no passado), e não no presente do subjuntivo.",
+        "A forma 'partirá' está no futuro do presente do indicativo, e não no presente do subjuntivo."
+      ],
+      "explicacao": "No **presente do subjuntivo** (introduzido por **que**), os verbos da **3ª conjugação** recebem a terminação **-a**: **que eu parta**, **que a turma parta**.",
+      "dica": "Observe a palavra 'que' expressando desejo e escolha a forma terminada em -a.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q33",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase traz um verbo da 3ª conjugação no **pretérito imperfeito do subjuntivo** (indicando hipótese com 'se')?",
+      "alternativas": [
+        "Se eu abrisse o presente agora, ficaria surpresa.",
+        "Quando eu abrir o presente, mostro a você.",
+        "Que eu abra o presente com muito cuidado.",
+        "Eu abri o presente ontem à noite."
+      ],
+      "porque": [
+        "A expressão 'Quando eu abrir' está no futuro do subjuntivo, e não no pretérito imperfeito do subjuntivo.",
+        "A expressão 'Que eu abra' está no presente do subjuntivo, e não no pretérito imperfeito.",
+        "A forma 'abri' está no pretérito perfeito do indicativo, afirmando um fato passado."
+      ],
+      "explicacao": "O **pretérito imperfeito do subjuntivo** dos verbos regulares em **-ir** usa a terminação **-isse** com ideia hipotética (**se eu abrisse**, **se eu dormisse**).",
+      "dica": "Procure a frase com 'Se eu...' e a terminação -isse.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q34",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma verbal da **3ª conjugação** à sua forma nominal correspondente:",
+      "pares": [
+        [
+          "partir",
+          "Infinitivo"
+        ],
+        [
+          "dividindo",
+          "Gerúndio"
+        ],
+        [
+          "dormido",
+          "Particípio"
+        ]
+      ],
+      "explicacao": "As **formas nominais** são: **infinitivo** (**partir**), **gerúndio** em **-ndo** (**dividindo**) e **particípio** em **-ido** (**dormido**).",
+      "dica": "Identifique a terminação de cada forma nominal: -ir, -indo e -ido.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q35",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Nós **dormiríamos** cedo se não houvesse jogo', o verbo destacado está no pretérito perfeito do indicativo.",
+      "resposta": false,
+      "explicacao": "A forma **dormiríamos** está no **futuro do pretérito** do indicativo (terminação **-íamos**), expressando uma ação condicionada a outra.",
+      "dica": "Repare na terminação -íamos de dormiríamos.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "No **futuro do subjuntivo**, para indicar uma ação futura condicionada a 'quando': 'Quando você ___ o caderno, guarde na mochila.'",
+      "alternativas": [
+        "abrir",
+        "abre",
+        "abriu"
+      ],
+      "porque": [
+        "A forma 'abre' está no presente do indicativo, enquanto a oração com 'Quando você...' pede o futuro do subjuntivo.",
+        "A forma 'abriu' está no pretérito perfeito do indicativo (fato passado), e não no futuro do subjuntivo."
+      ],
+      "explicacao": "No **futuro do subjuntivo**, os verbos regulares em **-ir** mantêm a forma igual ao infinitivo na 1ª e na 3ª pessoa do singular (**quando eu abrir**, **quando você abrir**).",
+      "dica": "Teste a frase com 'Quando você...' e o infinitivo do verbo.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q37",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "No **imperativo negativo** da 3ª conjugação, qual vogal aparece nas terminações de **abrir** e **partir** (não abras, não abra, não partas, não parta)?",
+      "alternativas": [
+        "A vogal a.",
+        "A vogal e.",
+        "A vogal i.",
+        "A vogal o."
+      ],
+      "porque": [
+        "A vogal 'e' não forma as terminações do imperativo negativo de abrir ou partir na 3ª conjugação.",
+        "A vogal 'i' aparece na vogal temática do infinitivo (-ir), e não nas terminações 'não abras' e 'não partas'.",
+        "A vogal 'o' aparece na 1ª pessoa do presente do indicativo (eu abro, eu parto), e não no imperativo negativo."
+      ],
+      "explicacao": "Assim como na 2ª conjugação, os verbos da **3ª conjugação** usam a vogal **a** no **imperativo negativo**: **não abras**, **não abra**, **não partas**, **não parta**.",
+      "dica": "Observe a letra destacada em: não abr**a**s, não abr**a**, não part**a**s.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q38",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "afirmacao": "No modo subjuntivo, o verbo **dividir** flexiona-se como: **que eu divida** (presente), **se eu dividisse** (pretérito imperfeito) e **quando eu dividir** (futuro).",
+      "resposta": true,
+      "explicacao": "Para os verbos regulares da **3ª conjugação**, o **subjuntivo** segue o padrão: **que eu divida** (-a), **se eu dividisse** (-isse) e **quando eu dividir** (-ir).",
+      "dica": "Confira as terminações com 'que', 'se' e 'quando'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases com o verbo **abrir** na ordem dos tempos do indicativo: primeiro pretérito perfeito (passado concluído), depois presente (agora) e por último futuro do presente (depois):",
+      "itens": [
+        "Eu abri a caixa ontem.",
+        "Eu abro a caixa agora.",
+        "Eu abrirei a caixa amanhã."
+      ],
+      "explicacao": "Na 1ª pessoa do singular do **indicativo**, **abrir** muda de **abri** (pretérito perfeito) para **abro** (presente) e **abrirei** (futuro do presente).",
+      "dica": "Ordene de acordo com 'ontem', 'agora' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-3conj-q40",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Ligue cada frase com verbo da **3ª conjugação** ao modo verbal correspondente:",
+      "pares": [
+        [
+          "Elas **dividiram** o lanche com a turma.",
+          "Modo indicativo (certeza)"
+        ],
+        [
+          "Se eu **dormisse** cedo, acordaria disposta.",
+          "Modo subjuntivo (hipótese)"
+        ],
+        [
+          "**Parte** já para a quadra de esportes!",
+          "Modo imperativo afirmativo (ordem)"
+        ],
+        [
+          "**Não durmas** com a janela aberta no frio.",
+          "Modo imperativo negativo (conselho/proibição)"
+        ]
+      ],
+      "explicacao": "O **indicativo** afirma certeza (**dividiram**), o **subjuntivo** expressa hipótese (**se dormisse**) e o **imperativo** orienta ou proíbe (**parte**, **não durmas**).",
+      "dica": "Veja se a frase afirma um fato, cria uma hipótese com 'se' ou dá ordem/proibição.",
+      "nova": true
     }
   ]
 }
