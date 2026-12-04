@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 66183e7 -->
+<!-- ultimo-commit: d763373 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -83,6 +83,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais — Dono aprovou lp-verbos e ma-comparar-fracoes (aprovar.js)
 - 📦 `02d91d9` Registra aprovação de lp-verbos-1conj e ma-medidas
 - 📦 `66183e7` Aprova lp-verbos e ma-comparar-fracoes
+- ✅ Resolvido: Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais — Dono dispensou as questões a mais de lp-verbos-auxiliares (já há questões de LP suficientes); nada a colar no Gemini
+- 📦 `d763373` Reabre pendência de lp-verbos-auxiliares e atualiza versão offline
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

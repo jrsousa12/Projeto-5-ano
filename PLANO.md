@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais
-- **Modelo indicado: undefined** (undefined). Trocar com `/model`.
+- Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
