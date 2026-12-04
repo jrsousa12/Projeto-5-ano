@@ -77,7 +77,7 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
 
   if (!rodada.itens.length) {
     app.tela.innerHTML = cabecalho('Revisão do dia', '#inicio', cor) +
-      clauFala('Nada para revisar hoje! Seu caderno de erros está em dia. 🎉', 'festa');
+      clauFala('Nada para revisar hoje! Seu caderno de erros está em dia. 🎉<br>Descanse um pouquinho e volte amanhã! 🌙', 'dormindo');
     gravarRodada(null);
     return;
   }

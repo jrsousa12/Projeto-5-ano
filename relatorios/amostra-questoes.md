@@ -4,16 +4,19 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q27** (vf, EF05LP05, nível 1) 
-- O **particípio** regular dos verbos da 1ª conjugação termina em **-ado**, como em falado, cantado e desenhado. → **VERDADEIRO**
-- **Explicação:** Nos verbos regulares terminados em **-ar**, o **particípio** é formado com a terminação **-ado** (falado, cantado, cortado).
+**lp-verbos-1conj-q24** (multipla, EF05LP05, nível 1) Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?
+- ✅ Presente.
+- ◻️ Pretérito perfeito. — _No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual._
+- ◻️ Futuro do presente. — _No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'._
+- ◻️ Pretérito imperfeito. — _No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'._
+- **Explicação:** O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.
 
-**lp-verbos-1conj-q39** (ordenar, EF05LP05, nível 3) Coloque as frases na ordem cronológica dos tempos do indicativo: primeiro pretérito perfeito (passado), depois presente (agora) e por último futuro do presente (depois):
-- 1. Laura andou de bicicleta ontem.
-- 2. Laura anda de bicicleta agora.
-- 3. Laura andará de bicicleta amanhã.
-- **Explicação:** A sequência do passado para o futuro usa **andou** (pretérito perfeito), **anda** (presente) e **andará** (futuro do presente).
+**lp-verbos-1conj-q35** (vf, EF05LP05, nível 2) 
+- Na frase 'Se tivesse tinta, Sofia **desenharia** um arco-íris', o verbo destacado está no futuro do presente. → **FALSO**
+- **Explicação:** A terminação **-aria** em **desenharia** indica o **futuro do pretérito** (algo que aconteceria sob uma condição), e não o futuro do presente (desenhará).
 
-**lp-verbos-1conj-q25** (vf, EF05LP05, nível 1) 
-- Na frase 'Ontem nós **desenhamos** uma árvore no caderno', a terminação -amos indica que o verbo está no futuro. → **FALSO**
-- **Explicação:** A palavra 'ontem' mostra que a ação já aconteceu; portanto, **desenhamos** está no **pretérito perfeito** (passado).
+**lp-verbos-1conj-q36** (lacuna, EF06LP04, nível 2) Para transformar 'Corta o papel com cuidado!' em **imperativo negativo** para 'tu', dizemos: 'Não ___ o papel com pressa!'
+- ✅ cortes
+- ◻️ corta — _No imperativo negativo com 'tu', não usamos 'corta' (que é do afirmativo); usamos 'não cortes'._
+- ◻️ cortou — _A forma 'cortou' está no passado do indicativo, não servindo para dar uma proibição no imperativo._
+- **Explicação:** No **imperativo negativo**, o verbo da 1ª conjugação troca o -a por **-e**: com 'tu', fica **não cortes**; com 'você', fica **não corte**.
