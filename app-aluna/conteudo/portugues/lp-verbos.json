@@ -398,6 +398,370 @@
         "Pedro pintará o desenho na folha."
       ],
       "explicacao": "A sequência começa com 'pinta' no presente, segue com 'pintou' no pretérito e termina com 'pintará' no futuro. A linha do tempo fica bem organizada."
+    },
+    {
+      "id": "lp-verbos-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Ontem ventou bastante na hora da saída da escola', o verbo **ventou** indica:",
+      "alternativas": [
+        "um fenômeno da natureza.",
+        "uma ação feita por alguém.",
+        "um estado do clima na sala.",
+        "uma ordem dada aos alunos."
+      ],
+      "porque": [
+        "Nenhuma pessoa realiza a ação de ventar; 'ventou' expressa um fenômeno da natureza.",
+        "Verbos de estado mostram como alguém ou algo é ou está, enquanto 'ventou' indica um fenômeno da natureza.",
+        "A frase apenas conta algo que aconteceu ontem no modo indicativo, sem dar ordem no modo imperativo."
+      ],
+      "explicacao": "O verbo **ventou** expressa um **fenômeno da natureza**, assim como chover, nevar e trovejar.",
+      "dica": "Pense se alguém fez essa ação ou se ela acontece na natureza.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q22",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "O verbo **vender** termina em -er no infinitivo e, por isso, pertence à 2ª conjugação.",
+      "resposta": true,
+      "explicacao": "Verbos terminados em **-ar** são da 1ª conjugação, em **-er** são da **2ª conjugação** e em **-ir** são da 3ª conjugação.",
+      "dica": "Olhe as duas últimas letras do verbo 'vender'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'O menino **olha** na escura escada', a forma no infinitivo do verbo destacado é ___.",
+      "alternativas": [
+        "olhar",
+        "olhando",
+        "olhou"
+      ],
+      "porque": [
+        "A forma 'olhando' está no gerúndio (terminação -ndo), enquanto o infinitivo termina em -ar: olhar.",
+        "A forma 'olhou' está conjugada no passado, e não no infinitivo (o nome do verbo terminado em -ar)."
+      ],
+      "explicacao": "Passar um verbo para o **infinitivo** é voltar ao seu nome original terminado em -ar, -er ou -ir. De 'olha', temos **olhar**.",
+      "dica": "Diga o nome original do verbo terminado em -ar.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual alternativa apresenta um verbo da **3ª conjugação** no infinitivo?",
+      "alternativas": [
+        "partir",
+        "escrever",
+        "desenhar",
+        "conversar"
+      ],
+      "porque": [
+        "O verbo 'escrever' termina em -er, por isso pertence à 2ª conjugação, e não à 3ª.",
+        "O verbo 'desenhar' termina em -ar, por isso pertence à 1ª conjugação.",
+        "O verbo 'conversar' termina em -ar, por isso pertence à 1ª conjugação."
+      ],
+      "explicacao": "A **3ª conjugação** reúne os verbos cujo infinitivo termina em **-ir**, como **partir**, sair e sorrir.",
+      "dica": "Procure o verbo terminado em -ir.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q25",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Amanhã nós jogaremos queimada no pátio', o verbo **jogaremos** está no tempo presente.",
+      "resposta": false,
+      "explicacao": "A palavra 'amanhã' e a terminação de **jogaremos** mostram que a ação ainda vai acontecer, portanto o verbo está no **futuro**.",
+      "dica": "Observe a palavra 'amanhã' no início da frase.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 1,
+      "enunciado": "Eu escrevo uma carta para minha avó. Nós ___ uma carta para nossa avó.",
+      "alternativas": [
+        "escrevemos",
+        "escrevem",
+        "escreveu"
+      ],
+      "porque": [
+        "A forma 'escrevem' combina com 'eles' ou 'elas' (3ª pessoa do plural), enquanto 'nós' pede 'escrevemos'.",
+        "A forma 'escreveu' está no singular e no passado, não combinando com 'nós' no presente."
+      ],
+      "explicacao": "Na 1ª pessoa do plural (**nós**), o verbo 'escrever' no presente fica **escrevemos**.",
+      "dica": "Mude o verbo para combinar com o pronome 'nós'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q27",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'A gatinha parece cansada depois de brincar', o verbo **parece** indica um estado.",
+      "resposta": true,
+      "explicacao": "Verbos como **ser, estar e parecer** mostram o jeito ou a condição do ser, indicando um **estado**.",
+      "dica": "Veja se 'parece' mostra uma ação física ou o estado da gatinha.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'E o menino **encolhe** de medo', qual é o infinitivo do verbo destacado?",
+      "alternativas": [
+        "encolher",
+        "encolhir",
+        "encolhando",
+        "encolheu"
+      ],
+      "porque": [
+        "O verbo não termina em -ir; sua terminação correta no infinitivo é -er (encolher), da 2ª conjugação.",
+        "A terminação -ando indica gerúndio (e ainda troca a vogal temática -er por -ando), não infinitivo.",
+        "A forma 'encolheu' está no pretérito, e não no infinitivo."
+      ],
+      "explicacao": "O verbo **encolhe** vem do infinitivo **encolher**, que termina em -er e pertence à 2ª conjugação.",
+      "dica": "Complete a frase: 'O menino vai ___'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada verbo conjugado ao seu infinitivo e gerúndio correspondentes:",
+      "pares": [
+        [
+          "falaste",
+          "falar / falando"
+        ],
+        [
+          "morreu",
+          "morrer / morrendo"
+        ],
+        [
+          "dormia",
+          "dormir / dormindo"
+        ],
+        [
+          "desenhei",
+          "desenhar / desenhando"
+        ]
+      ],
+      "explicacao": "O **infinitivo** mostra o verbo terminado em -ar, -er ou -ir, e o **gerúndio** traz a terminação **-ndo**.",
+      "dica": "Observe a primeira sílaba de cada verbo para ligar aos pares certos.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q30",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "O verbo **pôr** e seus derivados (como **compor** e **repor**) pertencem a qual conjugação?",
+      "alternativas": [
+        "2ª conjugação, porque sua forma antiga era poer.",
+        "1ª conjugação, porque termina com a letra r.",
+        "3ª conjugação, porque é um verbo irregular curto.",
+        "Nenhuma conjugação, pois não termina em vogal."
+      ],
+      "porque": [
+        "Nem todo verbo terminado em r é da 1ª conjugação; a 1ª precisa da vogal temática 'a' (-ar), e 'pôr' veio de 'poer'.",
+        "A 3ª conjugação exige a vogal temática 'i' (-ir), enquanto 'pôr' deriva do antigo 'poer'.",
+        "O verbo 'pôr' faz parte das três conjugações estudadas, encaixando-se na 2ª conjugação por causa da origem 'poer'."
+      ],
+      "explicacao": "O verbo **pôr** e seus derivados pertencem à **2ª conjugação**, pois na origem da língua portuguesa o verbo se escrevia **poer** (terminado em -er).",
+      "dica": "Lembre-se da explicação da folha sobre a forma antiga do verbo pôr.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q31",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Menina, **guarda** seus brinquedos agora!', o verbo está no **modo imperativo**, pois expressa um pedido ou ordem.",
+      "resposta": true,
+      "explicacao": "O **modo imperativo** é usado para dar uma ordem, fazer um pedido ou dar um conselho ao interlocutor.",
+      "dica": "Repare se a frase expressa certeza, dúvida ou um pedido/ordem.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP06",
+      "nivel": 2,
+      "enunciado": "Completando com o verbo **pôr** no futuro do presente: 'Amanhã eu ___ os livros na mochila antes de dormir.'",
+      "alternativas": [
+        "porei",
+        "pus",
+        "punha"
+      ],
+      "porque": [
+        "A forma 'pus' indica o pretérito perfeito (ontem eu pus), enquanto a frase pede o futuro ('amanhã').",
+        "A forma 'punha' indica o pretérito imperfeito (antigamente eu punha), e não uma ação futura."
+      ],
+      "explicacao": "No **futuro do presente**, a 1ª pessoa do singular (eu) do verbo **pôr** é **porei**.",
+      "dica": "Pense na palavra 'amanhã': 'Amanhã eu ___'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q33",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Na frase 'Os alunos **estão lendo** a história em dupla', qual é o verbo auxiliar e qual é o verbo principal?",
+      "alternativas": [
+        "'estão' é o verbo auxiliar e 'lendo' é o verbo principal.",
+        "'lendo' é o verbo auxiliar e 'estão' é o verbo principal.",
+        "Os dois são verbos principais sem auxiliar.",
+        "'alunos' é o verbo auxiliar e 'lendo' é o principal."
+      ],
+      "porque": [
+        "É o contrário: quem carrega o sentido principal da ação de ler é 'lendo', enquanto 'estão' apenas acompanha e marca o tempo.",
+        "Quando dois verbos formam uma locução verbal, o primeiro ('estão') funciona como auxiliar e o segundo ('lendo') como principal.",
+        "A palavra 'alunos' é um substantivo (sujeito da frase), e não um verbo."
+      ],
+      "explicacao": "Em **estão lendo**, o verbo **estão** acompanha e flexiona tempo e pessoa (verbo auxiliar), enquanto **lendo** traz a ação principal (verbo principal).",
+      "dica": "Veja qual palavra mostra a ação principal que os alunos fazem.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q34",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada frase ao sentido indicado pelo verbo destacado:",
+      "pares": [
+        [
+          "O cachorro **correu** pelo quintal.",
+          "Ação"
+        ],
+        [
+          "A professora **está** contente com a turma.",
+          "Estado"
+        ],
+        [
+          "**Trovejou** durante a madrugada.",
+          "Fenômeno da natureza"
+        ]
+      ],
+      "explicacao": "Os verbos podem expressar **ação** (correr), **estado** (estar) ou **fenômeno da natureza** (trovejar).",
+      "dica": "Compare quem faz algo, como alguém se sente e o que acontece no céu.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q35",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Se você **estudasse** mais cedo, poderia brincar agora', o verbo destacado está no modo indicativo porque mostra uma certeza.",
+      "resposta": false,
+      "explicacao": "A palavra 'Se' e a forma **estudasse** mostram uma hipótese ou possibilidade, característica do **modo subjuntivo**, e não do indicativo.",
+      "dica": "Observe a palavrinha 'Se' no começo da frase.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Para o verbo **sorrir**, as três formas nominais são sorrir (infinitivo), ___ (gerúndio) e sorrido (particípio).",
+      "alternativas": [
+        "sorrindo",
+        "sorria",
+        "sorrirá"
+      ],
+      "porque": [
+        "A forma 'sorria' está conjugada no pretérito imperfeito do indicativo, enquanto o gerúndio termina em -ndo (sorrindo).",
+        "A forma 'sorrirá' está no futuro do presente, e não no gerúndio."
+      ],
+      "explicacao": "As três **formas nominais** de sorrir são **sorrir** (infinitivo), **sorrindo** (gerúndio, terminado em -ndo) e **sorrido** (particípio, terminado em -do).",
+      "dica": "Lembre-se da terminação -ndo do gerúndio.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q37",
+      "tipo": "multipla",
+      "habilidade": "EF05LP06",
+      "nivel": 3,
+      "enunciado": "Reescrevendo a frase 'Eu **ponho** o caderno na mesa' na 1ª pessoa do plural (**nós**), como ela fica?",
+      "alternativas": [
+        "Nós pomos o caderno na mesa.",
+        "Nós ponhamos o caderno na mesa.",
+        "Nós puseram o caderno na mesa.",
+        "Nós põe o caderno na mesa."
+      ],
+      "porque": [
+        "A forma 'ponhamos' pertence ao presente do subjuntivo (que nós ponhamos), enquanto no presente do indicativo usamos 'pomos'.",
+        "A forma 'puseram' está no passado e na 3ª pessoa do plural (eles), e não com 'nós' no presente.",
+        "A forma 'põe' combina com 'ele' ou 'ela' no singular, não com 'nós'."
+      ],
+      "explicacao": "No presente do indicativo, o verbo **pôr** conjugado com **nós** fica **pomos**: 'Nós pomos o caderno na mesa'.",
+      "dica": "Lembre-se de que o verbo pôr com 'nós' no presente é bem curtinho: 'pomos'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q38",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "afirmacao": "No modo indicativo, o **pretérito perfeito** indica uma ação concluída no passado (como 'cortei'), enquanto o **pretérito imperfeito** indica uma ação contínua ou habitual no passado (como 'cortava').",
+      "resposta": true,
+      "explicacao": "O **pretérito perfeito** mostra algo terminado no passado ('cortei'), e o **pretérito imperfeito** mostra algo que acontecia com frequência ou durava no passado ('cortava').",
+      "dica": "Compare 'ontem eu cortei' com 'antigamente eu cortava'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP06",
+      "nivel": 3,
+      "enunciado": "Coloque as pessoas gramaticais na ordem tradicional da conjugação verbal (1ª, 2ª e 3ª pessoa do singular, seguidas da 1ª pessoa do plural):",
+      "itens": [
+        "eu (1ª pessoa do singular)",
+        "tu (2ª pessoa do singular)",
+        "ele/ela (3ª pessoa do singular)",
+        "nós (1ª pessoa do plural)"
+      ],
+      "explicacao": "As pessoas do discurso seguem a ordem **eu, tu, ele/ela** no singular e **nós, vós, eles/elas** no plural.",
+      "dica": "Comece por quem fala ('eu') e siga até 'nós'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-q40",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Ligue cada exemplo ao tempo ou modo verbal usado em sala:",
+      "pares": [
+        [
+          "Se eu **tivesse** tempo, leria mais.",
+          "Pretérito imperfeito do subjuntivo"
+        ],
+        [
+          "Quando eu **chegar**, aviso você.",
+          "Futuro do subjuntivo"
+        ],
+        [
+          "Mamãe **cortará** o bolo mais tarde.",
+          "Futuro do presente do indicativo"
+        ],
+        [
+          "Menino, **corta** isso!",
+          "Modo imperativo"
+        ]
+      ],
+      "explicacao": "As expressões **se eu...** e **quando eu...** ajudam a reconhecer os tempos do **subjuntivo**, enquanto **cortará** marca certeza futura no **indicativo** e **corta!** dá uma ordem no **imperativo**.",
+      "dica": "Observe as palavras iniciais 'Se eu', 'Quando eu' e o ponto de exclamação no pedido.",
+      "nova": true
     }
   ]
 }

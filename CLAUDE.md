@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações) — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>` — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

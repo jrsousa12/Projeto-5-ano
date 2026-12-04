@@ -2,6 +2,17 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "aprovar-lp-verbos-ma-comparar-fracoes",
+      "tipo": "revisar",
+      "detalhes": [],
+      "titulo": "aprovação de lp-verbos, ma-comparar-fracoes",
+      "aprovar": [
+        "lp-verbos",
+        "ma-comparar-fracoes"
+      ],
+      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>`"
+    },
+    {
       "id": "pmx8cq2d5",
       "tipo": "planejamento",
       "detalhes": [],
