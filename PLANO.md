@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em relatorios/ (revisao-ma-porcentagem.md e revisao-lp-verbos-2conj.md) e dizer 'aprovado' para liberar ma-porcentagem e lp-verbos-2conj (aprovação ainda NÃO feita)
+- Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-1conj, ma-medidas → `node ferramentas/aprovar.js <id>`
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 - **Em paralelo**: Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas — modelo indicado: **Opus**.
 
