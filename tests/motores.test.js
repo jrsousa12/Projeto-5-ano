@@ -79,3 +79,13 @@ test('correção de todos os tipos', () => {
   assert.ok(!correta(ord, ['b', 'a', 'c']));
   assert.equal(respostaCerta(ord), 'a → b → c');
 });
+
+test('amostra-questoes: gera o relatório só com as questões pedidas (--desde)', async () => {
+  const { execFileSync } = await import('node:child_process');
+  const { readFileSync } = await import('node:fs');
+  const saida = execFileSync('node', ['ferramentas/amostra-questoes.js', 'lp-verbos-1conj', '3', '--desde', '21'], { encoding: 'utf8' });
+  assert.match(saida, /OK: relatorios\/amostra-questoes\.md/);
+  const ids = [...readFileSync('relatorios/amostra-questoes.md', 'utf8').matchAll(/\*\*lp-verbos-1conj-q(\d+)\*\*/g)].map((m) => Number(m[1]));
+  assert.equal(ids.length, 3);
+  assert.ok(ids.every((n) => n >= 21));
+});

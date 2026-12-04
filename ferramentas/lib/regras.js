@@ -81,11 +81,12 @@ export function avisosAssunto(a) {
   if (!nivel(3)) av.push(`${a.id}: nenhuma questão de nível 3`);
   const tipos = new Set(qs.map((q) => q.tipo));
   if (tipos.size < 3) av.push(`${a.id}: só ${tipos.size} tipo(s) de questão`);
-  // V ou F equilibrado (regra do dono, 02/12/2026): metade falsa, tolerância de 1.
+  // V ou F equilibrado (regra do dono, 02/12/2026): metade falsa, aceitando de 35% a 65% de falsas (ajuste de 04/12/2026).
   const vf = qs.filter((q) => q.tipo === 'vf');
   const verdadeiras = vf.filter((q) => q.resposta === true).length;
-  if (vf.length >= 2 && Math.abs(verdadeiras - (vf.length - verdadeiras)) > 1) {
-    av.push(`${a.id}: V ou F desequilibrado (${verdadeiras} V × ${vf.length - verdadeiras} F; meta: metade falsa)`);
+  const falsas = vf.length - verdadeiras;
+  if (vf.length >= 2 && (falsas / vf.length < 0.35 || falsas / vf.length > 0.65)) {
+    av.push(`${a.id}: V ou F desequilibrado (${verdadeiras} V × ${falsas} F; meta: metade falsa)`);
   }
   // Matemática: o conferidor de contas recalcula textos e gabaritos.
   if (a.materia === 'matematica') av.push(...conferirAssunto(a).map((x) => `🔢 ${x}`));

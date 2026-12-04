@@ -16,6 +16,11 @@ test('números exatos: frações, comparação e escrita', () => {
   assert.deepEqual(divisaoComResto(139, 4), { quociente: 34, resto: 3 });
 });
 
+test('soma em palavras ("1 min e 20 s", "mais 15 min") não é lida como conta errada', () => {
+  for (const t of ['1 min e 20 s = 80 segundos', '30 min até 20h00 mais 15 min = 20h15', '2 h e 30 min = 150 minutos']) assert.equal(erros(t), 0, t);
+  assert.equal(erros('20 s = 90 segundos'), 1);
+});
+
 test('contas certas no texto não geram aviso', () => {
   for (const t of [
     '13 416 + 15 962 = 29 378', '3 × 2/8 = 2/8 + 2/8 + 2/8 = 6/8 do melão', '139 ÷ 4 = 34, e restam 3 unidades',

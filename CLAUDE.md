@@ -23,6 +23,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Questões a mais** num assunto que já existe: `node ferramentas/prompt-gemini.js --mais id1[,id2]` → `roteiros/prompts/<id>-mais.md` → resposta do Gemini: `node ferramentas/ciclo.js <arquivo> --acrescentar` (as novas ficam `"nova": true`, escondidas até o `aprovar.js`)
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
   - **Registro (memória do projeto)**: `node ferramentas/registro.js` → fila em `ferramentas/fichas/pendencias.json` (a 1ª = próxima tarefa, no topo do CLAUDE.md e do NOTAS.md); `--resolver <n> "feito"`, `--nova "texto" [--tipo] [--primeiro] [--detalhe]`, `--feito "ajuste"`, `--lista`. Tudo vai para o `HISTORICO.md` (commits entram sozinhos)
+  - **Amostra de questões aprovadas** (revisão em lote): `node ferramentas/amostra-questoes.js id1,id2 [n] [--desde 21]` → `relatorios/amostra-questoes.md`
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
   - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`
@@ -47,7 +48,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **Próximas tarefas**: ver "Situação agora" no `PLANO.md` (automático).
 - **Fim de cada tarefa** (obrigatório): registrar com o **motor de registro** (`node ferramentas/registro.js --resolver <n> "o que foi feito"`, ou `--feito "ajuste"`, ou `--nova "pendência"`); se uma etapa mudou, atualizar `ferramentas/fichas/etapas.json`; rodar `node ferramentas/preparar.js` (atualiza PLANO, topo do CLAUDE.md e NOTAS.md e traz os commits ao `HISTORICO.md`); na resposta ao dono, dizer a **próxima tarefa** e o **modelo indicado**.
 - **Público**: o dono é professor e não programa; explicar em português simples.
-- **V ou F**: cerca de metade falsa em cada assunto (decisão do dono, 02/12/2026); o `validar.js` avisa se desequilibrar.
+- **V ou F**: cerca de metade falsa em cada assunto (decisão do dono, 02/12/2026); o `validar.js` avisa se as falsas ficarem fora de 35%–65% (ajuste de 04/12/2026).
 - **Material de sala vem aos poucos**: o dono envia por partes; transcrever sem nomes em `roteiros/material-sala/<id>.md` e só gerar o prompt quando ele disser que terminou.
 - **Idioma**: responder sempre em português do Brasil (PT-BR), inclusive resumos, avisos e mensagens de commit. Texto do app em PT-BR, tom leve e encorajador, com a Clau.
 

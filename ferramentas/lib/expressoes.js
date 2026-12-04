@@ -157,6 +157,9 @@ function conferirPar(a, rel, b, depois) {
 }
 
 const LIMITE = /[\p{L}\d,./]/u;
+// O número é só parte de uma soma em palavras ("1 min e 20 s = 80 s", "30 min mais 15 min = 20h15"):
+// o "=" que vem depois fala da soma toda, então não dá para conferir só este pedaço.
+const PARTE_DE_SOMA = /(?:\d\s?(?:h|min|minutos?|horas?|s|seg|segundos?)\s+e|\bmais|\bmenos)\s+$/iu;
 
 // Todas as contas com =, <, > do texto, já conferidas: [{ trecho, erro }] (erro null = fecha).
 export function contasNoTexto(texto) {
@@ -166,6 +169,7 @@ export function contasNoTexto(texto) {
     if (!/[\dR]/.test(s[i]) || (i > 0 && LIMITE.test(s[i - 1]))) continue;
     const e = lerExpressao(s, i);
     if (!e) continue;
+    if (PARTE_DE_SOMA.test(s.slice(Math.max(0, i - 14), i))) { i = e.fim - 1; continue; }
     const lados = [e];
     const rels = [];
     let fim = e.fim;
