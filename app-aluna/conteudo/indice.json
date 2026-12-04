@@ -29,7 +29,8 @@
   },
   "lp-sujeito-predicado": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-verbo-por": {
     "revisada": true,
@@ -65,7 +66,8 @@
   },
   "ma-operacoes-fracoes": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "ma-porcentagem": {
     "revisada": true,

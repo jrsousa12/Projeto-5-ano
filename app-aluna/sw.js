@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-6e8c27fcde';
+const VERSAO = 'clau-aluna-430827f522';
 const ARQUIVOS = [
   './',
   './CLAUDE.md',
