@@ -1,4 +1,11 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmx8cf34e",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Colar no Gemini os prompts de questões a mais (lp-sujeito-predicado e ma-operacoes-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: verbos; Matemática: demais assuntos)"
+    }
+  ]
 }
