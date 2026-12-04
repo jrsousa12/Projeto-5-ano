@@ -1,0 +1,9 @@
+# ferramentas/ — regras locais
+
+- **Motores**: cada um pequeno (< 200 linhas) e com saída curta; partes comuns em `lib/` (arquivos, blocos, consertos, encaixe, expressões, lote, regras, pendências, histórico).
+- **Fichas** (`fichas/`, fonte única): `pendencias.json` (fila; a 1ª = próxima tarefa), `etapas.json` (etapas do PLANO), `modelos.json` (tipo de tarefa → modelo). Mudar só via `registro.js` ou editando a ficha, nunca o texto gerado.
+- **Ordem do `preparar.js`**: índice → offline → validar → situação → testes (`--conferir` não grava; é o que o GitHub roda).
+- **Ciclo do Gemini**: `ciclo.js` orquestra `importar` → consertos → `validar` → `revisao` → `preparar` → commit. Conserto repetido vira regra em `lib/consertos.js`, não edição à mão.
+- **Contas**: `conferir-contas.js` (motor em `lib/conferir-contas.js` + `lib/expressoes.js`); roda no `validar`, `ciclo` e relatório.
+- **Novo motor**: plano aprovado pelo dono → registrar em "Comandos úteis" do `CLAUDE.md` da raiz → teste em `tests/<assunto>.test.js`.
+- **Gerados por motores (não editar)**: `roteiros/prompts/*`, `roteiros/lotes/*`, `relatorios/*`, parte automática do `PLANO.md`, topo do `CLAUDE.md` e do `NOTAS.md`.

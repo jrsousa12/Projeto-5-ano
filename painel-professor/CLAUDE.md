@@ -1,0 +1,9 @@
+# painel-professor/ — regras locais
+
+- **Entrada**: `js/painel.js`; uma tela por arquivo em `js/telas/` (entrar, lista, aluna, tarefa, exercícios).
+- **PIN** (`js/pin.js`): criado no 1º acesso; só o hash (SHA-256 com sal) no `localStorage`. **Nunca** gravar o número em arquivo do projeto.
+- **Dados** (`js/armazem.js`): só neste aparelho; sem servidor nem banco.
+- **Relatório** chega por link `#r=`; **tarefa** sai por link `#t=` (formato em `app-aluna/js/util/link.js`).
+- **Reaproveita** `app-aluna/js` (conteúdo, motores, questões); não copiar código de lá.
+- **Privacidade**: só o primeiro nome da aluna; nada de nomes, contatos ou escola no repositório.
+- **Testes**: `node tests/painel.mjs`.

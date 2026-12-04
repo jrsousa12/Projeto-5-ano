@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Protocolo-token: criar CLAUDE.md curtos nas pastas app-aluna/, ferramentas/ e painel-professor/ (seção 2), quando o da raiz crescer
+- Protocolo-token: mapa 'arquivo alterado → testes ligados' (testes seletivos, seção 8)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
