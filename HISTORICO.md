@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c4761a8 -->
+<!-- ultimo-commit: 7ffe957 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -50,6 +50,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `c4761a8` Registra questões a mais de lp-verbos e ma-comparar-fracoes e gera prompts de lp-verbos-1conj e ma-medidas
 - 📥 Importado do Gemini: lp-verbos-1conj (+20 novas, total 40 questões; 1 conserto(s) automático(s))
 - 📥 Importado do Gemini: ma-medidas (+20 novas, total 40 questões; 1 conserto(s) automático(s))
+- ✅ Resolvido: Colar no Gemini o prompt de questões a mais (lp-verbos-1conj e ma-medidas); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-2conj/3conj/auxiliares, ma-porcentagem, ma-quatro-operacoes — Questões a mais de lp-verbos-1conj e ma-medidas importadas (20 novas em cada, esperando aprovação); assuntos repetidos descartados
+- 📦 `7ffe957` Importa lp-verbos-1conj, ma-medidas (aguarda aprovação)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

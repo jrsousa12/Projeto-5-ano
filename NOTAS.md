@@ -7,7 +7,7 @@
 
 ### Depois, nesta ordem
 2. Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-3. Colar no Gemini o prompt de questões a mais (lp-verbos-1conj e ma-medidas); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-2conj/3conj/auxiliares, ma-porcentagem, ma-quatro-operacoes — modelo **Opus**
+3. Colar no Gemini o prompt de questões a mais (lp-verbos-2conj e ma-porcentagem); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-3conj/auxiliares, ma-quatro-operacoes — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
