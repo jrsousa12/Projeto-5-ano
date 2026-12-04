@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-2e25db6ef2';
+const VERSAO = 'clau-painel-26db396f60';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -131,6 +131,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/fichas-classifique.js',
   '../app-aluna/js/motor/fichas-jogos.js',
   '../app-aluna/js/motor/fichas-ordem.js',
+  '../app-aluna/js/motor/fichas-palavra-escondida.js',
   '../app-aluna/js/motor/fichas-pistas.js',
   '../app-aluna/js/motor/fichas-sujeito.js',
   '../app-aluna/js/motor/figurinhas.js',
@@ -144,6 +145,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/monte-palavra.js',
   '../app-aluna/js/motor/numeros.js',
   '../app-aluna/js/motor/ordem.js',
+  '../app-aluna/js/motor/palavra-escondida.js',
   '../app-aluna/js/motor/pistas.js',
   '../app-aluna/js/motor/pizza.js',
   '../app-aluna/js/motor/relatorio.js',
@@ -185,6 +187,7 @@ const ARQUIVOS = [
   '../app-aluna/js/telas/memoria.js',
   '../app-aluna/js/telas/monte-palavra.js',
   '../app-aluna/js/telas/ordem.js',
+  '../app-aluna/js/telas/palavra-escondida.js',
   '../app-aluna/js/telas/perfil.js',
   '../app-aluna/js/telas/pistas.js',
   '../app-aluna/js/telas/pratica.js',

@@ -141,3 +141,17 @@
 .classif-animal.errada { border-color: var(--erro); background: var(--erro-fundo); }
 .conferir:disabled { opacity: .5; }
 @media (max-width: 360px) { .classif-caixas.c3 { grid-template-columns: 1fr 1fr; } }
+
+/* Palavra escondida (#palavraescondida): tocar na 1ª e na última letra */
+.esc-letras { display: flex; flex-wrap: nowrap; justify-content: center; gap: .3rem; margin: .4rem 0 1rem; }
+.esc-letra { flex: 1 1 0; min-width: 0; max-width: 2.6rem; padding: 0; height: 3rem; font: inherit; font-size: 1.5rem; font-weight: 800; color: var(--texto); background: var(--papel);
+  border: 2px solid var(--linha); border-radius: 10px; cursor: pointer; }
+.esc-letra.inicio { border-color: var(--cor); box-shadow: 0 0 0 3px var(--cor); }
+.esc-letra.achada { border-color: var(--ok); background: var(--ok-fundo); }
+.esc-lista { list-style: none; padding: 0; margin: 0 0 .6rem; display: grid; gap: .35rem; }
+.esc-lista li { background: var(--papel); border: 2px dashed var(--linha); border-radius: 12px; padding: .4rem .6rem; }
+.esc-lista li.achada { border-style: solid; border-color: var(--ok); background: var(--ok-fundo); }
+.esc-lista small { white-space: nowrap; }
+.esc-espaco { font-weight: 800; letter-spacing: .08em; margin-left: .3rem; }
+.esc-aviso { min-height: 1.4em; text-align: center; color: var(--suave); }
+@media (max-width: 360px) { .esc-letra { height: 2.6rem; font-size: 1.25rem; } }

@@ -135,3 +135,39 @@ test('classifique: rodadas revezam os tipos liberados e as figuras existem', () 
   Object.values(FIGURA_IMG).forEach((f) => assert.ok(existsSync(`app-aluna/img/ciencias/${f}.webp`), f));
   assert.ok(figuraAnimal('sapo').img && figuraAnimal('leão').emoji);
 });
+
+// Palavra escondida (#palavraescondida)
+import { PALAVRAS_ESCONDIDAS } from '../app-aluna/js/motor/fichas-palavra-escondida.js';
+import { montarRodadaEscondida, acharEscondida, posicao, pedaco, RODADAS_ESCONDIDA, TIPOS_ESCONDIDA }
+  from '../app-aluna/js/motor/palavra-escondida.js';
+
+test('palavra escondida: ficha confere (escondidas existem, sem repetir, tipos válidos)', () => {
+  assert.ok(PALAVRAS_ESCONDIDAS.length >= 30);
+  assert.equal(new Set(PALAVRAS_ESCONDIDAS.map((x) => x.palavra)).size, PALAVRAS_ESCONDIDAS.length, 'palavra grande repetida');
+  for (const item of PALAVRAS_ESCONDIDAS) {
+    assert.equal(item.palavra, item.palavra.toLocaleUpperCase('pt-BR'), `${item.palavra} em maiúsculas`);
+    assert.ok(item.escondidas.length >= 1 && item.escondidas.length <= 3, item.palavra);
+    assert.equal(new Set(item.escondidas.map((e) => e.p.toLowerCase())).size, item.escondidas.length, `${item.palavra}: repetida`);
+    for (const [k, e] of item.escondidas.entries()) {
+      assert.ok(TIPOS_ESCONDIDA[e.tipo], `${item.palavra}: tipo ${e.tipo}`);
+      assert.ok([...e.p].length >= 3 && [...e.p].length < [...item.palavra].length, `${item.palavra}: tamanho de ${e.p}`);
+      if (e.tipo === 'nome') assert.match(e.p, /^\p{Lu}/u, `${e.p}: nome com maiúscula`);
+      const pos = posicao(item, k);
+      assert.ok(pos, `${e.p} não está dentro de ${item.palavra}`);
+      assert.equal(acharEscondida(item, pos[0], pos[1]), k);
+      assert.equal(acharEscondida(item, pos[1], pos[0]), k, 'ordem dos toques não importa');
+    }
+  }
+});
+
+test('palavra escondida: pedaço errado ou de 1 letra não conta; rodada sem repetir', () => {
+  const sapato = PALAVRAS_ESCONDIDAS.find((x) => x.palavra === 'SAPATO');
+  assert.equal(pedaco('SAPATO', 2, 2), '');
+  assert.equal(acharEscondida(sapato, 2, 2), -1);
+  assert.equal(acharEscondida(sapato, 0, 2), -1); // "sap"
+  assert.equal(acharEscondida(sapato, 2, 5), 0); // "pato"
+  let s = 7;
+  const r = montarRodadaEscondida(() => (s = (s * 16807) % 2147483647) / 2147483647);
+  assert.equal(r.length, RODADAS_ESCONDIDA);
+  assert.equal(new Set(r.map((x) => x.palavra)).size, RODADAS_ESCONDIDA);
+});

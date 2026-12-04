@@ -8,6 +8,8 @@ import { JOGOS_PISTAS, RODADAS_PISTAS } from '../app-aluna/js/motor/pistas.js';
 import { FATOS, CADEIAS } from '../app-aluna/js/motor/fichas-ordem.js';
 import { conjugar, TEMPOS, PESSOAS } from '../app-aluna/js/motor/conjugar.js';
 import { TIPOS_CLASSIFIQUE, RODADAS_CLASSIFIQUE } from '../app-aluna/js/motor/classifique.js';
+import { PALAVRAS_ESCONDIDAS } from '../app-aluna/js/motor/fichas-palavra-escondida.js';
+import { RODADAS_ESCONDIDA, posicao } from '../app-aluna/js/motor/palavra-escondida.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -120,6 +122,39 @@ try {
   }
   await p.waitForSelector('.resultado');
   conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_CLASSIFIQUE - 1} de ${RODADAS_CLASSIFIQUE}`), 'classifique: placar final');
+  // Palavra escondida: botão sempre em Português; rodada 1 com pedaço errado e depois tudo achado; rodada 2 "mostrar".
+  await p.goto(url('materia/portugues'));
+  conferir(await p.locator('.extra-btn', { hasText: 'Palavra escondida' }).count() === 1, 'portugues mostra "Palavra escondida"');
+  await p.goto(url('palavraescondida'));
+  for (let r = 0; r < RODADAS_ESCONDIDA; r++) {
+    await p.waitForSelector('.esc-letra');
+    const palavra = (await p.locator('.esc-letra').allInnerTexts()).join('');
+    const item = PALAVRAS_ESCONDIDAS.find((x) => x.palavra === palavra);
+    const letra = (i) => p.locator(`.esc-letra[data-i="${i}"]`);
+    if (r === 1) {
+      await p.locator('.esc-mostrar').click();
+      conferir(await p.locator('.caixa-retorno.erro').count() === 1 && await p.locator('.esc-lista li.achada').count() === item.escondidas.length,
+        'palavra escondida: mostrar as respostas revela tudo e não conta ponto');
+    } else {
+      if (r === 0) {
+        const [a] = posicao(item, 0);
+        const outra = a === 0 ? 1 : 0; // pedaço de 2 letras que não é escondida
+        await letra(outra).click(); await letra(outra + 1).click();
+        const quem = item.escondidas.findIndex((e) => e.p.toLowerCase() === palavra.slice(outra, outra + 2).toLowerCase());
+        if (quem < 0) conferir((await p.locator('.esc-aviso').innerText()).includes('não está na lista') && await p.locator('.caixa-retorno').count() === 0,
+          'palavra escondida: pedaço errado só avisa');
+      }
+      for (const k of item.escondidas.keys()) {
+        if (await p.locator('.caixa-retorno').count()) break;
+        const [a, b] = posicao(item, k);
+        await letra(b).click(); await letra(a).click(); // de trás para a frente também vale
+      }
+      if (r === 0) { await foto(p, 'palavra-escondida'); conferir(await p.locator('.caixa-retorno.ok').count() === 1, 'palavra escondida: achar todas conta ponto'); }
+    }
+    await p.locator('.retorno .proxima').click();
+  }
+  await p.waitForSelector('.resultado');
+  conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_ESCONDIDA - 1} de ${RODADAS_ESCONDIDA}`), 'palavra escondida: placar final');
 } catch (e) {
   console.error(e);
   falhas++;

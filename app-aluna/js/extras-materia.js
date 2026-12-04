@@ -10,6 +10,7 @@ const EXTRAS = {
     { href: '#sujeito', texto: '🔎 Caça ao sujeito', precisa: ['lp-sujeito-predicado'] },
     { href: '#conjugador', texto: '🔤 Conjugador da Clau', precisa: ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj', 'lp-verbo-por', 'lp-verbos-auxiliares'] },
     { href: '#montepalavra', texto: '🧩 Monte a palavra', precisa: ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj'] },
+    { href: '#palavraescondida', texto: '🔍 Palavra escondida', precisa: [] }, // sempre (fora do roteiro da prova)
   ],
   matematica: [
     { href: '#pizza', texto: '🍕 Pizza das frações', precisa: ['ma-comparar-fracoes', 'ma-operacoes-fracoes'] },
@@ -25,7 +26,7 @@ const EXTRAS = {
     { href: '#classifique', texto: '🗂️ Classifique os animais', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] }],
 };
 
-export const extrasDaMateria = (mid) => (EXTRAS[mid] || []).filter((x) => x.precisa.some(disponivel))
+export const extrasDaMateria = (mid) => (EXTRAS[mid] || []).filter((x) => !x.precisa.length || x.precisa.some(disponivel))
   .map((x) => `<a class="btn jogo-btn extra-btn" href="${x.href}">${x.texto}</a>`);
 
 // Plano da véspera (na véspera e no dia) e prêmio para colorir (matéria terminada).

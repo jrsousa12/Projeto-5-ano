@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: bec5418 -->
+<!-- ultimo-commit: d467f30 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -157,6 +157,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `bec5418` Jogos de pistas (Qual clima?, Qual animal?), de ordem (Ordem dos fatos, Cadeia alimentar, Trem das frações) e Monte a palavra
 - ✅ Resolvido: Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais) — Descartado pelo dono (não é interessante); nada foi codificado
 - ✅ Resolvido: Difícil 8/12 — Classifique: arrastar o animal para o grupo (Ciências) — Jogo 'Classifique os animais' (#classifique): arrastar ou tocar para pôr 6 animais em 2–3 caixas; 5 tipos (coluna vertebral, grupos de vertebrados e invertebrados, como nasce, o que come), com figuras do álbum; ajudante de arrastar reaproveitável (js/arrastar.js); testes em tests/ideias.*
+- ✅ Resolvido: Difícil 9/12 — Palavra escondida (achar palavras dentro de palavras) — Jogo 'Palavra escondida' (#palavraescondida, Português): tocar na 1ª e na última letra para achar animais, nomes e palavras dentro de palavras (35 palavras em motor/fichas-palavra-escondida.js, calibrar aqui); 6 rodadas no molde rodada-jogo.js; botão sempre visível em Português (fora do roteiro da prova); EF05LP01 adaptada; testes em tests/ideias.*
+- 📦 `d467f30` Jogo 'Classifique os animais' (Ciências): arrastar ou tocar para pôr cada animal no grupo certo
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

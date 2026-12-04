@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Difícil 9/12 — Palavra escondida (achar palavras dentro de palavras)
+- Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
