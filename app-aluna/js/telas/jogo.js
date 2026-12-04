@@ -83,7 +83,7 @@ export async function telaJogo(app, id = '') {
     if (bateu) somFesta();
     app.tela.innerHTML = `${cabecalho(`${j.icone} ${j.titulo}`, voltar, cor)}
       <section class="resultado" style="--cor:${cor}">
-        ${clauFala(bateu ? '<strong>Recorde novo!</strong> 🏆' : '<strong>Tempo esgotado!</strong> Bora tentar bater o recorde?', bateu ? 'festa' : 'feliz', 110)}
+        ${clauFala(bateu ? '<strong>Recorde novo!</strong> 🏆' : '<strong>Tempo esgotado!</strong> Bora tentar bater o recorde?', bateu ? 'surpresa' : 'feliz', 110)}
         <p class="nota-grande">${pontos} ${pontos === 1 ? 'acerto' : 'acertos'}</p>
         <p class="centro">${erros} ${erros === 1 ? 'erro' : 'erros'} · recorde: <strong>${recorde()}</strong></p>
         <div class="acoes-final"><button class="btn grande" type="button" data-de-novo>🔄 Jogar de novo</button>

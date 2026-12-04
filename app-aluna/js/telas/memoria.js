@@ -55,7 +55,7 @@ export async function telaMemoria(app, param) {
     app.conferirMedalhas();
     somFesta();
     app.tela.querySelector('.memoria').insertAdjacentHTML('beforeend', `<div class="resultado">
-      ${clauFala(`<strong>Achou todos os pares em ${jogadas} jogadas!</strong>${bateu ? ' Recorde! 🏆' : ''}`, 'festa', 90)}
+      ${clauFala(`<strong>Achou todos os pares em ${jogadas} jogadas!</strong>${bateu ? ' Recorde! 🏆' : ''}`, bateu ? 'surpresa' : 'festa', 90)}
       <div class="acoes-final"><a class="btn grande" href="#memoria/${param}" data-nova>🔄 Jogar de novo</a>
       <a class="btn sec" href="${voltar}">← ${esc(b.m.nome)}</a></div></div>`);
     app.tela.querySelector('[data-nova]').addEventListener('click', (ev) => { ev.preventDefault(); app.rotear(); });

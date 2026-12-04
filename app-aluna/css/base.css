@@ -72,6 +72,7 @@ body.imprimindo .menu { display: none; }
 @keyframes respira { 50% { transform: scale(1.03); } }
 @keyframes sobe { 50% { transform: translateY(-3px); opacity: .5; } }
 @keyframes pisca { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.dorme { display: flex; align-items: center; gap: .5rem; margin: .4rem 0; font-size: .95rem; }
 .grade-acessorios { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: .6rem; }
 .acessorio { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .5rem .3rem; border: 2px solid transparent; border-radius: var(--raio); background: var(--papel); box-shadow: var(--sombra); font: inherit; color: inherit; cursor: pointer; text-align: center; }
 .acessorio small { color: var(--suave); font-size: .72rem; }

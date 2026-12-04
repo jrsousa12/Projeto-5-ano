@@ -1,5 +1,5 @@
 // Peças do desenho da Clau (SVG): olhos, asas, extras de cada expressão e acessórios.
-export const COR = { corpo: '#3d4f8a', asa: '#2c3b6e', barriga: '#f7ead0', bico: '#f2a541', laco: '#e86aa6', olho: '#1d2340', ouro: '#f6c343' };
+export const COR = { corpo: '#3d4f8a', asa: '#2c3b6e', barriga: '#f7ead0', bico: '#f2a541', laco: '#e86aa6', olho: '#1d2340', ouro: '#f6c343', iris: '#e9b54a', rosto: '#5468ae', contorno: '#222f5c' };
 
 export const EXPRESSOES = ['normal', 'feliz', 'festa', 'pensando', 'triste', 'incentivando', 'surpresa', 'dormindo', 'lendo', 'medalha'];
 
@@ -16,15 +16,15 @@ export function olhos(exp) {
   }
   const dx = exp === 'pensando' ? 3 : 0;
   const dy = exp === 'pensando' ? -3 : exp === 'triste' ? 3 : exp === 'lendo' ? 5 : 0;
-  const pupila = (cx) => `<circle cx="${cx + dx}" cy="${50 + dy}" r="6" fill="${COR.olho}"/>${brilho(cx + dx, 50 + dy)}`;
+  const pupila = (cx) => `<circle cx="${cx + dx}" cy="${50 + dy}" r="10" fill="${COR.iris}"/><circle cx="${cx + dx}" cy="${50 + dy}" r="6" fill="${COR.olho}"/>${brilho(cx + dx, 50 + dy)}`;
   const sobrancelha = exp === 'triste' ? `<path d="M36 41 l14 -5" class="arco"/><path d="M84 41 l-14 -5" class="arco"/>`
     : exp === 'incentivando' ? `<path d="M36 36 l14 4" class="arco"/><path d="M84 36 l-14 4" class="arco"/>` : '';
   return `${sobrancelha}<g class="olhos">${pupila(46)}${pupila(74)}</g>`;
 }
 
-const asa = (d) => `<path d="${d}" fill="${COR.asa}"/>`;
-const ASA_E = 'M24 66 q-8 18 6 34 q8 -14 6 -32 z';
-const ASA_D = 'M96 66 q8 18 -6 34 q-8 -14 -6 -32 z';
+const asa = (d) => `<path d="${d}" fill="${COR.asa}" stroke="${COR.contorno}" stroke-width="1" stroke-linejoin="round"/>`;
+const ASA_E = 'M25 62 q-12 20 3 44 l5 -7 l3 8 l5 -10 l4 5 q4 -22 -2 -38 z';
+const ASA_D = 'M95 62 q12 20 -3 44 l-5 -7 l-3 8 l-5 -10 l-4 5 q-4 -22 2 -38 z';
 
 export function asas(exp) {
   if (exp === 'festa' || exp === 'surpresa') {

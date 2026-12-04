@@ -1,5 +1,6 @@
 // Cartão "🎯 Missão do dia" da tela inicial: 3 passos da matéria da próxima prova + meta diária.
 import { esc } from './util/html.js';
+import { clau } from './clau.js';
 import { hoje } from './util/datas.js';
 import { listaMaterias, proximaProva, disponivel } from './conteudo.js';
 import { assuntosDaProva } from './grupos.js';
@@ -34,6 +35,7 @@ export function cartaoMissao(estado) {
       ${passo(s.passos.questoes, praticar, `✏️ ${QUESTOES_MISSAO} questões`)}
       ${passo(s.passos.jogo, jogo, '🎮 1 jogo')}
     </ol>
+    ${s.cumprida ? `<p class="dorme">${clau('dormindo', 44)}<span>Missão feita! Descanse e volte amanhã. 🌙</span></p>` : ''}
     <p class="meta">Meta do dia: <strong>${Math.min(s.respostas, s.meta)} de ${s.meta}</strong> questões${s.respostas >= s.meta ? ' ⭐' : ''}</p>
     ${barra(Math.min(1, s.respostas / s.meta))}</div>`;
 }
