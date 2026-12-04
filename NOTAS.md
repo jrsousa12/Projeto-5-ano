@@ -6,7 +6,7 @@
 - Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações) — modelo **Opus**
+2. Colar no Gemini o prompt de questões a mais (lp-verbos-1conj e ma-medidas); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-2conj/3conj/auxiliares, ma-porcentagem, ma-quatro-operacoes — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

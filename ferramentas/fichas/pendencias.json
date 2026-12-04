@@ -13,10 +13,10 @@
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>`"
     },
     {
-      "id": "pmx8cq2d5",
+      "id": "pmx8d22qz",
       "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Colar no Gemini os prompts de questões a mais (lp-verbos e ma-comparar-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: demais verbos; Matemática: medidas, porcentagem, quatro operações)"
+      "texto": "Colar no Gemini o prompt de questões a mais (lp-verbos-1conj e ma-medidas); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-2conj/3conj/auxiliares, ma-porcentagem, ma-quatro-operacoes"
     }
   ]
 }
