@@ -23,6 +23,12 @@ export async function instalar() {
   return outcome === 'accepted';
 }
 
+// Avisa com carinho quando a internet cai ou volta (o app continua funcionando offline).
+export function avisarConexao() {
+  window.addEventListener('offline', () => toast('📴 Sem internet. Tudo bem: o app funciona assim também!', 4000));
+  window.addEventListener('online', () => toast('📶 A internet voltou!', 2500));
+}
+
 export function registrarSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
   const tinhaControle = Boolean(navigator.serviceWorker.controller);

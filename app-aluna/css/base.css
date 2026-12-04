@@ -89,3 +89,16 @@ body.imprimindo .menu { display: none; }
 .faixa-instalar .fi-texto { flex: 1; line-height: 1.25; }
 .faixa-instalar .fi-fechar { background: none; border: 0; color: #fff; font-size: 1.2rem; padding: .3rem .5rem; cursor: pointer; }
 @media print { .faixa-instalar { display: none !important; } }
+
+/* Foco visível (teclado e leitor de tela) */
+:focus-visible { outline: 3px solid var(--destaque); outline-offset: 2px; border-radius: 6px; }
+.topo :focus-visible, .faixa-instalar :focus-visible { outline-color: var(--amarelo); }
+
+/* Caixa de pergunta (js/dialogo.js) */
+.dialogo-fundo { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.5); display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.dialogo { background: var(--papel); color: var(--texto); border-radius: var(--raio); box-shadow: var(--sombra); padding: 1.2rem; max-width: 420px; width: 100%; text-align: center; }
+.dialogo h2 { margin: .3rem 0; font-size: 1.2rem; color: var(--destaque); }
+.dialogo p { margin: .3rem 0 0; }
+.dialogo-acoes { display: flex; gap: .6rem; margin-top: 1rem; }
+.dialogo-acoes .btn { flex: 1; }
+.acoes-backup { display: grid; gap: .6rem; }

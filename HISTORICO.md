@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 604a007 -->
+<!-- ultimo-commit: 91eff63 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -118,6 +118,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `079b919` Tema escuro no app da aluna (Perfil → Tema: claro, escuro ou igual ao aparelho)
 - 🔧 Conferidor de contas ignora somas em palavras; V ou F aceita 35%–65% de falsas; novo motor amostra-questoes.js; 2 textos de verbos ajustados
 - 📦 `604a007` Aprova 120 questões novas (Matemática e verbos) e ajusta 4 textos de Matemática
+- 📦 `91eff63` Conferidor ignora somas em palavras, V ou F aceita 35%-65% de falsas, motor de amostra de questões e ajustes em 2 textos
+- 🔧 Usabilidade: foco visível, aria (menu e barra), pergunta ao sair da rodada, aviso de internet, backup do progresso em arquivo
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

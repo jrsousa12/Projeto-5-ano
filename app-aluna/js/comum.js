@@ -18,7 +18,7 @@ export function cabecalho(titulo, voltar = '#inicio', cor = '') {
 }
 
 export function barra(fracao) {
-  return `<div class="barra" role="progressbar" aria-valuenow="${Math.round(fracao * 100)}" aria-valuemin="0" aria-valuemax="100">
+  return `<div class="barra" role="progressbar" aria-label="Quanto já fez" aria-valuenow="${Math.round(fracao * 100)}" aria-valuemin="0" aria-valuemax="100">
     <span style="width:${Math.round(fracao * 100)}%"></span></div>`;
 }
 

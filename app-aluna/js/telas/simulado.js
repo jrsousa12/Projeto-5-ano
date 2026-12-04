@@ -10,6 +10,7 @@ import { registrarResposta } from '../motor/revisao.js';
 import { montarSimulado } from '../motor/simulado.js';
 import { assuntosDaProva, gruposDe, nomeDoAlvo } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
+import { ligarSaida } from '../sair-rodada.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { mostrarCorrecao } from './simulado-correcao.js';
 
@@ -48,6 +49,7 @@ export async function telaSimulado(app, mid = 'geral') {
         </article>
         <div class="retorno" aria-live="polite"></div>
       </section>`;
+    ligarSaida(app.tela, () => rodada.i > 0);
     montarQuestao(q, app.tela.querySelector('.area-resposta'), (resposta) => {
       const certa = correta(q, resposta);
       registrarResposta(app.estado, q, aid, certa, hoje());

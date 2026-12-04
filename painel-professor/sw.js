@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-b0afc290d2';
+const VERSAO = 'clau-painel-1c2ee541cb';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -84,9 +84,11 @@ const ARQUIVOS = [
   '../app-aluna/img/ciencias/serpente.webp',
   '../app-aluna/img/ciencias/tartaruga.webp',
   '../app-aluna/js/app.js',
+  '../app-aluna/js/backup-botoes.js',
   '../app-aluna/js/clau.js',
   '../app-aluna/js/comum.js',
   '../app-aluna/js/conteudo.js',
+  '../app-aluna/js/dialogo.js',
   '../app-aluna/js/enviar-relatorio.js',
   '../app-aluna/js/estado.js',
   '../app-aluna/js/faixa-instalar.js',
@@ -97,6 +99,7 @@ const ARQUIVOS = [
   '../app-aluna/js/ilustracoes/kit.js',
   '../app-aluna/js/missao-cartao.js',
   '../app-aluna/js/motor/ajustes-professor.js',
+  '../app-aluna/js/motor/backup.js',
   '../app-aluna/js/motor/cartoes.js',
   '../app-aluna/js/motor/casa.js',
   '../app-aluna/js/motor/conjugar.js',
@@ -127,6 +130,7 @@ const ARQUIVOS = [
   '../app-aluna/js/questoes/montar.js',
   '../app-aluna/js/questoes/ordenar.js',
   '../app-aluna/js/reveja-botao.js',
+  '../app-aluna/js/sair-rodada.js',
   '../app-aluna/js/sons.js',
   '../app-aluna/js/telas/assunto.js',
   '../app-aluna/js/telas/cartoes.js',

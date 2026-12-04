@@ -9,6 +9,7 @@ import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
 import { ligarSons } from '../sons.js';
 import { TEMAS } from '../tema.js';
+import { backupHtml, ligarBackup } from '../backup-botoes.js';
 import { botaoRelatorio, ligarRelatorio } from '../enviar-relatorio.js';
 
 function desempenho(e) {
@@ -41,6 +42,7 @@ export function telaPerfil(app) {
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
       ${botaoRelatorio()}
+      ${backupHtml()}
       <h2 class="titulo-secao">Ajustes</h2>
       <div class="ajustes">
         <label>Tamanho da letra
@@ -62,6 +64,7 @@ export function telaPerfil(app) {
 
   const t = app.tela;
   ligarRelatorio(app, t);
+  ligarBackup(app, t);
   t.querySelector('#letra').value = String(a.letra);
   t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#tema').value = a.tema;

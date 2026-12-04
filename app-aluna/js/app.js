@@ -23,7 +23,7 @@ import { hoje } from './util/datas.js';
 import { toast } from './comum.js';
 import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
-import { registrarSW } from './pwa.js';
+import { registrarSW, avisarConexao } from './pwa.js';
 import { iniciarFaixaInstalar } from './faixa-instalar.js';
 
 const ROTAS = {
@@ -85,7 +85,11 @@ const app = {
     if (!this.estado.nome) { telaBoasVindas(this); return; }
     const tela = ROTAS[nome] || telaInicio;
     if (nome === 'imprimir') document.body.classList.add('imprimindo');
-    document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('ativo', a.getAttribute('href') === `#${nome}`));
+    document.querySelectorAll('.menu a').forEach((a) => {
+      const ativo = a.getAttribute('href') === `#${nome}`;
+      a.classList.toggle('ativo', ativo);
+      if (ativo) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
     try {
       await tela(this, param);
     } catch (erro) {
@@ -114,5 +118,6 @@ document.addEventListener('click', (ev) => {
   window.addEventListener('hashchange', () => { app.rotear(); window.scrollTo({ top: 0 }); });
   app.rotear();
   registrarSW();
+  avisarConexao();
   iniciarFaixaInstalar();
 })();

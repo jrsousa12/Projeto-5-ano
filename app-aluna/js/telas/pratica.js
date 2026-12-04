@@ -18,6 +18,7 @@ import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
 import { mostrarResultado } from './resultado.js';
 import { caixaReveja } from '../reveja-botao.js';
+import { ligarSaida } from '../sair-rodada.js';
 
 const ELOGIOS = ['Isso mesmo!', 'Mandou bem!', 'Arrasou!', 'Certinho!', 'Muito bem!'];
 const APOIO = ['Quase! Vamos entender juntas.', 'Tudo bem errar, é assim que se aprende!', 'Não foi dessa vez, mas olha só:'];
@@ -100,6 +101,7 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
         </article>
         <div class="retorno" aria-live="polite"></div>
       </section>`;
+    ligarSaida(app.tela, () => rodada.i > 0);
     montarQuestao(q, app.tela.querySelector('.area-resposta'), (resposta, marcar) => {
       const certa = correta(q, resposta);
       marcar(certa);
