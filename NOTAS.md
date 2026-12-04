@@ -9,7 +9,7 @@
 2. Dono: ler os relatórios em relatorios/ (revisao-ma-porcentagem.md e revisao-lp-verbos-2conj.md) e dizer 'aprovado' para liberar ma-porcentagem e lp-verbos-2conj (aprovação ainda NÃO feita) — modelo **Haiku**
 3. Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-1conj, ma-medidas → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 4. Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos, ma-comparar-fracoes → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-5. Colar no Gemini o prompt de questões a mais (lp-verbos-3conj e ma-quatro-operacoes); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois: lp-verbos-auxiliares — modelo **Opus**
+5. Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
