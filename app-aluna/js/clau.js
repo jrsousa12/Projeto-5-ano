@@ -19,7 +19,7 @@ export function clau(exp = 'normal', tamanho = 96, acessorio = acessorioAtual) {
   ${asas(exp)}
   <ellipse cx="60" cy="84" rx="25" ry="26" fill="${COR.barriga}"/>
   <path d="M46 74 q4 5 8 0 q4 5 8 0 q4 5 8 0 M42 84 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 M46 94 q4 5 8 0 q4 5 8 0 q4 5 8 0" fill="none" stroke="#d9c39b" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="46" cy="50" r="16" fill="#fff" stroke="${COR.contorno}" stroke-width="1.5"/><circle cx="74" cy="50" r="16" fill="#fff" stroke="${COR.contorno}" stroke-width="1.5"/>
+  <circle cx="46" cy="50" r="12.5" fill="#fff" stroke="${COR.contorno}" stroke-width="1.5"/><circle cx="74" cy="50" r="12.5" fill="#fff" stroke="${COR.contorno}" stroke-width="1.5"/>
   ${olhos(exp)}
   <ellipse cx="33" cy="64" rx="5" ry="3" fill="${COR.laco}" opacity=".35"/><ellipse cx="87" cy="64" rx="5" ry="3" fill="${COR.laco}" opacity=".35"/>
   <path d="${aberto ? 'M55 60 l5 13 l5 -13 z' : 'M55 60 l5 9 l5 -9 z'}" fill="${COR.bico}"/>

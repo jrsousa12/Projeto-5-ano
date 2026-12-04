@@ -3,20 +3,20 @@ export const COR = { corpo: '#3d4f8a', asa: '#2c3b6e', barriga: '#f7ead0', bico:
 
 export const EXPRESSOES = ['normal', 'feliz', 'festa', 'pensando', 'triste', 'incentivando', 'surpresa', 'dormindo', 'lendo', 'medalha'];
 
-const brilho = (cx, cy) => `<circle cx="${cx + 2}" cy="${cy - 2}" r="2" fill="#fff"/><circle cx="${cx - 2}" cy="${cy + 2}" r="1" fill="#fff" opacity=".7"/>`;
+const brilho = (cx, cy) => `<circle cx="${cx + 1.5}" cy="${cy - 1.5}" r="1.6" fill="#fff"/><circle cx="${cx - 1.5}" cy="${cy + 1.5}" r=".8" fill="#fff" opacity=".7"/>`;
 
 export function olhos(exp) {
   if (exp === 'feliz' || exp === 'festa' || exp === 'medalha') {
-    return `<g class="olhos"><path d="M38 50 q8 -9 16 0" class="arco"/><path d="M66 50 q8 -9 16 0" class="arco"/></g>`;
+    return `<g class="olhos"><path d="M40 50 q6 -8 12 0" class="arco"/><path d="M68 50 q6 -8 12 0" class="arco"/></g>`;
   }
-  if (exp === 'dormindo') return `<g class="olhos"><path d="M38 50 q8 7 16 0" class="arco"/><path d="M66 50 q8 7 16 0" class="arco"/></g>`;
+  if (exp === 'dormindo') return `<g class="olhos"><path d="M40 50 q6 6 12 0" class="arco"/><path d="M68 50 q6 6 12 0" class="arco"/></g>`;
   if (exp === 'surpresa') {
-    const alvo = (cx) => `<circle cx="${cx}" cy="50" r="4" fill="${COR.olho}"/>${brilho(cx, 50)}`;
+    const alvo = (cx) => `<circle cx="${cx}" cy="50" r="3.5" fill="${COR.olho}"/>${brilho(cx, 50)}`;
     return `<path d="M36 30 q10 -7 20 0" class="arco"/><path d="M64 30 q10 -7 20 0" class="arco"/>${alvo(46)}${alvo(74)}`;
   }
   const dx = exp === 'pensando' ? 3 : 0;
   const dy = exp === 'pensando' ? -3 : exp === 'triste' ? 3 : exp === 'lendo' ? 5 : 0;
-  const pupila = (cx) => `<circle cx="${cx + dx}" cy="${50 + dy}" r="10" fill="${COR.iris}"/><circle cx="${cx + dx}" cy="${50 + dy}" r="6" fill="${COR.olho}"/>${brilho(cx + dx, 50 + dy)}`;
+  const pupila = (cx) => `<circle cx="${cx + dx}" cy="${50 + dy}" r="8" fill="${COR.iris}"/><circle cx="${cx + dx}" cy="${50 + dy}" r="5" fill="${COR.olho}"/>${brilho(cx + dx, 50 + dy)}`;
   const sobrancelha = exp === 'triste' ? `<path d="M36 41 l14 -5" class="arco"/><path d="M84 41 l-14 -5" class="arco"/>`
     : exp === 'incentivando' ? `<path d="M36 36 l14 4" class="arco"/><path d="M84 36 l-14 4" class="arco"/>` : '';
   return `${sobrancelha}<g class="olhos">${pupila(46)}${pupila(74)}</g>`;
@@ -65,7 +65,7 @@ const LACO = `<path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="${COR
 // Acessórios da cabeça. `laco` é o padrão; os outros trocam o laço (óculos fica junto).
 export const ACESSORIOS = {
   laco: { nome: 'Laço', desenho: LACO },
-  oculos: { nome: 'Óculos', medalha: 'leitora', desenho: `${LACO}<g fill="none" stroke="#222" stroke-width="3"><circle cx="46" cy="50" r="17"/><circle cx="74" cy="50" r="17"/><path d="M63 50 h-6"/></g>` },
+  oculos: { nome: 'Óculos', medalha: 'leitora', desenho: `${LACO}<g fill="none" stroke="#222" stroke-width="3"><circle cx="46" cy="50" r="14.5"/><circle cx="74" cy="50" r="14.5"/><path d="M60.5 50 h-1"/></g>` },
   capelo: { nome: 'Capelo', medalha: 'tres-estrelas', desenho: `<path d="M28 26 l32 -14 l32 14 l-32 14 z" fill="#222"/><path d="M44 34 v10 q16 8 32 0 v-10" fill="#333"/><path d="M60 26 L90 28 v14" fill="none" stroke="${COR.ouro}" stroke-width="2.5"/><circle cx="90" cy="44" r="3" fill="${COR.ouro}"/>` },
   coroa: { nome: 'Coroa', medalha: 'cinco-assuntos', desenho: `<path d="M38 32 l4 -18 l9 9 l9 -14 l9 14 l9 -9 l4 18 z" fill="${COR.ouro}" stroke="#d29a12" stroke-width="2" stroke-linejoin="round"/><circle cx="60" cy="24" r="2.5" fill="${COR.laco}"/>` },
   faixa: { nome: 'Faixa de campeã', medalha: 'dez-seguidos', desenho: `<path d="M32 34 q28 -12 56 0" fill="none" stroke="#e8433b" stroke-width="6"/><path d="M88 34 l10 -4 l-2 10 z M88 34 l10 8 l-6 4 z" fill="#e8433b"/>` },
