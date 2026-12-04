@@ -2,25 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "aprovar-lp-verbos-auxiliares",
-      "tipo": "revisar",
+      "id": "pmx8fmtsd",
+      "tipo": "planejamento",
       "detalhes": [],
-      "titulo": "aprovação de lp-verbos-auxiliares",
-      "aprovar": [
-        "lp-verbos-auxiliares"
-      ],
-      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-auxiliares → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "aprovar-lp-verbos-3conj-ma-quatro-operacoes",
-      "tipo": "revisar",
-      "detalhes": [],
-      "titulo": "aprovação de lp-verbos-3conj, ma-quatro-operacoes",
-      "aprovar": [
-        "lp-verbos-3conj",
-        "ma-quatro-operacoes"
-      ],
-      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-3conj, ma-quatro-operacoes → `node ferramentas/aprovar.js <id>`"
+      "texto": "Dono: ler os relatórios em relatorios/ e aprovar lp-verbos-3conj, ma-quatro-operacoes → node ferramentas/aprovar.js <id> (fechada por engano ao aprovar lp-verbos-auxiliares)"
     },
     {
       "id": "pmx8dogjo",

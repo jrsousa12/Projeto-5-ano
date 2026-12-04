@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: ef9d32a -->
+<!-- ultimo-commit: 8b1ac4c -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -66,6 +66,10 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `4c1c739` Importa lp-verbos-3conj, ma-quatro-operacoes (aguarda aprovação)
 - 📦 `ef9d32a` Registra questões a mais de lp-verbos-3conj e ma-quatro-operacoes e gera prompt de lp-verbos-auxiliares
 - 📥 Importado do Gemini: lp-verbos-auxiliares (20 questões)
+- 👍 Aprovado pelo dono: lp-verbos-auxiliares
+- ✅ Resolvido: aprovação de lp-verbos-auxiliares (assuntos aprovados)
+- ✅ Resolvido: Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-3conj, ma-quatro-operacoes → `node ferramentas/aprovar.js <id>` — Aprovado lp-verbos-auxiliares (questões substituídas pelas do Gemini)
+- 📦 `8b1ac4c` Importa lp-verbos-auxiliares (aguarda aprovação)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

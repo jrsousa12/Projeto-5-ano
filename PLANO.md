@@ -11,14 +11,14 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar lp-verbos-3conj, ma-quatro-operacoes → `node ferramentas/aprovar.js <id>`
+- Dono: ler os relatórios em relatorios/ (revisao-ma-porcentagem.md e revisao-lp-verbos-2conj.md) e dizer 'aprovado' para liberar ma-porcentagem e lp-verbos-2conj (aprovação ainda NÃO feita)
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 - **Em paralelo**: Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas — modelo indicado: **Opus**.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 3 dia(s) | 13 de 14 |
+| 07/12 | Língua Portuguesa | 3 dia(s) | 14 de 14 |
 | 08/12 | Matemática | 4 dia(s) | 5 de 5 |
 | 10/12 | História | 6 dia(s) | 1 de 1 |
 | 10/12 | Geografia | 6 dia(s) | 1 de 1 |
@@ -40,9 +40,9 @@ _Atualizado em 04/12._
 | 5.6 | Reforço para as provas: treino de verbos sorteados e questões a mais (História e Geografia) | ✅ feito (04/12) | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
-### Conteúdo (25 no app · 1 aguardando o dono · 0 com prompt pronto)
+### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
-- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · 🔎 Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
+- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
 - **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.)
 - **História**: ✅ A Constituição Federal (40 q.)
 - **Geografia**: ✅ Climas do Brasil (40 q.)
