@@ -13,7 +13,7 @@ export function montarEscolha(q, el, responder) {
     ? [{ rotulo: '✔️ Verdadeiro', valor: true }, { rotulo: '✖️ Falso', valor: false }]
     : embaralhar(q.alternativas).map((a) => ({ rotulo: a, valor: a }));
   el.innerHTML = `<div class="opcoes ${q.tipo === 'vf' ? 'opcoes-vf' : ''}">${opcoes.map((o, i) =>
-    `<button class="opcao" type="button" data-i="${i}">${esc(o.rotulo)}</button>`).join('')}</div>`;
+    `<button class="opcao" type="button" data-i="${i}">${md(o.rotulo)}</button>`).join('')}</div>`;
   el.querySelectorAll('.opcao').forEach((b) => b.addEventListener('click', () => {
     const o = opcoes[Number(b.dataset.i)];
     el.querySelectorAll('.opcao').forEach((x) => { x.disabled = true; });

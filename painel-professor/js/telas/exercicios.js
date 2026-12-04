@@ -20,7 +20,7 @@ function folhaQuestao(q) {
     return {
       html: `<p>${md(q.enunciado)}</p><div class="ligar-papel"><ol>${q.pares.map((p) => `<li>${md(p[0])}</li>`).join('')}</ol>
         <ul>${dir.map((d) => `<li>( &nbsp; ) ${md(d)}</li>`).join('')}</ul></div>`,
-      gabarito: dir.map((d) => `(${q.pares.findIndex((p) => p[1] === d) + 1}) ${esc(d)}`).join(' · '),
+      gabarito: dir.map((d) => `(${q.pares.findIndex((p) => p[1] === d) + 1}) ${md(d)}`).join(' · '),
     };
   }
   if (q.tipo === 'ordenar') {

@@ -101,11 +101,11 @@ test('cartões: primeiro os que ainda não sabe; conta os sabidos', () => {
   assert.equal(contarSabidos(cs, e), 1);
 });
 
-test('missão do dia: cartões + 5 questões + jogo; zera no dia seguinte; medalha', () => {
+test('missão do dia: cartões + 3 questões + jogo; zera no dia seguinte; medalha', () => {
   const e = base();
   const q = { id: 'x-q1', tipo: 'vf', resposta: true };
   marcarMissao(e, '2026-12-04', 'cartoes');
-  for (let i = 0; i < 5; i++) registrarResposta(e, q, 'x', true, '2026-12-04');
+  for (let i = 0; i < 3; i++) registrarResposta(e, q, 'x', true, '2026-12-04');
   assert.equal(situacaoMissao(e, '2026-12-04').cumprida, false);
   marcarMissao(e, '2026-12-04', 'jogo');
   assert.equal(situacaoMissao(e, '2026-12-04').cumprida, true);

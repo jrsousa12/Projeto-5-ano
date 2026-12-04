@@ -39,6 +39,7 @@
 .caixa-retorno.erro { background: var(--erro-fundo); border: 3px solid var(--erro); }
 .retorno-clau { display: flex; align-items: center; gap: .6rem; font-size: 1.2rem; }
 .explicacao { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
+.explicacao > span { flex: 1; min-width: 0; }
 .caixa-retorno .btn { margin-top: .6rem; }
 @keyframes entra-ret { from { opacity: 0; transform: translateY(8px); } }
 /* 📖 Reveja: cartão da lição dentro da correção */

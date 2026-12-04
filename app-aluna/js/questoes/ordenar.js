@@ -1,5 +1,5 @@
 // Questão de ordenar: toca nos itens na ordem certa.
-import { esc } from '../util/html.js';
+import { md } from '../util/html.js';
 import { embaralhar } from '../util/sorteio.js';
 
 export function montarOrdenar(q, el, responder) {
@@ -9,8 +9,8 @@ export function montarOrdenar(q, el, responder) {
 
   const desenhar = () => {
     el.innerHTML = `<p class="instrucao">Toque nos itens na ordem certa.</p>
-      <ol class="fila">${escolhidos.map((t) => `<li>${esc(t)}</li>`).join('') || '<li class="vazio">…</li>'}</ol>
-      <div class="opcoes">${soltos.map((t, i) => `<button type="button" class="opcao" data-i="${i}">${esc(t)}</button>`).join('')}</div>
+      <ol class="fila">${escolhidos.map((t) => `<li>${md(t)}</li>`).join('') || '<li class="vazio">…</li>'}</ol>
+      <div class="opcoes">${soltos.map((t, i) => `<button type="button" class="opcao" data-i="${i}">${md(t)}</button>`).join('')}</div>
       <div class="acoes"><button type="button" class="btn sec limpar">Recomeçar</button>
       <button type="button" class="btn conferir" ${soltos.length ? 'disabled' : ''}>Conferir</button></div>`;
     el.querySelectorAll('.opcao').forEach((b) => b.addEventListener('click', () => {

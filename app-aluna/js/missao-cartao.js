@@ -26,13 +26,13 @@ export function cartaoMissao(estado) {
   const jogos = jogosDaMateria(m.id, disponivel);
   const dia = Number(d.slice(-2));
   const jogo = jogos.length && dia % 3 ? `#jogo/${jogos[dia % jogos.length].id}` : `#memoria/${m.id}`;
-  const passo = (feito, href, txt) => `<li class="${feito ? 'feito' : ''}"><a href="${href}">${feito ? '✅' : '⬜'} ${txt}</a></li>`;
+  const passo = (feito, href, txt) => `<li class="${feito ? 'feito' : ''}"><a href="${href}">${feito ? '✅ ' : ''}${txt}</a></li>`;
   return `<div class="cartao missao" style="--cor:var(--${m.id})">
     <p>🎯 <strong>${s.cumprida ? 'Missão cumprida! 🎉' : 'Missão do dia'}</strong> <span>· ${m.icone} ${esc(m.nome)}</span></p>
     <ol class="passos-missao">
-      ${passo(s.passos.cartoes, `#cartoes/${m.id}`, '🃏 Uma rodada de cartões')}
+      ${passo(s.passos.cartoes, `#cartoes/${m.id}`, '🃏 Cartões')}
       ${passo(s.passos.questoes, praticar, `✏️ ${QUESTOES_MISSAO} questões`)}
-      ${passo(s.passos.jogo, jogo, '🎮 Um jogo')}
+      ${passo(s.passos.jogo, jogo, '🎮 1 jogo')}
     </ol>
     <p class="meta">Meta do dia: <strong>${Math.min(s.respostas, s.meta)} de ${s.meta}</strong> questões${s.respostas >= s.meta ? ' ⭐' : ''}</p>
     ${barra(Math.min(1, s.respostas / s.meta))}</div>`;

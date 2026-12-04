@@ -4,8 +4,7 @@ import { hoje } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { materiaDoAssunto } from '../conteudo.js';
 import { cabecalho } from '../comum.js';
-import { enunciado } from '../questoes/montar.js';
-import { respostaCerta } from '../questoes/corrigir.js';
+import { enunciado, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
 import { resumoPorAssunto } from '../motor/simulado.js';
 import { somFesta } from '../sons.js';
 import { caixaReveja } from '../reveja-botao.js';
@@ -32,7 +31,7 @@ export async function mostrarCorrecao(app, rodada, mapa, cor) {
   const erradas = (await Promise.all(rodada.respostas.filter((r) => !r.certa && mapa.has(r.id)).map(async (r) => {
     const { q } = mapa.get(r.id);
     return `<article class="correcao-item">${enunciado(q)}
-      <p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p><p class="explicacao">${md(q.explicacao)}</p>
+      ${respostaCertaHtml(q)}${explicacaoHtml(q)}
       ${await caixaReveja(r.assunto, q)}</article>`;
   }))).join('');
 

@@ -6,8 +6,8 @@ import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
 import { assunto, materia, materiaDoAssunto, disponivel } from '../conteudo.js';
 import { cabecalho, barra } from '../comum.js';
-import { montarQuestao, enunciado, textoParaOuvir } from '../questoes/montar.js';
-import { correta, porqueErrou, respostaCerta } from '../questoes/corrigir.js';
+import { montarQuestao, enunciado, textoParaOuvir, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
+import { correta, porqueErrou } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
 import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
 import { questoesSorteadas, assuntosSorteados, TREINOS } from '../motor/sorteio.js';
@@ -120,9 +120,9 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
     const reveja = certa ? '' : await caixaReveja(aid, q);
     el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
       <div class="retorno-clau">${clau(certa ? 'feliz' : 'triste', 64)}<strong>${certa ? sortear(ELOGIOS) : sortear(APOIO)}</strong></div>
-      ${certa ? '' : `<p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p>`}
+      ${certa ? '' : respostaCertaHtml(q)}
       ${pq ? `<p>${md(pq)}</p>` : ''}
-      <p class="explicacao">${md(q.explicacao)} ${botaoOuvir(q.explicacao)}</p>
+      ${explicacaoHtml(q, botaoOuvir(q.explicacao))}
       ${reveja}
       <button class="btn grande proxima" type="button">${rodada.i >= rodada.itens.length ? 'Ver resultado 🏁' : 'Próxima →'}</button></div>`;
     el.querySelector('.proxima').addEventListener('click', () => { desenhar(); window.scrollTo({ top: 0 }); });

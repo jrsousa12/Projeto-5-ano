@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js)
+- Dono testar de novo no celular (relâmpago de Português e missão do dia) e dizer se ficou bom
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

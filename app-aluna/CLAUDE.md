@@ -15,4 +15,6 @@
 - **Conteúdo** (`conteudo/<materia>/<id>.json`): **nunca ler inteiro**; usar validador/relatório. Só entra o que tiver `revisada: true`. `indice.json` é gerado.
 - **Gerados (não editar)**: `conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `sw.js`, `icons/*`.
 - **Offline**: `sw.js` "rede primeiro"; arquivo novo entra na lista pelo `preparar`.
-- **Testes**: `node tests/navegador.mjs` (telas), `npm test` (motores).
+- **Texto com negrito**: sempre `md()` (nunca `esc()`) em enunciado, alternativas, itens de ligar/ordenar e resposta certa. Caixa flex com texto (ex.: `.explicacao`): o texto vai dentro de um `<span>`, senão cada pedaço em negrito vira uma coluna e a tela vaza para o lado. Correção: `respostaCertaHtml`/`explicacaoHtml` (`questoes/montar.js`).
+- **Missão do dia** (05/12, dono): 6 cartões, 3 questões, meta de 6 (`motor/missao.js`, `TAMANHO_CARTOES`).
+- **Testes**: `node tests/navegador.mjs` (telas), `npm test` (motores), `node tests/telas-celular.mjs` (varre tudo em 390 px: nada vaza, sem `**`).

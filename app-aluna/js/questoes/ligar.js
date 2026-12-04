@@ -1,5 +1,5 @@
 // Questão de ligar colunas: toca um item da esquerda e depois um da direita.
-import { esc } from '../util/html.js';
+import { md } from '../util/html.js';
 import { embaralhar } from '../util/sorteio.js';
 
 const CORES = ['#7a5cc0', '#2f80d1', '#e8743b', '#3aa676', '#d64f8a'];
@@ -11,8 +11,8 @@ export function montarLigar(q, el, responder) {
   let marcado = null;
 
   el.innerHTML = `<p class="instrucao">Toque em um item da esquerda e depois no par dele.</p>
-    <div class="ligar"><div class="col">${esq.map((t, i) => `<button type="button" class="item" data-l="e" data-i="${i}">${esc(t)}</button>`).join('')}</div>
-    <div class="col">${dir.map((t, i) => `<button type="button" class="item" data-l="d" data-i="${i}">${esc(t)}</button>`).join('')}</div></div>
+    <div class="ligar"><div class="col">${esq.map((t, i) => `<button type="button" class="item" data-l="e" data-i="${i}">${md(t)}</button>`).join('')}</div>
+    <div class="col">${dir.map((t, i) => `<button type="button" class="item" data-l="d" data-i="${i}">${md(t)}</button>`).join('')}</div></div>
     <div class="acoes"><button type="button" class="btn sec limpar">Limpar</button><button type="button" class="btn conferir" disabled>Conferir</button></div>`;
 
   const pintar = () => {

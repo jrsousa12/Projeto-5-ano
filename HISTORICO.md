@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 4e76b08 -->
+<!-- ultimo-commit: 92e91c4 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -91,6 +91,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12 — Etapa 6 feita (dono disse sim a todos): 📖 Reveja na correção (prática e simulado), cartões de revisão, jogos de 60 s (reto/oblíquo, indicativo/subjuntivo, sílaba tônica, contas, vertebrado/invertebrado, ovíparo/vivíparo), Jogo da Memória (assunto, matéria e animais), missão do dia + meta de 10 questões, 2 medalhas novas; testes tests/jogos.test.js e tests/jogos.mjs
 - 📦 `007b787` Planeja a etapa 6: recursos na ordem das provas (aguarda o dono)
 - 📦 `4e76b08` Etapa 6: Reveja na correção, cartões, jogos de 60 s, memória e missão do dia
+- ✅ Resolvido: Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js) — Dono testou no celular: missão encurtada ~40% (6 cartões, 3 questões, meta de 6; passos lado a lado); corrigido o texto que vazava para o lado na explicação (relâmpago, prática, simulado) e os ** à mostra em ligar, ordenar, alternativas, resposta certa e gabarito do painel; teste novo tests/telas-celular.mjs varre todas as telas e as 800 questões em 390 px
+- 📦 `92e91c4` Registra no histórico o commit da etapa 6
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

@@ -1,7 +1,8 @@
-// Missão do dia e meta diária: 1 rodada de cartões + 5 questões + 1 jogo; meta de 10 questões no dia.
+// Missão do dia e meta diária: 1 rodada curta de cartões + 3 questões + 1 jogo; meta de 6 questões no dia.
+// Encurtada ~40% a pedido do dono (05/12): antes eram 10 cartões, 5 questões e meta de 10.
 // Tudo em estado.missao (zera quando o dia muda); estado.missoes conta as missões cumpridas.
-export const META_DIA = 10;
-export const QUESTOES_MISSAO = 5;
+export const META_DIA = 6;
+export const QUESTOES_MISSAO = 3;
 export const PASSOS = ['cartoes', 'questoes', 'jogo'];
 
 const vazio = (dia) => ({ dia, respostas: 0, cartoes: false, jogo: false, contada: false });

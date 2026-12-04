@@ -5,6 +5,7 @@ import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { questoesSorteadas } from '../app-aluna/js/motor/sorteio.js';
+import { semMarcas } from '../app-aluna/js/util/html.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -34,8 +35,8 @@ const errosConsole = [];
 p.on('pageerror', (e) => errosConsole.push(e.message));
 p.on('console', (m) => { if (m.type() === 'error') errosConsole.push(m.text()); });
 
-// Texto exato da opção (escapa parênteses, ponto de interrogação etc.).
-const exato = (t) => new RegExp(`^${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
+// Texto exato da opção (sem os ** do negrito; escapa parênteses, ponto de interrogação etc.).
+const exato = (t) => new RegExp(`^${semMarcas(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
 
 async function responder(q, certo) {
   const area = p.locator('.area-resposta');
@@ -43,7 +44,7 @@ async function responder(q, certo) {
     const v = certo ? q.resposta : !q.resposta;
     await area.getByRole('button', { name: v ? 'Verdadeiro' : 'Falso' }).click();
   } else if (q.tipo === 'multipla' || q.tipo === 'lacuna') {
-    await area.getByRole('button', { name: certo ? q.alternativas[0] : q.alternativas[1], exact: true }).click();
+    await area.getByRole('button', { name: semMarcas(certo ? q.alternativas[0] : q.alternativas[1]), exact: true }).click();
   } else if (q.tipo === 'ligar') {
     const pares = certo ? q.pares : q.pares.map(([e], i) => [e, q.pares[(i + 1) % q.pares.length][1]]);
     for (const [e, d] of pares) {

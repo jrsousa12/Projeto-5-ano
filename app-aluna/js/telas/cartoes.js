@@ -55,7 +55,7 @@ export async function telaCartoes(app, param) {
         ${barra(i / fila.length)}
         <button class="flash" type="button" aria-label="Virar o cartão">
           <span class="frente"><small>O que é…</small><strong>${esc(c.termo)}</strong><em>Toque para virar 👆</em></span>
-          <span class="verso"><strong>${esc(c.termo)}</strong>${md(c.significado)}</span>
+          <span class="verso"><strong>${esc(c.termo)}</strong><span>${md(c.significado)}</span></span>
         </button>
         <div class="flash-acoes" hidden>
           ${botaoOuvir(`${c.termo}: ${c.significado}`)}

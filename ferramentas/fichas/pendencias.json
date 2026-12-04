@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmx8uqg31",
+      "id": "pmx8w0525",
       "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js)"
+      "texto": "Dono testar de novo no celular (relâmpago de Português e missão do dia) e dizer se ficou bom"
     }
   ]
 }
