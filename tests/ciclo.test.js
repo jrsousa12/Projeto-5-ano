@@ -24,6 +24,14 @@ test('blocos: acha vários JSON, com e sem ```json, e ignora chaves dentro de te
   assert.equal(recortarObjetos('{"id":"a","questoes":[').cortado, true);
 });
 
+test('blocos: abre o envelope {"assuntos": [...]} que o Gemini às vezes manda', () => {
+  const txt = '```json\n{"assuntos":[{"id":"a","questoes":[]},{"id":"b","questoes":[{"id":"b-q01"}]}]}\n```';
+  const r = lerResposta(txt);
+  assert.deepEqual(r.assuntos.map((a) => a.id), ['a', 'b']);
+  assert.ok(r.correcoes.some((c) => c.includes('envelope')));
+  assert.equal(lerResposta('{"id":"x","questoes":[]}').assuntos.length, 1);
+});
+
 test('blocos: conserta "nivel 1," e "nivel": "2"', () => {
   const cor = [];
   assert.equal(consertarTexto('{"nivel 1, "b": 1, "nivel": "2"}', cor), '{"nivel": 1, "b": 1, "nivel": 2}');

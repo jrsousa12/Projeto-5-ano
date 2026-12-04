@@ -48,6 +48,12 @@ export function lerResposta(txt) {
     try {
       const dados = ler(o, correcoes);
       if (Array.isArray(dados.questoes)) assuntos.push(dados);
+      // "Envelope" do Gemini: { "assuntos": [ {assunto}, {assunto} ] } → abre e lê cada um.
+      else if (Array.isArray(dados.assuntos)) {
+        const dentro = dados.assuntos.filter((a) => a && Array.isArray(a.questoes));
+        if (dentro.length) correcoes.push(`envelope "assuntos" aberto (${dentro.length} assunto(s))`);
+        assuntos.push(...dentro);
+      }
     } catch (err) {
       const id = o.match(/"id"\s*:\s*"([^"]+)"/)?.[1] || `bloco ${i + 1}`;
       falhas.push(`${id}: JSON inválido (${err.message.split('\n')[0]})`);
