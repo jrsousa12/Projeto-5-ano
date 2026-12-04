@@ -1,8 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Plano da véspera: no dia anterior à prova, o app monta Resumão + Revisão-relâmpago + simulado curto em sequência guiada — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
-> Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
+> 👉 **Próxima tarefa**: nenhuma pendência registrada (ver `PLANO.md`).
 <!-- PROXIMA:FIM -->
 
 Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obrigatório. Comando: `/protocolo-token` (`.claude/skills/protocolo-token/`, cópia integral da plataforma de Física).

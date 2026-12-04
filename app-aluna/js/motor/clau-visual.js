@@ -2,7 +2,7 @@
 import { ACESSORIOS } from '../clau-pecas.js';
 
 export function acessoriosLiberados(estado) {
-  return Object.entries(ACESSORIOS).filter(([, a]) => !a.medalha || estado.medalhas?.[a.medalha]).map(([id]) => id);
+  return Object.entries(ACESSORIOS).filter(([, a]) => !a.momento && (!a.medalha || estado.medalhas?.[a.medalha])).map(([id]) => id);
 }
 
 // Acessório em uso: o escolhido, se ainda estiver liberado; senão o laço.

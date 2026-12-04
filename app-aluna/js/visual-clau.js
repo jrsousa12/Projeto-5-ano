@@ -9,7 +9,7 @@ const nomeMedalha = (id) => MEDALHAS.find((m) => m.id === id)?.nome || id;
 export function visualClauHtml(e) {
   const livres = acessoriosLiberados(e);
   const atual = acessorioEscolhido(e);
-  const itens = Object.entries(ACESSORIOS).map(([id, a]) => {
+  const itens = Object.entries(ACESSORIOS).filter(([, a]) => !a.momento).map(([id, a]) => {
     const livre = livres.includes(id);
     return `<button type="button" class="acessorio ${id === atual ? 'usando' : ''}" data-id="${id}" ${livre ? '' : 'disabled'} aria-pressed="${id === atual}">
       ${livre ? clau('feliz', 56, id) : '<span class="trava">🔒</span>'}<strong>${a.nome}</strong>

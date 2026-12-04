@@ -1,0 +1,32 @@
+// Botões dos recursos novos na tela da matéria (cada um só aparece com o assunto dele liberado).
+import { hoje } from './util/datas.js';
+import { disponivel } from './conteudo.js';
+import { assuntosDaProva } from './grupos.js';
+import { emVespera } from './motor/vespera.js';
+import { materiaConcluida } from './motor/colorir.js';
+
+const EXTRAS = {
+  portugues: [
+    { href: '#sujeito', texto: '🔎 Caça ao sujeito', precisa: ['lp-sujeito-predicado'] },
+    { href: '#conjugador', texto: '🔤 Conjugador da Clau', precisa: ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj', 'lp-verbo-por', 'lp-verbos-auxiliares'] },
+  ],
+  matematica: [
+    { href: '#pizza', texto: '🍕 Pizza das frações', precisa: ['ma-comparar-fracoes', 'ma-operacoes-fracoes'] },
+    { href: '#loja', texto: '🛍️ Loja da porcentagem', precisa: ['ma-porcentagem'] },
+  ],
+  geografia: [{ href: '#climas', texto: '🗺️ Mapa dos climas', precisa: ['ge-climas-brasil'] }],
+  ciencias: [{ href: '#album', texto: '📒 Álbum dos animais', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] }],
+};
+
+export const extrasDaMateria = (mid) => (EXTRAS[mid] || []).filter((x) => x.precisa.some(disponivel))
+  .map((x) => `<a class="btn jogo-btn extra-btn" href="${x.href}">${x.texto}</a>`);
+
+// Plano da véspera (na véspera e no dia) e prêmio para colorir (matéria terminada).
+export function destaquesMateria(m, estado) {
+  const aids = assuntosDaProva(m.id);
+  const vespera = aids.length && emVespera(m.prova, hoje())
+    ? `<a class="cartao vespera-cartao" href="#vespera/${m.id}">🌙 <strong>Plano da véspera</strong><br><span>Resumão + relâmpago + simulado curto</span></a>` : '';
+  const premio = materiaConcluida(estado, aids)
+    ? '<a class="cartao premio-cartao" href="#colorir">🎨 <strong>Matéria concluída!</strong><br><span>Você ganhou um desenho para colorir</span></a>' : '';
+  return vespera + premio;
+}

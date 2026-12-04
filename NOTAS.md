@@ -1,22 +1,8 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa (ler primeiro)
-**Plano da véspera: no dia anterior à prova, o app monta Resumão + Revisão-relâmpago + simulado curto em sequência guiada**
-- Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
-- Hoje só existe o atalho da revisão-relâmpago na tela inicial (inicio.js). Prioridade: prova de Português em 07/12.
-
-### Depois, nesta ordem
-2. Caça ao sujeito (Português): tocar no sujeito e no predicado da frase; frases geradas por motor — modelo **Opus**
-3. Conjugador da Clau (Português): escolher verbo, tempo e modo e ver a tabela com a terminação colorida — modelo **Opus**
-   - Reaproveitar motor/conjugar.js e verbos-irregulares.js; só falta a tela.
-4. Álbum de figurinhas dos animais (Ciências): cada acerto cola uma figurinha; cartas de espécies viram coleção — modelo **Opus**
-5. Prêmio colorível: ao terminar uma matéria, a aluna pinta a Clau ou um animal (usa os acessórios novos) — modelo **Opus**
-6. Clau muda conforme o horário e a prova (ex.: óculos de leitura na véspera) — modelo **Opus**
-7. Pizza das frações e Loja da porcentagem (Matemática): jogos interativos — modelo **Opus**
-8. Mapa dos climas do Brasil (Geografia): tocar na região e ver o clima — modelo **Opus**
-
-_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
+## 👉 Próxima tarefa
+Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.

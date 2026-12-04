@@ -2,17 +2,25 @@
 import { esc } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clauFala } from '../clau.js';
-import { cabecalho, estrelas } from '../comum.js';
+import { cabecalho, estrelas, toast } from '../comum.js';
+import { materiaDoAssunto } from '../conteudo.js';
+import { assuntosDaProva } from '../grupos.js';
+import { materiaConcluida } from '../motor/colorir.js';
 import { registrarRodada } from '../motor/estrelas.js';
 import { somFesta } from '../sons.js';
+import { marcarVespera } from '../motor/vespera.js';
 
 export function mostrarResultado(app, rodada, cor) {
   const total = rodada.itens.length;
   const fracao = total ? rodada.acertos / total : 0;
   let est = 0;
+  const mAlvo = rodada.alvo ? materiaDoAssunto(rodada.alvo) : null;
+  const antes = mAlvo ? materiaConcluida(app.estado, assuntosDaProva(mAlvo.id)) : true;
   if (rodada.alvo) est = registrarRodada(app.estado, rodada.alvo, rodada.acertos, total, hoje()).estrelas;
   else if (!rodada.treino) app.estado.revisoes++;
+  if (rodada.relampago) marcarVespera(app.estado, rodada.relampago, hoje(), 'relampago');
   app.salvar();
+  if (!antes && materiaConcluida(app.estado, assuntosDaProva(mAlvo.id))) toast(`🎨 Você terminou ${esc(mAlvo.nome)}! Ganhou um desenho para colorir.`, 4000);
   const novas = app.conferirMedalhas(false);
 
   const exp = novas.length ? 'medalha' : fracao >= 0.7 ? 'festa' : fracao >= 0.5 ? 'feliz' : 'pensando';
@@ -31,7 +39,8 @@ export function mostrarResultado(app, rodada, cor) {
         ${rodada.alvo ? `<a class="btn grande" href="#praticar/${rodada.alvo}" data-nova>🔄 Praticar de novo</a>
         <a class="btn sec" href="#assunto/${rodada.alvo}">📖 Rever a lição</a>` : ''}
         ${rodada.treino ? `<a class="btn grande" href="${rodada.volta}" data-nova>🔄 Treinar de novo</a>` : ''}
-        ${rodada.relampago ? `<a class="btn grande" href="#relampago/${rodada.relampago}" data-nova>⚡ Mais um relâmpago</a>` : ''}
+        ${rodada.relampago ? `<a class="btn grande" href="#vespera/${rodada.relampago}">🌙 Plano da véspera</a>
+        <a class="btn sec" href="#relampago/${rodada.relampago}" data-nova>⚡ Mais um relâmpago</a>` : ''}
         <a class="btn sec" href="#inicio">🏠 Início</a>
       </div>
     </section>`;

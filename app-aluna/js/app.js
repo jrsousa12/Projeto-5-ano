@@ -3,7 +3,8 @@ import { aplicarTema } from './tema.js';
 import { definirAcessorio } from './clau.js';
 import { acessorioEscolhido } from './motor/clau-visual.js';
 import { carregar, salvar } from './estado.js';
-import { iniciarConteudo, definirAjustes } from './conteudo.js';
+import { iniciarConteudo, definirAjustes, proximaProva } from './conteudo.js';
+import { momentoClau, momentoLigado } from './motor/clau-momento.js';
 import { telaInicio, telaBoasVindas } from './telas/inicio.js';
 import { telaMateria } from './telas/materia.js';
 import { telaAssunto } from './telas/assunto.js';
@@ -17,11 +18,18 @@ import { telaCartoes } from './telas/cartoes.js';
 import { telaJogo } from './telas/jogo.js';
 import { telaMemoria } from './telas/memoria.js';
 import { telaCasa } from './telas/casa.js';
+import { telaVespera, telaResumaoMateria } from './telas/vespera.js';
+import { telaSujeito } from './telas/sujeito.js';
+import { telaConjugador } from './telas/conjugador.js';
+import { telaAlbum } from './telas/album.js';
+import { telaColorir } from './telas/colorir.js';
+import { telaPizza, telaLoja } from './telas/jogos-matematica.js';
+import { telaClimas } from './telas/climas.js';
 import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
-import { hoje } from './util/datas.js';
+import { hoje, diasEntre } from './util/datas.js';
 import { toast } from './comum.js';
 import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
@@ -41,6 +49,16 @@ const ROTAS = {
   jogo: telaJogo,
   memoria: telaMemoria,
   casa: telaCasa,
+  vespera: telaVespera,
+  resumao: telaResumaoMateria,
+  simuladocurto: (app, mid) => telaSimulado(app, mid, true),
+  sujeito: telaSujeito,
+  conjugador: telaConjugador,
+  album: telaAlbum,
+  colorir: telaColorir,
+  pizza: telaPizza,
+  loja: telaLoja,
+  climas: telaClimas,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,
@@ -54,7 +72,14 @@ const app = {
     document.documentElement.style.setProperty('--escala', this.estado.ajustes.letra);
     ligarSons(this.estado.ajustes.sons);
     aplicarTema(this.estado.ajustes.tema);
-    definirAcessorio(acessorioEscolhido(this.estado));
+    this.vestirClau();
+  },
+  // Roupa do momento (noite, véspera, dia de prova) ou o acessório escolhido.
+  vestirClau() {
+    let dias = null;
+    try { const p = proximaProva(hoje()); dias = p ? diasEntre(hoje(), p.data) : null; } catch { /* conteúdo ainda não carregou */ }
+    this.momento = momentoLigado(this.estado) ? momentoClau(new Date().getHours(), dias) : null;
+    definirAcessorio(this.momento?.acessorio || acessorioEscolhido(this.estado));
   },
   // Grava medalhas novas; com avisar=true mostra um aviso para cada uma.
   conferirMedalhas(avisar = true) {
@@ -86,6 +111,7 @@ const app = {
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
     document.body.dataset.rota = this.estado.nome ? nome : 'boasvindas'; // telas grandes: largura por tela
     if (!this.estado.nome) { telaBoasVindas(this); return; }
+    this.vestirClau();
     const tela = ROTAS[nome] || telaInicio;
     if (nome === 'imprimir') document.body.classList.add('imprimindo');
     document.querySelectorAll('.menu a').forEach((a) => {

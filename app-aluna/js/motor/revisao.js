@@ -3,6 +3,7 @@
 // sai depois de 2 acertos seguidos.
 import { somarDias } from '../util/datas.js';
 import { contarResposta } from './missao.js';
+import { daFigurinha, ganharFigurinha } from './figurinhas.js';
 
 export const INTERVALOS = [1, 3, 7];
 export const ACERTOS_PARA_SAIR = 2;
@@ -36,6 +37,7 @@ export function registrarResposta(estado, q, assuntoId, certa, hoje) {
   }
   if (!estado.dias.includes(hoje)) estado.dias = [...estado.dias, hoje].slice(-90);
   contarResposta(estado, hoje);
+  if (certa && daFigurinha(assuntoId)) ganharFigurinha(estado, hoje);
 }
 
 // Questões do caderno que já chegaram no dia de revisar.

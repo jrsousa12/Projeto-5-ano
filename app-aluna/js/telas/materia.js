@@ -7,6 +7,7 @@ import { assuntosDaProva } from '../grupos.js';
 import { cabecalho, estrelas, construindo } from '../comum.js';
 import { TREINOS, assuntosSorteados } from '../motor/sorteio.js';
 import { jogosDaMateria } from '../motor/jogos.js';
+import { extrasDaMateria, destaquesMateria } from '../extras-materia.js';
 
 // Jogos e cartões da matéria (só com assuntos liberados).
 function jogosHtml(m) {
@@ -17,7 +18,7 @@ function jogosHtml(m) {
     <a class="btn jogo-btn desafio-btn" href="#jogo/desafio-${m.id}">🏁 Desafio contra o relógio</a>
     ${atividadesDaMateria(listaAtividades(), m.id, disponivel).length ? `<a class="btn jogo-btn casa-btn" href="#casa/${m.id}">🏠 Atividades em casa</a>` : ''}
     <a class="btn jogo-btn" href="#cartoes/${m.id}">🃏 Cartões de revisão</a>
-    <a class="btn jogo-btn" href="#memoria/${m.id}">🧩 Jogo da Memória</a>${[...animais, ...rapidos].join('')}</div>`;
+    <a class="btn jogo-btn" href="#memoria/${m.id}">🧩 Jogo da Memória</a>${[...extrasDaMateria(m.id), ...animais, ...rapidos].join('')}</div>`;
 }
 
 export function telaMateria(app, id) {
@@ -41,6 +42,7 @@ export function telaMateria(app, id) {
   app.tela.innerHTML = `${cabecalho(`${m.icone} ${m.nome}`, '#inicio', cor)}
     <section class="materia-tela" style="--cor:${cor}">
     ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
+    ${destaquesMateria(m, app.estado)}
     ${TREINOS[m.id] && assuntosSorteados(m.id).some(disponivel) ? `<a class="btn grande treino" href="${TREINOS[m.id].rota}">${TREINOS[m.id].titulo}
       <small>${TREINOS[m.id].chamada}</small></a>` : ''}
     ${assuntosDaProva(m.id).length ? `<div class="acoes-prova">

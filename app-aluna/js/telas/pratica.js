@@ -5,7 +5,7 @@ import { esc, md } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
 import { assunto, materia, materiaDoAssunto, disponivel } from '../conteudo.js';
-import { cabecalho, barra } from '../comum.js';
+import { cabecalho, barra, toast } from '../comum.js';
 import { montarQuestao, enunciado, textoParaOuvir, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
 import { correta, porqueErrou } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
@@ -20,6 +20,7 @@ import { mostrarResultado } from './resultado.js';
 import { caixaReveja } from '../reveja-botao.js';
 import { ligarSaida } from '../sair-rodada.js';
 import { reacao } from '../motor/clau-falas.js';
+import { figurinhaNova } from '../motor/figurinhas.js';
 
 
 // As sorteadas usam a semente da rodada: ao voltar para a rodada, os números são os mesmos.
@@ -110,6 +111,8 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
       gravarRodada(rodada);
       app.salvar();
       certa ? somAcerto() : somErro();
+      const fig = figurinhaNova(app.estado);
+      if (fig) { app.salvar(); toast(`${fig.emoji} Figurinha nova no álbum: <strong>${fig.nome}</strong>!`); }
       mostrarRetorno(q, resposta, certa, aid);
     });
     if (app.estado.ajustes.vozAuto) app.tela.querySelector('.btn-ouvir')?.click();

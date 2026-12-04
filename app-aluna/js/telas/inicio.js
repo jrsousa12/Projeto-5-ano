@@ -9,6 +9,7 @@ import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
 import { cartaoMissao } from '../missao-cartao.js';
+import { situacaoVespera } from '../motor/vespera.js';
 
 export function telaBoasVindas(app) {
   app.tela.innerHTML = `<section class="boasvindas">
@@ -28,7 +29,7 @@ export function telaBoasVindas(app) {
   });
 }
 
-function contagem() {
+function contagem(estado) {
   const d = hoje();
   const p = proximaProva(d);
   if (!p) return '';
@@ -36,9 +37,13 @@ function contagem() {
   const nomes = p.materias.map((m) => m.nome).join(' e ');
   const quando = n === 0 ? '<strong>É hoje!</strong> Boa prova! 🍀' : n === 1 ? '<strong>É amanhã!</strong>' : `Faltam <strong>${n} dias</strong>`;
   // Na véspera e no dia da prova: atalho para a revisão-relâmpago de cada matéria.
-  const relampago = n <= 1 ? p.materias.filter((m) => assuntosDaProva(m.id).length).map((m) =>
-    `<a class="cartao relampago" href="#relampago/${m.id}">⚡ <strong>Revisão-relâmpago</strong><br>
-    <span>${esc(m.nome)}: seus erros + uma questão de cada assunto</span></a>`).join('') : '';
+  const relampago = n <= 1 ? p.materias.filter((m) => assuntosDaProva(m.id).length).map((m) => {
+    const v = situacaoVespera(estado, m.id, d);
+    return `<a class="cartao vespera-cartao" href="#vespera/${m.id}">🌙 <strong>Plano da véspera: ${esc(m.nome)}</strong><br>
+    <span>${v.pronto ? 'Tudo pronto! ✅ Descanse bem.' : `Resumão + relâmpago + simulado curto (${v.feitos} de ${v.total})`}</span></a>
+    <a class="cartao relampago" href="#relampago/${m.id}">⚡ <strong>Revisão-relâmpago</strong><br>
+    <span>${esc(m.nome)}: seus erros + uma questão de cada assunto</span></a>`;
+  }).join('') : '';
   return `<a class="cartao contagem" href="#materia/${p.materias[0].id}">📅 ${quando}<br>
     <span>Prova de ${esc(nomes)} (${dataBonita(p.data)})</span></a>${relampago}`;
 }
@@ -75,9 +80,9 @@ export function telaInicio(app) {
   }).join('');
 
   app.tela.innerHTML = `<section class="inicio">
-    ${clauFala(saud.texto, saud.exp)}
+    ${clauFala(app.momento ? `${saud.texto}<br><small class="fala-momento">${app.momento.fala}</small>` : saud.texto, saud.exp)}
     ${tarefa}
-    ${contagem()}
+    ${contagem(e)}
     ${cartaoMissao(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}

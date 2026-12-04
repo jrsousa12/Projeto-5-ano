@@ -1,0 +1,96 @@
+/* Recursos de 04/12 (lote dos 8): véspera, caça ao sujeito, conjugador, álbum, colorir, pizza, loja e mapa dos climas. */
+.fala-momento { display: block; margin-top: .3rem; color: var(--suave); font-weight: 700; }
+.vespera-cartao { border-left-color: var(--noite); background: var(--azul-claro); }
+.premio-cartao { border-left-color: var(--amarelo); background: var(--amarelo-claro); }
+
+/* Plano da véspera */
+.passos-vespera { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .6rem; }
+.passo-vespera a { display: flex; align-items: center; gap: .7rem; padding: .8rem; border-radius: var(--raio); background: var(--papel);
+  box-shadow: var(--sombra); color: var(--texto); text-decoration: none; border: 3px solid transparent; }
+.passo-vespera .n { flex: none; width: 2.2rem; height: 2.2rem; border-radius: 50%; display: grid; place-items: center; background: var(--bege); font-weight: 800; }
+.passo-vespera .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.passo-vespera small { color: var(--suave); }
+.passo-vespera.agora a { border-color: var(--cor); }
+.passo-vespera .vai { flex: none; font-weight: 800; color: var(--cor); }
+.passo-vespera.feito a { background: var(--ok-fundo); }
+.cartao-resumo { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: .8rem 1rem; margin: .8rem 0; border-top: 6px solid var(--cor); }
+.cartao-resumo h2 { margin: 0 0 .3rem; font-size: 1.1rem; color: var(--cor); }
+.cartao-resumo ul { margin: 0; padding-left: 1.2rem; }
+.cartao-resumo .olho { background: var(--amarelo-claro); border-radius: 12px; padding: .5rem .7rem; margin: .6rem 0 0; }
+
+/* Jogos por rodadas */
+.pergunta-jogo { text-align: center; font-size: 1.25rem; margin: 1rem 0 .6rem; }
+.explica-jogo { margin: .4rem 0; }
+.frase-caca { display: flex; flex-wrap: wrap; gap: .45rem; justify-content: center; align-items: baseline; margin: 1rem 0; font-size: 1.25rem; }
+.frase-caca .palavra { border: 2px solid var(--linha); background: var(--papel); color: var(--texto); border-radius: 12px; padding: .35rem .6rem; font: inherit; font-weight: 700; cursor: pointer; }
+.frase-caca .palavra.marcada { border-color: var(--portugues); background: var(--roxo-claro); }
+.eh-sujeito { color: var(--portugues); font-weight: 800; text-decoration: underline; text-decoration-thickness: 3px; }
+.eh-predicado { color: var(--historia); font-weight: 700; }
+
+/* Conjugador */
+.escolhas-verbo { display: grid; gap: .6rem; grid-template-columns: 1fr 1fr; margin: .8rem 0; }
+.escolhas-verbo label { display: flex; flex-direction: column; gap: .2rem; font-weight: 700; min-width: 0; }
+.escolhas-verbo select { font: inherit; padding: .5rem; border-radius: 12px; border: 2px solid var(--linha); background: var(--papel); color: var(--texto); max-width: 100%; }
+.tabela-verbo table { width: 100%; border-collapse: collapse; background: var(--papel); border-radius: var(--raio); overflow: hidden; box-shadow: var(--sombra); font-size: 1.15rem; }
+.tabela-verbo th, .tabela-verbo td { padding: .5rem .8rem; border-bottom: 1px solid var(--linha); text-align: left; }
+.tabela-verbo th { color: var(--suave); width: 40%; }
+.radical { color: var(--suave); }
+.fim-verbo { color: var(--cor, var(--portugues)); font-weight: 800; }
+.irregular { color: var(--erro); font-weight: 800; }
+
+/* Álbum */
+.grade-album { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: 1rem 0; }
+.figurinha { position: relative; min-height: 118px; border-radius: 14px; border: 3px solid var(--cor); background: var(--papel); color: var(--texto);
+  font: inherit; padding: .4rem; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
+.figurinha.falta { border-style: dashed; border-color: var(--linha); color: var(--suave); font-size: 1.6rem; cursor: default; }
+.figurinha .num { position: absolute; top: 4px; left: 8px; font-size: .75rem; }
+.figurinha .emoji { font-size: 2.4rem; }
+.figurinha .frente, .figurinha .verso { display: flex; flex-direction: column; align-items: center; gap: .2rem; }
+.figurinha .verso { display: none; font-size: .78rem; line-height: 1.2; }
+.figurinha .verso small { color: var(--cor); font-weight: 700; }
+.figurinha.virada .frente { display: none; }
+.figurinha.virada .verso { display: flex; }
+
+/* Colorir */
+.grade-premios { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin-top: 1rem; }
+.premio { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .2rem; padding: .6rem; border-radius: var(--raio);
+  background: var(--papel); box-shadow: var(--sombra); color: var(--texto); text-decoration: none; }
+.premio small { color: var(--suave); }
+.premio.trancado { opacity: .75; }
+.premio .trava { font-size: 2.5rem; }
+.desenho-colorir { background: #fff; border-radius: var(--raio); max-width: 100%; height: auto; }
+.quadro { display: flex; justify-content: center; margin: .8rem 0; }
+.quadro [data-regiao] { cursor: pointer; }
+.paleta { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+.paleta .cor { width: 40px; height: 40px; border-radius: 50%; border: 3px solid var(--linha); cursor: pointer; }
+.paleta .cor.usando { border-color: var(--texto); transform: scale(1.15); }
+.troca-acessorio { display: flex; flex-wrap: wrap; gap: .4rem; justify-content: center; }
+.troca-acessorio .usando, .grade-jogos .usando { outline: 3px solid var(--cor, var(--noite)); }
+
+/* Pizza e loja */
+.pizza { max-width: 100%; height: auto; }
+.borda-pizza { fill: #e0b16a; }
+.fatia { fill: #fff3d6; stroke: #b8862f; stroke-width: 2; cursor: pointer; }
+.fatia.pintada { fill: #e8433b; }
+.pizza.travada .fatia, .mapa-brasil.travada .zona { pointer-events: none; }
+.fracao-alvo { font-size: 1.6rem; color: var(--cor); }
+.etiqueta { display: grid; justify-items: center; gap: .2rem; padding: 1rem; margin: .6rem auto; max-width: 260px; border-radius: var(--raio);
+  background: var(--papel); box-shadow: var(--sombra); border: 3px dashed var(--cor); }
+.etiqueta .produto { font-size: 3rem; }
+.etiqueta .preco { font-size: 1.3rem; font-weight: 800; }
+.etiqueta .desconto { background: var(--erro); color: #fff; font-weight: 800; padding: .1rem .6rem; border-radius: 999px; }
+
+/* Mapa dos climas */
+.mapa-caixa { display: flex; justify-content: center; background: #fff; border-radius: var(--raio); padding: .4rem; margin: .8rem 0; box-shadow: var(--sombra); }
+.mapa-brasil { max-width: 100%; height: auto; }
+.zona { stroke: #fff; stroke-width: 1.2; cursor: pointer; }
+.zona.escolhida { stroke: #222f5c; stroke-width: 3; }
+.legenda-climas { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+.legenda-climas button { width: 100%; display: flex; align-items: center; gap: .4rem; font: inherit; font-size: .9rem; padding: .4rem; border-radius: 10px;
+  border: 2px solid var(--linha); background: var(--papel); color: var(--texto); cursor: pointer; text-align: left; }
+.legenda-climas i { flex: none; width: 16px; height: 16px; border-radius: 4px; }
+.cartao-clima { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: .8rem 1rem; border-left: 8px solid var(--clima); margin: .6rem 0; }
+.cartao-clima h2 { margin: 0 0 .3rem; }
+.cartao-clima p { margin: .25rem 0; }
+@media (max-width: 360px) { .escolhas-verbo { grid-template-columns: 1fr; } }
+.fatia:focus-visible { outline: none; stroke: var(--texto); stroke-width: 4; }

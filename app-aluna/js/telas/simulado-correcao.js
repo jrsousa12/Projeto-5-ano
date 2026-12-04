@@ -8,6 +8,7 @@ import { enunciado, respostaCertaHtml, explicacaoHtml } from '../questoes/montar
 import { resumoPorAssunto } from '../motor/simulado.js';
 import { somFesta } from '../sons.js';
 import { caixaReveja } from '../reveja-botao.js';
+import { marcarVespera } from '../motor/vespera.js';
 
 const tituloDe = (aid) => materiaDoAssunto(aid)?.assuntos.find((a) => a.id === aid)?.titulo || aid;
 
@@ -17,6 +18,7 @@ export async function mostrarCorrecao(app, rodada, mapa, cor) {
   const fracao = total ? acertos / total : 0;
   const minutos = Math.max(1, Math.round((Date.now() - (rodada.inicio || Date.now())) / 60000));
   app.estado.simulados = [...(app.estado.simulados || []), { data: hoje(), m: rodada.mid, acertos, total, min: minutos }].slice(-20);
+  if (rodada.curto) marcarVespera(app.estado, rodada.mid, hoje(), 'simulado');
   app.salvar();
   const novas = app.conferirMedalhas(false);
   if (fracao >= 0.7) somFesta();
@@ -47,7 +49,8 @@ export async function mostrarCorrecao(app, rodada, mapa, cor) {
         <p class="nota">As questões erradas foram para o seu caderno de erros. A Clau vai trazer de volta! 🦉</p>`
     : '<p class="centro">Você não errou nenhuma! 🎉</p>'}
       <div class="acoes-final">
-        <a class="btn grande" href="${rodada.volta}" data-nova>📝 Fazer outro simulado</a>
+        ${rodada.curto ? `<a class="btn grande" href="#vespera/${rodada.mid}">🌙 Voltar ao plano da véspera</a>` : ''}
+        <a class="btn ${rodada.curto ? 'sec' : 'grande'}" href="${rodada.volta}" data-nova>📝 Fazer outro simulado</a>
         <a class="btn sec" href="#inicio">🏠 Início</a>
       </div>
     </section>`;

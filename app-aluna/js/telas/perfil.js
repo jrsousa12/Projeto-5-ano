@@ -40,6 +40,8 @@ export function telaPerfil(app) {
       <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
       <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
       ${visualClauHtml(e)}
+      <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
+      <a class="btn jogo-btn" href="#album">📒 Álbum dos animais</a></div>
       <h2 class="titulo-secao">Habilidades (da mais difícil para a mais fácil)</h2>${desempenho(e)}
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
@@ -53,6 +55,7 @@ export function telaPerfil(app) {
           <select id="tema">${TEMAS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
         <label class="chave"><input type="checkbox" id="sons" ${a.sons ? 'checked' : ''}> Sons e vibração</label>
         <label class="chave"><input type="checkbox" id="vozAuto" ${a.vozAuto ? 'checked' : ''}> Ler os textos sozinha (voz)</label>
+        <label class="chave"><input type="checkbox" id="clauMomento" ${a.clauMomento !== false ? 'checked' : ''}> A Clau muda com o horário e a prova</label>
       </div>
       ${podeInstalar() ? '<button class="btn grande" id="instalar" type="button">📲 Instalar o app</button>' : ''}
       <details class="sobre"><summary>📲 Como instalar no celular</summary>
@@ -74,6 +77,7 @@ export function telaPerfil(app) {
   t.querySelector('#tema').addEventListener('change', (ev) => { a.tema = ev.target.value; app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#sons').addEventListener('change', (ev) => { a.sons = ev.target.checked; ligarSons(a.sons); app.salvar(); });
   t.querySelector('#vozAuto').addEventListener('change', (ev) => { a.vozAuto = ev.target.checked; app.salvar(); });
+  t.querySelector('#clauMomento').addEventListener('change', (ev) => { a.clauMomento = ev.target.checked; app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#instalar')?.addEventListener('click', async () => {
     if (await instalar()) toast('App instalado! Procure a Clau na sua tela inicial. 🦉');
   });

@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 1be1d84 -->
+<!-- ultimo-commit: c2be21e -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -133,6 +133,15 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Clau: asas com penas em todas as expressões, coroa maior, faixa de campeã mais alta e óculos mais finos
 - 📦 `c63d9dd` Clau: capelo reposicionado no topo da cabeça
 - 📦 `1be1d84` Clau: asas com penas em todas as expressões e ajustes de coroa, faixa e óculos
+- 📦 `c2be21e` Fila de pendências: 8 novas funcionalidades planejadas
+- ✅ Resolvido: Plano da véspera: no dia anterior à prova, o app monta Resumão + Revisão-relâmpago + simulado curto em sequência guiada — Plano da véspera: #vespera/<matéria> (resumão da matéria, relâmpago e simulado curto de 8, passos marcados sozinhos; cartão no início e na matéria)
+- ✅ Resolvido: Caça ao sujeito (Português): tocar no sujeito e no predicado da frase; frases geradas por motor — Caça ao sujeito #sujeito: frases sorteadas com concordância (ficha fichas-sujeito.js), sujeito e predicado coloridos
+- ✅ Resolvido: Conjugador da Clau (Português): escolher verbo, tempo e modo e ver a tabela com a terminação colorida — Conjugador da Clau #conjugador: verbo + tempo, radical cinza e terminação colorida; irregulares marcados
+- ✅ Resolvido: Álbum de figurinhas dos animais (Ciências): cada acerto cola uma figurinha; cartas de espécies viram coleção — Álbum dos animais #album: acerto em Ciências cola figurinha (24 espécies com curiosidade); medalha Colecionadora
+- ✅ Resolvido: Prêmio colorível: ao terminar uma matéria, a aluna pinta a Clau ou um animal (usa os acessórios novos) — Prêmio colorível #colorir: matéria com estrela em todos os assuntos libera desenho (Clau com acessórios, peixe, borboleta, tartaruga, sapo)
+- ✅ Resolvido: Clau muda conforme o horário e a prova (ex.: óculos de leitura na véspera) — Clau do momento: trevo no dia da prova, óculos na véspera, touca à noite; desliga no Perfil
+- ✅ Resolvido: Pizza das frações e Loja da porcentagem (Matemática): jogos interativos — Pizza das frações #pizza (equivalentes) e Loja da porcentagem #loja (erros típicos nas alternativas)
+- ✅ Resolvido: Mapa dos climas do Brasil (Geografia): tocar na região e ver o clima — Mapa dos climas #climas: 6 climas do resumão, ficha ao tocar e desafio #climas/quiz
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
