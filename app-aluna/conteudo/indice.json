@@ -42,7 +42,8 @@
   },
   "lp-verbos-2conj": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-verbos-3conj": {
     "revisada": true,
@@ -73,7 +74,8 @@
   },
   "ma-porcentagem": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "ma-quatro-operacoes": {
     "revisada": true,

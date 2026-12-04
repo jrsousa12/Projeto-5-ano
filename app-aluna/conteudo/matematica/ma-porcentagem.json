@@ -397,6 +397,374 @@
         "100%"
       ],
       "explicacao": "10% (décima parte) é menor que 50% (metade), que é menor que 100% (inteiro)."
+    },
+    {
+      "id": "ma-porcentagem-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "A porcentagem **25%** corresponde a qual parte de um inteiro?",
+      "alternativas": [
+        "À quarta parte (1/4).",
+        "À metade (1/2).",
+        "À décima parte (1/10).",
+        "Aos três quartos (3/4)."
+      ],
+      "porque": [
+        "A metade (1/2) corresponde a 50%, enquanto 25% equivale a dividir o inteiro em 4 partes iguais (1/4).",
+        "A décima parte (1/10) corresponde a 10%, e não a 25%.",
+        "Três quartos (3/4) correspondem a 75%, que é o triplo de 25%."
+      ],
+      "explicacao": "Como 100% dividido por 4 dá 25%, a porcentagem **25%** representa a **quarta parte** (**1/4**) de um inteiro.",
+      "dica": "Pense em quantas vezes 25 cabe dentro de 100.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q22",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "A porcentagem **10%** equivale à décima parte (**1/10**) de uma quantidade.",
+      "resposta": true,
+      "explicacao": "Dividindo um inteiro (**100%**) em 10 partes iguais, cada parte vale **10%**, ou seja, **1/10**.",
+      "dica": "Divida 100 por 10 para conferir.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "A porcentagem **75%** corresponde a ___ quartos (3/4) de um inteiro.",
+      "alternativas": [
+        "três",
+        "dois",
+        "quatro"
+      ],
+      "porque": [
+        "Dois quartos (2/4) equivalem à metade, que é 50%, enquanto 75% corresponde a três quartos (3/4).",
+        "Quatro quartos (4/4) formam o inteiro completo (100%), e não 75%."
+      ],
+      "explicacao": "Como cada quarto vale 25%, juntar **três quartos** (25% + 25% + 25%) forma **75%**.",
+      "dica": "Observe o numerador da fração 3/4.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "Quanto é **50%** de 60 figurinhas?",
+      "alternativas": [
+        "30 figurinhas.",
+        "6 figurinhas.",
+        "15 figurinhas.",
+        "50 figurinhas."
+      ],
+      "porque": [
+        "O valor 6 corresponde a 10% de 60 (60 ÷ 10), enquanto 50% é a metade de 60 (60 ÷ 2 = 30).",
+        "O valor 15 corresponde a 25% de 60 (60 ÷ 4), e não à metade (50%).",
+        "A porcentagem 50% indica a metade do total, e não o número 50 subtraído ou copiado."
+      ],
+      "explicacao": "Como **50%** representa a **metade**, calculamos 60 ÷ 2 = **30 figurinhas**.",
+      "dica": "Calcule a metade de 60.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q25",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "Para calcular **10%** de 230 reais, basta dividir 230 por 10, obtendo 23 reais.",
+      "resposta": true,
+      "explicacao": "Como **10%** é a décima parte (**1/10**), dividir por 10 dá o resultado direto: 230 ÷ 10 = **23 reais**.",
+      "dica": "Lembre-se de que 10% é a décima parte.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "Em uma turma com 32 alunas, **25%** participam do clube de leitura. Esse grupo tem ___ alunas.",
+      "alternativas": [
+        "8",
+        "16",
+        "4"
+      ],
+      "porque": [
+        "O número 16 é a metade de 32 (50%), enquanto 25% corresponde à quarta parte (32 ÷ 4 = 8).",
+        "O número 4 é o divisor usado para achar a quarta parte, não o resultado de 32 ÷ 4."
+      ],
+      "explicacao": "Para achar **25%** (quarta parte), dividimos o total por 4: 32 ÷ 4 = **8 alunas**.",
+      "dica": "Divida 32 em 4 grupos iguais.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q27",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "afirmacao": "Se **100%** de uma caixa tem 45 lápis de cor, então **100%** dessa caixa tem 100 lápis.",
+      "resposta": false,
+      "explicacao": "A porcentagem **100%** significa o **inteiro completo** da quantidade dada; se a caixa inteira tem 45 lápis, **100%** dela são **45 lápis**.",
+      "dica": "Pense no significado de 100% como o todo de qualquer quantidade.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 1,
+      "enunciado": "Qual fração corresponde à porcentagem **50%**?",
+      "alternativas": [
+        "1/2",
+        "1/4",
+        "1/10",
+        "3/4"
+      ],
+      "porque": [
+        "A fração 1/4 corresponde a 25% (quarta parte), enquanto 50% corresponde à metade (1/2).",
+        "A fração 1/10 corresponde a 10% (décima parte), e não a 50%.",
+        "A fração 3/4 corresponde a 75% (três quartos), e não à metade."
+      ],
+      "explicacao": "A porcentagem **50%** representa exatamente a **metade** de um inteiro, escrita como **1/2**.",
+      "dica": "Lembre-se da fração que representa a metade.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Ligue cada porcentagem de **80 reais** ao valor correspondente:",
+      "pares": [
+        [
+          "10% de R$ 80,00",
+          "R$ 8,00"
+        ],
+        [
+          "25% de R$ 80,00",
+          "R$ 20,00"
+        ],
+        [
+          "50% de R$ 80,00",
+          "R$ 40,00"
+        ],
+        [
+          "75% de R$ 80,00",
+          "R$ 60,00"
+        ]
+      ],
+      "explicacao": "Calculando sobre 80: **10%** = 80 ÷ 10 = **8**; **25%** = 80 ÷ 4 = **20**; **50%** = 80 ÷ 2 = **40**; **75%** = 3 × 20 = **60**.",
+      "dica": "Ache primeiro a quarta parte (25%) e multiplique por 3 para obter 75%.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q30",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Um jogo de tabuleiro custa **R$ 120,00** e está com **25% de desconto**. Quanto custará o jogo **após** o desconto?",
+      "alternativas": [
+        "R$ 90,00",
+        "R$ 30,00",
+        "R$ 95,00",
+        "R$ 60,00"
+      ],
+      "porque": [
+        "O valor R$ 30,00 é apenas o desconto (120 ÷ 4); falta subtrair 120 − 30 para achar o preço final de R$ 90,00.",
+        "Subtrair 25 direto de 120 dá 95, mas 25% significa a quarta parte (R$ 30,00), não 25 reais.",
+        "O valor R$ 60,00 seria o preço com 50% de desconto (metade), e não com 25%."
+      ],
+      "explicacao": "Primeiro achamos o desconto de **25%**: 120 ÷ 4 = **R$ 30,00**. Depois subtraímos do preço: 120 − 30 = **R$ 90,00**.",
+      "dica": "Calcule 25% de 120 e tire esse valor do preço total.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q31",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "afirmacao": "Para calcular **75%** de 40, podemos achar primeiro **25%** de 40 (que é 10) e multiplicar esse resultado por 3, obtendo 30.",
+      "resposta": true,
+      "explicacao": "Como **75% = 3/4** (três vezes **25%**), achamos a quarta parte (40 ÷ 4 = 10) e multiplicamos por 3: 3 × 10 = **30**.",
+      "dica": "Pense que 75% é o mesmo que 25% + 25% + 25%.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Camila tinha **R$ 50,00** de mesada e gastou **50%** no lanche da escola. Sobraram R$ ___ na carteira dela.",
+      "alternativas": [
+        "25,00",
+        "5,00",
+        "12,50"
+      ],
+      "porque": [
+        "O valor R$ 5,00 corresponde a 10% de R$ 50,00 (50 ÷ 10), enquanto 50% é a metade (R$ 25,00).",
+        "O valor R$ 12,50 corresponde a 25% de R$ 50,00 (a quarta parte), e não à metade."
+      ],
+      "explicacao": "Como **50%** é a metade, Camila gastou 50 ÷ 2 = R$ 25,00 e sobrou a outra metade: **R$ 25,00**.",
+      "dica": "Calcule a metade de 50 reais.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q33",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Em uma biblioteca há **300 livros** infantis. Se **10%** deles são de aventura, quantos livros são de aventura?",
+      "alternativas": [
+        "30 livros.",
+        "3 livros.",
+        "150 livros.",
+        "75 livros."
+      ],
+      "porque": [
+        "Dividir por 100 daria 3 livros (1%), enquanto 10% significa dividir por 10: 300 ÷ 10 = 30.",
+        "O valor 150 corresponde a 50% (metade) de 300, e não a 10%.",
+        "O valor 75 corresponde a 25% (quarta parte) de 300, e não a 10%."
+      ],
+      "explicacao": "Para calcular **10%**, dividimos o total por 10: 300 ÷ 10 = **30 livros**.",
+      "dica": "Divida 300 por 10.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q34",
+      "tipo": "ligar",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Ligue cada porcentagem à estratégia de cálculo mental usada no 5º ano:",
+      "pares": [
+        [
+          "10%",
+          "Dividir a quantidade por 10"
+        ],
+        [
+          "25%",
+          "Dividir a quantidade por 4"
+        ],
+        [
+          "50%",
+          "Dividir a quantidade por 2"
+        ],
+        [
+          "100%",
+          "Pegar a quantidade inteira"
+        ]
+      ],
+      "explicacao": "Cada porcentagem conhecida se liga a uma divisão simples: **10%** (÷ 10), **25%** (÷ 4), **50%** (÷ 2) e **100%** (o todo).",
+      "dica": "Relacione cada fração (1/10, 1/4, 1/2 e 1) com a divisão correspondente.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q35",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "afirmacao": "Juntar **50%** de uma pizza com **25%** da mesma pizza resulta em **100%** da pizza inteira.",
+      "resposta": false,
+      "explicacao": "Somando **50% + 25%**, obtemos **75%** (três quartos) da pizza; ainda faltam **25%** para completar **100%**.",
+      "dica": "Some 50 + 25 e compare com 100.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA06",
+      "nivel": 2,
+      "enunciado": "Uma bicicleta custa **R$ 400,00** e está com **10% de desconto**. Com o desconto, ela sai por R$ ___.",
+      "alternativas": [
+        "360,00",
+        "40,00",
+        "390,00"
+      ],
+      "porque": [
+        "O valor R$ 40,00 é apenas o desconto (400 ÷ 10); subtraindo 400 − 40, o preço final é R$ 360,00.",
+        "Subtrair 10 direto de 400 dá 390, mas 10% de 400 vale R$ 40,00, deixando R$ 360,00."
+      ],
+      "explicacao": "Calculamos **10%** de 400: 400 ÷ 10 = **R$ 40,00** de desconto. Subtraindo: 400 − 40 = **R$ 360,00**.",
+      "dica": "Ache 10% de 400 e subtraia do valor da bicicleta.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q37",
+      "tipo": "multipla",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Mariana tem uma coleção com **200 adesivos**. Ela deu **25%** para a irmã e **10%** para uma amiga. Quantos adesivos sobraram com Mariana?",
+      "alternativas": [
+        "130 adesivos.",
+        "70 adesivos.",
+        "165 adesivos.",
+        "150 adesivos."
+      ],
+      "porque": [
+        "O número 70 é o total de adesivos dados (50 + 20); subtraindo 200 − 70, sobram 130 adesivos.",
+        "Subtrair 25 + 10 = 35 direto de 200 dá 165, mas 25% de 200 é 50 e 10% de 200 é 20.",
+        "O número 150 considera apenas os 25% dados à irmã (200 − 50), esquecendo os 10% dados à amiga."
+      ],
+      "explicacao": "Mariana deu **25%** de 200 = **50 adesivos** e **10%** de 200 = **20 adesivos**, totalizando 70 dados. Sobraram 200 − 70 = **130 adesivos**.",
+      "dica": "Calcule 25% de 200 e 10% de 200 separadamente e tire os dois valores de 200.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q38",
+      "tipo": "vf",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "afirmacao": "Em um álbum de **60 figurinhas**, completar **75%** significa ter colado **45 figurinhas**, faltando apenas **15 figurinhas** para chegar a **100%**.",
+      "resposta": true,
+      "explicacao": "A quarta parte (**25%**) de 60 é 15. Assim, **75%** (3 × 15) são **45 figurinhas**, e faltam **25%** (**15 figurinhas**) para completar 60.",
+      "dica": "Divida 60 por 4 para descobrir quanto vale cada 25%.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Coloque os valores abaixo em ordem crescente (do menor para o maior):",
+      "itens": [
+        "10% de 200",
+        "25% de 100",
+        "50% de 80",
+        "75% de 80"
+      ],
+      "explicacao": "Calculando cada expressão: **10% de 200 = 20**, **25% de 100 = 25**, **50% de 80 = 40** e **75% de 80 = 60**. Na ordem crescente: 20, 25, 40, 60.",
+      "dica": "Calcule o resultado numérico de cada item antes de ordenar.",
+      "nova": true
+    },
+    {
+      "id": "ma-porcentagem-q40",
+      "tipo": "ligar",
+      "habilidade": "EF05MA06",
+      "nivel": 3,
+      "enunciado": "Ligue cada compra com desconto ao valor que a cliente vai pagar:",
+      "pares": [
+        [
+          "Tênis de R$ 100,00 com 25% de desconto",
+          "R$ 75,00"
+        ],
+        [
+          "Jaqueta de R$ 200,00 com 50% de desconto",
+          "R$ 100,00"
+        ],
+        [
+          "Bolsa de R$ 80,00 com 75% de desconto",
+          "R$ 20,00"
+        ],
+        [
+          "Caderno de R$ 50,00 com 10% de desconto",
+          "R$ 45,00"
+        ]
+      ],
+      "explicacao": "Subtraindo cada desconto do preço original: 100 − 25 = **R$ 75,00**; 200 − 100 = **R$ 100,00**; 80 − 60 = **R$ 20,00**; 50 − 5 = **R$ 45,00**.",
+      "dica": "Calcule o valor do desconto primeiro e depois subtraia do preço cheio.",
+      "nova": true
     }
   ]
 }

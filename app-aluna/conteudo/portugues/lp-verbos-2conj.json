@@ -396,6 +396,373 @@
         "Rafael correrá no parque com o cachorro."
       ],
       "explicacao": "A sequência segue a linha do tempo: presente ('corre'), pretérito perfeito ('correu') e futuro do presente ('correrá'). Isso deixa a passagem do tempo clara."
+    },
+    {
+      "id": "lp-verbos-2conj-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual verbo abaixo pertence à **2ª conjugação** no infinitivo?",
+      "alternativas": [
+        "vender",
+        "cantar",
+        "partir",
+        "desenhar"
+      ],
+      "porque": [
+        "O verbo 'cantar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação.",
+        "O verbo 'partir' termina em -ir no infinitivo, por isso pertence à 3ª conjugação.",
+        "O verbo 'desenhar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação."
+      ],
+      "explicacao": "Os verbos cujo infinitivo termina em **-er**, como **vender**, **comer**, **correr** e **escrever**, pertencem à **2ª conjugação**.",
+      "dica": "Observe as duas últimas letras de cada verbo no infinitivo.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q22",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "O verbo **pôr** e seus compostos (**repor, propor, compor e dispor**) pertencem à **2ª conjugação** porque vêm do antigo verbo **poer**.",
+      "resposta": true,
+      "explicacao": "Embora hoje termine em -ôr, o verbo **pôr** e seus compostos derivam do antigo verbo **poer** (terminado em -er), por isso fazem parte da **2ª conjugação**.",
+      "dica": "Lembre-se da explicação da gramática sobre a origem do verbo pôr.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Completando o quadro de formas nominais: do verbo **escrevi**, o infinitivo é escrever e o gerúndio é ___.",
+      "alternativas": [
+        "escrevendo",
+        "escrito",
+        "escreveu"
+      ],
+      "porque": [
+        "A forma 'escrito' é o particípio do verbo escrever, enquanto o gerúndio termina em -ndo (escrevendo).",
+        "A forma 'escreveu' está no pretérito perfeito do indicativo, e não no gerúndio."
+      ],
+      "explicacao": "Nos verbos da **2ª conjugação**, o **gerúndio** é formado com a terminação **-endo**: de escrever, temos **escrevendo**.",
+      "dica": "Lembre-se da terminação -endo do gerúndio.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Pedro **come** uma maçã vermelha no recreio', em que tempo do modo indicativo está o verbo destacado?",
+      "alternativas": [
+        "Presente.",
+        "Pretérito perfeito.",
+        "Futuro do presente.",
+        "Pretérito imperfeito."
+      ],
+      "porque": [
+        "No pretérito perfeito, o verbo seria 'comeu' (ação concluída no passado), enquanto 'come' indica o momento atual.",
+        "No futuro do presente, o verbo seria 'comerá' (ação futura), e não 'come'.",
+        "No pretérito imperfeito, o verbo seria 'comia' (ação habitual no passado), e não 'come'."
+      ],
+      "explicacao": "A forma **come** indica uma ação que ocorre no momento em que se fala, estando no **presente** do modo indicativo.",
+      "dica": "Veja se a ação acontece agora, antes ou depois.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q25",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Antigamente Mariana **corria** no parque todas as tardes', o verbo destacado está no futuro do presente.",
+      "resposta": false,
+      "explicacao": "A palavra 'antigamente' e a terminação **-ia** em **corria** indicam uma ação habitual no passado, ou seja, **pretérito imperfeito** do indicativo.",
+      "dica": "Repare na palavra 'antigamente' e na terminação -ia.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "enunciado": "Para dar um pedido ou ordem no modo imperativo afirmativo: 'Rafael, ___ devagar para não engasgar!'",
+      "alternativas": [
+        "coma",
+        "comeu",
+        "comia"
+      ],
+      "porque": [
+        "A forma 'comeu' está no pretérito perfeito do indicativo (relata um fato passado), e não no imperativo.",
+        "A forma 'comia' está no pretérito imperfeito do indicativo, não servindo para dar um conselho ou ordem."
+      ],
+      "explicacao": "No **modo imperativo afirmativo**, usamos **coma** (para você) para expressar um conselho, pedido ou ordem.",
+      "dica": "Escolha a forma usada para pedir diretamente a alguém que realize a ação.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q27",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "O **particípio** regular dos verbos da 2ª conjugação termina em **-ido**, como em vendido, comido e corrido.",
+      "resposta": true,
+      "explicacao": "Nos verbos regulares terminados em **-er**, o **particípio** recebe a terminação **-ido** (vendido, comido, corrido).",
+      "dica": "Observe as três últimas letras de vendido, comido e corrido.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Completando com o verbo **pôr** no presente do indicativo, como no modelo do livro: 'Eu ___ a mesa para o almoço.'",
+      "alternativas": [
+        "ponho",
+        "pus",
+        "punha",
+        "porei"
+      ],
+      "porque": [
+        "A forma 'pus' está no pretérito perfeito (ontem eu pus), enquanto a frase pede o presente.",
+        "A forma 'punha' está no pretérito imperfeito (antigamente eu punha), e não no presente.",
+        "A forma 'porei' está no futuro do presente (amanhã eu porei), e não no presente."
+      ],
+      "explicacao": "No **presente do indicativo**, a 1ª pessoa do singular (**eu**) do verbo **pôr** é **ponho** ('Eu ponho a mesa').",
+      "dica": "Lembre-se do exemplo do livro: 'Eu ___ a mesa'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma do verbo **vender** ao seu tempo do modo indicativo:",
+      "pares": [
+        [
+          "vendo",
+          "Presente"
+        ],
+        [
+          "vendi",
+          "Pretérito perfeito"
+        ],
+        [
+          "vendia",
+          "Pretérito imperfeito"
+        ],
+        [
+          "venderei",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "As terminações diferenciam cada tempo: **vendo** (agora), **vendi** (passado concluído), **vendia** (passado habitual) e **venderei** (futuro).",
+      "dica": "Teste cada forma verbal com 'hoje', 'ontem', 'antigamente' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q30",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Seguindo o modelo de **imperativo negativo** do livro ('Não ponhas as bolsas na cama'), qual frase usa o imperativo negativo com verbo da 2ª conjugação?",
+      "alternativas": [
+        "Não vendas seus livros usados agora.",
+        "Você vendeu seus livros usados ontem.",
+        "Se você vendesse os livros, compraria outros.",
+        "Vende os teus livros na feira da escola!"
+      ],
+      "porque": [
+        "A forma 'vendeu' está no pretérito perfeito do indicativo, contando uma certeza passada.",
+        "A forma 'vendesse' está no pretérito imperfeito do subjuntivo (indica hipótese), e não proibição.",
+        "A forma 'Vende' está no imperativo afirmativo, pois não há palavra negativa dando proibição."
+      ],
+      "explicacao": "No **imperativo negativo**, usamos **não** seguido do verbo flexionado (**não vendas**, **não venda**, **não ponhas**).",
+      "dica": "Procure a frase que começa com 'Não' proibindo a ação.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q31",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase do livro 'As meninas **punham** as sandálias', o verbo **punham** está no pretérito imperfeito do indicativo.",
+      "resposta": true,
+      "explicacao": "No **pretérito imperfeito do indicativo**, o verbo **pôr** é conjugado como: eu punha, tu punhas, ele punha, nós púnhamos, vós púnheis, eles **punham**.",
+      "dica": "Confira a atividade 1 do livro sobre o verbo pôr.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Completando com o verbo **pôr** no futuro do subjuntivo, como no livro: 'Quando você ___ o livro na estante, avise-me.'",
+      "alternativas": [
+        "puser",
+        "põe",
+        "pôs"
+      ],
+      "porque": [
+        "A forma 'põe' está no presente do indicativo, enquanto a estrutura 'Quando você...' exige o futuro do subjuntivo (puser).",
+        "A forma 'pôs' está no pretérito perfeito do indicativo (ação passada), e não no futuro do subjuntivo."
+      ],
+      "explicacao": "No **futuro do subjuntivo** (usado com **quando**), o verbo **pôr** fica **puser** (quando eu puser, quando você puser).",
+      "dica": "Lembre-se da frase do livro: 'Quando você ___ o livro na estante...'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q33",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase apresenta um verbo da 2ª conjugação no **pretérito imperfeito do subjuntivo** (indicando hipótese com 'se')?",
+      "alternativas": [
+        "Se eu escrevesse um poema, leria para a turma.",
+        "Quando eu escrever um poema, leio para a turma.",
+        "Que eu escreva um poema bem bonito hoje.",
+        "Eu escrevi um poema no caderno ontem."
+      ],
+      "porque": [
+        "A expressão 'Quando eu escrever' está no futuro do subjuntivo, e não no pretérito imperfeito do subjuntivo.",
+        "A expressão 'Que eu escreva' está no presente do subjuntivo (desejo), e não no pretérito imperfeito.",
+        "A forma 'escrevi' está no pretérito perfeito do indicativo (certeza no passado)."
+      ],
+      "explicacao": "O **pretérito imperfeito do subjuntivo** dos verbos em -er usa a terminação **-esse** junto da ideia de condição (**se eu escrevesse**, **se eu comesse**).",
+      "dica": "Procure a frase com 'Se eu...' e a terminação -esse.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q34",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma do verbo **pôr** (e derivados) à classificação do livro:",
+      "pares": [
+        [
+          "poríamos",
+          "1ª pessoa do plural, futuro do pretérito do indicativo"
+        ],
+        [
+          "reporei",
+          "1ª pessoa do singular, futuro do presente do indicativo"
+        ],
+        [
+          "compusesses",
+          "2ª pessoa do singular, pretérito imperfeito do subjuntivo"
+        ],
+        [
+          "puseram",
+          "3ª pessoa do plural, pretérito perfeito do indicativo"
+        ]
+      ],
+      "explicacao": "Analisar a pessoa, o tempo e o modo de **pôr** e seus compostos (**repor**, **compor**) ajuda a reconhecer suas flexões na 2ª conjugação.",
+      "dica": "Observe as terminações -íamos, -ei, -esses e -eram.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q35",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "As três formas nominais impessoais do verbo **pôr** são **pôr** (infinitivo), **pondo** (gerúndio) e **pôsto** (particípio sem acento na escrita atual: **posto**).",
+      "resposta": true,
+      "explicacao": "As formas nominais do verbo **pôr** são **pôr** (infinitivo, com acento diferencial), **pondo** (gerúndio) e **posto** (particípio, sem acento).",
+      "dica": "Confira as formas nominais do verbo pôr na tabela do livro.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Passando a frase 'Nós comemos frutas no lanche' para o **futuro do pretérito** (algo que aconteceria sob condição), ela fica: 'Nós ___ frutas no lanche.'",
+      "alternativas": [
+        "comeríamos",
+        "comeremos",
+        "comíamos"
+      ],
+      "porque": [
+        "A forma 'comeremos' está no futuro do presente (terminação -emos), enquanto o futuro do pretérito termina em -íamos.",
+        "A forma 'comíamos' está no pretérito imperfeito (passado), e não no futuro do pretérito."
+      ],
+      "explicacao": "Com **nós**, o **futuro do pretérito** dos verbos da 2ª conjugação termina em **-eríamos**: **comeríamos**, **venderíamos**, **correríamos**.",
+      "dica": "Lembre-se da terminação -íamos usada com 'nós' no futuro do pretérito.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q37",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "No **imperativo negativo** da 2ª conjugação, qual vogal aparece nas terminações de **vender** e **pôr** (não vendas, não venda, não ponhas, não ponha)?",
+      "alternativas": [
+        "A vogal a.",
+        "A vogal e.",
+        "A vogal i.",
+        "A vogal o."
+      ],
+      "porque": [
+        "A vogal 'e' aparece no imperativo negativo da 1ª conjugação (não cantes, não cante), enquanto na 2ª conjugação usamos 'a'.",
+        "A vogal 'i' não forma as terminações do imperativo negativo de vender ou pôr.",
+        "A vogal 'o' aparece na 1ª pessoa do presente do indicativo (eu vendo, eu ponho), e não no imperativo negativo."
+      ],
+      "explicacao": "Enquanto a 1ª conjugação usa **e** no imperativo negativo, os verbos da **2ª conjugação** usam a vogal **a**: não vendas, não venda, não vendamos, não vendam (e não ponhas, não ponha).",
+      "dica": "Observe a letra destacada em: não vend**a**s, não vend**a**, não ponh**a**s.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q38",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "afirmacao": "No modo subjuntivo, o verbo **correr** flexiona-se como: **que eu corra** (presente), **se eu corresse** (pretérito imperfeito) e **quando eu correr** (futuro).",
+      "resposta": true,
+      "explicacao": "Para os verbos regulares da **2ª conjugação**, o **subjuntivo** segue o modelo: **que eu corra** (-a), **se eu corresse** (-esse) e **quando eu correr** (-er).",
+      "dica": "Teste cada forma com as palavras-chave 'que', 'se' e 'quando'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases com o verbo **pôr** na ordem dos tempos do indicativo: primeiro pretérito perfeito (passado concluído), depois presente (agora) e por último futuro do presente (depois):",
+      "itens": [
+        "Eu pus o livro na bolsa ontem.",
+        "Eu ponho o livro na bolsa agora.",
+        "Eu porei o livro na bolsa amanhã."
+      ],
+      "explicacao": "No modo indicativo, o verbo **pôr** (1ª pessoa do singular) muda de **pus** (pretérito perfeito) para **ponho** (presente) e **porei** (futuro do presente).",
+      "dica": "Siga a ordem 'ontem', 'agora' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-2conj-q40",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Ligue cada frase com verbo da **2ª conjugação** ao modo verbal correspondente:",
+      "pares": [
+        [
+          "Elas **puseram** máscaras de carnaval.",
+          "Modo indicativo (certeza)"
+        ],
+        [
+          "Quando você **puser** o livro na estante, avise.",
+          "Modo subjuntivo (possibilidade futura)"
+        ],
+        [
+          "**Escreve** o recado com letra caprichada!",
+          "Modo imperativo afirmativo (pedido)"
+        ],
+        [
+          "**Não ponham** as mãos nas obras de arte.",
+          "Modo imperativo negativo (proibição)"
+        ]
+      ],
+      "explicacao": "O **indicativo** afirma um fato certo (**puseram**), o **subjuntivo** expressa hipótese ou condição (**quando puser**) e o **imperativo** orienta ou proíbe (**escreve**, **não ponham**).",
+      "dica": "Observe o sentido de certeza, condição com 'quando', pedido e proibição com 'não'.",
+      "nova": true
     }
   ]
 }
