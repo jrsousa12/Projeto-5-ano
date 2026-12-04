@@ -18,7 +18,7 @@ export function telaAlbum(app) {
     if (!e.album?.ids?.[f.id]) return `<div class="figurinha falta" aria-label="Figurinha ${i + 1}, ainda não colada"><span class="num">${i + 1}</span><span>?</span></div>`;
     const vert = ANIMAIS[f.grupo]?.vertebrado ? 'Vertebrado (tem coluna)' : 'Invertebrado (sem coluna)';
     return `<button type="button" class="figurinha" aria-label="${esc(f.nome)}: ver a carta">
-      <span class="frente"><span class="emoji">${f.emoji}</span><strong>${esc(f.nome)}</strong></span>
+      <span class="frente">${f.img ? `<img src="img/ciencias/${f.img}.webp" alt="" loading="lazy" decoding="async">` : `<span class="emoji">${f.emoji}</span>`}<strong>${esc(f.nome)}</strong></span>
       <span class="verso"><strong>${esc(f.nome)}</strong><small>${esc(f.grupo)} · ${vert}</small><span>${esc(f.fato)}</span></span></button>`;
   }).join('');
   app.tela.innerHTML = `${cabecalho('📒 Álbum dos animais', '#materia/ciencias', cor)}

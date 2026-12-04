@@ -3,7 +3,7 @@ import { esc } from '../util/html.js';
 import { clauFala } from '../clau.js';
 import { disponivel } from '../conteudo.js';
 import { cabecalho } from '../comum.js';
-import { CLIMAS, CONTORNO, clima, caminho, montarQuizClimas } from '../motor/climas.js';
+import { CLIMAS, CONTORNO, clima, pontosDe, montarQuizClimas } from '../motor/climas.js';
 import { jogoPorRodadas } from '../rodada-jogo.js';
 import { botaoOuvir, calar } from '../voz.js';
 
@@ -11,13 +11,14 @@ export const ASSUNTO_CLIMAS = 'ge-climas-brasil';
 const COR = 'var(--geografia)';
 
 function mapaSvg() {
-  const zonas = CLIMAS.map((c) => `<path class="zona" data-clima="${c.id}" fill="${c.cor}" d="${caminho(c.area)}" tabindex="0" role="button" aria-label="${esc(c.nome)}"/>`).join('');
-  return `<svg class="mapa-brasil" viewBox="20 0 290 300" width="300" height="300" role="group" aria-label="Mapa dos climas do Brasil">
-    <defs><clipPath id="contorno-br"><path d="${caminho(CONTORNO)}"/></clipPath></defs>
+  const zonas = CLIMAS.map((c) => `<polygon class="zona" data-clima="${c.id}" fill="${c.cor}" points="${pontosDe(c.area)}" tabindex="0" role="button" aria-label="${esc(c.nome)}"/>`).join('');
+  // Contorno do Brasil do projeto Biomas-Brasileiros; Linha do Equador na latitude 0 (y 55).
+  return `<svg class="mapa-brasil" viewBox="0 0 400 365" width="320" height="292" role="group" aria-label="Mapa dos climas do Brasil">
+    <defs><clipPath id="contorno-br"><polygon points="${CONTORNO}"/></clipPath></defs>
     <g clip-path="url(#contorno-br)">${zonas}</g>
-    <path d="${caminho(CONTORNO)}" fill="none" stroke="#222f5c" stroke-width="2" pointer-events="none"/>
-    <path d="M20 43.2 H310" stroke="#222f5c" stroke-dasharray="4 4" stroke-width="1" pointer-events="none"/>
-    <text x="300" y="38" text-anchor="end" font-size="9" fill="#222f5c">Linha do Equador</text></svg>`;
+    <polygon points="${CONTORNO}" fill="none" stroke="#222f5c" stroke-width="2" stroke-linejoin="round" pointer-events="none"/>
+    <path d="M0 55.1 H400" stroke="#222f5c" stroke-dasharray="5 5" stroke-width="1.2" pointer-events="none"/>
+    <text x="396" y="49" text-anchor="end" font-size="12" fill="#222f5c">Linha do Equador</text></svg>`;
 }
 
 const legenda = () => `<ul class="legenda-climas">${CLIMAS.map((c) => `<li><button type="button" data-clima="${c.id}"><i style="background:${c.cor}"></i>${esc(c.nome)}</button></li>`).join('')}</ul>`;

@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c2be21e -->
+<!-- ultimo-commit: 92342b2 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -142,6 +142,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Clau muda conforme o horário e a prova (ex.: óculos de leitura na véspera) — Clau do momento: trevo no dia da prova, óculos na véspera, touca à noite; desliga no Perfil
 - ✅ Resolvido: Pizza das frações e Loja da porcentagem (Matemática): jogos interativos — Pizza das frações #pizza (equivalentes) e Loja da porcentagem #loja (erros típicos nas alternativas)
 - ✅ Resolvido: Mapa dos climas do Brasil (Geografia): tocar na região e ver o clima — Mapa dos climas #climas: 6 climas do resumão, ficha ao tocar e desafio #climas/quiz
+- 📦 `92342b2` Lote dos 8 recursos: plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas
+- 🔧 Figuras dos outros projetos: contorno do Brasil (Biomas) no mapa dos climas, 5 animais do Projeto-8-ano no álbum (todas as 24 figurinhas com ilustração; galinha virou pato) e 4 desenhos de colorir do Ler-e-Brincar (peixe, borboleta, tartaruga, sapo)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

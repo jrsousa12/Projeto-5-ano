@@ -11,9 +11,16 @@ export function desenhosLiberados(estado, aidsPorMateria) {
   return Object.entries(DESENHOS).filter(([, d]) => materiaConcluida(estado, aidsPorMateria[d.materia] || [])).map(([id]) => id);
 }
 
+// Clau: partes com nome; desenhos em arquivo: "p0" … "p<regioes-1>".
+function regiaoValida(d, regiao) {
+  if (d.partes) return d.partes.some((p) => p.regiao === regiao);
+  const m = /^p(\d+)$/.exec(regiao);
+  return Boolean(m) && Number(m[1]) < d.regioes;
+}
+
 export function pintar(estado, desenho, regiao, cor) {
   const d = DESENHOS[desenho];
-  if (!d || !d.partes.some((p) => p.regiao === regiao) || !PALETA.includes(cor)) return false;
+  if (!d || !regiaoValida(d, regiao) || !PALETA.includes(cor)) return false;
   ((estado.pinturas ||= {})[desenho] ||= {})[regiao] = cor;
   return true;
 }

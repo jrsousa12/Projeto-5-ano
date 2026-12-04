@@ -94,3 +94,4 @@
 .cartao-clima p { margin: .25rem 0; }
 @media (max-width: 360px) { .escolhas-verbo { grid-template-columns: 1fr; } }
 .fatia:focus-visible { outline: none; stroke: var(--texto); stroke-width: 4; }
+.figurinha .frente img { width: 100%; max-width: 92px; aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: #fff; }

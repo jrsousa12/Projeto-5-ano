@@ -105,6 +105,15 @@ try {
   await p.locator('[data-regiao="barriga"]').click();
   conferir((await estado(p)).pinturas?.clau?.barriga === '#3aa676', 'pintou a barriga da Clau');
   await foto(p, 'x6-colorir');
+  const ma = MATERIAS.find((m) => m.id === 'matematica').assuntos.filter((a) => a.prova !== false).map((a) => a.id);
+  await mudarEstado(p, `for (const a of ${JSON.stringify(ma)}) e.assuntos[a] = { estrelas: 1 };`);
+  await p.reload();
+  await p.goto(url('colorir/peixe'));
+  await p.waitForSelector('[data-regiao="p5"]');
+  await p.locator('.paleta .cor').nth(5).click();
+  await p.locator('[data-regiao="p5"]').dispatchEvent('click');
+  conferir((await estado(p)).pinturas?.peixe?.p5 === '#2f80d1' && await p.locator('[data-regiao="p5"]').getAttribute('fill') === '#2f80d1', 'pintou uma parte do peixe (desenho do Ler-e-Brincar)');
+  await foto(p, 'x6b-peixe');
 
   // 7. Pizza e loja.
   await p.goto(url('pizza'));

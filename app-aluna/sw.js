@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-64b23543a2';
+const VERSAO = 'clau-aluna-e1a74ed6a9';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -57,9 +57,11 @@ const ARQUIVOS = [
   './img/ciencias/caracol.webp',
   './img/ciencias/caranguejo.webp',
   './img/ciencias/cavalo.webp',
+  './img/ciencias/coruja.webp',
   './img/ciencias/escorpiao.webp',
   './img/ciencias/formiga.webp',
   './img/ciencias/gato.webp',
+  './img/ciencias/golfinho.webp',
   './img/ciencias/grupo-anelideo.webp',
   './img/ciencias/grupo-artropode.webp',
   './img/ciencias/grupo-equinodermo.webp',
@@ -70,12 +72,14 @@ const ARQUIVOS = [
   './img/ciencias/lagarto.webp',
   './img/ciencias/lula.webp',
   './img/ciencias/macaco.webp',
+  './img/ciencias/morcego.webp',
   './img/ciencias/onca.webp',
   './img/ciencias/ostra.webp',
   './img/ciencias/papagaio.webp',
   './img/ciencias/passarinho.webp',
   './img/ciencias/pato.webp',
   './img/ciencias/peixe-tropical.webp',
+  './img/ciencias/pinguim.webp',
   './img/ciencias/polvo.webp',
   './img/ciencias/preguica.webp',
   './img/ciencias/sapo-cururu.webp',
@@ -83,6 +87,11 @@ const ARQUIVOS = [
   './img/ciencias/sardinha.webp',
   './img/ciencias/serpente.webp',
   './img/ciencias/tartaruga.webp',
+  './img/ciencias/tubarao.webp',
+  './img/colorir/borboleta.svg',
+  './img/colorir/peixe.svg',
+  './img/colorir/sapo.svg',
+  './img/colorir/tartaruga.svg',
   './index.html',
   './js/app.js',
   './js/backup-botoes.js',

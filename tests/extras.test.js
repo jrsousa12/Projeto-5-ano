@@ -2,6 +2,7 @@
 // prêmio colorível, Clau do momento, pizza, loja e mapa dos climas.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
 import { base } from '../app-aluna/js/estado.js';
 import { emVespera, situacaoVespera, marcarVespera, PASSOS_VESPERA } from '../app-aluna/js/motor/vespera.js';
 import { SUJEITOS, PREDICADOS } from '../app-aluna/js/motor/fichas-sujeito.js';
@@ -18,7 +19,7 @@ import { ACESSORIOS } from '../app-aluna/js/clau-pecas.js';
 import { acessoriosLiberados } from '../app-aluna/js/motor/clau-visual.js';
 import { montarRodadaPizza, conferirPizza, explicarPizza } from '../app-aluna/js/motor/pizza.js';
 import { montarRodadaLoja } from '../app-aluna/js/motor/loja.js';
-import { CLIMAS, CONTORNO, caminho, montarQuizClimas } from '../app-aluna/js/motor/climas.js';
+import { CLIMAS, pontosDe, projetar, montarQuizClimas } from '../app-aluna/js/motor/climas.js';
 
 // Sorteio repetível para os testes.
 const semente = (s = 7) => () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
@@ -78,6 +79,7 @@ test('conjugador: radical + terminação; irregulares inteiros', () => {
 });
 
 test('álbum: figurinhas únicas, grupos da ficha e ganho só em Ciências', () => {
+  FIGURINHAS.forEach((f) => assert.ok(existsSync(new URL(`../app-aluna/img/ciencias/${f.img}.webp`, import.meta.url)), `imagem de ${f.id}`));
   assert.equal(new Set(FIGURINHAS.map((f) => f.id)).size, FIGURINHAS.length);
   FIGURINHAS.forEach((f) => assert.ok(ANIMAIS[f.grupo], `${f.id}: grupo ${f.grupo}`));
   const e = base();
@@ -109,6 +111,13 @@ test('colorir: matéria concluída libera o desenho; pintar só região e cor v�
   assert.equal(pintar(e, 'clau', 'corpo', '#123456'), false);
   apagarPintura(e, 'clau');
   assert.equal(corDe(e, 'clau', 'corpo'), '#ffffff');
+  // Desenhos em arquivo (Ler-e-Brincar): o número de regiões bate com as partes brancas do .svg.
+  for (const [id, d] of Object.entries(DESENHOS).filter(([, x]) => x.arquivo)) {
+    const svg = readFileSync(new URL(`../app-aluna/${d.arquivo}`, import.meta.url), 'utf8');
+    assert.equal((svg.match(/<path[^>]*? fill="#FFFFFF"/g) || []).length, d.regioes, id);
+    assert.equal(pintar(e, id, `p${d.regioes - 1}`, PALETA[0]), true);
+    assert.equal(pintar(e, id, `p${d.regioes}`, PALETA[0]), false);
+  }
   const materias = Object.values(DESENHOS).map((d) => d.materia);
   assert.equal(new Set(materias).size, materias.length, 'um desenho por matéria');
 });
@@ -152,7 +161,12 @@ test('climas: 6 climas do resumão, caminhos válidos e quiz sem repetir', () =>
   assert.equal(CLIMAS.length, 6);
   assert.equal(new Set(CLIMAS.map((c) => c.id)).size, 6);
   CLIMAS.forEach((c) => assert.ok(c.onde && c.tempo && c.chuva && c.exemplo && c.area.length >= 3, c.id));
-  assert.ok(/^M[\d. L]+Z$/.test(caminho(CONTORNO)));
+  CLIMAS.forEach((c) => assert.ok(/^[\d.]+,[\d.]+( [\d.]+,[\d.]+){2,}$/.test(pontosDe(c.area)), c.id));
+  // Projeção bate com o contorno do mapa dos biomas: Chuí (200,356) e Ponta do Seixas (367,119).
+  const perto = (a, b) => Math.abs(a - b) <= 3;
+  const [cx, cy] = projetar([-53.37, -33.75]).map(Number);
+  const [sx, sy] = projetar([-34.79, -7.15]).map(Number);
+  assert.ok(perto(cx, 200) && perto(cy, 356) && perto(sx, 367) && perto(sy, 119));
   const q = montarQuizClimas(semente(2));
   assert.equal(q.length, 5);
   assert.equal(new Set(q).size, 5);

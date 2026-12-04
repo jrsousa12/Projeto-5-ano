@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-833531a1a6';
+const VERSAO = 'clau-painel-5833830ab8';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -58,9 +58,11 @@ const ARQUIVOS = [
   '../app-aluna/img/ciencias/caracol.webp',
   '../app-aluna/img/ciencias/caranguejo.webp',
   '../app-aluna/img/ciencias/cavalo.webp',
+  '../app-aluna/img/ciencias/coruja.webp',
   '../app-aluna/img/ciencias/escorpiao.webp',
   '../app-aluna/img/ciencias/formiga.webp',
   '../app-aluna/img/ciencias/gato.webp',
+  '../app-aluna/img/ciencias/golfinho.webp',
   '../app-aluna/img/ciencias/grupo-anelideo.webp',
   '../app-aluna/img/ciencias/grupo-artropode.webp',
   '../app-aluna/img/ciencias/grupo-equinodermo.webp',
@@ -71,12 +73,14 @@ const ARQUIVOS = [
   '../app-aluna/img/ciencias/lagarto.webp',
   '../app-aluna/img/ciencias/lula.webp',
   '../app-aluna/img/ciencias/macaco.webp',
+  '../app-aluna/img/ciencias/morcego.webp',
   '../app-aluna/img/ciencias/onca.webp',
   '../app-aluna/img/ciencias/ostra.webp',
   '../app-aluna/img/ciencias/papagaio.webp',
   '../app-aluna/img/ciencias/passarinho.webp',
   '../app-aluna/img/ciencias/pato.webp',
   '../app-aluna/img/ciencias/peixe-tropical.webp',
+  '../app-aluna/img/ciencias/pinguim.webp',
   '../app-aluna/img/ciencias/polvo.webp',
   '../app-aluna/img/ciencias/preguica.webp',
   '../app-aluna/img/ciencias/sapo-cururu.webp',
@@ -84,6 +88,11 @@ const ARQUIVOS = [
   '../app-aluna/img/ciencias/sardinha.webp',
   '../app-aluna/img/ciencias/serpente.webp',
   '../app-aluna/img/ciencias/tartaruga.webp',
+  '../app-aluna/img/ciencias/tubarao.webp',
+  '../app-aluna/img/colorir/borboleta.svg',
+  '../app-aluna/img/colorir/peixe.svg',
+  '../app-aluna/img/colorir/sapo.svg',
+  '../app-aluna/img/colorir/tartaruga.svg',
   '../app-aluna/js/app.js',
   '../app-aluna/js/backup-botoes.js',
   '../app-aluna/js/clau-pecas.js',
