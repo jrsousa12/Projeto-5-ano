@@ -5,6 +5,17 @@ import { materia, disponivel, emRevisao } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { cabecalho, estrelas, construindo } from '../comum.js';
 import { TREINOS, assuntosSorteados } from '../motor/sorteio.js';
+import { jogosDaMateria } from '../motor/jogos.js';
+
+// Jogos e cartões da matéria (só com assuntos liberados).
+function jogosHtml(m) {
+  if (!m.assuntos.some((a) => disponivel(a.id))) return '';
+  const rapidos = jogosDaMateria(m.id, disponivel).map((j) => `<a class="btn jogo-btn" href="#jogo/${j.id}">${j.icone} ${esc(j.titulo)}</a>`);
+  const animais = m.id === 'ciencias' && ['ci-vertebrados', 'ci-invertebrados'].some(disponivel) ? ['<a class="btn jogo-btn" href="#memoria/animais">🧩 Memória dos animais</a>'] : [];
+  return `<h2 class="titulo-secao">🎮 Jogos e cartões</h2><div class="grade-jogos">
+    <a class="btn jogo-btn" href="#cartoes/${m.id}">🃏 Cartões de revisão</a>
+    <a class="btn jogo-btn" href="#memoria/${m.id}">🧩 Jogo da Memória</a>${[...animais, ...rapidos].join('')}</div>`;
+}
 
 export function telaMateria(app, id) {
   const m = materia(id);
@@ -32,6 +43,7 @@ export function telaMateria(app, id) {
     ${assuntosDaProva(m.id).length ? `<div class="acoes-prova">
       <a class="btn grande simulado-btn" href="#simulado/${m.id}">📝 Simulado<small>Como na prova, correção no fim</small></a>
       <a class="btn grande relampago-btn" href="#relampago/${m.id}">⚡ Relâmpago<small>Revisão rápida da véspera</small></a></div>` : ''}
+    ${jogosHtml(m)}
     ${m.assuntos.length ? secao('Assuntos da prova', daProva) + secao('📚 Para saber mais', extras, daProva.length) : construindo('esta matéria')}
     </section>`;
 }

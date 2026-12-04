@@ -1,0 +1,123 @@
+// Teste no navegador da etapa 6: "📖 Reveja" na correção, cartões, jogo rápido (relógio adiantado),
+// Jogo da Memória e missão do dia na tela inicial. Uso: node tests/jogos.mjs (FOTOS=pasta salva capturas)
+import { createRequire } from 'node:module';
+import { readFileSync, mkdirSync } from 'node:fs';
+import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { TONICAS } from '../app-aluna/js/motor/fichas-jogos.js';
+import { lerTonica } from '../app-aluna/js/motor/jogos.js';
+import { cartaoDaQuestao } from '../app-aluna/js/motor/reveja.js';
+import { semMarcas } from '../app-aluna/js/util/html.js';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const FOTOS = process.env.FOTOS;
+if (FOTOS) mkdirSync(FOTOS, { recursive: true });
+const ler = (c) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/${c}.json`, import.meta.url)));
+const RETOS = ler('portugues/lp-pronomes-retos');
+const HIST = ler('historia/hi-constituicao');
+const TIPO = new Map(TONICAS.map(lerTonica).map((t) => [t.palavra, t.tipo]));
+
+let falhas = 0;
+const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
+const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+
+const srv = await iniciarServidor();
+const nav = await chromium.launch();
+const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
+const p = await ctx.newPage();
+const erros = [];
+p.on('pageerror', (e) => erros.push(e.message));
+p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+await p.clock.install();
+const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
+
+try {
+  await p.goto(url('inicio'));
+  await p.locator('#nome').fill('ana');
+  await p.getByRole('button', { name: 'Começar!' }).click();
+  await p.waitForSelector('.grade-materias');
+  conferir(await p.locator('.missao .passos-missao li').count() === 3, 'missão do dia aparece no início com 3 passos');
+
+  // 📖 Reveja: errar uma questão de múltipla escolha ou V/F mostra o cartão da lição.
+  await p.goto(url('praticar/lp-pronomes-retos'));
+  let viu = false;
+  for (let n = 0; n < 10 && !viu; n++) {
+    await p.waitForSelector('.area-resposta');
+    const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada')));
+    const q = RETOS.questoes.find((x) => x.id === r.itens[r.i].id);
+    if (q && (q.tipo === 'vf' || q.tipo === 'multipla') && cartaoDaQuestao(RETOS, q) >= 0) {
+      const area = p.locator('.area-resposta');
+      if (q.tipo === 'vf') await area.getByRole('button', { name: q.resposta ? 'Falso' : 'Verdadeiro' }).click();
+      else await area.getByRole('button', { name: q.alternativas[1], exact: true }).click();
+      await p.waitForSelector('.reveja');
+      await p.locator('.reveja summary').click();
+      viu = await p.locator('.reveja p').isVisible();
+      await foto(p, '1-reveja');
+    } else {
+      await p.evaluate(() => { const r = JSON.parse(localStorage.getItem('clau-rodada')); r.i++; localStorage.setItem('clau-rodada', JSON.stringify(r)); });
+      await p.reload();
+    }
+  }
+  conferir(viu, 'ao errar, "📖 Reveja" abre o cartão da lição ali mesmo');
+  await p.evaluate(() => localStorage.removeItem('clau-rodada'));
+
+  // Matéria: seção de jogos.
+  await p.goto(url('materia/portugues'));
+  await p.waitForSelector('.grade-jogos');
+  conferir(await p.locator('.grade-jogos a').count() >= 5, 'Português mostra cartões, memória e 3 jogos rápidos');
+  await foto(p, '2-materia-jogos');
+
+  // Cartões: virar e responder "Sabia!" até o fim.
+  await p.goto(url('cartoes/lp-pronomes-retos'));
+  await p.waitForSelector('.flash');
+  await p.locator('.flash').click();
+  await foto(p, '3-cartao-virado');
+  for (let n = 0; n < 12 && await p.locator('.flash').count(); n++) {
+    await p.locator('.flash').click();
+    await p.getByRole('button', { name: /Sabia/ }).click();
+  }
+  conferir(await p.getByText('Rodada de cartões feita').isVisible(), 'rodada de cartões termina e conta o que ela já sabe');
+
+  // Jogo rápido da sílaba tônica: 3 acertos, depois o relógio adianta 61 s.
+  await p.goto(url('jogo/tonica'));
+  await p.getByRole('button', { name: /Começar/ }).click();
+  for (let n = 0; n < 3; n++) {
+    await p.waitForSelector('.jogo-opcoes .opcao:not(.certa)');
+    const palavra = (await p.locator('.jogo-pergunta').innerText()).trim();
+    await p.locator('.jogo-opcoes .opcao', { hasText: new RegExp(`^${TIPO.get(palavra)}$`) }).click();
+    await p.clock.runFor(400);
+  }
+  await foto(p, '4-jogo');
+  await p.clock.fastForward(61000);
+  await p.clock.runFor(500);
+  await p.waitForSelector('.nota-grande');
+  conferir((await p.locator('.nota-grande').innerText()).startsWith('3'), 'jogo rápido acaba em 60 s com os acertos contados');
+  conferir(await p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')).recordes.tonica) === 3, 'recorde gravado');
+
+  // Memória de História: achar todos os pares.
+  await p.goto(url('memoria/hi-constituicao'));
+  await p.waitForSelector('.carta');
+  const textos = await p.locator('.carta span').allTextContents();
+  const def = new Map(HIST.palavrasChave.map((k) => [k.termo, semMarcas(k.significado)]));
+  for (const [i, t] of textos.entries()) {
+    if (!def.has(t)) continue;
+    const j = textos.findIndex((x) => x === def.get(t));
+    await p.locator('.carta').nth(i).click();
+    await p.locator('.carta').nth(j).click();
+  }
+  await foto(p, '5-memoria');
+  conferir(await p.getByText('Achou todos os pares').isVisible(), 'Jogo da Memória termina quando acha todos os pares');
+
+  // Missão: cartões e jogo marcados.
+  await p.goto(url('inicio'));
+  await p.waitForSelector('.missao');
+  conferir(await p.locator('.passos-missao .feito').count() >= 2, 'missão marca cartões e jogo como feitos');
+  await foto(p, '6-missao');
+  conferir(erros.length === 0, `sem erros no console${erros.length ? `: ${erros.slice(0, 3).join(' | ')}` : ''}`);
+} catch (err) {
+  conferir(false, `parou com erro: ${err.message.split('\n')[0]}`);
+} finally {
+  await nav.close();
+  srv.fechar();
+}
+console.log(falhas ? `FALHOU: ${falhas}` : 'JOGOS OK');
+process.exit(falhas ? 1 : 0);

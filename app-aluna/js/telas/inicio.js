@@ -7,6 +7,7 @@ import { assuntosDaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
+import { cartaoMissao } from '../missao-cartao.js';
 
 export function telaBoasVindas(app) {
   app.tela.innerHTML = `<section class="boasvindas">
@@ -69,6 +70,7 @@ export function telaInicio(app) {
     ${clauFala(`Oi, <strong>${esc(e.nome)}</strong>! Bora estudar? 📚`, 'feliz')}
     ${tarefa}
     ${contagem()}
+    ${cartaoMissao(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
     <h2 class="titulo-secao">Matérias</h2>

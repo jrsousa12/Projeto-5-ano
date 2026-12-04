@@ -32,6 +32,8 @@ function passos(a) {
     titulo: '🧠 Resumão',
     html: `<ul class="resumao">${a.resumao.map((r) => `<li>${md(r)}</li>`).join('')}</ul>
       <div class="acoes-final"><a class="btn grande" href="#praticar/${a.id}">✏️ Vamos praticar!</a>
+      <a class="btn sec" href="#cartoes/${a.id}">🃏 Cartões</a>
+      <a class="btn sec" href="#memoria/${a.id}">🧩 Memória</a>
       <a class="btn sec" href="#imprimir/${a.id}">🖨️ Imprimir resumão</a></div>`,
     ouvir: a.resumao.join(' '),
   });

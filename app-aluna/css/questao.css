@@ -41,3 +41,7 @@
 .explicacao { display: flex; align-items: center; justify-content: space-between; gap: .5rem; }
 .caixa-retorno .btn { margin-top: .6rem; }
 @keyframes entra-ret { from { opacity: 0; transform: translateY(8px); } }
+/* 📖 Reveja: cartão da lição dentro da correção */
+.reveja { margin: .6rem 0; background: #fffbea; border: 2px solid #f2d675; border-radius: 12px; padding: .5rem .8rem; text-align: left; }
+.reveja summary { cursor: pointer; font-weight: 700; padding: .3rem 0; }
+.reveja .link-licao { display: inline-block; margin-top: .4rem; font-weight: 700; color: var(--cor, #555); }

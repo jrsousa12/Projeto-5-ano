@@ -5,7 +5,8 @@
     "conteudo": "node ferramentas/validar.js",
     "navegador": "node tests/navegador.mjs",
     "voz": "node tests/voz.mjs",
-    "painel": "node tests/painel.mjs"
+    "painel": "node tests/painel.mjs",
+    "jogos": "node tests/jogos.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -19,10 +20,11 @@
     { "padrao": "tests/navegador.mjs", "testes": ["navegador"] },
     { "padrao": "tests/voz.mjs", "testes": ["voz"] },
     { "padrao": "tests/painel.mjs", "testes": ["painel"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel"] },
-    { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz"] },
+    { "padrao": "tests/jogos.mjs", "testes": ["jogos"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos"] },
+    { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos"] },
     { "padrao": "painel-professor/**", "testes": ["painel"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]

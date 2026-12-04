@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12
+- Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -37,7 +37,7 @@ _Atualizado em 04/12._
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ✅ feito (03/12) | Opus |
 | 5.5 | Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera | ✅ feito (04/12) | Opus |
 | 5.6 | Reforço para as provas: treino de verbos sorteados e questões a mais (História e Geografia) | ✅ feito (04/12) | Opus |
-| 6 | Recursos do funcionalidades.md na ordem das provas (plano no PLANO.md, aguarda o dono) | ⏳ pendente | Opus |
+| 6 | Recursos na ordem das provas: Reveja, cartões, jogos rápidos, memória, missão do dia | ✅ feito (04/12) | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
@@ -73,7 +73,7 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **PIN do painel**: criado pelo professor no 1º acesso; só o hash, só no aparelho. Nunca no Git.
 - Visual: Clau em SVG (normal, feliz, festa, pensando, triste); cor por matéria; estilo caderno escolar, letra grande.
 
-## Etapa 6 — plano (proposta de 04/12, aguarda o "sim" do dono item a item)
+## Etapa 6 — feita em 04/12 (dono disse "sim para todos")
 Decisões do dono (04/12): **opção b** (não entram assuntos novos da BNCC; os temas da prova já estão todos no app) · recursos tirados do `funcionalidades.md` · **ordem das provas**. A prova de Ed. Física já aconteceu.
 Critério: só o que ainda **não existe** no app e ajuda a prova seguinte; cada item usa o conteúdo que já está aprovado (sem Gemini).
 
@@ -98,4 +98,3 @@ Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini
 ## Pendências com o dono
 - Revisar e aprovar o exemplo `relatorios/revisao-lp-pronomes-retos.md`.
 - Fotos do livro de Matemática (p. 46–189) e da xerox de História/Geografia.
-- Dizer "sim" ou "não" a cada item da etapa 6 (tabela acima).

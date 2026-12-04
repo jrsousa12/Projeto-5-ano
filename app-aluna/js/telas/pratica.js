@@ -17,6 +17,7 @@ import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
 import { mostrarResultado } from './resultado.js';
+import { caixaReveja } from '../reveja-botao.js';
 
 const ELOGIOS = ['Isso mesmo!', 'Mandou bem!', 'Arrasou!', 'Certinho!', 'Muito bem!'];
 const APOIO = ['Quase! Vamos entender juntas.', 'Tudo bem errar, é assim que se aprende!', 'Não foi dessa vez, mas olha só:'];
@@ -108,19 +109,21 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
       gravarRodada(rodada);
       app.salvar();
       certa ? somAcerto() : somErro();
-      mostrarRetorno(q, resposta, certa);
+      mostrarRetorno(q, resposta, certa, aid);
     });
     if (app.estado.ajustes.vozAuto) app.tela.querySelector('.btn-ouvir')?.click();
   };
 
-  const mostrarRetorno = (q, resposta, certa) => {
+  const mostrarRetorno = async (q, resposta, certa, aid) => {
     const el = app.tela.querySelector('.retorno');
     const pq = certa ? '' : porqueErrou(q, resposta);
+    const reveja = certa ? '' : await caixaReveja(aid, q);
     el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
       <div class="retorno-clau">${clau(certa ? 'feliz' : 'triste', 64)}<strong>${certa ? sortear(ELOGIOS) : sortear(APOIO)}</strong></div>
       ${certa ? '' : `<p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p>`}
       ${pq ? `<p>${md(pq)}</p>` : ''}
       <p class="explicacao">${md(q.explicacao)} ${botaoOuvir(q.explicacao)}</p>
+      ${reveja}
       <button class="btn grande proxima" type="button">${rodada.i >= rodada.itens.length ? 'Ver resultado 🏁' : 'Próxima →'}</button></div>`;
     el.querySelector('.proxima').addEventListener('click', () => { desenhar(); window.scrollTo({ top: 0 }); });
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

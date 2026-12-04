@@ -2,7 +2,7 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12**
+**Dono testar no celular os jogos e a missão do dia e dizer o que ajustar (listas dos jogos em app-aluna/js/motor/fichas-jogos.js)**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._

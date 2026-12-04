@@ -12,6 +12,8 @@ export const MEDALHAS = [
   { id: 'revisora', icone: '🔁', nome: 'Revisora', desc: 'Fez a revisão do dia.', regra: (e) => e.revisoes >= 1 },
   { id: 'caderno-limpo', icone: '🧹', nome: 'Caderno limpo', desc: 'Tirou 5 questões do caderno de erros.', regra: (e) => e.cadernoLimpos >= 5 },
   { id: 'tres-dias', icone: '📅', nome: 'Três dias seguidos', desc: 'Estudou 3 dias seguidos.', regra: (e, hoje) => sequenciaDias(e.dias, hoje) >= 3 },
+  { id: 'missao', icone: '🎯', nome: 'Missão cumprida', desc: 'Cumpriu a missão do dia.', regra: (e) => (e.missoes || 0) >= 1 },
+  { id: 'jogadora', icone: '🎮', nome: 'Jogadora', desc: 'Fez 10 pontos num jogo rápido.', regra: (e) => Object.entries(e.recordes || {}).some(([k, v]) => !k.startsWith('mem-') && v >= 10) },
   { id: 'resumao', icone: '🖨️', nome: 'Resumão na mão', desc: 'Abriu um resumão para imprimir.', regra: (e) => e.impressoes >= 1 },
 ];
 

@@ -8,10 +8,11 @@ import { enunciado } from '../questoes/montar.js';
 import { respostaCerta } from '../questoes/corrigir.js';
 import { resumoPorAssunto } from '../motor/simulado.js';
 import { somFesta } from '../sons.js';
+import { caixaReveja } from '../reveja-botao.js';
 
 const tituloDe = (aid) => materiaDoAssunto(aid)?.assuntos.find((a) => a.id === aid)?.titulo || aid;
 
-export function mostrarCorrecao(app, rodada, mapa, cor) {
+export async function mostrarCorrecao(app, rodada, mapa, cor) {
   const total = rodada.respostas.length;
   const acertos = rodada.respostas.filter((r) => r.certa).length;
   const fracao = total ? acertos / total : 0;
@@ -28,11 +29,12 @@ export function mostrarCorrecao(app, rodada, mapa, cor) {
     return `<li class="${fraco ? 'fraco' : ''}"><span>${esc(tituloDe(a.assunto))}</span><b>${a.acertos} de ${a.total}</b>
       ${fraco ? `<a href="#assunto/${a.assunto}">📖 Rever</a>` : '✅'}</li>`;
   }).join('');
-  const erradas = rodada.respostas.filter((r) => !r.certa && mapa.has(r.id)).map((r) => {
+  const erradas = (await Promise.all(rodada.respostas.filter((r) => !r.certa && mapa.has(r.id)).map(async (r) => {
     const { q } = mapa.get(r.id);
     return `<article class="correcao-item">${enunciado(q)}
-      <p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p><p class="explicacao">${md(q.explicacao)}</p></article>`;
-  }).join('');
+      <p><b>Resposta certa:</b> ${esc(respostaCerta(q))}</p><p class="explicacao">${md(q.explicacao)}</p>
+      ${await caixaReveja(r.assunto, q)}</article>`;
+  }))).join('');
 
   app.tela.innerHTML = `${cabecalho('Correção do simulado', '#inicio', cor)}
     <section class="resultado simulado-fim" style="--cor:${cor}">

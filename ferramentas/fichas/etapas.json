@@ -80,9 +80,10 @@
     },
     {
       "n": "6",
-      "nome": "Recursos do funcionalidades.md na ordem das provas (plano no PLANO.md, aguarda o dono)",
-      "status": "pendente",
-      "tipo": "planejamento"
+      "nome": "Recursos na ordem das provas: Reveja, cartões, jogos rápidos, memória, missão do dia",
+      "status": "feito",
+      "tipo": "codigo-novo",
+      "data": "04/12"
     }
   ]
 }

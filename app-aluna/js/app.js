@@ -10,6 +10,9 @@ import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
 import { telaTarefas } from './telas/tarefas.js';
 import { telaSimulado } from './telas/simulado.js';
+import { telaCartoes } from './telas/cartoes.js';
+import { telaJogo } from './telas/jogo.js';
+import { telaMemoria } from './telas/memoria.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
@@ -29,6 +32,9 @@ const ROTAS = {
   treino: (app, mid = 'matematica') => telaPratica(app, null, TREINOS[mid] ? mid : 'matematica'),
   relampago: (app, mid) => telaPratica(app, null, false, mid),
   simulado: telaSimulado,
+  cartoes: telaCartoes,
+  jogo: telaJogo,
+  memoria: telaMemoria,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,
