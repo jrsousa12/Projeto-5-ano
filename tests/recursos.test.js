@@ -11,6 +11,7 @@ import { montarRelatorio } from '../app-aluna/js/motor/relatorio.js';
 import { correta } from '../app-aluna/js/questoes/corrigir.js';
 import { planilhaAssuntos, planilhaHabilidades, paraCsv } from '../painel-professor/js/planilha.js';
 import { codificar, decodificar } from '../app-aluna/js/util/link.js';
+import { temaEfetivo } from '../app-aluna/js/tema.js';
 
 const ler = (c) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/${c}.json`, import.meta.url)));
 const MATERIAS = ler('materias').materias;
@@ -110,4 +111,13 @@ test('planilhas: uma linha por aluna e assunto/habilidade; CSV com ; e aspas', (
   const csv = paraCsv(h);
   assert.ok(csv.startsWith('﻿Aluna;'));
   assert.ok(csv.includes('"texto; com ponto e vírgula"'));
+});
+
+test('tema: claro, escuro e igual ao aparelho', () => {
+  assert.equal(base().ajustes.tema, 'claro');
+  assert.equal(temaEfetivo('claro', true), 'claro');
+  assert.equal(temaEfetivo('escuro', false), 'escuro');
+  assert.equal(temaEfetivo('auto', true), 'escuro');
+  assert.equal(temaEfetivo('auto', false), 'claro');
+  assert.equal(temaEfetivo(undefined, true), 'claro');
 });

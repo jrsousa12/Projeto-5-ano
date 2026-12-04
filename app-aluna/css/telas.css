@@ -39,11 +39,11 @@
 .rotulo { color: var(--suave); font-size: .85rem; margin: .2rem 0 0; }
 .texto { font-size: 1.12rem; }
 .texto strong, .resumao strong, .fique strong { color: var(--cor); }
-.exemplo { background: #f6f2ff; border-left: 5px solid var(--cor); border-radius: 12px; padding: .7rem .9rem; font-size: 1.05rem; }
+.exemplo { background: var(--roxo-claro); border-left: 5px solid var(--cor); border-radius: 12px; padding: .7rem .9rem; font-size: 1.05rem; }
 .exemplo span { display: block; font-size: .75rem; font-weight: 800; text-transform: uppercase; color: var(--cor); letter-spacing: .05em; }
 .objetivos li, .resumao li { margin: .4rem 0; }
 .fique { list-style: none; padding: 0; }
-.fique li { background: #fff7d6; border: 2px dashed var(--amarelo); border-radius: 12px; padding: .7rem .9rem; margin: .6rem 0; }
+.fique li { background: var(--amarelo-claro); border: 2px dashed var(--amarelo); border-radius: 12px; padding: .7rem .9rem; margin: .6rem 0; }
 .fique li::before { content: "💡 "; }
 .glossario dt { font-weight: 800; color: var(--cor); margin-top: .6rem; }
 .glossario dd { margin: 0 0 .3rem; }
@@ -53,7 +53,7 @@
 
 .resultado .nota-grande { text-align: center; font-size: 2.6rem; font-weight: 900; color: var(--cor); margin: .5rem 0 0; }
 .resultado .estrelas { font-size: 2.4rem; }
-.medalhas-novas h2 { text-align: center; color: var(--noite); }
+.medalhas-novas h2 { text-align: center; color: var(--destaque); }
 
 .perfil-topo { display: flex; align-items: center; gap: 1rem; background: var(--papel); border-radius: var(--raio); padding: 1rem; box-shadow: var(--sombra); }
 .perfil-topo p { margin: 0; color: var(--suave); font-size: .9rem; }
@@ -75,7 +75,7 @@
 .construindo { margin-top: 2rem; }
 
 /* Tarefas do professor e envio do relatório. */
-.cartao.tarefa-cartao { background: #fff4d6; border-left: 8px solid var(--amarelo); }
+.cartao.tarefa-cartao { background: var(--amarelo-claro); border-left: 8px solid var(--amarelo); }
 .tarefa { background: var(--papel); border-radius: var(--raio); padding: 1rem; box-shadow: var(--sombra); margin: 1rem 0; border-top: 8px solid var(--amarelo); }
 .tarefa.completa { border-top-color: var(--ok); }
 .tarefa h2 { margin: 0 0 .3rem; font-size: 1.15rem; }
@@ -89,7 +89,7 @@
 .acoes-prova { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: .4rem 0 1rem; }
 .acoes-prova .btn { flex-direction: column; gap: 0; font-size: 1.1rem; padding: .7rem .5rem; }
 .acoes-prova .btn small { font-weight: 600; opacity: .9; font-size: .78rem; }
-.cartao.relampago { background: #fff4d6; border-left-color: var(--amarelo); }
+.cartao.relampago { background: var(--amarelo-claro); border-left-color: var(--amarelo); }
 .cartao.simulado-geral { border-left-color: var(--revisar); margin-top: 1.2rem; }
 .caixa-retorno.guardada { background: var(--papel); border: 3px solid var(--cor); text-align: center; }
 .por-assunto { list-style: none; padding: 0; margin: 0 0 1rem; }

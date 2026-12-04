@@ -120,6 +120,18 @@ try {
   await prof.waitForSelector('.relatorio');
   conferir((await prof.locator('.topo h1').innerText()).includes('Ana'), 'colar o link do relatório abre o relatório');
 
+  // Tema escuro (Perfil → Tema): liga, fundo fica escuro, continua depois de recarregar; volta ao claro.
+  await aluna.goto(`${srv.url}/app-aluna/#perfil`);
+  await aluna.selectOption('#tema', 'escuro');
+  const fundo = () => aluna.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  conferir(await aluna.evaluate(() => document.documentElement.dataset.tema) === 'escuro' && (await fundo()) === 'rgb(22, 26, 41)', 'tema escuro deixa o fundo escuro');
+  await aluna.reload();
+  await aluna.waitForSelector('#tema');
+  conferir((await estado()).ajustes.tema === 'escuro' && await aluna.inputValue('#tema') === 'escuro', 'tema escuro fica guardado');
+  await foto(aluna, '20-tema-escuro');
+  await aluna.selectOption('#tema', 'claro');
+  conferir((await fundo()) === 'rgb(251, 246, 236)', 'volta ao tema claro');
+
   // Painel como aplicativo: manifesto e abre sem internet (service worker ligado).
   const ctxOff = await nav.newContext({ viewport: { width: 390, height: 844 } });
   const off = await ctxOff.newPage();

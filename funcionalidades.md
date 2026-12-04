@@ -28,7 +28,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Vários perfis no mesmo aparelho | OND, 8A | 2 | |
 | "Jogar sem salvar" (visitante) | 8A | ❌ | |
 | Tamanho da letra | CC, OND | 1 | |
-| Tema claro / escuro / automático | CC, OND, 8A | 2 | |
+| Tema claro / escuro / automático | CC, OND, 8A | 2 | | ✅ feito (04/12) |
 | Sons e vibração (ligar/desligar) | CC, OND, 8A, FIS | 1 | |
 | Tela cheia | 8A | Depois | |
 | 🔊 Ouvir o texto (voz natural, frase por frase, escolher voz) | LB | 1 | |

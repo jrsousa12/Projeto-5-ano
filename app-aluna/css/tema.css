@@ -19,6 +19,15 @@
   --erro: #d9534f;
   --erro-fundo: #fdecea;
   --amarelo: #f6c343;
+  --destaque: var(--noite);      /* títulos e menu ativo (texto) */
+  --azul-claro: #eef0fa;
+  --roxo-claro: #f3f0fb;
+  --bege: #f3eee3;
+  --amarelo-claro: #fff7d6;
+  --amarelo-borda: #f2d675;
+  --amarelo-texto: #8a6d00;
+  --estrela-vazia: #ddd6c6;
+  --pauta: rgba(47, 128, 209, .06);
 
   --escala: 1;
   --raio: 18px;

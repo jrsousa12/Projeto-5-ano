@@ -8,6 +8,7 @@ import { habilidadesFracas } from '../motor/revisao.js';
 import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
 import { ligarSons } from '../sons.js';
+import { TEMAS } from '../tema.js';
 import { botaoRelatorio, ligarRelatorio } from '../enviar-relatorio.js';
 
 function desempenho(e) {
@@ -44,6 +45,8 @@ export function telaPerfil(app) {
       <div class="ajustes">
         <label>Tamanho da letra
           <select id="letra"><option value="1">Normal</option><option value="1.15">Grande</option><option value="1.3">Enorme</option></select></label>
+        <label>Tema
+          <select id="tema">${TEMAS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
         <label class="chave"><input type="checkbox" id="sons" ${a.sons ? 'checked' : ''}> Sons e vibração</label>
         <label class="chave"><input type="checkbox" id="vozAuto" ${a.vozAuto ? 'checked' : ''}> Ler os textos sozinha (voz)</label>
       </div>
@@ -61,6 +64,8 @@ export function telaPerfil(app) {
   ligarRelatorio(app, t);
   t.querySelector('#letra').value = String(a.letra);
   t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
+  t.querySelector('#tema').value = a.tema;
+  t.querySelector('#tema').addEventListener('change', (ev) => { a.tema = ev.target.value; app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#sons').addEventListener('change', (ev) => { a.sons = ev.target.checked; ligarSons(a.sons); app.salvar(); });
   t.querySelector('#vozAuto').addEventListener('change', (ev) => { a.vozAuto = ev.target.checked; app.salvar(); });
   t.querySelector('#instalar')?.addEventListener('click', async () => {

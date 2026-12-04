@@ -3,7 +3,7 @@
 .missao p { margin: 0 0 .3rem; }
 .missao span { color: var(--suave); font-weight: 700; }
 .passos-missao { list-style: none; padding: 0; margin: .3rem 0 .4rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: .35rem; }
-.passos-missao a { display: block; padding: .4rem .3rem; border-radius: 12px; background: #f4f1ea; color: var(--texto); text-decoration: none; font-weight: 700; font-size: .88rem; text-align: center; line-height: 1.2; }
+.passos-missao a { display: block; padding: .4rem .3rem; border-radius: 12px; background: var(--bege); color: var(--texto); text-decoration: none; font-weight: 700; font-size: .88rem; text-align: center; line-height: 1.2; }
 .passos-missao .feito a { background: var(--ok-fundo); color: var(--ok); }
 .missao .meta { font-size: .9rem; margin-bottom: .2rem; }
 
@@ -54,5 +54,5 @@
 .atividade .cod { color: var(--suave); font-weight: 600; font-size: .75rem; }
 .atividade .passos-casa { padding-left: 1.3rem; margin: .4rem 0; }
 .atividade .passos-casa li { margin: .25rem 0; }
-.atividade .desafio { background: #f4f1ea; border-radius: 10px; padding: .4rem .6rem; }
+.atividade .desafio { background: var(--bege); border-radius: 10px; padding: .4rem .6rem; }
 .atividade.feita { border-left-color: var(--ok); }

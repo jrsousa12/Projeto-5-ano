@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-3267ae3212';
+const VERSAO = 'clau-painel-56cd0d2704';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -41,6 +41,7 @@ const ARQUIVOS = [
   '../app-aluna/css/questao.css',
   '../app-aluna/css/telas-grandes.css',
   '../app-aluna/css/telas.css',
+  '../app-aluna/css/tema-escuro.css',
   '../app-aluna/css/tema.css',
   '../app-aluna/icons/clau.svg',
   '../app-aluna/icons/icone-192.png',
@@ -141,6 +142,7 @@ const ARQUIVOS = [
   '../app-aluna/js/telas/simulado-correcao.js',
   '../app-aluna/js/telas/simulado.js',
   '../app-aluna/js/telas/tarefas.js',
+  '../app-aluna/js/tema.js',
   '../app-aluna/js/util/datas.js',
   '../app-aluna/js/util/html.js',
   '../app-aluna/js/util/link.js',

@@ -18,4 +18,5 @@
 - **Offline**: `sw.js` "rede primeiro"; arquivo novo entra na lista pelo `preparar`.
 - **Texto com negrito**: sempre `md()` (nunca `esc()`) em enunciado, alternativas, itens de ligar/ordenar e resposta certa. Caixa flex com texto (ex.: `.explicacao`): o texto vai dentro de um `<span>`, senão cada pedaço em negrito vira uma coluna e a tela vaza para o lado. Correção: `respostaCertaHtml`/`explicacaoHtml` (`questoes/montar.js`).
 - **Missão do dia** (05/12, dono): 6 cartões, 3 questões, meta de 6 (`motor/missao.js`, `TAMANHO_CARTOES`).
+- **Tema escuro** (04/12, dono): Perfil → Tema (claro / escuro / igual ao aparelho), `estado.ajustes.tema`; `js/tema.js` liga `<html data-tema>`; cores em `css/tema-escuro.css`. **Cor nova no CSS: sempre por variável do `tema.css`** (nunca `#fff…` fixo), com o valor escuro no `tema-escuro.css`. Ilustrações ficam como cartão claro. Teste: `tests/recursos.mjs`.
 - **Testes**: `node tests/navegador.mjs` (telas), `npm test` (motores), `node tests/telas-celular.mjs` (varre tudo em 390 px: nada vaza, sem `**`).

@@ -1,4 +1,5 @@
 // Início do app: estado, rotas (#tela/parametro), voz, ajustes e medalhas.
+import { aplicarTema } from './tema.js';
 import { carregar, salvar } from './estado.js';
 import { iniciarConteudo, definirAjustes } from './conteudo.js';
 import { telaInicio, telaBoasVindas } from './telas/inicio.js';
@@ -50,6 +51,7 @@ const app = {
   aplicarAjustes() {
     document.documentElement.style.setProperty('--escala', this.estado.ajustes.letra);
     ligarSons(this.estado.ajustes.sons);
+    aplicarTema(this.estado.ajustes.tema);
   },
   // Grava medalhas novas; com avisar=true mostra um aviso para cada uma.
   conferirMedalhas(avisar = true) {

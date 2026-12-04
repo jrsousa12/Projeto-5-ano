@@ -1,0 +1,35 @@
+/* Tema escuro: ligado por <html data-tema="escuro"> (js/tema.js: Perfil → Tema). */
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --noite: #3f55a3;
+  --destaque: #a9b8f0;
+  --fundo: #161a29;
+  --papel: #232a40;
+  --linha: #3a4363;
+  --texto: #eceef7;
+  --suave: #a9adc4;
+  --ok: #5cd18f;
+  --ok-fundo: #1d3a2c;
+  --erro: #f07b77;
+  --erro-fundo: #45232a;
+  --azul-claro: #2c3557;
+  --roxo-claro: #2f2a4a;
+  --bege: #2b2f42;
+  --amarelo-claro: #3d3520;
+  --amarelo-borda: #8a7330;
+  --amarelo-texto: #f3d77a;
+  --estrela-vazia: #4a5070;
+  --pauta: rgba(169, 184, 240, .04);
+  --sombra: 0 3px 0 rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .25);
+}
+/* Texto na cor da matéria: um pouco mais claro para ler bem no fundo escuro. */
+[data-tema="escuro"] :is(.texto, .resumao, .fique) strong,
+[data-tema="escuro"] :is(.exemplo span, .nivel, .selo-vf, .lacuna, .reveja .link-licao) {
+  color: color-mix(in srgb, var(--cor, var(--destaque)) 55%, #fff);
+}
+[data-tema="escuro"] .btn.sec { color: color-mix(in srgb, var(--cor-btn) 55%, #fff); }
+/* Ilustrações continuam como um cartão claro (os desenhos foram feitos para fundo claro). */
+[data-tema="escuro"] .ilustra {
+  --texto: #2a2a3a; --suave: #6b6b80; --linha: #e7dcc7; --papel: #fff;
+  color: var(--texto);
+}
