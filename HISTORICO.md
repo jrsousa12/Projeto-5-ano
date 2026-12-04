@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 29509ae -->
+<!-- ultimo-commit: d28b5cd -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -15,6 +15,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `e5241f4` Testes seletivos: mapa 'arquivo alterado → testes ligados' e motor testes-ligados.js
 - 📦 `29509ae` Simulado da prova e revisão-relâmpago da véspera
 - 🔧 Visual adaptado a telas maiores: css/telas-grandes.css (tablet, notebook com menu lateral, monitor e celular deitado); largura por tela via body[data-rota]
+- 📦 `d28b5cd` Visual adaptado a tablet, notebook, monitor e celular deitado
+- 🔧 Treino de verbos sorteados (motor de conjugação + #treino/portugues) e modo --acrescentar (questões a mais, escondidas até aprovar)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

@@ -1,7 +1,8 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: nenhuma pendência registrada (ver `PLANO.md`).
+> 👉 **Próxima tarefa**: Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar — modelo **Sonnet**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 
 Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obrigatório. Comando: `/protocolo-token` (`.claude/skills/protocolo-token/`, cópia integral da plataforma de Física).
@@ -20,6 +21,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Prompt pronto do Gemini: `node ferramentas/prompt-gemini.js <id>` ou `--todos` → `roteiros/prompts/<id>.md`; **em lote**: `--lote [id1,id2,id3]` (sem ids: os 3 próximos sem conteúdo) → `roteiros/lotes/lote-N.md`
   - **Ciclo do Gemini em 1 comando**: `node ferramentas/ciclo.js <arquivo.txt|->` aceita 1 ou vários assuntos; descobre onde cada um se encaixa, conserta erros repetidos (lacuna com 2 `___`, `ligar` repetido, `porque` faltando, ids), valida, grava só o novo, relatório, preparar, NOTAS, commit, push e gera o próximo lote. `--analisar` (só diagnóstico), `--substituir`, `--sem-push`
   - **Gancho captura-gemini** (`.claude/hooks/captura-gemini.mjs`): o dono cola a resposta do Gemini na conversa → o texto vai para `roteiros/respostas/` (fora do Git) com o diagnóstico. **Nunca reescrever o JSON à mão**: rodar o `ciclo.js` no arquivo indicado
+  - **Questões a mais** num assunto que já existe: `node ferramentas/prompt-gemini.js --mais id1[,id2]` → `roteiros/prompts/<id>-mais.md` → resposta do Gemini: `node ferramentas/ciclo.js <arquivo> --acrescentar` (as novas ficam `"nova": true`, escondidas até o `aprovar.js`)
   - Conteúdo do Gemini: `node ferramentas/importar.js <arquivo.txt>` → `node ferramentas/revisao.js <id>` (relatório em `relatorios/`) → dono aprova → `node ferramentas/aprovar.js <id>`
   - **Registro (memória do projeto)**: `node ferramentas/registro.js` → fila em `ferramentas/fichas/pendencias.json` (a 1ª = próxima tarefa, no topo do CLAUDE.md e do NOTAS.md); `--resolver <n> "feito"`, `--nova "texto" [--tipo] [--primeiro] [--detalhe]`, `--feito "ajuste"`, `--lista`. Tudo vai para o `HISTORICO.md` (commits entram sozinhos)
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)

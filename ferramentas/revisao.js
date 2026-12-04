@@ -8,9 +8,12 @@ import { conferirAssunto } from './lib/conferir-contas.js';
 
 const TIPO = { multipla: 'Múltipla escolha', vf: 'Verdadeiro ou falso', lacuna: 'Completar', ligar: 'Ligar', ordenar: 'Ordenar' };
 
+const novas = (a) => a.questoes.filter((q) => q.nova).length;
+
 export function relatorio(a) {
   const l = [`# Revisão: ${a.titulo}`, '', `- id: \`${a.id}\` · matéria: ${a.materia} · habilidades: ${a.habilidades.join(', ')}`,
-    `- Situação: ${a.revisada ? '✅ aprovado' : '🔎 aguardando revisão'} · ${a.questoes.length} questões`, '',
+    `- Situação: ${a.revisada ? '✅ aprovado' : '🔎 aguardando revisão'} · ${a.questoes.length} questões`,
+    ...(novas(a) ? [`- 🆕 **${novas(a)} questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)`] : []), '',
     `> Clau: ${a.clau}`, ''];
   if (a.materia === 'matematica') {
     const contas = conferirAssunto(a);
@@ -21,7 +24,7 @@ export function relatorio(a) {
   l.push('', '## Fique de olho', ...a.fiqueDeOlho.map((x) => `- ${x}`), '', '## Palavras-chave',
     ...a.palavrasChave.map((p) => `- **${p.termo}**: ${p.significado}`), '', '## Resumão', ...a.resumao.map((x) => `- ${x}`), '', '## Questões');
   a.questoes.forEach((q, i) => {
-    l.push('', `### ${i + 1}. ${TIPO[q.tipo]} · nível ${q.nivel} · ${q.habilidade} · \`${q.id}\``);
+    l.push('', `### ${q.nova ? '🆕 ' : ''}${i + 1}. ${TIPO[q.tipo]} · nível ${q.nivel} · ${q.habilidade} · \`${q.id}\``);
     l.push(q.tipo === 'vf' ? q.afirmacao : q.enunciado);
     if (q.alternativas) q.alternativas.forEach((x, j) => l.push(`- ${j === 0 ? '✅' : '◻️'} ${x}${j > 0 && q.porque ? ` — _${q.porque[j - 1]}_` : ''}`));
     l.push(`- **Gabarito:** ${respostaCerta(q)}`, `- **Explicação:** ${q.explicacao}`);

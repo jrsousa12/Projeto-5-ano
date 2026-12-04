@@ -1,8 +1,11 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar**
+- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.

@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Colar no Gemini os prompts de questões a mais (roteiros/prompts/hi-constituicao-mais.md e ge-climas-brasil-mais.md) e trazer as respostas → node ferramentas/ciclo.js <arquivo> --acrescentar
+- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
@@ -36,6 +36,7 @@ _Atualizado em 04/12._
 | 4 | Ciências: conteúdo + ilustrações (20 figuras, kit de peças) | ✅ feito (03/12) | Sonnet |
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ✅ feito (03/12) | Opus |
 | 5.5 | Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera | ✅ feito (04/12) | Opus |
+| 5.6 | Reforço para as provas: treino de verbos sorteados e questões a mais (História e Geografia) | ✅ feito (04/12) | Opus |
 | 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)

@@ -4,6 +4,7 @@ import { dataBonita } from '../util/datas.js';
 import { materia, disponivel, emRevisao } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { cabecalho, estrelas, construindo } from '../comum.js';
+import { TREINOS, assuntosSorteados } from '../motor/sorteio.js';
 
 export function telaMateria(app, id) {
   const m = materia(id);
@@ -26,8 +27,8 @@ export function telaMateria(app, id) {
   app.tela.innerHTML = `${cabecalho(`${m.icone} ${m.nome}`, '#inicio', cor)}
     <section class="materia-tela" style="--cor:${cor}">
     ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
-    ${m.id === 'matematica' && m.assuntos.length ? `<a class="btn grande treino" href="#treino">🧮 Treino de contas
-      <small>Números novos a cada vez!</small></a>` : ''}
+    ${TREINOS[m.id] && assuntosSorteados(m.id).some(disponivel) ? `<a class="btn grande treino" href="${TREINOS[m.id].rota}">${TREINOS[m.id].titulo}
+      <small>${TREINOS[m.id].chamada}</small></a>` : ''}
     ${assuntosDaProva(m.id).length ? `<div class="acoes-prova">
       <a class="btn grande simulado-btn" href="#simulado/${m.id}">📝 Simulado<small>Como na prova, correção no fim</small></a>
       <a class="btn grande relampago-btn" href="#relampago/${m.id}">⚡ Relâmpago<small>Revisão rápida da véspera</small></a></div>` : ''}

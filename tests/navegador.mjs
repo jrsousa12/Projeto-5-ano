@@ -4,6 +4,7 @@
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { questoesSorteadas } from '../app-aluna/js/motor/sorteio.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -18,6 +19,8 @@ const ids = (m) => MATERIAS.find((x) => x.id === m).assuntos.map((a) => a.id);
 const lerAssunto = (id) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/portugues/${id}.json`, import.meta.url)));
 const assuntosLP = ids('portugues').filter((id) => INDICE[id]?.revisada).length;
 const questoesLP = new Map(ids('portugues').filter((id) => INDICE[id]?.revisada).flatMap((id) => lerAssunto(id).questoes.map((q) => [q.id, q])));
+// Questão da rodada: escrita ou sorteada (verbos), refeita com a semente da rodada.
+const questaoLP = (r, id) => questoesLP.get(id) || questoesSorteadas(id.replace(/-qs-.*$/, ''), { semente: r.semente }).find((q) => q.id === id);
 
 let falhas = 0;
 const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
@@ -158,6 +161,16 @@ try {
     && new Set(rt.itens.map((x) => x.assunto)).size > 1, 'treino de contas com 10 sorteadas de vários assuntos');
   await p.evaluate(() => localStorage.removeItem('clau-rodada'));
 
+  // Treino de verbos: botão no Português → 10 sorteadas de verbos (conjugadas pelo motor).
+  await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
+  await p.getByRole('link', { name: /Treino de verbos/ }).click();
+  await p.waitForSelector('.area-resposta');
+  await foto(p, '10b-treino-verbos');
+  const rv = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
+  conferir(rv?.treino === 'portugues' && rv.itens.length === 10 && rv.itens.every((x) => x.id.startsWith('lp-') && x.id.includes('-qs-')),
+    'treino de verbos com 10 sorteadas de Português');
+  await p.evaluate(() => localStorage.removeItem('clau-rodada'));
+
   // Simulado (etapa 6): 20 questões de vários assuntos, sem correção na hora; correção no fim.
   await p.goto(`${srv.url}/app-aluna/#inicio`);
   conferir(await p.locator('.cartao.simulado-geral').isVisible(), 'início mostra o simulado geral');
@@ -166,7 +179,7 @@ try {
   for (let n = 0; n < 20; n++) {
     await p.waitForSelector('.area-resposta');
     const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
-    const q = questoesLP.get(r?.itens[r.i]?.id);
+    const q = r && questaoLP(r, r.itens[r.i]?.id);
     if (!q) { conferir(false, `simulado: questão desconhecida (${r?.itens[r.i]?.id})`); break; }
     if (n === 0) conferir(r.itens.length === 20 && new Set(r.itens.map((x) => x.assunto)).size === assuntosLP, 'simulado com 20 questões de todos os assuntos');
     if (n === 0) await foto(p, '11-simulado-questao');

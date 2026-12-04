@@ -23,7 +23,7 @@ export function limparAprovadas(lista) {
   const resolvidas = [];
   const fica = lista.filter((p) => {
     if (!Array.isArray(p.aprovar)) return true;
-    p.aprovar = p.aprovar.filter((id) => !indice[id]?.revisada);
+    p.aprovar = p.aprovar.filter((id) => !indice[id]?.revisada || indice[id]?.novas);
     p.texto = `Dono: ler os relatórios em \`relatorios/\` e aprovar ${p.aprovar.join(', ')} → \`node ferramentas/aprovar.js <id>\``;
     if (p.aprovar.length) return true;
     resolvidas.push(p);

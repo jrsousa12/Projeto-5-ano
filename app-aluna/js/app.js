@@ -5,6 +5,7 @@ import { telaInicio, telaBoasVindas } from './telas/inicio.js';
 import { telaMateria } from './telas/materia.js';
 import { telaAssunto } from './telas/assunto.js';
 import { telaPratica } from './telas/pratica.js';
+import { TREINOS } from './motor/sorteio.js';
 import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
 import { telaTarefas } from './telas/tarefas.js';
@@ -25,7 +26,7 @@ const ROTAS = {
   assunto: telaAssunto,
   praticar: telaPratica,
   revisar: (app) => telaPratica(app, null),
-  treino: (app) => telaPratica(app, null, true),
+  treino: (app, mid = 'matematica') => telaPratica(app, null, TREINOS[mid] ? mid : 'matematica'),
   relampago: (app, mid) => telaPratica(app, null, false, mid),
   simulado: telaSimulado,
   perfil: telaPerfil,

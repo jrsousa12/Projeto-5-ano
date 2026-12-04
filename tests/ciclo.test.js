@@ -82,3 +82,42 @@ test('lote: um prompt com 3 assuntos, na ordem, e as regras comuns uma só vez',
   assert.ok(t.includes(`na ordem: ${ids.join(', ')}`));
   assert.ok(!t.includes('Reaproveitar:'));
 });
+
+// Questões a mais (--acrescentar): juntam-se ao assunto sem trocar a lição; ficam "nova" até aprovar.
+import { juntarQuestoes } from '../ferramentas/lib/acrescentar.js';
+import { montarPromptMais } from '../ferramentas/lib/prompt-mais.js';
+
+test('acrescentar: novas ganham ids seguintes e "nova"; repetidas ficam de fora; lição intacta', () => {
+  const atual = real();
+  const total = atual.questoes.length;
+  const repetida = { ...atual.questoes[0], id: 'x' };
+  const nova = { ...qDo(atual, 'vf'), id: 'lp-pronomes-retos-q01', afirmacao: 'Afirmação totalmente nova para o teste.' };
+  const { dados, novas, repetidas } = juntarQuestoes(atual, { habilidades: atual.habilidades, questoes: [repetida, nova] });
+  assert.equal(novas, 1); assert.equal(repetidas, 1);
+  assert.equal(dados.questoes.length, total + 1);
+  const ultima = dados.questoes.at(-1);
+  assert.equal(ultima.nova, true);
+  assert.equal(ultima.id, `lp-pronomes-retos-q${String(total + 1).padStart(2, '0')}`);
+  assert.deepEqual(dados.cartoes, atual.cartoes);
+  assert.equal(dados.revisada, atual.revisada);
+});
+
+test('acrescentar: o ciclo só junta com --acrescentar e valida o assunto inteiro', () => {
+  const atual = real();
+  const bloco = { id: atual.id, materia: atual.materia, titulo: atual.titulo, habilidades: atual.habilidades,
+    questoes: [{ ...qDo(atual, 'vf'), id: 'z', afirmacao: 'Outra afirmação nova de teste.' }] };
+  const txt = JSON.stringify(bloco);
+  assert.equal(analisar(txt, materias()).itens[0].acao, 'erro'); // sem lição: não grava como assunto novo
+  const it = analisar(txt, materias(), false, true).itens[0];
+  assert.equal(it.acao, 'acrescentar');
+  assert.equal(it.novas, 1);
+  assert.equal(it.a.questoes.filter((q) => q.nova).length, 1);
+});
+
+test('prompt de questões a mais: lista as que já existem e pede só questões', () => {
+  const p = montarPromptMais('lp-pronomes-retos', montarPrompt);
+  const a = real();
+  assert.match(p, /20 questões NOVAS/);
+  assert.ok(p.includes(a.questoes[0].enunciado || a.questoes[0].afirmacao));
+  assert.ok(!p.includes('"cartoes"'));
+});

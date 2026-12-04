@@ -7,7 +7,8 @@ import { CONTEUDO, assuntosEscritos, gravarJson } from './lib/arquivos.js';
 export function montarIndice() {
   const indice = {};
   for (const { dados } of assuntosEscritos()) {
-    indice[dados.id] = { revisada: dados.revisada === true, questoes: dados.questoes.length };
+    const novas = dados.questoes.filter((q) => q.nova).length;
+    indice[dados.id] = { revisada: dados.revisada === true, questoes: dados.questoes.length - novas, ...(novas ? { novas } : {}) };
   }
   return indice;
 }

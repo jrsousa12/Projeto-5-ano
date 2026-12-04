@@ -2,10 +2,12 @@
 // Uso: node ferramentas/prompt-gemini.js <id>      → roteiros/prompts/<id>.md
 //      node ferramentas/prompt-gemini.js --todos   → um arquivo para cada assunto que ainda não tem conteúdo
 //      node ferramentas/prompt-gemini.js --lote [id1,id2,id3] → roteiros/lotes/lote-N.md (sem ids: os 3 próximos sem conteúdo)
+//      node ferramentas/prompt-gemini.js --mais id1[,id2] → roteiros/prompts/<id>-mais.md (20 questões a mais; ciclo.js --acrescentar)
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, CONTEUDO, materias, lerJson, acharAssunto } from './lib/arquivos.js';
 import { gravarLote, proximosSemConteudo } from './lib/lote.js';
+import { montarPromptMais, caminhoMais } from './lib/prompt-mais.js';
 
 const MATERIAL = join(RAIZ, 'roteiros', 'material-sala');
 const PROMPTS = join(RAIZ, 'roteiros', 'prompts');
@@ -65,7 +67,14 @@ function gravar(id) {
 
 if (process.argv[1]?.endsWith('prompt-gemini.js')) {
   const arg = process.argv[2];
-  if (!arg) { console.log('Uso: node ferramentas/prompt-gemini.js <id> | --todos | --lote [id1,id2,id3]'); process.exit(1); }
+  if (!arg) { console.log('Uso: node ferramentas/prompt-gemini.js <id> | --todos | --lote [id1,id2,id3] | --mais id1[,id2]'); process.exit(1); }
+  if (arg === '--mais') {
+    const ids = (process.argv[3] || '').split(',').map((x) => x.trim()).filter(Boolean);
+    if (!ids.length) { console.log('Uso: node ferramentas/prompt-gemini.js --mais id1[,id2]'); process.exit(1); }
+    mkdirSync(PROMPTS, { recursive: true });
+    ids.forEach((id) => { writeFileSync(caminhoMais(id), montarPromptMais(id, montarPrompt)); console.log(`OK: roteiros/prompts/${id}-mais.md`); });
+    process.exit(0);
+  }
   if (arg === '--lote') {
     const ids = process.argv[3] ? process.argv[3].split(',').map((x) => x.trim()).filter(Boolean) : proximosSemConteudo(3);
     if (!ids.length) { console.log('Todos os assuntos de materias.json já têm conteúdo: nenhum lote a gerar.'); process.exit(0); }

@@ -3,6 +3,8 @@
 // e devolve a questão no mesmo formato das questões escritas (a 1ª alternativa é a certa).
 import { CONTAS } from './contas-sorteadas.js';
 import { MODELOS } from './modelos-matematica.js';
+import { MODELOS_VERBOS } from './modelos-verbos.js';
+import { montarVerbo } from './verbos-sorteados.js';
 
 // Sorteio com semente: a mesma semente dá sempre os mesmos números (bom para testar).
 export function criarSorteio(semente = Date.now()) {
@@ -40,8 +42,17 @@ export function montarQuestao(modelo, sorteio) {
 // Questões sorteadas de um assunto (uma por modelo, até "quantas"; sem "quantas": todas).
 export function questoesSorteadas(assunto, { quantas = Infinity, semente } = {}) {
   const s = criarSorteio(semente);
+  const verbos = MODELOS_VERBOS.filter((m) => m.assunto === assunto);
+  if (verbos.length) return verbos.slice(0, quantas).map((m) => montarVerbo(m, s));
   return MODELOS.filter((m) => m.assunto === assunto).slice(0, quantas).map((m) => montarQuestao(m, s));
 }
 
-// Assuntos que têm questões sorteadas (usado pelo "Treino de contas").
-export const assuntosSorteados = () => [...new Set(MODELOS.map((m) => m.assunto))];
+// Assuntos que têm questões sorteadas, por matéria (usado pelos treinos de contas e de verbos).
+export const assuntosSorteados = (materia = 'matematica') =>
+  [...new Set((materia === 'portugues' ? MODELOS_VERBOS : MODELOS).map((m) => m.assunto))];
+
+// Treinos por matéria: título, rota e chamada do botão.
+export const TREINOS = {
+  matematica: { titulo: '🧮 Treino de contas', rota: '#treino', chamada: 'Números novos a cada vez!' },
+  portugues: { titulo: '✍️ Treino de verbos', rota: '#treino/portugues', chamada: 'Verbos e tempos novos a cada vez!' },
+};

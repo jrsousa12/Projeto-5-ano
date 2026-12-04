@@ -26,6 +26,10 @@ export function infoAssunto(aid) {
 export const tituloAssunto = (aid) => { const i = infoAssunto(aid); return i ? `${i.m.icone} ${i.a.titulo}` : aid; };
 
 export async function assunto(aid) {
-  if (!cache.has(aid)) cache.set(aid, await json(`${infoAssunto(aid).m.id}/${aid}.json`));
+  if (!cache.has(aid)) {
+    const dados = await json(`${infoAssunto(aid).m.id}/${aid}.json`);
+    dados.questoes = dados.questoes.filter((q) => !q.nova); // só as aprovadas
+    cache.set(aid, dados);
+  }
   return cache.get(aid);
 }

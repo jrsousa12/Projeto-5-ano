@@ -31,6 +31,8 @@ export async function assunto(aid) {
   if (cache.has(aid)) return cache.get(aid);
   const m = materiaDoAssunto(aid);
   const dados = await json(`conteudo/${m.id}/${aid}.json`);
+  // Questões acrescentadas ("nova") só aparecem depois de aprovadas pelo dono, ou no modo prévia.
+  if (!previaLigada()) dados.questoes = dados.questoes.filter((q) => !q.nova);
   cache.set(aid, dados);
   return dados;
 }

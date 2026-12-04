@@ -1,13 +1,15 @@
 // Ciclo do Gemini em um comando, para 1 ou vários assuntos colados juntos:
 // lê → descobre onde cada assunto se encaixa → conserta erros repetidos → valida → grava
 // (só o que é novo ou autorizado) → relatório → histórico e pendência de aprovação → preparar → commit e push → próximo lote.
-// Uso: node ferramentas/ciclo.js <arquivo.txt|-> [--analisar] [--substituir] [--sem-push]
+// Uso: node ferramentas/ciclo.js <arquivo.txt|-> [--analisar] [--substituir|--acrescentar] [--sem-push]
 //   --analisar   só mostra o diagnóstico (não grava nada)   ("-" lê da entrada padrão)
 //   --substituir permite trocar um assunto que já existe (tira a aprovação dele)
+//   --acrescentar junta as questões novas a um assunto que já existe (ficam "nova" até o dono aprovar)
 import { readFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { materias, gravarJson } from './lib/arquivos.js';
+import { materias, gravarJson, lerJson } from './lib/arquivos.js';
+import { juntarQuestoes } from './lib/acrescentar.js';
 import { validarAssunto, avisosAssunto } from './lib/regras.js';
 import { lerResposta } from './lib/blocos.js';
 import { encaixar } from './lib/encaixe.js';
@@ -22,13 +24,19 @@ const ASSINATURA = 'Co-Authored-By: Claude <noreply@anthropic.com>';
 const rodar = (cmd, a) => execFileSync(cmd, a, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
 
 // 1) Lê e analisa cada assunto.
-export function analisar(bruto, ms = materias(), substituir = false) {
+export function analisar(bruto, ms = materias(), substituir = false, acrescentar = false) {
   const r = lerResposta(bruto);
   const itens = r.assuntos.map((a) => {
     const enc = encaixar(a, ms);
     const correcoes = []; const pendencias = [];
     if (enc.situacao === 'desconhecido') return { a, enc, correcoes, pendencias, erros: enc.notas, avisos: [], acao: 'fora' };
     consertarAssunto(a, correcoes, pendencias);
+    if (acrescentar && enc.situacao.startsWith('substitui')) {
+      const j = juntarQuestoes(lerJson(enc.destino), a);
+      correcoes.push(`${j.novas} questão(ões) nova(s) acrescentada(s)${j.repetidas ? `; ${j.repetidas} repetida(s) ficaram de fora` : ''}`);
+      const erros = validarAssunto(j.dados, ms);
+      return { a: j.dados, enc, correcoes, pendencias, erros, avisos: avisosAssunto(j.dados), acao: erros.length ? 'erro' : j.novas ? 'acrescentar' : 'igual', novas: j.novas };
+    }
     const erros = validarAssunto(a, ms);
     const avisos = avisosAssunto(a);
     let acao = 'gravar';
@@ -41,7 +49,7 @@ export function analisar(bruto, ms = materias(), substituir = false) {
 }
 
 const ROTULO = {
-  gravar: '✅ GRAVAR', igual: '⏭️  já está igual no app (pulado)', erro: '❌ NÃO GRAVA (erros abaixo)',
+  gravar: '✅ GRAVAR', acrescentar: '➕ ACRESCENTAR (as novas esperam a aprovação)', igual: '⏭️  já está igual no app (pulado)', erro: '❌ NÃO GRAVA (erros abaixo)',
   fora: '❌ não sei onde encaixar', bloqueado: '⛔ já existe e é diferente: só grava com --substituir',
 };
 export function relatorio(r) {
@@ -65,11 +73,11 @@ if (process.argv[1]?.endsWith('ciclo.js')) {
   const args = process.argv.slice(2);
   const arq = args.find((x) => !x.startsWith('--') || x === '-');
   const tem = (f) => args.includes(f);
-  if (!arq) { console.log('Uso: node ferramentas/ciclo.js <arquivo.txt|-> [--analisar] [--substituir] [--sem-push]'); process.exit(1); }
+  if (!arq) { console.log('Uso: node ferramentas/ciclo.js <arquivo.txt|-> [--analisar] [--substituir|--acrescentar] [--sem-push]'); process.exit(1); }
   const bruto = arq === '-' ? readFileSync(0, 'utf8') : readFileSync(arq, 'utf8');
-  const r = analisar(bruto, materias(), tem('--substituir'));
+  const r = analisar(bruto, materias(), tem('--substituir'), tem('--acrescentar'));
   console.log(relatorio(r));
-  const gravar = r.itens.filter((it) => it.acao === 'gravar');
+  const gravar = r.itens.filter((it) => it.acao === 'gravar' || it.acao === 'acrescentar');
   if (tem('--analisar') || !gravar.length) {
     console.log(tem('--analisar') ? '\n(só análise: nada foi gravado)' : '\nNada para gravar.');
     process.exit(0);
@@ -85,7 +93,7 @@ if (process.argv[1]?.endsWith('ciclo.js')) {
   const resumo = prep.split('\n').filter((x) => /TUDO OK|❌/.test(x)).join(' | ');
 
   // 3) Histórico, pendência de aprovação (no topo do CLAUDE.md e do NOTAS.md), commit e push.
-  anotar(gravar.map((it) => `- 📥 Importado do Gemini: ${it.a.id} (${it.a.questoes.length} questões${it.correcoes.length ? `; ${it.correcoes.length} conserto(s) automático(s)` : ''})`));
+  anotar(gravar.map((it) => `- 📥 Importado do Gemini: ${it.a.id} (${it.novas ? `+${it.novas} novas, total ` : ''}${it.a.questoes.length} questões${it.correcoes.length ? `; ${it.correcoes.length} conserto(s) automático(s)` : ''})`));
   novaPendencia({ id: `aprovar-${ids.join('-')}`.slice(0, 60), tipo: 'revisar', titulo: `aprovação de ${ids.join(', ')}`, aprovar: ids, texto: '', detalhes: gravar.flatMap((it) => it.pendencias.map((x) => `👀 ${x}`)) }, true);
   rodar('git', ['add', '-A']);
   try { rodar('git', ['commit', '-qm', `Importa ${ids.join(', ')} (aguarda aprovação)\n\n${ASSINATURA}`]); } catch { /* nada novo */ }
