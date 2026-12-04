@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: b6a68ce -->
+<!-- ultimo-commit: e56ecd1 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -22,6 +22,10 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `b6a68ce` Registra autorização permanente para publicar no main
 - 📥 Importado do Gemini: hi-constituicao (+20 novas, total 40 questões; 11 conserto(s) automático(s))
 - 📥 Importado do Gemini: ge-climas-brasil (+20 novas, total 40 questões; 11 conserto(s) automático(s))
+- 👍 Aprovado pelo dono: hi-constituicao
+- 👍 Aprovado pelo dono: ge-climas-brasil
+- ✅ Resolvido: aprovação de hi-constituicao, ge-climas-brasil (assuntos aprovados)
+- 📦 `e56ecd1` Importa hi-constituicao, ge-climas-brasil (aguarda aprovação)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
