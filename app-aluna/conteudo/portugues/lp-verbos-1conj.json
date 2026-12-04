@@ -395,6 +395,369 @@
         "Beatriz falará com a amiga no pátio."
       ],
       "explicacao": "A ordem acompanha a linha do tempo: presente ('fala'), pretérito perfeito ('falou') e futuro do presente ('falará'). Isso deixa a evolução temporal clara."
+    },
+    {
+      "id": "lp-verbos-1conj-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'O medo **aumenta** na escura escada', qual é o infinitivo do verbo destacado?",
+      "alternativas": [
+        "aumentar",
+        "aumentando",
+        "aumentou",
+        "aumente"
+      ],
+      "porque": [
+        "A forma 'aumentando' está no gerúndio (terminada em -ndo), enquanto o infinitivo termina em -ar: aumentar.",
+        "A forma 'aumentou' está conjugada no passado (pretérito perfeito), e não no infinitivo.",
+        "A forma 'aumente' está conjugada no subjuntivo ou imperativo, não sendo o nome original do verbo."
+      ],
+      "explicacao": "Para achar o **infinitivo** de um verbo da 1ª conjugação, voltamos à sua forma original terminada em **-ar**: de 'aumenta', temos **aumentar**.",
+      "dica": "Complete a frase: 'O medo vai ___'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q22",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Todos os verbos regulares terminados em **-ar** no infinitivo, como cantar, falar e andar, pertencem à 1ª conjugação.",
+      "resposta": true,
+      "explicacao": "A **1ª conjugação** reúne os verbos cujo infinitivo termina em **-ar**, como **cantar**, **falar**, **andar**, **cortar** e **desenhar**.",
+      "dica": "Olhe as duas últimas letras de cada verbo no infinitivo.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q23",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Completando o quadro de formas nominais: do verbo **andaremos**, o infinitivo é andar e o gerúndio é ___.",
+      "alternativas": [
+        "andando",
+        "andado",
+        "andou"
+      ],
+      "porque": [
+        "A forma 'andado' termina em -do e corresponde ao particípio, enquanto o gerúndio termina em -ndo (andando).",
+        "A forma 'andou' está no pretérito perfeito do indicativo, e não no gerúndio."
+      ],
+      "explicacao": "Nos verbos da **1ª conjugação**, o **gerúndio** troca o -r final do infinitivo por **-ndo**: de andar, formamos **andando**.",
+      "dica": "Lembre-se da terminação -ndo do gerúndio.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q24",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?",
+      "alternativas": [
+        "Presente.",
+        "Pretérito perfeito.",
+        "Futuro do presente.",
+        "Pretérito imperfeito."
+      ],
+      "porque": [
+        "No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual.",
+        "No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'.",
+        "No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'."
+      ],
+      "explicacao": "O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.",
+      "dica": "Veja se a ação acontece agora, já aconteceu ou ainda vai acontecer.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q25",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Ontem nós **desenhamos** uma árvore no caderno', a terminação -amos indica que o verbo está no futuro.",
+      "resposta": false,
+      "explicacao": "A palavra 'ontem' mostra que a ação já aconteceu; portanto, **desenhamos** está no **pretérito perfeito** (passado).",
+      "dica": "Observe a palavra 'ontem' no início da frase.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q26",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 1,
+      "enunciado": "Para dar um pedido ou ordem no modo imperativo afirmativo: 'Clara, ___ bem alto na apresentação!'",
+      "alternativas": [
+        "cante",
+        "cantou",
+        "cantava"
+      ],
+      "porque": [
+        "A forma 'cantou' está no pretérito perfeito do indicativo (conta um fato passado), e não no modo imperativo.",
+        "A forma 'cantava' está no pretérito imperfeito do indicativo, não expressando um pedido ou ordem."
+      ],
+      "explicacao": "O **modo imperativo afirmativo** expressa um pedido, conselho ou ordem: 'Clara, **cante** bem alto!'.",
+      "dica": "Escolha a forma usada para pedir diretamente a alguém que faça a ação.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q27",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "O **particípio** regular dos verbos da 1ª conjugação termina em **-ado**, como em falado, cantado e desenhado.",
+      "resposta": true,
+      "explicacao": "Nos verbos regulares terminados em **-ar**, o **particípio** é formado com a terminação **-ado** (falado, cantado, cortado).",
+      "dica": "Compare as terminações de falado, cantado e desenhado.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q28",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Qual frase apresenta o verbo **falar** no **pretérito imperfeito** do modo indicativo (ação que acontecia com frequência no passado)?",
+      "alternativas": [
+        "Beatriz falava baixo quando era pequena.",
+        "Beatriz falou com a diretora ontem.",
+        "Beatriz falará na feira de ciências.",
+        "Beatriz fala muito bem em público."
+      ],
+      "porque": [
+        "A forma 'falou' está no pretérito perfeito (ação terminada), enquanto o pretérito imperfeito termina em -ava (falava).",
+        "A forma 'falará' está no futuro do presente, e não no pretérito imperfeito.",
+        "A forma 'fala' está no presente do indicativo, indicando algo atual."
+      ],
+      "explicacao": "Nos verbos da **1ª conjugação**, o **pretérito imperfeito** do indicativo é marcado pelas terminações **-ava** / **-avam** (falava, cantava).",
+      "dica": "Procure o verbo com a terminação -ava.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada forma do verbo **cantar** ao seu tempo do modo indicativo:",
+      "pares": [
+        [
+          "canto",
+          "Presente"
+        ],
+        [
+          "cantei",
+          "Pretérito perfeito"
+        ],
+        [
+          "cantava",
+          "Pretérito imperfeito"
+        ],
+        [
+          "cantarei",
+          "Futuro do presente"
+        ]
+      ],
+      "explicacao": "As terminações ajudam a identificar cada tempo: **canto** (agora), **cantei** (passado concluído), **cantava** (passado habitual) e **cantarei** (futuro).",
+      "dica": "Teste cada verbo com 'hoje', 'ontem', 'antigamente' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q30",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Na frase 'Meninos, **não andem** correndo no corredor da escola!', o verbo destacado está no:",
+      "alternativas": [
+        "imperativo negativo, expressando proibição ou pedido.",
+        "imperativo afirmativo, dando uma permissão.",
+        "presente do indicativo, contando uma certeza.",
+        "futuro do subjuntivo, mostrando uma condição."
+      ],
+      "porque": [
+        "A palavra 'não' antes do verbo indica proibição, caracterizando o imperativo negativo, e não o afirmativo.",
+        "No presente do indicativo seria 'vocês andam', enquanto 'não andem' dá uma orientação direta.",
+        "No futuro do subjuntivo seria 'quando andarem', diferente da proibição 'não andem'."
+      ],
+      "explicacao": "Quando usamos **não** junto do verbo para orientar ou proibir algo a alguém, temos o **modo imperativo negativo** ('não andem').",
+      "dica": "Repare na palavra 'não' antes do verbo 'andem'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q31",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Que você **cante** muito bem no festival amanhã!', o verbo **cante** está no presente do subjuntivo, expressando um desejo.",
+      "resposta": true,
+      "explicacao": "A expressão **Que você...** seguida de **cante** mostra um desejo ou possibilidade no **presente do subjuntivo**.",
+      "dica": "Lembre-se da estrutura usada em sala para o presente do subjuntivo: 'que eu... / que você...'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q32",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Passando a frase 'Nós cortamos as frutas do lanche' para o **futuro do presente**, ela fica: 'Nós ___ as frutas do lanche.'",
+      "alternativas": [
+        "cortaremos",
+        "cortávamos",
+        "cortaríamos"
+      ],
+      "porque": [
+        "A forma 'cortávamos' está no pretérito imperfeito (passado), enquanto a frase pede o futuro do presente (cortaremos).",
+        "A forma 'cortaríamos' está no futuro do pretérito (terminação -íamos), e não no futuro do presente (-emos)."
+      ],
+      "explicacao": "Com **nós**, o **futuro do presente** dos verbos em -ar recebe a terminação **-aremos**: **cortaremos**.",
+      "dica": "Lembre-se do exemplo do livro: 'Nós colocaremos os pratos na pia'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q33",
+      "tipo": "multipla",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Qual frase traz um verbo da 1ª conjugação no **futuro do subjuntivo** (usado com a ideia de 'quando')?",
+      "alternativas": [
+        "Quando eu desenhar o mapa, pinto os rios.",
+        "Se eu desenhasse o mapa, pintaria os rios.",
+        "Eu desenhei o mapa ontem à noite.",
+        "Desenhe o mapa com lápis de cor."
+      ],
+      "porque": [
+        "A expressão 'Se eu desenhasse' está no pretérito imperfeito do subjuntivo (terminação -asse), e não no futuro do subjuntivo.",
+        "A forma 'desenhei' está no pretérito perfeito do indicativo, indicando certeza no passado.",
+        "A forma 'Desenhe' está no modo imperativo, expressando um pedido ou ordem."
+      ],
+      "explicacao": "O **futuro do subjuntivo** é reconhecido pela estrutura **quando eu...** (ou quando nós...) e mantém a forma **desenhar**, **cantar**, **falar**.",
+      "dica": "Procure a frase iniciada com 'Quando eu...'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q34",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Ligue cada expressão usada em sala ao tempo do **modo subjuntivo** correspondente:",
+      "pares": [
+        [
+          "Que eu fale",
+          "Presente do subjuntivo"
+        ],
+        [
+          "Se eu falasse",
+          "Pretérito imperfeito do subjuntivo"
+        ],
+        [
+          "Quando eu falar",
+          "Futuro do subjuntivo"
+        ]
+      ],
+      "explicacao": "As palavras-chave **que eu...**, **se eu...** e **quando eu...** ajudam a diferenciar o presente, o pretérito imperfeito e o futuro do **subjuntivo**.",
+      "dica": "Observe as terminações -e, -asse e -ar junto com 'que', 'se' e 'quando'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q35",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Se tivesse tinta, Sofia **desenharia** um arco-íris', o verbo destacado está no futuro do presente.",
+      "resposta": false,
+      "explicacao": "A terminação **-aria** em **desenharia** indica o **futuro do pretérito** (algo que aconteceria sob uma condição), e não o futuro do presente (desenhará).",
+      "dica": "Compare 'desenhará' com 'desenharia'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q36",
+      "tipo": "lacuna",
+      "habilidade": "EF06LP04",
+      "nivel": 2,
+      "enunciado": "Para transformar 'Corta o papel com cuidado!' em **imperativo negativo** para 'tu', dizemos: 'Não ___ o papel com pressa!'",
+      "alternativas": [
+        "cortes",
+        "corta",
+        "cortou"
+      ],
+      "porque": [
+        "No imperativo negativo com 'tu', não usamos 'corta' (que é do afirmativo); usamos 'não cortes'.",
+        "A forma 'cortou' está no passado do indicativo, não servindo para dar uma proibição no imperativo."
+      ],
+      "explicacao": "No **imperativo negativo**, o verbo da 1ª conjugação troca o -a por **-e**: com 'tu', fica **não cortes**; com 'você', fica **não corte**.",
+      "dica": "Repare na terminação com -e usada após a palavra 'Não'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q37",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Analisando as terminações do verbo **cantar** no modo indicativo, qual opção relaciona corretamente a forma verbal ao seu tempo?",
+      "alternativas": [
+        "cantaria — futuro do pretérito",
+        "cantava — pretérito perfeito",
+        "cantará — pretérito mais-que-perfeito",
+        "cantou — futuro do presente"
+      ],
+      "porque": [
+        "A terminação -ava em 'cantava' marca o pretérito imperfeito, enquanto o pretérito perfeito é 'cantou'.",
+        "A terminação -ará em 'cantará' marca o futuro do presente, e não o pretérito mais-que-perfeito (cantara).",
+        "A terminação -ou em 'cantou' marca o pretérito perfeito (passado), e não o futuro do presente."
+      ],
+      "explicacao": "Nos verbos da 1ª conjugação, **-aria** marca o **futuro do pretérito** (cantaria), **-ava** o pretérito imperfeito, **-ou** o pretérito perfeito e **-ará** o futuro do presente.",
+      "dica": "Observe o acento e a terminação final de cada forma verbal.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q38",
+      "tipo": "vf",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "afirmacao": "No imperativo negativo, os verbos da 1ª conjugação usam a vogal **e** nas terminações (não cantes, não cante, não cantemos, não canteis, não cantem).",
+      "resposta": true,
+      "explicacao": "Para formar o **imperativo negativo** dos verbos terminados em **-ar**, trocamos a vogal temática pela vogal **e**: não cantes, não cante, não cantemos, não cantem.",
+      "dica": "Teste dizer 'não fale', 'não ande' e 'não corte' e veja qual vogal aparece no final.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q39",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "enunciado": "Coloque as frases na ordem cronológica dos tempos do indicativo: primeiro pretérito perfeito (passado), depois presente (agora) e por último futuro do presente (depois):",
+      "itens": [
+        "Laura andou de bicicleta ontem.",
+        "Laura anda de bicicleta agora.",
+        "Laura andará de bicicleta amanhã."
+      ],
+      "explicacao": "A sequência do passado para o futuro usa **andou** (pretérito perfeito), **anda** (presente) e **andará** (futuro do presente).",
+      "dica": "Siga as palavras 'ontem', 'agora' e 'amanhã'.",
+      "nova": true
+    },
+    {
+      "id": "lp-verbos-1conj-q40",
+      "tipo": "ligar",
+      "habilidade": "EF06LP04",
+      "nivel": 3,
+      "enunciado": "Ligue cada frase com o verbo **cortar** ao modo verbal correspondente:",
+      "pares": [
+        [
+          "Mamãe **cortou** o bolo.",
+          "Modo indicativo (certeza)"
+        ],
+        [
+          "Se você **cortasse** o bolo, comeria.",
+          "Modo subjuntivo (possibilidade)"
+        ],
+        [
+          "Menino, **corta** isso!",
+          "Modo imperativo afirmativo (ordem)"
+        ],
+        [
+          "Menino, **não cortes** isso!",
+          "Modo imperativo negativo (proibição)"
+        ]
+      ],
+      "explicacao": "O **indicativo** expressa certeza, o **subjuntivo** expressa hipótese ou dúvida e o **imperativo** expressa pedido, ordem (afirmativo) ou proibição (negativo).",
+      "dica": "Compare os exemplos da folha de sala com a frase que tem a palavra 'não'.",
+      "nova": true
     }
   ]
 }

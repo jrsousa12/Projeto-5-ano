@@ -1,12 +1,15 @@
 # Revisão: Medidas de tempo, massa, capacidade, temperatura e área
 
 - id: `ma-medidas` · matéria: matematica · habilidades: EF05MA19, EF05MA20, EF04MA22, EF04MA23
-- Situação: ✅ aprovado · 20 questões
+- Situação: ✅ aprovado · 40 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos desvendar as medidas de tempo, massa, capacidade, temperatura e área para você brilhar na prova!
 
 ## 🔢 Conferidor de contas
-- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+- ⚠️ ma-medidas q21 porquê 1: 15 min dá 15 min, não 20h15
+- ⚠️ ma-medidas q37 explicação: 20 s dá 20 s, não 80 segundos
+- ⚠️ ma-medidas q37 porquê 1: 20 s dá 20 s, não 80 segundos
 
 ## O que vou aprender
 - Vou aprender a calcular intervalos de tempo usando horas, meia hora, um quarto de hora, minutos e segundos.
@@ -192,6 +195,162 @@ Em um papel quadriculado com quadradinhos de 1 cm de lado, uma figura formada po
 No papel quadriculado, um retângulo de 2 quadradinhos por 6 quadradinhos e um retângulo de 3 quadradinhos por 4 quadradinhos têm a mesma área (12 cm²), mas perímetros diferentes.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Está correto, pois ambos têm área de 12 cm², mas o primeiro tem perímetro de 16 cm e o segundo tem perímetro de 14 cm.
+
+### 🆕 21. Múltipla escolha · nível 1 · EF04MA22 · `ma-medidas-q21`
+Uma partida de futebol começou às 19h30 e cada tempo dura 45 minutos. A que horas terminou o 1º tempo?
+- ✅ 20h15
+- ◻️ 20h00 — _Somar apenas 30 minutos levaria a 20h00, mas o 1º tempo dura 45 minutos (30 min até 20h00 mais 15 min = 20h15)._
+- ◻️ 19h75 — _Não escrevemos 19h75 porque 60 minutos formam 1 hora; assim, 75 minutos equivalem a 1 hora e 15 minutos, dando 20h15._
+- ◻️ 20h30 — _O horário 20h30 é quando começa o 2º tempo, depois de somar os 15 minutos de intervalo._
+- **Gabarito:** 20h15
+- **Explicação:** De **19h30** até 20h00 passam 30 minutos; somando os outros 15 minutos dos 45 minutos do 1º tempo, chegamos a **20h15**.
+- **Dica:** Some 30 minutos para chegar às 20h e depois acrescente os 15 minutos restantes.
+
+### 🆕 22. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q22`
+Sabendo que 1 L = 1 000 mL, um quarto de litro (1/4 L) equivale a 250 mL.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Dividindo **1 000 mL** em 4 partes iguais, cada parte tem **250 mL** (4 × 250 mL = 1 000 mL = 1 L).
+- **Dica:** Pense na metade de meio litro (500 mL).
+
+### 🆕 23. Completar · nível 1 · EF04MA23 · `ma-medidas-q23`
+Na praia, o termômetro de rua marcava 31 graus Celsius. Usando o símbolo da unidade de temperatura, escrevemos 31 ___.
+- ✅ °C
+- ◻️ cm² — _O símbolo cm² indica centímetro quadrado (medida de área), enquanto a temperatura é indicada por °C._
+- ◻️ mL — _O símbolo mL indica mililitro (medida de capacidade), e não grau Celsius (°C)._
+- **Gabarito:** °C
+- **Explicação:** Indicamos **1 grau Celsius** por **1 °C**; portanto, 31 graus Celsius escreve-se **31 °C**.
+- **Dica:** Lembre-se da bolinha de grau seguida da letra C maiúscula.
+
+### 🆕 24. Múltipla escolha · nível 1 · EF05MA19 · `ma-medidas-q24`
+Na merenda da escola, serviram duas porções de frutas: uma de 400 g e outra de 600 g. Juntas, essas duas porções medem:
+- ✅ 1 kg
+- ◻️ 100 g — _Somar 400 g + 600 g dá 1 000 g, e não 100 g._
+- ◻️ 10 kg — _Como 1 kg = 1 000 g, 1 000 g correspondem a 1 kg, e não a 10 kg (que seriam 10 000 g)._
+- ◻️ 1 t — _Uma tonelada (1 t) equivale a 1 000 kg, enquanto 1 000 g equivalem a 1 kg._
+- **Gabarito:** 1 kg
+- **Explicação:** Somando **400 g + 600 g**, obtemos **1 000 g**, que corresponde exatamente a **1 kg**.
+- **Dica:** Lembre-se de que 1 000 gramas formam 1 quilograma.
+
+### 🆕 25. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q25`
+Meia tonelada (1/2 t) corresponde a 50 quilogramas (50 kg).
+- **Gabarito:** Falso
+- **Explicação:** Como **1 t = 1 000 kg**, a metade de 1 tonelada (**1/2 t**) equivale a **500 kg**, e não 50 kg.
+- **Dica:** Calcule a metade de 1 000 kg.
+
+### 🆕 26. Completar · nível 1 · EF05MA19 · `ma-medidas-q26`
+Para transformar 1 grama em miligramas, lembramos que 1 g equivale a ___ mg.
+- ✅ 1 000
+- ◻️ 100 — _Cada passo principal do quadro de massa do livro vale 1 000: 1 g = 1 000 mg, e não 100 mg._
+- ◻️ 10 — _O valor 10 mg é cem vezes menor que 1 g; a relação correta do quadro é 1 g = 1 000 mg._
+- **Gabarito:** 1 000
+- **Explicação:** De acordo com o quadro de medidas de massa do livro, **1 g = 1 000 mg**, **1 kg = 1 000 g** e **1 t = 1 000 kg**.
+- **Dica:** Observe o padrão de 1 000 no quadro de medidas de massa.
+
+### 🆕 27. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q27`
+Um curativo quadrado cujos lados medem 1 centímetro tem área igual a 1 cm².
+- **Gabarito:** Verdadeiro
+- **Explicação:** O **centímetro quadrado** (**1 cm²**) é a unidade de medida de superfície correspondente à área de um quadrado de **1 cm** de lado.
+- **Dica:** Releia a definição de centímetro quadrado no quadro da página 189.
+
+### 🆕 28. Múltipla escolha · nível 1 · EF05MA19 · `ma-medidas-q28`
+Com um galão de 20 L de água, quantas garrafas de 500 mL podem ser enchidas completamente?
+- ✅ 40 garrafas
+- ◻️ 20 garrafas — _Cada litro enche 2 garrafas de 500 mL; portanto, 20 L enchem 20 × 2 = 40 garrafas, e não 20._
+- ◻️ 10 garrafas — _Dividir 20 por 2 daria 10, mas como cada garrafa tem meio litro (1/2 L), multiplicamos 20 × 2 = 40 garrafas._
+- ◻️ 4 garrafas — _O valor 4 garrafas corresponde a apenas 2 litros (2 000 mL ÷ 500 mL), e não a 20 litros._
+- **Gabarito:** 40 garrafas
+- **Explicação:** Como **20 L = 20 000 mL** e cada garrafa leva **500 mL**, fazemos 20 000 ÷ 500 = **40 garrafas** (ou 2 garrafas por litro × 20 L).
+- **Dica:** Lembre-se de que 1 L enche duas garrafas de 500 mL.
+
+### 🆕 29. Ligar · nível 2 · EF05MA19 · `ma-medidas-q29`
+Ligue cada grandeza à unidade ou ao símbolo trabalhado no livro:
+- **Gabarito:** Temperatura → Grau Celsius (°C) · Capacidade → Litro (L) e mililitro (mL) · Massa → Tonelada (t) e quilograma (kg) · Área → Centímetro quadrado (cm²)
+- **Explicação:** Cada grandeza tem unidades próprias: **°C** para temperatura, **L/mL** para capacidade, **t/kg/g/mg** para massa e **cm²** para área.
+- **Dica:** Associe cada tipo de medida ao símbolo que aparece nos quadros do livro.
+
+### 🆕 30. Múltipla escolha · nível 2 · EF04MA22 · `ma-medidas-q30`
+Marcos sai do trabalho às 19h e demora 1h30 para chegar em casa. Se o 2º tempo de um jogo atrasado começa às 20h30, o que acontece?
+- ✅ Ele chega às 20h30, bem na hora de ver todo o 2º tempo.
+- ◻️ Ele chega às 21h30 e perde todo o 2º tempo. — _Somar 1h30 às 19h dá 20h30, e não 21h30 (que seria 2h30 depois)._
+- ◻️ Ele chega às 20h00, antes mesmo de acabar o 1º tempo. — _De 19h até 20h00 passa apenas 1 hora, faltando ainda os 30 minutos do trajeto._
+- ◻️ Ele chega às 20h45 e perde os 15 primeiros minutos. — _O percurso dura 1h30 (19h + 1h30 = 20h30), e não 1h45._
+- **Gabarito:** Ele chega às 20h30, bem na hora de ver todo o 2º tempo.
+- **Explicação:** Saindo às **19h** e levando **1h30**, Marcos chega às **20h30**, exatamente quando começa o 2º tempo.
+- **Dica:** Some 1 hora às 19h e depois acrescente 30 minutos.
+
+### 🆕 31. Verdadeiro ou falso · nível 2 · EF05MA19 · `ma-medidas-q31`
+Uma jarra tem 2,5 L (2 500 mL) de leite. Se a família tomar a metade dessa quantidade, ainda vão sobrar 1 250 mL.
+- **Gabarito:** Verdadeiro
+- **Explicação:** A metade de **2 500 mL** é **1 250 mL** (que equivale a 1 L e 250 mL).
+- **Dica:** Calcule a metade de 2 000 mL e a metade de 500 mL e junte os resultados.
+
+### 🆕 32. Completar · nível 2 · EF04MA22 · `ma-medidas-q32`
+Um filtro enche um copo de 200 mL em 8 segundos. Para encher 1 L (5 copos de 200 mL), o filtro leva ___ segundos.
+- ✅ 40
+- ◻️ 16 — _Multiplicar 2 × 8 = 16 s encheria apenas 400 mL; como 1 L = 1 000 mL = 5 × 200 mL, fazemos 5 × 8 = 40 s._
+- ◻️ 80 — _O tempo de 80 segundos (1 min e 20 s) corresponde a 2 L de água, e não a 1 L._
+- **Gabarito:** 40
+- **Explicação:** Como **1 L = 1 000 mL**, cabem **5 copos** de 200 mL em 1 L. Assim, 5 × 8 s = **40 segundos**.
+- **Dica:** Descubra quantos copos de 200 mL formam 1 000 mL e multiplique por 8 s.
+
+### 🆕 33. Múltipla escolha · nível 2 · EF05MA19 · `ma-medidas-q33`
+Para uma obra na escola, compraram 0,5 t de cimento, 1 t e 800 kg de areia e 2,5 t de pedra. Quantas toneladas de material foram compradas, aproximadamente?
+- ✅ 4,8 t (perto de 5 t).
+- ◻️ 3,8 t (perto de 4 t). — _Somando 0,5 t + 1,8 t + 2,5 t obtemos 4,8 t, e não 3,8 t (faltou somar 1 t)._
+- ◻️ 48 t (perto de 50 t). — _Como 800 kg = 0,8 t, a soma é 4,8 t, e não 48 t._
+- ◻️ 2,8 t (perto de 3 t). — _Juntando 0,5 t + 2,5 t já temos 3 t; somando 1,8 t chegamos a 4,8 t._
+- **Gabarito:** 4,8 t (perto de 5 t).
+- **Explicação:** Transformando 1 t e 800 kg em **1,8 t**, somamos 0,5 t + 1,8 t + 2,5 t = **4,8 t**, que fica bem perto de **5 t**.
+- **Dica:** Lembre-se de que 800 kg equivalem a 0,8 t.
+
+### 🆕 34. Ligar · nível 2 · EF04MA22 · `ma-medidas-q34`
+Ligue cada intervalo de tempo à sua duração equivalente:
+- **Gabarito:** Meia hora (1/2 h) → 30 minutos · Um quarto de hora (1/4 h) → 15 minutos · 1 minuto e 20 segundos → 80 segundos · 1 hora e meia (1h30) → 90 minutos
+- **Explicação:** Como **1 hora = 60 minutos** e **1 minuto = 60 segundos**, podemos converter facilmente frações de hora e minutos em unidades menores.
+- **Dica:** Use 1 h = 60 min e 1 min = 60 s para conferir cada par.
+
+### 🆕 35. Verdadeiro ou falso · nível 2 · EF05MA19 · `ma-medidas-q35`
+Em um papel quadriculado com quadradinhos de 1 cm de lado, 6 meios quadradinhos juntos formam 6 cm² de área.
+- **Gabarito:** Falso
+- **Explicação:** Cada **2 meios quadradinhos** formam **1 quadradinho inteiro** (1 cm²); portanto, 6 meios quadradinhos formam **3 cm²** de área.
+- **Dica:** Junte os meios quadradinhos de dois em dois para formar quadradinhos inteiros.
+
+### 🆕 36. Completar · nível 2 · EF04MA23 · `ma-medidas-q36`
+Na previsão do tempo para amanhã, os jornais informam a data, o local, a temperatura máxima prevista e a temperatura ___ prevista.
+- ✅ mínima
+- ◻️ média — _Na atividade da página 187 do livro, a previsão do tempo traz os dois extremos do dia: temperatura máxima e temperatura mínima prevista._
+- ◻️ corporal — _Temperatura corporal refere-se ao corpo humano medido pelo termômetro clínico, não à previsão do tempo._
+- **Gabarito:** mínima
+- **Explicação:** A previsão do tempo informa a **temperatura máxima prevista** (mais quente do dia) e a **temperatura mínima prevista** (mais fria do dia).
+- **Dica:** Pense no par contrário de 'temperatura máxima'.
+
+### 🆕 37. Múltipla escolha · nível 3 · EF05MA19 · `ma-medidas-q37`
+Um filtro enche um copo de 200 mL em 8 segundos. Se a torneira ficar aberta por 1 minuto e 20 segundos, quantos litros de água sairão?
+- ✅ 2 L
+- ◻️ 1 L — _Em 40 segundos sai 1 L; como 1 min e 20 s = 80 segundos (o dobro de 40 s), saem 2 L, e não 1 L._
+- ◻️ 4 L — _Para sair 4 L seriam necessários 160 segundos (4 × 40 s), enquanto 80 segundos dão 2 L._
+- ◻️ 10 L — _Em 80 segundos enchem-se 10 copos de 200 mL (80 ÷ 8 = 10), e 10 × 200 mL = 2 000 mL = 2 L, não 10 L._
+- **Gabarito:** 2 L
+- **Explicação:** Como **1 min e 20 s = 80 segundos** e 1 L leva **40 segundos** (5 × 8 s), em 80 segundos saem **2 L** de água.
+- **Dica:** Transforme 1 minuto e 20 segundos em segundos (60 + 20) e compare com os 40 segundos de 1 L.
+
+### 🆕 38. Verdadeiro ou falso · nível 3 · EF05MA20 · `ma-medidas-q38`
+No papel quadriculado com quadradinhos de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e um retângulo de 2 por 4 quadradinhos têm a mesma área (8 cm²), mas perímetros diferentes.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Ambos têm **8 quadradinhos** de área (**8 cm²**), mas o retângulo 1 × 8 tem perímetro de **18 cm** e o 2 × 4 tem perímetro de **12 cm**.
+- **Dica:** Conte os quadradinhos de dentro (área) e os lados de fora (perímetro) das duas figuras.
+
+### 🆕 39. Ordenar · nível 3 · EF05MA19 · `ma-medidas-q39`
+Coloque as capacidades abaixo em ordem crescente (da menor para a maior):
+- **Gabarito:** 250 mL (1/4 L) → 500 mL (1/2 L) → 1 L (1 000 mL) → 1 250 mL (1 L e 250 mL)
+- **Explicação:** Comparando todas em mililitros, temos **250 mL < 500 mL < 1 000 mL < 1 250 mL**.
+- **Dica:** Transforme todas as medidas para mL antes de ordenar.
+
+### 🆕 40. Ligar · nível 3 · EF05MA19 · `ma-medidas-q40`
+Ligue cada figura desenhada no papel quadriculado (quadradinho de 1 cm de lado) à sua área em **cm²**:
+- **Gabarito:** 5 quadradinhos inteiros e 2 meios quadradinhos → 6 cm² · 4 quadradinhos inteiros e 6 meios quadradinhos → 7 cm² · 7 quadradinhos inteiros e 4 meios quadradinhos → 9 cm²
+- **Explicação:** Juntando cada par de **meios quadradinhos** em 1 quadradinho inteiro, somamos: 5 + 1 = **6 cm²**, 4 + 3 = **7 cm²** e 7 + 2 = **9 cm²**.
+- **Dica:** Divida a quantidade de meios quadradinhos por 2 e some aos quadradinhos inteiros.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-medidas`

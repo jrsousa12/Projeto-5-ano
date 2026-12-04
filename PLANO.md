@@ -42,8 +42,8 @@ _Atualizado em 04/12._
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
-- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (20 q.) · ✅ Verbos da 2ª conjugação (-ER) (20 q.) · ✅ Verbos da 3ª conjugação (-IR) (20 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
-- **Matemática**: ✅ As 4 operações (20 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (20 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (20 q.)
+- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (20 q.) · ✅ Verbos da 3ª conjugação (-IR) (20 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.)
+- **Matemática**: ✅ As 4 operações (20 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (20 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.)
 - **História**: ✅ A Constituição Federal (40 q.)
 - **Geografia**: ✅ Climas do Brasil (40 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)

@@ -37,7 +37,8 @@
   },
   "lp-verbos-1conj": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-verbos-2conj": {
     "revisada": true,
@@ -63,7 +64,8 @@
   },
   "ma-medidas": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "ma-operacoes-fracoes": {
     "revisada": true,
