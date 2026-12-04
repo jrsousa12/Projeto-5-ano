@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: dc3ac13 -->
+<!-- ultimo-commit: 22d2f32 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -34,6 +34,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `dc3ac13` Registra pendência: questões a mais (Português e Matemática)
 - 📥 Importado do Gemini: lp-sujeito-predicado (+20 novas, total 40 questões; 11 conserto(s) automático(s))
 - 📥 Importado do Gemini: ma-operacoes-fracoes (+20 novas, total 40 questões; 1 conserto(s) automático(s))
+- ✅ Resolvido: Colar no Gemini os prompts de questões a mais (lp-sujeito-predicado e ma-operacoes-fracoes) e trazer as respostas; rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Depois gerar --mais dos próximos (Português: verbos; Matemática: demais assuntos) — Resposta do Gemini importada com --acrescentar: +20 questões em lp-sujeito-predicado e +20 em ma-operacoes-fracoes (hi-constituicao e ge-climas-brasil já estavam; corrigida a alternativa ambígua 2 × 3/5 da q08)
+- 📦 `22d2f32` Importa lp-sujeito-predicado, ma-operacoes-fracoes (aguarda aprovação)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
