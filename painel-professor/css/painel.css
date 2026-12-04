@@ -2,7 +2,7 @@
 .tela { padding-bottom: 2rem; }
 .topo { justify-content: flex-start; }
 .topo .btn.mini { margin-left: auto; }
-.entrar { padding-top: 2rem; }
+.entrar { padding-top: 2rem; max-width: 600px; margin-inline: auto; }
 .form-pin, .form-tarefa { display: grid; gap: .8rem; margin: 1rem 0; }
 .form-pin label, .form-tarefa > label { display: grid; gap: .3rem; font-weight: 700; }
 .form-pin input, .form-tarefa select, .form-tarefa textarea, .link-pronto input, .acoes-linha select {

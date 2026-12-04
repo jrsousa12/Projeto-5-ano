@@ -58,6 +58,7 @@ const app = {
       history.replaceState(null, '', this.estado.nome ? '#tarefas' : '#inicio');
     }
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
+    document.body.dataset.rota = this.estado.nome ? nome : 'boasvindas'; // telas grandes: largura por tela
     if (!this.estado.nome) { telaBoasVindas(this); return; }
     const tela = ROTAS[nome] || telaInicio;
     if (nome === 'imprimir') document.body.classList.add('imprimindo');
