@@ -1,8 +1,11 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Colar no Gemini o prompt de questões a mais (lp-verbos-auxiliares); rodar: node ferramentas/ciclo.js <arquivo> --acrescentar. Esse é o último assunto da lista de questões a mais**
+- Modelo indicado: **—** (). Trocar com `/model`.
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
