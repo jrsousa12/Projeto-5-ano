@@ -7,6 +7,9 @@ Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `nod
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
 
+## 04/12/2026 — código também vai pelo Gemini, em arquivo
+- Quando o prompt for de **código**, o Gemini deve **entregar arquivo(s) para baixar** (ou `.zip`), nunca código colado no chat. O dono baixa e envia o arquivo aqui; o Claude confere, encaixa e testa. Modelo: `roteiros/codigo-gemini.md`.
+
 ## 02/12/2026 — planejamento inicial
 - **Nome**: Estude com a Clau. **Mascote**: Clau, a corujinha 🦉 (símbolo do conhecimento).
 - **Formato**: PWA (preferência do dono). Uso principal: celular e tablet; às vezes notebook.

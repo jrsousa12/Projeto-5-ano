@@ -60,6 +60,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   2. O dono cola no Gemini, dá `/clear` e cola a resposta (JSON) na conversa nova.
   3. **Se o dono colar um JSON do Gemini, a próxima tarefa é sempre**: o gancho já salvou o arquivo e mostrou o diagnóstico → consertar à mão só o que o diagnóstico marcar (👀/❌) → `node ferramentas/ciclo.js <arquivo>` (faz o resto) → dizer ao dono para ler o relatório e aprovar → **mandar o prompt completo do próximo lote** (o `ciclo.js` imprime).
   4. Pendência atual: bloco "👉 Próxima tarefa" no topo deste arquivo e do `NOTAS.md` (gerado pelo `registro.js`).
+- **Código com o Gemini (regra permanente do dono, 04/12/2026)**: vale para **código**, não só para conteúdo. O prompt de código segue o modelo `roteiros/codigo-gemini.md` e **sempre** manda o Gemini **entregar o código dentro de arquivo(s) para baixar** (um arquivo por módulo, com o caminho no nome, ex. `app-aluna/js/telas/x.js`; vários arquivos → um `.zip`). O dono baixa e **envia o(s) arquivo(s) aqui**; o Claude confere, encaixa e roda `preparar.js`. Nunca pedir código colado no texto. Continua valendo a regra de ouro: só gerar o prompt de código com autorização do dono.
 - Roteiros ficam em `roteiros/` (um por tarefa). Modelo de referência: `ferramentas/roteiro-outra-ia.md` do Projeto-Sophie.
 
 > Mantenha esta seção curta. Regras de um domínio vão no `CLAUDE.md` do subdiretório.
