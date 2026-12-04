@@ -1,4 +1,11 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmx8uf1hi",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12"
+    }
+  ]
 }

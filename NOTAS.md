@@ -1,11 +1,19 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
+
+## 04/12/2026 — etapa 6
+- Dono escolheu: sem assuntos novos da BNCC por enquanto (todos os temas da prova já estão no app); recursos do `funcionalidades.md`; **na ordem das provas** (LP 07/12 → MA 08/12 → HI/GE 10/12 → CI 14/12).
+- A prova de **Educação Física já aconteceu** (o assunto continua no app para revisar).
+- Proposta da etapa 6 em `PLANO.md`; o código só começa com o "sim" do dono.
 
 ## 04/12/2026 — código também vai pelo Gemini, em arquivo
 - Quando o prompt for de **código**, o Gemini deve **entregar arquivo(s) para baixar** (ou `.zip`), nunca código colado no chat. O dono baixa e envia o arquivo aqui; o Claude confere, encaixa e testa. Modelo: `roteiros/codigo-gemini.md`.

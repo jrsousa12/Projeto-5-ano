@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Etapa 6: Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas
+- Dono aprovar (sim/não) os itens 6.1 a 6.7 da etapa 6 no PLANO.md; com o sim, começar pelo 6.1 (Reveja ao errar), para a prova de Português de 07/12
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -37,7 +37,7 @@ _Atualizado em 04/12._
 | 5 | Painel do professor (PIN, relatórios por link, tarefas, impressão) | ✅ feito (03/12) | Opus |
 | 5.5 | Simulado da prova (por matéria e geral) e revisão-relâmpago da véspera | ✅ feito (04/12) | Opus |
 | 5.6 | Reforço para as provas: treino de verbos sorteados e questões a mais (História e Geografia) | ✅ feito (04/12) | Opus |
-| 6 | Demais assuntos pela BNCC do 5º ano + funcionalidades escolhidas | ⏳ pendente | Opus |
+| 6 | Recursos do funcionalidades.md na ordem das provas (plano no PLANO.md, aguarda o dono) | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
@@ -73,6 +73,23 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **PIN do painel**: criado pelo professor no 1º acesso; só o hash, só no aparelho. Nunca no Git.
 - Visual: Clau em SVG (normal, feliz, festa, pensando, triste); cor por matéria; estilo caderno escolar, letra grande.
 
+## Etapa 6 — plano (proposta de 04/12, aguarda o "sim" do dono item a item)
+Decisões do dono (04/12): **opção b** (não entram assuntos novos da BNCC; os temas da prova já estão todos no app) · recursos tirados do `funcionalidades.md` · **ordem das provas**. A prova de Ed. Física já aconteceu.
+Critério: só o que ainda **não existe** no app e ajuda a prova seguinte; cada item usa o conteúdo que já está aprovado (sem Gemini).
+
+| # | Recurso (catálogo) | Para qual prova | O que a aluna vê | Tamanho |
+|---|---|---|---|---|
+| 6.1 | Ao errar: "📖 Reveja: <parte do texto>" (§3) | Português 07/12 (vale para todas) | na correção, um botão leva ao cartão da lição que explica aquela questão | pequeno |
+| 6.2 | Flashcards (§3) | Português 07/12 (vale para todas) | cartões "frente e verso" com as palavras-chave e o resumão de cada assunto; "sabia / não sabia" | médio |
+| 6.3 | Jogo "Decida rápido" (ideias.md: "Importa a ordem?") | Português 07/12 | "Reto ou oblíquo?", "Indicativo ou subjuntivo?", "Oxítona ou paroxítona?"; depois Ciências | médio |
+| 6.4 | Relâmpago 60 s (ideias.md) com recorde (§4) | Matemática 08/12 | contas sorteadas contra o relógio (usa o motor de contas que já existe) | pequeno |
+| 6.5 | Jogo da Memória (ideias.md) | História e Geografia 10/12 | pares palavra ↔ significado, tirados das palavras-chave | médio |
+| 6.6 | "Decida rápido" e Memória de Ciências | Ciências 14/12 | "Vertebrado ou invertebrado?", animal ↔ grupo | pequeno (reaproveita 6.3 e 6.5) |
+| 6.7 | Missão do dia + meta diária (§4) | todas | um botão no início: 1 leitura + 5 questões + 1 jogo da próxima prova | médio |
+
+**Depois das provas** (não agora): tema escuro, vários perfis no aparelho, cópia de segurança por código, XP e níveis, botão "Anterior", compartilhar resultado.
+Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini (`roteiros/codigo-gemini.md`).
+
 ## Ideias para as próximas etapas (não aprovadas)
 - Gerador automático de questões de verbos (regulares -AR/-ER/-IR, pôr e auxiliares, todos os modos), a partir das tabelas do material de sala.
 - Mostrar o texto da habilidade no perfil (hoje só o código).
@@ -81,4 +98,4 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 ## Pendências com o dono
 - Revisar e aprovar o exemplo `relatorios/revisao-lp-pronomes-retos.md`.
 - Fotos do livro de Matemática (p. 46–189) e da xerox de História/Geografia.
-- Escolher em `funcionalidades.md` o que entra depois das provas.
+- Dizer "sim" ou "não" a cada item da etapa 6 (tabela acima).

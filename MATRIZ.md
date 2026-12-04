@@ -69,11 +69,11 @@ A BNCC do 5º ano não tem habilidade específica de climas do Brasil. Pedir ao 
 
 A BNCC do 5º ano não traz classificação dos animais; as habilidades base são do 3º ano. **Reaproveitar** textos e ilustrações do Projeto-8-ano (Animais), simplificados para o 5º ano.
 
-## ⚽ Educação Física — data da prova a confirmar
+## ⚽ Educação Física — prova já aconteceu (informado pelo dono em 04/12)
 
 | Assunto | Habilidades BNCC |
 |---|---|
 | Esportes de campo e taco (beisebol, softbol, taco/bets); jogo × esporte; habilidades (força, arremesso, rebatida, velocidade) — quadro de 16/11 | ✅ EF35EF05 (esportes de campo e taco) · ✅ EF35EF06 (diferença entre jogo e esporte) |
 
 ## Demais assuntos de cada matéria (depois das provas)
-Completar pela BNCC do 5º ano (opção B), com o dono aprovando a lista: ver `PLANO.md`, etapa 6.
+Decisão de 04/12: **não** entram assuntos novos agora; a etapa 6 traz recursos do `funcionalidades.md` na ordem das provas (ver `PLANO.md`).
