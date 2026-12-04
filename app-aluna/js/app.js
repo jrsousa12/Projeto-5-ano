@@ -28,6 +28,7 @@ import { telaClimas } from './telas/climas.js';
 import { telaPistas } from './telas/pistas.js';
 import { telaOrdem } from './telas/ordem.js';
 import { telaMontePalavra } from './telas/monte-palavra.js';
+import { telaClassifique } from './telas/classifique.js';
 import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
@@ -65,6 +66,7 @@ const ROTAS = {
   pistas: telaPistas,
   ordem: telaOrdem,
   montepalavra: telaMontePalavra,
+  classifique: telaClassifique,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,

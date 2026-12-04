@@ -2,18 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmx9dhcjs",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais)"
-    },
-    {
-      "id": "pmx9dhckj",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Difícil 8/12 — Classifique: arrastar o animal para o grupo (Ciências)"
-    },
-    {
       "id": "pmx9dhcla",
       "tipo": "codigo-novo",
       "detalhes": [],

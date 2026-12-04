@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 83419b3 -->
+<!-- ultimo-commit: bec5418 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -154,6 +154,9 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Intermediária 4/12 — Ordenar: 'Ordem dos fatos' (Constituição) e 'Monte a cadeia alimentar' (Ciências) — Jogos de ordem: 'Ordem dos fatos' (4 linhas do tempo/passos da urna) e 'Monte a cadeia alimentar' (7 cadeias), reaproveitando a questão ordenar
 - ✅ Resolvido: Intermediária 5/12 — Trem das frações (ordenar da menor para a maior) — Trem das frações: 6 rodadas, ordem crescente, mesmo denominador ou famílias 2-4-8/3-6-12/5-10 (sem MMC), explicação com equivalentes
 - ✅ Resolvido: Intermediária 6/12 — Monte a palavra (radical + terminação do verbo) — Monte a palavra: radical pronto + escolher a terminação (8 rodadas, verbos regulares, todos os tempos), distratores de erro típico
+- 📦 `bec5418` Jogos de pistas (Qual clima?, Qual animal?), de ordem (Ordem dos fatos, Cadeia alimentar, Trem das frações) e Monte a palavra
+- ✅ Resolvido: Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais) — Descartado pelo dono (não é interessante); nada foi codificado
+- ✅ Resolvido: Difícil 8/12 — Classifique: arrastar o animal para o grupo (Ciências) — Jogo 'Classifique os animais' (#classifique): arrastar ou tocar para pôr 6 animais em 2–3 caixas; 5 tipos (coluna vertebral, grupos de vertebrados e invertebrados, como nasce, o que come), com figuras do álbum; ajudante de arrastar reaproveitável (js/arrastar.js); testes em tests/ideias.*
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

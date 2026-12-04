@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais)
+- Difícil 9/12 — Palavra escondida (achar palavras dentro de palavras)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas

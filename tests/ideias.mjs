@@ -7,6 +7,7 @@ import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { JOGOS_PISTAS, RODADAS_PISTAS } from '../app-aluna/js/motor/pistas.js';
 import { FATOS, CADEIAS } from '../app-aluna/js/motor/fichas-ordem.js';
 import { conjugar, TEMPOS, PESSOAS } from '../app-aluna/js/motor/conjugar.js';
+import { TIPOS_CLASSIFIQUE, RODADAS_CLASSIFIQUE } from '../app-aluna/js/motor/classifique.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -85,6 +86,40 @@ try {
   const fimCerto = conjugar(verbo, tempo, PESSOAS.indexOf(quem.split(' ').pop())).slice(radical.length);
   await p.getByRole('button', { name: `-${fimCerto}`, exact: true }).click();
   conferir(await p.locator('.palavra-montada').innerText() === radical + fimCerto && await p.locator('.caixa-retorno.ok').count() === 1, 'monte a palavra: terminação certa completa a palavra e conta ponto');
+
+  // Classifique: botão em Ciências; rodada 1 certa (1 animal arrastado, os outros por toque), rodada 2 com erro.
+  await p.goto(url('materia/ciencias'));
+  conferir(await p.locator('.extra-btn', { hasText: 'Classifique os animais' }).count() === 1, 'ciencias mostra "Classifique os animais"');
+  await p.goto(url('classifique'));
+  for (let r = 0; r < RODADAS_CLASSIFIQUE; r++) {
+    await p.waitForSelector('.classif-soltos .classif-animal');
+    const perg = await p.locator('.pergunta-jogo').innerText();
+    const t = Object.values(TIPOS_CLASSIFIQUE).find((x) => perg.startsWith(x.pergunta));
+    const grupoDe = (nome) => Object.keys(t.grupos).find((g) => t.grupos[g].includes(nome));
+    const nomes = await p.locator('.classif-soltos .classif-animal').evaluateAll((l) => l.map((b) => b.dataset.nome));
+    for (const [k, nome] of nomes.entries()) {
+      let g = grupoDe(nome);
+      if (r === 1 && k === 0) g = (await p.locator('.classif-caixa').evaluateAll((l) => l.map((c) => c.dataset.grupo))).find((x) => x !== g);
+      const caixa = p.locator(`.classif-caixa[data-grupo="${g}"]`);
+      const animal = p.locator(`.classif-animal[data-nome="${nome}"]`);
+      if (r === 0 && k === 0) {
+        const a = await animal.boundingBox();
+        const c = await caixa.boundingBox();
+        await p.mouse.move(a.x + a.width / 2, a.y + a.height / 2);
+        await p.mouse.down();
+        await p.mouse.move(c.x + c.width / 2, c.y + 30, { steps: 8 });
+        await p.mouse.up();
+        conferir(await caixa.locator(`.classif-animal[data-nome="${nome}"]`).count() === 1, 'classifique: arrastar põe o animal na caixa');
+      } else { await animal.click(); await caixa.click({ position: { x: 10, y: 10 } }); }
+    }
+    if (r === 0) await foto(p, 'classifique');
+    await p.locator('.area-jogo .conferir').click();
+    if (r === 0) conferir(await p.locator('.caixa-retorno.ok').count() === 1 && await p.locator('.pontos').innerText() === '1', 'classifique: tudo certo conta ponto');
+    if (r === 1) conferir(await p.locator('.caixa-retorno.erro').count() === 1 && await p.locator('.classif-animal.errada').count() === 1, 'classifique: animal errado fica marcado');
+    await p.locator('.retorno .proxima').click();
+  }
+  await p.waitForSelector('.resultado');
+  conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_CLASSIFIQUE - 1} de ${RODADAS_CLASSIFIQUE}`), 'classifique: placar final');
 } catch (e) {
   console.error(e);
   falhas++;

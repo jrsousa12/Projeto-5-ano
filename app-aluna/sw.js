@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-59d7792b9e';
+const VERSAO = 'clau-aluna-23b97770e2';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -94,6 +94,7 @@ const ARQUIVOS = [
   './img/colorir/tartaruga.svg',
   './index.html',
   './js/app.js',
+  './js/arrastar.js',
   './js/backup-botoes.js',
   './js/clau-pecas.js',
   './js/clau.js',
@@ -115,6 +116,7 @@ const ARQUIVOS = [
   './js/motor/backup.js',
   './js/motor/cartoes.js',
   './js/motor/casa.js',
+  './js/motor/classifique.js',
   './js/motor/clau-falas.js',
   './js/motor/clau-momento.js',
   './js/motor/clau-visual.js',
@@ -126,6 +128,7 @@ const ARQUIVOS = [
   './js/motor/curiosidade.js',
   './js/motor/desafio.js',
   './js/motor/estrelas.js',
+  './js/motor/fichas-classifique.js',
   './js/motor/fichas-jogos.js',
   './js/motor/fichas-ordem.js',
   './js/motor/fichas-pistas.js',
@@ -170,6 +173,7 @@ const ARQUIVOS = [
   './js/telas/assunto.js',
   './js/telas/cartoes.js',
   './js/telas/casa.js',
+  './js/telas/classifique.js',
   './js/telas/climas.js',
   './js/telas/colorir.js',
   './js/telas/conjugador.js',

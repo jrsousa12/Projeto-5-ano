@@ -118,3 +118,26 @@
 .palavra-montada .radical { color: var(--texto); }
 .palavra-montada .encaixe { display: inline-block; min-width: 3.5rem; border-bottom: 4px dashed var(--cor); color: var(--cor); }
 .palavra-montada .encaixe.cheio { border-bottom-style: solid; }
+
+/* Classifique os animais (#classifique): arrastar ou tocar no animal e depois na caixa */
+.classif-soltos { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; min-height: 4.5rem; padding: .5rem;
+  border: 2px dashed var(--linha); border-radius: var(--raio); margin-bottom: .8rem; }
+.classif-caixas { display: grid; gap: .5rem; grid-template-columns: 1fr 1fr; margin-bottom: .8rem; }
+.classif-caixas.c3 { grid-template-columns: 1fr 1fr 1fr; }
+.classif-caixa { background: var(--papel); border: 3px solid var(--cor); border-radius: var(--raio); padding: .4rem; min-height: 8rem; cursor: pointer; }
+.classif-caixa h3 { margin: 0 0 .4rem; font-size: .95rem; text-align: center; color: var(--cor); overflow-wrap: anywhere; }
+.classif-dentro { display: flex; flex-direction: column; gap: .35rem; align-items: stretch; }
+.com-escolhida .classif-lugar { box-shadow: 0 0 0 3px var(--ok-fundo); }
+.classif-animal { display: flex; flex-direction: column; align-items: center; gap: .15rem; width: 5.2rem; padding: .3rem; font: inherit; font-size: .8rem;
+  font-weight: 700; color: var(--texto); background: var(--papel); border: 2px solid var(--linha); border-radius: 12px; cursor: grab;
+  touch-action: none; user-select: none; -webkit-user-select: none; }
+.classif-dentro .classif-animal { width: 100%; }
+.classif-animal img { width: 2.8rem; height: 2.8rem; object-fit: contain; border-radius: 8px; background: #fff; pointer-events: none; }
+.classif-emoji { font-size: 2rem; line-height: 2.8rem; }
+.classif-animal span:last-child { overflow-wrap: anywhere; text-align: center; }
+.classif-animal.escolhida { border-color: var(--cor); box-shadow: 0 0 0 3px var(--cor); }
+.classif-animal.arrastando { position: relative; z-index: 10; cursor: grabbing; box-shadow: var(--sombra); opacity: .9; }
+.classif-animal.certa { border-color: var(--ok); background: var(--ok-fundo); }
+.classif-animal.errada { border-color: var(--erro); background: var(--erro-fundo); }
+.conferir:disabled { opacity: .5; }
+@media (max-width: 360px) { .classif-caixas.c3 { grid-template-columns: 1fr 1fr; } }

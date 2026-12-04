@@ -94,3 +94,44 @@ test('monte a palavra: radical + terminação = forma conjugada; 4 terminações
   const r = montarRodadaPalavra(al);
   assert.equal(new Set(r.map((x) => x.forma)).size, RODADAS_PALAVRA);
 });
+
+// Classifique os animais (#classifique): grupos sem animal repetido, nenhuma caixa vazia, figuras existentes.
+import { existsSync } from 'node:fs';
+import { TIPOS_CLASSIFIQUE, montarClassifique, montarRodadasClassifique, conferirClassifique, figuraAnimal, ANIMAIS_POR_RODADA, RODADAS_CLASSIFIQUE } from '../app-aluna/js/motor/classifique.js';
+import { FIGURA_IMG } from '../app-aluna/js/motor/fichas-classifique.js';
+
+test('classifique: cada animal está em um só grupo de cada tipo', () => {
+  for (const [tipo, t] of Object.entries(TIPOS_CLASSIFIQUE)) {
+    const todos = Object.values(t.grupos).flat();
+    assert.equal(new Set(todos).size, todos.length, `${tipo}: animal repetido`);
+    assert.ok(Object.keys(t.grupos).length >= t.caixas, tipo);
+    assert.match(t.habilidade, /^EF0\dCI\d\d$/, tipo);
+  }
+});
+
+test('classifique: rodada com 6 animais, todas as caixas com animal e gabarito certo', () => {
+  for (const tipo of Object.keys(TIPOS_CLASSIFIQUE)) {
+    for (let k = 0; k < 30; k++) {
+      const r = montarClassifique(tipo);
+      assert.equal(r.animais.length, ANIMAIS_POR_RODADA, tipo);
+      assert.equal(new Set(r.animais.map((a) => a.nome)).size, ANIMAIS_POR_RODADA, tipo);
+      r.grupos.forEach((g) => assert.ok(r.animais.some((a) => a.grupo === g), `${tipo}: caixa ${g} vazia`));
+      r.animais.forEach((a) => assert.ok(TIPOS_CLASSIFIQUE[tipo].grupos[a.grupo].includes(a.nome)));
+      const postos = Object.fromEntries(r.animais.map((a) => [a.nome, a.grupo]));
+      assert.equal(conferirClassifique(r, postos).certa, true);
+      const outro = r.grupos.find((g) => g !== r.animais[0].grupo);
+      const ruim = conferirClassifique(r, { ...postos, [r.animais[0].nome]: outro });
+      assert.equal(ruim.certa, false);
+      assert.deepEqual(ruim.erros.map((e) => e.nome), [r.animais[0].nome]);
+    }
+  }
+});
+
+test('classifique: rodadas revezam os tipos liberados e as figuras existem', () => {
+  const rs = montarRodadasClassifique(['coluna', 'alimentacao']);
+  assert.equal(rs.length, RODADAS_CLASSIFIQUE);
+  assert.deepEqual(new Set(rs.map((r) => r.tipo)), new Set(['coluna', 'alimentacao']));
+  assert.deepEqual(montarRodadasClassifique([]), []);
+  Object.values(FIGURA_IMG).forEach((f) => assert.ok(existsSync(`app-aluna/img/ciencias/${f}.webp`), f));
+  assert.ok(figuraAnimal('sapo').img && figuraAnimal('leão').emoji);
+});

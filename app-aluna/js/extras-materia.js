@@ -21,7 +21,8 @@ const EXTRAS = {
     { href: '#pistas/clima', texto: '🌦️ Qual clima?', precisa: ['ge-climas-brasil'] }],
   ciencias: [{ href: '#album', texto: '📒 Álbum dos animais', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] },
     { href: '#ordem/cadeia', texto: '🌿 Monte a cadeia alimentar', precisa: ['ci-cadeia-alimentar'] },
-    { href: '#pistas/animal', texto: '🐾 Qual animal?', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] }],
+    { href: '#pistas/animal', texto: '🐾 Qual animal?', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] },
+    { href: '#classifique', texto: '🗂️ Classifique os animais', precisa: ['ci-animais-grupos', 'ci-vertebrados', 'ci-invertebrados', 'ci-cadeia-alimentar'] }],
 };
 
 export const extrasDaMateria = (mid) => (EXTRAS[mid] || []).filter((x) => x.precisa.some(disponivel))
