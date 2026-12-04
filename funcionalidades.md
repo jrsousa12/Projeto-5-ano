@@ -42,7 +42,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | "Quero ler mais" (texto completo do assunto) | BIO | 1 | |
 | Ao errar: "📖 Reveja: <parte do texto>" | BIO | 1 | |
 | Glossário / palavras-chave | BIO | 1 | |
-| Curiosidade do dia na tela inicial | 8A | 2 | |
+| Curiosidade do dia na tela inicial | 8A | 9 | ✅ feito (04/12) |
 | Flashcards (cartões de revisão) | OND, FIS | 2 | |
 | Ficha da aula / resumão para imprimir com gabarito | OND, CC, FIS | 1 | |
 | Lista de exercícios e prova para imprimir | FIS, CC | 5 | |
@@ -69,7 +69,7 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Meta diária de questões | FIS | 2 | |
 | Simulado com tempo, sem correção até o fim | 8A, CC (Modo Chefão) | 2 | |
 | Desafio cronometrado com recorde | OND, FIS | 7 | ✅ |
-| Rever perguntas já respondidas (botão Anterior) | FIS | 2 | |
+| Rever perguntas já respondidas (botão Anterior) | FIS | 9 | ✅ feito (04/12) |
 
 ## 5. Motivação (gamificação)
 | Recurso | Onde existe | Etapa | Dono |

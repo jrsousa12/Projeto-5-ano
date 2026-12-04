@@ -1,5 +1,6 @@
 // Jogo rápido (#jogo/<id>): 60 segundos para acertar o máximo. Erro mostra a certa por um instante.
-// Também o desafio contra o relógio (#jogo/desafio-<matéria>, motor/desafio.js): questões de verdade, 90 s.
+// Também o desafio contra o relógio (#jogo/desafio-<matéria>, motor/desafio.js): questões de verdade, 90 s,
+// e o "Mitos ou verdades?" (#jogo/mitos-<matéria>): só V ou F do conteúdo, 60 s.
 // Recorde em estado.recordes; no fim, marca o passo "jogo" da missão do dia.
 import { esc, md } from '../util/html.js';
 import { hoje } from '../util/datas.js';
@@ -9,14 +10,15 @@ import { cabecalho } from '../comum.js';
 import { jogo, SEGUNDOS, registrarRecorde } from '../motor/jogos.js';
 import { criarSorteio } from '../motor/sorteio.js';
 import { marcarMissao } from '../motor/missao.js';
-import { montarDesafio, PREFIXO_DESAFIO } from '../motor/desafio.js';
+import { montarDesafio, lerModo } from '../motor/desafio.js';
 import { registrarResposta } from '../motor/revisao.js';
 import { somAcerto, somErro, somFesta } from '../sons.js';
 import { embaralhar } from '../util/sorteio.js';
 
 export async function telaJogo(app, id = '') {
-  const mDesafio = id.startsWith(PREFIXO_DESAFIO) && materia(id.slice(PREFIXO_DESAFIO.length));
-  const j = mDesafio ? await montarDesafio(mDesafio, disponivel, assunto) : jogo(id);
+  const modo = lerModo(id);
+  const mDesafio = modo && materia(modo.mid);
+  const j = mDesafio ? await montarDesafio(mDesafio, disponivel, assunto, modo.modo) : jogo(id);
   if (!j) { location.hash = '#inicio'; return; }
   const SEG = j.segundos || SEGUNDOS;
   const m = materia(j.materia);

@@ -21,6 +21,7 @@ import { caixaReveja } from '../reveja-botao.js';
 import { ligarSaida } from '../sair-rodada.js';
 import { reacao } from '../motor/clau-falas.js';
 import { figurinhaNova } from '../motor/figurinhas.js';
+import { botaoAnterior, htmlRever } from '../rever-anterior.js';
 
 
 // As sorteadas usam a semente da rodada: ao voltar para a rodada, os números são os mesmos.
@@ -99,13 +100,16 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
           <div class="area-resposta"></div>
         </article>
         <div class="retorno" aria-live="polite"></div>
+        ${botaoAnterior(rodada)}
       </section>`;
     ligarSaida(app.tela, () => rodada.i > 0);
+    app.tela.querySelector('[data-anterior]')?.addEventListener('click', () => rever(rodada.i - 1));
     montarQuestao(q, app.tela.querySelector('.area-resposta'), (resposta, marcar) => {
       const certa = correta(q, resposta);
       marcar(certa);
       registrarResposta(app.estado, q, aid, certa, hoje());
       if (certa) rodada.acertos++;
+      (rodada.res ||= [])[rodada.i] = { certa, pq: certa ? '' : porqueErrou(q, resposta) };
       rodada.errosSeg = certa ? 0 : (rodada.errosSeg || 0) + 1;
       rodada.i++;
       gravarRodada(rodada);
@@ -132,6 +136,16 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
       <button class="btn grande proxima" type="button">${rodada.i >= rodada.itens.length ? 'Ver resultado 🏁' : 'Próxima →'}</button></div>`;
     el.querySelector('.proxima').addEventListener('click', () => { desenhar(); window.scrollTo({ top: 0 }); });
     el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+
+  // "← Anterior": só leitura das questões já respondidas.
+  const rever = (k) => {
+    calar();
+    const { q } = mapa.get(rodada.itens[k].id);
+    app.tela.querySelector('.pratica').innerHTML = htmlRever(rodada, k, q);
+    app.tela.querySelector('[data-anterior]')?.addEventListener('click', () => rever(k - 1));
+    app.tela.querySelector('[data-voltar]').addEventListener('click', () => { desenhar(); window.scrollTo({ top: 0 }); });
+    window.scrollTo({ top: 0 });
   };
 
   desenhar();

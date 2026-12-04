@@ -40,6 +40,7 @@ _Atualizado em 04/12._
 | 6 | Recursos na ordem das provas: Reveja, cartões, jogos rápidos, memória, missão do dia | ✅ feito (04/12) | Opus |
 | 7 | Desafio contra o relógio, atividades em casa, planilhas das notas e editor de questões do professor | ✅ feito (04/12) | Opus |
 | 8 | Plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas | ✅ feito (04/12) | Opus |
+| 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)

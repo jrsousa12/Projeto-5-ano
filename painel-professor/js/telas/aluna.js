@@ -48,7 +48,8 @@ function listaHabilidades(r) {
 
 // Recordes dos desafios contra o relógio e atividades de casa feitas (relatórios novos trazem k e f).
 function extras(r, aj) {
-  const rec = listaMaterias().filter((m) => r.k?.[`desafio-${m.id}`] !== undefined).map((m) => `<li>🏁 ${m.icone} ${esc(m.nome)}: <b>${r.k[`desafio-${m.id}`]}</b> acertos em 90 s</li>`);
+  const rec = [['desafio', '🏁', 'acertos em 90 s'], ['mitos', '🤔', 'acertos no Mitos ou verdades (60 s)']].flatMap(([modo, ic, txt]) =>
+    listaMaterias().filter((m) => r.k?.[`${modo}-${m.id}`] !== undefined).map((m) => `<li>${ic} ${m.icone} ${esc(m.nome)}: <b>${r.k[`${modo}-${m.id}`]}</b> ${txt}</li>`));
   const feitas = new Set(r.f || []);
   const casa = listaAtividades().filter((x) => feitas.has(x.id)).map((x) => `<li>🏠 ${esc(x.titulo)} <small>(${esc(x.habilidade)})</small></li>`);
   return `<h2 class="titulo-secao">🏁 Desafios e 🏠 atividades de casa</h2>

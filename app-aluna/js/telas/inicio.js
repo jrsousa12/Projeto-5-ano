@@ -1,15 +1,25 @@
 // Tela inicial: boas-vindas, contagem para a prova, revisar hoje, continuar e cartões das matérias.
-import { esc } from '../util/html.js';
+import { esc, md } from '../util/html.js';
 import { hoje, diasEntre, dataBonita, sequenciaDias } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { saudacao } from '../motor/clau-falas.js';
-import { listaMaterias, proximaProva, disponivel } from '../conteudo.js';
+import { listaMaterias, proximaProva, disponivel, assunto } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
 import { cartaoMissao } from '../missao-cartao.js';
 import { situacaoVespera } from '../motor/vespera.js';
+import { curiosidadeDoDia } from '../motor/curiosidade.js';
+
+// Curiosidade do dia (fato da próxima prova): carrega depois, sem atrasar a tela.
+async function mostrarCuriosidade(el) {
+  const c = await curiosidadeDoDia(proximaProva(hoje()), hoje(), assuntosDaProva, assunto).catch(() => null);
+  if (!c || !el.isConnected) return;
+  el.innerHTML = `<div class="cartao curiosidade" style="border-left-color:var(--${c.materia.id})">💡 <strong>Você sabia?</strong>
+    <p>${md(c.texto)}</p>${c.extra ? `<small>${md(c.extra)}</small>` : ''}
+    <a class="link-curiosidade" href="#assunto/${c.aid}">${c.materia.icone} Estudar este assunto →</a></div>`;
+}
 
 export function telaBoasVindas(app) {
   app.tela.innerHTML = `<section class="boasvindas">
@@ -83,6 +93,7 @@ export function telaInicio(app) {
     ${clauFala(app.momento ? `${saud.texto}<br><small class="fala-momento">${app.momento.fala}</small>` : saud.texto, saud.exp)}
     ${tarefa}
     ${contagem(e)}
+    <div class="curiosidade-dia"></div>
     ${cartaoMissao(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
@@ -90,4 +101,5 @@ export function telaInicio(app) {
     <div class="grade-materias">${cartoes}</div>
     ${assuntosDaProva('geral').length ? `<a class="cartao simulado-geral" href="#simulado/geral">📝 <strong>Simulado geral</strong><br>
     <span>20 questões de todas as matérias da prova</span></a>` : ''}</section>`;
+  mostrarCuriosidade(app.tela.querySelector('.curiosidade-dia'));
 }

@@ -14,6 +14,7 @@ if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const ler = (c) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/${c}.json`, import.meta.url)));
 const RETOS = ler('portugues/lp-pronomes-retos');
 const HIST = ler('historia/hi-constituicao');
+const MATERIAS = ler('materias');
 const TIPO = new Map(TONICAS.map(lerTonica).map((t) => [t.palavra, t.tipo]));
 
 let falhas = 0;
@@ -58,6 +59,28 @@ try {
     }
   }
   conferir(viu, 'ao errar, "📖 Reveja" abre o cartão da lição ali mesmo');
+
+  // ← Anterior: depois de responder, volta para ler a questão já respondida (só leitura) e retorna.
+  await p.locator('.retorno .proxima').click();
+  await p.waitForSelector('.area-resposta');
+  await p.locator('[data-anterior]').click();
+  await p.waitForSelector('.rever');
+  const leitura = await p.locator('.pratica').innerText();
+  conferir(leitura.includes('Revendo a questão') && leitura.includes('Esta você errou') && leitura.includes('Resposta certa'), '"← Anterior" mostra a questão já respondida, com a correção');
+  await foto(p, '1b-anterior');
+  await p.locator('[data-voltar]').click();
+  conferir(await p.locator('.area-resposta').isVisible(), '"Voltar para a questão" retorna à questão atual');
+
+  // 🤔 Mitos ou verdades? (História): só V ou F do conteúdo, botões Verdade/Mito, 60 s.
+  await p.goto(url('jogo/mitos-historia'));
+  conferir((await p.locator('.jogo').innerText()).includes('60 segundos'), 'Mitos ou verdades: 60 segundos');
+  await p.getByRole('button', { name: '▶️ Começar' }).click();
+  await p.waitForSelector('.jogo-opcoes .opcao');
+  const botoes = await p.locator('.jogo-opcoes .opcao').allTextContents();
+  const frase = (await p.locator('.jogo-pergunta').innerText()).trim();
+  const vf = HIST.questoes.filter((x) => x.tipo === 'vf').map((x) => semMarcas(x.afirmacao).trim());
+  conferir(botoes.join('|') === 'Verdade|Mito' && vf.includes(frase), 'Mitos ou verdades usa as afirmações de V ou F, com os botões Verdade e Mito');
+  await foto(p, '1c-mitos');
   await p.evaluate(() => localStorage.removeItem('clau-rodada'));
 
   // Matéria: seção de jogos.
@@ -112,6 +135,13 @@ try {
   await p.waitForSelector('.missao');
   conferir(await p.locator('.passos-missao .feito').count() >= 2, 'missão marca cartões e jogo como feitos');
   await foto(p, '6-missao');
+  // 💡 Curiosidade do dia: aparece enquanto houver prova pela frente.
+  const hojeIso = new Date().toISOString().slice(0, 10);
+  const temProva = MATERIAS.materias.some((m) => m.prova && m.prova >= hojeIso);
+  if (temProva) {
+    await p.waitForSelector('.curiosidade', { timeout: 5000 }).catch(() => null);
+    conferir(await p.locator('.curiosidade').getByText('Você sabia?').isVisible(), 'curiosidade do dia da próxima prova na tela inicial');
+  }
   conferir(erros.length === 0, `sem erros no console${erros.length ? `: ${erros.slice(0, 3).join(' | ')}` : ''}`);
 } catch (err) {
   conferir(false, `parou com erro: ${err.message.split('\n')[0]}`);

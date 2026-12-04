@@ -95,3 +95,12 @@
 @media (max-width: 360px) { .escolhas-verbo { grid-template-columns: 1fr; } }
 .fatia:focus-visible { outline: none; stroke: var(--texto); stroke-width: 4; }
 .figurinha .frente img { width: 100%; max-width: 92px; aspect-ratio: 1; object-fit: contain; border-radius: 10px; background: #fff; }
+
+/* Curiosidade do dia (tela inicial) */
+.curiosidade p { margin: .4rem 0; color: var(--texto); }
+.curiosidade small { display: block; color: var(--suave); margin-bottom: .4rem; }
+.link-curiosidade { font-weight: 700; color: var(--destaque); }
+
+/* Botão "← Anterior" da prática (rever as já respondidas) */
+.btn-anterior { margin-top: .8rem; }
+.acoes-rever { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }

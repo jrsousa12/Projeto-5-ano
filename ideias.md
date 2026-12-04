@@ -23,7 +23,7 @@ Formato: **nome** (origem) — como funciona → como usaríamos aqui.
 - **Ciclos animados** (8A) — passo a passo de um ciclo → ciclo de vida (metamorfose do sapo/borboleta).
 - **Naturalistas** (8A) — retratos e curiosidades → "Quem escreveu a Constituição?" (personagens), cientistas.
 - **Cartas de espécies** (BIO) — coleção de cartas → coleção de cartas de animais (Ciências) ganhas ao acertar.
-- **Mitos ou Verdades** (BIO) — V ou F com explicação → todas as matérias ("Morcego é ave?").
+- **Mitos ou Verdades** (BIO) — V ou F com explicação → todas as matérias ("Morcego é ave?"). ✅ feito (04/12): `#jogo/mitos-<matéria>`.
 - **Ligar pares** (BIO) — ligar colunas → pronome ↔ tratamento; clima ↔ região.
 - **Qual bioma?** (BIO) — pistas até adivinhar → **"Qual clima?"** (Geografia) e "Qual animal?" (Ciências).
 - **Sequência** (BIO) — ordenar etapas → ordenar etapas de resolução de uma conta.

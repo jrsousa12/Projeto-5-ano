@@ -16,6 +16,7 @@ function jogosHtml(m) {
   const animais = m.id === 'ciencias' && ['ci-vertebrados', 'ci-invertebrados'].some(disponivel) ? ['<a class="btn jogo-btn" href="#memoria/animais">🧩 Memória dos animais</a>'] : [];
   return `<h2 class="titulo-secao">🎮 Jogos e cartões</h2><div class="grade-jogos">
     <a class="btn jogo-btn desafio-btn" href="#jogo/desafio-${m.id}">🏁 Desafio contra o relógio</a>
+    <a class="btn jogo-btn mitos-btn" href="#jogo/mitos-${m.id}">🤔 Mitos ou verdades?</a>
     ${atividadesDaMateria(listaAtividades(), m.id, disponivel).length ? `<a class="btn jogo-btn casa-btn" href="#casa/${m.id}">🏠 Atividades em casa</a>` : ''}
     <a class="btn jogo-btn" href="#cartoes/${m.id}">🃏 Cartões de revisão</a>
     <a class="btn jogo-btn" href="#memoria/${m.id}">🧩 Jogo da Memória</a>${[...extrasDaMateria(m.id), ...animais, ...rapidos].join('')}</div>`;
