@@ -16,6 +16,7 @@ const EXTRAS = {
     { href: '#pizza', texto: '🍕 Pizza das frações', precisa: ['ma-comparar-fracoes', 'ma-operacoes-fracoes'] },
     { href: '#loja', texto: '🛍️ Loja da porcentagem', precisa: ['ma-porcentagem'] },
     { href: '#ordem/fracoes', texto: '🚂 Trem das frações', precisa: ['ma-comparar-fracoes'] },
+    { href: '#mercadinho', texto: '🛒 Mercadinho da Clau', precisa: ['ma-quatro-operacoes'] },
   ],
   historia: [{ href: '#ordem/fatos', texto: '📜 Ordem dos fatos', precisa: ['hi-constituicao'] }],
   geografia: [{ href: '#climas', texto: '🗺️ Mapa dos climas', precisa: ['ge-climas-brasil'] },

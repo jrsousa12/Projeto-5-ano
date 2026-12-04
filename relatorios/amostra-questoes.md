@@ -4,22 +4,21 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q23** (lacuna, EF05LP05, nível 1) Completando o quadro de formas nominais: do verbo **andaremos**, o infinitivo é andar e o gerúndio é ___.
-- ✅ andando
-- ◻️ andado — _A forma 'andado' termina em -do e corresponde ao particípio, enquanto o gerúndio termina em -ndo (andando)._
-- ◻️ andou — _A forma 'andou' está no pretérito perfeito do indicativo, e não no gerúndio._
-- **Explicação:** Nos verbos da **1ª conjugação**, o **gerúndio** troca o -r final do infinitivo por **-ndo**: de andar, formamos **andando**.
+**lp-verbos-1conj-q24** (multipla, EF05LP05, nível 1) Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?
+- ✅ Presente.
+- ◻️ Pretérito perfeito. — _No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual._
+- ◻️ Futuro do presente. — _No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'._
+- ◻️ Pretérito imperfeito. — _No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'._
+- **Explicação:** O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.
 
-**lp-verbos-1conj-q21** (multipla, EF05LP05, nível 1) Na frase 'O medo **aumenta** na escura escada', qual é o infinitivo do verbo destacado?
-- ✅ aumentar
-- ◻️ aumentando — _A forma 'aumentando' está no gerúndio (terminada em -ndo), enquanto o infinitivo termina em -ar: aumentar._
-- ◻️ aumentou — _A forma 'aumentou' está conjugada no passado (pretérito perfeito), e não no infinitivo._
-- ◻️ aumente — _A forma 'aumente' está conjugada no subjuntivo ou imperativo, não sendo o nome original do verbo._
-- **Explicação:** Para achar o **infinitivo** de um verbo da 1ª conjugação, voltamos à sua forma original terminada em **-ar**: de 'aumenta', temos **aumentar**.
+**lp-verbos-1conj-q36** (lacuna, EF06LP04, nível 2) Para transformar 'Corta o papel com cuidado!' em **imperativo negativo** para 'tu', dizemos: 'Não ___ o papel com pressa!'
+- ✅ cortes
+- ◻️ corta — _No imperativo negativo com 'tu', não usamos 'corta' (que é do afirmativo); usamos 'não cortes'._
+- ◻️ cortou — _A forma 'cortou' está no passado do indicativo, não servindo para dar uma proibição no imperativo._
+- **Explicação:** No **imperativo negativo**, o verbo da 1ª conjugação troca o -a por **-e**: com 'tu', fica **não cortes**; com 'você', fica **não corte**.
 
-**lp-verbos-1conj-q37** (multipla, EF05LP05, nível 3) Analisando as terminações do verbo **cantar** no modo indicativo, qual opção relaciona corretamente a forma verbal ao seu tempo?
-- ✅ cantaria — futuro do pretérito
-- ◻️ cantava — pretérito perfeito — _A terminação -ava em 'cantava' marca o pretérito imperfeito, enquanto o pretérito perfeito é 'cantou'._
-- ◻️ cantará — pretérito mais-que-perfeito — _A terminação -ará em 'cantará' marca o futuro do presente, e não o pretérito mais-que-perfeito (cantara)._
-- ◻️ cantou — futuro do presente — _A terminação -ou em 'cantou' marca o pretérito perfeito (passado), e não o futuro do presente._
-- **Explicação:** Nos verbos da 1ª conjugação, **-aria** marca o **futuro do pretérito** (cantaria), **-ava** o pretérito imperfeito, **-ou** o pretérito perfeito e **-ará** o futuro do presente.
+**lp-verbos-1conj-q32** (lacuna, EF05LP05, nível 2) Passando a frase 'Nós cortamos as frutas do lanche' para o **futuro do presente**, ela fica: 'Nós ___ as frutas do lanche.'
+- ✅ cortaremos
+- ◻️ cortávamos — _A forma 'cortávamos' está no pretérito imperfeito (passado), enquanto a frase pede o futuro do presente (cortaremos)._
+- ◻️ cortaríamos — _A forma 'cortaríamos' está no futuro do pretérito (terminação -íamos), e não no futuro do presente (-emos)._
+- **Explicação:** Com **nós**, o **futuro do presente** dos verbos em -ar recebe a terminação **-aremos**: **cortaremos**.

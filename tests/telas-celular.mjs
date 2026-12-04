@@ -113,7 +113,7 @@ try {
   // Recursos do lote dos 8 (04/12).
   for (const [rota, sel] of [['vespera/portugues', '.passos-vespera'], ['resumao/portugues', '.cartao-resumo'], ['sujeito', '.frase-caca'],
     ['conjugador', '.tabela-verbo tr'], ['album', '.grade-album'], ['colorir', '.grade-premios'], ['pizza', '.pizza'], ['loja', '.etiqueta'],
-    ['climas', '.mapa-brasil'], ['climas/quiz', '.mapa-brasil']]) { await abrir(rota, sel); await conferir(rota); }
+    ['climas', '.mapa-brasil'], ['climas/quiz', '.mapa-brasil'], ['mercadinho', '.merc-lista']]) { await abrir(rota, sel); await conferir(rota); }
   // Relâmpago de verdade (questões escritas + sorteadas, "Reveja" e "porquê"), errando de propósito.
   for (const m of MATERIAS.filter((x) => x.prova)) {
     await abrir(`relampago/${m.id}`, '.area-resposta');

@@ -28,6 +28,10 @@
   --amarelo-texto: #8a6d00;
   --estrela-vazia: #ddd6c6;
   --pauta: rgba(47, 128, 209, .06);
+  --cedula: #b9e3c6;             /* Mercadinho: cédulas e moedas */
+  --cedula-texto: #1e3d2a;
+  --moeda: #f1d27a;
+  --moeda-texto: #5a4300;
 
   --escala: 1;
   --raio: 18px;

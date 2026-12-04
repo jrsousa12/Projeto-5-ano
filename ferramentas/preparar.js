@@ -44,6 +44,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste do desafio, casa, ed
 if (!process.argv.includes('--sem-navegador')) rodar('Teste de usabilidade (sair da rodada, backup, foco)', 'node tests/usabilidade.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste dos recursos novos (véspera, sujeito, conjugador, álbum, colorir, pizza, loja, climas)', 'node tests/extras.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do lote das 11 ideias (jogos de pistas e seguintes)', 'node tests/ideias.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste do Mercadinho da Clau (total e troco)', 'node tests/mercadinho.mjs');
 
 console.log(falhou ? 'FALHOU' : 'TUDO OK');
 process.exit(falhou ? 1 : 0);

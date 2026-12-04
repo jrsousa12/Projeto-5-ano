@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática)
+- Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas

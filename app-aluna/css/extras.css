@@ -155,3 +155,21 @@
 .esc-espaco { font-weight: 800; letter-spacing: .08em; margin-left: .3rem; }
 .esc-aviso { min-height: 1.4em; text-align: center; color: var(--suave); }
 @media (max-width: 360px) { .esc-letra { height: 2.6rem; font-size: 1.25rem; } }
+
+/* Mercadinho da Clau (#mercadinho): lista de compras, total e troco com cédulas e moedas */
+.merc-lista { list-style: none; padding: 0; margin: .4rem 0 .8rem; display: grid; gap: .35rem; }
+.merc-lista li { display: flex; align-items: center; gap: .5rem; background: var(--papel); border: 2px dashed var(--cor); border-radius: 12px; padding: .4rem .6rem; }
+.merc-emoji { font-size: 1.8rem; }
+.merc-preco { margin-left: auto; font-weight: 800; white-space: nowrap; }
+.merc-troco:not(:empty) { margin-top: 1rem; }
+.merc-dinheiro, .merc-bandeja { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.merc-bandeja { min-height: 4rem; margin: .6rem 0 .2rem; padding: .5rem; border: 3px dashed var(--linha); border-radius: var(--raio); background: var(--bege); align-items: center; }
+.merc-bandeja.certa { border-color: var(--ok); background: var(--ok-fundo); }
+.merc-bandeja.errada { border-color: var(--erro); background: var(--erro-fundo); }
+.merc-vazia { color: var(--suave); font-size: .9rem; text-align: center; }
+.dinheiro { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; font: inherit; font-weight: 800; font-size: 1.1rem;
+  line-height: 1; cursor: pointer; color: var(--cedula-texto); border: 2px solid rgba(0, 0, 0, .25); }
+.dinheiro small { font-size: .55rem; font-weight: 700; }
+.dinheiro.cedula { width: 4.2rem; height: 2.5rem; border-radius: 6px; background: var(--cedula); }
+.dinheiro.moeda { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--moeda); color: var(--moeda-texto); }
+.dinheiro:disabled { cursor: default; opacity: .7; }

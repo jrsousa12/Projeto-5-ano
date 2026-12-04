@@ -2,11 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Difícil 10/12 — Mercadinho: comprar e calcular o troco (Matemática)**
+**Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática)**
 - Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
-
-### Depois, nesta ordem
-2. Difícil 11/12 — Medidas interativas: régua, balança, jarra, termômetro e relógio (Matemática) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

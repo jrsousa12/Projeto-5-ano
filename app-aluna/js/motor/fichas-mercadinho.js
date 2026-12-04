@@ -1,0 +1,20 @@
+// Ficha do Mercadinho (EF05MA07, EF05MA08): produtos e preços possíveis em CENTAVOS (sempre múltiplos de 5,
+// para o troco caber nas moedas). Calibrar aqui: trocar produtos e preços sem mexer no motor.
+export const PRODUTOS_MERCADINHO = [
+  { emoji: '🍞', nome: 'Pão', precos: [50, 60, 75] },
+  { emoji: '🥛', nome: 'Leite', precos: [450, 520, 590] },
+  { emoji: '🍎', nome: 'Maçã', precos: [125, 150, 180] },
+  { emoji: '🍌', nome: 'Banana', precos: [90, 110, 135] },
+  { emoji: '🧃', nome: 'Suco', precos: [275, 350, 375] },
+  { emoji: '🍫', nome: 'Chocolate', precos: [390, 550, 625] },
+  { emoji: '🥚', nome: 'Dúzia de ovos', precos: [890, 980, 1050] },
+  { emoji: '🧀', nome: 'Queijo', precos: [1240, 1575] },
+  { emoji: '🍪', nome: 'Biscoito', precos: [285, 320, 410] },
+  { emoji: '🍚', nome: 'Arroz', precos: [690, 785] },
+  { emoji: '🍉', nome: 'Melancia', precos: [800, 1250] },
+  { emoji: '✏️', nome: 'Lápis', precos: [150, 175, 225] },
+  { emoji: '📒', nome: 'Caderno', precos: [1290, 1450] },
+  { emoji: '🧼', nome: 'Sabonete', precos: [245, 310] },
+  { emoji: '🍦', nome: 'Sorvete', precos: [600, 725, 850] },
+  { emoji: '🥕', nome: 'Cenoura', precos: [35, 45, 60] },
+];

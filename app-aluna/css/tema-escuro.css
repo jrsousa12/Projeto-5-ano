@@ -20,6 +20,10 @@
   --amarelo-texto: #f3d77a;
   --estrela-vazia: #4a5070;
   --pauta: rgba(169, 184, 240, .04);
+  --cedula: #3d6b4c;
+  --cedula-texto: #e2f5e8;
+  --moeda: #8a7330;
+  --moeda-texto: #fff3cf;
   --sombra: 0 3px 0 rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .25);
 }
 /* Texto na cor da matéria: um pouco mais claro para ler bem no fundo escuro. */

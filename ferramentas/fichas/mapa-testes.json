@@ -11,7 +11,8 @@
     "recursos": "node tests/recursos.mjs",
     "usabilidade": "node tests/usabilidade.mjs",
     "extras": "node tests/extras.mjs",
-    "ideias": "node tests/ideias.mjs"
+    "ideias": "node tests/ideias.mjs",
+    "mercadinho": "node tests/mercadinho.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -31,10 +32,11 @@
     { "padrao": "tests/usabilidade.mjs", "testes": ["usabilidade"] },
     { "padrao": "tests/extras.mjs", "testes": ["extras"] },
     { "padrao": "tests/ideias.mjs", "testes": ["ideias"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias"] },
+    { "padrao": "tests/mercadinho.mjs", "testes": ["mercadinho"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho"] },
     { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho"] },
     { "padrao": "painel-professor/**", "testes": ["painel", "recursos"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]
