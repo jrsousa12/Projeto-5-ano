@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Dono testar de novo no celular (relâmpago de Português e missão do dia) e dizer se ficou bom
+- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

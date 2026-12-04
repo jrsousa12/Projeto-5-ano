@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: ffb47bb -->
+<!-- ultimo-commit: f5323a5 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -97,6 +97,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Relâmpago ainda vazando no celular do dono: nos testes (390, 352 e 320 px, letra até Enorme) nada vaza com a versão nova; provável cópia antiga guardada no celular. O app agora sempre confere com o servidor se o arquivo mudou (sw.js: cache no-cache); varredura de celular passa também pelo relâmpago real de cada matéria, errando cada questão
 - 📦 `33e1693` Registra no histórico o commit das correções do celular
 - 📦 `ffb47bb` App sempre confere arquivos novos (sem cópia velha no celular) e varredura do relâmpago real no celular
+- ✅ Resolvido: Dono testar de novo no celular (relâmpago de Português e missão do dia) e dizer se ficou bom — Dono testou de novo no celular: relâmpago e missão do dia resolvidos
+- 📦 `f5323a5` Registra no histórico o commit do service worker
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
