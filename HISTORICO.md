@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: efe6a6a -->
+<!-- ultimo-commit: 079b919 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -108,6 +108,14 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `96d2655` Painel do professor como aplicativo instalável (funciona sem internet) e botão para colar o link do relatório
 - 🔧 Tema escuro no app da aluna: Perfil → Tema (claro, escuro ou igual ao aparelho); cores fixas do CSS viraram variáveis
 - 📦 `efe6a6a` Registra no histórico o commit do painel instalável
+- 👍 Aprovado pelo dono: ma-medidas
+- 👍 Aprovado pelo dono: ma-porcentagem
+- 👍 Aprovado pelo dono: ma-quatro-operacoes
+- 👍 Aprovado pelo dono: lp-verbos-1conj
+- 👍 Aprovado pelo dono: lp-verbos-2conj
+- 👍 Aprovado pelo dono: lp-verbos-3conj
+- 🔧 Aprovadas 120 questões novas (ma-medidas, ma-porcentagem, ma-quatro-operacoes, lp-verbos-1/2/3conj); 4 textos de Matemática reescritos para o conferidor de contas
+- 📦 `079b919` Tema escuro no app da aluna (Perfil → Tema: claro, escuro ou igual ao aparelho)
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem

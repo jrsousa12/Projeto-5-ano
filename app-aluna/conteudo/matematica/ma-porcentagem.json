@@ -416,8 +416,7 @@
         "Três quartos (3/4) correspondem a 75%, que é o triplo de 25%."
       ],
       "explicacao": "Como 100% dividido por 4 dá 25%, a porcentagem **25%** representa a **quarta parte** (**1/4**) de um inteiro.",
-      "dica": "Pense em quantas vezes 25 cabe dentro de 100.",
-      "nova": true
+      "dica": "Pense em quantas vezes 25 cabe dentro de 100."
     },
     {
       "id": "ma-porcentagem-q22",
@@ -427,8 +426,7 @@
       "afirmacao": "A porcentagem **10%** equivale à décima parte (**1/10**) de uma quantidade.",
       "resposta": true,
       "explicacao": "Dividindo um inteiro (**100%**) em 10 partes iguais, cada parte vale **10%**, ou seja, **1/10**.",
-      "dica": "Divida 100 por 10 para conferir.",
-      "nova": true
+      "dica": "Divida 100 por 10 para conferir."
     },
     {
       "id": "ma-porcentagem-q23",
@@ -446,8 +444,7 @@
         "Quatro quartos (4/4) formam o inteiro completo (100%), e não 75%."
       ],
       "explicacao": "Como cada quarto vale 25%, juntar **três quartos** (25% + 25% + 25%) forma **75%**.",
-      "dica": "Observe o numerador da fração 3/4.",
-      "nova": true
+      "dica": "Observe o numerador da fração 3/4."
     },
     {
       "id": "ma-porcentagem-q24",
@@ -467,8 +464,7 @@
         "A porcentagem 50% indica a metade do total, e não o número 50 subtraído ou copiado."
       ],
       "explicacao": "Como **50%** representa a **metade**, calculamos 60 ÷ 2 = **30 figurinhas**.",
-      "dica": "Calcule a metade de 60.",
-      "nova": true
+      "dica": "Calcule a metade de 60."
     },
     {
       "id": "ma-porcentagem-q25",
@@ -478,8 +474,7 @@
       "afirmacao": "Para calcular **10%** de 230 reais, basta dividir 230 por 10, obtendo 23 reais.",
       "resposta": true,
       "explicacao": "Como **10%** é a décima parte (**1/10**), dividir por 10 dá o resultado direto: 230 ÷ 10 = **23 reais**.",
-      "dica": "Lembre-se de que 10% é a décima parte.",
-      "nova": true
+      "dica": "Lembre-se de que 10% é a décima parte."
     },
     {
       "id": "ma-porcentagem-q26",
@@ -497,8 +492,7 @@
         "O número 4 é o divisor usado para achar a quarta parte, não o resultado de 32 ÷ 4."
       ],
       "explicacao": "Para achar **25%** (quarta parte), dividimos o total por 4: 32 ÷ 4 = **8 alunas**.",
-      "dica": "Divida 32 em 4 grupos iguais.",
-      "nova": true
+      "dica": "Divida 32 em 4 grupos iguais."
     },
     {
       "id": "ma-porcentagem-q27",
@@ -508,8 +502,7 @@
       "afirmacao": "Se **100%** de uma caixa tem 45 lápis de cor, então **100%** dessa caixa tem 100 lápis.",
       "resposta": false,
       "explicacao": "A porcentagem **100%** significa o **inteiro completo** da quantidade dada; se a caixa inteira tem 45 lápis, **100%** dela são **45 lápis**.",
-      "dica": "Pense no significado de 100% como o todo de qualquer quantidade.",
-      "nova": true
+      "dica": "Pense no significado de 100% como o todo de qualquer quantidade."
     },
     {
       "id": "ma-porcentagem-q28",
@@ -529,8 +522,7 @@
         "A fração 3/4 corresponde a 75% (três quartos), e não à metade."
       ],
       "explicacao": "A porcentagem **50%** representa exatamente a **metade** de um inteiro, escrita como **1/2**.",
-      "dica": "Lembre-se da fração que representa a metade.",
-      "nova": true
+      "dica": "Lembre-se da fração que representa a metade."
     },
     {
       "id": "ma-porcentagem-q29",
@@ -557,8 +549,7 @@
         ]
       ],
       "explicacao": "Calculando sobre 80: **10%** = 80 ÷ 10 = **8**; **25%** = 80 ÷ 4 = **20**; **50%** = 80 ÷ 2 = **40**; **75%** = 3 × 20 = **60**.",
-      "dica": "Ache primeiro a quarta parte (25%) e multiplique por 3 para obter 75%.",
-      "nova": true
+      "dica": "Ache primeiro a quarta parte (25%) e multiplique por 3 para obter 75%."
     },
     {
       "id": "ma-porcentagem-q30",
@@ -578,8 +569,7 @@
         "O valor R$ 60,00 seria o preço com 50% de desconto (metade), e não com 25%."
       ],
       "explicacao": "Primeiro achamos o desconto de **25%**: 120 ÷ 4 = **R$ 30,00**. Depois subtraímos do preço: 120 − 30 = **R$ 90,00**.",
-      "dica": "Calcule 25% de 120 e tire esse valor do preço total.",
-      "nova": true
+      "dica": "Calcule 25% de 120 e tire esse valor do preço total."
     },
     {
       "id": "ma-porcentagem-q31",
@@ -589,8 +579,7 @@
       "afirmacao": "Para calcular **75%** de 40, podemos achar primeiro **25%** de 40 (que é 10) e multiplicar esse resultado por 3, obtendo 30.",
       "resposta": true,
       "explicacao": "Como **75% = 3/4** (três vezes **25%**), achamos a quarta parte (40 ÷ 4 = 10) e multiplicamos por 3: 3 × 10 = **30**.",
-      "dica": "Pense que 75% é o mesmo que 25% + 25% + 25%.",
-      "nova": true
+      "dica": "Pense que 75% é o mesmo que 25% + 25% + 25%."
     },
     {
       "id": "ma-porcentagem-q32",
@@ -608,8 +597,7 @@
         "O valor R$ 12,50 corresponde a 25% de R$ 50,00 (a quarta parte), e não à metade."
       ],
       "explicacao": "Como **50%** é a metade, Camila gastou 50 ÷ 2 = R$ 25,00 e sobrou a outra metade: **R$ 25,00**.",
-      "dica": "Calcule a metade de 50 reais.",
-      "nova": true
+      "dica": "Calcule a metade de 50 reais."
     },
     {
       "id": "ma-porcentagem-q33",
@@ -629,8 +617,7 @@
         "O valor 75 corresponde a 25% (quarta parte) de 300, e não a 10%."
       ],
       "explicacao": "Para calcular **10%**, dividimos o total por 10: 300 ÷ 10 = **30 livros**.",
-      "dica": "Divida 300 por 10.",
-      "nova": true
+      "dica": "Divida 300 por 10."
     },
     {
       "id": "ma-porcentagem-q34",
@@ -657,8 +644,7 @@
         ]
       ],
       "explicacao": "Cada porcentagem conhecida se liga a uma divisão simples: **10%** (÷ 10), **25%** (÷ 4), **50%** (÷ 2) e **100%** (o todo).",
-      "dica": "Relacione cada fração (1/10, 1/4, 1/2 e 1) com a divisão correspondente.",
-      "nova": true
+      "dica": "Relacione cada fração (1/10, 1/4, 1/2 e 1) com a divisão correspondente."
     },
     {
       "id": "ma-porcentagem-q35",
@@ -668,8 +654,7 @@
       "afirmacao": "Juntar **50%** de uma pizza com **25%** da mesma pizza resulta em **100%** da pizza inteira.",
       "resposta": false,
       "explicacao": "Somando **50% + 25%**, obtemos **75%** (três quartos) da pizza; ainda faltam **25%** para completar **100%**.",
-      "dica": "Some 50 + 25 e compare com 100.",
-      "nova": true
+      "dica": "Some 50 + 25 e compare com 100."
     },
     {
       "id": "ma-porcentagem-q36",
@@ -687,8 +672,7 @@
         "Subtrair 10 direto de 400 dá 390, mas 10% de 400 vale R$ 40,00, deixando R$ 360,00."
       ],
       "explicacao": "Calculamos **10%** de 400: 400 ÷ 10 = **R$ 40,00** de desconto. Subtraindo: 400 − 40 = **R$ 360,00**.",
-      "dica": "Ache 10% de 400 e subtraia do valor da bicicleta.",
-      "nova": true
+      "dica": "Ache 10% de 400 e subtraia do valor da bicicleta."
     },
     {
       "id": "ma-porcentagem-q37",
@@ -708,8 +692,7 @@
         "O número 150 considera apenas os 25% dados à irmã (200 − 50), esquecendo os 10% dados à amiga."
       ],
       "explicacao": "Mariana deu **25%** de 200 = **50 adesivos** e **10%** de 200 = **20 adesivos**, totalizando 70 dados. Sobraram 200 − 70 = **130 adesivos**.",
-      "dica": "Calcule 25% de 200 e 10% de 200 separadamente e tire os dois valores de 200.",
-      "nova": true
+      "dica": "Calcule 25% de 200 e 10% de 200 separadamente e tire os dois valores de 200."
     },
     {
       "id": "ma-porcentagem-q38",
@@ -719,8 +702,7 @@
       "afirmacao": "Em um álbum de **60 figurinhas**, completar **75%** significa ter colado **45 figurinhas**, faltando apenas **15 figurinhas** para chegar a **100%**.",
       "resposta": true,
       "explicacao": "A quarta parte (**25%**) de 60 é 15. Assim, **75%** (3 × 15) são **45 figurinhas**, e faltam **25%** (**15 figurinhas**) para completar 60.",
-      "dica": "Divida 60 por 4 para descobrir quanto vale cada 25%.",
-      "nova": true
+      "dica": "Divida 60 por 4 para descobrir quanto vale cada 25%."
     },
     {
       "id": "ma-porcentagem-q39",
@@ -735,8 +717,7 @@
         "75% de 80"
       ],
       "explicacao": "Calculando cada expressão: **10% de 200 = 20**, **25% de 100 = 25**, **50% de 80 = 40** e **75% de 80 = 60**. Na ordem crescente: 20, 25, 40, 60.",
-      "dica": "Calcule o resultado numérico de cada item antes de ordenar.",
-      "nova": true
+      "dica": "Calcule o resultado numérico de cada item antes de ordenar."
     },
     {
       "id": "ma-porcentagem-q40",
@@ -763,8 +744,7 @@
         ]
       ],
       "explicacao": "Subtraindo cada desconto do preço original: 100 − 25 = **R$ 75,00**; 200 − 100 = **R$ 100,00**; 80 − 60 = **R$ 20,00**; 50 − 5 = **R$ 45,00**.",
-      "dica": "Calcule o valor do desconto primeiro e depois subtraia do preço cheio.",
-      "nova": true
+      "dica": "Calcule o valor do desconto primeiro e depois subtraia do preço cheio."
     }
   ]
 }

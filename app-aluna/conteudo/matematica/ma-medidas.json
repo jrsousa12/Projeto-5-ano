@@ -418,13 +418,12 @@
         "20h30"
       ],
       "porque": [
-        "Somar apenas 30 minutos levaria a 20h00, mas o 1º tempo dura 45 minutos (30 min até 20h00 mais 15 min = 20h15).",
+        "Somar apenas 30 minutos levaria a 20h00, mas o 1º tempo dura 45 minutos: ainda faltam 15 minutos depois das 20h00, e o horário final é 20h15.",
         "Não escrevemos 19h75 porque 60 minutos formam 1 hora; assim, 75 minutos equivalem a 1 hora e 15 minutos, dando 20h15.",
         "O horário 20h30 é quando começa o 2º tempo, depois de somar os 15 minutos de intervalo."
       ],
       "explicacao": "De **19h30** até 20h00 passam 30 minutos; somando os outros 15 minutos dos 45 minutos do 1º tempo, chegamos a **20h15**.",
-      "dica": "Some 30 minutos para chegar às 20h e depois acrescente os 15 minutos restantes.",
-      "nova": true
+      "dica": "Some 30 minutos para chegar às 20h e depois acrescente os 15 minutos restantes."
     },
     {
       "id": "ma-medidas-q22",
@@ -434,8 +433,7 @@
       "afirmacao": "Sabendo que 1 L = 1 000 mL, um quarto de litro (1/4 L) equivale a 250 mL.",
       "resposta": true,
       "explicacao": "Dividindo **1 000 mL** em 4 partes iguais, cada parte tem **250 mL** (4 × 250 mL = 1 000 mL = 1 L).",
-      "dica": "Pense na metade de meio litro (500 mL).",
-      "nova": true
+      "dica": "Pense na metade de meio litro (500 mL)."
     },
     {
       "id": "ma-medidas-q23",
@@ -453,8 +451,7 @@
         "O símbolo mL indica mililitro (medida de capacidade), e não grau Celsius (°C)."
       ],
       "explicacao": "Indicamos **1 grau Celsius** por **1 °C**; portanto, 31 graus Celsius escreve-se **31 °C**.",
-      "dica": "Lembre-se da bolinha de grau seguida da letra C maiúscula.",
-      "nova": true
+      "dica": "Lembre-se da bolinha de grau seguida da letra C maiúscula."
     },
     {
       "id": "ma-medidas-q24",
@@ -474,8 +471,7 @@
         "Uma tonelada (1 t) equivale a 1 000 kg, enquanto 1 000 g equivalem a 1 kg."
       ],
       "explicacao": "Somando **400 g + 600 g**, obtemos **1 000 g**, que corresponde exatamente a **1 kg**.",
-      "dica": "Lembre-se de que 1 000 gramas formam 1 quilograma.",
-      "nova": true
+      "dica": "Lembre-se de que 1 000 gramas formam 1 quilograma."
     },
     {
       "id": "ma-medidas-q25",
@@ -485,8 +481,7 @@
       "afirmacao": "Meia tonelada (1/2 t) corresponde a 50 quilogramas (50 kg).",
       "resposta": false,
       "explicacao": "Como **1 t = 1 000 kg**, a metade de 1 tonelada (**1/2 t**) equivale a **500 kg**, e não 50 kg.",
-      "dica": "Calcule a metade de 1 000 kg.",
-      "nova": true
+      "dica": "Calcule a metade de 1 000 kg."
     },
     {
       "id": "ma-medidas-q26",
@@ -504,8 +499,7 @@
         "O valor 10 mg é cem vezes menor que 1 g; a relação correta do quadro é 1 g = 1 000 mg."
       ],
       "explicacao": "De acordo com o quadro de medidas de massa do livro, **1 g = 1 000 mg**, **1 kg = 1 000 g** e **1 t = 1 000 kg**.",
-      "dica": "Observe o padrão de 1 000 no quadro de medidas de massa.",
-      "nova": true
+      "dica": "Observe o padrão de 1 000 no quadro de medidas de massa."
     },
     {
       "id": "ma-medidas-q27",
@@ -515,8 +509,7 @@
       "afirmacao": "Um curativo quadrado cujos lados medem 1 centímetro tem área igual a 1 cm².",
       "resposta": true,
       "explicacao": "O **centímetro quadrado** (**1 cm²**) é a unidade de medida de superfície correspondente à área de um quadrado de **1 cm** de lado.",
-      "dica": "Releia a definição de centímetro quadrado no quadro da página 189.",
-      "nova": true
+      "dica": "Releia a definição de centímetro quadrado no quadro da página 189."
     },
     {
       "id": "ma-medidas-q28",
@@ -536,8 +529,7 @@
         "O valor 4 garrafas corresponde a apenas 2 litros (2 000 mL ÷ 500 mL), e não a 20 litros."
       ],
       "explicacao": "Como **20 L = 20 000 mL** e cada garrafa leva **500 mL**, fazemos 20 000 ÷ 500 = **40 garrafas** (ou 2 garrafas por litro × 20 L).",
-      "dica": "Lembre-se de que 1 L enche duas garrafas de 500 mL.",
-      "nova": true
+      "dica": "Lembre-se de que 1 L enche duas garrafas de 500 mL."
     },
     {
       "id": "ma-medidas-q29",
@@ -564,8 +556,7 @@
         ]
       ],
       "explicacao": "Cada grandeza tem unidades próprias: **°C** para temperatura, **L/mL** para capacidade, **t/kg/g/mg** para massa e **cm²** para área.",
-      "dica": "Associe cada tipo de medida ao símbolo que aparece nos quadros do livro.",
-      "nova": true
+      "dica": "Associe cada tipo de medida ao símbolo que aparece nos quadros do livro."
     },
     {
       "id": "ma-medidas-q30",
@@ -585,8 +576,7 @@
         "O percurso dura 1h30 (19h + 1h30 = 20h30), e não 1h45."
       ],
       "explicacao": "Saindo às **19h** e levando **1h30**, Marcos chega às **20h30**, exatamente quando começa o 2º tempo.",
-      "dica": "Some 1 hora às 19h e depois acrescente 30 minutos.",
-      "nova": true
+      "dica": "Some 1 hora às 19h e depois acrescente 30 minutos."
     },
     {
       "id": "ma-medidas-q31",
@@ -596,8 +586,7 @@
       "afirmacao": "Uma jarra tem 2,5 L (2 500 mL) de leite. Se a família tomar a metade dessa quantidade, ainda vão sobrar 1 250 mL.",
       "resposta": true,
       "explicacao": "A metade de **2 500 mL** é **1 250 mL** (que equivale a 1 L e 250 mL).",
-      "dica": "Calcule a metade de 2 000 mL e a metade de 500 mL e junte os resultados.",
-      "nova": true
+      "dica": "Calcule a metade de 2 000 mL e a metade de 500 mL e junte os resultados."
     },
     {
       "id": "ma-medidas-q32",
@@ -615,8 +604,7 @@
         "O tempo de 80 segundos (1 min e 20 s) corresponde a 2 L de água, e não a 1 L."
       ],
       "explicacao": "Como **1 L = 1 000 mL**, cabem **5 copos** de 200 mL em 1 L. Assim, 5 × 8 s = **40 segundos**.",
-      "dica": "Descubra quantos copos de 200 mL formam 1 000 mL e multiplique por 8 s.",
-      "nova": true
+      "dica": "Descubra quantos copos de 200 mL formam 1 000 mL e multiplique por 8 s."
     },
     {
       "id": "ma-medidas-q33",
@@ -636,8 +624,7 @@
         "Juntando 0,5 t + 2,5 t já temos 3 t; somando 1,8 t chegamos a 4,8 t."
       ],
       "explicacao": "Transformando 1 t e 800 kg em **1,8 t**, somamos 0,5 t + 1,8 t + 2,5 t = **4,8 t**, que fica bem perto de **5 t**.",
-      "dica": "Lembre-se de que 800 kg equivalem a 0,8 t.",
-      "nova": true
+      "dica": "Lembre-se de que 800 kg equivalem a 0,8 t."
     },
     {
       "id": "ma-medidas-q34",
@@ -664,8 +651,7 @@
         ]
       ],
       "explicacao": "Como **1 hora = 60 minutos** e **1 minuto = 60 segundos**, podemos converter facilmente frações de hora e minutos em unidades menores.",
-      "dica": "Use 1 h = 60 min e 1 min = 60 s para conferir cada par.",
-      "nova": true
+      "dica": "Use 1 h = 60 min e 1 min = 60 s para conferir cada par."
     },
     {
       "id": "ma-medidas-q35",
@@ -675,8 +661,7 @@
       "afirmacao": "Em um papel quadriculado com quadradinhos de 1 cm de lado, 6 meios quadradinhos juntos formam 6 cm² de área.",
       "resposta": false,
       "explicacao": "Cada **2 meios quadradinhos** formam **1 quadradinho inteiro** (1 cm²); portanto, 6 meios quadradinhos formam **3 cm²** de área.",
-      "dica": "Junte os meios quadradinhos de dois em dois para formar quadradinhos inteiros.",
-      "nova": true
+      "dica": "Junte os meios quadradinhos de dois em dois para formar quadradinhos inteiros."
     },
     {
       "id": "ma-medidas-q36",
@@ -694,8 +679,7 @@
         "Temperatura corporal refere-se ao corpo humano medido pelo termômetro clínico, não à previsão do tempo."
       ],
       "explicacao": "A previsão do tempo informa a **temperatura máxima prevista** (mais quente do dia) e a **temperatura mínima prevista** (mais fria do dia).",
-      "dica": "Pense no par contrário de 'temperatura máxima'.",
-      "nova": true
+      "dica": "Pense no par contrário de 'temperatura máxima'."
     },
     {
       "id": "ma-medidas-q37",
@@ -710,13 +694,12 @@
         "10 L"
       ],
       "porque": [
-        "Em 40 segundos sai 1 L; como 1 min e 20 s = 80 segundos (o dobro de 40 s), saem 2 L, e não 1 L.",
+        "Em 40 segundos sai 1 L; como 1 minuto e 20 segundos correspondem a 80 segundos (o dobro de 40 s), saem 2 L, e não 1 L.",
         "Para sair 4 L seriam necessários 160 segundos (4 × 40 s), enquanto 80 segundos dão 2 L.",
         "Em 80 segundos enchem-se 10 copos de 200 mL (80 ÷ 8 = 10), e 10 × 200 mL = 2 000 mL = 2 L, não 10 L."
       ],
-      "explicacao": "Como **1 min e 20 s = 80 segundos** e 1 L leva **40 segundos** (5 × 8 s), em 80 segundos saem **2 L** de água.",
-      "dica": "Transforme 1 minuto e 20 segundos em segundos (60 + 20) e compare com os 40 segundos de 1 L.",
-      "nova": true
+      "explicacao": "Como **1 minuto e 20 segundos correspondem a 80 segundos** e 1 L leva **40 segundos** (5 × 8 s), em 80 segundos saem **2 L** de água.",
+      "dica": "Transforme 1 minuto e 20 segundos em segundos (60 + 20) e compare com os 40 segundos de 1 L."
     },
     {
       "id": "ma-medidas-q38",
@@ -726,8 +709,7 @@
       "afirmacao": "No papel quadriculado com quadradinhos de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e um retângulo de 2 por 4 quadradinhos têm a mesma área (8 cm²), mas perímetros diferentes.",
       "resposta": true,
       "explicacao": "Ambos têm **8 quadradinhos** de área (**8 cm²**), mas o retângulo 1 × 8 tem perímetro de **18 cm** e o 2 × 4 tem perímetro de **12 cm**.",
-      "dica": "Conte os quadradinhos de dentro (área) e os lados de fora (perímetro) das duas figuras.",
-      "nova": true
+      "dica": "Conte os quadradinhos de dentro (área) e os lados de fora (perímetro) das duas figuras."
     },
     {
       "id": "ma-medidas-q39",
@@ -742,8 +724,7 @@
         "1 250 mL (1 L e 250 mL)"
       ],
       "explicacao": "Comparando todas em mililitros, temos **250 mL < 500 mL < 1 000 mL < 1 250 mL**.",
-      "dica": "Transforme todas as medidas para mL antes de ordenar.",
-      "nova": true
+      "dica": "Transforme todas as medidas para mL antes de ordenar."
     },
     {
       "id": "ma-medidas-q40",
@@ -766,8 +747,7 @@
         ]
       ],
       "explicacao": "Juntando cada par de **meios quadradinhos** em 1 quadradinho inteiro, somamos: 5 + 1 = **6 cm²**, 4 + 3 = **7 cm²** e 7 + 2 = **9 cm²**.",
-      "dica": "Divida a quantidade de meios quadradinhos por 2 e some aos quadradinhos inteiros.",
-      "nova": true
+      "dica": "Divida a quantidade de meios quadradinhos por 2 e some aos quadradinhos inteiros."
     }
   ]
 }

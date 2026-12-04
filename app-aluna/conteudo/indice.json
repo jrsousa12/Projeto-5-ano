@@ -37,18 +37,15 @@
   },
   "lp-verbos-1conj": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "lp-verbos-2conj": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "lp-verbos-3conj": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "lp-verbos-auxiliares": {
     "revisada": true,
@@ -64,8 +61,7 @@
   },
   "ma-medidas": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "ma-operacoes-fracoes": {
     "revisada": true,
@@ -73,13 +69,11 @@
   },
   "ma-porcentagem": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "ma-quatro-operacoes": {
     "revisada": true,
-    "questoes": 20,
-    "novas": 20
+    "questoes": 40
   },
   "hi-constituicao": {
     "revisada": true,

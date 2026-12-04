@@ -451,7 +451,7 @@
       "porque": [
         "O sinal > significa 'maior que', mas 2 partes pintadas são menos do que 5 partes do mesmo tamanho.",
         "As frações só seriam iguais se tivessem a mesma quantidade de partes pintadas.",
-        "Escrever 5/6 < 2/6 afirma que 5/6 é menor que 2/6, o que está invertido."
+        "Dizer que 5/6 é menor que 2/6 está invertido: 5 partes pintadas são mais do que 2."
       ],
       "explicacao": "Com o mesmo denominador 6, comparamos os numeradores: como 2 < 5, concluímos que **2/6 < 5/6**.",
       "dica": "O sinal < aponta sempre para o número menor."
