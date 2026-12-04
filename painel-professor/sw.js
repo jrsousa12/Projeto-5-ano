@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-469e1469bc';
+const VERSAO = 'clau-painel-bc01feee89';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -127,6 +127,8 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/desafio.js',
   '../app-aluna/js/motor/estrelas.js',
   '../app-aluna/js/motor/fichas-jogos.js',
+  '../app-aluna/js/motor/fichas-ordem.js',
+  '../app-aluna/js/motor/fichas-pistas.js',
   '../app-aluna/js/motor/fichas-sujeito.js',
   '../app-aluna/js/motor/figurinhas.js',
   '../app-aluna/js/motor/jogos.js',
@@ -136,7 +138,10 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/missao.js',
   '../app-aluna/js/motor/modelos-matematica.js',
   '../app-aluna/js/motor/modelos-verbos.js',
+  '../app-aluna/js/motor/monte-palavra.js',
   '../app-aluna/js/motor/numeros.js',
+  '../app-aluna/js/motor/ordem.js',
+  '../app-aluna/js/motor/pistas.js',
   '../app-aluna/js/motor/pizza.js',
   '../app-aluna/js/motor/relatorio.js',
   '../app-aluna/js/motor/reveja.js',
@@ -146,6 +151,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/sorteio.js',
   '../app-aluna/js/motor/sujeito.js',
   '../app-aluna/js/motor/tarefas.js',
+  '../app-aluna/js/motor/trem-fracoes.js',
   '../app-aluna/js/motor/verbos-irregulares.js',
   '../app-aluna/js/motor/verbos-sorteados.js',
   '../app-aluna/js/motor/vespera.js',
@@ -173,7 +179,10 @@ const ARQUIVOS = [
   '../app-aluna/js/telas/jogos-matematica.js',
   '../app-aluna/js/telas/materia.js',
   '../app-aluna/js/telas/memoria.js',
+  '../app-aluna/js/telas/monte-palavra.js',
+  '../app-aluna/js/telas/ordem.js',
   '../app-aluna/js/telas/perfil.js',
+  '../app-aluna/js/telas/pistas.js',
   '../app-aluna/js/telas/pratica.js',
   '../app-aluna/js/telas/resultado.js',
   '../app-aluna/js/telas/simulado-correcao.js',

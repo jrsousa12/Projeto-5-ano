@@ -1,0 +1,98 @@
+// Teste no navegador do lote das 11 ideias (04/12): jogo de pistas "Qual clima?" e "Qual animal?" e jogos
+// de ordem (fatos, cadeia alimentar, trem das frações) e Monte a palavra.
+// Uso: node tests/ideias.mjs (FOTOS=pasta salva capturas)
+import { createRequire } from 'node:module';
+import { mkdirSync } from 'node:fs';
+import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { JOGOS_PISTAS, RODADAS_PISTAS } from '../app-aluna/js/motor/pistas.js';
+import { FATOS, CADEIAS } from '../app-aluna/js/motor/fichas-ordem.js';
+import { conjugar, TEMPOS, PESSOAS } from '../app-aluna/js/motor/conjugar.js';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const FOTOS = process.env.FOTOS;
+if (FOTOS) mkdirSync(FOTOS, { recursive: true });
+
+let falhas = 0;
+const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
+const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+
+const srv = await iniciarServidor();
+const nav = await chromium.launch();
+const erros = [];
+const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
+
+// Resposta de uma rodada de pistas: a que tem a 1ª pista igual à mostrada.
+const respostaDe = (tipo, pista1) => Object.entries(JOGOS_PISTAS[tipo].ficha).find(([, ps]) => ps[0] === pista1)[0];
+
+try {
+  const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
+  p.on('pageerror', (e) => erros.push(e.message));
+  p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  await p.goto(url('inicio'));
+  await p.locator('#nome').fill('Ana');
+  await p.getByRole('button', { name: 'Começar!' }).click();
+  await p.waitForSelector('.grade-materias');
+
+  // Pistas: botões na matéria; rodada inteira com "mais uma pista" e um erro de propósito.
+  for (const [tipo, mid, texto] of [['clima', 'geografia', 'Qual clima?'], ['animal', 'ciencias', 'Qual animal?']]) {
+    await p.goto(url(`materia/${mid}`));
+    conferir(await p.locator('.extra-btn', { hasText: texto }).count() === 1, `${mid} mostra "${texto}"`);
+    await p.goto(url(`pistas/${tipo}`));
+    for (let r = 0; r < RODADAS_PISTAS; r++) {
+      await p.waitForSelector('.pistas li');
+      const pista1 = (await p.locator('.pistas li').first().innerText()).replace(/^Pista 1:\s*/, '');
+      const certa = respostaDe(tipo, pista1);
+      if (r === 0) {
+        await p.locator('.mais-pista').click();
+        await p.locator('.mais-pista').click();
+        conferir(await p.locator('.pistas li').count() === 3 && await p.locator('.mais-pista').count() === 0, `${tipo}: 3 pistas no máximo`);
+        await foto(p, `pistas-${tipo}`);
+      }
+      const alvo = r === 1 ? p.locator('.pistas-opcoes .opcao', { hasNotText: certa }).first() : p.getByRole('button', { name: certa, exact: true });
+      await alvo.click();
+      if (r === 1) conferir(await p.locator('.pistas-opcoes .opcao.certa').innerText() === certa, `${tipo}: no erro, a certa aparece marcada`);
+      await p.locator('.retorno .proxima').click();
+    }
+    await p.waitForSelector('.resultado');
+    conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_PISTAS - 1} de ${RODADAS_PISTAS}`), `${tipo}: placar final conta os acertos`);
+  }
+
+  // Ordem: joga a 1ª rodada certa (pela ficha ou pelo valor da fração) e confere o placar.
+  const valor = (t) => { const [n, d] = t.split('/').map(Number); return n / d; };
+  for (const [tipo, mid, texto] of [['fatos', 'historia', 'Ordem dos fatos'], ['cadeia', 'ciencias', 'Monte a cadeia alimentar'], ['fracoes', 'matematica', 'Trem das frações']]) {
+    await p.goto(url(`materia/${mid}`));
+    conferir(await p.locator('.extra-btn', { hasText: texto }).count() === 1, `${mid} mostra "${texto}"`);
+    await p.goto(url(`ordem/${tipo}`));
+    await p.waitForSelector('.questao-ordem .opcao');
+    const soltos = await p.locator('.questao-ordem .opcao').allInnerTexts();
+    const certa = tipo === 'fracoes' ? [...soltos].sort((a, b) => valor(a) - valor(b))
+      : (tipo === 'fatos' ? FATOS.map((f) => f.itens) : CADEIAS).find((l) => l.length === soltos.length && l.every((x) => soltos.includes(x)));
+    for (const t of certa) await p.locator('.questao-ordem .opcao', { hasText: t }).first().click();
+    await foto(p, `ordem-${tipo}`);
+    await p.locator('.questao-ordem .conferir').click();
+    conferir(await p.locator('.caixa-retorno.ok').count() === 1 && await p.locator('.pontos').innerText() === '1', `${tipo}: ordem certa conta ponto`);
+  }
+
+  // Monte a palavra: botão em Português; a terminação certa (pelo motor de conjugação) completa a palavra.
+  await p.goto(url('materia/portugues'));
+  conferir(await p.locator('.extra-btn', { hasText: 'Monte a palavra' }).count() === 1, 'portugues mostra "Monte a palavra"');
+  await p.goto(url('montepalavra'));
+  await p.waitForSelector('.palavra-montada');
+  const radical = await p.locator('.palavra-montada .radical').innerText();
+  const [quem, verbo] = (await p.locator('.pergunta-jogo strong').allInnerTexts());
+  const tempoNome = await p.locator('.tempo-pedido').innerText();
+  const tempo = Object.keys(TEMPOS).find((t) => TEMPOS[t] === tempoNome);
+  const fimCerto = conjugar(verbo, tempo, PESSOAS.indexOf(quem.split(' ').pop())).slice(radical.length);
+  await p.getByRole('button', { name: `-${fimCerto}`, exact: true }).click();
+  conferir(await p.locator('.palavra-montada').innerText() === radical + fimCerto && await p.locator('.caixa-retorno.ok').count() === 1, 'monte a palavra: terminação certa completa a palavra e conta ponto');
+} catch (e) {
+  console.error(e);
+  falhas++;
+} finally {
+  conferir(!erros.length, `sem erros no console${erros.length ? `: ${erros.join(' | ')}` : ''}`);
+  await nav.close();
+  srv.fechar?.();
+  srv.close?.();
+}
+console.log(falhas ? `❌ ${falhas} falha(s)` : '✅ ideias ok');
+process.exit(falhas ? 1 : 0);

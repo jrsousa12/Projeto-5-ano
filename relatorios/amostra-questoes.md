@@ -4,17 +4,19 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q24** (multipla, EF05LP05, nível 1) Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?
-- ✅ Presente.
-- ◻️ Pretérito perfeito. — _No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual._
-- ◻️ Futuro do presente. — _No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'._
-- ◻️ Pretérito imperfeito. — _No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'._
-- **Explicação:** O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.
+**lp-verbos-1conj-q21** (multipla, EF05LP05, nível 1) Na frase 'O medo **aumenta** na escura escada', qual é o infinitivo do verbo destacado?
+- ✅ aumentar
+- ◻️ aumentando — _A forma 'aumentando' está no gerúndio (terminada em -ndo), enquanto o infinitivo termina em -ar: aumentar._
+- ◻️ aumentou — _A forma 'aumentou' está conjugada no passado (pretérito perfeito), e não no infinitivo._
+- ◻️ aumente — _A forma 'aumente' está conjugada no subjuntivo ou imperativo, não sendo o nome original do verbo._
+- **Explicação:** Para achar o **infinitivo** de um verbo da 1ª conjugação, voltamos à sua forma original terminada em **-ar**: de 'aumenta', temos **aumentar**.
 
-**lp-verbos-1conj-q27** (vf, EF05LP05, nível 1) 
-- O **particípio** regular dos verbos da 1ª conjugação termina em **-ado**, como em falado, cantado e desenhado. → **VERDADEIRO**
-- **Explicação:** Nos verbos regulares terminados em **-ar**, o **particípio** é formado com a terminação **-ado** (falado, cantado, cortado).
+**lp-verbos-1conj-q26** (lacuna, EF06LP04, nível 1) Para dar um pedido ou ordem no modo imperativo afirmativo: 'Clara, ___ bem alto na apresentação!'
+- ✅ cante
+- ◻️ cantou — _A forma 'cantou' está no pretérito perfeito do indicativo (conta um fato passado), e não no modo imperativo._
+- ◻️ cantava — _A forma 'cantava' está no pretérito imperfeito do indicativo, não expressando um pedido ou ordem._
+- **Explicação:** O **modo imperativo afirmativo** expressa um pedido, conselho ou ordem: 'Clara, **cante** bem alto!'.
 
-**lp-verbos-1conj-q31** (vf, EF06LP04, nível 2) 
-- Na frase 'Que você **cante** muito bem no festival amanhã!', o verbo **cante** está no presente do subjuntivo, expressando um desejo. → **VERDADEIRO**
-- **Explicação:** A expressão **Que você...** seguida de **cante** mostra um desejo ou possibilidade no **presente do subjuntivo**.
+**lp-verbos-1conj-q25** (vf, EF05LP05, nível 1) 
+- Na frase 'Ontem nós **desenhamos** uma árvore no caderno', a terminação -amos indica que o verbo está no futuro. → **FALSO**
+- **Explicação:** A palavra 'ontem' mostra que a ação já aconteceu; portanto, **desenhamos** está no **pretérito perfeito** (passado).

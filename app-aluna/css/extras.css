@@ -104,3 +104,17 @@
 /* Botão "← Anterior" da prática (rever as já respondidas) */
 .btn-anterior { margin-top: .8rem; }
 .acoes-rever { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+
+/* Jogo de pistas "Qual é?" (#pistas/clima, #pistas/animal) */
+.pistas { list-style: none; padding: 0; margin: .4rem 0 .8rem; display: grid; gap: .5rem; }
+.pistas li { background: var(--papel); border: 2px solid var(--linha); border-left: 6px solid var(--cor); border-radius: 12px; padding: .6rem .8rem; }
+.mais-pista { width: 100%; margin-bottom: .8rem; }
+.pistas-opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.pistas-opcoes .opcao { text-align: center; font-weight: 800; white-space: normal; }
+
+/* Monte a palavra (#montepalavra) */
+.tempo-pedido { font-size: .95rem; color: var(--suave); }
+.palavra-montada { text-align: center; font-size: 2rem; font-weight: 800; margin: .4rem 0 1rem; }
+.palavra-montada .radical { color: var(--texto); }
+.palavra-montada .encaixe { display: inline-block; min-width: 3.5rem; border-bottom: 4px dashed var(--cor); color: var(--cor); }
+.palavra-montada .encaixe.cheio { border-bottom-style: solid; }

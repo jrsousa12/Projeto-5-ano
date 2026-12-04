@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 04/12._
 
 ### 👉 Próxima tarefa
-- Intermediária 3/12 — Jogo de pistas 'Qual clima?' (Geografia) e 'Qual animal?' (Ciências)
+- Intermediária 7/12 — Sinal de chute no painel do professor (respostas rápidas demais)
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas

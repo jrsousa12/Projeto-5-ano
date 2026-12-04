@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-45ad719220';
+const VERSAO = 'clau-aluna-59d7792b9e';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -127,6 +127,8 @@ const ARQUIVOS = [
   './js/motor/desafio.js',
   './js/motor/estrelas.js',
   './js/motor/fichas-jogos.js',
+  './js/motor/fichas-ordem.js',
+  './js/motor/fichas-pistas.js',
   './js/motor/fichas-sujeito.js',
   './js/motor/figurinhas.js',
   './js/motor/jogos.js',
@@ -136,7 +138,10 @@ const ARQUIVOS = [
   './js/motor/missao.js',
   './js/motor/modelos-matematica.js',
   './js/motor/modelos-verbos.js',
+  './js/motor/monte-palavra.js',
   './js/motor/numeros.js',
+  './js/motor/ordem.js',
+  './js/motor/pistas.js',
   './js/motor/pizza.js',
   './js/motor/relatorio.js',
   './js/motor/reveja.js',
@@ -146,6 +151,7 @@ const ARQUIVOS = [
   './js/motor/sorteio.js',
   './js/motor/sujeito.js',
   './js/motor/tarefas.js',
+  './js/motor/trem-fracoes.js',
   './js/motor/verbos-irregulares.js',
   './js/motor/verbos-sorteados.js',
   './js/motor/vespera.js',
@@ -173,7 +179,10 @@ const ARQUIVOS = [
   './js/telas/jogos-matematica.js',
   './js/telas/materia.js',
   './js/telas/memoria.js',
+  './js/telas/monte-palavra.js',
+  './js/telas/ordem.js',
   './js/telas/perfil.js',
+  './js/telas/pistas.js',
   './js/telas/pratica.js',
   './js/telas/resultado.js',
   './js/telas/simulado-correcao.js',

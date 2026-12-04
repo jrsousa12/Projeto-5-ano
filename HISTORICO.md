@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f0429b1 -->
+<!-- ultimo-commit: 83419b3 -->
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
@@ -149,6 +149,11 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `f0429b1` Botão ← Anterior na prática, curiosidade do dia na tela inicial e jogo Mitos ou verdades?
 - ✅ Resolvido: Fácil 1/12 — Jogo rápido 'AM ou ÃO?' (Português) — Jogo rápido 'AM ou ÃO?' (24 frases com palavra de tempo) + teste
 - ✅ Resolvido: Fácil 2/12 — Jogo rápido 'Direito ou dever?' (História, Constituição) — Jogo rápido 'Direito ou dever?' (20 itens da folha de cidadania); corrigido defeito: pergunta do jogo anterior aparecia no jogo seguinte
+- ✅ Resolvido: Intermediária 3/12 — Jogo de pistas 'Qual clima?' (Geografia) e 'Qual animal?' (Ciências) — Jogo de pistas 'Qual clima?' (6 climas) e 'Qual animal?' (12 animais), 6 rodadas, até 3 pistas; testes em tests/ideias.*
+- 📦 `83419b3` Jogos rápidos 'AM ou ÃO?' e 'Direito ou dever?'; corrige pergunta do jogo anterior aparecendo no seguinte
+- ✅ Resolvido: Intermediária 4/12 — Ordenar: 'Ordem dos fatos' (Constituição) e 'Monte a cadeia alimentar' (Ciências) — Jogos de ordem: 'Ordem dos fatos' (4 linhas do tempo/passos da urna) e 'Monte a cadeia alimentar' (7 cadeias), reaproveitando a questão ordenar
+- ✅ Resolvido: Intermediária 5/12 — Trem das frações (ordenar da menor para a maior) — Trem das frações: 6 rodadas, ordem crescente, mesmo denominador ou famílias 2-4-8/3-6-12/5-10 (sem MMC), explicação com equivalentes
+- ✅ Resolvido: Intermediária 6/12 — Monte a palavra (radical + terminação do verbo) — Monte a palavra: radical pronto + escolher a terminação (8 rodadas, verbos regulares, todos os tempos), distratores de erro típico
 
 ## 03/12/2026
 - 🔧 Matemática: 12 páginas do livro transcritas sem nomes em roteiros/material-sala (ma-medidas, ma-comparar-fracoes, ma-operacoes-fracoes, ma-quatro-operacoes); falta porcentagem
