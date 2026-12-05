@@ -274,14 +274,14 @@
       "enunciado": "No recreio, a turma jogou tacobol e combinou que cada um rebate três vezes. Isso é um esporte ou um jogo?",
       "alternativas": [
         "Jogo, porque as regras foram modificadas pela turma",
-        "Esporte, porque usa taco e bola",
-        "Esporte, porque tem dois times",
-        "Jogo, porque não tem bola"
+        "Esporte, porque usa taco e bola como no beisebol",
+        "Esporte, porque tem dois times que querem vencer",
+        "Jogo, porque o recreio não tem juiz nem placar"
       ],
       "porque": [
         "Usar taco e bola não decide; o que importa são as regras e o objetivo.",
         "Ter dois times não decide; jogos também têm times.",
-        "O tacobol tem bola sim."
+        "Não é a falta de juiz que decide: é jogo porque a turma mudou as regras."
       ],
       "explicacao": "Quando a turma combina e muda as regras para se divertir, é um jogo."
     },
@@ -389,9 +389,9 @@
       "enunciado": "Por que é bom rebater a bola bem longe?",
       "alternativas": [
         "Porque a defesa demora mais para pegar a bola, e sobra tempo para correr",
-        "Porque a bola longe vale sempre o dobro de pontos",
-        "Porque assim o jogo termina na hora",
-        "Porque o rebatedor não precisa mais correr"
+        "Porque a bola rebatida longe vale o dobro de pontos para o time",
+        "Porque assim o jogo termina na hora e o time vence a partida",
+        "Porque o rebatedor não precisa mais correr até as bases"
       ],
       "porque": [
         "Não existe regra de ponto em dobro por distância.",
@@ -417,8 +417,8 @@
       "enunciado": "Num campeonato de beisebol, os times seguem regras oficiais e querem vencer. Isso é:",
       "alternativas": [
         "Esporte, porque as regras não mudam e visa a competição",
-        "Jogo, porque usa bola",
-        "Jogo, porque todos se divertem",
+        "Jogo, porque usa bola e taco como no tacobol",
+        "Jogo, porque todos os atletas se divertem",
         "Esporte, porque as regras podem ser modificadas"
       ],
       "porque": [
@@ -842,13 +842,13 @@
       "enunciado": "Por que o tacobol é considerado um jogo?",
       "alternativas": [
         "Porque as regras podem ser modificadas e ele visa a diversão",
-        "Porque as regras nunca mudam",
-        "Porque só atletas profissionais jogam",
+        "Porque as regras são fixas e não podem mudar",
+        "Porque é jogado por atletas profissionais",
         "Porque visa o rendimento nos campeonatos"
       ],
       "porque": [
-        "Regras que nunca mudam são do esporte.",
-        "O tacobol é para qualquer pessoa, não só para profissionais.",
+        "Regras fixas, que não mudam, são do esporte.",
+        "O tacobol é para qualquer pessoa, não para profissionais.",
         "Competição e rendimento são objetivos do esporte."
       ],
       "explicacao": "No jogo, as regras podem ser modificadas e o objetivo é o lazer e a diversão."
@@ -986,9 +986,9 @@
       "enunciado": "Por que a defesa se espalha pelo campo?",
       "alternativas": [
         "Para cobrir mais lugares e ter chance de pegar a bola onde ela cair",
-        "Para que ninguém encoste na bola",
-        "Para o rebatedor correr mais devagar",
-        "Para o rebatedor errar a rebatida"
+        "Para ficar longe da bola e não se machucar com ela",
+        "Para atrapalhar o rebatedor e fazer ele correr devagar",
+        "Para distrair o rebatedor e fazer ele errar a rebatida"
       ],
       "porque": [
         "Ninguém na defesa quer deixar de encostar na bola.",
@@ -1005,14 +1005,14 @@
       "enunciado": "Marina disse: \"Todo esporte de campo e taco é jogo, porque é divertido.\" Qual é o erro?",
       "alternativas": [
         "O esporte tem regras fixas e visa a competição e o rendimento, mesmo sendo divertido",
-        "O esporte nunca é divertido",
-        "O jogo nunca tem regras",
-        "Só o futebol é esporte"
+        "Ela errou porque o esporte não pode ser divertido para quem joga",
+        "Ela errou porque o jogo não tem regras e o esporte tem",
+        "Ela errou porque o futebol é o esporte de campo e taco"
       ],
       "porque": [
         "Esporte também pode ser divertido.",
-        "O jogo tem regras, só que elas podem ser modificadas.",
-        "Beisebol, softbol e críquete também são esportes."
+        "O jogo tem regras, mas elas podem ser modificadas.",
+        "O futebol não usa taco; beisebol, softbol e críquete são esportes de campo e taco."
       ],
       "explicacao": "Esporte e jogo podem ser divertidos, mas só no esporte as regras não mudam e o objetivo é a competição e o rendimento."
     },
@@ -1047,9 +1047,9 @@
       "enunciado": "Joana disse: \"Se a defesa chegar com a bola na base antes de mim, estou eliminada, mesmo sem ter pegado a bola no ar.\" Joana está certa?",
       "alternativas": [
         "Sim, essa é outra forma de eliminar o rebatedor",
-        "Não, só se elimina quando a bola é pega no ar",
-        "Não, a defesa nunca usa as bases",
-        "Sim, mas só se ela errar três vezes"
+        "Não, a eliminação acontece quando a bola é pega no ar",
+        "Não, a defesa não pode usar as bases para eliminar",
+        "Sim, mas é preciso que ela erre três vezes antes"
       ],
       "porque": [
         "Há mais de uma forma de eliminar: pegar no ar, chegar na base antes ou três erros na rebatida.",

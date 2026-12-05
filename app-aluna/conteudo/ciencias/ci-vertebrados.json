@@ -347,14 +347,14 @@
       "enunciado": "Quais grupos de vertebrados põem ovos com casca segundo o material?",
       "alternativas": [
         "Répteis e aves",
-        "Apenas mamíferos",
-        "Apenas peixes",
-        "Somente invertebrados"
+        "Mamíferos e aves",
+        "Peixes e mamíferos",
+        "Anfíbios e peixes"
       ],
       "porque": [
-        "Mamíferos desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes.",
-        "Peixes põem ovos sem casca.",
-        "Invertebrados não fazem parte dos grupos de vertebrados."
+        "Os mamíferos se desenvolvem dentro do corpo da mãe e mamam quando filhotes.",
+        "Os peixes põem ovos sem casca, e os mamíferos não põem ovos.",
+        "Anfíbios e peixes põem ovos sem casca, geralmente na água."
       ],
       "explicacao": "Répteis e aves põem ovos com casca, enquanto peixes e anfíbios põem ovos sem casca."
     },

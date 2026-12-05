@@ -1,9 +1,12 @@
 # Revisão: Animais vertebrados
 
 - id: `ci-vertebrados` · matéria: ciencias · habilidades: EF03CI06, EF03CI04
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 20 questões
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos conhecer os animais vertebrados e os cinco grupos: peixes, anfíbios, répteis, aves e mamíferos!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ✅ Nenhuma pista que entregue a resposta.
 
 ## O que vou aprender
 - Vou aprender o que caracteriza os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.
@@ -62,8 +65,8 @@ O esqueleto é o conjunto de ossos que sustenta os órgãos e, junto com os mús
 ### 3. Completar · nível 1 · EF03CI06 · `ci-vertebrados-q03`
 Os peixes não têm pulmões e respiram por ___.
 - ✅ brânquias
-- ◻️ penas
-- ◻️ carapaças
+- ◻️ penas — _Penas cobrem o corpo das aves, e não servem para respirar na água. Os peixes respiram por brânquias._
+- ◻️ carapaças — _Carapaças protegem tartarugas, e não servem para respirar. Os peixes respiram por brânquias._
 - **Gabarito:** brânquias
 - **Explicação:** Os peixes são aquáticos, não têm pulmões e respiram por brânquias.
 
@@ -84,8 +87,8 @@ Os mamíferos desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes
 ### 6. Completar · nível 1 · EF03CI04 · `ci-vertebrados-q06`
 A ___ é um exemplo de anfíbio que depende da água para a reprodução.
 - ✅ perereca
-- ◻️ gaivota
-- ◻️ cavalo
+- ◻️ gaivota — _Gaivota é ave, e não depende da água para se reproduzir. A perereca é anfíbio._
+- ◻️ cavalo — _Cavalo é mamífero, e não é anfíbio. A perereca é anfíbio._
 - **Gabarito:** perereca
 - **Explicação:** A perereca é um anfíbio; anfíbios põem ovos sem casca na água.
 
@@ -106,8 +109,8 @@ O jacaré-de-papo-amarelo é um exemplo de réptil citado no livro.
 ### 9. Completar · nível 2 · EF03CI06 · `ci-vertebrados-q09`
 Os répteis podem ter corpo coberto de escamas, couraça ou ___.
 - ✅ carapaça
-- ◻️ brânquia
-- ◻️ antena
+- ◻️ brânquia — _Brânquia é o órgão de respiração dos peixes, e não cobre o corpo dos répteis. Eles têm carapaça._
+- ◻️ antena — _Antena é parte do corpo de insetos, e não cobre o corpo dos répteis. Eles têm carapaça._
 - **Gabarito:** carapaça
 - **Explicação:** O corpo dos répteis pode apresentar escamas, couraça ou carapaça.
 
@@ -142,8 +145,8 @@ Qual animal é citado no material como exemplo de ave?
 ### 14. Completar · nível 2 · EF03CI06 · `ci-vertebrados-q14`
 A palavra 'vertebrado' vem de ___, os pequenos ossos que formam a coluna vertebral.
 - ✅ vértebras
-- ◻️ nadadeiras
-- ◻️ antenas
+- ◻️ nadadeiras — _Nadadeiras são partes do corpo dos peixes, e não são ossos da coluna. A palavra vem de vértebras._
+- ◻️ antenas — _Antenas são partes do corpo dos insetos, e não são ossos da coluna. A palavra vem de vértebras._
 - **Gabarito:** vértebras
 - **Explicação:** As vértebras formam a coluna vertebral que sustenta o esqueleto.
 
@@ -165,17 +168,17 @@ Coloque em ordem as fases do modo de vida de um anfíbio como a perereca:
 ### 18. Múltipla escolha · nível 3 · EF03CI06 · `ci-vertebrados-q18`
 Quais grupos de vertebrados põem ovos com casca segundo o material?
 - ✅ Répteis e aves
-- ◻️ Apenas mamíferos — _Mamíferos desenvolvem-se dentro do corpo das fêmeas e mamam quando filhotes._
-- ◻️ Apenas peixes — _Peixes põem ovos sem casca._
-- ◻️ Somente invertebrados — _Invertebrados não fazem parte dos grupos de vertebrados._
+- ◻️ Mamíferos e aves — _Os mamíferos se desenvolvem dentro do corpo da mãe e mamam quando filhotes._
+- ◻️ Peixes e mamíferos — _Os peixes põem ovos sem casca, e os mamíferos não põem ovos._
+- ◻️ Anfíbios e peixes — _Anfíbios e peixes põem ovos sem casca, geralmente na água._
 - **Gabarito:** Répteis e aves
 - **Explicação:** Répteis e aves põem ovos com casca, enquanto peixes e anfíbios põem ovos sem casca.
 
 ### 19. Completar · nível 3 · EF03CI04 · `ci-vertebrados-q19`
 Assim como outros mamíferos, o ser humano ___ quando é bebê.
 - ✅ mama
-- ◻️ põe ovos sem casca
-- ◻️ respira por brânquias
+- ◻️ põe ovos sem casca — _Mamíferos não põem ovos sem casca, e o bebê humano nasce da barriga da mãe e mama._
+- ◻️ respira por brânquias — _Brânquias são de peixes, e o ser humano respira por pulmões. O bebê mama._
 - **Gabarito:** mama
 - **Explicação:** O ser humano é um mamífero e mama quando é bebê.
 

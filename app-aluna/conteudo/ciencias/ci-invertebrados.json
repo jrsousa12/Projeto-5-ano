@@ -86,13 +86,13 @@
       "alternativas": [
         "Não têm vértebras, coluna vertebral nem ossos.",
         "Têm coluna vertebral e crânio ósseo.",
-        "Vivem apenas dentro de gaiolas.",
-        "São sempre maiores que os elefantes."
+        "Vivem dentro da água, como os peixes.",
+        "Têm o corpo coberto de penas ou de pelos."
       ],
       "porque": [
         "Coluna vertebral e crânio caracterizam os vertebrados.",
-        "Invertebrados vivem em vários ambientes naturais, como solo e mar.",
-        "Muitos invertebrados são pequenos, como formigas e abelhas."
+        "Invertebrados vivem em vários ambientes, como o solo, o ar e o mar.",
+        "Penas e pelos são de aves e mamíferos, que são vertebrados."
       ],
       "explicacao": "Invertebrados são animais que não têm vértebras, coluna vertebral nem ossos.",
       "dica": "Lembre-se do que falta no corpo dos invertebrados."
@@ -275,14 +275,14 @@
       "enunciado": "Em qual característica os nematódeos e os anelídeos se diferenciam no material?",
       "alternativas": [
         "Nematódeos têm extremidades afiladas; anelídeos têm corpo dividido em anéis.",
-        "Nematódeos têm penas; anelídeos têm escamas.",
-        "Nematódeos têm concha; anelídeos têm bico.",
-        "Não há diferença entre eles."
+        "Nematódeos têm corpo dividido em anéis; anelídeos têm extremidades afiladas.",
+        "Nematódeos têm concha dura; anelídeos têm o corpo coberto de espinhos.",
+        "Nematódeos têm coluna vertebral; anelídeos não têm nenhum osso no corpo."
       ],
       "porque": [
-        "Nematódeos e anelídeos não têm penas nem escamas.",
-        "Nematódeos e anelídeos não têm concha nem bico.",
-        "Eles têm diferenças: um tem pontas afiladas e o outro tem o corpo dividido em anéis."
+        "Está trocado: os anéis são dos anelídeos (como a minhoca), e as pontas afiladas, dos nematódeos.",
+        "Nematódeos e anelídeos têm o corpo mole: não têm concha nem espinhos.",
+        "Os dois são invertebrados: nenhum deles tem coluna vertebral."
       ],
       "explicacao": "A lombriga (nematódeo) tem pontas afiladas, enquanto a minhoca (anelídeo) tem corpo dividido em anéis."
     },

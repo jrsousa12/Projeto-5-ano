@@ -1,9 +1,12 @@
 # Revisão: Animais invertebrados
 
 - id: `ci-invertebrados` · matéria: ciencias · habilidades: EF03CI06, EF03CI04
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 20 questões
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir o mundo incrível dos animais invertebrados que não têm vértebras!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ✅ Nenhuma pista que entregue a resposta.
 
 ## O que vou aprender
 - Vou aprender o que são animais invertebrados e por que eles existem em maior quantidade que os vertebrados.
@@ -49,8 +52,8 @@
 Qual é a característica principal dos animais invertebrados?
 - ✅ Não têm vértebras, coluna vertebral nem ossos.
 - ◻️ Têm coluna vertebral e crânio ósseo. — _Coluna vertebral e crânio caracterizam os vertebrados._
-- ◻️ Vivem apenas dentro de gaiolas. — _Invertebrados vivem em vários ambientes naturais, como solo e mar._
-- ◻️ São sempre maiores que os elefantes. — _Muitos invertebrados são pequenos, como formigas e abelhas._
+- ◻️ Vivem dentro da água, como os peixes. — _Invertebrados vivem em vários ambientes, como o solo, o ar e o mar._
+- ◻️ Têm o corpo coberto de penas ou de pelos. — _Penas e pelos são de aves e mamíferos, que são vertebrados._
 - **Gabarito:** Não têm vértebras, coluna vertebral nem ossos.
 - **Explicação:** Invertebrados são animais que não têm vértebras, coluna vertebral nem ossos.
 - **Dica:** Lembre-se do que falta no corpo dos invertebrados.
@@ -63,8 +66,8 @@ Na natureza, existem mais animais invertebrados do que vertebrados.
 ### 3. Completar · nível 1 · EF03CI06 · `ci-invertebrados-q03`
 Abelha, borboleta, aranha e siri pertencem ao grupo dos ___.
 - ✅ artrópodes
-- ◻️ equinodermos
-- ◻️ anelídeos
+- ◻️ equinodermos — _Equinodermos têm o corpo com espinhos, como a estrela-do-mar. Abelha, aranha e siri são artrópodes._
+- ◻️ anelídeos — _Anelídeos têm o corpo em anéis, como a minhoca. Abelha, aranha e siri são artrópodes._
 - **Gabarito:** artrópodes
 - **Explicação:** Esses animais têm corpo articulado e fazem parte do grupo dos artrópodes.
 
@@ -85,8 +88,8 @@ Os equinodermos, como a estrela-do-mar, vivem em rios e lagos de água doce.
 ### 6. Completar · nível 1 · EF03CI06 · `ci-invertebrados-q06`
 A minhoca tem o corpo cilíndrico dividido em anéis, sendo um ___.
 - ✅ anelídeo
-- ◻️ equinodermo
-- ◻️ crustáceo
+- ◻️ equinodermo — _Equinodermos têm espinhos, como a estrela-do-mar. A minhoca tem anéis: é um anelídeo._
+- ◻️ crustáceo — _Crustáceos têm carapaça, como o siri. A minhoca tem anéis: é um anelídeo._
 - **Gabarito:** anelídeo
 - **Explicação:** Animais de corpo cilíndrico dividido em anéis, como a minhoca, são anelídeos.
 
@@ -107,8 +110,8 @@ A abelha e o siri têm o corpo articulado.
 ### 9. Completar · nível 2 · EF03CI06 · `ci-invertebrados-q09`
 Os nematódeos têm corpo cilíndrico com as extremidades ___, como a lombriga.
 - ✅ afiladas
-- ◻️ cobertas de penas
-- ◻️ com carapaça
+- ◻️ cobertas de penas — _Penas só existem nas aves, e a lombriga não é ave. Seu corpo é fino e termina afilado._
+- ◻️ com carapaça — _Carapaça é uma casca dura, e a lombriga não tem. Seu corpo termina afilado._
 - **Gabarito:** afiladas
 - **Explicação:** A lombriga é um nematódeo com corpo cilíndrico e extremidades afiladas.
 
@@ -134,17 +137,17 @@ A tridacna é um molusco gigante que vive no fundo do mar e tem concha.
 ### 13. Múltipla escolha · nível 2 · EF03CI06 · `ci-invertebrados-q13`
 Em qual característica os nematódeos e os anelídeos se diferenciam no material?
 - ✅ Nematódeos têm extremidades afiladas; anelídeos têm corpo dividido em anéis.
-- ◻️ Nematódeos têm penas; anelídeos têm escamas. — _Nematódeos e anelídeos não têm penas nem escamas._
-- ◻️ Nematódeos têm concha; anelídeos têm bico. — _Nematódeos e anelídeos não têm concha nem bico._
-- ◻️ Não há diferença entre eles. — _Eles têm diferenças: um tem pontas afiladas e o outro tem o corpo dividido em anéis._
+- ◻️ Nematódeos têm corpo dividido em anéis; anelídeos têm extremidades afiladas. — _Está trocado: os anéis são dos anelídeos (como a minhoca), e as pontas afiladas, dos nematódeos._
+- ◻️ Nematódeos têm concha dura; anelídeos têm o corpo coberto de espinhos. — _Nematódeos e anelídeos têm o corpo mole: não têm concha nem espinhos._
+- ◻️ Nematódeos têm coluna vertebral; anelídeos não têm nenhum osso no corpo. — _Os dois são invertebrados: nenhum deles tem coluna vertebral._
 - **Gabarito:** Nematódeos têm extremidades afiladas; anelídeos têm corpo dividido em anéis.
 - **Explicação:** A lombriga (nematódeo) tem pontas afiladas, enquanto a minhoca (anelídeo) tem corpo dividido em anéis.
 
 ### 14. Completar · nível 2 · EF03CI06 · `ci-invertebrados-q14`
 O corpo dos equinodermos é geralmente recoberto de ___.
 - ✅ espinhos
-- ◻️ penas
-- ◻️ pelos
+- ◻️ penas — _Penas são de aves, e os equinodermos não são aves. O corpo deles tem espinhos._
+- ◻️ pelos — _Pelos são de mamíferos, e os equinodermos não são mamíferos. O corpo deles tem espinhos._
 - **Gabarito:** espinhos
 - **Explicação:** Equinodermos, como estrela-do-mar e ouriço-do-mar, costumam ter corpo recoberto de espinhos.
 
@@ -175,8 +178,8 @@ Qual alternativa reúne apenas animais citados como exemplos de artrópodes?
 ### 19. Completar · nível 3 · EF03CI06 · `ci-invertebrados-q19`
 A ___ é um exemplo de nematódeo citado no livro.
 - ✅ lombriga
-- ◻️ minhoca
-- ◻️ estrela-do-mar
+- ◻️ minhoca — _Minhoca é anelídeo, e não nematódeo. O nematódeo do livro é a lombriga._
+- ◻️ estrela-do-mar — _Estrela-do-mar é equinodermo, e não nematódeo. O nematódeo do livro é a lombriga._
 - **Gabarito:** lombriga
 - **Explicação:** A lombriga é exemplo de nematódeo; a minhoca é anelídeo e a estrela-do-mar é equinodermo.
 

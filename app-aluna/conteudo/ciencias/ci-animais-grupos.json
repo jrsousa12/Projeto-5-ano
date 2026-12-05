@@ -81,14 +81,14 @@
       "enunciado": "O que diferencia os animais das plantas quanto ao alimento?",
       "alternativas": [
         "Os animais não produzem o próprio alimento e precisam se alimentar de outros seres vivos.",
-        "Todos os animais produzem o próprio alimento como as plantas.",
-        "As plantas latem e uivam como os animais.",
-        "Os animais não precisam de alimento."
+        "Os animais produzem o próprio alimento usando a luz do sol, assim como as plantas.",
+        "As plantas se alimentam de outros seres vivos, e os animais fazem o próprio alimento.",
+        "Os animais e as plantas conseguem alimento do mesmo jeito, comendo outros seres."
       ],
       "porque": [
-        "Os animais não produzem o próprio alimento.",
-        "Plantas não emitem sons como latidos ou uivos.",
-        "Animais alimentam-se de outros seres vivos."
+        "Quem usa a luz do sol para produzir o próprio alimento são as plantas, e não os animais.",
+        "É o contrário: as plantas produzem o próprio alimento, e os animais comem outros seres vivos.",
+        "As plantas não comem outros seres: elas produzem o próprio alimento."
       ],
       "explicacao": "Os animais não produzem o próprio alimento e obtêm energia alimentando-se de outros seres vivos.",
       "dica": "Pense em como o animal consegue alimento no ambiente."
@@ -172,14 +172,14 @@
       "enunciado": "Quais são formas de locomoção dos animais citadas no material?",
       "alternativas": [
         "Andar, correr, voar, nadar, pular e arrastar-se.",
-        "Apenas ficar parado sem se mover.",
-        "Somente flutuar nas nuvens.",
-        "Apenas crescer sem deslocar-se."
+        "Andar, correr e voar, mas nenhum animal nada.",
+        "Nadar e voar, porque animais não andam no chão.",
+        "Crescer, respirar, comer e dormir bastante."
       ],
       "porque": [
-        "Muitos animais se deslocam ativamente no ambiente.",
-        "Animais não flutuam nas nuvens.",
-        "A locomoção envolve deslocamento pelo espaço."
+        "Muitos animais nadam, como os peixes e as baleias.",
+        "Muitos animais andam e correm no chão, como o cachorro e o cavalo.",
+        "Crescer, respirar e comer são ações dos seres vivos, mas não são formas de se locomover."
       ],
       "explicacao": "Os animais deslocam-se de várias maneiras, como andar, correr, voar, nadar, pular ou arrastar-se."
     },
@@ -217,14 +217,14 @@
       "enunciado": "O que distingue o ser humano dos demais animais segundo o material?",
       "alternativas": [
         "A capacidade de se comunicar pela fala e pela escrita, raciocinar em problemas complexos e formar ideias.",
-        "Não ser um ser vivo.",
-        "Não precisar de alimento ou água.",
-        "Não pertencer ao reino animal."
+        "Ser o único animal que respira, se alimenta, cresce e precisa de água para viver.",
+        "Ser o único animal que tem coluna vertebral, ossos e o corpo coberto de pelos.",
+        "Ser o único animal que se locomove, andando e correndo com as pernas pelo chão."
       ],
       "porque": [
-        "O ser humano é um ser vivo e pertence ao grupo dos animais.",
-        "Todo ser vivo precisa de alimento e água para sobreviver.",
-        "O ser humano é um animal com características próprias de linguagem e raciocínio."
+        "Todos os animais respiram, se alimentam, crescem e precisam de água.",
+        "Muitos animais têm coluna vertebral, ossos e pelos, como o cachorro e o gato.",
+        "Muitos animais andam e correm, como o cavalo e o avestruz."
       ],
       "explicacao": "O ser humano é um animal que se destaca pela fala, pela escrita, pelo raciocínio complexo e pela formação de ideias."
     },
