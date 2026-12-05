@@ -2,6 +2,7 @@
 // Nenhum desenho escreve o valor marcado: a aluna precisa ler a escala (é isso que se treina).
 // Cores pelas variáveis do tema (css/medidas.css).
 import { COPO, milhar } from '../motor/medidas.js';
+import { balanca } from './medidas-balanca.js';
 
 const svg = (vb, nome, miolo, classe = '') => `<svg class="med-svg ${classe}" viewBox="${vb}" role="img" aria-label="${nome}">${miolo}</svg>`;
 
@@ -65,51 +66,7 @@ function relogio(v) {
     ${ponteiro((v % 720) * 0.5, 48, 'med-hora')}${ponteiro((v % 60) * 6, 78, 'med-minuto')}<circle class="med-centro" cx="110" cy="110" r="6"/>`, 'med-relogio');
 }
 
-// Balança de pratos: produto no prato da esquerda, pesos (empilhados) no da direita.
-// Só inclina depois de conferir (antes, ficaria fácil tentar até acertar). Tocar num peso do prato tira.
-const TAM_PESO = { 1000: [40, 32], 500: [38, 28], 200: [36, 25], 100: [34, 23] };
-const rotuloPeso = (g) => (g >= 1000 ? `${g / 1000} kg` : `${g} g`);
-function pesosNoPrato(pesos, cx) {
-  const linhas = [[]];
-  let largura = 0;
-  pesos.forEach((g, k) => {
-    const w = TAM_PESO[g][0];
-    if (largura + w > 124 && linhas.at(-1).length) { linhas.push([]); largura = 0; }
-    linhas.at(-1).push({ g, k, w, h: TAM_PESO[g][1] });
-    largura += w + 3;
-  });
-  let base = 178;
-  return linhas.map((linha) => {
-    const total = linha.reduce((a, p) => a + p.w + 3, -3);
-    let x = cx - total / 2;
-    const alto = Math.max(0, ...linha.map((p) => p.h));
-    const html = linha.map(({ g, k, w, h }) => {
-      const y = base - h;
-      const peca = `<g class="med-peso-svg" data-k="${k}" tabindex="0" role="button" aria-label="Tirar ${rotuloPeso(g)}">
-        <rect class="med-peso-alca" x="${x + w / 2 - 5}" y="${y}" width="10" height="6" rx="3"/>
-        <path class="med-peso-corpo" d="M${x + 1} ${base} L${x + w - 1} ${base} L${x + w - 5} ${y + 5} L${x + 5} ${y + 5} Z"/>
-        <text class="med-peso-texto" x="${x + w / 2}" y="${base - (h - 5) / 2 + 3.5}" text-anchor="middle">${rotuloPeso(g)}</text></g>`;
-      x += w + 3;
-      return peca;
-    }).join('');
-    base -= alto + 2;
-    return html;
-  }).join('');
-}
-
-function balanca(pesos = [], emoji = '🛍️', inclinar = 0) {
-  const a = Math.max(-8, Math.min(8, inclinar));
-  const d = (110 * Math.sin((a * Math.PI) / 180)).toFixed(1);
-  const prato = (cx, dy, miolo) => `<g transform="translate(0 ${dy})">
-    <path class="med-fio" d="M${cx} 40 L${cx - 56} 180 M${cx} 40 L${cx + 56} 180"/>${miolo}
-    <path class="med-prato" d="M${cx - 62} 180 Q${cx} 206 ${cx + 62} 180 Z"/></g>`;
-  return svg('0 0 360 232', 'Balança de pratos', `<rect class="med-corpo" x="130" y="214" width="100" height="14" rx="6"/>
-    <rect class="med-coluna" x="174" y="40" width="12" height="176" rx="4"/>
-    <g transform="rotate(${a} 180 40)"><line class="med-braco" x1="70" y1="40" x2="290" y2="40"/>
-      <path class="med-fiel" d="M176 40 L180 6 L184 40 Z"/></g><circle class="med-centro" cx="180" cy="40" r="7"/>
-    ${prato(70, -d, `<text x="70" y="176" font-size="46" text-anchor="middle">${emoji}</text>`)}
-    ${prato(290, d, pesosNoPrato(pesos, 290))}`, 'med-balanca');
-}
+// Balança de pratos: desenho em ./medidas-balanca.js (cores em css/medidas-balanca.css).
 
 export const DESENHOS = { regua, jarra, termometro, relogio, balanca };
 

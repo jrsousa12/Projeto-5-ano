@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas
+- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
