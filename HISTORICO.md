@@ -3,11 +3,14 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 5233bf0 -->
+<!-- ultimo-commit: 94092a1 -->
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)
 - 📦 `5233bf0` Prompt do Gemini para redesenhar a balança do Laboratório de medidas
+- 🔧 Balança redesenhada no estilo das figuras-molde do dono (braço curvo com ponteiro, coluna creme, base de madeira, pratos de tigela com 3 fios, pesos de cilindro); cores novas --med-madeira/--med-creme/--med-metal no tema.css e tema-escuro.css
+- 📦 `94092a1` Balança de pratos redesenhada (Gemini) no Laboratório de medidas
+- 🔧 Teste de usabilidade: ignora o aviso ERR_INTERNET_DISCONNECTED esperado na simulação de internet caída (falhava 2 em 3 vezes)
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado

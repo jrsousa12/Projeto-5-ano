@@ -39,6 +39,11 @@
   --med-prato: #e6e9f0;
   --med-peso: #c9ced9;
   --med-peso-texto: #2a2a3a;
+  --med-madeira: #e6ab76;        /* balança: base de madeira */
+  --med-madeira-escura: #b97a48;
+  --med-creme: #f6eee6;          /* balança: braço e coluna */
+  --med-metal: #c4c8d0;          /* balança: pesos */
+  --med-metal-claro: #e8ebf0;
 
   --escala: 1;
   --raio: 18px;

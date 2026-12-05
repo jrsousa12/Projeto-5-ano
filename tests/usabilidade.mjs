@@ -15,7 +15,8 @@ const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, servic
 const p = await ctx.newPage();
 const erros = [];
 p.on('pageerror', (e) => erros.push(e.message));
-p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+// Na simulação de internet caída, falhar ao carregar é esperado (não é erro do app).
+p.on('console', (m) => { if (m.type() === 'error' && !m.text().includes('ERR_INTERNET_DISCONNECTED')) erros.push(m.text()); });
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 
 try {

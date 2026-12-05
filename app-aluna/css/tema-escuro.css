@@ -31,6 +31,11 @@
   --med-prato: #464d63;
   --med-peso: #5b6275;
   --med-peso-texto: #f2f3f8;
+  --med-madeira: #8f5f38;
+  --med-madeira-escura: #6a4426;
+  --med-creme: #5a5568;
+  --med-metal: #6c7282;
+  --med-metal-claro: #8d93a3;
   --sombra: 0 3px 0 rgba(0, 0, 0, .35), 0 6px 18px rgba(0, 0, 0, .25);
 }
 /* Texto na cor da matéria: um pouco mais claro para ler bem no fundo escuro. */
