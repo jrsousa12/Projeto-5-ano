@@ -2,8 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Fichas de ideias erradas comuns por matéria para o motor de teoria (6 a 10 por matéria, o Claude escreve e o dono confere); sugerem distratores melhores**
-- Modelo indicado: **—** (). Trocar com `/model`.
+**Dono confere as fichas de ideias erradas (ferramentas/fichas/teoria/) e autoriza o código: o motor de teoria lê as fichas e sugere até 2 distratores por questão (regra 8 da receita), com teste guardado**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

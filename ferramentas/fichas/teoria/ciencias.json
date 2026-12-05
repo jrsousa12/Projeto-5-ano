@@ -1,0 +1,14 @@
+{
+  "_leia": "Ideias erradas comuns das alunas (o Claude escreve, o dono confere). palavras: 2 ou mais aparecendo no enunciado (sem acento, minúsculas, pode ser o começo da palavra) ligam a ideia à questão. ideia: alternativa errada sugerida. por_que: explicação curta do erro (vira o porque da errada).",
+  "teoria": [
+    {"palavras": ["baleia", "golfinho", "peixe", "mamifero"], "ideia": "Achar que a baleia e o golfinho são peixes porque vivem na água.", "por_que": "São mamíferos: respiram por pulmões e mamam quando filhotes."},
+    {"palavras": ["morcego", "ave", "voa", "mamifero"], "ideia": "Achar que o morcego é uma ave porque voa.", "por_que": "O morcego é mamífero: tem pelos e os filhotes mamam; não tem penas."},
+    {"palavras": ["aranha", "inseto", "patas", "artropode"], "ideia": "Achar que a aranha é um inseto.", "por_que": "Inseto tem 6 patas e corpo em 3 partes; aranha tem 8 patas: é aracnídeo."},
+    {"palavras": ["invertebrado", "vertebrado", "coluna", "esqueleto"], "ideia": "Achar que todo invertebrado é pequeno ou que não tem nenhuma proteção.", "por_que": "Invertebrado só não tem coluna vertebral; há polvos gigantes e animais com carapaça."},
+    {"palavras": ["minhoca", "cobra", "serpente", "invertebrado"], "ideia": "Achar que a minhoca é uma cobra pequena (vertebrado).", "por_que": "A minhoca é invertebrado (anelídeo); a cobra tem coluna e é réptil."},
+    {"palavras": ["cadeia", "alimentar", "produtor", "planta"], "ideia": "Achar que a cadeia alimentar começa no animal herbívoro.", "por_que": "Começa sempre no produtor (plantas e algas), que faz o próprio alimento com a luz do Sol."},
+    {"palavras": ["cadeia", "alimentar", "decompositor", "fungo", "bacteria"], "ideia": "Achar que os decompositores não fazem parte da cadeia ou são \"sujeira\".", "por_que": "Fungos e bactérias decompõem os restos e devolvem nutrientes ao solo para as plantas."},
+    {"palavras": ["anfibio", "sapo", "reptil", "jacare"], "ideia": "Achar que o sapo é réptil.", "por_que": "O sapo é anfíbio: pele úmida e nasce na água (girino); répteis têm escamas."},
+    {"palavras": ["carnivoro", "herbivoro", "consumidor", "come"], "ideia": "Trocar herbívoro (come plantas) com carnívoro (come outros animais).", "por_que": "Herbívoro come plantas (vaca, coelho); carnívoro come outros animais (onça)."}
+  ]
+}

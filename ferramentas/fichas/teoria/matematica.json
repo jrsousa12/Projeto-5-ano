@@ -1,0 +1,15 @@
+{
+  "_leia": "Ideias erradas comuns das alunas (o Claude escreve, o dono confere). palavras: 2 ou mais aparecendo no enunciado (sem acento, minúsculas, pode ser o começo da palavra) ligam a ideia à questão. ideia: alternativa errada sugerida. por_que: explicação curta do erro (vira o porque da errada).",
+  "teoria": [
+    {"palavras": ["fracao", "maior", "compare", "comparar"], "ideia": "Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4).", "por_que": "Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8."},
+    {"palavras": ["fracao", "soma", "somar", "adicao"], "ideia": "Somar numerador com numerador e denominador com denominador (1/2 + 1/3 = 2/5).", "por_que": "Para somar, os denominadores precisam ser iguais: 1/2 + 1/3 = 3/6 + 2/6 = 5/6."},
+    {"palavras": ["fracao", "multiplicacao", "multiplicar", "denominador"], "ideia": "Na multiplicação de frações, igualar os denominadores antes, como na soma.", "por_que": "Na multiplicação é direto: numerador × numerador e denominador × denominador."},
+    {"palavras": ["porcentagem", "cento", "valor", "desconto"], "ideia": "Achar que 10% de qualquer valor é sempre 10 reais.", "por_que": "10% é a décima parte do valor: 10% de 80 é 8; de 200 é 20."},
+    {"palavras": ["porcentagem", "metade", "quarta", "parte"], "ideia": "Confundir 25% com metade.", "por_que": "Metade é 50%; 25% é a quarta parte (metade da metade)."},
+    {"palavras": ["hora", "minutos", "tempo", "duracao"], "ideia": "Contar 1 hora como 100 minutos (1h30 = 130 min).", "por_que": "1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos."},
+    {"palavras": ["quilo", "grama", "massa", "kg"], "ideia": "Achar que 1 kg = 100 g.", "por_que": "Quilo quer dizer mil: 1 kg = 1000 g."},
+    {"palavras": ["litro", "mililitro", "capacidade", "ml"], "ideia": "Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL.", "por_que": "Capacidade não é massa; e 1 L = 1000 mL."},
+    {"palavras": ["area", "perimetro", "quadrado", "retangulo"], "ideia": "Calcular o perímetro (soma dos lados) quando a pergunta é a área.", "por_que": "Área é o espaço de dentro (base × altura); perímetro é o contorno."},
+    {"palavras": ["divisao", "resto", "dividir", "quociente"], "ideia": "Deixar um resto maior que o divisor.", "por_que": "O resto é sempre menor que o divisor; se sobrar mais, cabe mais uma vez."}
+  ]
+}

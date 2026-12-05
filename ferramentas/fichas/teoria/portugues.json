@@ -1,0 +1,15 @@
+{
+  "_leia": "Ideias erradas comuns das alunas (o Claude escreve, o dono confere). palavras: 2 ou mais aparecendo no enunciado (sem acento, minúsculas, pode ser o começo da palavra) ligam a ideia à questão. ideia: alternativa errada sugerida. por_que: explicação curta do erro (vira o porque da errada).",
+  "teoria": [
+    {"palavras": ["pronome", "reto", "obliquo"], "ideia": "Usar pronome reto depois do verbo: \"Eu vi ele na escola.\"", "por_que": "Depois do verbo, a norma pede o oblíquo: \"Eu o vi na escola.\""},
+    {"palavras": ["pronome", "mim", "eu", "fazer"], "ideia": "\"Isso é para mim fazer.\"", "por_que": "Quem faz a ação é sujeito, e sujeito pede pronome reto: \"para eu fazer\"."},
+    {"palavras": ["tratamento", "vossa", "senhoria", "excelencia"], "ideia": "Usar \"Vossa Excelência\" para falar de uma autoridade (e não com ela).", "por_que": "\"Vossa\" é para falar COM a pessoa; para falar DELA, usa-se \"Sua Excelência\"."},
+    {"palavras": ["verbo", "tempo", "passado", "futuro", "presente"], "ideia": "Achar que \"cantaram\" (passado) e \"cantarão\" (futuro) são o mesmo tempo.", "por_que": "-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã."},
+    {"palavras": ["conjugacao", "verbo", "infinitivo", "por"], "ideia": "Colocar o verbo \"pôr\" na 4ª conjugação ou na 3ª (-IR).", "por_que": "\"Pôr\" vem do antigo \"poer\" e é da 2ª conjugação (-ER)."},
+    {"palavras": ["sujeito", "predicado", "oracao", "frase"], "ideia": "Achar que o sujeito é sempre a primeira palavra da frase.", "por_que": "O sujeito é de quem se fala; pode vir depois do verbo: \"Chegaram as férias.\""},
+    {"palavras": ["silaba", "tonica", "oxitona", "paroxitona", "proparoxitona"], "ideia": "Achar que a sílaba tônica é sempre a que tem acento gráfico.", "por_que": "Toda palavra tem sílaba tônica, com ou sem acento: \"ca-SA\" não tem acento e é paroxítona."},
+    {"palavras": ["silaba", "contar", "oxitona", "proparoxitona"], "ideia": "Contar as sílabas da esquerda para a direita para classificar a tônica.", "por_que": "Conta-se de trás para frente: última (oxítona), penúltima (paroxítona), antepenúltima (proparoxítona)."},
+    {"palavras": ["adjetivo", "patrio", "nasce", "estado", "cidade"], "ideia": "Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio).", "por_que": "Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio."},
+    {"palavras": ["locucao", "adjetiva", "adjetivo", "equivale"], "ideia": "Achar que qualquer grupo de palavras com \"de\" é locução adjetiva (ex.: \"saiu de casa\").", "por_que": "Locução adjetiva caracteriza um substantivo e troca por um adjetivo: \"amor de mãe\" = \"amor materno\"."}
+  ]
+}

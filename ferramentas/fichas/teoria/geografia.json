@@ -1,0 +1,12 @@
+{
+  "_leia": "Ideias erradas comuns das alunas (o Claude escreve, o dono confere). palavras: 2 ou mais aparecendo no enunciado (sem acento, minúsculas, pode ser o começo da palavra) ligam a ideia à questão. ideia: alternativa errada sugerida. por_que: explicação curta do erro (vira o porque da errada).",
+  "teoria": [
+    {"palavras": ["clima", "tempo", "diferenca", "chuva"], "ideia": "Confundir tempo (como está o dia hoje) com clima.", "por_que": "Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos."},
+    {"palavras": ["clima", "equatorial", "amazonia", "norte"], "ideia": "Achar que o clima equatorial é seco.", "por_que": "O equatorial é quente e muito úmido, com chuva o ano todo (Amazônia)."},
+    {"palavras": ["clima", "semiarido", "nordeste", "sertao"], "ideia": "Achar que o semiárido tem chuva bem distribuída o ano todo.", "por_que": "No semiárido chove pouco e de forma irregular; há longos períodos de seca."},
+    {"palavras": ["clima", "subtropical", "sul", "frio"], "ideia": "Achar que o clima mais frio do Brasil fica no Norte.", "por_que": "O mais frio é o subtropical, no Sul, com invernos frios e até geada."},
+    {"palavras": ["clima", "tropical", "estacoes", "verao", "inverno"], "ideia": "Achar que o clima tropical tem quatro estações bem marcadas.", "por_que": "O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco."},
+    {"palavras": ["clima", "litoral", "umido", "mar"], "ideia": "Achar que a umidade do mar não muda o clima do litoral.", "por_que": "O mar traz umidade: o litoral tende a ser mais úmido e ter menos variação de temperatura."},
+    {"palavras": ["clima", "altitude", "montanha", "serra"], "ideia": "Achar que, quanto mais alto, mais quente.", "por_que": "Quanto maior a altitude, mais frio: por isso há o clima tropical de altitude."}
+  ]
+}

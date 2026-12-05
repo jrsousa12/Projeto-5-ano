@@ -1,0 +1,12 @@
+{
+  "_leia": "Ideias erradas comuns das alunas (o Claude escreve, o dono confere). palavras: 2 ou mais aparecendo no enunciado (sem acento, minúsculas, pode ser o começo da palavra) ligam a ideia à questão. ideia: alternativa errada sugerida. por_que: explicação curta do erro (vira o porque da errada).",
+  "teoria": [
+    {"palavras": ["constituicao", "lei", "importante", "maior"], "ideia": "Achar que a Constituição é uma lei como as outras, que pode ser contrariada.", "por_que": "Ela é a lei maior do país: nenhuma outra lei pode ir contra ela."},
+    {"palavras": ["constituicao", "quem", "escreveu", "presidente"], "ideia": "Achar que o presidente escreveu a Constituição sozinho.", "por_que": "Foi feita pela Assembleia Constituinte, com deputados e senadores eleitos pelo povo."},
+    {"palavras": ["constituicao", "1988", "cidada", "ano"], "ideia": "Achar que a Constituição atual é de 1500 ou da independência (1822).", "por_que": "A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã."},
+    {"palavras": ["direito", "dever", "cidadao", "cidadania"], "ideia": "Achar que cidadania é só ter direitos, sem deveres.", "por_que": "Ser cidadão é ter direitos e também cumprir deveres (respeitar leis, votar, cuidar do bem comum)."},
+    {"palavras": ["poder", "tres", "executivo", "legislativo", "judiciario"], "ideia": "Trocar as funções: achar que o Judiciário faz as leis.", "por_que": "Legislativo faz as leis, Executivo governa e aplica, Judiciário julga."},
+    {"palavras": ["crianca", "eca", "direito", "adolescente"], "ideia": "Achar que criança não tem direitos garantidos por lei.", "por_que": "A Constituição e o ECA garantem às crianças direitos como escola, saúde e proteção."},
+    {"palavras": ["voto", "votar", "eleicao", "idade"], "ideia": "Achar que o voto é obrigatório a partir dos 16 anos.", "por_que": "Aos 16 e 17 anos é opcional; é obrigatório dos 18 aos 70 anos."}
+  ]
+}
