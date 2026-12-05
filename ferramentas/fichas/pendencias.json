@@ -1,4 +1,11 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmxaz1es1",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Motor especialista (revisor automático, sem internet) para as questões de todas as matérias: plano em NOTAS.md (05/12); começar com o sim do dono"
+    }
+  ]
 }

@@ -1,11 +1,18 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Motor especialista (revisor automático, sem internet) para as questões de todas as matérias: plano em NOTAS.md (05/12); começar com o sim do dono**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
+
+## 05/12/2026 — motor especialista (revisor automático)
+- Dono pediu um revisor automático de questões de todas as matérias (fatos, gabarito × explicação, linguagem do 5º ano, ortografia, quase iguais, habilidade × matéria, nota de risco). Versão **sem internet**: só regras e fichas em `ferramentas/fichas/especialista/`; só avisa.
+- **Internet fica desligada** (decisão do dono). **Possibilidade futura**: opção `--internet` que manda as questões ao Gemini por chave de API (chave fora do repositório, guardada no ambiente) ou gera lotes de revisão para colar no Gemini; respostas guardadas em cache; a publicação nunca depende disso. Sites (Wikipédia etc.) descartados.
 
 ## 04/12/2026 — etapa 6
 - Dono escolheu: sem assuntos novos da BNCC por enquanto (todos os temas da prova já estão no app); recursos do `funcionalidades.md`; **na ordem das provas** (LP 07/12 → MA 08/12 → HI/GE 10/12 → CI 14/12).
