@@ -1,6 +1,6 @@
 // Service worker do app da aluna: "rede primeiro", com cópia para usar sem internet.
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-aluna-e8f118317d';
+const VERSAO = 'clau-aluna-96553e7511';
 const ARQUIVOS = [
   './',
   './conteudo/atividades.json',
@@ -153,8 +153,10 @@ const ARQUIVOS = [
   './js/motor/ordem.js',
   './js/motor/palavra-escondida.js',
   './js/motor/passo-a-passo.js',
+  './js/motor/passos-comum.js',
   './js/motor/passos-contas.js',
   './js/motor/passos-fracoes.js',
+  './js/motor/passos-mult-div.js',
   './js/motor/pistas.js',
   './js/motor/pizza.js',
   './js/motor/relatorio.js',
@@ -220,6 +222,7 @@ const ARQUIVOS = [
   './js/visual-clau.js',
   './js/voz.js',
   './manifest.json',
+  './RECURSOS.md',
 ];
 
 self.addEventListener('install', (ev) => {
