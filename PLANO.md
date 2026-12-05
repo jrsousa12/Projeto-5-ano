@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono
-- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
+- Fichas de ideias erradas comuns por matéria para o motor de teoria (6 a 10 por matéria, o Claude escreve e o dono confere); sugerem distratores melhores
+- **Modelo indicado: undefined** (undefined). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

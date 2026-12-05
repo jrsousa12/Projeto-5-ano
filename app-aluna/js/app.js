@@ -31,6 +31,7 @@ import { telaOrdem } from './telas/ordem.js';
 import { telaMontePalavra } from './telas/monte-palavra.js';
 import { telaClassifique } from './telas/classifique.js';
 import { telaQuemE } from './telas/quem-e.js';
+import { telaCiclo } from './telas/ciclo-vida.js';
 import { telaPalavraEscondida } from './telas/palavra-escondida.js';
 import { telaMercadinho } from './telas/mercadinho.js';
 import { telaMedidas } from './telas/medidas.js';
@@ -75,6 +76,7 @@ const ROTAS = {
   montepalavra: telaMontePalavra,
   classifique: telaClassifique,
   quemeeste: telaQuemE,
+  ciclo: telaCiclo,
   palavraescondida: telaPalavraEscondida,
   mercadinho: telaMercadinho,
   medidas: telaMedidas,

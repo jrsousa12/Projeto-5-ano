@@ -15,7 +15,8 @@
     "mercadinho": "node tests/mercadinho.mjs",
     "medidas": "node tests/medidas.mjs",
     "passoapasso": "node tests/passo-a-passo.mjs",
-    "chefao": "node tests/chefao.mjs"
+    "chefao": "node tests/chefao.mjs",
+    "ciclo": "node tests/ciclo.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -39,10 +40,11 @@
     { "padrao": "tests/medidas.mjs", "testes": ["medidas"] },
     { "padrao": "tests/passo-a-passo.mjs", "testes": ["passoapasso"] },
     { "padrao": "tests/chefao.mjs", "testes": ["chefao"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
+    { "padrao": "tests/ciclo.mjs", "testes": ["ciclo"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao", "ciclo"] },
     { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao", "ciclo"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao", "ciclo"] },
     { "padrao": "painel-professor/**", "testes": ["painel", "recursos"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]

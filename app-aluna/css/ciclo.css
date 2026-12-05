@@ -1,0 +1,47 @@
+/* Ciclo de vida do sapo (#ciclo): js/telas/ciclo-vida.js + ciclo-desenhos.js. Prefixo cic-. Cores pelo tema.css. */
+.cic-linha { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem; list-style: none; padding: 0; margin: .4rem 0 .2rem; font-size: .8rem; }
+.cic-linha li { display: flex; align-items: center; gap: .2rem; padding: .2rem .5rem; border-radius: 99px; background: var(--bege); color: var(--suave); }
+.cic-linha li.feita { background: var(--ok-fundo); color: var(--ok); }
+.cic-linha li.atual { background: var(--cor); color: #fff; font-weight: 700; }
+.cic-n { font-weight: 700; }
+.cic-linha .cic-volta { background: none; font-size: 1.1rem; }
+
+.cic-quadro { margin: .4rem 0; padding: .5rem; background: var(--papel); border: 2px solid var(--linha); border-radius: var(--raio, 14px); }
+.cic-quadro figcaption { margin-top: .5rem; text-align: center; line-height: 1.45; }
+.cic-svg { display: block; width: 100%; height: auto; border-radius: 10px; }
+.cic-grande { max-width: 420px; margin: 0 auto; }
+.cic-pergunta { text-align: center; font-weight: 700; margin: .7rem 0 .4rem; }
+.cic-opcoes { display: grid; gap: .5rem; }
+.cic-opcao { white-space: normal; }
+.cic-opcao.certa { background: var(--ok); color: #fff; }
+.cic-opcao.errada { background: var(--erro); color: #fff; }
+
+/* Rodada final: casas numeradas + cartas para tocar em ordem. */
+.cic-casas { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; list-style: none; padding: 0; margin: .5rem 0; }
+.cic-casas li { position: relative; min-height: 64px; border: 2px dashed var(--linha); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.cic-casas li.cheia { border-style: solid; border-color: var(--ok); animation: cic-entra .35s ease-out; }
+.cic-num { position: absolute; top: 2px; left: 5px; font-weight: 700; color: var(--suave); font-size: .8rem; z-index: 1; }
+.cic-cartas { display: grid; grid-template-columns: repeat(2, 1fr); gap: .5rem; }
+.cic-carta { display: flex; flex-direction: column; align-items: center; gap: .2rem; padding: .4rem; border: 2px solid var(--linha); border-radius: 12px; background: var(--papel); color: var(--texto); font: inherit; font-weight: 700; cursor: pointer; }
+.cic-carta.usada { opacity: .35; }
+.cic-treme { animation: cic-treme .35s; border-color: var(--erro); }
+
+/* Animações dos desenhos. */
+.cic-onda { animation: cic-onda 3s ease-in-out infinite alternate; }
+.cic-ovos { animation: cic-boia 2.4s ease-in-out infinite alternate; }
+.cic-nada { animation: cic-nada 3.2s ease-in-out infinite alternate; }
+.cic-cauda { transform-box: fill-box; transform-origin: right center; animation: cic-cauda .5s ease-in-out infinite alternate; }
+.cic-bolha { animation: cic-bolha 2s ease-in infinite; }
+.cic-papo { transform-box: fill-box; transform-origin: center; animation: cic-papo 1.4s ease-in-out infinite; }
+.cic-sapo { animation: cic-pulo 4s ease-in-out infinite; }
+
+@keyframes cic-onda { to { transform: translateX(-6px); } }
+@keyframes cic-boia { to { transform: translateY(3px); } }
+@keyframes cic-nada { to { transform: translateX(26px); } }
+@keyframes cic-cauda { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }
+@keyframes cic-bolha { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-40px); opacity: 0; } }
+@keyframes cic-papo { 50% { transform: scale(1.35); } }
+@keyframes cic-pulo { 0%, 80%, 100% { transform: translateY(0); } 88% { transform: translateY(-10px); } }
+@keyframes cic-treme { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+@keyframes cic-entra { from { transform: scale(.6); } }
+@media (prefers-reduced-motion: reduce) { .cic-svg *, .cic-casas li, .cic-treme { animation: none !important; } }
