@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Motor especialista (revisor automático, sem internet) para as questões de todas as matérias: plano em NOTAS.md (05/12); começar com o sim do dono
+- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

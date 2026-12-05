@@ -1,0 +1,147 @@
+{
+  "_leia": "Fatos certos da matéria para o motor especialista. tema: palavras (sem acento, minúsculas; vale o começo da palavra) que precisam aparecer na frase; errados: ideias erradas (palavras exatas sem acento, ou re:<regex de uma palavra>) procuradas DEPOIS do tema, até janela palavras (padrão 6). Frases com negação (não, nunca, falso, errado...) não contam. nota: o fato certo. O Claude escreve, o dono confere; calibrar = editar aqui. grupo: fatos do mesmo grupo (ex.: oxítona × paroxítona) não se conferem numa frase que compara os dois. exceto: palavras que fazem pular o fato (ex.: \"meia\" hora).",
+  "fatos": [
+    {
+      "tema": [
+        "equatorial"
+      ],
+      "errados": [
+        "frio",
+        "frios",
+        "seco",
+        "secos",
+        "pouca chuva",
+        "neve",
+        "geada",
+        "regiao sul",
+        "sul do brasil",
+        "nordeste",
+        "semiarido"
+      ],
+      "nota": "Clima equatorial: quente e úmido, chuva o ano todo (Norte/Amazônia).",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "semiarido"
+      ],
+      "errados": [
+        "muita chuva",
+        "chove muito",
+        "chuvoso",
+        "chuvas o ano todo",
+        "umido",
+        "neve",
+        "geada",
+        "frio",
+        "regiao sul",
+        "amazonia",
+        "regiao norte"
+      ],
+      "nota": "Clima semiárido: quente e seco, pouca chuva (sertão do Nordeste).",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "subtropical"
+      ],
+      "errados": [
+        "regiao norte",
+        "amazonia",
+        "nordeste",
+        "sertao",
+        "quente o ano todo",
+        "sem inverno"
+      ],
+      "nota": "Clima subtropical: estações bem marcadas, inverno frio, pode ter geada e neve (Sul).",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "tropical",
+        "altitude"
+      ],
+      "errados": [
+        "amazonia",
+        "sertao",
+        "neve todo",
+        "sem chuva"
+      ],
+      "nota": "Tropical de altitude: serras do Sudeste, mais ameno.",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "neve"
+      ],
+      "errados": [
+        "amazonia",
+        "regiao norte",
+        "nordeste",
+        "sertao",
+        "manaus",
+        "belem"
+      ],
+      "janela": 8,
+      "nota": "Neve no Brasil só acontece, às vezes, nas serras do Sul.",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "seca"
+      ],
+      "errados": [
+        "regiao sul",
+        "amazonia",
+        "chuva o ano todo"
+      ],
+      "janela": 4,
+      "nota": "A seca é mais forte no sertão nordestino (semiárido).",
+      "grupo": "clima"
+    },
+    {
+      "tema": [
+        "tempo",
+        "atmosferic"
+      ],
+      "errados": [
+        "muitos anos",
+        "longo periodo",
+        "anos seguidos",
+        "30 anos"
+      ],
+      "janela": 8,
+      "nota": "Tempo atmosférico = como está o ar agora (hoje, neste momento).",
+      "grupo": "tempoclima"
+    },
+    {
+      "tema": [
+        "clima",
+        "lugar"
+      ],
+      "errados": [
+        "so hoje",
+        "neste momento",
+        "agora mesmo",
+        "num dia"
+      ],
+      "janela": 6,
+      "nota": "Clima = o que costuma acontecer num lugar durante muitos anos.",
+      "grupo": "tempoclima"
+    },
+    {
+      "tema": [
+        "linha",
+        "equador"
+      ],
+      "errados": [
+        "regiao sul",
+        "sul do brasil",
+        "rio grande do sul",
+        "sao paulo"
+      ],
+      "janela": 8,
+      "nota": "A Linha do Equador passa pelo norte do Brasil."
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "_leia": "Fatos certos da matéria para o motor especialista. tema: palavras (sem acento, minúsculas; vale o começo da palavra) que precisam aparecer na frase; errados: ideias erradas (palavras exatas sem acento, ou re:<regex de uma palavra>) procuradas DEPOIS do tema, até janela palavras (padrão 6). Frases com negação (não, nunca, falso, errado...) não contam. nota: o fato certo. O Claude escreve, o dono confere; calibrar = editar aqui. grupo: fatos do mesmo grupo (ex.: oxítona × paroxítona) não se conferem numa frase que compara os dois. exceto: palavras que fazem pular o fato (ex.: \"meia\" hora).",
+  "fatos": [
+    {
+      "tema": [
+        "baleia"
+      ],
+      "errados": [
+        "peixe",
+        "peixes",
+        "branquias"
+      ],
+      "nota": "A baleia é mamífero e respira por pulmões."
+    },
+    {
+      "tema": [
+        "golfinho"
+      ],
+      "errados": [
+        "peixe",
+        "peixes",
+        "branquias"
+      ],
+      "nota": "O golfinho é mamífero e respira por pulmões."
+    },
+    {
+      "tema": [
+        "morcego"
+      ],
+      "errados": [
+        "ave",
+        "aves",
+        "passaro"
+      ],
+      "nota": "O morcego é mamífero (o único que voa)."
+    },
+    {
+      "tema": [
+        "pinguim"
+      ],
+      "errados": [
+        "mamifero",
+        "mamiferos",
+        "peixe",
+        "peixes"
+      ],
+      "nota": "O pinguim é ave."
+    },
+    {
+      "tema": [
+        "tartaruga"
+      ],
+      "errados": [
+        "anfibio",
+        "anfibios",
+        "mamifero"
+      ],
+      "nota": "A tartaruga é réptil."
+    },
+    {
+      "tema": [
+        "jacare"
+      ],
+      "errados": [
+        "anfibio",
+        "anfibios",
+        "peixe"
+      ],
+      "nota": "O jacaré é réptil."
+    },
+    {
+      "tema": [
+        "cobra"
+      ],
+      "errados": [
+        "anfibio",
+        "anfibios",
+        "invertebrado"
+      ],
+      "nota": "A cobra é réptil e vertebrada."
+    },
+    {
+      "tema": [
+        "sapo"
+      ],
+      "errados": [
+        "reptil",
+        "repteis",
+        "mamifero"
+      ],
+      "nota": "O sapo é anfíbio."
+    },
+    {
+      "tema": [
+        "girino"
+      ],
+      "errados": [
+        "pulmoes",
+        "pulmao"
+      ],
+      "janela": 5,
+      "nota": "O girino respira por brânquias."
+    },
+    {
+      "tema": [
+        "aranha"
+      ],
+      "errados": [
+        "inseto",
+        "insetos",
+        "seis patas",
+        "6 patas"
+      ],
+      "nota": "A aranha é aracnídeo e tem 8 patas."
+    },
+    {
+      "tema": [
+        "escorpiao"
+      ],
+      "errados": [
+        "inseto",
+        "insetos"
+      ],
+      "nota": "O escorpião é aracnídeo."
+    },
+    {
+      "tema": [
+        "inseto"
+      ],
+      "errados": [
+        "oito patas",
+        "8 patas",
+        "quatro patas",
+        "4 patas"
+      ],
+      "nota": "Os insetos têm 6 patas."
+    },
+    {
+      "tema": [
+        "minhoca"
+      ],
+      "errados": [
+        "inseto",
+        "insetos",
+        "cobra",
+        "vertebrad",
+        "molusco"
+      ],
+      "nota": "A minhoca é anelídeo (invertebrado)."
+    },
+    {
+      "tema": [
+        "caranguejo"
+      ],
+      "errados": [
+        "inseto",
+        "insetos",
+        "peixe",
+        "molusco"
+      ],
+      "nota": "O caranguejo é crustáceo."
+    },
+    {
+      "tema": [
+        "camarao"
+      ],
+      "errados": [
+        "inseto",
+        "insetos",
+        "peixe",
+        "molusco"
+      ],
+      "nota": "O camarão é crustáceo."
+    },
+    {
+      "tema": [
+        "polvo"
+      ],
+      "errados": [
+        "peixe",
+        "crustaceo",
+        "vertebrad"
+      ],
+      "nota": "O polvo é molusco."
+    },
+    {
+      "tema": [
+        "caracol"
+      ],
+      "errados": [
+        "inseto",
+        "crustaceo",
+        "vertebrad"
+      ],
+      "nota": "O caracol é molusco."
+    },
+    {
+      "tema": [
+        "estrela",
+        "mar"
+      ],
+      "errados": [
+        "peixe",
+        "peixes",
+        "molusco"
+      ],
+      "nota": "A estrela-do-mar é equinodermo."
+    },
+    {
+      "tema": [
+        "agua",
+        "viva"
+      ],
+      "errados": [
+        "peixe",
+        "peixes",
+        "molusco"
+      ],
+      "nota": "A água-viva é cnidário."
+    },
+    {
+      "tema": [
+        "invertebrad"
+      ],
+      "errados": [
+        "tem coluna",
+        "tem esqueleto interno",
+        "com coluna",
+        "possuem coluna",
+        "tem vertebras"
+      ],
+      "nota": "Invertebrados não têm coluna vertebral.",
+      "grupo": "coluna"
+    },
+    {
+      "tema": [
+        "vertebrad"
+      ],
+      "errados": [
+        "sem coluna",
+        "nao tem coluna"
+      ],
+      "nota": "Vertebrados têm coluna vertebral.",
+      "grupo": "coluna"
+    },
+    {
+      "tema": [
+        "mamifer"
+      ],
+      "errados": [
+        "penas",
+        "escamas",
+        "branquias"
+      ],
+      "janela": 5,
+      "nota": "Mamíferos têm pelos e mamam quando filhotes."
+    },
+    {
+      "tema": [
+        "aves"
+      ],
+      "errados": [
+        "pelos",
+        "mamam",
+        "amamentam",
+        "escamas"
+      ],
+      "janela": 5,
+      "nota": "Aves têm penas e bico e põem ovos."
+    },
+    {
+      "tema": [
+        "peixe"
+      ],
+      "errados": [
+        "pulmoes",
+        "pulmao",
+        "penas",
+        "pelos"
+      ],
+      "janela": 5,
+      "nota": "Peixes respiram por brânquias."
+    },
+    {
+      "tema": [
+        "produtor"
+      ],
+      "errados": [
+        "animal",
+        "animais",
+        "carnivor",
+        "herbivor",
+        "consumidor",
+        "fungo",
+        "fungos"
+      ],
+      "janela": 5,
+      "nota": "Produtores são as plantas (e algas): fazem o próprio alimento.",
+      "grupo": "cadeia",
+      "exceto": [
+        "consumidor"
+      ]
+    },
+    {
+      "tema": [
+        "decompositor"
+      ],
+      "errados": [
+        "sao plantas",
+        "sao as plantas",
+        "sao animais",
+        "sao os animais"
+      ],
+      "janela": 5,
+      "nota": "Decompositores são fungos e bactérias.",
+      "grupo": "cadeia",
+      "exceto": [
+        "consumidor"
+      ]
+    },
+    {
+      "tema": [
+        "herbivor"
+      ],
+      "errados": [
+        "come carne",
+        "comem carne",
+        "comem outros animais",
+        "come outros animais"
+      ],
+      "nota": "Herbívoros comem plantas.",
+      "grupo": "cadeia",
+      "exceto": [
+        "consumidor"
+      ]
+    },
+    {
+      "tema": [
+        "carnivor"
+      ],
+      "errados": [
+        "come plantas",
+        "comem plantas",
+        "come so plantas",
+        "comem so plantas"
+      ],
+      "nota": "Carnívoros comem outros animais.",
+      "grupo": "cadeia",
+      "exceto": [
+        "consumidor"
+      ]
+    },
+    {
+      "tema": [
+        "cadeia",
+        "comec"
+      ],
+      "errados": [
+        "consumidor",
+        "consumidores",
+        "herbivor",
+        "carnivor",
+        "decompositor"
+      ],
+      "nota": "A cadeia alimentar começa pelo produtor.",
+      "grupo": "cadeia",
+      "exceto": [
+        "consumidor"
+      ]
+    }
+  ]
+}

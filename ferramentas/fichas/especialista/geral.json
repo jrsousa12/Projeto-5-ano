@@ -1,0 +1,251 @@
+{
+  "_leia": "Ficha geral do motor especialista (todas as matérias). ortografia: errado → certo (com acento; 're:' = expressão regular de UMA palavra); vale fora de aspas/negrito/parênteses e, em Português, não nas alternativas erradas. dificeis: começo da palavra (sem acento) → troca sugerida; palavras-chave do assunto não contam. limites: tamanho máximo em palavras. Calibrar = editar aqui. permitidas: começos de palavra que não contam como difíceis (ex.: denominador).",
+  "limites": {
+    "palavrasFrase": 30,
+    "palavrasEnunciado": 60,
+    "palavrasExplicacao": 60
+  },
+  "ortografia": [
+    {
+      "errado": "concerteza",
+      "certo": "com certeza"
+    },
+    {
+      "errado": "derrepente",
+      "certo": "de repente"
+    },
+    {
+      "errado": "porisso",
+      "certo": "por isso"
+    },
+    {
+      "errado": "apartir",
+      "certo": "a partir"
+    },
+    {
+      "errado": "menas",
+      "certo": "menos"
+    },
+    {
+      "errado": "seje",
+      "certo": "seja"
+    },
+    {
+      "errado": "esteje",
+      "certo": "esteja"
+    },
+    {
+      "errado": "mendingo",
+      "certo": "mendigo"
+    },
+    {
+      "errado": "previlégio",
+      "certo": "privilégio"
+    },
+    {
+      "errado": "excessão",
+      "certo": "exceção"
+    },
+    {
+      "errado": "nescessário",
+      "certo": "necessário"
+    },
+    {
+      "errado": "beneficiente",
+      "certo": "beneficente"
+    },
+    {
+      "errado": "poblema",
+      "certo": "problema"
+    },
+    {
+      "errado": "cabeleleiro",
+      "certo": "cabeleireiro"
+    },
+    {
+      "errado": "impecilho",
+      "certo": "empecilho"
+    },
+    {
+      "errado": "houveram",
+      "certo": "houve (haver no sentido de existir não vai ao plural)"
+    },
+    {
+      "errado": "voce",
+      "certo": "você"
+    },
+    {
+      "errado": "voces",
+      "certo": "vocês"
+    },
+    {
+      "errado": "tambem",
+      "certo": "também"
+    },
+    {
+      "errado": "nao",
+      "certo": "não"
+    },
+    {
+      "errado": "entao",
+      "certo": "então"
+    },
+    {
+      "errado": "sao",
+      "certo": "são"
+    },
+    {
+      "errado": "atraves",
+      "certo": "através"
+    },
+    {
+      "errado": "alguem",
+      "certo": "alguém"
+    },
+    {
+      "errado": "ninguem",
+      "certo": "ninguém"
+    },
+    {
+      "errado": "porem",
+      "certo": "porém"
+    },
+    {
+      "errado": "tres",
+      "certo": "três"
+    },
+    {
+      "errado": "numero",
+      "certo": "número"
+    },
+    {
+      "errado": "agua",
+      "certo": "água"
+    },
+    {
+      "errado": "silaba",
+      "certo": "sílaba"
+    },
+    {
+      "errado": "tonica",
+      "certo": "tônica"
+    },
+    {
+      "errado": "proximo",
+      "certo": "próximo"
+    },
+    {
+      "errado": "proxima",
+      "certo": "próxima"
+    },
+    {
+      "errado": "ultimo",
+      "certo": "último"
+    },
+    {
+      "errado": "ultima",
+      "certo": "última"
+    },
+    {
+      "errado": "re:\\p{L}*(cao|coes|çao|çoes)",
+      "certo": "-ção / -ções (cedilha e til)"
+    }
+  ],
+  "dificeis": [
+    {
+      "palavra": "outrossim",
+      "troca": "também"
+    },
+    {
+      "palavra": "destarte",
+      "troca": "assim"
+    },
+    {
+      "palavra": "mormente",
+      "troca": "principalmente"
+    },
+    {
+      "palavra": "concernente",
+      "troca": "sobre"
+    },
+    {
+      "palavra": "supracitad",
+      "troca": "que falamos acima"
+    },
+    {
+      "palavra": "doravante",
+      "troca": "daqui em diante"
+    },
+    {
+      "palavra": "conquanto",
+      "troca": "embora"
+    },
+    {
+      "palavra": "porquanto",
+      "troca": "porque"
+    },
+    {
+      "palavra": "ademais",
+      "troca": "além disso"
+    },
+    {
+      "palavra": "todavia",
+      "troca": "mas"
+    },
+    {
+      "palavra": "contudo",
+      "troca": "mas"
+    },
+    {
+      "palavra": "proveniente",
+      "troca": "que vem de"
+    },
+    {
+      "palavra": "subsequente",
+      "troca": "seguinte"
+    },
+    {
+      "palavra": "efetua",
+      "troca": "faz"
+    },
+    {
+      "palavra": "efetuar",
+      "troca": "fazer"
+    },
+    {
+      "palavra": "individuo",
+      "troca": "pessoa"
+    },
+    {
+      "palavra": "aludid",
+      "troca": "citado"
+    },
+    {
+      "palavra": "denomina",
+      "troca": "chama / chamado"
+    },
+    {
+      "palavra": "caracteriza",
+      "troca": "mostra / tem como marca"
+    },
+    {
+      "palavra": "acarret",
+      "troca": "causa"
+    },
+    {
+      "palavra": "pertinente",
+      "troca": "certo para o caso"
+    },
+    {
+      "palavra": "ulterior",
+      "troca": "depois"
+    },
+    {
+      "palavra": "intrinsec",
+      "troca": "próprio de"
+    }
+  ],
+  "permitidas": [
+    "denominador"
+  ]
+}

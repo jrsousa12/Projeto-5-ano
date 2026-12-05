@@ -1,0 +1,268 @@
+{
+  "_leia": "Fatos certos da matéria para o motor especialista. tema: palavras (sem acento, minúsculas; vale o começo da palavra) que precisam aparecer na frase; errados: ideias erradas (palavras exatas sem acento, ou re:<regex de uma palavra>) procuradas DEPOIS do tema, até janela palavras (padrão 6). Frases com negação (não, nunca, falso, errado...) não contam. nota: o fato certo. O Claude escreve, o dono confere; calibrar = editar aqui. grupo: fatos do mesmo grupo (ex.: oxítona × paroxítona) não se conferem numa frase que compara os dois. exceto: palavras que fazem pular o fato (ex.: \"meia\" hora).",
+  "fatos": [
+    {
+      "tema": [
+        "constituicao",
+        "cidada"
+      ],
+      "errados": [
+        "re:18(2[0-9]|9[0-9])|19[0-7][0-9]|198[0-79]|199[0-9]"
+      ],
+      "janela": 10,
+      "nota": "A Constituição Cidadã é de 1988."
+    },
+    {
+      "tema": [
+        "constituicao",
+        "atual"
+      ],
+      "errados": [
+        "re:18(2[0-9]|9[0-9])|19[0-7][0-9]|198[0-79]|199[0-9]"
+      ],
+      "janela": 10,
+      "nota": "A Constituição atual é de 1988."
+    },
+    {
+      "tema": [
+        "proclamacao",
+        "republica"
+      ],
+      "errados": [
+        "re:18[0-8][0-9]|189[0-9]|19[0-9][0-9]"
+      ],
+      "janela": 8,
+      "nota": "A República foi proclamada em 1889."
+    },
+    {
+      "tema": [
+        "independencia"
+      ],
+      "errados": [
+        "re:18(0[0-9]|1[0-9]|2[013-9])|1889|1888"
+      ],
+      "janela": 8,
+      "nota": "A Independência do Brasil foi em 1822."
+    },
+    {
+      "tema": [
+        "abolicao"
+      ],
+      "errados": [
+        "re:18(2[0-9]|89)|1822|1889"
+      ],
+      "janela": 8,
+      "nota": "A abolição da escravidão (Lei Áurea) foi em 1888."
+    },
+    {
+      "tema": [
+        "lei",
+        "aurea"
+      ],
+      "errados": [
+        "1822",
+        "1889",
+        "1891"
+      ],
+      "janela": 8,
+      "nota": "A Lei Áurea é de 1888."
+    },
+    {
+      "tema": [
+        "voto",
+        "obrigatorio"
+      ],
+      "errados": [
+        "16 anos",
+        "16 e 17",
+        "dos 16",
+        "aos 16",
+        "analfabetos",
+        "maiores de 70"
+      ],
+      "janela": 8,
+      "nota": "O voto é obrigatório dos 18 aos 70 anos.",
+      "grupo": "voto"
+    },
+    {
+      "tema": [
+        "voto",
+        "facultativo"
+      ],
+      "errados": [
+        "18 a 70",
+        "dos 18 aos 70",
+        "todos os adultos"
+      ],
+      "janela": 8,
+      "nota": "O voto é facultativo para 16 e 17 anos, maiores de 70 e analfabetos.",
+      "grupo": "voto"
+    },
+    {
+      "tema": [
+        "voto",
+        "secreto"
+      ],
+      "errados": [
+        "todos sabem",
+        "em voz alta",
+        "contar para"
+      ],
+      "janela": 6,
+      "nota": "O voto é secreto: ninguém precisa saber em quem a pessoa votou.",
+      "grupo": "voto"
+    },
+    {
+      "tema": [
+        "vereador"
+      ],
+      "errados": [
+        "executivo",
+        "judiciario",
+        "leis federais",
+        "senado"
+      ],
+      "janela": 5,
+      "nota": "Vereadores são do Legislativo do município (Câmara Municipal).",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "deputad",
+        "estadua"
+      ],
+      "errados": [
+        "executivo",
+        "judiciario",
+        "camara municipal"
+      ],
+      "janela": 5,
+      "nota": "Deputados estaduais são do Legislativo do estado (Assembleia Legislativa).",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "senador"
+      ],
+      "errados": [
+        "executivo",
+        "judiciario",
+        "municipio",
+        "camara municipal"
+      ],
+      "janela": 5,
+      "nota": "Senadores são do Legislativo federal (Senado).",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "prefeit"
+      ],
+      "errados": [
+        "legislativo",
+        "judiciario",
+        "estado inteiro",
+        "pais inteiro"
+      ],
+      "janela": 5,
+      "nota": "O prefeito é do Executivo do município.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "governador"
+      ],
+      "errados": [
+        "legislativo",
+        "judiciario",
+        "municipio",
+        "pais inteiro"
+      ],
+      "janela": 5,
+      "nota": "O governador é do Executivo do estado.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "presidente",
+        "republica"
+      ],
+      "errados": [
+        "legislativo",
+        "judiciario",
+        "faz as leis sozinho"
+      ],
+      "janela": 5,
+      "nota": "O presidente é do Executivo federal.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "juiz"
+      ],
+      "errados": [
+        "executivo",
+        "legislativo",
+        "eleito",
+        "eleitos"
+      ],
+      "janela": 5,
+      "nota": "Juízes são do Judiciário e não são eleitos pelo voto.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "legislativo"
+      ],
+      "errados": [
+        "julga",
+        "julgar",
+        "julgam",
+        "executa",
+        "administra"
+      ],
+      "janela": 5,
+      "nota": "O Legislativo faz as leis e fiscaliza.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "judiciario"
+      ],
+      "errados": [
+        "faz as leis",
+        "fazer as leis",
+        "cria as leis",
+        "administra"
+      ],
+      "janela": 5,
+      "nota": "O Judiciário julga, conforme as leis.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "executivo"
+      ],
+      "errados": [
+        "julga",
+        "julgar",
+        "julgam",
+        "faz as leis",
+        "cria as leis"
+      ],
+      "janela": 5,
+      "nota": "O Executivo administra e põe as leis em prática.",
+      "grupo": "poderes"
+    },
+    {
+      "tema": [
+        "mandato"
+      ],
+      "errados": [
+        "re:(2|3|5|6|dois|tres|cinco|seis)"
+      ],
+      "janela": 4,
+      "nota": "Mandatos de presidente, governador, prefeito, deputado e vereador são de 4 anos (senador: 8). Conferir se o cargo é senador."
+    }
+  ]
+}

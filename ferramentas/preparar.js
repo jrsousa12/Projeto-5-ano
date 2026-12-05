@@ -6,6 +6,7 @@ import { gerarIndice } from './indice.js';
 import { gerarOffline } from './offline.js';
 import { validarTudo } from './validar.js';
 import { gerarSituacao } from './situacao.js';
+import { revisar as revisarEspecialista } from './especialista.js';
 import { atualizarRegistro } from './registro.js';
 import { sincronizarCommits } from './lib/historico.js';
 
@@ -17,6 +18,9 @@ passo('Índice do conteúdo', gerarIndice(conferir), conferir ? '' : 'atualizado
 const v = validarTudo();
 v.erros.slice(0, 10).forEach((x) => console.log(`   ❌ ${x}`));
 passo('Conteúdo', !v.erros.length, `${v.total} assunto(s), ${v.questoes} questões, ${v.avisos.length} aviso(s)`);
+// Especialista: só informa (não falha). Detalhes: node ferramentas/especialista.js.
+const esp = revisarEspecialista();
+console.log(`🎓 Especialista: ${esp.avisos.length} aviso(s), ${esp.ranking.filter((p) => p.nota >= 50).length} para olhar primeiro (node ferramentas/especialista.js)`);
 const off = gerarOffline(conferir);
 passo('Lista offline (sw.js)', off.ok, `app ${off.total} arquivos · painel ${off.painel}`);
 

@@ -1,0 +1,316 @@
+{
+  "_leia": "Fatos certos da matéria para o motor especialista. tema: palavras (sem acento, minúsculas; vale o começo da palavra) que precisam aparecer na frase; errados: ideias erradas (palavras exatas sem acento, ou re:<regex de uma palavra>) procuradas DEPOIS do tema, até janela palavras (padrão 6). Frases com negação (não, nunca, falso, errado...) não contam. nota: o fato certo. O Claude escreve, o dono confere; calibrar = editar aqui. grupo: fatos do mesmo grupo (ex.: oxítona × paroxítona) não se conferem numa frase que compara os dois. exceto: palavras que fazem pular o fato (ex.: \"meia\" hora).",
+  "fatos": [
+    {
+      "tema": [
+        "oxitona"
+      ],
+      "errados": [
+        "penultima",
+        "antepenultima"
+      ],
+      "nota": "Oxítona: a sílaba tônica é a última.",
+      "grupo": "silaba"
+    },
+    {
+      "tema": [
+        "paroxitona"
+      ],
+      "errados": [
+        "antepenultima",
+        "a ultima",
+        "e a ultima"
+      ],
+      "nota": "Paroxítona: a sílaba tônica é a penúltima.",
+      "grupo": "silaba"
+    },
+    {
+      "tema": [
+        "proparoxitona"
+      ],
+      "errados": [
+        "a penultima",
+        "e a penultima",
+        "a ultima",
+        "e a ultima"
+      ],
+      "nota": "Proparoxítona: a sílaba tônica é a antepenúltima (e sempre tem acento).",
+      "grupo": "silaba"
+    },
+    {
+      "tema": [
+        "vossa",
+        "santidade"
+      ],
+      "errados": [
+        "presidente",
+        "rei",
+        "rainha",
+        "reitor",
+        "juiz",
+        "prefeito",
+        "governador",
+        "principe"
+      ],
+      "nota": "Vossa Santidade: para o Papa."
+    },
+    {
+      "tema": [
+        "vossa",
+        "majestade"
+      ],
+      "errados": [
+        "papa",
+        "presidente",
+        "reitor",
+        "juiz",
+        "principe",
+        "princesa"
+      ],
+      "nota": "Vossa Majestade: para reis e rainhas."
+    },
+    {
+      "tema": [
+        "vossa",
+        "alteza"
+      ],
+      "errados": [
+        "papa",
+        "presidente",
+        "reitor",
+        "rei",
+        "rainha"
+      ],
+      "nota": "Vossa Alteza: para príncipes e princesas."
+    },
+    {
+      "tema": [
+        "vossa",
+        "excelencia"
+      ],
+      "errados": [
+        "papa",
+        "rei",
+        "rainha",
+        "principe",
+        "reitor",
+        "amigo",
+        "colega"
+      ],
+      "nota": "Vossa Excelência: para altas autoridades (presidente, governador, prefeito, juiz)."
+    },
+    {
+      "tema": [
+        "vossa",
+        "magnificencia"
+      ],
+      "errados": [
+        "papa",
+        "rei",
+        "presidente",
+        "principe"
+      ],
+      "nota": "Vossa Magnificência: para reitores de universidade."
+    },
+    {
+      "tema": [
+        "vossa",
+        "eminencia"
+      ],
+      "errados": [
+        "papa",
+        "rei",
+        "presidente",
+        "reitor"
+      ],
+      "nota": "Vossa Eminência: para cardeais."
+    },
+    {
+      "tema": [
+        "capixaba"
+      ],
+      "errados": [
+        "rio de janeiro",
+        "sao paulo",
+        "bahia",
+        "minas",
+        "parana"
+      ],
+      "nota": "Capixaba: quem nasce no Espírito Santo."
+    },
+    {
+      "tema": [
+        "espirito",
+        "santo"
+      ],
+      "errados": [
+        "carioca",
+        "fluminense",
+        "paulista",
+        "baiano",
+        "mineiro",
+        "gaucho"
+      ],
+      "nota": "Quem nasce no Espírito Santo é capixaba (ou espírito-santense)."
+    },
+    {
+      "tema": [
+        "potiguar"
+      ],
+      "errados": [
+        "rio grande do sul",
+        "parana",
+        "bahia",
+        "pernambuco"
+      ],
+      "nota": "Potiguar: quem nasce no Rio Grande do Norte."
+    },
+    {
+      "tema": [
+        "rio",
+        "grande",
+        "norte"
+      ],
+      "errados": [
+        "gaucho",
+        "gaucha",
+        "sul-rio-grandense"
+      ],
+      "nota": "Quem nasce no Rio Grande do Norte é potiguar (ou norte-rio-grandense)."
+    },
+    {
+      "tema": [
+        "rio",
+        "grande",
+        "sul"
+      ],
+      "errados": [
+        "potiguar",
+        "norte-rio-grandense"
+      ],
+      "nota": "Quem nasce no Rio Grande do Sul é gaúcho (ou sul-rio-grandense)."
+    },
+    {
+      "tema": [
+        "gaucho"
+      ],
+      "errados": [
+        "rio grande do norte",
+        "santa catarina",
+        "parana"
+      ],
+      "nota": "Gaúcho: quem nasce no Rio Grande do Sul."
+    },
+    {
+      "tema": [
+        "carioca"
+      ],
+      "errados": [
+        "espirito santo",
+        "estado do rio",
+        "sao paulo"
+      ],
+      "janela": 5,
+      "nota": "Carioca: quem nasce na cidade do Rio de Janeiro (o estado é fluminense)."
+    },
+    {
+      "tema": [
+        "paulistano"
+      ],
+      "errados": [
+        "estado de sao paulo",
+        "rio de janeiro"
+      ],
+      "janela": 5,
+      "nota": "Paulistano: cidade de São Paulo; paulista: estado."
+    },
+    {
+      "tema": [
+        "soteropolitano"
+      ],
+      "errados": [
+        "sao paulo",
+        "recife",
+        "rio de janeiro",
+        "belo horizonte"
+      ],
+      "nota": "Soteropolitano: quem nasce em Salvador."
+    },
+    {
+      "tema": [
+        "catarinense"
+      ],
+      "errados": [
+        "rio grande do sul",
+        "parana",
+        "sao paulo"
+      ],
+      "nota": "Catarinense: quem nasce em Santa Catarina."
+    },
+    {
+      "tema": [
+        "pronome",
+        "reto"
+      ],
+      "errados": [
+        "me",
+        "mim",
+        "comigo",
+        "lhe",
+        "lhes",
+        "te",
+        "ti",
+        "contigo"
+      ],
+      "janela": 8,
+      "nota": "Pronomes retos: eu, tu, ele/ela, nós, vós, eles/elas.",
+      "grupo": "pronome",
+      "exceto": [
+        "obliquo"
+      ]
+    },
+    {
+      "tema": [
+        "pronome",
+        "obliquo"
+      ],
+      "errados": [
+        "re:eu|tu"
+      ],
+      "janela": 8,
+      "nota": "Oblíquos: me, mim, te, ti, se, o, a, lhe, nos, vos, os, as, lhes...",
+      "grupo": "pronome",
+      "exceto": [
+        "reto"
+      ]
+    },
+    {
+      "tema": [
+        "futuro"
+      ],
+      "errados": [
+        "re:\\p{L}+(aram|eram|iram)"
+      ],
+      "janela": 8,
+      "nota": "Futuro termina em -ão (cantarão); -am é passado (cantaram).",
+      "grupo": "tempo",
+      "exceto": [
+        "presente"
+      ]
+    },
+    {
+      "tema": [
+        "passado"
+      ],
+      "errados": [
+        "re:\\p{L}+(arao|erao|irao)"
+      ],
+      "janela": 8,
+      "nota": "Passado termina em -am (cantaram); -ão é futuro (cantarão).",
+      "grupo": "tempo",
+      "exceto": [
+        "presente"
+      ]
+    }
+  ]
+}

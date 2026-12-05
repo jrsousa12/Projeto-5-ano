@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 4b21c2b -->
+<!-- ultimo-commit: 63ebf3b -->
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)
@@ -40,6 +40,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Jogo 'Ligue os pronomes' (#ligar/pronomes, Português): pronome ↔ pessoa, reto ↔ oblíquo, tratamento ↔ uso e abreviação
 - 📦 `f69008d` Motor de teoria sugere até 2 distratores por questão a partir das fichas de ideias erradas
 - 📦 `4b21c2b` Jogo 'Ligue os pronomes' (#ligar/pronomes, Português): pronome ↔ pessoa, reto ↔ oblíquo, tratamento ↔ uso e abreviação
+- ✅ Resolvido: Motor especialista (revisor automático, sem internet) para as questões de todas as matérias: plano em NOTAS.md (05/12); começar com o sim do dono — Motor especialista criado (ferramentas/especialista.js + lib/especialista/, fichas por matéria, teste guardado); entra no revisao.js e no preparar. 1ª rodada: 34 avisos, nenhum 🔴
+- 📦 `63ebf3b` Registra o plano do motor especialista (sem internet; internet como possibilidade futura)
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado

@@ -1,0 +1,197 @@
+{
+  "_leia": "Fatos certos da matéria para o motor especialista. tema: palavras (sem acento, minúsculas; vale o começo da palavra) que precisam aparecer na frase; errados: ideias erradas (palavras exatas sem acento, ou re:<regex de uma palavra>) procuradas DEPOIS do tema, até janela palavras (padrão 6). Frases com negação (não, nunca, falso, errado...) não contam. nota: o fato certo. O Claude escreve, o dono confere; calibrar = editar aqui. grupo: fatos do mesmo grupo (ex.: oxítona × paroxítona) não se conferem numa frase que compara os dois. exceto: palavras que fazem pular o fato (ex.: \"meia\" hora).",
+  "fatos": [
+    {
+      "tema": [
+        "numerador"
+      ],
+      "errados": [
+        "embaixo",
+        "de baixo",
+        "partes iguais em que",
+        "em quantas partes"
+      ],
+      "janela": 8,
+      "nota": "Numerador (em cima): quantas partes foram tomadas.",
+      "grupo": "fracao"
+    },
+    {
+      "tema": [
+        "denominador"
+      ],
+      "errados": [
+        "em cima",
+        "de cima",
+        "partes tomadas",
+        "partes pintadas",
+        "partes coloridas"
+      ],
+      "janela": 8,
+      "nota": "Denominador (embaixo): em quantas partes iguais o inteiro foi dividido.",
+      "grupo": "fracao"
+    },
+    {
+      "tema": [
+        "50%"
+      ],
+      "errados": [
+        "um quarto",
+        "1/4",
+        "um terco",
+        "1/3",
+        "o dobro",
+        "um decimo",
+        "1/10"
+      ],
+      "janela": 6,
+      "nota": "50% = metade = 1/2.",
+      "grupo": "porcento"
+    },
+    {
+      "tema": [
+        "25%"
+      ],
+      "errados": [
+        "metade",
+        "1/2",
+        "um terco",
+        "1/3",
+        "1/5"
+      ],
+      "janela": 6,
+      "nota": "25% = um quarto = 1/4.",
+      "grupo": "porcento"
+    },
+    {
+      "tema": [
+        "10%"
+      ],
+      "errados": [
+        "metade",
+        "1/2",
+        "um quarto",
+        "1/4"
+      ],
+      "janela": 6,
+      "nota": "10% = um décimo = 1/10.",
+      "grupo": "porcento"
+    },
+    {
+      "tema": [
+        "100%"
+      ],
+      "errados": [
+        "metade",
+        "1/2",
+        "um quarto",
+        "o dobro"
+      ],
+      "janela": 6,
+      "nota": "100% = o inteiro (tudo).",
+      "grupo": "porcento"
+    },
+    {
+      "tema": [
+        "metade"
+      ],
+      "errados": [
+        "25%",
+        "10%",
+        "1/4",
+        "1/3",
+        "20%"
+      ],
+      "janela": 5,
+      "nota": "Metade = 1/2 = 50%.",
+      "grupo": "porcento"
+    },
+    {
+      "tema": [
+        "fracao",
+        "propria"
+      ],
+      "errados": [
+        "numerador maior",
+        "maior que 1",
+        "maior que o inteiro"
+      ],
+      "janela": 8,
+      "nota": "Fração própria: numerador menor que o denominador (menor que 1).",
+      "grupo": "propria"
+    },
+    {
+      "tema": [
+        "fracao",
+        "impropria"
+      ],
+      "errados": [
+        "numerador menor",
+        "menor que 1",
+        "menor que o inteiro"
+      ],
+      "janela": 8,
+      "nota": "Fração imprópria: numerador maior ou igual ao denominador.",
+      "grupo": "propria"
+    },
+    {
+      "tema": [
+        "quilometro"
+      ],
+      "errados": [
+        "100 metros",
+        "10 metros",
+        "10 000 metros"
+      ],
+      "janela": 6,
+      "nota": "1 km = 1000 m."
+    },
+    {
+      "tema": [
+        "quilograma"
+      ],
+      "errados": [
+        "100 gramas",
+        "10 gramas"
+      ],
+      "janela": 6,
+      "nota": "1 kg = 1000 g."
+    },
+    {
+      "tema": [
+        "litro"
+      ],
+      "errados": [
+        "100 mililitros",
+        "100 ml",
+        "10 ml"
+      ],
+      "janela": 6,
+      "nota": "1 L = 1000 mL."
+    },
+    {
+      "tema": [
+        "hora"
+      ],
+      "errados": [
+        "100 minutos"
+      ],
+      "janela": 4,
+      "nota": "1 hora = 60 minutos.",
+      "exceto": [
+        "meia",
+        "quarto"
+      ]
+    },
+    {
+      "tema": [
+        "metro"
+      ],
+      "errados": [
+        "10 centimetros",
+        "1000 centimetros"
+      ],
+      "janela": 5,
+      "nota": "1 m = 100 cm."
+    }
+  ]
+}

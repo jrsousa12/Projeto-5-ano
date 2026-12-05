@@ -7,6 +7,7 @@ import { respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
 import { conferirAssunto } from './lib/conferir-contas.js';
 import { conferirAssunto as conferirTeoria, TIPOS } from './lib/teoria.js';
 import { sugestoesAssunto } from './lib/fichas-teoria.js';
+import { conferirAssunto as conferirEspecialista, notas, REGRAS } from './lib/especialista/index.js';
 
 const TIPO = { multipla: 'Múltipla escolha', vf: 'Verdadeiro ou falso', lacuna: 'Completar', ligar: 'Ligar', ordenar: 'Ordenar' };
 
@@ -23,6 +24,10 @@ export function relatorio(a) {
   }
   const chute = conferirTeoria(a);
   l.push('## 🦉 Fácil de chutar? (motor de teoria)', chute.length ? chute.map((x) => `- ⚠️ \`${x.id}\`: ${TIPOS[x.tipo]}${x.detalhe ? ` (${x.detalhe})` : ''}`).join('\n') : '- ✅ Nenhuma pista que entregue a resposta.', '');
+  const esp = notas(conferirEspecialista(a)).filter((p) => p.nota >= 10);
+  l.push('## 🎓 Especialista (fatos, gabarito × explicação, escrita)', esp.length
+    ? esp.map((p) => `- ⚠️ \`${p.id}\` (risco ${p.nota}): ${p.avisos.map((x) => `${REGRAS[x.regra][1]}: ${x.detalhe}`).join(' · ')}`).join('\n')
+    : '- ✅ Nada importante encontrado.', '');
   const ideias = sugestoesAssunto(a);
   if (ideias.length) l.push('## 💡 Ideias erradas da ficha (sugestões de distratores)', ...ideias.flatMap((x) => [`- \`${x.id}\``, ...x.sugestoes.map((s) => `  - ${s.ideia} — _${s.por_que}_`)]), '');
   l.push('## O que vou aprender', ...a.objetivos.map((x) => `- ${x}`), '', '## Cartões');
