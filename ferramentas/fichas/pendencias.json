@@ -1,4 +1,29 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": []
+  "pendencias": [
+    {
+      "id": "pmxacona0",
+      "tipo": "ajuste-pequeno",
+      "detalhes": [],
+      "texto": "Revisar antes das provas: o dono testa o app no celular e manda o que achou estranho; corrigir antes de Português (07/12) e Matemática (08/12)"
+    },
+    {
+      "id": "pmxaconay",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono"
+    },
+    {
+      "id": "pmxaconbw",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono"
+    },
+    {
+      "id": "pmxaconcq",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono"
+    }
+  ]
 }

@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Revisar antes das provas: o dono testa o app no celular e manda o que achou estranho; corrigir antes de Português (07/12) e Matemática (08/12)
+- **Modelo indicado: Haiku** (corrigir um texto, trocar um valor ou uma cor). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
