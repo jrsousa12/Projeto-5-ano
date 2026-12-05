@@ -6,11 +6,12 @@ import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { assuntosEscritos, RAIZ } from './lib/arquivos.js';
 import { conferirAssunto, TIPOS } from './lib/teoria.js';
+import { sugestoesAssunto } from './lib/fichas-teoria.js';
 
 export function penteFino(filtro = []) {
   const assuntos = assuntosEscritos().map((x) => x.dados)
     .filter((a) => !filtro.length || filtro.includes(a.materia) || filtro.includes(a.id));
-  return { assuntos, avisos: assuntos.flatMap(conferirAssunto) };
+  return { assuntos, avisos: assuntos.flatMap(conferirAssunto), sugestoes: assuntos.flatMap((a) => sugestoesAssunto(a)) };
 }
 
 function textoQuestao(q) {
@@ -20,7 +21,14 @@ function textoQuestao(q) {
   return `${q.enunciado}\n  - ✅ ${certa}\n${erradas.map((x) => `  - ❌ ${x}`).join('\n')}`;
 }
 
-export function relatorio({ assuntos, avisos }) {
+// Sugestões das fichas de ideias erradas (até 2 por questão): ideias para trocar uma errada fraca.
+function secaoSugestoes(sugestoes) {
+  if (!sugestoes.length) return [];
+  return ['## 💡 Sugestões de distratores (fichas de ideias erradas)', '',
+    ...sugestoes.flatMap((x) => [`- **${x.id}**`, ...x.sugestoes.map((s) => `  - ${s.ideia} — _${s.por_que}_`)]), ''];
+}
+
+export function relatorio({ assuntos, avisos, sugestoes = [] }) {
   const questoes = new Map(assuntos.flatMap((a) => (a.questoes || []).map((q) => [q.id, q])));
   const linhas = ['# Pente-fino de teoria (gerado por ferramentas/teoria.js; não editar)', '',
     'Questões que podem ser acertadas **sem saber o conteúdo**. É só aviso: o dono decide o que corrigir.', ''];
@@ -33,7 +41,7 @@ export function relatorio({ assuntos, avisos }) {
       linhas.push(...textoQuestao(questoes.get(x.id)).split('\n').map((l, i) => (i ? l : `  ${l}`)), '');
     }
   }
-  return linhas.join('\n');
+  return [...linhas, ...secaoSugestoes(sugestoes)].join('\n');
 }
 
 if (process.argv[1]?.endsWith('teoria.js')) {
@@ -45,5 +53,6 @@ if (process.argv[1]?.endsWith('teoria.js')) {
     const n = r.avisos.filter((x) => x.tipo === tipo).length;
     if (n) console.log(`🦉 ${n} × ${TIPOS[tipo]}`);
   }
+  if (r.sugestoes.length) console.log(`💡 ${r.sugestoes.length} questão(ões) com sugestão de distrator da ficha`);
   console.log(`${r.avisos.length ? 'CONFERIR' : 'OK'}: ${r.assuntos.length} assunto(s), ${r.avisos.length} aviso(s) → relatorios/teoria.md`);
 }

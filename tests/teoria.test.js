@@ -47,3 +47,41 @@ test('V ou F: "sempre/nunca" só nas falsas vira pista; se aparece numa verdadei
   assert.equal(conferirAssunto({ id: 'a', questoes: falsas }).length, 3);
   assert.equal(conferirAssunto({ id: 'a', questoes: [...falsas, vf('A água sempre ferve a 100 °C ao nível do mar.', true)] }).length, 0);
 });
+
+// Fichas de ideias erradas → sugestões de distratores (regra 8: até 2 por questão).
+import { readdirSync, readFileSync } from 'node:fs';
+import { checarFicha, sugerir } from '../ferramentas/lib/fichas-teoria.js';
+
+const ficha = { teoria: [
+  { palavras: ['fracao', 'maior'], ideia: 'A de denominador maior é a maior.', por_que: '1/4 > 1/8.' },
+  { palavras: ['fracao', 'soma'], ideia: 'Somar em cima e embaixo.', por_que: 'Iguale os denominadores.' },
+  { palavras: ['fracao', 'compar', 'maior'], ideia: 'Comparar só o numerador.', por_que: 'Olhe o todo.' },
+  { palavras: ['fracao', 'denominador'], ideia: 'Terceira ligada.', por_que: 'x' },
+] };
+
+test('ficha: liga com 2+ palavras (começo da palavra, sem acento), no máximo 2, a que liga mais vem primeiro', () => {
+  const s = sugerir(m('Compare as frações: qual é a maior? (mesmo denominador)', ['1/4', '1/8']), ficha);
+  assert.equal(s.length, 2);
+  assert.equal(s[0].ideia, 'Comparar só o numerador.');
+  assert.ok(s[0].por_que);
+});
+
+test('ficha: só 1 palavra não liga; ideia que já é alternativa não volta; V ou F não recebe', () => {
+  assert.deepEqual(sugerir(m('Qual das frações representa a pizza?', ['1/2', '1/3']), ficha), []);
+  assert.deepEqual(sugerir(m('Some a fração', ['Somar em cima e embaixo.', '5/6']), ficha), []);
+  assert.deepEqual(sugerir({ id: 'v', tipo: 'vf', afirmacao: 'A fração maior', enunciado: 'fração maior' }, ficha), []);
+});
+
+test('ficha: checarFicha acusa formato errado; as fichas reais estão certas', () => {
+  assert.ok(checarFicha({ teoria: [{ palavras: ['Fração'], ideia: '', por_que: '' }] }).length >= 3);
+  assert.deepEqual(checarFicha({}), ['falta a lista "teoria"']);
+  const pasta = new URL('../ferramentas/fichas/teoria/', import.meta.url);
+  for (const arq of readdirSync(pasta)) {
+    assert.deepEqual(checarFicha(JSON.parse(readFileSync(new URL(arq, pasta), 'utf8'))), [], arq);
+  }
+});
+
+test('pente-fino traz as sugestões das fichas para o banco real (flatMap não pode passar o índice como ficha)', async () => {
+  const { penteFino } = await import('../ferramentas/teoria.js');
+  assert.ok(penteFino().sugestoes.length > 0);
+});

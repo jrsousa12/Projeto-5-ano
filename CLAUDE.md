@@ -1,8 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono confere as fichas de ideias erradas (ferramentas/fichas/teoria/) e autoriza o código: o motor de teoria lê as fichas e sugere até 2 distratores por questão (regra 8 da receita), com teste guardado — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
-> Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
+> 👉 **Próxima tarefa**: nenhuma pendência registrada (ver `PLANO.md`).
 <!-- PROXIMA:FIM -->
 
 Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obrigatório. Comando: `/protocolo-token` (`.claude/skills/protocolo-token/`, cópia integral da plataforma de Física).
@@ -26,7 +25,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Registro (memória do projeto)**: `node ferramentas/registro.js` → fila em `ferramentas/fichas/pendencias.json` (a 1ª = próxima tarefa, no topo do CLAUDE.md e do NOTAS.md); `--resolver <n> "feito"`, `--nova "texto" [--tipo] [--primeiro] [--detalhe]`, `--feito "ajuste"`, `--lista`. Tudo vai para o `HISTORICO.md` (commits entram sozinhos)
   - **Amostra de questões aprovadas** (revisão em lote): `node ferramentas/amostra-questoes.js id1,id2 [n] [--desde 21]` → `relatorios/amostra-questoes.md`
   - Situação do projeto: `node ferramentas/situacao.js` (roda no `preparar`) → parte automática do `PLANO.md`: próxima tarefa, **modelo indicado**, provas, etapas e conteúdo. Fichas: `ferramentas/fichas/etapas.json` (etapas) e `modelos.json` (tipo de tarefa → modelo)
-  - **Motor de teoria** (questões fáceis de chutar: certa mais longa, "apenas/nunca" só nas erradas, eco do enunciado, negativa sem MAIÚSCULAS, repetidas): `node ferramentas/teoria.js [materia|id,...]` → resumo + `relatorios/teoria.md`; só avisa. Já entra no relatório do `revisao.js`
+  - **Motor de teoria** (questões fáceis de chutar: certa mais longa, "apenas/nunca" só nas erradas, eco do enunciado, negativa sem MAIÚSCULAS, repetidas): `node ferramentas/teoria.js [materia|id,...]` → resumo + `relatorios/teoria.md`; só avisa. Também sugere até 2 distratores por questão a partir das fichas `ferramentas/fichas/teoria/<materia>.json` (calibrar = editar a ficha). Já entra no relatório do `revisao.js`
   - **Corrigir questões já escritas** (sem abrir o JSON): `node ferramentas/corrigir.js --avisos <materia>` (questões com aviso de teoria) ou `--mostrar id1,id2` → escrever as trocas em `roteiros/correcoes/<nome>.json` (`[{id, alternativas, porque, ...}]`; a certa não muda sem `"trocarCerta": true`) → `node ferramentas/corrigir.js <arquivo> [--testar]` (aplica e mostra avisos antes → depois)
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
   - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`

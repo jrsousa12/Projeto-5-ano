@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Dono confere as fichas de ideias erradas (ferramentas/fichas/teoria/) e autoriza o código: o motor de teoria lê as fichas e sugere até 2 distratores por questão (regra 8 da receita), com teste guardado
+- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

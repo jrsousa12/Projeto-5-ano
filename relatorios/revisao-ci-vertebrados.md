@@ -8,6 +8,10 @@
 ## 🦉 Fácil de chutar? (motor de teoria)
 - ✅ Nenhuma pista que entregue a resposta.
 
+## 💡 Ideias erradas da ficha (sugestões de distratores)
+- `ci-vertebrados-q14`
+  - Achar que todo invertebrado é pequeno ou que não tem nenhuma proteção. — _Invertebrado só não tem coluna vertebral; há polvos gigantes e animais com carapaça._
+
 ## O que vou aprender
 - Vou aprender o que caracteriza os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.
 - Vou aprender as características principais de peixes, anfíbios, répteis, aves e mamíferos.

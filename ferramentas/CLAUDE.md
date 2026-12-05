@@ -5,7 +5,7 @@
 - **Ordem do `preparar.js`**: índice → offline → validar → situação → testes (`--conferir` não grava; é o que o GitHub roda).
 - **Ciclo do Gemini**: `ciclo.js` orquestra `importar` → consertos → `validar` → `revisao` → `preparar` → commit. Conserto repetido vira regra em `lib/consertos.js`, não edição à mão.
 - **Contas**: `conferir-contas.js` (motor em `lib/conferir-contas.js` + `lib/expressoes.js`); roda no `validar`, `ciclo` e relatório.
-- **Teoria**: `teoria.js` (motor em `lib/teoria.js`; teste `tests/teoria.test.js`): pistas que entregam a resposta; só avisa; entra no relatório do `revisao.js`. Alarme falso → ajustar a regra no motor e pôr o caso no teste.
+- **Teoria**: `teoria.js` (motor em `lib/teoria.js`; teste `tests/teoria.test.js`): pistas que entregam a resposta; só avisa; entra no relatório do `revisao.js`. Sugestões de distratores: `lib/fichas-teoria.js` lê `fichas/teoria/<materia>.json` (2+ palavras do enunciado ligam a ideia; até 2 por questão; `checarFicha` confere o formato). Alarme falso → ajustar a regra no motor e pôr o caso no teste.
 - **Correção**: `corrigir.js` (teste `tests/corrigir.test.js`): trocas pelo id a partir de `roteiros/correcoes/*.json` (fica guardado o que foi trocado); confere com o motor de teoria antes de gravar.
 - **Novo motor**: plano aprovado pelo dono → registrar em "Comandos úteis" do `CLAUDE.md` da raiz → teste em `tests/<assunto>.test.js`.
 - **Gerados por motores (não editar)**: `roteiros/prompts/*`, `roteiros/lotes/*`, `relatorios/*`, parte automática do `PLANO.md`, topo do `CLAUDE.md` e do `NOTAS.md`.

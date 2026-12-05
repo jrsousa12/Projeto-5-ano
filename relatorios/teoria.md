@@ -11,3 +11,328 @@ Questões que podem ser acertadas **sem saber o conteúdo**. É só aviso: o don
   - ❌ Escolher sempre a fração que tiver o maior número embaixo.
   - ❌ Subtrair o menor numerador do maior denominador.
 
+## 💡 Sugestões de distratores (fichas de ideias erradas)
+
+- **lp-adjetivos-patrios-q01**
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- **lp-adjetivos-patrios-q04**
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- **lp-adjetivos-patrios-q09**
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- **lp-adjetivos-patrios-q14**
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- **lp-am-ao-q07**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-am-ao-q18**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-locucao-adjetiva-q01**
+  - Achar que qualquer grupo de palavras com "de" é locução adjetiva (ex.: "saiu de casa"). — _Locução adjetiva caracteriza um substantivo e troca por um adjetivo: "amor de mãe" = "amor materno"._
+- **lp-locucao-adjetiva-q03**
+  - Achar que qualquer grupo de palavras com "de" é locução adjetiva (ex.: "saiu de casa"). — _Locução adjetiva caracteriza um substantivo e troca por um adjetivo: "amor de mãe" = "amor materno"._
+- **lp-locucao-adjetiva-q04**
+  - Achar que qualquer grupo de palavras com "de" é locução adjetiva (ex.: "saiu de casa"). — _Locução adjetiva caracteriza um substantivo e troca por um adjetivo: "amor de mãe" = "amor materno"._
+- **lp-locucao-adjetiva-q10**
+  - Achar que qualquer grupo de palavras com "de" é locução adjetiva (ex.: "saiu de casa"). — _Locução adjetiva caracteriza um substantivo e troca por um adjetivo: "amor de mãe" = "amor materno"._
+- **lp-pronomes-obliquos-q01**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-obliquos-q04**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-obliquos-q07**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-obliquos-q13**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-retos-q01**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-retos-q08**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-retos-q10**
+  - Usar pronome reto depois do verbo: "Eu vi ele na escola." — _Depois do verbo, a norma pede o oblíquo: "Eu o vi na escola."_
+- **lp-pronomes-retos-q20**
+  - "Isso é para mim fazer." — _Quem faz a ação é sujeito, e sujeito pede pronome reto: "para eu fazer"._
+- **lp-pronomes-tratamento-q19**
+  - Usar "Vossa Excelência" para falar de uma autoridade (e não com ela). — _"Vossa" é para falar COM a pessoa; para falar DELA, usa-se "Sua Excelência"._
+- **lp-silaba-tonica-q01**
+  - Achar que a sílaba tônica é sempre a que tem acento gráfico. — _Toda palavra tem sílaba tônica, com ou sem acento: "ca-SA" não tem acento e é paroxítona._
+  - Contar as sílabas da esquerda para a direita para classificar a tônica. — _Conta-se de trás para frente: última (oxítona), penúltima (paroxítona), antepenúltima (proparoxítona)._
+- **lp-silaba-tonica-q03**
+  - Achar que a sílaba tônica é sempre a que tem acento gráfico. — _Toda palavra tem sílaba tônica, com ou sem acento: "ca-SA" não tem acento e é paroxítona._
+- **lp-silaba-tonica-q06**
+  - Achar que a sílaba tônica é sempre a que tem acento gráfico. — _Toda palavra tem sílaba tônica, com ou sem acento: "ca-SA" não tem acento e é paroxítona._
+- **lp-silaba-tonica-q09**
+  - Achar que a sílaba tônica é sempre a que tem acento gráfico. — _Toda palavra tem sílaba tônica, com ou sem acento: "ca-SA" não tem acento e é paroxítona._
+- **lp-silaba-tonica-q18**
+  - Achar que a sílaba tônica é sempre a que tem acento gráfico. — _Toda palavra tem sílaba tônica, com ou sem acento: "ca-SA" não tem acento e é paroxítona._
+  - Contar as sílabas da esquerda para a direita para classificar a tônica. — _Conta-se de trás para frente: última (oxítona), penúltima (paroxítona), antepenúltima (proparoxítona)._
+- **lp-sujeito-predicado-q01**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-sujeito-predicado-q10**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-sujeito-predicado-q21**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-sujeito-predicado-q24**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-sujeito-predicado-q33**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-sujeito-predicado-q37**
+  - Achar que o sujeito é sempre a primeira palavra da frase. — _O sujeito é de quem se fala; pode vir depois do verbo: "Chegaram as férias."_
+- **lp-verbo-por-q01**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbo-por-q04**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbo-por-q18**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q01**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q04**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q07**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q13**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q18**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q19**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q21**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q23**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q24**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q28**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q32**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-1conj-q33**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-1conj-q37**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-2conj-q01**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q04**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-2conj-q07**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q13**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-2conj-q18**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q19**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-2conj-q21**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q24**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-2conj-q28**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q30**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q32**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q33**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-2conj-q37**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q01**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q04**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-3conj-q07**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q13**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-3conj-q18**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q19**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-3conj-q21**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q23**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q24**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-3conj-q30**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-3conj-q33**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-auxiliares-q03**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-auxiliares-q13**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q01**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-q04**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q09**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q10**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-q13**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- **lp-verbos-q18**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q23**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q24**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q28**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q30**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q32**
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **lp-verbos-q36**
+  - Colocar o verbo "pôr" na 4ª conjugação ou na 3ª (-IR). — _"Pôr" vem do antigo "poer" e é da 2ª conjugação (-ER)._
+- **ma-comparar-fracoes-q01**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q09**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q10**
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q17**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- **ma-comparar-fracoes-q19**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q26**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q30**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-comparar-fracoes-q32**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+- **ma-comparar-fracoes-q36**
+  - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-medidas-q01**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- **ma-medidas-q03**
+  - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
+- **ma-medidas-q06**
+  - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
+- **ma-medidas-q08**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- **ma-medidas-q09**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- **ma-medidas-q13**
+  - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
+- **ma-medidas-q17**
+  - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
+- **ma-medidas-q18**
+  - Achar que 1 kg = 100 g. — _Quilo quer dizer mil: 1 kg = 1000 g._
+- **ma-medidas-q21**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- **ma-medidas-q37**
+  - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
+- **ma-operacoes-fracoes-q01**
+  - Somar numerador com numerador e denominador com denominador (1/2 + 1/3 = 2/5). — _Para somar, os denominadores precisam ser iguais: 1/2 + 1/3 = 3/6 + 2/6 = 5/6._
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-operacoes-fracoes-q11**
+  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
+- **ma-porcentagem-q01**
+  - Confundir 25% com metade. — _Metade é 50%; 25% é a quarta parte (metade da metade)._
+- **ma-porcentagem-q03**
+  - Confundir 25% com metade. — _Metade é 50%; 25% é a quarta parte (metade da metade)._
+- **ma-porcentagem-q10**
+  - Achar que 10% de qualquer valor é sempre 10 reais. — _10% é a décima parte do valor: 10% de 80 é 8; de 200 é 20._
+- **ma-porcentagem-q21**
+  - Confundir 25% com metade. — _Metade é 50%; 25% é a quarta parte (metade da metade)._
+- **ma-quatro-operacoes-q11**
+  - Somar numerador com numerador e denominador com denominador (1/2 + 1/3 = 2/5). — _Para somar, os denominadores precisam ser iguais: 1/2 + 1/3 = 3/6 + 2/6 = 5/6._
+- **ma-quatro-operacoes-q24**
+  - Deixar um resto maior que o divisor. — _O resto é sempre menor que o divisor; se sobrar mais, cabe mais uma vez._
+- **ma-quatro-operacoes-q32**
+  - Somar numerador com numerador e denominador com denominador (1/2 + 1/3 = 2/5). — _Para somar, os denominadores precisam ser iguais: 1/2 + 1/3 = 3/6 + 2/6 = 5/6._
+- **hi-constituicao-q01**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q05**
+  - Trocar as funções: achar que o Judiciário faz as leis. — _Legislativo faz as leis, Executivo governa e aplica, Judiciário julga._
+- **hi-constituicao-q09**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+  - Achar que o voto é obrigatório a partir dos 16 anos. — _Aos 16 e 17 anos é opcional; é obrigatório dos 18 aos 70 anos._
+- **hi-constituicao-q17**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q19**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+  - Achar que cidadania é só ter direitos, sem deveres. — _Ser cidadão é ter direitos e também cumprir deveres (respeitar leis, votar, cuidar do bem comum)._
+- **hi-constituicao-q21**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q23**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q26**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q33**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **hi-constituicao-q36**
+  - Achar que a Constituição atual é de 1500 ou da independência (1822). — _A Constituição atual foi promulgada em 1988 e é chamada de Constituição Cidadã._
+- **ge-climas-brasil-q02**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que o clima equatorial é seco. — _O equatorial é quente e muito úmido, com chuva o ano todo (Amazônia)._
+- **ge-climas-brasil-q04**
+  - Achar que o semiárido tem chuva bem distribuída o ano todo. — _No semiárido chove pouco e de forma irregular; há longos períodos de seca._
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q05**
+  - Achar que o clima mais frio do Brasil fica no Norte. — _O mais frio é o subtropical, no Sul, com invernos frios e até geada._
+- **ge-climas-brasil-q07**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q10**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+  - Achar que a umidade do mar não muda o clima do litoral. — _O mar traz umidade: o litoral tende a ser mais úmido e ter menos variação de temperatura._
+- **ge-climas-brasil-q12**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q14**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+- **ge-climas-brasil-q17**
+  - Achar que o semiárido tem chuva bem distribuída o ano todo. — _No semiárido chove pouco e de forma irregular; há longos períodos de seca._
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+- **ge-climas-brasil-q19**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que o clima equatorial é seco. — _O equatorial é quente e muito úmido, com chuva o ano todo (Amazônia)._
+- **ge-climas-brasil-q23**
+  - Achar que o clima mais frio do Brasil fica no Norte. — _O mais frio é o subtropical, no Sul, com invernos frios e até geada._
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q24**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que o semiárido tem chuva bem distribuída o ano todo. — _No semiárido chove pouco e de forma irregular; há longos períodos de seca._
+- **ge-climas-brasil-q26**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q28**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que o clima equatorial é seco. — _O equatorial é quente e muito úmido, com chuva o ano todo (Amazônia)._
+- **ge-climas-brasil-q30**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+  - Achar que, quanto mais alto, mais quente. — _Quanto maior a altitude, mais frio: por isso há o clima tropical de altitude._
+- **ge-climas-brasil-q32**
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q33**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que o clima tropical tem quatro estações bem marcadas. — _O tropical tem duas estações marcantes: verão quente e chuvoso, inverno mais seco._
+- **ge-climas-brasil-q36**
+  - Achar que a umidade do mar não muda o clima do litoral. — _O mar traz umidade: o litoral tende a ser mais úmido e ter menos variação de temperatura._
+- **ge-climas-brasil-q37**
+  - Confundir tempo (como está o dia hoje) com clima. — _Tempo é o estado do ar num momento; clima é o padrão que se repete por muitos anos._
+  - Achar que, quanto mais alto, mais quente. — _Quanto maior a altitude, mais frio: por isso há o clima tropical de altitude._
+- **ci-cadeia-alimentar-q01**
+  - Achar que a cadeia alimentar começa no animal herbívoro. — _Começa sempre no produtor (plantas e algas), que faz o próprio alimento com a luz do Sol._
+- **ci-cadeia-alimentar-q04**
+  - Achar que os decompositores não fazem parte da cadeia ou são "sujeira". — _Fungos e bactérias decompõem os restos e devolvem nutrientes ao solo para as plantas._
+  - Achar que a cadeia alimentar começa no animal herbívoro. — _Começa sempre no produtor (plantas e algas), que faz o próprio alimento com a luz do Sol._
+- **ci-cadeia-alimentar-q07**
+  - Achar que a cadeia alimentar começa no animal herbívoro. — _Começa sempre no produtor (plantas e algas), que faz o próprio alimento com a luz do Sol._
+  - Achar que os decompositores não fazem parte da cadeia ou são "sujeira". — _Fungos e bactérias decompõem os restos e devolvem nutrientes ao solo para as plantas._
+- **ci-cadeia-alimentar-q09**
+  - Trocar herbívoro (come plantas) com carnívoro (come outros animais). — _Herbívoro come plantas (vaca, coelho); carnívoro come outros animais (onça)._
+- **ci-cadeia-alimentar-q18**
+  - Achar que a cadeia alimentar começa no animal herbívoro. — _Começa sempre no produtor (plantas e algas), que faz o próprio alimento com a luz do Sol._
+  - Achar que os decompositores não fazem parte da cadeia ou são "sujeira". — _Fungos e bactérias decompõem os restos e devolvem nutrientes ao solo para as plantas._
+- **ci-vertebrados-q14**
+  - Achar que todo invertebrado é pequeno ou que não tem nenhuma proteção. — _Invertebrado só não tem coluna vertebral; há polvos gigantes e animais com carapaça._
+

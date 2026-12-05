@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 505d672 -->
+<!-- ultimo-commit: f0b4c3e -->
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)
@@ -35,6 +35,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `7cdae65` Jogo 'Quem é este?' em Ciências (#quemeeste)
 - ✅ Resolvido: Fichas de ideias erradas comuns por matéria para o motor de teoria (6 a 10 por matéria, o Claude escreve e o dono confere); sugerem distratores melhores — Fichas de ideias erradas comuns escritas em ferramentas/fichas/teoria/<materia>.json (LP 10, MA 10, HI 7, GE 7, CI 9), formato da receita motor-teoria.md; aguardam conferência do dono
 - 📦 `505d672` Ciclo de vida do sapo (#ciclo, Ciências): etapas animadas e rodada de ordem
+- ✅ Resolvido: Dono confere as fichas de ideias erradas (ferramentas/fichas/teoria/) e autoriza o código: o motor de teoria lê as fichas e sugere até 2 distratores por questão (regra 8 da receita), com teste guardado — Motor de teoria lê as fichas de ideias erradas e sugere até 2 distratores por questão (lib/fichas-teoria.js; no teoria.js e no relatório do revisao.js); 146 questões com sugestão; teste guardado em tests/teoria.test.js
+- 📦 `f0b4c3e` Fichas de ideias erradas comuns por matéria para o motor de teoria
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado

@@ -1,11 +1,4 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": [
-    {
-      "id": "pmxarnf2u",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Dono confere as fichas de ideias erradas (ferramentas/fichas/teoria/) e autoriza o código: o motor de teoria lê as fichas e sugere até 2 distratores por questão (regra 8 da receita), com teste guardado"
-    }
-  ]
+  "pendencias": []
 }

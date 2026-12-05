@@ -6,6 +6,7 @@ import { RAIZ, acharAssunto } from './lib/arquivos.js';
 import { respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
 import { conferirAssunto } from './lib/conferir-contas.js';
 import { conferirAssunto as conferirTeoria, TIPOS } from './lib/teoria.js';
+import { sugestoesAssunto } from './lib/fichas-teoria.js';
 
 const TIPO = { multipla: 'Múltipla escolha', vf: 'Verdadeiro ou falso', lacuna: 'Completar', ligar: 'Ligar', ordenar: 'Ordenar' };
 
@@ -22,6 +23,8 @@ export function relatorio(a) {
   }
   const chute = conferirTeoria(a);
   l.push('## 🦉 Fácil de chutar? (motor de teoria)', chute.length ? chute.map((x) => `- ⚠️ \`${x.id}\`: ${TIPOS[x.tipo]}${x.detalhe ? ` (${x.detalhe})` : ''}`).join('\n') : '- ✅ Nenhuma pista que entregue a resposta.', '');
+  const ideias = sugestoesAssunto(a);
+  if (ideias.length) l.push('## 💡 Ideias erradas da ficha (sugestões de distratores)', ...ideias.flatMap((x) => [`- \`${x.id}\``, ...x.sugestoes.map((s) => `  - ${s.ideia} — _${s.por_que}_`)]), '');
   l.push('## O que vou aprender', ...a.objetivos.map((x) => `- ${x}`), '', '## Cartões');
   a.cartoes.forEach((c, i) => l.push(`${i + 1}. **${c.titulo}**: ${c.texto}${c.exemplo ? `\n   - Exemplo: ${c.exemplo}` : ''}`));
   l.push('', '## Fique de olho', ...a.fiqueDeOlho.map((x) => `- ${x}`), '', '## Palavras-chave',
