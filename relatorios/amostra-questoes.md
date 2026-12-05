@@ -11,12 +11,16 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 - cantarei ↔ Futuro do presente
 - **Explicação:** As terminações ajudam a identificar cada tempo: **canto** (agora), **cantei** (passado concluído), **cantava** (passado habitual) e **cantarei** (futuro).
 
-**lp-verbos-1conj-q35** (vf, EF05LP05, nível 2) 
-- Na frase 'Se tivesse tinta, Sofia **desenharia** um arco-íris', o verbo destacado está no futuro do presente. → **FALSO**
-- **Explicação:** A terminação **-aria** em **desenharia** indica o **futuro do pretérito** (algo que aconteceria sob uma condição), e não o futuro do presente (desenhará).
+**lp-verbos-1conj-q33** (multipla, EF06LP04, nível 2) Qual frase traz um verbo da 1ª conjugação no **futuro do subjuntivo** (usado com a ideia de 'quando')?
+- ✅ Quando eu desenhar o mapa, pinto os rios.
+- ◻️ Se eu desenhasse o mapa, pintaria os rios. — _A expressão 'Se eu desenhasse' está no pretérito imperfeito do subjuntivo (terminação -asse), e não no futuro do subjuntivo._
+- ◻️ Eu desenhei o mapa ontem à noite. — _A forma 'desenhei' está no pretérito perfeito do indicativo, indicando certeza no passado._
+- ◻️ Desenhe o mapa com lápis de cor. — _A forma 'Desenhe' está no modo imperativo, expressando um pedido ou ordem._
+- **Explicação:** O **futuro do subjuntivo** é reconhecido pela estrutura **quando eu...** (ou quando nós...) e mantém a forma **desenhar**, **cantar**, **falar**.
 
-**lp-verbos-1conj-q34** (ligar, EF06LP04, nível 2) Ligue cada expressão usada em sala ao tempo do **modo subjuntivo** correspondente:
-- Que eu fale ↔ Presente do subjuntivo
-- Se eu falasse ↔ Pretérito imperfeito do subjuntivo
-- Quando eu falar ↔ Futuro do subjuntivo
-- **Explicação:** As palavras-chave **que eu...**, **se eu...** e **quando eu...** ajudam a diferenciar o presente, o pretérito imperfeito e o futuro do **subjuntivo**.
+**lp-verbos-1conj-q24** (multipla, EF05LP05, nível 1) Na frase 'Helena **canta** uma música alegre no coral da escola', em que tempo do modo indicativo está o verbo destacado?
+- ✅ Presente.
+- ◻️ Pretérito perfeito. — _No pretérito perfeito, o verbo seria 'cantou' (ação concluída no passado), enquanto 'canta' indica algo atual._
+- ◻️ Futuro do presente. — _No futuro do presente, o verbo seria 'cantará' (ação que ainda vai acontecer), e não 'canta'._
+- ◻️ Pretérito imperfeito. — _No pretérito imperfeito, o verbo seria 'cantava' (ação habitual no passado), e não 'canta'._
+- **Explicação:** O verbo **canta** mostra uma ação que acontece no momento em que se fala, estando no **presente** do modo indicativo.
