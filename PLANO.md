@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Revisar antes das provas: o dono testa o app no celular e manda o que achou estranho; corrigir antes de Português (07/12) e Matemática (08/12)
-- **Modelo indicado: Haiku** (corrigir um texto, trocar um valor ou uma cor). Trocar com `/model`.
+- Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono
+- **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

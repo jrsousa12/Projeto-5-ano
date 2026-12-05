@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: b542322 -->
+<!-- ultimo-commit: c2248dc -->
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)
@@ -17,6 +17,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 🔧 Organização: passos-contas.js dividido (passos-comum.js + passos-mult-div.js, todos < 200 linhas); app-aluna/CLAUDE.md enxuto (11,5 mil → 2,9 mil letras) com catálogo novo app-aluna/RECURSOS.md; lotes 1–8 do Gemini já usados apagados (ficam no histórico do Git)
 - 📦 `ade8a61` Passo a passo com a Clau: contas animadas (soma, subtração, multiplicação, divisão, frações, porcentagem)
 - 📦 `b542322` Organização: divide passos-contas.js, catálogo app-aluna/RECURSOS.md e limpa lotes já usados
+- ✅ Resolvido: Revisar antes das provas: o dono testa o app no celular e manda o que achou estranho; corrigir antes de Português (07/12) e Matemática (08/12) — Dono testou o app no celular (05/12) e não encontrou nada para corrigir por enquanto
+- 📦 `c2248dc` Fila de tarefas: revisão antes das provas, Desafio da Clau, Quem é este? e ciclo de vida
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado
