@@ -2,9 +2,12 @@
 
 - id: `lp-sujeito-predicado` · matéria: portugues · habilidades: EF05LP06, EF07LP07
 - Situação: ✅ aprovado · 40 questões
-- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir quem faz a ação e o que se diz sobre isso na frase!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ⚠️ `lp-sujeito-predicado-q18`: certa bem mais longa que as erradas (certa 56 letras × erradas 34)
+- ⚠️ `lp-sujeito-predicado-q33`: certa bem mais longa que as erradas (certa 42 letras × erradas 13)
 
 ## O que vou aprender
 - Vou aprender a identificar o sujeito e o predicado nas frases do dia a dia.
@@ -183,7 +186,7 @@ Coloque as palavras em ordem para formar uma frase clara com sujeito, verbo e co
 - **Gabarito:** Laura → leu → o livro → de aventuras.
 - **Explicação:** A ordem 'Laura leu o livro de aventuras.' apresenta o sujeito, o verbo e o complemento de forma direta e compreensível.
 
-### 🆕 21. Múltipla escolha · nível 1 · EF07LP07 · `lp-sujeito-predicado-q21`
+### 21. Múltipla escolha · nível 1 · EF07LP07 · `lp-sujeito-predicado-q21`
 Na frase 'A gatinha dormiu no sofá', quem é o **sujeito** (quem ou o que faz ou sofre a ação)?
 - ✅ A gatinha.
 - ◻️ Dormiu no sofá. — _Dormiu no sofá é o predicado, ou seja, o que se diz sobre a gatinha na frase._
@@ -193,13 +196,13 @@ Na frase 'A gatinha dormiu no sofá', quem é o **sujeito** (quem ou o que faz o
 - **Explicação:** O **sujeito** indica de quem ou do que se fala na oração. Em 'A gatinha dormiu no sofá', o sujeito é A gatinha.
 - **Dica:** Pergunte quem dormiu no sofá.
 
-### 🆕 22. Verdadeiro ou falso · nível 1 · EF05LP06 · `lp-sujeito-predicado-q22`
+### 22. Verdadeiro ou falso · nível 1 · EF05LP06 · `lp-sujeito-predicado-q22`
 Na frase 'Os pássaros cantam cedo', o verbo 'cantam' combina no plural com o sujeito 'Os pássaros'.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Quando o **sujeito** está no plural ('Os pássaros'), o verbo também vai para o plural ('cantam'). Isso é concordância verbal.
 - **Dica:** Veja se o sujeito e o verbo estão ambos no plural.
 
-### 🆕 23. Completar · nível 1 · EF05LP06 · `lp-sujeito-predicado-q23`
+### 23. Completar · nível 1 · EF05LP06 · `lp-sujeito-predicado-q23`
 Você e eu ___ um bolo de morango no fim de semana.
 - ✅ fizemos
 - ◻️ fez — _A forma 'fez' combina com ele ou ela no singular, e não com 'Você e eu'._
@@ -208,7 +211,7 @@ Você e eu ___ um bolo de morango no fim de semana.
 - **Explicação:** O **sujeito** 'Você e eu' junta quem fala e com quem se fala. Por isso, o verbo fica em 'fizemos'.
 - **Dica:** Troque 'Você e eu' por 'nós' para ouvir como o verbo soa.
 
-### 🆕 24. Múltipla escolha · nível 1 · EF07LP07 · `lp-sujeito-predicado-q24`
+### 24. Múltipla escolha · nível 1 · EF07LP07 · `lp-sujeito-predicado-q24`
 O que é o **predicado** (a parte da frase que contém o verbo e conta algo sobre o sujeito) em 'Lucas pintou o desenho'?
 - ✅ Pintou o desenho.
 - ◻️ Lucas. — _Lucas é o sujeito da oração, ou seja, quem realizou a ação de pintar._
@@ -218,13 +221,13 @@ O que é o **predicado** (a parte da frase que contém o verbo e conta algo sobr
 - **Explicação:** O **predicado** traz o verbo e o que se informa sobre o sujeito. Na frase, ele é 'pintou o desenho'.
 - **Dica:** Procure o trecho que começa no verbo 'pintou'.
 
-### 🆕 25. Verdadeiro ou falso · nível 1 · EF05LP06 · `lp-sujeito-predicado-q25`
+### 25. Verdadeiro ou falso · nível 1 · EF05LP06 · `lp-sujeito-predicado-q25`
 Na frase 'As meninas gosta de brincar de amarelinha', o verbo está de acordo com o sujeito plural.
 - **Gabarito:** Falso
 - **Explicação:** A frase apresenta um erro de concordância porque o sujeito 'As meninas' está no plural. O correto é 'As meninas gostam de brincar de amarelinha'.
 - **Dica:** Repare se o verbo ganhou o final do plural para combinar com 'As meninas'.
 
-### 🆕 26. Completar · nível 1 · EF05LP06 · `lp-sujeito-predicado-q26`
+### 26. Completar · nível 1 · EF05LP06 · `lp-sujeito-predicado-q26`
 Elas ___ bastante para o campeonato de vôlei na escola.
 - ✅ treinam
 - ◻️ treina — _A forma 'treina' serve para ela no singular, não para o sujeito plural 'Elas'._
@@ -233,13 +236,13 @@ Elas ___ bastante para o campeonato de vôlei na escola.
 - **Explicação:** O pronome 'Elas' pede o verbo no plural para manter a **concordância**. Assim, escrevemos 'Elas treinam'.
 - **Dica:** Observe o plural no pronome 'Elas'.
 
-### 🆕 27. Verdadeiro ou falso · nível 1 · EF07LP07 · `lp-sujeito-predicado-q27`
+### 27. Verdadeiro ou falso · nível 1 · EF07LP07 · `lp-sujeito-predicado-q27`
 Na frase 'Clara leu um livro de aventuras', a expressão 'um livro de aventuras' completa o verbo 'leu'.
 - **Gabarito:** Verdadeiro
 - **Explicação:** O verbo 'leu' precisa de um **complemento** para dizer o que foi lido. Aqui, 'um livro de aventuras' completa o sentido do verbo.
 - **Dica:** Faça a pergunta 'leu o quê?' para o verbo.
 
-### 🆕 28. Múltipla escolha · nível 1 · EF05LP06 · `lp-sujeito-predicado-q28`
+### 28. Múltipla escolha · nível 1 · EF05LP06 · `lp-sujeito-predicado-q28`
 Qual forma verbal completa de modo correto a frase: 'Tu ___ o caderno na estante do quarto'?
 - ✅ guardaste
 - ◻️ guardamos — _A forma 'guardamos' corresponde a 'nós', e não ao sujeito 'Tu'._
@@ -249,13 +252,13 @@ Qual forma verbal completa de modo correto a frase: 'Tu ___ o caderno na estante
 - **Explicação:** A **flexão** do verbo muda conforme o sujeito da oração. Com 'Tu', no passado, usamos 'guardaste'.
 - **Dica:** Observe qual verbo combina diretamente com o pronome 'Tu'.
 
-### 🆕 29. Ligar · nível 2 · EF07LP07 · `lp-sujeito-predicado-q29`
+### 29. Ligar · nível 2 · EF07LP07 · `lp-sujeito-predicado-q29`
 Ligue cada frase à parte que funciona como **sujeito**:
 - **Gabarito:** O cachorro abanou o rabo → O cachorro · As flores coloridas enfeitam o jardim → As flores coloridas · A professora corrigiu as provas → A professora
 - **Explicação:** Identificar o **sujeito** ajuda a separar quem realiza ou sofre a ação do resto da frase. Ele pode ter uma ou mais palavras.
 - **Dica:** Descubra quem ou o que faz a ação em cada oração.
 
-### 🆕 30. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q30`
+### 30. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q30`
 Na frase 'Pedro enviou uma mensagem aos primos', o que completa o verbo 'enviou' indicando para quem a mensagem foi?
 - ✅ Aos primos.
 - ◻️ Uma mensagem. — _Uma mensagem indica o que foi enviado, não a quem o recado se destinou._
@@ -265,13 +268,13 @@ Na frase 'Pedro enviou uma mensagem aos primos', o que completa o verbo 'enviou'
 - **Explicação:** Em 'Pedro enviou uma mensagem aos primos', o verbo tem dois complementos. 'Aos primos' mostra para quem a ação foi dirigida.
 - **Dica:** Pergunte: enviou uma mensagem a quem?
 
-### 🆕 31. Verdadeiro ou falso · nível 2 · EF05LP06 · `lp-sujeito-predicado-q31`
+### 31. Verdadeiro ou falso · nível 2 · EF05LP06 · `lp-sujeito-predicado-q31`
 Se trocarmos o sujeito de 'A menina pulou corda' para 'As meninas', o verbo muda para 'pularam corda'.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Ao passar o **sujeito** para o plural ('As meninas'), o verbo também passa para o plural ('pularam'). Isso mantém a concordância correta.
 - **Dica:** Veja como o verbo se ajusta quando 'A menina' vira 'As meninas'.
 
-### 🆕 32. Completar · nível 2 · EF05LP06 · `lp-sujeito-predicado-q32`
+### 32. Completar · nível 2 · EF05LP06 · `lp-sujeito-predicado-q32`
 Na frase 'Os irmãos ___ o quarto antes do jantar', qual verbo completa corretamente?
 - ✅ arrumaram
 - ◻️ arrumou — _A forma 'arrumou' concorda com um sujeito no singular, como 'O irmão'._
@@ -280,7 +283,7 @@ Na frase 'Os irmãos ___ o quarto antes do jantar', qual verbo completa corretam
 - **Explicação:** Como o **sujeito** 'Os irmãos' está no plural, o verbo também fica no plural: 'arrumaram'. Assim a frase fica bem construída.
 - **Dica:** Lembre-se de que 'Os irmãos' indica mais de uma pessoa.
 
-### 🆕 33. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q33`
+### 33. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q33`
 Na frase 'A avó preparou um lanche saboroso para os netos', qual parte é o **predicado**?
 - ✅ Preparou um lanche saboroso para os netos.
 - ◻️ A avó. — _A avó é o sujeito que realizou a ação de preparar o lanche._
@@ -290,19 +293,19 @@ Na frase 'A avó preparou um lanche saboroso para os netos', qual parte é o **p
 - **Explicação:** O **predicado** reúne o verbo e seus complementos, contando o que aconteceu com o sujeito. Aqui, é 'preparou um lanche saboroso para os netos'.
 - **Dica:** Separe primeiro o sujeito 'A avó'; o que sobra é o predicado.
 
-### 🆕 34. Ligar · nível 2 · EF05LP06 · `lp-sujeito-predicado-q34`
+### 34. Ligar · nível 2 · EF05LP06 · `lp-sujeito-predicado-q34`
 Ligue cada sujeito à forma correta do verbo 'ler' no presente:
 - **Gabarito:** Eu → leio · Nós → lemos · Eles → leem
 - **Explicação:** Cada pronome pede uma forma diferente do verbo para manter a **concordância**. Treinar esses pares ajuda a escrever sem tropeços.
 - **Dica:** Leia cada pronome em voz alta junto com a forma do verbo.
 
-### 🆕 35. Verdadeiro ou falso · nível 2 · EF07LP07 · `lp-sujeito-predicado-q35`
+### 35. Verdadeiro ou falso · nível 2 · EF07LP07 · `lp-sujeito-predicado-q35`
 Na frase 'Beatriz abraçou o cachorrinho', 'o cachorrinho' é o sujeito da oração.
 - **Gabarito:** Falso
 - **Explicação:** O sujeito da frase é 'Beatriz', pois ela quem realizou o abraço. 'O cachorrinho' é o complemento que recebeu a ação.
 - **Dica:** Pergunte quem abraçou o cachorrinho.
 
-### 🆕 36. Completar · nível 2 · EF07LP07 · `lp-sujeito-predicado-q36`
+### 36. Completar · nível 2 · EF07LP07 · `lp-sujeito-predicado-q36`
 Na frase 'Helena entregou o bilhete à diretora', o termo 'o bilhete' indica o que foi ___.
 - ✅ entregue
 - ◻️ recebido — _A frase não diz que o bilhete foi recebido, mas sim entregue por Helena._
@@ -311,7 +314,7 @@ Na frase 'Helena entregou o bilhete à diretora', o termo 'o bilhete' indica o q
 - **Explicação:** Em 'Helena entregou o bilhete à diretora', 'o bilhete' completa o verbo 'entregou'. Ele mostra o que passou pela ação de entregar.
 - **Dica:** Olhe para o verbo principal da frase: 'entregou'.
 
-### 🆕 37. Múltipla escolha · nível 3 · EF05LP06 · `lp-sujeito-predicado-q37`
+### 37. Múltipla escolha · nível 3 · EF05LP06 · `lp-sujeito-predicado-q37`
 Qual frase apresenta erro de **concordância verbal** entre o sujeito e o verbo?
 - ✅ Nós gosta de passear no parque.
 - ◻️ As alunas resolveram o problema. — _Aqui o sujeito plural 'As alunas' concorda corretamente com o verbo 'resolveram'._
@@ -321,19 +324,19 @@ Qual frase apresenta erro de **concordância verbal** entre o sujeito e o verbo?
 - **Explicação:** A **concordância verbal** exige que o verbo combine em número e pessoa com o sujeito. 'Nós gosta' quebra essa combinação.
 - **Dica:** Procure a frase em que o verbo não combina com o pronome ou o sujeito.
 
-### 🆕 38. Verdadeiro ou falso · nível 3 · EF07LP07 · `lp-sujeito-predicado-q38`
+### 38. Verdadeiro ou falso · nível 3 · EF07LP07 · `lp-sujeito-predicado-q38`
 Na frase 'Chegaram cedo os alunos do quinto ano', o sujeito aparece depois do verbo.
 - **Gabarito:** Verdadeiro
 - **Explicação:** O **sujeito** nem sempre vem no começo da frase. Aqui, 'os alunos do quinto ano' vem depois do verbo 'chegaram'.
 - **Dica:** Pergunte: quem chegou cedo?
 
-### 🆕 39. Ordenar · nível 3 · EF07LP07 · `lp-sujeito-predicado-q39`
+### 39. Ordenar · nível 3 · EF07LP07 · `lp-sujeito-predicado-q39`
 Coloque as partes em ordem para formar uma oração com **sujeito**, verbo e complemento:
 - **Gabarito:** A turma → organizou → a festa → da escola
 - **Explicação:** A ordem direta começa pelo **sujeito** ('A turma'), segue com o verbo ('organizou') e traz o complemento ('a festa da escola'). Isso deixa a frase clara.
 - **Dica:** Comece com quem realizou a ação e termine com o que foi organizado.
 
-### 🆕 40. Ligar · nível 3 · EF07LP07 · `lp-sujeito-predicado-q40`
+### 40. Ligar · nível 3 · EF07LP07 · `lp-sujeito-predicado-q40`
 Ligue cada parte destacada da frase 'Vitória deu um livro ao irmão' ao seu papel na oração:
 - **Gabarito:** Vitória → Sujeito da oração · um livro → O que foi dado · ao irmão → Quem recebeu o livro
 - **Explicação:** Analisar a estrutura básica da oração ajuda a entender quem age e como o verbo se completa. Assim fica mais fácil ler e escrever textos.
