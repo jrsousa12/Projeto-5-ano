@@ -400,13 +400,13 @@
       "enunciado": "Camila leu a previsão do tempo dizendo que amanhã fará sol em Manaus, mas lembrou que lá o clima é Equatorial. O que isso significa na prática?",
       "alternativas": [
         "Um dia pode ter sol, mas o padrão da região ao longo dos anos é ser quente e muito chuvoso.",
-        "A previsão está errada, pois em lugares de clima Equatorial nunca aparece o sol.",
-        "O clima de Manaus mudou para Semiárido só porque não vai chover amanhã.",
+        "A previsão está errada, pois em lugares de clima Equatorial não aparece o sol.",
+        "O clima de Manaus mudou para Semiárido porque não vai chover amanhã.",
         "Significa que o inverno seco começou e não vai mais chover pelos próximos seis meses."
       ],
       "porque": [
         "Mesmo em regiões muito chuvosas existem períodos de sol forte entre as pancadas de chuva.",
-        "Um único dia sem chuva altera apenas o tempo atmosférico, nunca o clima da região.",
+        "Um único dia sem chuva muda o tempo atmosférico, e não o clima da região.",
         "O clima Equatorial não tem seis meses de seca; isso acontece no clima Tropical."
       ],
       "explicacao": "O tempo atmosférico mostra a condição de um dia específico, enquanto o clima descreve o comportamento habitual daquela região por décadas.",
@@ -587,14 +587,14 @@
       "enunciado": "Em quais estados aparecem áreas mais elevadas com clima **Tropical de Altitude** segundo o texto da aula?",
       "alternativas": [
         "Minas Gerais, São Paulo, norte do Paraná e sul do Mato Grosso do Sul.",
-        "Apenas estados da Região Norte próximos da linha do Equador.",
-        "Somente cidades da faixa litorânea entre o Rio Grande do Norte e o Rio de Janeiro.",
-        "Exclusivamente no sul do Rio Grande do Sul onde há neve todo mês."
+        "Amazonas, Pará e outros estados da Região Norte, perto da linha do Equador.",
+        "Cidades do litoral entre o Rio Grande do Norte e o Rio de Janeiro.",
+        "Rio Grande do Sul e Santa Catarina, na Região Sul do país."
       ],
       "porque": [
         "A proximidade da linha do Equador na Região Norte caracteriza o clima Equatorial, e não o Tropical de Altitude.",
         "A faixa litorânea do Rio Grande do Norte ao Rio de Janeiro corresponde ao clima Tropical Litorâneo.",
-        "O Rio Grande do Sul fica na Região Sul, associada ao clima Subtropical, e não à lista do Tropical de Altitude."
+        "Os estados da Região Sul têm clima Subtropical, e não Tropical de Altitude."
       ],
       "explicacao": "O clima **Tropical de Altitude** aparece em áreas mais elevadas de Minas Gerais, São Paulo, norte do Paraná e sul do Mato Grosso do Sul. Ele é parecido com o tropical, mas o ar é um pouco mais frio.",
       "dica": "Procure o grupo de estados citados juntos na descrição do clima Tropical de Altitude."
@@ -635,14 +635,14 @@
       "enunciado": "Na aula de Geografia, Vitória comparou o clima **Tropical de Altitude** com o clima **Tropical**. Qual é a diferença apontada no texto?",
       "alternativas": [
         "No Tropical de Altitude, a temperatura do ar é um pouco mais fria.",
-        "No Tropical de Altitude, não chove em nenhuma época do ano.",
-        "No Tropical de Altitude, o ar é sempre igual ao do deserto.",
-        "No Tropical de Altitude, não existem diferenças de temperatura."
+        "No Tropical de Altitude, chove pouco o ano inteiro.",
+        "No Tropical de Altitude, o ar é seco e quente como no deserto.",
+        "No Tropical de Altitude, a temperatura do ar é um pouco mais quente."
       ],
       "porque": [
-        "O texto não diz que falta chuva o ano todo nas áreas de clima Tropical de Altitude.",
+        "O texto não diz que falta chuva nas áreas de clima Tropical de Altitude.",
         "O clima Tropical de Altitude não é descrito como um deserto no material de sala.",
-        "A altitude mais elevada faz a temperatura do ar ser um pouco mais fria do que no clima tropical comum."
+        "É o contrário: a altitude mais elevada deixa a temperatura do ar um pouco mais fria."
       ],
       "explicacao": "O clima **Tropical de Altitude** parece com o clima **Tropical**, mas tem temperatura do ar um pouco mais fria. Isso acontece por causa das áreas mais elevadas.",
       "dica": "Lembre-se do efeito das áreas altas na temperatura do ar."
@@ -706,14 +706,14 @@
       "enunciado": "Ao observar o mapa do Brasil com os 6 climas, Pedro notou que a proximidade com a **linha do Equador** e a **altitude** ajudam a explicar por que o clima muda. O que mais influencia essas diferenças no país?",
       "alternativas": [
         "O tamanho do país e a proximidade do mar.",
-        "Apenas o tamanho das quadras das escolas.",
-        "Somente o horário em que toca o sinal do recreio.",
-        "A cor do lápis usado para pintar o mapa."
+        "O tamanho das cidades e a quantidade de prédios.",
+        "A proximidade das fábricas e o número de carros.",
+        "A cor do solo e a quantidade de árvores nas ruas."
       ],
       "porque": [
-        "O tamanho das quadras da escola não muda os padrões climáticos de uma região.",
-        "O horário do recreio organiza a rotina escolar e não altera o clima do território.",
-        "A cor do lápis apenas representa o mapa na atividade, sem mudar o clima real."
+        "O tamanho das cidades e os prédios não explicam os 6 climas do Brasil.",
+        "Fábricas e carros poluem o ar, mas não explicam os 6 climas do mapa.",
+        "A cor do solo e as árvores das ruas não mudam o clima de uma região inteira."
       ],
       "explicacao": "O clima muda de uma região para outra por causa do tamanho do país, da proximidade do Equador, da altitude e da proximidade do mar. Esses fatores alteram calor, frio e chuva.",
       "dica": "Veja a resposta da pergunta 10 nas atividades da folha."

@@ -2,9 +2,11 @@
 
 - id: `hi-constituicao` · matéria: historia · habilidades: EF05HI02, EF05HI04, EF05HI05
 - Situação: ✅ aprovado · 40 questões
-- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Olá, cidadã! Vamos descobrir como as leis da nossa Constituição protegem os nossos direitos e como funciona a democracia no Brasil!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ✅ Nenhuma pista que entregue a resposta.
 
 ## O que vou aprender
 - Vou aprender a explicar o que é a Constituição Federal de 1988 e por que ela é chamada de Constituição Cidadã.
@@ -50,9 +52,9 @@
 ### 1. Múltipla escolha · nível 1 · EF05HI05 · `hi-constituicao-q01`
 Por que a Constituição Federal brasileira de 1988 ficou conhecida como Constituição Cidadã?
 - ✅ Porque garantiu muitos direitos civis, sociais e fundamentais após o fim da ditadura militar.
-- ◻️ Porque foi escrita apenas pelos presidentes de outros países da América do Sul. — _Ela foi elaborada no Brasil pela Assembleia Nacional Constituinte, presidida por Ulysses Guimarães._
+- ◻️ Porque foi escrita por governantes de outros países da América do Sul, sem participação do povo. — _Ela foi elaborada no Brasil pela Assembleia Nacional Constituinte, presidida por Ulysses Guimarães._
 - ◻️ Porque proibiu que os trabalhadores tivessem férias, décimo terceiro salário e descanso. — _Pelo contrário, a Constituição de 1988 ampliou os direitos trabalhistas, como o 13º salário._
-- ◻️ Porque acabou com o direito de voto para todos os moradores das cidades brasileiras. — _Ela ampliou o direito ao voto, incluindo jovens de 16 e 17 anos e pessoas analfabetas._
+- ◻️ Porque acabou com o direito de voto dos moradores das cidades brasileiras. — _Ela ampliou o direito ao voto, incluindo jovens de 16 e 17 anos e pessoas analfabetas._
 - **Gabarito:** Porque garantiu muitos direitos civis, sociais e fundamentais após o fim da ditadura militar.
 - **Explicação:** Promulgada em 5 de outubro de 1988, ela colocou a dignidade e os direitos das pessoas no centro das leis brasileiras.
 - **Dica:** Pense no motivo pelo qual a palavra 'Cidadã' foi escolhida como apelido.
@@ -191,8 +193,8 @@ A Constituição de 1988 ignorou os povos indígenas e as comunidades quilombola
 Comparando a Declaração dos Direitos do Homem (1789) com a Constituição Brasileira de 1988, o que ambas têm em comum na história da cidadania?
 - ✅ Ambas nasceram após períodos de autoritarismo para afirmar a liberdade e a igualdade de direitos.
 - ◻️ Ambas foram criadas na cidade de Atenas para organizar as eleições da Grécia Antiga. — _A Declaração de 1789 ocorreu na França e a Constituição de 1988 no Brasil, muito depois da Grécia Antiga._
-- ◻️ Ambas mantiveram a censura aos jornais para evitar críticas aos governantes. — _Pelo contrário, a Constituição de 1988 extinguiu a censura e garantiu a liberdade de expressão._
-- ◻️ Ambas determinaram que apenas homens ricos poderiam participar das decisões políticas. — _Esses documentos ampliaram a ideia de igualdade, superando privilégios de poucos grupos._
+- ◻️ Ambas mantiveram a censura aos jornais e limitaram os direitos de expressão. — _Pelo contrário, a Constituição de 1988 extinguiu a censura e garantiu a liberdade de expressão._
+- ◻️ Ambas determinaram que os direitos políticos seriam dos homens ricos. — _Esses documentos ampliaram os direitos para todos, superando privilégios de poucos grupos._
 - **Gabarito:** Ambas nasceram após períodos de autoritarismo para afirmar a liberdade e a igualdade de direitos.
 - **Explicação:** A cidadania é uma conquista histórica construída em diferentes épocas para garantir liberdade e direitos contra regimes autoritários.
 - **Dica:** Observe o contexto histórico em que cada um desses documentos foi criado.
@@ -202,7 +204,7 @@ Ordene a sequência correta dos cargos que aparecem na tela da urna eletrônica 
 - **Gabarito:** Deputado Federal (4 números) → Deputado Estadual ou Distrital (5 números) → Senador 1ª vaga e 2ª vaga (3 números cada) → Governador (2 números) → Presidente (2 números)
 - **Explicação:** Na colinha das eleições gerais, começamos votando nos deputados, depois nos senadores, no governador e encerramos com o presidente.
 
-### 🆕 21. Múltipla escolha · nível 1 · EF05HI05 · `hi-constituicao-q21`
+### 21. Múltipla escolha · nível 1 · EF05HI05 · `hi-constituicao-q21`
 Qual foi o principal acontecimento marcado pela promulgação da **Constituição** de 1988 em 5 de outubro?
 - ✅ O fim da ditadura militar e o retorno da democracia.
 - ◻️ A criação da primeira cidade em Atenas na Grécia. — _Atenas deu origem à ideia de democracia há mais de 2.500 anos, bem antes da Constituição brasileira de 1988._
@@ -212,13 +214,13 @@ Qual foi o principal acontecimento marcado pela promulgação da **Constituiçã
 - **Explicação:** A **Constituição** de 1988 encerrou o regime militar e marcou a volta da democracia no país. Isso garantiu leis e direitos para os cidadãos.
 - **Dica:** Pense no regime autoritário que existia antes da democracia voltar em 1988.
 
-### 🆕 22. Verdadeiro ou falso · nível 1 · EF05HI02 · `hi-constituicao-q22`
+### 22. Verdadeiro ou falso · nível 1 · EF05HI02 · `hi-constituicao-q22`
 O **pacto federativo** divide o poder político e administrativo entre União, Estados, Municípios e Distrito Federal.
 - **Gabarito:** Verdadeiro
 - **Explicação:** O **pacto federativo** organiza o país nesses níveis de governo. Cada esfera tem responsabilidades para cuidar da população.
 - **Dica:** Lembre-se dos níveis que formam o nosso país no mapa e na administração.
 
-### 🆕 23. Completar · nível 1 · EF05HI05 · `hi-constituicao-q23`
+### 23. Completar · nível 1 · EF05HI05 · `hi-constituicao-q23`
 A Constituição de 1988 foi elaborada pela **Assembleia Nacional Constituinte**, presidida pelo deputado ___.
 - ✅ Ulysses Guimarães
 - ◻️ Pedro Álvares — _Pedro Álvares pertence a outro período da história do Brasil, longe da elaboração da Constituição de 1988._
@@ -227,23 +229,23 @@ A Constituição de 1988 foi elaborada pela **Assembleia Nacional Constituinte**
 - **Explicação:** O deputado **Ulysses Guimarães** presidiu a **Assembleia Nacional Constituinte**. Esse grupo escreveu a Constituição de 1988 após o fim da ditadura militar.
 - **Dica:** O nome começa com U e aparece na folha sobre a Constituição de 1988.
 
-### 🆕 24. Múltipla escolha · nível 1 · EF05HI02 · `hi-constituicao-q24`
+### 24. Múltipla escolha · nível 1 · EF05HI02 · `hi-constituicao-q24`
 Na sala de aula, Mariana leu que o **presidente** é a autoridade máxima do Brasil. O que ele cuida no país?
 - ✅ Da economia, da segurança nacional e das grandes decisões.
-- ◻️ Apenas das escolas estaduais e da polícia militar. — _Cuidar das escolas estaduais e da polícia militar é papel do governador no âmbito estadual._
-- ◻️ Só de criar leis municipais para o bairro da escola. — _Criar leis e cuidar de assuntos locais envolve outras funções e esferas, não apenas o comando geral do país._
-- ◻️ Exclusivamente da limpeza das praças e dos parques. — _Cuidar de espaços locais e serviços do dia a dia não resume o papel de autoridade máxima nacional._
+- ◻️ Das escolas estaduais e da polícia militar de um estado. — _Cuidar das escolas estaduais e da polícia militar é papel do governador._
+- ◻️ De criar as leis municipais do bairro da escola. — _As leis municipais são feitas pelos vereadores da cidade._
+- ◻️ Da limpeza das praças e dos parques da cidade. — _Cuidar das praças e dos parques da cidade é papel da prefeitura._
 - **Gabarito:** Da economia, da segurança nacional e das grandes decisões.
 - **Explicação:** O **presidente** comanda o país e cuida da economia, da segurança nacional e das grandes decisões. Ele é o último cargo votado nas eleições gerais.
 - **Dica:** Compare o alcance do país inteiro com o alcance de um estado.
 
-### 🆕 25. Verdadeiro ou falso · nível 1 · EF05HI05 · `hi-constituicao-q25`
+### 25. Verdadeiro ou falso · nível 1 · EF05HI05 · `hi-constituicao-q25`
 A **licença-maternidade** garantida pela Constituição de 1988 é de 5 dias, enquanto a licença-paternidade é de 120 dias.
 - **Gabarito:** Falso
 - **Explicação:** Os prazos foram trocados na afirmação. Na Constituição de 1988, a **licença-maternidade** é de 120 dias e a licença-paternidade é de 5 dias.
 - **Dica:** Confira qual prazo é maior e a qual pessoa trabalhadora ele se refere.
 
-### 🆕 26. Completar · nível 1 · EF05HI05 · `hi-constituicao-q26`
+### 26. Completar · nível 1 · EF05HI05 · `hi-constituicao-q26`
 A Constituição de 1988 é uma das mais detalhadas do mundo e reúne ___ artigos principais.
 - ✅ 250
 - ◻️ 44 — _O número 44 aparece na jornada semanal de trabalho em horas, e não na quantidade de artigos da Constituição._
@@ -252,13 +254,13 @@ A Constituição de 1988 é uma das mais detalhadas do mundo e reúne ___ artigo
 - **Explicação:** A Constituição de 1988 tem **250** artigos principais. Por ser bem detalhada, trata de vários direitos e da organização do Estado.
 - **Dica:** Procure na folha o número que indica a extensão da Constituição.
 
-### 🆕 27. Verdadeiro ou falso · nível 1 · EF05HI04 · `hi-constituicao-q27`
+### 27. Verdadeiro ou falso · nível 1 · EF05HI04 · `hi-constituicao-q27`
 Cuidar do patrimônio público e respeitar as leis fazem parte dos **deveres** de cada cidadão.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Direitos e **deveres** caminham juntos na cidadania. Respeitar as leis e cuidar do que é de todos ajuda na convivência.
 - **Dica:** Pense no que cada pessoa deve fazer para manter a escola e a praça bem cuidadas.
 
-### 🆕 28. Múltipla escolha · nível 1 · EF05HI02 · `hi-constituicao-q28`
+### 28. Múltipla escolha · nível 1 · EF05HI02 · `hi-constituicao-q28`
 Depois de apertar o botão verde **Confirma** na urna eletrônica, o que aparece na tela para mostrar que o voto foi guardado?
 - ✅ A palavra FIM na tela.
 - ◻️ Um recibo de papel impresso. — _A urna eletrônica mostra o aviso na tela em vez de entregar um papel na mão do eleitor._
@@ -268,13 +270,13 @@ Depois de apertar o botão verde **Confirma** na urna eletrônica, o que aparece
 - **Explicação:** Ao apertar o botão verde **Confirma**, o voto é registrado e aparece **FIM** na tela. Assim a pessoa sabe que terminou de votar.
 - **Dica:** Lembre-se da última palavra que encerra a participação na urna.
 
-### 🆕 29. Ligar · nível 2 · EF05HI02 · `hi-constituicao-q29`
+### 29. Ligar · nível 2 · EF05HI02 · `hi-constituicao-q29`
 Ligue cada cargo das eleições gerais à quantidade de números digitados na **urna eletrônica**:
 - **Gabarito:** Deputado federal → 4 números · Deputado estadual → 5 números · Senador → 3 números · Governador → 2 números
 - **Explicação:** Cada cargo na **urna eletrônica** tem uma quantidade própria de dígitos. Conferir os números ajuda a votar no candidato escolhido.
 - **Dica:** Observe a colinha da ordem dos cargos na folha sobre eleições gerais.
 
-### 🆕 30. Múltipla escolha · nível 2 · EF05HI05 · `hi-constituicao-q30`
+### 30. Múltipla escolha · nível 2 · EF05HI05 · `hi-constituicao-q30`
 A tia de Rafael trabalha com carteira assinada e tem jornada semanal de 44 horas e 13º salário. De onde vêm esses **direitos trabalhistas**?
 - ✅ Da Constituição Federal de 1988.
 - ◻️ Das leis da Grécia Antiga. — _A Grécia Antiga tratou da origem da democracia em Atenas, não da jornada de 44 horas e do 13º salário._
@@ -284,13 +286,13 @@ A tia de Rafael trabalha com carteira assinada e tem jornada semanal de 44 horas
 - **Explicação:** A Constituição de 1988 garantiu **direitos trabalhistas** como jornada de 44 horas semanais, 13º salário e seguro-desemprego. Essas regras protegem quem trabalha.
 - **Dica:** Veja em qual folha aparece a jornada de 44 horas semanais e o 13º salário.
 
-### 🆕 31. Verdadeiro ou falso · nível 2 · EF05HI04 · `hi-constituicao-q31`
+### 31. Verdadeiro ou falso · nível 2 · EF05HI04 · `hi-constituicao-q31`
 Na **democracia** de Atenas na Grécia Antiga, mulheres, estrangeiros e pessoas escravizadas participavam livremente das decisões políticas.
 - **Gabarito:** Falso
 - **Explicação:** Em Atenas, a cidadania era bem restrita e excluía esses grupos. Hoje a cidadania busca ser universal, com direitos e deveres para todas as pessoas.
 - **Dica:** Lembre-se de quem podia participar da política na Grécia Antiga segundo a folha.
 
-### 🆕 32. Completar · nível 2 · EF05HI02 · `hi-constituicao-q32`
+### 32. Completar · nível 2 · EF05HI02 · `hi-constituicao-q32`
 Os **deputados** federais e estaduais ajudam a criar e aprovar leis e também ___ o trabalho do presidente e dos governadores.
 - ✅ fiscalizam
 - ◻️ julgam — _Julgar casos conforme as leis é próprio da função judicial, não a definição dada na folha para os deputados._
@@ -299,29 +301,29 @@ Os **deputados** federais e estaduais ajudam a criar e aprovar leis e também __
 - **Explicação:** Além de criar e aprovar leis, os **deputados** fiscalizam o trabalho do presidente e dos governadores. Isso ajuda a acompanhar as ações do governo.
 - **Dica:** Pense na palavra que indica acompanhar e cobrar o trabalho feito.
 
-### 🆕 33. Múltipla escolha · nível 2 · EF05HI04 · `hi-constituicao-q33`
+### 33. Múltipla escolha · nível 2 · EF05HI04 · `hi-constituicao-q33`
 Na aula de História, Sofia leu que a Constituição de 1988 trouxe um capítulo exclusivo sobre **proteção ambiental**. Qual é a ideia principal desse trecho?
 - ✅ A preservação da natureza é um dever coletivo.
-- ◻️ Apenas os animais domésticos precisam de proteção. — _A proteção ambiental envolve o meio ambiente como um todo, não apenas animais domésticos._
-- ◻️ O meio ambiente só importa nas cidades grandes. — _A preservação ecológica vale para todo o território, não só para grandes cidades._
+- ◻️ Os animais domésticos são os que precisam de proteção. — _A proteção ambiental envolve toda a natureza, e não só os animais domésticos._
+- ◻️ O meio ambiente importa mais nas cidades grandes. — _A preservação vale para todo o território, e não só para as grandes cidades._
 - ◻️ A natureza não precisa de regras para ser cuidada. — _As leis e o dever coletivo existem justamente para ajudar a proteger o meio ambiente._
 - **Gabarito:** A preservação da natureza é um dever coletivo.
 - **Explicação:** A Constituição de 1988 dedicou um capítulo exclusivo à **proteção ambiental**. Cuidar da natureza é um dever de toda a sociedade.
 - **Dica:** Lembre-se de quem deve participar da preservação ecológica segundo o material.
 
-### 🆕 34. Ligar · nível 2 · EF05HI04 · `hi-constituicao-q34`
+### 34. Ligar · nível 2 · EF05HI04 · `hi-constituicao-q34`
 Ligue cada conquista histórica ao seu ano ou contexto estudado em sala:
 - **Gabarito:** Declaração dos Direitos do Homem → Revolução Francesa de 1789 · Declaração Universal dos Direitos Humanos → Documento da ONU de 1948 · Constituição Cidadã → Brasil após a ditadura militar
 - **Explicação:** Cada documento marcou um passo importante na história da cidadania. Eles ajudaram a ampliar o respeito à dignidade e aos direitos.
 - **Dica:** Associe cada nome ao período ou à organização citada na folha.
 
-### 🆕 35. Verdadeiro ou falso · nível 2 · EF05HI02 · `hi-constituicao-q35`
+### 35. Verdadeiro ou falso · nível 2 · EF05HI02 · `hi-constituicao-q35`
 O **senador** trabalha no Congresso Nacional, em Brasília, e ajuda a discutir e criar leis que valem para o Brasil todo.
 - **Gabarito:** Verdadeiro
 - **Explicação:** O **senador** atua no Congresso Nacional, em Brasília. Ele participa da criação de leis válidas em todo o país.
 - **Dica:** Confira onde fica o Congresso Nacional e qual é o alcance das leis criadas.
 
-### 🆕 36. Completar · nível 2 · EF05HI04 · `hi-constituicao-q36`
+### 36. Completar · nível 2 · EF05HI04 · `hi-constituicao-q36`
 A liberdade de expressão e a extinção da censura aos meios de comunicação foram avanços da Constituição de 1988 na área de ___ e sociais.
 - ✅ direitos humanos
 - ◻️ regras escolares — _Essas garantias valem para a sociedade e os meios de comunicação em geral, não apenas para regras da escola._
@@ -330,29 +332,29 @@ A liberdade de expressão e a extinção da censura aos meios de comunicação f
 - **Explicação:** Acabar com a censura nos meios de comunicação e garantir a liberdade de expressão foram avanços ligados aos **direitos humanos** e sociais. Isso fortaleceu a democracia.
 - **Dica:** Veja o título do tópico que fala do fim da censura e da liberdade de expressão.
 
-### 🆕 37. Múltipla escolha · nível 3 · EF05HI04 · `hi-constituicao-q37`
+### 37. Múltipla escolha · nível 3 · EF05HI04 · `hi-constituicao-q37`
 Durante uma conversa em família sobre o lanche da tarde, Beatriz lembrou que os **direitos sociais** envolvem necessidades básicas. Qual exemplo faz parte desse grupo?
 - ✅ Educação, saúde, moradia e segurança.
-- ◻️ Apenas escolher o sabor do sorvete no domingo. — _Escolher o sabor do sorvete é uma preferência pessoal, não um direito social básico._
-- ◻️ Somente ter um cachorro de estimação em casa. — _Ter um animal de estimação não define o grupo dos direitos sociais estudados na folha._
+- ◻️ Escolher o sabor do sorvete no domingo. — _Escolher o sabor do sorvete é uma preferência pessoal, não um direito social básico._
+- ◻️ Ter um cachorro de estimação em casa. — _Ter um animal de estimação não define o grupo dos direitos sociais estudados na folha._
 - ◻️ Decidir o horário do recreio na escola sozinha. — _A rotina do recreio segue combinados da escola, diferente dos direitos sociais garantidos a todos._
 - **Gabarito:** Educação, saúde, moradia e segurança.
 - **Explicação:** Os **direitos sociais** garantem bem-estar e necessidades básicas da população. Educação, saúde, moradia e segurança estão entre os exemplos da folha.
 - **Dica:** Procure na folha os exemplos ligados ao bem-estar e às necessidades básicas.
 
-### 🆕 38. Verdadeiro ou falso · nível 3 · EF05HI02 · `hi-constituicao-q38`
+### 38. Verdadeiro ou falso · nível 3 · EF05HI02 · `hi-constituicao-q38`
 Nas eleições gerais, os cargos executivos podem ter eleições em dois turnos, e a **urna eletrônica** mostra primeiro o candidato a presidente.
 - **Gabarito:** Falso
 - **Explicação:** A primeira parte está certa, mas a ordem na urna está errada. O último cargo a ser votado na urna eletrônica é o presidente.
 - **Dica:** Lembre-se de qual cargo fica por último na colinha da urna eletrônica.
 
-### 🆕 39. Ordenar · nível 3 · EF05HI02 · `hi-constituicao-q39`
+### 39. Ordenar · nível 3 · EF05HI02 · `hi-constituicao-q39`
 Coloque na ordem da colinha da **urna eletrônica** os seguintes cargos das eleições gerais:
 - **Gabarito:** Deputado federal (4 números) → Deputado estadual (5 números) → Governador (2 números) → Presidente (2 números)
 - **Explicação:** Na **urna eletrônica**, o voto começa pelos deputados e termina nos cargos executivos. O presidente é sempre o último a aparecer.
 - **Dica:** Lembre-se de que o presidente vem no final dessa sequência.
 
-### 🆕 40. Ligar · nível 3 · EF05HI04 · `hi-constituicao-q40`
+### 40. Ligar · nível 3 · EF05HI04 · `hi-constituicao-q40`
 Ligue cada tipo de direito ao que ele garante de acordo com o material de sala:
 - **Gabarito:** Direitos civis → Liberdade de ir e vir e de religião · Direitos políticos → Participar do governo votando e sendo votado · Direitos sociais → Bem-estar com educação, saúde e moradia
 - **Explicação:** Dividir os direitos em civis, políticos e sociais ajuda a entender como a cidadania protege as pessoas. Cada grupo cobre aspectos diferentes da vida em sociedade.

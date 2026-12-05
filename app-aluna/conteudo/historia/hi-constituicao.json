@@ -90,9 +90,9 @@
       "enunciado": "Por que a Constituição Federal brasileira de 1988 ficou conhecida como Constituição Cidadã?",
       "alternativas": [
         "Porque garantiu muitos direitos civis, sociais e fundamentais após o fim da ditadura militar.",
-        "Porque foi escrita apenas pelos presidentes de outros países da América do Sul.",
+        "Porque foi escrita por governantes de outros países da América do Sul, sem participação do povo.",
         "Porque proibiu que os trabalhadores tivessem férias, décimo terceiro salário e descanso.",
-        "Porque acabou com o direito de voto para todos os moradores das cidades brasileiras."
+        "Porque acabou com o direito de voto dos moradores das cidades brasileiras."
       ],
       "porque": [
         "Ela foi elaborada no Brasil pela Assembleia Nacional Constituinte, presidida por Ulysses Guimarães.",
@@ -398,13 +398,13 @@
       "alternativas": [
         "Ambas nasceram após períodos de autoritarismo para afirmar a liberdade e a igualdade de direitos.",
         "Ambas foram criadas na cidade de Atenas para organizar as eleições da Grécia Antiga.",
-        "Ambas mantiveram a censura aos jornais para evitar críticas aos governantes.",
-        "Ambas determinaram que apenas homens ricos poderiam participar das decisões políticas."
+        "Ambas mantiveram a censura aos jornais e limitaram os direitos de expressão.",
+        "Ambas determinaram que os direitos políticos seriam dos homens ricos."
       ],
       "porque": [
         "A Declaração de 1789 ocorreu na França e a Constituição de 1988 no Brasil, muito depois da Grécia Antiga.",
         "Pelo contrário, a Constituição de 1988 extinguiu a censura e garantiu a liberdade de expressão.",
-        "Esses documentos ampliaram a ideia de igualdade, superando privilégios de poucos grupos."
+        "Esses documentos ampliaram os direitos para todos, superando privilégios de poucos grupos."
       ],
       "explicacao": "A cidadania é uma conquista histórica construída em diferentes épocas para garantir liberdade e direitos contra regimes autoritários.",
       "dica": "Observe o contexto histórico em que cada um desses documentos foi criado."
@@ -480,14 +480,14 @@
       "enunciado": "Na sala de aula, Mariana leu que o **presidente** é a autoridade máxima do Brasil. O que ele cuida no país?",
       "alternativas": [
         "Da economia, da segurança nacional e das grandes decisões.",
-        "Apenas das escolas estaduais e da polícia militar.",
-        "Só de criar leis municipais para o bairro da escola.",
-        "Exclusivamente da limpeza das praças e dos parques."
+        "Das escolas estaduais e da polícia militar de um estado.",
+        "De criar as leis municipais do bairro da escola.",
+        "Da limpeza das praças e dos parques da cidade."
       ],
       "porque": [
-        "Cuidar das escolas estaduais e da polícia militar é papel do governador no âmbito estadual.",
-        "Criar leis e cuidar de assuntos locais envolve outras funções e esferas, não apenas o comando geral do país.",
-        "Cuidar de espaços locais e serviços do dia a dia não resume o papel de autoridade máxima nacional."
+        "Cuidar das escolas estaduais e da polícia militar é papel do governador.",
+        "As leis municipais são feitas pelos vereadores da cidade.",
+        "Cuidar das praças e dos parques da cidade é papel da prefeitura."
       ],
       "explicacao": "O **presidente** comanda o país e cuida da economia, da segurança nacional e das grandes decisões. Ele é o último cargo votado nas eleições gerais.",
       "dica": "Compare o alcance do país inteiro com o alcance de um estado."
@@ -633,13 +633,13 @@
       "enunciado": "Na aula de História, Sofia leu que a Constituição de 1988 trouxe um capítulo exclusivo sobre **proteção ambiental**. Qual é a ideia principal desse trecho?",
       "alternativas": [
         "A preservação da natureza é um dever coletivo.",
-        "Apenas os animais domésticos precisam de proteção.",
-        "O meio ambiente só importa nas cidades grandes.",
+        "Os animais domésticos são os que precisam de proteção.",
+        "O meio ambiente importa mais nas cidades grandes.",
         "A natureza não precisa de regras para ser cuidada."
       ],
       "porque": [
-        "A proteção ambiental envolve o meio ambiente como um todo, não apenas animais domésticos.",
-        "A preservação ecológica vale para todo o território, não só para grandes cidades.",
+        "A proteção ambiental envolve toda a natureza, e não só os animais domésticos.",
+        "A preservação vale para todo o território, e não só para as grandes cidades.",
         "As leis e o dever coletivo existem justamente para ajudar a proteger o meio ambiente."
       ],
       "explicacao": "A Constituição de 1988 dedicou um capítulo exclusivo à **proteção ambiental**. Cuidar da natureza é um dever de toda a sociedade.",
@@ -704,8 +704,8 @@
       "enunciado": "Durante uma conversa em família sobre o lanche da tarde, Beatriz lembrou que os **direitos sociais** envolvem necessidades básicas. Qual exemplo faz parte desse grupo?",
       "alternativas": [
         "Educação, saúde, moradia e segurança.",
-        "Apenas escolher o sabor do sorvete no domingo.",
-        "Somente ter um cachorro de estimação em casa.",
+        "Escolher o sabor do sorvete no domingo.",
+        "Ter um cachorro de estimação em casa.",
         "Decidir o horário do recreio na escola sozinha."
       ],
       "porque": [
