@@ -28,6 +28,7 @@ import { telaPizza, telaLoja } from './telas/jogos-matematica.js';
 import { telaClimas } from './telas/climas.js';
 import { telaPistas } from './telas/pistas.js';
 import { telaOrdem } from './telas/ordem.js';
+import { telaLigar } from './telas/ligar.js';
 import { telaMontePalavra } from './telas/monte-palavra.js';
 import { telaClassifique } from './telas/classifique.js';
 import { telaQuemE } from './telas/quem-e.js';
@@ -73,6 +74,7 @@ const ROTAS = {
   climas: telaClimas,
   pistas: telaPistas,
   ordem: telaOrdem,
+  ligar: telaLigar,
   montepalavra: telaMontePalavra,
   classifique: telaClassifique,
   quemeeste: telaQuemE,

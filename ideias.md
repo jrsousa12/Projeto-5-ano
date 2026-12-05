@@ -24,7 +24,7 @@ Formato: **nome** (origem) — como funciona → como usaríamos aqui.
 - **Naturalistas** (8A) — retratos e curiosidades → "Quem escreveu a Constituição?" (personagens), cientistas.
 - **Cartas de espécies** (BIO) — coleção de cartas → coleção de cartas de animais (Ciências) ganhas ao acertar.
 - **Mitos ou Verdades** (BIO) — V ou F com explicação → todas as matérias ("Morcego é ave?"). ✅ feito (04/12): `#jogo/mitos-<matéria>`.
-- **Ligar pares** (BIO) — ligar colunas → pronome ↔ tratamento; clima ↔ região.
+- ✅ **Ligar pares** (BIO) — feito em 05/12/2026 (`#ligar/pronomes`, Português): pronome ↔ pessoa, reto ↔ oblíquo, tratamento ↔ uso e abreviação.
 - **Qual bioma?** (BIO) — pistas até adivinhar → **"Qual clima?"** (Geografia) e "Qual animal?" (Ciências).
 - **Sequência** (BIO) — ordenar etapas → ordenar etapas de resolução de uma conta.
 - **Mapa interativo** (BIO) — tocar na região do mapa → **mapa dos climas do Brasil**.

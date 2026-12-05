@@ -45,6 +45,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste de usabilidade (sair
 if (!process.argv.includes('--sem-navegador')) rodar('Teste dos recursos novos (véspera, sujeito, conjugador, álbum, colorir, pizza, loja, climas)', 'node tests/extras.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do lote das 11 ideias (jogos de pistas e seguintes)', 'node tests/ideias.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Mercadinho da Clau (total e troco)', 'node tests/mercadinho.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste de "Ligue os pronomes"', 'node tests/ligar.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Laboratório de medidas', 'node tests/medidas.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Passo a passo', 'node tests/passo-a-passo.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Desafio da Clau (chefão)', 'node tests/chefao.mjs');

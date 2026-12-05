@@ -10,6 +10,7 @@ const EXTRAS = {
     { href: '#sujeito', texto: '🔎 Caça ao sujeito', precisa: ['lp-sujeito-predicado'] },
     { href: '#conjugador', texto: '🔤 Conjugador da Clau', precisa: ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj', 'lp-verbo-por', 'lp-verbos-auxiliares'] },
     { href: '#montepalavra', texto: '🧩 Monte a palavra', precisa: ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj'] },
+    { href: '#ligar/pronomes', texto: '🔗 Ligue os pronomes', precisa: ['lp-pronomes-retos', 'lp-pronomes-obliquos', 'lp-pronomes-tratamento'] },
     { href: '#palavraescondida', texto: '🔍 Palavra escondida', precisa: [] }, // sempre (fora do roteiro da prova)
   ],
   matematica: [
