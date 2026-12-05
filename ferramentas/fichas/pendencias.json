@@ -1,11 +1,4 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": [
-    {
-      "id": "pmx9rqq91",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Passo a passo com a Clau (contas animadas: soma, subtração, multiplicação, divisão, frações, porcentagem): o dono leva roteiros/passo-a-passo-gemini.md ao Gemini e envia o .zip; o Claude confere, encaixa (rota em app.js, botão em extras-materia.js, CSS no index.html, mapa de testes, teste de navegador) e roda o preparar"
-    }
-  ]
+  "pendencias": []
 }

@@ -1,0 +1,172 @@
+/* Estilos e animações do jogo "Passo a passo com a Clau" */
+.pap-menu { max-width: 520px; margin: 0 auto; padding: 12px 14px 28px; display: grid; gap: 14px; }
+.pap-grid-tipos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+
+.pap-card-tipo {
+  background: var(--papel);
+  color: var(--texto);
+  border: 2px solid var(--linha);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra);
+  padding: 14px 10px;
+  min-height: 92px;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pap-card-tipo:hover, .pap-card-tipo:focus-visible { border-color: var(--matematica); transform: translateY(-2px); }
+.pap-card-emoji { font-size: 28px; line-height: 1.1; }
+.pap-card-titulo { font-weight: 800; font-size: 15px; }
+.pap-card-bncc { font-size: 11px; color: var(--suave); background: var(--azul-claro); padding: 2px 8px; border-radius: 999px; }
+
+.pap-palco { width: 100%; max-width: 440px; margin: 0 auto; display: grid; gap: 10px; }
+.pap-topo-item { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pap-badge-bncc { font-size: 11px; font-weight: 800; color: var(--matematica); background: var(--azul-claro); padding: 3px 8px; border-radius: 999px; }
+.pap-enunciado { margin: 0; font-size: 15px; color: var(--texto); }
+
+.pap-visual {
+  background: var(--papel);
+  border: 2px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 12px 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Conta armada em colunas (cabe em 390px mesmo com 5 colunas) */
+.pap-quadro-conta { display: grid; gap: 4px; font-family: var(--fonte); font-variant-numeric: tabular-nums; }
+.pap-linha-ordens, .pap-linha-vai, .pap-linha-num, .pap-linha-res {
+  display: grid;
+  grid-template-columns: 24px repeat(var(--pap-cols, 4), minmax(38px, 46px));
+  align-items: center;
+  text-align: center;
+}
+
+.pap-ordem-titulo { font-size: 12px; font-weight: 800; color: var(--matematica); }
+.pap-col-sinal { font-weight: 800; font-size: 20px; color: var(--suave); }
+
+.pap-vai {
+  min-height: 20px;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--erro);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.pap-vai.is-visivel { opacity: 1; transform: translateY(0); }
+
+.pap-celula { position: relative; font-size: 26px; font-weight: 800; min-height: 36px; display: flex; align-items: center; justify-content: center; }
+.pap-linha-b { border-bottom: 3px solid var(--texto); padding-bottom: 4px; }
+.pap-res { color: var(--matematica); }
+
+.pap-novo-sup { position: absolute; top: -14px; font-size: 13px; color: var(--erro); opacity: 0; transition: opacity 0.35s ease; }
+.pap-parcela-a.is-riscado .pap-dig-sup { text-decoration: line-through; color: var(--suave); }
+.pap-parcela-a.is-riscado .pap-novo-sup { opacity: 1; }
+
+.pap-emprestado {
+  position: absolute;
+  left: 3px;
+  top: 2px;
+  font-size: 15px;
+  color: var(--erro);
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.pap-emprestado.is-visivel { opacity: 1; transform: scale(1); }
+
+/* Divisão na chave */
+.pap-chave-wrap { display: flex; gap: 14px; align-items: flex-start; font-size: 22px; font-weight: 800; }
+.pap-dividendo { display: flex; gap: 4px; padding: 2px 6px; }
+.pap-div-dig.is-agrupado { border-top: 3px solid var(--matematica); color: var(--matematica); }
+.pap-div-dig.is-baixado { color: var(--suave); text-decoration: underline; }
+.pap-chave-dir { border-left: 3px solid var(--texto); padding-left: 10px; min-width: 78px; }
+.pap-divisor { border-bottom: 3px solid var(--texto); padding-bottom: 4px; }
+.pap-quociente { display: flex; gap: 3px; padding-top: 6px; color: var(--matematica); min-height: 32px; }
+.pap-passos-div { display: grid; gap: 2px; font-size: 18px; }
+.pap-div-linha { padding-left: calc(var(--pap-col-fim, 0) * 14px); }
+.pap-div-prod { color: var(--erro); border-bottom: 2px solid var(--linha); }
+.pap-baixado { color: var(--matematica); margin-left: 2px; }
+
+/* Frações nas barras */
+.pap-fracoes-area { width: 100%; display: grid; gap: 8px; justify-items: center; }
+.pap-frac-bloco, .pap-barras-mult, .pap-frac-resultado { width: 92%; display: grid; gap: 4px; }
+.pap-frac-legenda { font-size: 13px; font-weight: 800; color: var(--suave); text-align: center; }
+.pap-frac-op { font-weight: 800; font-size: 18px; }
+
+.pap-barra {
+  display: grid;
+  grid-template-columns: repeat(var(--pap-den, 4), 1fr);
+  height: 26px;
+  border: 2px solid var(--texto);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--fundo);
+}
+
+.pap-fatia { border-right: 1px solid var(--linha); transition: background-color 0.4s ease, opacity 0.4s ease; }
+.pap-fatia:last-child { border-right: none; }
+.pap-fatia.is-pintada { background: var(--matematica); }
+.pap-fatia.is-saindo { opacity: 0.2; }
+
+/* Grade 10x10 da porcentagem */
+.pap-grade-wrap { display: grid; gap: 6px; justify-items: center; }
+.pap-grade-100 {
+  display: grid;
+  grid-template-columns: repeat(10, 18px);
+  grid-template-rows: repeat(10, 18px);
+  gap: 2px;
+  padding: 4px;
+  background: var(--fundo);
+  border: 2px solid var(--linha);
+  border-radius: 8px;
+}
+.pap-quad { background: var(--papel); border-radius: 3px; transition: background-color 0.25s ease, transform 0.25s ease; }
+.pap-quad.is-pintado { background: var(--matematica); }
+.pap-grade-info { font-size: 13px; font-weight: 800; color: var(--matematica); }
+
+/* Área da pergunta e botões */
+.pap-etapa-box { background: var(--papel); border: 2px solid var(--linha); border-radius: var(--raio); padding: 12px; display: grid; gap: 10px; }
+.pap-progresso-etapas { font-size: 12px; font-weight: 800; color: var(--suave); }
+.pap-pergunta { font-size: 16px; line-height: 1.35; color: var(--texto); }
+.pap-opcoes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+
+.pap-btn-opcao {
+  min-height: 48px;
+  padding: 10px 8px;
+  font: 800 17px var(--fonte);
+  color: var(--texto);
+  background: var(--fundo);
+  border: 2px solid var(--linha);
+  border-radius: var(--raio);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.pap-btn-opcao:hover:not(:disabled) { border-color: var(--matematica); }
+.pap-btn-opcao.is-certa { background: var(--ok-fundo); border-color: var(--ok); color: var(--ok); }
+.pap-btn-opcao.is-errada { background: var(--erro-fundo); border-color: var(--erro); color: var(--erro); opacity: 0.7; }
+
+.is-animando { animation: papSurgir 0.45s ease both; }
+
+@keyframes papSurgir {
+  from { opacity: 0; transform: translateY(-8px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pap-card-tipo, .pap-vai, .pap-novo-sup, .pap-emprestado,
+  .pap-fatia, .pap-quad, .pap-btn-opcao, .is-animando {
+    transition: none !important;
+    animation: none !important;
+  }
+}

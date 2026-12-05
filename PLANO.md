@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Passo a passo com a Clau (contas animadas: soma, subtração, multiplicação, divisão, frações, porcentagem): o dono leva roteiros/passo-a-passo-gemini.md ao Gemini e envia o .zip; o Claude confere, encaixa (rota em app.js, botão em extras-materia.js, CSS no index.html, mapa de testes, teste de navegador) e roda o preparar
+- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

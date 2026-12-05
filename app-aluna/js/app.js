@@ -32,6 +32,7 @@ import { telaClassifique } from './telas/classifique.js';
 import { telaPalavraEscondida } from './telas/palavra-escondida.js';
 import { telaMercadinho } from './telas/mercadinho.js';
 import { telaMedidas } from './telas/medidas.js';
+import { telaPassoAPasso } from './telas/passo-a-passo.js';
 import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
@@ -73,6 +74,7 @@ const ROTAS = {
   palavraescondida: telaPalavraEscondida,
   mercadinho: telaMercadinho,
   medidas: telaMedidas,
+  passoapasso: telaPassoAPasso,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,

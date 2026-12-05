@@ -1,11 +1,8 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa (ler primeiro)
-**Passo a passo com a Clau (contas animadas: soma, subtração, multiplicação, divisão, frações, porcentagem): o dono leva roteiros/passo-a-passo-gemini.md ao Gemini e envia o .zip; o Claude confere, encaixa (rota em app.js, botão em extras-materia.js, CSS no index.html, mapa de testes, teste de navegador) e roda o preparar**
-- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
-
-_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
+## 👉 Próxima tarefa
+Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
