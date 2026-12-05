@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

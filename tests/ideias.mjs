@@ -1,5 +1,5 @@
 // Teste no navegador do lote das 11 ideias (04/12): jogo de pistas "Qual clima?" e "Qual animal?" e jogos
-// de ordem (fatos, cadeia alimentar, trem das frações) e Monte a palavra.
+// de ordem (fatos, cadeia alimentar, trem das frações), Monte a palavra, Classifique, Palavra escondida e Quem é este?.
 // Uso: node tests/ideias.mjs (FOTOS=pasta salva capturas)
 import { createRequire } from 'node:module';
 import { mkdirSync } from 'node:fs';
@@ -10,6 +10,8 @@ import { conjugar, TEMPOS, PESSOAS } from '../app-aluna/js/motor/conjugar.js';
 import { TIPOS_CLASSIFIQUE, RODADAS_CLASSIFIQUE } from '../app-aluna/js/motor/classifique.js';
 import { PALAVRAS_ESCONDIDAS } from '../app-aluna/js/motor/fichas-palavra-escondida.js';
 import { RODADAS_ESCONDIDA, posicao } from '../app-aluna/js/motor/palavra-escondida.js';
+import { RODADAS_QUEM_E } from '../app-aluna/js/motor/quem-e.js';
+import { QUEM_E } from '../app-aluna/js/motor/fichas-quem-e.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -155,6 +157,26 @@ try {
   }
   await p.waitForSelector('.resultado');
   conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_ESCONDIDA - 1} de ${RODADAS_ESCONDIDA}`), 'palavra escondida: placar final');
+  // Quem é este?: rodada 1 certa (1 ponto), rodada 2 com lupa (meio ponto), rodada 3 com nome errado.
+  await p.goto(url('materia/ciencias'));
+  conferir(await p.locator('.extra-btn', { hasText: 'Quem é este?' }).count() === 1, 'ciencias mostra "Quem é este?"');
+  await p.goto(url('quemeeste'));
+  for (let r = 0; r < RODADAS_QUEM_E; r++) {
+    await p.waitForSelector('.quem-nomes .opcao-quem');
+    const src = await p.locator('.quem-fig img').getAttribute('src');
+    const bicho = QUEM_E.find((a) => src.endsWith(`/${a.img}.webp`));
+    if (r === 0) { conferir(await p.locator('.quem-fig.zoom').count() === 1, 'quem é este: desenho começa ampliado'); await foto(p, 'quem-e'); }
+    if (r === 1) { await p.locator('.lupa').click(); conferir(await p.locator('.quem-fig.zoom').count() === 0, 'quem é este: lupa mostra o desenho inteiro'); }
+    await p.locator(`.quem-nomes [data-nome="${r === 2 ? bicho.parecidos[0] : bicho.nome}"]`).click();
+    await p.locator(`.quem-grupos [data-grupo="${bicho.grupo}"]`).click();
+    const pts = await p.locator('.pontos').innerText();
+    if (r === 0) conferir(pts === '1' && await p.locator('.caixa-retorno.ok').count() === 1, 'quem é este: nome e grupo certos valem 1 ponto');
+    if (r === 1) conferir(pts === '1,5', 'quem é este: com a lupa vale meio ponto');
+    if (r === 2) conferir(pts === '1,5' && await p.locator('.caixa-retorno.erro').count() === 1 && await p.locator('.quem-nomes .errada').count() === 1, 'quem é este: nome errado não conta e fica marcado');
+    await p.locator('.retorno .proxima').click();
+  }
+  await p.waitForSelector('.resultado');
+  conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_QUEM_E - 1.5} de ${RODADAS_QUEM_E}`.replace('.', ',')), 'quem é este: placar final com meio ponto');
 } catch (e) {
   console.error(e);
   falhas++;

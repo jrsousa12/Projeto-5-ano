@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono
+- Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas

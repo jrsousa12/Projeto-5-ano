@@ -19,7 +19,7 @@ Formato: **nome** (origem) — como funciona → como usaríamos aqui.
 - **Gráfico, formas, relógio** (LB) — brincadeiras de Matemática → relógio para medidas de tempo; termômetro para temperatura.
 - **Desenhos para colorir** (LB) — pintar tocando nas formas → prêmio ao terminar uma matéria (animal colorível).
 - **Classifique** (8A) — arrastar o animal para o grupo → **pronto para Ciências** (artrópodes, moluscos… peixes, aves…).
-- **Quem é este?** (8A) — ver a ilustração e dizer o animal → Ciências; reaproveitar as imagens `img/animais/` do 8A.
+- ✅ **Quem é este?** (8A) — feito em 05/12/2026 (`#quemeeste`, Ciências): pedaço ampliado → nome → grupo; lupa vale meio ponto.
 - **Ciclos animados** (8A) — passo a passo de um ciclo → ciclo de vida (metamorfose do sapo/borboleta).
 - **Naturalistas** (8A) — retratos e curiosidades → "Quem escreveu a Constituição?" (personagens), cientistas.
 - **Cartas de espécies** (BIO) — coleção de cartas → coleção de cartas de animais (Ciências) ganhas ao acertar.

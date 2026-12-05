@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmxaconbw",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono"
-    },
-    {
       "id": "pmxaconcq",
       "tipo": "codigo-novo",
       "detalhes": [],

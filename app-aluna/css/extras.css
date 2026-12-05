@@ -173,3 +173,13 @@
 .dinheiro.cedula { width: 4.2rem; height: 2.5rem; border-radius: 6px; background: var(--cedula); }
 .dinheiro.moeda { width: 3.5rem; height: 3.5rem; border-radius: 50%; background: var(--moeda); color: var(--moeda-texto); }
 .dinheiro:disabled { cursor: default; opacity: .7; }
+
+/* Quem é este? (#quemeeste): desenho ampliado num pedaço; a lupa (ou a resposta) mostra o desenho inteiro */
+.quem-fig { width: min(16rem, 80vw); aspect-ratio: 1; margin: 0 auto .6rem; overflow: hidden; background: var(--papel);
+  border: 3px solid var(--cor); border-radius: var(--raio); }
+.quem-fig img { width: 100%; height: 100%; object-fit: contain; transition: transform .5s ease; }
+.quem-fig.zoom img { transform: scale(3); }
+.lupa { display: block; margin: 0 auto .8rem; }
+.quem-opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-bottom: .8rem; }
+.opcao-quem.certa { background: var(--ok, #2e9e5b); color: #fff; }
+.opcao-quem.errada { background: var(--erro, #d9534f); color: #fff; }
