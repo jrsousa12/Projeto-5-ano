@@ -6,8 +6,7 @@
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir quem faz a ação e o que se diz sobre isso na frase!
 
 ## 🦉 Fácil de chutar? (motor de teoria)
-- ⚠️ `lp-sujeito-predicado-q18`: certa bem mais longa que as erradas (certa 56 letras × erradas 34)
-- ⚠️ `lp-sujeito-predicado-q33`: certa bem mais longa que as erradas (certa 42 letras × erradas 13)
+- ✅ Nenhuma pista que entregue a resposta.
 
 ## O que vou aprender
 - Vou aprender a identificar o sujeito e o predicado nas frases do dia a dia.
@@ -167,9 +166,9 @@ Coloque em ordem os passos para analisar sujeito e predicado em uma frase:
 ### 18. Múltipla escolha · nível 3 · EF07LP07 · `lp-sujeito-predicado-q18`
 Em 'Sofia mandou um recado à amiga', qual é a função de 'à amiga'?
 - ✅ Completar o verbo indicando a quem o recado foi enviado.
-- ◻️ Ser o sujeito que mandou o recado. — _Quem mandou o recado foi Sofia, que é o sujeito._
-- ◻️ Mostrar o horário em que o recado saiu. — _A expressão 'à amiga' não indica horário._
-- ◻️ Substituir o verbo da oração. — _A expressão 'à amiga' não é verbo._
+- ◻️ Ser o sujeito, indicando quem mandou o recado à amiga. — _Quem mandou o recado foi Sofia, que é o sujeito._
+- ◻️ Mostrar o horário em que o recado foi enviado à amiga. — _A expressão 'à amiga' não indica horário._
+- ◻️ Substituir o verbo, mostrando a ação que Sofia fez. — _A expressão 'à amiga' não é verbo: a ação é 'mandou'._
 - **Gabarito:** Completar o verbo indicando a quem o recado foi enviado.
 - **Explicação:** A expressão 'à amiga' completa o sentido do verbo 'mandou' mostrando a destinatária do recado. Isso deixa a frase completa.
 
@@ -286,9 +285,9 @@ Na frase 'Os irmãos ___ o quarto antes do jantar', qual verbo completa corretam
 ### 33. Múltipla escolha · nível 2 · EF07LP07 · `lp-sujeito-predicado-q33`
 Na frase 'A avó preparou um lanche saboroso para os netos', qual parte é o **predicado**?
 - ✅ Preparou um lanche saboroso para os netos.
-- ◻️ A avó. — _A avó é o sujeito que realizou a ação de preparar o lanche._
-- ◻️ Um lanche saboroso. — _Um lanche saboroso é apenas o complemento que diz o que foi preparado._
-- ◻️ Para os netos. — _Para os netos é apenas o complemento que indica para quem o lanche foi feito._
+- ◻️ A avó preparou um lanche saboroso. — _Começa com 'A avó', que é o sujeito: o predicado não inclui o sujeito._
+- ◻️ Um lanche saboroso para os netos. — _Falta o verbo 'preparou': o predicado tem o verbo da frase._
+- ◻️ A avó preparou para os netos. — _Começa com o sujeito 'A avó' e deixa de fora 'um lanche saboroso'._
 - **Gabarito:** Preparou um lanche saboroso para os netos.
 - **Explicação:** O **predicado** reúne o verbo e seus complementos, contando o que aconteceu com o sujeito. Aqui, é 'preparou um lanche saboroso para os netos'.
 - **Dica:** Separe primeiro o sujeito 'A avó'; o que sobra é o predicado.

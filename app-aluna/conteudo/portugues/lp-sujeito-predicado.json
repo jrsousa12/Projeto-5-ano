@@ -345,14 +345,14 @@
       "enunciado": "Em 'Sofia mandou um recado à amiga', qual é a função de 'à amiga'?",
       "alternativas": [
         "Completar o verbo indicando a quem o recado foi enviado.",
-        "Ser o sujeito que mandou o recado.",
-        "Mostrar o horário em que o recado saiu.",
-        "Substituir o verbo da oração."
+        "Ser o sujeito, indicando quem mandou o recado à amiga.",
+        "Mostrar o horário em que o recado foi enviado à amiga.",
+        "Substituir o verbo, mostrando a ação que Sofia fez."
       ],
       "porque": [
         "Quem mandou o recado foi Sofia, que é o sujeito.",
         "A expressão 'à amiga' não indica horário.",
-        "A expressão 'à amiga' não é verbo."
+        "A expressão 'à amiga' não é verbo: a ação é 'mandou'."
       ],
       "explicacao": "A expressão 'à amiga' completa o sentido do verbo 'mandou' mostrando a destinatária do recado. Isso deixa a frase completa."
     },
@@ -592,14 +592,14 @@
       "enunciado": "Na frase 'A avó preparou um lanche saboroso para os netos', qual parte é o **predicado**?",
       "alternativas": [
         "Preparou um lanche saboroso para os netos.",
-        "A avó.",
-        "Um lanche saboroso.",
-        "Para os netos."
+        "A avó preparou um lanche saboroso.",
+        "Um lanche saboroso para os netos.",
+        "A avó preparou para os netos."
       ],
       "porque": [
-        "A avó é o sujeito que realizou a ação de preparar o lanche.",
-        "Um lanche saboroso é apenas o complemento que diz o que foi preparado.",
-        "Para os netos é apenas o complemento que indica para quem o lanche foi feito."
+        "Começa com 'A avó', que é o sujeito: o predicado não inclui o sujeito.",
+        "Falta o verbo 'preparou': o predicado tem o verbo da frase.",
+        "Começa com o sujeito 'A avó' e deixa de fora 'um lanche saboroso'."
       ],
       "explicacao": "O **predicado** reúne o verbo e seus complementos, contando o que aconteceu com o sujeito. Aqui, é 'preparou um lanche saboroso para os netos'.",
       "dica": "Separe primeiro o sujeito 'A avó'; o que sobra é o predicado."
