@@ -1,0 +1,16 @@
+/* Desafio da Clau (chefão): cartão do chefão com corações, golpe/esquiva e o fim. Cores pelo tema.css. */
+.acoes-prova .chefao-btn { grid-column: 1 / -1; }
+.chefao-cartao { display: flex; align-items: center; gap: .7rem; background: var(--papel); border: 2px solid var(--cor); border-radius: 16px; padding: .6rem .8rem; margin: .4rem 0 .6rem; box-shadow: var(--sombra); }
+.chefao-emoji { font-size: 3rem; line-height: 1; display: inline-block; }
+.chefao-nome { display: block; color: var(--texto); }
+.coracoes { display: flex; flex-wrap: wrap; gap: .1rem; font-size: 1rem; line-height: 1.2; }
+.coracoes .vazio { opacity: .5; }
+.chefao-cartao.golpe .chefao-emoji { animation: chefao-tremer .45s ease; }
+.chefao-cartao.esquiva .chefao-emoji { animation: chefao-esquivar .45s ease; }
+@keyframes chefao-tremer { 0%, 100% { transform: translateX(0); } 20% { transform: translateX(-8px) rotate(-8deg); } 40% { transform: translateX(8px) rotate(8deg); } 60% { transform: translateX(-5px); } 80% { transform: translateX(5px); } }
+@keyframes chefao-esquivar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+.chefao-final { text-align: center; font-size: 3rem; margin: .2rem 0; }
+.chefao-final .chefao-emoji { font-size: 4rem; }
+.chefao-final .caido { transform: rotate(90deg); opacity: .7; }
+.trofeu { text-decoration: none; color: var(--texto); }
+@media (prefers-reduced-motion: reduce) { .chefao-cartao .chefao-emoji { animation: none !important; } }

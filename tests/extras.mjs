@@ -46,7 +46,7 @@ try {
   await foto(p, 'x1-inicio-vespera');
   await p.locator('.vespera-cartao').click();
   await p.waitForSelector('.passos-vespera');
-  conferir(await p.locator('.passo-vespera').count() === 3 && await p.locator('.passo-vespera.agora').innerText().then((t) => t.includes('Resumão')), 'véspera: 3 passos, o Resumão em destaque');
+  conferir(await p.locator('.passo-vespera').count() === 4 && await p.locator('.passo-vespera.agora').innerText().then((t) => t.includes('Resumão')), 'véspera: 4 passos, o Resumão em destaque');
   await p.locator('.passo-vespera.agora a').click();
   await p.waitForSelector('.cartao-resumo');
   conferir(await p.locator('.cartao-resumo').count() >= 10, 'resumão da matéria com todos os assuntos');

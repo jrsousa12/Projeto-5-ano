@@ -7,7 +7,7 @@ export function base() {
     ajustes: { letra: 1, sons: true, vozAuto: false, tema: 'claro', acessorio: 'laco', clauMomento: true },
     assuntos: {}, questoes: {}, caderno: {}, habilidades: {}, medalhas: {},
     dias: [], historico: [], tarefas: {}, simulados: [], flash: {}, recordes: {}, missao: null, missoes: 0, casa: {}, professor: null,
-    vespera: {}, album: { ids: {}, repetidas: 0, nova: null }, pinturas: {},
+    vespera: {}, chefoes: {}, album: { ids: {}, repetidas: 0, nova: null }, pinturas: {},
     seqAcertos: 0, maiorSeq: 0, cadernoLimpos: 0, revisoes: 0, impressoes: 0,
   };
 }

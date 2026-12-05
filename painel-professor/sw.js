@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-19c1e225a7';
+const VERSAO = 'clau-painel-2e8e7147ea';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -35,6 +35,7 @@ const ARQUIVOS = [
   '../app-aluna/conteudo/portugues/lp-verbos-auxiliares.json',
   '../app-aluna/conteudo/portugues/lp-verbos.json',
   '../app-aluna/css/base.css',
+  '../app-aluna/css/chefao.css',
   '../app-aluna/css/extras.css',
   '../app-aluna/css/ilustracoes.css',
   '../app-aluna/css/imprimir.css',
@@ -119,6 +120,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/backup.js',
   '../app-aluna/js/motor/cartoes.js',
   '../app-aluna/js/motor/casa.js',
+  '../app-aluna/js/motor/chefao.js',
   '../app-aluna/js/motor/classifique.js',
   '../app-aluna/js/motor/clau-falas.js',
   '../app-aluna/js/motor/clau-momento.js',
@@ -131,6 +133,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/curiosidade.js',
   '../app-aluna/js/motor/desafio.js',
   '../app-aluna/js/motor/estrelas.js',
+  '../app-aluna/js/motor/fichas-chefao.js',
   '../app-aluna/js/motor/fichas-classifique.js',
   '../app-aluna/js/motor/fichas-jogos.js',
   '../app-aluna/js/motor/fichas-mercadinho.js',
@@ -186,6 +189,8 @@ const ARQUIVOS = [
   '../app-aluna/js/telas/assunto.js',
   '../app-aluna/js/telas/cartoes.js',
   '../app-aluna/js/telas/casa.js',
+  '../app-aluna/js/telas/chefao-fim.js',
+  '../app-aluna/js/telas/chefao.js',
   '../app-aluna/js/telas/classifique.js',
   '../app-aluna/js/telas/climas.js',
   '../app-aluna/js/telas/colorir.js',
@@ -215,6 +220,7 @@ const ARQUIVOS = [
   '../app-aluna/js/telas/tarefas.js',
   '../app-aluna/js/telas/vespera.js',
   '../app-aluna/js/tema.js',
+  '../app-aluna/js/trofeus-chefao.js',
   '../app-aluna/js/util/datas.js',
   '../app-aluna/js/util/html.js',
   '../app-aluna/js/util/link.js',

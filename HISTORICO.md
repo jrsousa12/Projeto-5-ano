@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 449da6c -->
+<!-- ultimo-commit: ab4db57 -->
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)
@@ -27,6 +27,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `5487a49` Sujeito e predicado: q18 e q33 sem pista pelo tamanho da resposta
 - 🔧 Avisos de teoria de Ciências (6) e Educação Física (9) corrigidos via roteiros/correcoes/teoria-ci-ef.json; banco inteiro sem avisos (só ma-comparar-fracoes-q30, mantido por decisão do dono)
 - 📦 `449da6c` Motor de correção e avisos de teoria de História e Geografia corrigidos
+- 📦 `ab4db57` Ciências e Educação Física: questões sem pistas que entregam a resposta
+- ✅ Resolvido: Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono — Desafio da Clau (chefão) feito: #chefao/<matéria>, 15 questões com correção na hora, cada acerto tira um coração, vence com 12; chefão por matéria (fichas-chefao.js), troféus no Perfil, medalha Vencedora do chefão, 4º passo do plano da véspera e botão na matéria. Testes: tests/chefao.mjs e chefao.test.js
 
 ## 04/12/2026
 - ✅ Resolvido: Ideia para depois da prova de 08/12: botão 'Treino de contas' na Matemática (rodada só de questões sorteadas) — Botão '🧮 Treino de contas' na Matemática (#treino): rodada de 10 questões sorteadas de todos os assuntos liberados, primeiro as mais erradas; sem estrelas por assunto; 'Treinar de novo' no resultado; teste de navegador guardado

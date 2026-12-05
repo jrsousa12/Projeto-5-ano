@@ -2,13 +2,12 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono**
+**Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono**
 - Modelo indicado: **Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono — modelo **Opus**
-3. Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono — modelo **Opus**
-4. Fichas de ideias erradas comuns por matéria para o motor de teoria (6 a 10 por matéria, o Claude escreve e o dono confere); sugerem distratores melhores — modelo **—**
+2. Ciclo de vida animado (Ciências): passo a passo da metamorfose (sapo, borboleta); conferir se cabe na prova e pedir o sim do dono — modelo **Opus**
+3. Fichas de ideias erradas comuns por matéria para o motor de teoria (6 a 10 por matéria, o Claude escreve e o dono confere); sugerem distratores melhores — modelo **—**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

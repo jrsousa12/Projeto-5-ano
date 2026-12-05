@@ -48,7 +48,8 @@ export function telaMateria(app, id) {
       <small>${TREINOS[m.id].chamada}</small></a>` : ''}
     ${assuntosDaProva(m.id).length ? `<div class="acoes-prova">
       <a class="btn grande simulado-btn" href="#simulado/${m.id}">📝 Simulado<small>Como na prova, correção no fim</small></a>
-      <a class="btn grande relampago-btn" href="#relampago/${m.id}">⚡ Relâmpago<small>Revisão rápida da véspera</small></a></div>` : ''}
+      <a class="btn grande relampago-btn" href="#relampago/${m.id}">⚡ Relâmpago<small>Revisão rápida da véspera</small></a>
+      <a class="btn grande chefao-btn" href="#chefao/${m.id}">⚔️ Desafio da Clau<small>Vença o chefão: acerte 12 de 15</small></a></div>` : ''}
     ${jogosHtml(m)}
     ${m.assuntos.length ? secao('Assuntos da prova', daProva) + secao('📚 Para saber mais', extras, daProva.length) : construindo('esta matéria')}
     </section>`;

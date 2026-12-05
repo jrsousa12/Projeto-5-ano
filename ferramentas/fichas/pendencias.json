@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmxaconay",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono"
-    },
-    {
       "id": "pmxaconbw",
       "tipo": "codigo-novo",
       "detalhes": [],

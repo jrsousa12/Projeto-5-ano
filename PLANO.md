@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 05/12._
 
 ### 👉 Próxima tarefa
-- Desafio da Clau (chefão): simulado final por matéria com chefão a vencer (ex.: 12 de 15), para a véspera de cada prova; planejar e pedir o sim do dono
+- Quem é este? (Ciências, prova 14/12): ver o desenho do animal e dizer qual é, reaproveitando img/ciencias/; planejar e pedir o sim do dono
 - **Modelo indicado: Opus** (funcionalidade nova, várias telas e decisões de arquitetura). Trocar com `/model`.
 
 ### Provas

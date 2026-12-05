@@ -1,11 +1,12 @@
-// Plano da véspera: no dia anterior à prova (e no dia), uma sequência guiada de 3 passos por matéria:
-// 1) ler o Resumão da matéria, 2) Revisão-relâmpago, 3) simulado curto. Guardado em estado.vespera.
+// Plano da véspera: no dia anterior à prova (e no dia), uma sequência guiada de 4 passos por matéria:
+// 1) ler o Resumão da matéria, 2) Revisão-relâmpago, 3) simulado curto, 4) Desafio da Clau (chefão). Guardado em estado.vespera.
 import { diasEntre } from '../util/datas.js';
 
 export const PASSOS_VESPERA = [
   { id: 'resumao', icone: '📖', titulo: 'Ler o Resumão', desc: 'Os pontos principais de cada assunto, em poucas linhas.' },
   { id: 'relampago', icone: '⚡', titulo: 'Revisão-relâmpago', desc: 'Seus erros + uma questão de cada assunto.' },
   { id: 'simulado', icone: '📝', titulo: 'Simulado curto', desc: 'Questões como na prova, correção no fim.' },
+  { id: 'chefao', icone: '⚔️', titulo: 'Enfrentar o chefão', desc: 'Desafio da Clau: acerte 12 de 15 e vença!' },
 ];
 export const TAMANHO_CURTO = 8;
 

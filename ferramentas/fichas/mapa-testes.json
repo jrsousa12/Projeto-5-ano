@@ -14,7 +14,8 @@
     "ideias": "node tests/ideias.mjs",
     "mercadinho": "node tests/mercadinho.mjs",
     "medidas": "node tests/medidas.mjs",
-    "passoapasso": "node tests/passo-a-passo.mjs"
+    "passoapasso": "node tests/passo-a-passo.mjs",
+    "chefao": "node tests/chefao.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -37,10 +38,11 @@
     { "padrao": "tests/mercadinho.mjs", "testes": ["mercadinho"] },
     { "padrao": "tests/medidas.mjs", "testes": ["medidas"] },
     { "padrao": "tests/passo-a-passo.mjs", "testes": ["passoapasso"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso"] },
+    { "padrao": "tests/chefao.mjs", "testes": ["chefao"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
     { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "medidas", "passoapasso", "chefao"] },
     { "padrao": "painel-professor/**", "testes": ["painel", "recursos"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]

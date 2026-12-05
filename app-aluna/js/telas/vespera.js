@@ -1,4 +1,4 @@
-// Plano da véspera (#vespera/<matéria>): os 3 passos em sequência guiada, com o próximo em destaque.
+// Plano da véspera (#vespera/<matéria>): os 4 passos em sequência guiada, com o próximo em destaque.
 // Resumão da matéria (#resumao/<matéria>): resumão e "fique de olho" de cada assunto da prova.
 import { esc, md } from '../util/html.js';
 import { hoje, diasEntre, dataBonita } from '../util/datas.js';
@@ -9,7 +9,7 @@ import { cabecalho, barra } from '../comum.js';
 import { PASSOS_VESPERA, situacaoVespera, marcarVespera } from '../motor/vespera.js';
 import { somFesta } from '../sons.js';
 
-const ROTA_PASSO = { resumao: 'resumao', relampago: 'relampago', simulado: 'simuladocurto' };
+const ROTA_PASSO = { resumao: 'resumao', relampago: 'relampago', simulado: 'simuladocurto', chefao: 'chefao' };
 
 export function telaVespera(app, mid) {
   const m = materia(mid);
@@ -20,7 +20,7 @@ export function telaVespera(app, mid) {
   const quando = n === 0 ? 'A prova é <strong>hoje</strong>' : n === 1 ? 'A prova é <strong>amanhã</strong>' : m.prova ? `Prova em ${dataBonita(m.prova)}` : '';
   const fala = s.pronto
     ? `<strong>Plano completo!</strong> Você está prontíssima para ${esc(m.nome)}. Agora descanse, durma cedo e confie em você! 🌙`
-    : `${quando}. Vamos revisar em <strong>3 passos</strong>, um de cada vez. Eu te guio! 🦉`;
+    : `${quando}. Vamos revisar em <strong>${s.total} passos</strong>, um de cada vez. Eu te guio! 🦉`;
   if (s.pronto) somFesta();
   const passos = PASSOS_VESPERA.map((p, i) => {
     const feito = s.passos[p.id];

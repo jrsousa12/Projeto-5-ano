@@ -4,6 +4,7 @@ import { hoje, sequenciaDias } from '../util/datas.js';
 import { clau } from '../clau.js';
 import { cabecalho, barra, toast } from '../comum.js';
 import { MEDALHAS } from '../motor/medalhas.js';
+import { trofeusHtml } from '../trofeus-chefao.js';
 import { habilidadesFracas } from '../motor/revisao.js';
 import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
@@ -39,6 +40,7 @@ export function telaPerfil(app) {
         <p>🔥 ${sequenciaDias(e.dias, hoje())} dia(s) seguidos · 📒 ${Object.keys(e.caderno).length} no caderno de erros</p></div></div>
       <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
       <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
+      ${trofeusHtml(e)}
       ${visualClauHtml(e)}
       <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
       <a class="btn jogo-btn" href="#album">📒 Álbum dos animais</a></div>

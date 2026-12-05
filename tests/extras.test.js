@@ -24,7 +24,7 @@ import { CLIMAS, pontosDe, projetar, montarQuizClimas } from '../app-aluna/js/mo
 // Sorteio repetível para os testes.
 const semente = (s = 7) => () => { s = (s * 1103515245 + 12345) % 2147483648; return s / 2147483648; };
 
-test('véspera: vale no dia anterior e no dia da prova; 3 passos em ordem', () => {
+test('véspera: vale no dia anterior e no dia da prova; 4 passos em ordem', () => {
   assert.equal(emVespera('2026-12-07', '2026-12-06'), true);
   assert.equal(emVespera('2026-12-07', '2026-12-07'), true);
   assert.equal(emVespera('2026-12-07', '2026-12-05'), false);
@@ -35,6 +35,8 @@ test('véspera: vale no dia anterior e no dia da prova; 3 passos em ordem', () =
   marcarVespera(e, 'portugues', '2026-12-06', 'relampago');
   assert.equal(situacaoVespera(e, 'portugues', '2026-12-06').proximo, 'simulado');
   marcarVespera(e, 'portugues', '2026-12-06', 'simulado');
+  assert.equal(situacaoVespera(e, 'portugues', '2026-12-06').proximo, 'chefao');
+  marcarVespera(e, 'portugues', '2026-12-06', 'chefao');
   const s = situacaoVespera(e, 'portugues', '2026-12-06');
   assert.equal(s.pronto, true);
   assert.equal(s.feitos, PASSOS_VESPERA.length);

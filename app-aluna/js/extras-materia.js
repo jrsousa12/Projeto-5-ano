@@ -36,7 +36,7 @@ export const extrasDaMateria = (mid) => (EXTRAS[mid] || []).filter((x) => !x.pre
 export function destaquesMateria(m, estado) {
   const aids = assuntosDaProva(m.id);
   const vespera = aids.length && emVespera(m.prova, hoje())
-    ? `<a class="cartao vespera-cartao" href="#vespera/${m.id}">🌙 <strong>Plano da véspera</strong><br><span>Resumão + relâmpago + simulado curto</span></a>` : '';
+    ? `<a class="cartao vespera-cartao" href="#vespera/${m.id}">🌙 <strong>Plano da véspera</strong><br><span>Resumão + relâmpago + simulado + chefão</span></a>` : '';
   const premio = materiaConcluida(estado, aids)
     ? '<a class="cartao premio-cartao" href="#colorir">🎨 <strong>Matéria concluída!</strong><br><span>Você ganhou um desenho para colorir</span></a>' : '';
   return vespera + premio;

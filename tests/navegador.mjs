@@ -4,8 +4,8 @@
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { responder as responderQuestao } from './ajudantes/responder.mjs';
 import { questoesSorteadas } from '../app-aluna/js/motor/sorteio.js';
-import { semMarcas } from '../app-aluna/js/util/html.js';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const FOTOS = process.env.FOTOS;
@@ -35,29 +35,7 @@ const errosConsole = [];
 p.on('pageerror', (e) => errosConsole.push(e.message));
 p.on('console', (m) => { if (m.type() === 'error') errosConsole.push(m.text()); });
 
-// Texto exato da opção (sem os ** do negrito; escapa parênteses, ponto de interrogação etc.).
-const exato = (t) => new RegExp(`^${semMarcas(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
-
-async function responder(q, certo) {
-  const area = p.locator('.area-resposta');
-  if (q.tipo === 'vf') {
-    const v = certo ? q.resposta : !q.resposta;
-    await area.getByRole('button', { name: v ? 'Verdadeiro' : 'Falso' }).click();
-  } else if (q.tipo === 'multipla' || q.tipo === 'lacuna') {
-    await area.getByRole('button', { name: semMarcas(certo ? q.alternativas[0] : q.alternativas[1]), exact: true }).click();
-  } else if (q.tipo === 'ligar') {
-    const pares = certo ? q.pares : q.pares.map(([e], i) => [e, q.pares[(i + 1) % q.pares.length][1]]);
-    for (const [e, d] of pares) {
-      await area.locator('[data-l="e"]', { hasText: exato(e) }).click();
-      await area.locator('[data-l="d"]', { hasText: exato(d) }).click();
-    }
-    await area.getByRole('button', { name: 'Conferir' }).click();
-  } else if (q.tipo === 'ordenar') {
-    const ordem = certo ? q.itens : [...q.itens].reverse();
-    for (const t of ordem) await area.locator('.opcao', { hasText: exato(t) }).click();
-    await area.getByRole('button', { name: 'Conferir' }).click();
-  }
-}
+const responder = (q, certo) => responderQuestao(p, q, certo);
 
 // Regra de bloqueio com um índice simulado (Matemática sem conteúdo, Português sem aprovação):
 // continua valendo mesmo quando todo o conteúdo real já estiver pronto e aprovado.
