@@ -1,6 +1,7 @@
 // Orquestrador do jogo "Passo a passo com a Clau" (sem dependências de DOM).
 import { gerarSoma, gerarSubtracao, gerarMultiplicacao, gerarDivisao } from './passos-contas.js';
-import { gerarFracoes, gerarPorcentagem } from './passos-fracoes.js';
+import { gerarFracoes } from './passos-fracoes.js';
+import { gerarPorcentagem } from './passos-porcentagem.js';
 
 export const RODADAS_PASSO = 4;
 

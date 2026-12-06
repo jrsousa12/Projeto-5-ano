@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { TIPOS_PASSO, RODADAS_PASSO, montarRodadaPasso } from '../app-aluna/js/motor/passo-a-passo.js';
 import { gerarSoma, gerarSubtracao, gerarMultiplicacao, gerarDivisao } from '../app-aluna/js/motor/passos-contas.js';
-import { gerarFracoes, gerarPorcentagem } from '../app-aluna/js/motor/passos-fracoes.js';
+import { gerarFracoes } from '../app-aluna/js/motor/passos-fracoes.js';
+import { gerarPorcentagem } from '../app-aluna/js/motor/passos-porcentagem.js';
 
 const aleatorio = (s = 17) => () => (s = (s * 16807) % 2147483647) / 2147483647;
 
