@@ -52,7 +52,9 @@ try {
   await p.click('.proxima');
   await p.waitForSelector('.acoes-final');
   const est = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')));
-  conferir(typeof est.recordes?.ciclo === 'number', 'recorde do ciclo gravado');
+  // As etapas são sorteadas: o teste pode fazer 0 ponto, e aí não há recorde a gravar.
+  const pontos = Number((await p.locator('.resultado .clau-fala strong').first().innerText()).match(/acertou (\d+)/)[1]);
+  conferir(pontos ? est.recordes?.ciclo === pontos : !est.recordes?.ciclo, `recorde do ciclo coerente com o placar (${pontos} ponto(s))`);
   const larg = await p.evaluate(() => document.documentElement.scrollWidth);
   conferir(larg <= 390, 'nada vaza para o lado em 390 px');
 } catch (e) { conferir(false, `erro: ${e.message}`); }
