@@ -542,9 +542,9 @@
       "tipo": "multipla",
       "habilidade": "EF05MA04",
       "nivel": 2,
-      "enunciado": "Para comparar frações com **denominadores diferentes**, qual passo devemos fazer primeiro segundo o livro?",
+      "enunciado": "Duas frações têm números diferentes **embaixo**. O que devemos fazer primeiro para saber qual é a maior?",
       "alternativas": [
-        "Obter frações equivalentes que tenham o mesmo denominador.",
+        "Trocar cada uma por uma equivalente com o mesmo denominador.",
         "Somar os dois numeradores e manter os denominadores.",
         "Escolher sempre a fração que tiver o maior número embaixo.",
         "Subtrair o menor numerador do maior denominador."

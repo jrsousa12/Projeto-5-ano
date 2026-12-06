@@ -1,15 +1,4 @@
 {
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
-  "pendencias": [
-    {
-      "id": "pmxb5hcnl",
-      "tipo": "conteudo",
-      "detalhes": [
-        "V ou F de lp-verbos-auxiliares desequilibrado (4 V × 2 F): trocar 1 verdadeira por falsa (prompt --mais ou corrigir.js)",
-        "1 questão em que só a certa repete palavras do enunciado (relatorios/teoria.md; node ferramentas/corrigir.js --avisos <materia>)",
-        "25 avisos de linguagem difícil ou longa para o 5º ano (relatorios/especialista.md): simplificar com o Gemini, sem ler o JSON à mão"
-      ],
-      "texto": "Corrigir os 3 avisos de conteúdo achados na varredura geral"
-    }
-  ]
+  "pendencias": []
 }

@@ -1,14 +1,8 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa (ler primeiro)
-**Corrigir os 3 avisos de conteúdo achados na varredura geral**
-- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
-- V ou F de lp-verbos-auxiliares desequilibrado (4 V × 2 F): trocar 1 verdadeira por falsa (prompt --mais ou corrigir.js)
-- 1 questão em que só a certa repete palavras do enunciado (relatorios/teoria.md; node ferramentas/corrigir.js --avisos <materia>)
-- 25 avisos de linguagem difícil ou longa para o 5º ano (relatorios/especialista.md): simplificar com o Gemini, sem ler o JSON à mão
-
-_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
+## 👉 Próxima tarefa
+Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.

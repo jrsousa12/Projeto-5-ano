@@ -1,0 +1,4 @@
+[
+{"id":"lp-verbos-auxiliares-q07","afirmacao":"Na frase 'Helena **estava** lendo o livro no sofá', **estava** está no pretérito perfeito do indicativo.","resposta":false,"explicacao":"A forma **estava** (verbo **estar**) está no **pretérito imperfeito** do indicativo, e não no pretérito perfeito; o pretérito perfeito seria **esteve**.","dica":"Compare 'estava lendo' (ação em andamento no passado) com 'esteve'."},
+{"id":"ma-comparar-fracoes-q30","enunciado":"Quando duas frações têm **denominadores diferentes**, qual é o primeiro passo para saber qual é maior?","alternativas":["Obter frações equivalentes que tenham o mesmo denominador.","Somar os dois numeradores e manter os denominadores.","Escolher sempre a fração que tiver o maior número embaixo.","Subtrair o menor numerador do maior denominador."]}
+]
