@@ -10,7 +10,7 @@
   "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos explorar o mundo dos animais, seus ambientes, jeitos de se mover e como nascem!",
   "objetivos": [
-    "Vou aprender o que caracteriza os animais e como eles se diferenciam das plantas.",
+    "Vou aprender como são os animais e como eles se diferenciam das plantas.",
     "Vou aprender a identificar hábitat terrestre, aquático e anfíbio, além de locomoção e comunicação.",
     "Vou aprender a diferenciar ovíparos e vivíparos, invertebrados e vertebrados, e conhecer a Zoologia."
   ],
@@ -369,7 +369,7 @@
         "vivíparo",
         "terrestre"
       ],
-      "explicacao": "O desenvolvimento dentro do ovo caracteriza os animais ovíparos.",
+      "explicacao": "O desenvolvimento dentro do ovo é próprio dos animais ovíparos.",
       "porque": [
         "Vivíparo se desenvolve dentro do corpo da mãe, e não em ovo. Quem nasce de ovo é ovíparo.",
         "Terrestre diz onde o animal vive, e não como ele nasce. Quem nasce de ovo é ovíparo."

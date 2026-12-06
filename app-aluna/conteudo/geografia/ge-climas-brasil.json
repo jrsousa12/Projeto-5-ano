@@ -37,7 +37,7 @@
     },
     {
       "titulo": "Tropical de Altitude e Tropical Litorâneo",
-      "texto": "O **Tropical de Altitude** ocorre nas áreas mais altas de Minas Gerais, São Paulo, norte do Paraná e sul de Mato Grosso do Sul, sendo mais fresco por causa do relevo elevado. O **Tropical Litorâneo** acompanha a costa do Rio Grande do Norte ao Rio de Janeiro, recebendo umidade do mar.",
+      "texto": "O **Tropical de Altitude** ocorre nas áreas mais altas de Minas Gerais, São Paulo, norte do Paraná e sul de Mato Grosso do Sul. É mais fresco por causa do relevo elevado. O **Tropical Litorâneo** acompanha a costa do Rio Grande do Norte ao Rio de Janeiro, recebendo umidade do mar.",
       "exemplo": "Subir uma serra em Minas Gerais faz você sentir o vento mais frio do Tropical de Altitude."
     },
     {
@@ -148,7 +148,7 @@
         "Na Região Sul predomina o clima Subtropical, que tem inverno frio e chuvas bem distribuídas.",
         "Na Região Centro-Oeste predomina o clima Tropical, que tem verão bastante chuvoso."
       ],
-      "explicacao": "O clima Tropical Semiárido caracteriza o interior da Região Nordeste, onde chove pouco durante o ano.",
+      "explicacao": "O clima Tropical Semiárido é típico do interior da Região Nordeste, onde chove pouco durante o ano.",
       "dica": "É a região brasileira famosa pelo sertão e pela vegetação da Caatinga."
     },
     {
@@ -263,7 +263,7 @@
         "O Tropical Semiárido é muito quente e seco, típico do sertão nordestino.",
         "O Equatorial fica no norte do país e apresenta temperaturas elevadas o ano todo."
       ],
-      "explicacao": "O clima Tropical de Altitude aparece nas serras de Minas Gerais, São Paulo, norte do Paraná e sul de Mato Grosso do Sul, onde a altura deixa o ar mais fresco.",
+      "explicacao": "O clima Tropical de Altitude aparece nas serras de Minas Gerais, São Paulo, norte do Paraná e sul de Mato Grosso do Sul. Lá, a altura deixa o ar mais fresco.",
       "dica": "O nome desse clima lembra justamente a altura do terreno."
     },
     {
@@ -592,7 +592,7 @@
         "Rio Grande do Sul e Santa Catarina, na Região Sul do país."
       ],
       "porque": [
-        "A proximidade da linha do Equador na Região Norte caracteriza o clima Equatorial, e não o Tropical de Altitude.",
+        "A proximidade da linha do Equador na Região Norte explica o clima Equatorial, e não o Tropical de Altitude.",
         "A faixa litorânea do Rio Grande do Norte ao Rio de Janeiro corresponde ao clima Tropical Litorâneo.",
         "Os estados da Região Sul têm clima Subtropical, e não Tropical de Altitude."
       ],
@@ -703,7 +703,7 @@
       "tipo": "multipla",
       "habilidade": "EF06GE03",
       "nivel": 3,
-      "enunciado": "Ao observar o mapa do Brasil com os 6 climas, Pedro notou que a proximidade com a **linha do Equador** e a **altitude** ajudam a explicar por que o clima muda. O que mais influencia essas diferenças no país?",
+      "enunciado": "Ao observar o mapa do Brasil com os 6 climas, Pedro notou que a **linha do Equador** e a **altitude** ajudam a explicar por que o clima muda. O que mais influencia essas diferenças no país?",
       "alternativas": [
         "O tamanho do país e a proximidade do mar.",
         "O tamanho das cidades e a quantidade de prédios.",
@@ -739,7 +739,7 @@
         "Tropical",
         "Subtropical"
       ],
-      "explicacao": "O clima **Equatorial** tem calor e muita chuva quase o ano todo, o **Tropical** alterna verão chuvoso e inverno mais fresco e seco, e o **Subtropical** tem inverno mais frio com chance de geada ou neve.",
+      "explicacao": "O clima **Equatorial** tem calor e muita chuva quase o ano todo. O **Tropical** alterna verão chuvoso e inverno mais fresco e seco. O **Subtropical** tem inverno mais frio, com chance de geada ou neve.",
       "dica": "Siga a sequência do calor e umidade constantes até o inverno mais frio."
     },
     {

@@ -9,7 +9,7 @@
   "revisada": true,
   "clau": "Oi, turma! Eu sou a Clau e hoje vamos conhecer os animais vertebrados e os cinco grupos: peixes, anfíbios, répteis, aves e mamíferos!",
   "objetivos": [
-    "Vou aprender o que caracteriza os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.",
+    "Vou aprender como são os animais vertebrados, incluindo coluna vertebral, crânio e esqueleto.",
     "Vou aprender as características principais de peixes, anfíbios, répteis, aves e mamíferos.",
     "Vou aprender a comparar como esses animais respiram, se locomovem e se reproduzem."
   ],
@@ -21,7 +21,7 @@
     },
     {
       "titulo": "Peixes e anfíbios",
-      "texto": "Os **peixes** são aquáticos, têm corpo coberto de escamas ou pele lisa, usam nadadeiras, põem ovos sem casca e respiram por brânquias, sem pulmões. Os **anfíbios** (como a perereca) têm pele lisa e escorregadia, vivem na água quando filhotes com brânquias, e na terra quando adultos com pulmões e pele, mas dependem da água para reproduzir-se com ovos sem casca.",
+      "texto": "Os **peixes** são aquáticos, têm corpo coberto de escamas ou pele lisa, usam nadadeiras, põem ovos sem casca e respiram por brânquias, sem pulmões. Os **anfíbios** (como a perereca) têm pele lisa e escorregadia. Quando filhotes, vivem na água e respiram por brânquias; quando adultos, vivem na terra e respiram por pulmões e pela pele. Mas dependem da água para se reproduzir, com ovos sem casca.",
       "exemplo": "A perereca é um anfíbio; peixes nadam com nadadeiras e respiram por brânquias."
     },
     {

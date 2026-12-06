@@ -2,15 +2,6 @@
 
 Questões que podem ser acertadas **sem saber o conteúdo**. É só aviso: o dono decide o que corrigir.
 
-## ma-comparar-fracoes (1)
-
-- **ma-comparar-fracoes-q30**: só a certa repete palavras do enunciado (fracoes)
-  Para comparar frações com **denominadores diferentes**, qual passo devemos fazer primeiro segundo o livro?
-  - ✅ Obter frações equivalentes que tenham o mesmo denominador.
-  - ❌ Somar os dois numeradores e manter os denominadores.
-  - ❌ Escolher sempre a fração que tiver o maior número embaixo.
-  - ❌ Subtrair o menor numerador do maior denominador.
-
 ## 💡 Sugestões de distratores (fichas de ideias erradas)
 
 - **lp-adjetivos-patrios-q01**
@@ -205,7 +196,6 @@ Questões que podem ser acertadas **sem saber o conteúdo**. É só aviso: o don
   - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
 - **ma-comparar-fracoes-q30**
   - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
-  - Na multiplicação de frações, igualar os denominadores antes, como na soma. — _Na multiplicação é direto: numerador × numerador e denominador × denominador._
 - **ma-comparar-fracoes-q32**
   - Achar que a fração com o denominador maior é a maior (1/8 maior que 1/4). — _Com o mesmo numerador, quanto mais partes o inteiro é dividido, menor é cada parte: 1/4 > 1/8._
 - **ma-comparar-fracoes-q36**

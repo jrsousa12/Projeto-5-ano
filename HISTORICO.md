@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 86b27fc -->
+<!-- ultimo-commit: 517e7df -->
 
 ## 06/12/2026
 - ✅ Resolvido: Corrigir os achados do motor especialista (relatorios/especialista.md): dica que entrega a resposta (ma-medidas-q26); questões repetidas (lp-verbos-q10 = lp-verbos-2conj-q13 = lp-verbos-3conj-q13; lp-verbos-2conj-q21 ~ q01; lp-verbos-3conj-q21 ~ q01; lp-verbos-q04 ~ lp-verbos-1conj-q01; ma-medidas-q37 ~ q17); porque copiado (lp-pronomes-obliquos-q07). Usar corrigir.js; rodar especialista.js depois — Achados do especialista corrigidos com corrigir.js (roteiros/correcoes/especialista-1.json): dica de ma-medidas-q26 não entrega mais o 1 000; repetidas reescritas (lp-verbos-q10 com 'jogar', 2conj-q13 com 'escrever', 2conj-q21 e 3conj-q21 pedem a conjugação de um verbo flexionado na frase, lp-verbos-q04 pede o grupo só da 1ª, ma-medidas-q37 virou a torneira pingando 500 mL/10 min); porques de lp-pronomes-obliquos-q07 diferenciados. Especialista: 0 graves, 25 avisos leves de linguagem.
@@ -15,6 +15,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `498b318` Registro: próxima tarefa é corrigir os 3 avisos de conteúdo da varredura
 - ✅ Resolvido: Corrigir os 3 avisos de conteúdo achados na varredura geral — Corrigidos V/F de lp-verbos-auxiliares (q07 virou falsa) e ma-comparar-fracoes-q30; 25 avisos de linguagem do especialista seguem como pendência leve (ver relatorios/especialista.md)
 - 📦 `86b27fc` Teste do Ciclo do sapo: recorde conferido pelo placar (fim da falha ao acaso)
+- 🔧 Simplificadas as 25 frases com linguagem difícil/longa (especialista: 0 avisos)
+- 📦 `517e7df` Corrige avisos de conteúdo: V/F de verbos auxiliares e questão de comparar frações
 
 ## 05/12/2026
 - ✅ Resolvido: Encaixar a balança redesenhada pelo Gemini (prompt em roteiros/balanca-gemini.md): o dono envia o .zip com medidas-balanca.js e medidas-balanca.css; trocar a função balanca de medidas-desenhos.js, ligar o CSS no index.html, conferir cores do tema escuro e rodar tests/medidas.mjs com capturas — Balança redesenhada pelo Gemini encaixada: medidas-balanca.js (corrigido bug do prato pela metade: cx em texto) + medidas-balanca.css (tema escuro em :root[data-tema]); regras antigas tiradas do medidas.css; conferida em capturas claro/escuro (12×100 g, 3 kg+500+200+200, inclinada ±8)

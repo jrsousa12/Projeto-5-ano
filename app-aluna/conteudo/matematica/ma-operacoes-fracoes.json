@@ -33,7 +33,7 @@
     {
       "titulo": "Fração de um número natural",
       "texto": "Em problemas como calcular 1/2 de 3, a palavra **de** significa multiplicação (vezes). Multiplicamos a fração pelo número natural e, quando o numerador passa do denominador, podemos escrever também como inteiro e fração.",
-      "exemplo": "Igor precisa de 1/2 de 3 tábuas, ou seja, 1/2 × 3 = 1/2 + 1/2 + 1/2 = 3/2, que também é 1 1/2 (um inteiro e meio) de tábua."
+      "exemplo": "Igor precisa de 1/2 de 3 tábuas. Ou seja, 1/2 × 3 = 1/2 + 1/2 + 1/2 = 3/2, que também é 1 1/2 (um inteiro e meio) de tábua."
     }
   ],
   "fiqueDeOlho": [

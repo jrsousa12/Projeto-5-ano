@@ -38,7 +38,7 @@
     {
       "titulo": "Ordenando frações e frações maiores que 1 inteiro",
       "texto": "Algumas frações têm o numerador maior que o denominador, indicando mais de 1 inteiro. Para colocar várias frações em **ordem crescente**, transformamos em frações equivalentes de mesmo denominador ou comparamos quais são menores ou maiores que 1 inteiro.",
-      "exemplo": "Na tabela de atividades de Otávio, Futebol (4/3 de hora), Leitura (3/4 de hora) e Pipa (1/2 de hora) ficam na ordem crescente 1/2, 3/4, 4/3."
+      "exemplo": "Na tabela de atividades de Otávio, temos Futebol (4/3 de hora), Leitura (3/4 de hora) e Pipa (1/2 de hora). Em ordem crescente: 1/2, 3/4, 4/3."
     }
   ],
   "fiqueDeOlho": [
@@ -639,7 +639,7 @@
       "nivel": 2,
       "afirmacao": "Na reta numérica entre 0 e 1, a fração 1/4 fica mais próxima do 0 do que a fração 3/4.",
       "resposta": true,
-      "explicacao": "Dividindo o espaço entre 0 e 1 em 4 partes iguais, **1/4** marca a primeira divisão (mais perto do 0) e **3/4** marca a terceira divisão (mais perto do 1).",
+      "explicacao": "Dividindo o espaço entre 0 e 1 em 4 partes iguais, **1/4** marca a primeira divisão (mais perto do 0). Já **3/4** marca a terceira divisão (mais perto do 1).",
       "dica": "Imagine o caminho de 0 até 1 dividido em 4 passos iguais."
     },
     {

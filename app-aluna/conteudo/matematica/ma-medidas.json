@@ -19,7 +19,7 @@
     {
       "titulo": "Medidas de tempo: hora, meia hora e um quarto de hora",
       "texto": "Medimos o tempo em **horas**, **minutos** e **segundos**, sabendo que 1 minuto tem 60 segundos. Cada intervalo de 30 minutos corresponde a **meia hora** (1/2 hora), e 15 minutos correspondem a um quarto de hora (1/4 de hora). Com essas relações, calculamos horários de início, duração e término de tarefas.",
-      "exemplo": "Um jogo de futebol com dois tempos de 45 minutos e intervalo de 15 minutos que começa às 19h30 termina o 1º tempo às 20h15 e inicia o 2º tempo às 20h30."
+      "exemplo": "Um jogo de futebol tem dois tempos de 45 minutos e intervalo de 15 minutos. Se começa às 19h30, o 1º tempo termina às 20h15 e o 2º tempo começa às 20h30."
     },
     {
       "titulo": "Medidas de massa: tonelada, quilograma e grama",
@@ -39,7 +39,7 @@
     {
       "titulo": "Medidas de área: centímetro quadrado",
       "texto": "O **centímetro quadrado** (1 cm²) é a unidade de medida de superfície correspondente à **área** de um quadrado cujos lados medem 1 centímetro. No papel quadriculado de 1 cm de lado, contamos os quadradinhos inteiros e juntamos meios quadradinhos para achar a área. Figuras diferentes podem ter a mesma área e **perímetros** diferentes.",
-      "exemplo": "Um retângulo de 2 cm por 6 cm e outro de 3 cm por 4 cm têm a mesma área de 12 cm², mas o primeiro tem perímetro de 16 cm e o segundo de 14 cm."
+      "exemplo": "Um retângulo de 2 cm por 6 cm e outro de 3 cm por 4 cm têm a mesma área de 12 cm². Mas o primeiro tem perímetro de 16 cm e o segundo, de 14 cm."
     }
   ],
   "fiqueDeOlho": [
@@ -706,7 +706,7 @@
       "tipo": "vf",
       "habilidade": "EF05MA20",
       "nivel": 3,
-      "afirmacao": "No papel quadriculado com quadradinhos de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e um retângulo de 2 por 4 quadradinhos têm a mesma área (8 cm²), mas perímetros diferentes.",
+      "afirmacao": "Em papel quadriculado de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e outro de 2 por 4 têm a mesma área (8 cm²), mas perímetros diferentes.",
       "resposta": true,
       "explicacao": "Ambos têm **8 quadradinhos** de área (**8 cm²**), mas o retângulo 1 × 8 tem perímetro de **18 cm** e o 2 × 4 tem perímetro de **12 cm**.",
       "dica": "Conte os quadradinhos de dentro (área) e os lados de fora (perímetro) das duas figuras."

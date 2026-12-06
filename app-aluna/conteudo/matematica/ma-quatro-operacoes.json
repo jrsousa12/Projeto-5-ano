@@ -22,7 +22,7 @@
     {
       "titulo": "Subtração e a troca de ordens",
       "texto": "Na **subtração**, o número maior de cima é o **minuendo**, o que tiramos é o **subtraendo** e o resultado é o **resto ou diferença**. Quando o algarismo de cima é menor que o de baixo, trocamos 1 unidade da ordem à esquerda por 10 da ordem atual. Isso funciona para descobrir quanto falta, qual foi a economia ou a diferença em gráficos de barras.",
-      "exemplo": "Em 49 468 − 46 734, não dá para tirar 7 centenas de 4 centenas, então trocamos 1 unidade de milhar por 10 centenas, ficando com 14 centenas e 8 unidades de milhar, o que dá 2 734."
+      "exemplo": "Em 49 468 − 46 734, não dá para tirar 7 centenas de 4 centenas. Então trocamos 1 unidade de milhar por 10 centenas, ficando com 14 centenas e 8 unidades de milhar. O resultado é 2 734."
     },
     {
       "titulo": "Cálculo aproximado e calculadora",
@@ -723,7 +723,7 @@
       "tipo": "vf",
       "habilidade": "EF05MA08",
       "nivel": 3,
-      "afirmacao": "Na divisão **139 ÷ 4** por estimativa, estimando **30** grupos de **4** (**30 × 4 = 120**), sobram **19**, cabem mais **4** grupos de **4** (**4 × 4 = 16**, restam **3**), resultando em quociente **34** e resto **3**.",
+      "afirmacao": "Na divisão **139 ÷ 4** por estimativa, cabem **30** grupos de **4** (**30 × 4 = 120**) e sobram **19**. Cabem mais **4** grupos de **4** (**4 × 4 = 16**) e restam **3**. Então o quociente é **34** e o resto é **3**.",
       "resposta": true,
       "explicacao": "Somamos as estimativas parciais do quociente (**30 + 4 = 34**) e mantemos o último resto (**3**), confirmando **139 ÷ 4 = 34** com resto **3**.",
       "dica": "Confira o exemplo de estimativa da divisão no livro."
