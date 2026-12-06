@@ -8,20 +8,20 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 05/12._
+_Atualizado em 06/12._
 
 ### 👉 Próxima tarefa
-- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
+- Corrigir os achados do motor especialista (relatorios/especialista.md): dica que entrega a resposta (ma-medidas-q26); questões repetidas (lp-verbos-q10 = lp-verbos-2conj-q13 = lp-verbos-3conj-q13; lp-verbos-2conj-q21 ~ q01; lp-verbos-3conj-q21 ~ q01; lp-verbos-q04 ~ lp-verbos-1conj-q01; ma-medidas-q37 ~ q17); porque copiado (lp-pronomes-obliquos-q07). Usar corrigir.js; rodar especialista.js depois
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 2 dia(s) | 14 de 14 |
-| 08/12 | Matemática | 3 dia(s) | 5 de 5 |
-| 10/12 | História | 5 dia(s) | 1 de 1 |
-| 10/12 | Geografia | 5 dia(s) | 1 de 1 |
-| 14/12 | Ciências | 9 dia(s) | 4 de 4 |
+| 07/12 | Língua Portuguesa | 1 dia(s) | 14 de 14 |
+| 08/12 | Matemática | 2 dia(s) | 5 de 5 |
+| 10/12 | História | 4 dia(s) | 1 de 1 |
+| 10/12 | Geografia | 4 dia(s) | 1 de 1 |
+| 14/12 | Ciências | 8 dia(s) | 4 de 4 |
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

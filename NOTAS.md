@@ -1,8 +1,11 @@
 # Notas — decisões tomadas
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-## 👉 Próxima tarefa
-Nenhuma pendência. Escolher a próxima etapa no `PLANO.md` e registrar com `node ferramentas/registro.js --nova "texto"`.
+## 👉 Próxima tarefa (ler primeiro)
+**Corrigir os achados do motor especialista (relatorios/especialista.md): dica que entrega a resposta (ma-medidas-q26); questões repetidas (lp-verbos-q10 = lp-verbos-2conj-q13 = lp-verbos-3conj-q13; lp-verbos-2conj-q21 ~ q01; lp-verbos-3conj-q21 ~ q01; lp-verbos-q04 ~ lp-verbos-1conj-q01; ma-medidas-q37 ~ q17); porque copiado (lp-pronomes-obliquos-q07). Usar corrigir.js; rodar especialista.js depois**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+
+_Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
