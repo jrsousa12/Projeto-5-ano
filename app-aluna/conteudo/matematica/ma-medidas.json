@@ -499,7 +499,7 @@
         "O valor 10 mg é cem vezes menor que 1 g; a relação correta do quadro é 1 g = 1 000 mg."
       ],
       "explicacao": "De acordo com o quadro de medidas de massa do livro, **1 g = 1 000 mg**, **1 kg = 1 000 g** e **1 t = 1 000 kg**.",
-      "dica": "Observe o padrão de 1 000 no quadro de medidas de massa."
+      "dica": "No quadro de massa, cada passo grande (t → kg → g → mg) multiplica sempre pelo mesmo número. Qual é ele?"
     },
     {
       "id": "ma-medidas-q27",
@@ -686,20 +686,20 @@
       "tipo": "multipla",
       "habilidade": "EF05MA19",
       "nivel": 3,
-      "enunciado": "Um filtro enche um copo de 200 mL em 8 segundos. Se a torneira ficar aberta por 1 minuto e 20 segundos, quantos litros de água sairão?",
+      "enunciado": "Uma torneira pingando enche uma garrafa de 500 mL em 10 minutos. Em 1 hora, quantos litros de água ela desperdiça?",
       "alternativas": [
-        "2 L",
-        "1 L",
-        "4 L",
-        "10 L"
+        "3 L",
+        "6 L",
+        "1,5 L",
+        "0,5 L"
       ],
       "porque": [
-        "Em 40 segundos sai 1 L; como 1 minuto e 20 segundos correspondem a 80 segundos (o dobro de 40 s), saem 2 L, e não 1 L.",
-        "Para sair 4 L seriam necessários 160 segundos (4 × 40 s), enquanto 80 segundos dão 2 L.",
-        "Em 80 segundos enchem-se 10 copos de 200 mL (80 ÷ 8 = 10), e 10 × 200 mL = 2 000 mL = 2 L, não 10 L."
+        "6 é o número de garrafas cheias, não de litros: 6 × 500 mL = 3 000 mL = 3 L.",
+        "1,5 L (3 garrafas) é o que sai em apenas 30 minutos, não em 1 hora.",
+        "0,5 L é só uma garrafa, que enche em 10 minutos."
       ],
-      "explicacao": "Como **1 minuto e 20 segundos correspondem a 80 segundos** e 1 L leva **40 segundos** (5 × 8 s), em 80 segundos saem **2 L** de água.",
-      "dica": "Transforme 1 minuto e 20 segundos em segundos (60 + 20) e compare com os 40 segundos de 1 L."
+      "explicacao": "Em **1 hora = 60 minutos** cabem **6** períodos de 10 minutos. São **6 garrafas** de 500 mL: 6 × 500 mL = **3 000 mL = 3 L**.",
+      "dica": "Descubra quantas vezes 10 minutos cabem em 1 hora (60 minutos)."
     },
     {
       "id": "ma-medidas-q38",

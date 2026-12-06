@@ -401,20 +401,20 @@
       "tipo": "multipla",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "enunciado": "Qual verbo abaixo pertence à **3ª conjugação** no infinitivo?",
+      "enunciado": "Na frase 'Bia abriu a janela, comeu o lanche, lavou o prato e bebeu suco', qual verbo pertence à **3ª conjugação**?",
       "alternativas": [
-        "partir",
-        "vender",
-        "cantar",
-        "comer"
+        "abriu",
+        "comeu",
+        "lavou",
+        "bebeu"
       ],
       "porque": [
-        "O verbo 'vender' termina em -er no infinitivo, por isso pertence à 2ª conjugação.",
-        "O verbo 'cantar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação.",
-        "O verbo 'comer' termina em -er no infinitivo, por isso pertence à 2ª conjugação."
+        "Comeu vem de comer, que termina em -er: 2ª conjugação.",
+        "Lavou vem de lavar, que termina em -ar: 1ª conjugação.",
+        "Bebeu vem de beber, que termina em -er: 2ª conjugação."
       ],
-      "explicacao": "Os verbos terminados em **-ir** no infinitivo, como **partir**, **dividir**, **abrir** e **dormir**, pertencem à **3ª conjugação**.",
-      "dica": "Observe as duas últimas letras do verbo no infinitivo."
+      "explicacao": "**Abriu** vem do verbo **abrir**, que termina em **-ir** no infinitivo; por isso pertence à **3ª conjugação**.",
+      "dica": "Descubra o infinitivo de cada verbo (a forma terminada em -r) e olhe a terminação."
     },
     {
       "id": "lp-verbos-3conj-q22",

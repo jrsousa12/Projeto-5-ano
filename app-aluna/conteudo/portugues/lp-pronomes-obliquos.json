@@ -181,9 +181,9 @@
         "A avó arrumou os livros na estante."
       ],
       "porque": [
-        "A frase não traz pronome oblíquo.",
-        "A frase não traz pronome oblíquo.",
-        "A frase não traz pronome oblíquo."
+        "A frase fala da história, mas não usa pronome para indicar a quem ela foi contada.",
+        "Não há pronome oblíquo: 'a janela' é o que a avó abriu.",
+        "Não há pronome oblíquo: 'os livros' é o que a avó arrumou."
       ],
       "explicacao": "O pronome 'lhe' indica a pessoa que recebeu a história contada pela avó. Ele torna a frase mais curta e conectada."
     },

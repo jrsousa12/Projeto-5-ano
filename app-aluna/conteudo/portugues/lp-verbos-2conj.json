@@ -273,19 +273,19 @@
       "tipo": "multipla",
       "habilidade": "EF05LP05",
       "nivel": 2,
-      "enunciado": "Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?",
+      "enunciado": "Ao passar 'Vovó escreveu uma carta' para o futuro do presente, como fica a frase?",
       "alternativas": [
-        "Mamãe dividirá a torta.",
-        "Mamãe dividia a torta.",
-        "Mamãe dividisse a torta.",
-        "Mamãe dividindo a torta."
+        "Vovó escreverá uma carta.",
+        "Vovó escrevia uma carta.",
+        "Vovó escrevesse uma carta.",
+        "Vovó escrevendo uma carta."
       ],
       "porque": [
-        "Dividia indica o pretérito imperfeito, não o futuro do presente.",
-        "Dividisse é forma do pretérito imperfeito do subjuntivo.",
-        "Dividindo é gerúndio e não indica futuro do presente."
+        "Escrevia indica o pretérito imperfeito, não o futuro do presente.",
+        "Escrevesse é forma do pretérito imperfeito do subjuntivo.",
+        "Escrevendo é gerúndio e não indica futuro do presente."
       ],
-      "explicacao": "No futuro do presente, a forma correspondente a 'dividiu' é 'dividirá'. A terminação marca claramente o tempo futuro."
+      "explicacao": "No futuro do presente, a forma correspondente a 'escreveu' é 'escreverá'. A terminação marca claramente o tempo futuro."
     },
     {
       "id": "lp-verbos-2conj-q14",
@@ -402,20 +402,20 @@
       "tipo": "multipla",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "enunciado": "Qual verbo abaixo pertence à **2ª conjugação** no infinitivo?",
+      "enunciado": "Na frase 'Ana pulou, correu, sorriu e cantou no parque', qual verbo pertence à **2ª conjugação**?",
       "alternativas": [
-        "vender",
-        "cantar",
-        "partir",
-        "desenhar"
+        "correu",
+        "pulou",
+        "sorriu",
+        "cantou"
       ],
       "porque": [
-        "O verbo 'cantar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação.",
-        "O verbo 'partir' termina em -ir no infinitivo, por isso pertence à 3ª conjugação.",
-        "O verbo 'desenhar' termina em -ar no infinitivo, por isso pertence à 1ª conjugação."
+        "Pulou vem de pular, que termina em -ar: 1ª conjugação.",
+        "Sorriu vem de sorrir, que termina em -ir: 3ª conjugação.",
+        "Cantou vem de cantar, que termina em -ar: 1ª conjugação."
       ],
-      "explicacao": "Os verbos cujo infinitivo termina em **-er**, como **vender**, **comer**, **correr** e **escrever**, pertencem à **2ª conjugação**.",
-      "dica": "Observe as duas últimas letras de cada verbo no infinitivo."
+      "explicacao": "**Correu** vem do verbo **correr**, que termina em **-er** no infinitivo; por isso pertence à **2ª conjugação**.",
+      "dica": "Descubra o infinitivo de cada verbo (a forma terminada em -r) e olhe a terminação."
     },
     {
       "id": "lp-verbos-2conj-q22",

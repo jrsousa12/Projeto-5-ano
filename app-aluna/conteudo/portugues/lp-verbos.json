@@ -133,19 +133,19 @@
       "tipo": "multipla",
       "habilidade": "EF05LP05",
       "nivel": 1,
-      "enunciado": "Qual verbo está no infinitivo e pertence à 1ª conjugação?",
+      "enunciado": "Qual grupo tem SÓ verbos da 1ª conjugação?",
       "alternativas": [
-        "cantar",
-        "vender",
-        "partir",
-        "escrever"
+        "brincar, pular, estudar",
+        "brincar, correr, estudar",
+        "pular, partir, sorrir",
+        "comer, beber, vender"
       ],
       "porque": [
-        "Vender termina em -er e pertence à 2ª conjugação.",
-        "Partir termina em -ir e pertence à 3ª conjugação.",
-        "Escrever termina em -er e pertence à 2ª conjugação."
+        "Correr termina em -er e é da 2ª conjugação.",
+        "Partir e sorrir terminam em -ir e são da 3ª conjugação.",
+        "Comer, beber e vender terminam em -er e são da 2ª conjugação."
       ],
-      "explicacao": "Os verbos da 1ª conjugação terminam em -ar no infinitivo, como 'cantar'. Identificar a terminação ajuda a classificar o verbo."
+      "explicacao": "Brincar, pular e estudar terminam em -ar no infinitivo; por isso os três são da 1ª conjugação."
     },
     {
       "id": "lp-verbos-q05",
@@ -221,19 +221,19 @@
       "tipo": "multipla",
       "habilidade": "EF05LP06",
       "nivel": 2,
-      "enunciado": "Ao passar 'Mamãe dividiu a torta' para o futuro do presente, como fica a frase?",
+      "enunciado": "Ao passar 'O time jogou bem' para o futuro do presente, como fica a frase?",
       "alternativas": [
-        "Mamãe dividirá a torta.",
-        "Mamãe dividia a torta.",
-        "Mamãe dividisse a torta.",
-        "Mamãe dividindo a torta."
+        "O time jogará bem.",
+        "O time jogava bem.",
+        "O time jogasse bem.",
+        "O time jogando bem."
       ],
       "porque": [
-        "Dividia indica o pretérito imperfeito, não o futuro do presente.",
-        "Dividisse é forma do pretérito imperfeito do subjuntivo, não futuro do presente.",
-        "Dividindo é gerúndio e não forma um tempo verbal sozinho."
+        "Jogava indica o pretérito imperfeito, não o futuro do presente.",
+        "Jogasse é forma do pretérito imperfeito do subjuntivo, não futuro do presente.",
+        "Jogando é gerúndio e não forma um tempo verbal sozinho."
       ],
-      "explicacao": "No futuro do presente, a forma correspondente a 'dividiu' é 'dividirá'. A terminação indica o tempo futuro com clareza."
+      "explicacao": "No futuro do presente, a forma correspondente a 'jogou' é 'jogará'. A terminação indica que a ação ainda vai acontecer."
     },
     {
       "id": "lp-verbos-q11",
