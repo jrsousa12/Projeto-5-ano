@@ -56,3 +56,7 @@
 .atividade .passos-casa li { margin: .25rem 0; }
 .atividade .desafio { background: var(--bege); border-radius: 10px; padding: .4rem .6rem; }
 .atividade.feita { border-left-color: var(--ok); }
+.materia.proxima { outline: 3px solid var(--cor); }
+.selo-prova { font-size: .75rem; font-weight: 700; color: var(--cor); }
+.jogos-materia { margin-bottom: 1rem; }
+.jogos-materia .titulo-secao { color: var(--cor); }

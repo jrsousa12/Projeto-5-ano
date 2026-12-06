@@ -17,6 +17,7 @@ import { telaSimulado } from './telas/simulado.js';
 import { telaChefao } from './telas/chefao.js';
 import { telaCartoes } from './telas/cartoes.js';
 import { telaJogo } from './telas/jogo.js';
+import { telaJogosGeral } from './telas/jogos-geral.js';
 import { telaMemoria } from './telas/memoria.js';
 import { telaCasa } from './telas/casa.js';
 import { telaVespera, telaResumaoMateria } from './telas/vespera.js';
@@ -59,6 +60,7 @@ const ROTAS = {
   simulado: telaSimulado,
   cartoes: telaCartoes,
   jogo: telaJogo,
+  jogos: telaJogosGeral,
   memoria: telaMemoria,
   casa: telaCasa,
   vespera: telaVespera,

@@ -79,6 +79,17 @@ try {
   conferir(await p.locator('.grade-jogos a').count() >= 5, 'Português mostra cartões, memória e 3 jogos rápidos');
   await foto(p, '2-materia-jogos');
 
+  // Aba Jogos: todas as matérias com jogos, na ordem da prova (Português primeiro).
+  await p.goto(url('jogos'));
+  await p.waitForSelector('.jogos-materia');
+  const proxima = await p.evaluate(async () => { const c = await import('./js/conteudo.js'); const q = c.proximaProva(new Date().toISOString().slice(0, 10)); return q ? q.materias[0].nome : null; });
+  const quem = async (sel) => (await p.locator(sel).first().innerText());
+  conferir(await p.locator('.jogos-materia').count() >= 2 && (!proxima || (await quem('.jogos-materia h2')).includes(proxima)), 'aba Jogos lista as matérias, com a da próxima prova primeiro');
+  conferir(await p.locator('.menu a[href="#jogos"]').count() === 1, 'menu tem o atalho Jogos');
+  await p.goto(url('inicio'));
+  await p.waitForSelector('.grade-materias .materia');
+  conferir(!proxima || (await quem('.grade-materias .materia')).includes(proxima), 'início mostra primeiro a matéria da próxima prova');
+
   // Cartões: virar e responder "Sabia!" até o fim.
   await p.goto(url('cartoes/lp-pronomes-retos'));
   await p.waitForSelector('.flash');

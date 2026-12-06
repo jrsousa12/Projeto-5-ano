@@ -3,6 +3,7 @@ import { esc, md } from '../util/html.js';
 import { hoje, diasEntre, dataBonita, sequenciaDias } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { saudacao } from '../motor/clau-falas.js';
+import { ordemPorProva } from '../util/ordem-provas.js';
 import { listaMaterias, proximaProva, disponivel, assunto } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
@@ -80,12 +81,13 @@ export function telaInicio(app) {
     const s = abertas.map((t) => situacaoTarefa(t, estrelasDoEstado(e))).reduce((x, y) => ({ f: x.f + y.feitos, t: x.t + y.total }), { f: 0, t: 0 });
     return `<a class="cartao tarefa-cartao" href="#tarefas">📌 <strong>Tarefa do professor</strong><br><span>${s.f} de ${s.t} assuntos feitos</span></a>`;
   })() : '';
-  const cartoes = listaMaterias().map((m) => {
+  const proximas = new Set((proximaProva(hoje())?.materias || []).map((m) => m.id));
+  const cartoes = ordemPorProva(listaMaterias(), hoje()).map((m) => {
     const prontos = m.assuntos.filter((a) => disponivel(a.id)).length;
     const p = progressoMateria(m, e);
-    return `<a class="materia" href="#materia/${m.id}" style="--cor:var(--${m.id})">
+    return `<a class="materia${proximas.has(m.id) ? ' proxima' : ''}" href="#materia/${m.id}" style="--cor:var(--${m.id})">
       <span class="icone">${m.icone}</span><span class="nome">${esc(m.nome)}</span>
-      <span class="info">${prontos ? `${prontos} de ${m.assuntos.length} assuntos` : '🛠️ em construção'}</span>
+      ${proximas.has(m.id) ? '<span class="selo-prova">📅 próxima prova</span>' : ''}<span class="info">${prontos ? `${prontos} de ${m.assuntos.length} assuntos` : '🛠️ em construção'}</span>
       <span class="mini-barra"><i style="width:${Math.round(p * 100)}%"></i></span></a>`;
   }).join('');
 
@@ -93,13 +95,14 @@ export function telaInicio(app) {
     ${clauFala(app.momento ? `${saud.texto}<br><small class="fala-momento">${app.momento.fala}</small>` : saud.texto, saud.exp)}
     ${tarefa}
     ${contagem(e)}
-    <div class="curiosidade-dia"></div>
-    ${cartaoMissao(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
+    ${cartaoMissao(e)}
     <h2 class="titulo-secao">Matérias</h2>
     <div class="grade-materias">${cartoes}</div>
     ${assuntosDaProva('geral').length ? `<a class="cartao simulado-geral" href="#simulado/geral">📝 <strong>Simulado geral</strong><br>
-    <span>20 questões de todas as matérias da prova</span></a>` : ''}</section>`;
+    <span>20 questões de todas as matérias da prova</span></a>` : ''}
+    <a class="cartao jogos-atalho" href="#jogos">🎮 <strong>Jogos</strong><br><span>Todos os jogos e cartões, por matéria</span></a>
+    <div class="curiosidade-dia"></div></section>`;
   mostrarCuriosidade(app.tela.querySelector('.curiosidade-dia'));
 }
