@@ -5,7 +5,7 @@ import { materia, disponivel } from '../conteudo.js';
 import { montarRodadaSujeito, conferirSujeito, textoDe } from '../motor/sujeito.js';
 import { jogoPorRodadas } from '../rodada-jogo.js';
 
-export const ASSUNTO_SUJEITO = 'lp-sujeito-predicado';
+const ASSUNTO_SUJEITO = 'lp-sujeito-predicado';
 
 function frasePintada(palavras) {
   return palavras.map((p) => `<span class="${p.sujeito ? 'eh-sujeito' : 'eh-predicado'}">${esc(p.t)}</span>`).join(' ');

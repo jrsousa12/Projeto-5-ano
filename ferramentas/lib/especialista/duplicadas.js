@@ -6,7 +6,7 @@ const chave = (q) => [q.afirmacao || q.enunciado || '', ...(q.alternativas || []
 
 export function conjunto(q) { return new Set(palavras(chave(q)).filter((p) => !PEQUENAS.has(p))); }
 
-export function parecenca(a, b) {
+function parecenca(a, b) {
   let comum = 0;
   for (const x of a) if (b.has(x)) comum++;
   return comum / (a.size + b.size - comum || 1);

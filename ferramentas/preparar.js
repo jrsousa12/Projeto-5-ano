@@ -1,4 +1,4 @@
-// Comando único antes de enviar: índice, lista offline, validação e testes.
+// Comando único antes de enviar: índice, validação, varredura do código, lista offline e testes.
 // Uso: node ferramentas/preparar.js [--conferir] [--sem-navegador]
 // --conferir não muda arquivos (é o que o GitHub roda).
 import { execSync } from 'node:child_process';
@@ -9,6 +9,7 @@ import { gerarSituacao } from './situacao.js';
 import { revisar as revisarEspecialista } from './especialista.js';
 import { atualizarRegistro } from './registro.js';
 import { sincronizarCommits } from './lib/historico.js';
+import { varrer } from './lib/varredura/index.js';
 
 const conferir = process.argv.includes('--conferir');
 let falhou = false;
@@ -21,6 +22,10 @@ passo('Conteúdo', !v.erros.length, `${v.total} assunto(s), ${v.questoes} quest�
 // Especialista: só informa (não falha). Detalhes: node ferramentas/especialista.js.
 const esp = revisarEspecialista();
 console.log(`🎓 Especialista: ${esp.avisos.length} aviso(s), ${esp.ranking.filter((p) => p.nota >= 50).length} para olhar primeiro (node ferramentas/especialista.js)`);
+// Varredura do código: erro (importação, link, sintaxe, tamanho) falha; aviso só informa.
+const varre = await varrer();
+varre.achados.filter((a) => a.tipo === 'erro').slice(0, 10).forEach((a) => console.log(`   ❌ ${a.arquivo}: ${a.msg}`));
+passo('Varredura do código', !varre.resumo.erros, `${varre.arquivos} arquivos, ${varre.resumo.erros} erro(s), ${varre.resumo.avisos} aviso(s) (node ferramentas/varredura.js)`);
 const off = gerarOffline(conferir);
 passo('Lista offline (sw.js)', off.ok, `app ${off.total} arquivos · painel ${off.painel}`);
 

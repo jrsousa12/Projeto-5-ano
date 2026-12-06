@@ -2,20 +2,14 @@
 // editor de questões do professor (esconder, criar, modelo, link #e=), planilhas do painel,
 // colar o link do relatório e o painel instalável (manifesto e abre sem internet).
 // Uso: node tests/recursos.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { semMarcas } from '../app-aluna/js/util/html.js';
+import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const HIST = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/historia/hi-constituicao.json', import.meta.url)));
 const PIN = String(1000 + Math.floor(Math.random() * 9000)); // PIN de teste, sorteado (nunca o PIN real)
 
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 const limpo = (t) => semMarcas(t).replace(/lacuna/g, '').replace(/[^a-zà-ú0-9]/gi, '').slice(0, 30);
 
 const srv = await iniciarServidor();

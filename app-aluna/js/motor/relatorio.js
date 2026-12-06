@@ -4,7 +4,7 @@
 //   k: recordes dos jogos e desafios, f: atividades de casa feitas, e: id dos ajustes do professor recebidos }
 import { somarDias } from '../util/datas.js';
 
-export const VERSAO_RELATORIO = 1;
+const VERSAO_RELATORIO = 1;
 
 export function montarRelatorio(estado, hoje) {
   const a = {};

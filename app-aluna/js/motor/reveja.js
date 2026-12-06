@@ -12,7 +12,7 @@ export function palavras(txt) {
 }
 
 // Todo o texto de uma questão (qualquer tipo), sem a explicação das erradas.
-export function textoDaQuestao(q) {
+function textoDaQuestao(q) {
   return [q.enunciado, q.afirmacao, q.explicacao, q.alternativas?.[0], ...(q.pares || []).flat(), ...(q.itens || [])].join(' ');
 }
 

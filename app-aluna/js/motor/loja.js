@@ -1,10 +1,10 @@
 // Loja da porcentagem (EF05MA06): produto com desconto; a aluna escolhe o preço final ou quanto economiza.
 // Erros típicos nas alternativas: só o desconto, tirar o número da % como se fosse em reais, somar o desconto.
-export const RODADAS_LOJA = 6;
-export const PRODUTOS = [['🎒', 'Mochila', [80, 100, 120]], ['👟', 'Tênis', [120, 160, 200]], ['📚', 'Livro', [40, 50, 60]],
+const RODADAS_LOJA = 6;
+const PRODUTOS = [['🎒', 'Mochila', [80, 100, 120]], ['👟', 'Tênis', [120, 160, 200]], ['📚', 'Livro', [40, 50, 60]],
   ['🧸', 'Ursinho', [40, 60, 80]], ['⚽', 'Bola', [40, 60, 80]], ['🎨', 'Kit de pintura', [50, 80, 100]], ['🚲', 'Bicicleta', [300, 400, 500]],
   ['🎧', 'Fone', [60, 80, 100]], ['👗', 'Vestido', [80, 100, 120]], ['🧩', 'Quebra-cabeça', [30, 40, 50]]];
-export const DESCONTOS = [10, 20, 25, 50];
+const DESCONTOS = [10, 20, 25, 50];
 
 const escolher = (lista, al) => lista[Math.floor(al() * lista.length)];
 export const reais = (v) => `R$ ${v.toFixed(2).replace('.', ',')}`;
@@ -15,7 +15,7 @@ function embaralhar(lista, al) {
   return a;
 }
 
-export function sortearLoja(al = Math.random) {
+function sortearLoja(al = Math.random) {
   const [emoji, nome, precos] = escolher(PRODUTOS, al);
   const preco = escolher(precos, al);
   const pct = escolher(DESCONTOS.filter((p) => (preco * p) % 100 === 0), al);

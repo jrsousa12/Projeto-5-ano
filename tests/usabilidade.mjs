@@ -1,13 +1,9 @@
 // Teste no navegador da usabilidade de 04/12: sair no meio da rodada (pergunta e continua depois),
 // guardar/restaurar o progresso em arquivo, aviso de internet e foco visível.
 // Uso: node tests/usabilidade.mjs
-import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
-
-const { chromium } = createRequire(import.meta.url)('playwright');
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
+import { chromium, conferir, falhas } from './ajudantes/teste.mjs';
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();

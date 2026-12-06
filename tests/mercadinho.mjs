@@ -1,17 +1,9 @@
 // Teste no navegador do Mercadinho da Clau (#mercadinho): botão na Matemática, total, troco montado e placar.
 // Uso: node tests/mercadinho.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { RODADAS_MERCADINHO, jeitoDeDar } from '../app-aluna/js/motor/mercadinho.js';
+import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 const centavos = (t) => Number(t.replace(/[^\d,]/g, '').replace(',', '')); // "R$ 5,50" → 550
 
 const srv = await iniciarServidor();
@@ -20,9 +12,7 @@ const erros = [];
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 
 try {
-  const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-  p.on('pageerror', (e) => erros.push(e.message));
-  p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  const p = await novaPagina(nav, erros);
   await p.goto(url('inicio'));
   await p.locator('#nome').fill('Ana');
   await p.getByRole('button', { name: 'Começar!' }).click();
@@ -56,13 +46,6 @@ try {
   await p.waitForSelector('.resultado');
   conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_MERCADINHO - 2} de ${RODADAS_MERCADINHO}`), 'mercadinho: placar final');
 } catch (e) {
-  console.error(e);
-  falhas++;
-} finally {
-  conferir(!erros.length, `sem erros no console${erros.length ? `: ${erros.join(' | ')}` : ''}`);
-  await nav.close();
-  srv.fechar?.();
-  srv.close?.();
+  parou(e);
 }
-console.log(falhas ? `❌ ${falhas} falha(s)` : '✅ mercadinho ok');
-process.exit(falhas ? 1 : 0);
+await encerrar({ erros, nav, srv, ok: 'mercadinho ok' });

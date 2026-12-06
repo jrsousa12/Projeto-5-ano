@@ -5,8 +5,8 @@ import { somarDias } from '../util/datas.js';
 import { contarResposta } from './missao.js';
 import { daFigurinha, ganharFigurinha } from './figurinhas.js';
 
-export const INTERVALOS = [1, 3, 7];
-export const ACERTOS_PARA_SAIR = 2;
+const INTERVALOS = [1, 3, 7];
+const ACERTOS_PARA_SAIR = 2;
 
 export function registrarResposta(estado, q, assuntoId, certa, hoje) {
   const reg = (estado.questoes[q.id] ||= { vistas: 0, acertos: 0, erros: 0, ultima: hoje });

@@ -21,7 +21,7 @@ async function textoSvg(arquivo) {
 }
 
 // Desenho pronto para pintar: cada parte com data-regiao e a cor guardada; contornos não recebem toque.
-export async function desenhoSvg(estado, id, tamanho = 260, acessorio = null) {
+async function desenhoSvg(estado, id, tamanho = 260, acessorio = null) {
   const d = DESENHOS[id];
   const abre = `<svg class="desenho-colorir" width="${tamanho}" height="${tamanho}" role="img" aria-label="${esc(d.nome)} para colorir"`;
   if (d.arquivo) {

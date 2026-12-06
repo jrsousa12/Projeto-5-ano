@@ -8,4 +8,3 @@ export function ilustracao(assuntoId, cartao) {
   return f ? f() : '';
 }
 
-export const temIlustracoes = (assuntoId) => Boolean(MAPA[assuntoId]);

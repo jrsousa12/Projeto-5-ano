@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, CONTEUDO, lerJson } from './arquivos.js';
 
-export const ARQ = join(RAIZ, 'ferramentas', 'fichas', 'pendencias.json');
+const ARQ = join(RAIZ, 'ferramentas', 'fichas', 'pendencias.json');
 const LEIA = 'Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.';
 
 export const lerPendencias = () => (existsSync(ARQ) ? lerJson(ARQ).pendencias : []);

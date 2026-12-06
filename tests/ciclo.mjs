@@ -1,23 +1,13 @@
 // Teste no navegador do "Ciclo de vida do sapo" (#ciclo): botão na matéria, 4 etapas com desenho animado,
 // acerto e erro, rodada de ordem (toque errado treme, certo vai para a casa) e o fim com recorde.
 // Uso: node tests/ciclo.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
-
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+import { chromium, conferir, falhas, foto, novaPagina } from './ajudantes/teste.mjs';
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
 const erros = [];
-const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-p.on('pageerror', (e) => erros.push(e.message));
-p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+const p = await novaPagina(nav, erros);
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 const ORDEM = ['Ovos', 'Girino', 'Girino com pernas', 'Sapo adulto'];
 

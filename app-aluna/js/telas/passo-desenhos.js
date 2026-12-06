@@ -11,7 +11,7 @@ function digitosAlinhados(num, totalCols) {
   });
 }
 
-export function desenharContaArmada(conta) {
+function desenharContaArmada(conta) {
   const { operacao, a, b, colunas } = conta;
   const sinal = operacao === 'soma' ? '+' : operacao === 'subtracao' ? '−' : '×';
   const headers = CABECALHOS_ORDEM.slice(CABECALHOS_ORDEM.length - colunas);
@@ -60,7 +60,7 @@ export function desenharContaArmada(conta) {
   </div>`;
 }
 
-export function desenharDivisaoChave(conta) {
+function desenharDivisaoChave(conta) {
   const { dividendo, divisor } = conta;
   const digs = String(dividendo).split('');
   const divHtml = digs
@@ -91,7 +91,7 @@ function barraHtml(den, pintadas, classeExtra = '') {
   return `<div class="pap-barra ${classeExtra}" style="--pap-den:${den}">${fatias}</div>`;
 }
 
-export function desenharBarrasFracao(conta) {
+function desenharBarrasFracao(conta) {
   const { operacao, den } = conta;
   if (operacao === 'fracao-soma') {
     return `<div class="pap-fracoes-area" data-frac-area>
@@ -124,7 +124,7 @@ export function desenharBarrasFracao(conta) {
   </div>`;
 }
 
-export function desenharGradePorcentagem(conta) {
+function desenharGradePorcentagem(conta) {
   const celulas = Array.from({ length: 100 }, (_, i) => `<span class="pap-quad" data-quad="${i}"></span>`).join('');
   return `<div class="pap-grade-wrap">
     <div class="pap-grade-100" data-grade>${celulas}</div>

@@ -16,8 +16,6 @@ export const TEMPOS = {
 };
 export const PREFIXO_SUB = { 'sub-pres': 'que', 'sub-imperf': 'se', 'sub-fut': 'quando' };
 export const PESSOAS = ['eu', 'tu', 'ele', 'nós', 'vós', 'eles'];
-export const NOME_PESSOA = ['1ª pessoa do singular (eu)', '2ª pessoa do singular (tu)', '3ª pessoa do singular (ele/ela)',
-  '1ª pessoa do plural (nós)', '2ª pessoa do plural (vós)', '3ª pessoa do plural (eles/elas)'];
 // Imperativo: tu, você, nós, vós, vocês.
 export const PESSOAS_IMP = ['tu', 'você', 'nós', 'vós', 'vocês'];
 

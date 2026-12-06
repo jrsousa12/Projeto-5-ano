@@ -3,7 +3,7 @@
 // Tudo em estado.missao (zera quando o dia muda); estado.missoes conta as missões cumpridas.
 export const META_DIA = 6;
 export const QUESTOES_MISSAO = 3;
-export const PASSOS = ['cartoes', 'questoes', 'jogo'];
+const PASSOS = ['cartoes', 'questoes', 'jogo'];
 
 const vazio = (dia) => ({ dia, respostas: 0, cartoes: false, jogo: false, contada: false });
 

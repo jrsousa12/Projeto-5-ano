@@ -1,12 +1,13 @@
 // Rodada de prática de um assunto (#praticar/id), revisão do dia (#revisar)
 // treino de contas ou de verbos (#treino, #treino/portugues: só questões sorteadas da matéria)
 // ou revisão-relâmpago da véspera (#relampago/materia: caderno de erros + 1 de cada assunto).
-import { esc, md } from '../util/html.js';
+import { md } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
 import { assunto, materia, materiaDoAssunto, disponivel } from '../conteudo.js';
 import { cabecalho, barra, toast } from '../comum.js';
-import { montarQuestao, enunciado, textoParaOuvir, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
+import { cartaoQuestao } from '../questoes/cartao.js';
+import { montarQuestao, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
 import { correta, porqueErrou } from '../questoes/corrigir.js';
 import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
 import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
@@ -93,12 +94,7 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
       <section class="pratica" style="--cor:${cor}">
         <div class="placar"><span>Questão ${rodada.i + 1} de ${rodada.itens.length}</span><span>✅ ${rodada.acertos}</span></div>
         ${barra(rodada.i / rodada.itens.length)}
-        <article class="cartao-questao">
-          <div class="cartao-topo"><span class="nivel">Nível ${q.nivel}</span>${botaoOuvir(textoParaOuvir(q))}</div>
-          ${enunciado(q)}
-          ${q.dica ? `<details class="dica"><summary>💡 Ver dica</summary>${md(q.dica)}</details>` : ''}
-          <div class="area-resposta"></div>
-        </article>
+        ${cartaoQuestao(q, { dica: true })}
         <div class="retorno" aria-live="polite"></div>
         ${botaoAnterior(rodada)}
       </section>`;

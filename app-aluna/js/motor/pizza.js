@@ -1,10 +1,10 @@
 // Pizza das frações (EF05MA03/EF05MA04): "pinte 2/3 da pizza" numa pizza de 12 fatias → pintar 8 (fração equivalente).
 // As 2 primeiras rodadas têm tantas fatias quanto o denominador; depois vêm as equivalentes.
-export const RODADAS_PIZZA = 6;
+const RODADAS_PIZZA = 6;
 const FATIAS = [4, 6, 8, 10, 12];
 const escolher = (lista, al) => lista[Math.floor(al() * lista.length)];
 
-export function sortearPizza(al = Math.random, equivalente = true) {
+function sortearPizza(al = Math.random, equivalente = true) {
   const fatias = escolher(FATIAS, al);
   const dens = equivalente ? [2, 3, 4, 5, 6].filter((b) => fatias % b === 0 && b < fatias) : [fatias];
   const d = escolher(dens.length ? dens : [fatias], al);

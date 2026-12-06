@@ -2,7 +2,7 @@
 // assuntos colados juntos), conserta erros de digitação conhecidos e devolve os assuntos.
 
 // Erros de digitação que o Gemini repete. Cada conserto fica anotado em `correcoes`.
-export function consertarTexto(txt, correcoes = []) {
+function consertarTexto(txt, correcoes = []) {
   const anota = (msg) => correcoes.push(msg);
   return txt
     .replace(/"(nivel|resposta)\s+(\d|true|false)\s*,/g, (_, c, v) => { anota(`"${c} ${v}," → "${c}": ${v},`); return `"${c}": ${v},`; })
@@ -11,7 +11,7 @@ export function consertarTexto(txt, correcoes = []) {
 }
 
 // Recorta os objetos JSON de primeiro nível do texto (respeita aspas e chaves dentro de textos).
-export function recortarObjetos(txt) {
+function recortarObjetos(txt) {
   const objetos = [];
   let prof = 0; let ini = -1; let emTexto = false; let escape = false;
   for (let i = 0; i < txt.length; i++) {

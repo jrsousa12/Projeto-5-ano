@@ -12,7 +12,7 @@ export function proximosSemConteudo(n = 3) {
   return materias().flatMap((m) => m.assuntos.map((a) => a.id)).filter((id) => !acharAssunto(id)).slice(0, n);
 }
 
-export function montarLote(ids, montarPrompt) {
+function montarLote(ids, montarPrompt) {
   const prompts = ids.map(montarPrompt);
   const assuntos = prompts.map((t, i) => {
     const bloco = trecho(t, '**Assunto**', '### Regras pedagógicas').trim();

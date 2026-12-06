@@ -1,17 +1,8 @@
 // Teste no navegador de "Ligue os pronomes" (#ligar/pronomes): botão em Português, ligar certo conta ponto,
 // ligar errado não conta e mostra a resposta. Uso: node tests/ligar.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { PESSOAS, RETO_OBLIQUO, TRATAMENTO, ABREVIACOES } from '../app-aluna/js/motor/fichas-ligar.js';
-
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+import { chromium, conferir, falhas, foto, novaPagina, semErros } from './ajudantes/teste.mjs';
 
 // Par certo de cada item da esquerda (todas as fichas juntas; o par vem da ficha, não da tela).
 const CERTO = new Map([...PESSOAS, ...TRATAMENTO, ...ABREVIACOES]);
@@ -37,9 +28,7 @@ async function ligar(p, errado) {
 }
 
 try {
-  const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-  p.on('pageerror', (e) => erros.push(e.message));
-  p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  const p = await novaPagina(nav, erros);
   await p.goto(url('inicio'));
   await p.locator('#nome').fill('Ana');
   await p.getByRole('button', { name: 'Começar!' }).click();
@@ -61,6 +50,6 @@ try {
   await nav.close();
   srv.fechar?.();
 }
-conferir(!erros.length, `sem erros no console${erros.length ? `: ${erros.join(' | ')}` : ''}`);
+semErros(erros);
 console.log(falhas ? `❌ ${falhas} falha(s)` : '✅ ligar ok');
 process.exit(falhas ? 1 : 0);

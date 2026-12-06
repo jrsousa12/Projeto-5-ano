@@ -1,7 +1,7 @@
 // Completa o "porque" (explicação dos distratores) das lacunas que ainda não têm.
 // Uso: node ferramentas/porques.js                          → grava roteiros/porques/lote-N.md (até 25 lacunas por lote)
 //      node ferramentas/porques.js --aplicar <resposta>     → lê o JSON do Gemini, grava os "porque" e confere
-import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, assuntosEscritos, gravarJson } from './lib/arquivos.js';
 import { validarAssunto } from './lib/regras.js';

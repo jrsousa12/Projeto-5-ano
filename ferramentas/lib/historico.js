@@ -15,7 +15,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 const MARCA = /<!-- ultimo-commit: (\w+) -->/;
 const dataBR = (iso) => iso.split('-').reverse().join('/');
 const ordem = (d) => d.split('/').reverse().join('');
-export const hojeBR = () => { const d = new Date(); return [d.getDate(), d.getMonth() + 1].map((n) => String(n).padStart(2, '0')).join('/') + `/${d.getFullYear()}`; };
+const hojeBR = () => { const d = new Date(); return [d.getDate(), d.getMonth() + 1].map((n) => String(n).padStart(2, '0')).join('/') + `/${d.getFullYear()}`; };
 
 // Lê o arquivo em { ultimo, dias: Map(data → [linhas]) }.
 export function lerHistorico(caminho = HISTORICO) {
@@ -30,7 +30,7 @@ export function lerHistorico(caminho = HISTORICO) {
   return { ultimo: txt.match(MARCA)?.[1] || '', dias };
 }
 
-export function gravarHistorico(h, caminho = HISTORICO) {
+function gravarHistorico(h, caminho = HISTORICO) {
   const datas = [...h.dias.keys()].sort((a, b) => ordem(b).localeCompare(ordem(a)));
   const corpo = datas.map((d) => `## ${d}\n${h.dias.get(d).join('\n')}`).join('\n\n');
   writeFileSync(caminho, `${CABECALHO}<!-- ultimo-commit: ${h.ultimo} -->\n\n${corpo}\n`);

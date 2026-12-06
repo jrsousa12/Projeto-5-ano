@@ -5,7 +5,7 @@ import { jogoPorRodadas } from '../rodada-jogo.js';
 import { TEMPOS } from '../motor/conjugar.js';
 import { montarRodadaPalavra } from '../motor/monte-palavra.js';
 
-export const PRECISA_PALAVRA = ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj'];
+const PRECISA_PALAVRA = ['lp-verbos', 'lp-verbos-1conj', 'lp-verbos-2conj', 'lp-verbos-3conj'];
 
 export function telaMontePalavra(app) {
   if (!PRECISA_PALAVRA.some(disponivel)) { location.hash = '#inicio'; return; }

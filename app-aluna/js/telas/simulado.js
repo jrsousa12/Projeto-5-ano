@@ -4,7 +4,8 @@ import { hoje } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { materia } from '../conteudo.js';
 import { cabecalho, barra } from '../comum.js';
-import { montarQuestao, enunciado, textoParaOuvir } from '../questoes/montar.js';
+import { cartaoQuestao } from '../questoes/cartao.js';
+import { montarQuestao } from '../questoes/montar.js';
 import { correta } from '../questoes/corrigir.js';
 import { registrarResposta } from '../motor/revisao.js';
 import { montarSimulado } from '../motor/simulado.js';
@@ -12,7 +13,7 @@ import { TAMANHO_CURTO } from '../motor/vespera.js';
 import { assuntosDaProva, gruposDe, nomeDoAlvo } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { ligarSaida } from '../sair-rodada.js';
-import { botaoOuvir, calar } from '../voz.js';
+import { calar } from '../voz.js';
 import { mostrarCorrecao } from './simulado-correcao.js';
 
 async function prepararSimulado(app, mid, curto) {
@@ -44,11 +45,7 @@ export async function telaSimulado(app, mid = 'geral', curto = false) {
         ${rodada.i === 0 ? clauFala('Modo prova! Responda com calma. A correção aparece só no final. 🍀', 'pensando', 64) : ''}
         <div class="placar"><span>Questão ${rodada.i + 1} de ${rodada.itens.length}</span><span>📝</span></div>
         ${barra(rodada.i / rodada.itens.length)}
-        <article class="cartao-questao">
-          <div class="cartao-topo"><span class="nivel">Nível ${q.nivel}</span>${botaoOuvir(textoParaOuvir(q))}</div>
-          ${enunciado(q)}
-          <div class="area-resposta"></div>
-        </article>
+        ${cartaoQuestao(q)}
         <div class="retorno" aria-live="polite"></div>
       </section>`;
     ligarSaida(app.tela, () => rodada.i > 0);

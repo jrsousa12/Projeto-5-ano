@@ -5,7 +5,7 @@ import { PRODUTOS_MERCADINHO } from './fichas-mercadinho.js';
 
 export const RODADAS_MERCADINHO = 6;
 export const DINHEIRO = [5000, 2000, 1000, 500, 200, 100, 50, 25, 10, 5]; // cédulas até R$ 2; depois moedas
-export const NOTAS_PAGAR = [500, 1000, 2000, 5000, 10000];
+const NOTAS_PAGAR = [500, 1000, 2000, 5000, 10000];
 export const MAX_PECAS = 15;
 
 export const reais = (c) => `R$ ${Math.floor(c / 100)},${String(c % 100).padStart(2, '0')}`;

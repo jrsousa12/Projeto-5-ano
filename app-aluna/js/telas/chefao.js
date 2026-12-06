@@ -5,7 +5,8 @@ import { hoje } from '../util/datas.js';
 import { clau, clauFala } from '../clau.js';
 import { materia } from '../conteudo.js';
 import { cabecalho, barra } from '../comum.js';
-import { montarQuestao, enunciado, textoParaOuvir, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
+import { cartaoQuestao } from '../questoes/cartao.js';
+import { montarQuestao, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
 import { correta } from '../questoes/corrigir.js';
 import { registrarResposta } from '../motor/revisao.js';
 import { montarChefao, vidaDoChefao, aindaDa, metaPara } from '../motor/chefao.js';
@@ -13,7 +14,7 @@ import { chefaoDe } from '../motor/fichas-chefao.js';
 import { assuntosDaProva, gruposDe } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { ligarSaida } from '../sair-rodada.js';
-import { botaoOuvir, calar } from '../voz.js';
+import { calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
 import { mostrarFimChefao } from './chefao-fim.js';
 
@@ -27,7 +28,7 @@ async function prepararRodada(mid) {
 }
 
 // Chefão com os corações que faltam tirar.
-export function cartaoChefao(mid, acertos, meta, golpe = '') {
+function cartaoChefao(mid, acertos, meta, golpe = '') {
   const c = chefaoDe(mid);
   const vida = vidaDoChefao(acertos, meta);
   const coracoes = Array.from({ length: meta }, (_, k) => `<span class="${k < vida ? 'cheio' : 'vazio'}">${k < vida ? '❤️' : '🤍'}</span>`).join('');
@@ -60,11 +61,7 @@ export async function telaChefao(app, mid) {
         ${cartaoChefao(mid, rodada.acertos, meta)}
         <div class="placar"><span>Questão ${rodada.i + 1} de ${total}</span><span>⚔️ <b class="golpes">${rodada.acertos}</b> de ${meta}</span></div>
         ${barra(rodada.i / total)}
-        <article class="cartao-questao">
-          <div class="cartao-topo"><span class="nivel">Nível ${q.nivel}</span>${botaoOuvir(textoParaOuvir(q))}</div>
-          ${enunciado(q)}
-          <div class="area-resposta"></div>
-        </article>
+        ${cartaoQuestao(q)}
         <div class="retorno" aria-live="polite"></div>
       </section>`;
     ligarSaida(app.tela, () => rodada.i > 0);

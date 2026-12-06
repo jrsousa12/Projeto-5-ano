@@ -4,16 +4,16 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q23** (lacuna, EF05LP05, nível 1) Completando o quadro de formas nominais: do verbo **andaremos**, o infinitivo é andar e o gerúndio é ___.
-- ✅ andando
-- ◻️ andado — _A forma 'andado' termina em -do e corresponde ao particípio, enquanto o gerúndio termina em -ndo (andando)._
-- ◻️ andou — _A forma 'andou' está no pretérito perfeito do indicativo, e não no gerúndio._
-- **Explicação:** Nos verbos da **1ª conjugação**, o **gerúndio** troca o -r final do infinitivo por **-ndo**: de andar, formamos **andando**.
+**lp-verbos-1conj-q38** (vf, EF06LP04, nível 3) 
+- No imperativo negativo, os verbos da 1ª conjugação usam a vogal **e** nas terminações (não cantes, não cante, não cantemos, não canteis, não cantem). → **VERDADEIRO**
+- **Explicação:** Para formar o **imperativo negativo** dos verbos terminados em **-ar**, trocamos a vogal temática pela vogal **e**: não cantes, não cante, não cantemos, não cantem.
 
-**lp-verbos-1conj-q31** (vf, EF06LP04, nível 2) 
-- Na frase 'Que você **cante** muito bem no festival amanhã!', o verbo **cante** está no presente do subjuntivo, expressando um desejo. → **VERDADEIRO**
-- **Explicação:** A expressão **Que você...** seguida de **cante** mostra um desejo ou possibilidade no **presente do subjuntivo**.
+**lp-verbos-1conj-q27** (vf, EF05LP05, nível 1) 
+- O **particípio** regular dos verbos da 1ª conjugação termina em **-ado**, como em falado, cantado e desenhado. → **VERDADEIRO**
+- **Explicação:** Nos verbos regulares terminados em **-ar**, o **particípio** é formado com a terminação **-ado** (falado, cantado, cortado).
 
-**lp-verbos-1conj-q35** (vf, EF05LP05, nível 2) 
-- Na frase 'Se tivesse tinta, Sofia **desenharia** um arco-íris', o verbo destacado está no futuro do presente. → **FALSO**
-- **Explicação:** A terminação **-aria** em **desenharia** indica o **futuro do pretérito** (algo que aconteceria sob uma condição), e não o futuro do presente (desenhará).
+**lp-verbos-1conj-q36** (lacuna, EF06LP04, nível 2) Para transformar 'Corta o papel com cuidado!' em **imperativo negativo** para 'tu', dizemos: 'Não ___ o papel com pressa!'
+- ✅ cortes
+- ◻️ corta — _No imperativo negativo com 'tu', não usamos 'corta' (que é do afirmativo); usamos 'não cortes'._
+- ◻️ cortou — _A forma 'cortou' está no passado do indicativo, não servindo para dar uma proibição no imperativo._
+- **Explicação:** No **imperativo negativo**, o verbo da 1ª conjugação troca o -a por **-e**: com 'tu', fica **não cortes**; com 'você', fica **não corte**.

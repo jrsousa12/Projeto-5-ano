@@ -1,12 +1,8 @@
 // Teste da leitura em voz alta da Clau: 🔊 começa, ⏸️ pausa, ▶️ continua da mesma frase,
 // e trocar de tela para a leitura. Usa uma voz falsa (o Chromium de teste não fala).
 // Uso: node tests/voz.mjs
-import { createRequire } from 'node:module';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
-
-const { chromium } = createRequire(import.meta.url)('playwright');
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
+import { chromium, conferir, falhas } from './ajudantes/teste.mjs';
 
 // Voz falsa: guarda o que foi pedido; "falar" a próxima frase é manual (window.__proxima()).
 const VOZ_FALSA = () => {

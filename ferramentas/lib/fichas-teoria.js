@@ -22,7 +22,7 @@ export function checarFicha(ficha) {
 }
 
 const cache = new Map();
-export function carregarFicha(materia) {
+function carregarFicha(materia) {
   if (!cache.has(materia)) {
     const arq = join(PASTA, `${materia}.json`);
     cache.set(materia, existsSync(arq) ? JSON.parse(readFileSync(arq, 'utf8')) : { teoria: [] });

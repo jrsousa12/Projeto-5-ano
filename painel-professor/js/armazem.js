@@ -14,7 +14,7 @@ export function gravar(d) {
   try { localStorage.setItem(CHAVE, JSON.stringify(d)); } catch { /* sem espaço */ }
 }
 
-export const chaveAluna = (nome) => nome.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+const chaveAluna = (nome) => nome.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 
 // Guarda o relatório (um por dia: o mais novo do dia substitui). Devolve a chave da aluna.
 export function guardarRelatorio(d, r) {

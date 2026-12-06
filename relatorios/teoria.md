@@ -230,6 +230,7 @@ Questões que podem ser acertadas **sem saber o conteúdo**. É só aviso: o don
 - **ma-medidas-q21**
   - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
 - **ma-medidas-q37**
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
   - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
 - **ma-operacoes-fracoes-q01**
   - Somar numerador com numerador e denominador com denominador (1/2 + 1/3 = 2/5). — _Para somar, os denominadores precisam ser iguais: 1/2 + 1/3 = 3/6 + 2/6 = 5/6._

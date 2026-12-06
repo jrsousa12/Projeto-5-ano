@@ -2,7 +2,7 @@
 // A aluna toca nas palavras do sujeito; acerta se marcar exatamente essas.
 import { SUJEITOS, PREDICADOS, FRASES_INVERTIDAS } from './fichas-sujeito.js';
 
-export const FRASES_RODADA = 6;
+const FRASES_RODADA = 6;
 const escolher = (lista, aleatorio) => lista[Math.floor(aleatorio() * lista.length)];
 
 // "Ontem [minha tia] fez pipoca." → [{ t, sujeito }], sem o ponto final.

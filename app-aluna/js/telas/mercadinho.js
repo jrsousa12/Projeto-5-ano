@@ -5,7 +5,7 @@ import { jogoPorRodadas } from '../rodada-jogo.js';
 import { montarRodadaMercadinho, conferirTroco, explicarTotal, explicarTroco, reais, soma, DINHEIRO, MAX_PECAS }
   from '../motor/mercadinho.js';
 
-export const PRECISA_MERCADINHO = ['ma-quatro-operacoes'];
+const PRECISA_MERCADINHO = ['ma-quatro-operacoes'];
 
 const peca = (c, extra = '') => `<button class="dinheiro ${c >= 200 ? 'cedula' : 'moeda'}" type="button" data-c="${c}" ${extra}
   aria-label="${reais(c)}">${c >= 100 ? `<small>R$</small>${c / 100}` : `${c}<small>centavos</small>`}</button>`;

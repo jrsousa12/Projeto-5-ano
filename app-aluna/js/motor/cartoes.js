@@ -2,8 +2,8 @@
 // A rodada traz primeiro os que ela ainda não sabe (ou nunca viu), depois os mais antigos.
 import { embaralhar } from '../util/sorteio.js';
 
-export const TAMANHO_CARTOES = 6;
-export const chaveCartao = (c) => `${c.aid}|${c.termo}`;
+const TAMANHO_CARTOES = 6;
+const chaveCartao = (c) => `${c.aid}|${c.termo}`;
 
 export const cartoesDoAssunto = (a) => a.palavrasChave.map((p) => ({ aid: a.id, termo: p.termo, significado: p.significado }));
 

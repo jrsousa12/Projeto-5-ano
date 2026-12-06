@@ -2,16 +2,9 @@
 // aluna envia relatório (#r=) → professor cria PIN e recebe → manda tarefa (#t=) → aluna recebe e faz →
 // novo relatório mostra a tarefa feita → PIN errado/certo → exercícios com gabarito.
 // Uso: node tests/painel.mjs   (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 const PIN = String(1000 + Math.floor(Math.random() * 9000)); // PIN de teste, sorteado (nunca o PIN real)
 
 const srv = await iniciarServidor();

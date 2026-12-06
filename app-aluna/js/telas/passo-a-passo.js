@@ -8,7 +8,7 @@ import { somAcerto, somErro } from '../sons.js';
 import { TIPOS_PASSO, montarRodadaPasso } from '../motor/passo-a-passo.js';
 import { desenharVisualConta, aplicarEfeitoDesenho } from './passo-desenhos.js';
 
-export const PRECISA_PASSO = ['ma-quatro-operacoes', 'ma-operacoes-fracoes', 'ma-porcentagem'];
+const PRECISA_PASSO = ['ma-quatro-operacoes', 'ma-operacoes-fracoes', 'ma-porcentagem'];
 
 function renderizarMenu(app) {
   const disponiveis = TIPOS_PASSO.filter((t) => disponivel(t.assunto));

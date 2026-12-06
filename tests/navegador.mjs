@@ -1,15 +1,12 @@
 // Teste de ponta a ponta no Chromium, com tela de celular: entrada, boas-vindas, matérias,
 // lição, prática (1 erro + acertos), resultado, construção, revisão, perfil, impressão e offline.
 // Uso: node tests/navegador.mjs   (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { responder as responderQuestao } from './ajudantes/responder.mjs';
 import { questoesSorteadas } from '../app-aluna/js/motor/sorteio.js';
+import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const ASSUNTO = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/portugues/lp-pronomes-retos.json', import.meta.url)));
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
 const totalLP = MATERIAS.find((m) => m.id === 'portugues').assuntos.length;
@@ -22,10 +19,6 @@ const assuntosLP = ids('portugues').filter((id) => INDICE[id]?.revisada).length;
 const questoesLP = new Map(ids('portugues').filter((id) => INDICE[id]?.revisada).flatMap((id) => lerAssunto(id).questoes.map((q) => [q.id, q])));
 // Questão da rodada: escrita ou sorteada (verbos), refeita com a semente da rodada.
 const questaoLP = (r, id) => questoesLP.get(id) || questoesSorteadas(id.replace(/-qs-.*$/, ''), { semente: r.semente }).find((q) => q.id === id);
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();

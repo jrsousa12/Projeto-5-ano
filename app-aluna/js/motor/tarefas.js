@@ -2,7 +2,7 @@
 // Um assunto da tarefa fica feito quando a aluna tem pelo menos `e` estrelas nele.
 // Também usado pelo painel do professor, com os assuntos vindos do relatório.
 
-export function tarefaValida(t) {
+function tarefaValida(t) {
   return Boolean(t && typeof t.id === 'string' && Array.isArray(t.a) && t.a.length && t.a.every((x) => typeof x === 'string'));
 }
 

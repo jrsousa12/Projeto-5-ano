@@ -1,5 +1,5 @@
 // Fim do simulado: nota, tempo, acerto por assunto e a correção das questões erradas.
-import { esc, md } from '../util/html.js';
+import { esc } from '../util/html.js';
 import { hoje } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { materiaDoAssunto } from '../conteudo.js';

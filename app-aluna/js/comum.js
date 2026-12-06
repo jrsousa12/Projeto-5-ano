@@ -30,6 +30,3 @@ export function construindo(oque = 'isso') {
   return `<div class="construindo">${clauFala(`<strong>Ainda estamos construindo ${esc(oque)}!</strong><br>
     A Clau está preparando tudo com carinho. Volte daqui a pouquinho. 🛠️`, 'pensando')}</div>`;
 }
-
-// Cor de cada matéria (as variáveis ficam em css/tema.css).
-export const corMateria = (id) => `var(--${id})`;

@@ -4,8 +4,8 @@ import { jogoPorRodadas } from '../rodada-jogo.js';
 import { montarRodadaPizza, conferirPizza, explicarPizza } from '../motor/pizza.js';
 import { montarRodadaLoja, explicarLoja, reais } from '../motor/loja.js';
 
-export const PRECISA_PIZZA = ['ma-comparar-fracoes', 'ma-operacoes-fracoes'];
-export const PRECISA_LOJA = ['ma-porcentagem'];
+const PRECISA_PIZZA = ['ma-comparar-fracoes', 'ma-operacoes-fracoes'];
+const PRECISA_LOJA = ['ma-porcentagem'];
 const COR = 'var(--matematica)';
 const VOLTAR = '#materia/matematica';
 

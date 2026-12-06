@@ -1,5 +1,5 @@
 // Questões de tocar numa opção: multipla, lacuna e vf.
-import { esc, md } from '../util/html.js';
+import { md } from '../util/html.js';
 import { embaralhar } from '../util/sorteio.js';
 
 export function enunciadoHtml(q) {

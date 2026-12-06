@@ -5,9 +5,9 @@
 import { md } from '../util/html.js';
 import { embaralhar } from '../util/sorteio.js';
 
-export const SEGUNDOS_DESAFIO = 90;
-export const PREFIXO_DESAFIO = 'desafio-';
-export const PREFIXO_MITOS = 'mitos-';
+const SEGUNDOS_DESAFIO = 90;
+const PREFIXO_DESAFIO = 'desafio-';
+const PREFIXO_MITOS = 'mitos-';
 const RAPIDAS = ['multipla', 'lacuna', 'vf'];
 
 // Modos de jogo feitos com as questões do conteúdo.

@@ -2,26 +2,16 @@
 // botão na matéria, 15 questões com golpes na hora, derrota (11 de 15) e vitória (15 de 15),
 // troféu e medalha no Perfil e o 4º passo do plano da véspera.
 // Uso: node tests/chefao.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { responder, questoesDaMateria, questaoDaRodada } from './ajudantes/responder.mjs';
+import { chromium, conferir, falhas, foto, novaPagina } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const QUESTOES = questoesDaMateria('portugues');
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
 const erros = [];
-const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-p.on('pageerror', (e) => erros.push(e.message));
-p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+const p = await novaPagina(nav, erros);
 await p.clock.install({ time: new Date('2026-12-06T10:00:00') });
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 const estado = () => p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')));

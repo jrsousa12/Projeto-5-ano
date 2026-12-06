@@ -6,7 +6,7 @@ import { jogoPorRodadas } from '../rodada-jogo.js';
 import { ligarArrastar } from '../arrastar.js';
 import { TIPOS_CLASSIFIQUE, montarRodadasClassifique, conferirClassifique, figuraAnimal } from '../motor/classifique.js';
 
-export const tiposLiberados = () => Object.keys(TIPOS_CLASSIFIQUE).filter((t) => TIPOS_CLASSIFIQUE[t].precisa.some(disponivel));
+const tiposLiberados = () => Object.keys(TIPOS_CLASSIFIQUE).filter((t) => TIPOS_CLASSIFIQUE[t].precisa.some(disponivel));
 
 const nomeBonito = (n) => n.charAt(0).toUpperCase() + n.slice(1);
 

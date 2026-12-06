@@ -13,7 +13,7 @@ import { formQuestaoHtml, ligarForm, lerForm, modeloDe } from './questao-form.js
 const vazio = () => ({ id: '', d: '', o: [], q: [], mudou: false });
 const topo = (titulo, volta) => `<header class="topo"><a class="voltar" href="${volta}" aria-label="Voltar">←</a><h1>${titulo}</h1></header>`;
 
-export function linkAjustes(aj) {
+function linkAjustes(aj) {
   const url = new URL('../app-aluna/', location.href);
   url.hash = `e=${codificar({ id: aj.id, d: aj.d, o: aj.o, q: aj.q.map(({ prof, ...q }) => q) })}`;
   return url.href;

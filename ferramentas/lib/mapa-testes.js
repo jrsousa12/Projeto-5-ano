@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const ARQ_MAPA = join(fileURLToPath(import.meta.url), '..', '..', 'fichas', 'mapa-testes.json');
+const ARQ_MAPA = join(fileURLToPath(import.meta.url), '..', '..', 'fichas', 'mapa-testes.json');
 export const lerMapa = (arq = ARQ_MAPA) => JSON.parse(readFileSync(arq, 'utf8'));
 
 // Padrão simples: '**' = qualquer caminho, '*' = qualquer nome dentro de uma pasta.

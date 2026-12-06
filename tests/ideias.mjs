@@ -1,8 +1,6 @@
 // Teste no navegador do lote das 11 ideias (04/12): jogo de pistas "Qual clima?" e "Qual animal?" e jogos
 // de ordem (fatos, cadeia alimentar, trem das frações), Monte a palavra, Classifique, Palavra escondida e Quem é este?.
 // Uso: node tests/ideias.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { mkdirSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { JOGOS_PISTAS, RODADAS_PISTAS } from '../app-aluna/js/motor/pistas.js';
 import { FATOS, CADEIAS } from '../app-aluna/js/motor/fichas-ordem.js';
@@ -12,14 +10,7 @@ import { PALAVRAS_ESCONDIDAS } from '../app-aluna/js/motor/fichas-palavra-escond
 import { RODADAS_ESCONDIDA, posicao } from '../app-aluna/js/motor/palavra-escondida.js';
 import { RODADAS_QUEM_E } from '../app-aluna/js/motor/quem-e.js';
 import { QUEM_E } from '../app-aluna/js/motor/fichas-quem-e.js';
-
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
+import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
@@ -30,9 +21,7 @@ const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 const respostaDe = (tipo, pista1) => Object.entries(JOGOS_PISTAS[tipo].ficha).find(([, ps]) => ps[0] === pista1)[0];
 
 try {
-  const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-  p.on('pageerror', (e) => erros.push(e.message));
-  p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  const p = await novaPagina(nav, erros);
   await p.goto(url('inicio'));
   await p.locator('#nome').fill('Ana');
   await p.getByRole('button', { name: 'Começar!' }).click();
@@ -178,13 +167,6 @@ try {
   await p.waitForSelector('.resultado');
   conferir((await p.locator('.resultado').innerText()).includes(`${RODADAS_QUEM_E - 1.5} de ${RODADAS_QUEM_E}`.replace('.', ',')), 'quem é este: placar final com meio ponto');
 } catch (e) {
-  console.error(e);
-  falhas++;
-} finally {
-  conferir(!erros.length, `sem erros no console${erros.length ? `: ${erros.join(' | ')}` : ''}`);
-  await nav.close();
-  srv.fechar?.();
-  srv.close?.();
+  parou(e);
 }
-console.log(falhas ? `❌ ${falhas} falha(s)` : '✅ ideias ok');
-process.exit(falhas ? 1 : 0);
+await encerrar({ erros, nav, srv, ok: 'ideias ok' });

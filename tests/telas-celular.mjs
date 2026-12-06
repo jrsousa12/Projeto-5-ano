@@ -2,14 +2,11 @@
 // nem mostrar ** do negrito. Passa por início, perfil, cada matéria, cada passo de cada lição,
 // TODAS as questões (montadas + correção com a explicação), cartões, memória, jogos e o relâmpago de cada matéria.
 // Uso: node tests/telas-celular.mjs   (FOTOS=pasta salva captura de cada problema)
-import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { chromium, FOTOS, novaPagina } from './ajudantes/teste.mjs';
 import { JOGOS } from '../app-aluna/js/motor/jogos.js';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
 const INDICE = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
 const ASSUNTOS = MATERIAS.flatMap((m) => m.assuntos.filter((a) => INDICE[a.id]?.revisada).map((a) => ({ m: m.id, id: a.id })));
@@ -17,10 +14,8 @@ const ASSUNTOS = MATERIAS.flatMap((m) => m.assuntos.filter((a) => INDICE[a.id]?.
 const problemas = [];
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
-const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
-const p = await ctx.newPage();
 const erros = [];
-p.on('pageerror', (e) => erros.push(e.message));
+const p = await novaPagina(nav, erros);
 
 // Confere a tela atual: largura e ** à mostra.
 async function conferir(onde) {

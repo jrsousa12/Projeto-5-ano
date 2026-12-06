@@ -2,7 +2,7 @@
 // depois as que foram vistas há mais tempo ou com mais erros.
 import { embaralhar } from '../util/sorteio.js';
 
-export const TAMANHO = 10;
+const TAMANHO = 10;
 
 export function montarPratica(questoes, estado, n = TAMANHO, aleatorio = Math.random) {
   const peso = (q) => {

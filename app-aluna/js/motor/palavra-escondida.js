@@ -39,6 +39,3 @@ export function posicao(item, k) {
   }
   return null;
 }
-
-const juntarE = (l) => (l.length > 1 ? `${l.slice(0, -1).join(', ')} e ${l.at(-1)}` : l[0]);
-export const resumoEscondida = (item) => `${item.palavra} esconde: ${juntarE(item.escondidas.map((e) => `${TIPOS_ESCONDIDA[e.tipo].emoji} ${e.p}`))}.`;

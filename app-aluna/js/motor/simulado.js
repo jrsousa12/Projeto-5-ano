@@ -3,7 +3,7 @@
 import { embaralhar } from '../util/sorteio.js';
 import { montarPratica } from './sessao.js';
 
-export const TAMANHO_SIMULADO = 20;
+const TAMANHO_SIMULADO = 20;
 export const CADERNO_RELAMPAGO = 10;
 
 // Simulado: questões espalhadas por igual entre os assuntos (uma de cada por vez), sem repetir.

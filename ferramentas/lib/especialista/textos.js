@@ -5,7 +5,7 @@
 const ultimaFrase = (t) => String(t ?? '').split(/(?<=[.!?])\s+/).filter(Boolean).at(-1) || '';
 
 // A certa lida "no lugar": na lacuna entra no ___; na múltipla vem depois da pergunta.
-export function certaNoContexto(q) {
+function certaNoContexto(q) {
   const certa = String(q.alternativas?.[0] ?? '');
   if (q.tipo === 'lacuna') return String(q.enunciado ?? '').replace(/_{2,}/, certa);
   return `${ultimaFrase(q.enunciado)} ${certa}`;

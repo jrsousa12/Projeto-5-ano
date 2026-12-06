@@ -1,26 +1,17 @@
 // Teste no navegador dos 8 recursos de 04/12: plano da véspera (relógio em 06/12), Clau do momento,
 // caça ao sujeito, conjugador, álbum, prêmio colorível, pizza das frações, loja da porcentagem e mapa dos climas.
 // Uso: node tests/extras.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
+import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
-
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
 const erros = [];
 async function pagina(quando) {
-  const p = await (await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })).newPage();
-  p.on('pageerror', (e) => erros.push(e.message));
-  p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+  const p = await novaPagina(nav, erros);
   await p.clock.install({ time: new Date(quando) });
   return p;
 }
@@ -174,13 +165,6 @@ try {
   await n.goto(url('inicio'));
   conferir(await n.locator('.fala-momento').count() === 0, 'desligado no Perfil, a Clau fica com o acessório escolhido');
 } catch (e) {
-  console.error(e);
-  falhas++;
-} finally {
-  conferir(!erros.length, `sem erros no console${erros.length ? `: ${erros.join(' | ')}` : ''}`);
-  await nav.close();
-  srv.fechar?.();
-  srv.close?.();
+  parou(e);
 }
-console.log(falhas ? `❌ ${falhas} falha(s)` : '✅ recursos novos ok');
-process.exit(falhas ? 1 : 0);
+await encerrar({ erros, nav, srv, ok: 'recursos novos ok' });

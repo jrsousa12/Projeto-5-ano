@@ -2,7 +2,7 @@
 // Recorde = menor número de jogadas (estado.recordes['mem-<id>']).
 import { embaralhar } from '../util/sorteio.js';
 
-export const PARES_MEMORIA = 6;
+const PARES_MEMORIA = 6;
 
 export function montarMemoria(pares, aleatorio = Math.random) {
   const escolhidos = embaralhar(pares, aleatorio).slice(0, PARES_MEMORIA);

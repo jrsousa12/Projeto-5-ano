@@ -6,7 +6,7 @@ import { md } from '../util/html.js';
 import { montarRodadaMedidas, mover, conferirMedida, explicarMedida, PESOS } from '../motor/medidas.js';
 import { DESENHOS, BOTOES, NOMES } from './medidas-desenhos.js';
 
-export const PRECISA_MEDIDAS = ['ma-medidas'];
+const PRECISA_MEDIDAS = ['ma-medidas'];
 const MAX_PESOS = 12;
 const nomePeso = (g) => (g >= 1000 ? `${g / 1000} kg` : `${g} g`);
 const peso = (g, extra = '') => `<button class="med-peso${g >= 1000 ? ' grande' : ''}" type="button" data-g="${g}" ${extra}>${nomePeso(g)}</button>`;

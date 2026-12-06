@@ -12,7 +12,7 @@ function escolherVoz() {
   return lista.find((v) => /natural|google|online/i.test(v.name)) || lista[0] || null;
 }
 
-export const temVoz = () => 'speechSynthesis' in window;
+const temVoz = () => 'speechSynthesis' in window;
 
 // Leitura em andamento: frases, frase atual, botão que a começou e estado.
 // Pausar = parar e lembrar a frase; continuar = ler de novo a partir dela

@@ -1,33 +1,23 @@
 // Teste no navegador da etapa 6: "📖 Reveja" na correção, cartões, jogo rápido (relógio adiantado),
 // Jogo da Memória e missão do dia na tela inicial. Uso: node tests/jogos.mjs (FOTOS=pasta salva capturas)
-import { createRequire } from 'node:module';
-import { readFileSync, mkdirSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { TONICAS } from '../app-aluna/js/motor/fichas-jogos.js';
 import { lerTonica } from '../app-aluna/js/motor/jogos.js';
 import { cartaoDaQuestao } from '../app-aluna/js/motor/reveja.js';
 import { semMarcas } from '../app-aluna/js/util/html.js';
+import { chromium, conferir, falhas, foto, novaPagina } from './ajudantes/teste.mjs';
 
-const { chromium } = createRequire(import.meta.url)('playwright');
-const FOTOS = process.env.FOTOS;
-if (FOTOS) mkdirSync(FOTOS, { recursive: true });
 const ler = (c) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/${c}.json`, import.meta.url)));
 const RETOS = ler('portugues/lp-pronomes-retos');
 const HIST = ler('historia/hi-constituicao');
 const MATERIAS = ler('materias');
 const TIPO = new Map(TONICAS.map(lerTonica).map((t) => [t.palavra, t.tipo]));
 
-let falhas = 0;
-const conferir = (ok, msg) => { console.log(`${ok ? '✅' : '❌'} ${msg}`); if (!ok) falhas++; };
-const foto = async (p, nome) => { if (FOTOS) await p.screenshot({ path: `${FOTOS}/${nome}.png`, fullPage: true }); };
-
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
-const ctx = await nav.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' });
-const p = await ctx.newPage();
 const erros = [];
-p.on('pageerror', (e) => erros.push(e.message));
-p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); });
+const p = await novaPagina(nav, erros);
 await p.clock.install();
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 

@@ -7,7 +7,7 @@ import { CLIMAS, CONTORNO, clima, pontosDe, montarQuizClimas } from '../motor/cl
 import { jogoPorRodadas } from '../rodada-jogo.js';
 import { botaoOuvir, calar } from '../voz.js';
 
-export const ASSUNTO_CLIMAS = 'ge-climas-brasil';
+const ASSUNTO_CLIMAS = 'ge-climas-brasil';
 const COR = 'var(--geografia)';
 
 function mapaSvg() {
