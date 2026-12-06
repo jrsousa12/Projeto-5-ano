@@ -5,7 +5,7 @@ import { assuntosDaProva } from './grupos.js';
 import { chefaoDe } from './motor/fichas-chefao.js';
 
 export function trofeusHtml(e) {
-  const ms = listaMaterias().filter((m) => m.prova && assuntosDaProva(m.id).length);
+  const ms = listaMaterias().filter((m) => (m.prova || m.provaAdiada) && assuntosDaProva(m.id).length);
   if (!ms.length) return '';
   const itens = ms.map((m) => {
     const c = e.chefoes?.[m.id];

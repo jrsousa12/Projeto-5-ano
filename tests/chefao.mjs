@@ -4,7 +4,7 @@
 // Uso: node tests/chefao.mjs (FOTOS=pasta salva capturas)
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { responder, questoesDaMateria, questaoDaRodada } from './ajudantes/responder.mjs';
-import { chromium, conferir, falhas, foto, novaPagina } from './ajudantes/teste.mjs';
+import { chromium, conferir, falhas, foto, novaPagina, fixarProvaPortugues } from './ajudantes/teste.mjs';
 
 const QUESTOES = questoesDaMateria('portugues');
 
@@ -13,6 +13,7 @@ const nav = await chromium.launch();
 const erros = [];
 const p = await novaPagina(nav, erros);
 await p.clock.install({ time: new Date('2026-12-06T10:00:00') });
+await fixarProvaPortugues(p);
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
 const estado = () => p.evaluate(() => JSON.parse(localStorage.getItem('clau-v1')));
 

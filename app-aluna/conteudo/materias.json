@@ -4,7 +4,8 @@
       "id": "portugues",
       "nome": "Língua Portuguesa",
       "icone": "📝",
-      "prova": "2026-12-07",
+      "prova": null,
+      "provaAdiada": true,
       "assuntos": [
         {
           "id": "lp-pronomes-retos",
@@ -123,7 +124,8 @@
       "id": "matematica",
       "nome": "Matemática",
       "icone": "🔢",
-      "prova": "2026-12-08",
+      "prova": null,
+      "provaAdiada": true,
       "assuntos": [
         {
           "id": "ma-quatro-operacoes",

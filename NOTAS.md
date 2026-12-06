@@ -31,7 +31,7 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Extras aprovados**: ouvir em voz alta, estrelas e medalhas, imprimir resumão.
 - **Protocolo-token**: cópia integral de `projeto-plataforma-de-fisica/.claude/skills/protocolo-token/` + barra de contexto.
 - **Regra**: só codar com autorização do dono.
-- **Avaliações**: Português 07/12 · Matemática 08/12 · História e Geografia 10/12 · Ciências 14/12. O app começa a ser usado na semana de 07/12.
+- **Avaliações** (06/12: Português e Matemática adiadas, sem data; `provaAdiada` em `materias.json`, trocar por `prova` quando houver data): Português ? · Matemática ? · História e Geografia 10/12 · Ciências 14/12. O app começa a ser usado na semana de 07/12.
 
 ## 02/12/2026 — etapa 1
 - **Conteúdo em JSON**, um arquivo por assunto (`app-aluna/conteudo/<materia>/<id>.json`). Só aparece para as alunas com `revisada: true` (dono aprova com `ferramentas/aprovar.js`).

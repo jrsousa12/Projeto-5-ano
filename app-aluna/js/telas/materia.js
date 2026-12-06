@@ -36,7 +36,7 @@ export function telaMateria(app, id) {
 
   app.tela.innerHTML = `${cabecalho(`${m.icone} ${m.nome}`, '#inicio', cor)}
     <section class="materia-tela" style="--cor:${cor}">
-    ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : ''}
+    ${m.prova ? `<p class="prova">📅 Prova: <strong>${dataBonita(m.prova)}</strong></p>` : m.provaAdiada ? '<p class="prova">📅 Prova: <strong>data a confirmar</strong></p>' : ''}
     ${destaquesMateria(m, app.estado)}
     ${TREINOS[m.id] && assuntosSorteados(m.id).some(disponivel) ? `<a class="btn grande treino" href="${TREINOS[m.id].rota}">${TREINOS[m.id].titulo}
       <small>${TREINOS[m.id].chamada}</small></a>` : ''}

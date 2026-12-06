@@ -4,7 +4,7 @@ import { questoesSorteadas } from './motor/sorteio.js';
 
 // Assuntos da prova liberados de uma matéria, ou de todas ('geral').
 export function assuntosDaProva(mid) {
-  const ms = mid === 'geral' ? listaMaterias().filter((m) => m.prova) : [materia(mid)].filter(Boolean);
+  const ms = mid === 'geral' ? listaMaterias().filter((m) => m.prova || m.provaAdiada) : [materia(mid)].filter(Boolean);
   return ms.flatMap((m) => m.assuntos).filter((a) => a.prova !== false && disponivel(a.id)).map((a) => a.id);
 }
 

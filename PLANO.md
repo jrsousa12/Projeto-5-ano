@@ -17,8 +17,6 @@ _Atualizado em 06/12._
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 07/12 | Língua Portuguesa | 1 dia(s) | 14 de 14 |
-| 08/12 | Matemática | 2 dia(s) | 5 de 5 |
 | 10/12 | História | 4 dia(s) | 1 de 1 |
 | 10/12 | Geografia | 4 dia(s) | 1 de 1 |
 | 14/12 | Ciências | 8 dia(s) | 4 de 4 |

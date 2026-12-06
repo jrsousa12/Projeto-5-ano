@@ -32,3 +32,13 @@ export async function encerrar({ erros, nav, srv, ok }) {
   console.log(falhas ? `❌ ${falhas} falha(s)` : `✅ ${ok}`);
   process.exit(falhas ? 1 : 0);
 }
+
+// O calendário real pode mudar (prova adiada): testes de véspera fixam Português em 07/12.
+export async function fixarProvaPortugues(p, data = '2026-12-07') {
+  await p.route('**/conteudo/materias.json', async (rota) => {
+    const r = await rota.fetch();
+    const j = await r.json();
+    j.materias.find((m) => m.id === 'portugues').prova = data;
+    await rota.fulfill({ response: r, json: j });
+  });
+}

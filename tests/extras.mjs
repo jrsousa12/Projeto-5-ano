@@ -3,7 +3,7 @@
 // Uso: node tests/extras.mjs (FOTOS=pasta salva capturas)
 import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
-import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
+import { chromium, conferir, foto, novaPagina, fixarProvaPortugues, parou, encerrar } from './ajudantes/teste.mjs';
 
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
 
@@ -13,6 +13,7 @@ const erros = [];
 async function pagina(quando) {
   const p = await novaPagina(nav, erros);
   await p.clock.install({ time: new Date(quando) });
+  await fixarProvaPortugues(p);
   return p;
 }
 const url = (h) => `${srv.url}/app-aluna/?previa=0#${h}`;
