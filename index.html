@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Revisão LP 8º Ano</title>
-<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 51 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
+<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 62 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -284,7 +284,18 @@ const Q=[
  {s:3,p:'Em "<u>Saindo</u> de casa, ela viu o carteiro", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:0,f:'A terminação "-ndo" indica o gerúndio, que mostra uma ação em andamento.'},
  {s:3,p:'Qual das palavras abaixo é um particípio?',o:['Escolhido','Escolher','Escolhendo','Escolhia'],c:0,f:'"Escolhido" termina em -ido: é particípio regular. "Escolher" é infinitivo, "escolhendo" é gerúndio e "escolhia" é uma forma conjugada.'},
  {s:3,p:'Qual opção traz os dois particípios do verbo abundante "gastar"?',o:['gastado e gasto','gastado e gastido','gasto e gastando','gastar e gastado'],c:0,f:'Verbos abundantes têm dois particípios: o regular (gastado) e o irregular (gasto).'},
- {s:3,p:'Complete pela regra tradicional: "Ela tinha ______ todo o dinheiro." (gastar)',o:['gastado','gasto','gastando','gastar'],c:0,f:'Com os auxiliares ter e haver, a regra tradicional pede o particípio regular: "tinha gastado". Com ser e estar, o irregular: "foi gasto".'}
+ {s:3,p:'Complete pela regra tradicional: "Ela tinha ______ todo o dinheiro." (gastar)',o:['gastado','gasto','gastando','gastar'],c:0,f:'Com os auxiliares ter e haver, a regra tradicional pede o particípio regular: "tinha gastado". Com ser e estar, o irregular: "foi gasto".'},
+ {s:1,t:'vf',p:'Verdadeiro ou falso? Em uma receita, o modo de preparo costuma vir organizado em passos.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Os passos mostram o que fazer em cada etapa, na ordem certa.'},
+ {s:1,t:'vf',p:'Verdadeiro ou falso? Textos instrucionais usam linguagem poética e cheia de enfeites para emocionar o leitor.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Eles usam linguagem clara e objetiva, para o leitor entender e seguir cada instrução.'},
+ {s:1,t:'vf',p:'Verdadeiro ou falso? A frase "Leia o manual antes de usar o aparelho" é uma instrução.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. O verbo "leia" está no imperativo e orienta o leitor a agir.'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? O pretérito mais-que-perfeito indica uma ação que vai acontecer no futuro.',o:['Verdadeiro','Falso'],c:1,f:'Falso. O mais-que-perfeito indica uma ação passada anterior a outra também passada, como em "o filme já começara".'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? "Estudemos" (nós) é uma forma do imperativo afirmativo, vinda do presente do subjuntivo.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. No imperativo afirmativo, "nós" vem do presente do subjuntivo: (que nós) estudemos.'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? No imperativo afirmativo, a forma de "tu" vem do presente do subjuntivo.',o:['Verdadeiro','Falso'],c:1,f:'Falso. A forma de "tu" vem do presente do indicativo sem o -s: tu estudas → estuda.'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? O pretérito perfeito do indicativo expressa uma ação concluída no passado, como em "Eles <u>conversaram</u>".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. "Conversaram" indica uma ação que já terminou.'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? Em "<u>Chegar</u> cedo é bom", o verbo destacado está no futuro do subjuntivo.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Aqui "chegar" é infinitivo (forma nominal), e funciona como sujeito da frase. O futuro do subjuntivo aparece em "quando você chegar".'},
+ {s:3,t:'vf',p:'Verdadeiro ou falso? Em "Estou <u>estudando</u>", a palavra destacada é um gerúndio.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Termina em -ndo e indica ação em andamento.'},
+ {s:3,t:'vf',p:'Verdadeiro ou falso? O particípio do verbo "escrever" é "escrevido".',o:['Verdadeiro','Falso'],c:1,f:'Falso. O particípio de "escrever" é "escrito". A forma "escrevido" não existe na norma.'},
+ {s:3,t:'vf',p:'Verdadeiro ou falso? Com os auxiliares ser e estar, a regra tradicional pede o particípio irregular dos verbos abundantes, como em "A conta foi <u>paga</u>".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Com ser e estar: "foi paga", "está aceito". Com ter e haver: "tinha pagado", "havia aceitado".'}
 ];
 Q.sort((a,b)=>a.s-b.s);
 const L='abcd';
