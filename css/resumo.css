@@ -16,3 +16,5 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
 .dica{background:var(--amarelo-claro);border:2px solid var(--amarelo-borda);color:var(--texto);padding:.55rem .8rem;border-radius:12px;font-size:.92rem}
 .dica b{color:var(--amarelo-texto)}
 [hidden]{display:none!important}
+
+.nq{white-space:nowrap}
