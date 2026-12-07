@@ -3,12 +3,14 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: e98648d -->
+<!-- ultimo-commit: 2e3511d -->
 
 ## 07/12/2026
 - 🔧 Novas datas (cartaz do dono, 07/12): Matemática 09/12; História e Geografia 15/12; Português (adiada) e Ciências (14/12) sem mudança
 - 🔧 Prova de Português marcada para 10/12 (dono, 07/12); Ciências confirmada em 14/12
 - 📦 `e98648d` Novas datas das provas: Matemática 09/12 e História/Geografia 15/12
+- 📦 `2e3511d` Prova de Português em 10/12
+- 🔧 Simulado: aluna escolhe 10, 15 ou 20 questões
 
 ## 06/12/2026
 - ✅ Resolvido: Corrigir os achados do motor especialista (relatorios/especialista.md): dica que entrega a resposta (ma-medidas-q26); questões repetidas (lp-verbos-q10 = lp-verbos-2conj-q13 = lp-verbos-3conj-q13; lp-verbos-2conj-q21 ~ q01; lp-verbos-3conj-q21 ~ q01; lp-verbos-q04 ~ lp-verbos-1conj-q01; ma-medidas-q37 ~ q17); porque copiado (lp-pronomes-obliquos-q07). Usar corrigir.js; rodar especialista.js depois — Achados do especialista corrigidos com corrigir.js (roteiros/correcoes/especialista-1.json): dica de ma-medidas-q26 não entrega mais o 1 000; repetidas reescritas (lp-verbos-q10 com 'jogar', 2conj-q13 com 'escrever', 2conj-q21 e 3conj-q21 pedem a conjugação de um verbo flexionado na frase, lp-verbos-q04 pede o grupo só da 1ª, ma-medidas-q37 virou a torneira pingando 500 mL/10 min); porques de lp-pronomes-obliquos-q07 diferenciados. Especialista: 0 graves, 25 avisos leves de linguagem.

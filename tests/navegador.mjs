@@ -148,6 +148,7 @@ try {
   conferir(await p.locator('.cartao.simulado-geral').isVisible(), 'início mostra o simulado geral');
   await p.goto(`${srv.url}/app-aluna/#materia/portugues`);
   await p.getByRole('link', { name: /Simulado/ }).click();
+  await p.getByRole('button', { name: '20 questões' }).click();
   for (let n = 0; n < 20; n++) {
     await p.waitForSelector('.area-resposta');
     const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));

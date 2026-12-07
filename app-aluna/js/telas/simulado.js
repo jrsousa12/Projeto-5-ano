@@ -16,12 +16,31 @@ import { ligarSaida } from '../sair-rodada.js';
 import { calar } from '../voz.js';
 import { mostrarCorrecao } from './simulado-correcao.js';
 
-async function prepararSimulado(app, mid, curto) {
-  const volta = `#${curto ? 'simuladocurto' : 'simulado'}/${mid}`;
+export const TAMANHOS_SIMULADO = [10, 15, 20];
+
+// Rodada guardada deste simulado (se a aluna parou no meio), ou null.
+function rodadaSalva(mid, curto) {
   const salva = lerRodada();
-  if (salva && salva.volta === volta && salva.simulado) return salva;
+  return salva && salva.volta === `#${curto ? 'simuladocurto' : 'simulado'}/${mid}` && salva.simulado ? salva : null;
+}
+
+// Pergunta quantas questões; devolve o número escolhido.
+function escolherTamanho(app, mid, cor, voltar) {
+  app.tela.innerHTML = `${cabecalho(`📝 Simulado: ${nomeDoAlvo(mid)}`, voltar, cor)}
+    <section class="pratica simulado" style="--cor:${cor}">
+      ${clauFala('Quantas questões você quer no simulado?', 'pensando', 64)}
+      <div class="escolha-simulado">
+        ${TAMANHOS_SIMULADO.map((n) => `<button class="btn grande" type="button" data-n="${n}">${n} questões</button>`).join('')}
+      </div>
+    </section>`;
+  return new Promise((ok) => app.tela.querySelectorAll('[data-n]')
+    .forEach((b) => b.addEventListener('click', () => ok(Number(b.dataset.n)))));
+}
+
+async function prepararSimulado(app, mid, curto, tamanho) {
+  const volta = `#${curto ? 'simuladocurto' : 'simulado'}/${mid}`;
   const semente = Date.now();
-  const itens = montarSimulado(await gruposDe(assuntosDaProva(mid), semente), curto ? TAMANHO_CURTO : undefined);
+  const itens = montarSimulado(await gruposDe(assuntosDaProva(mid), semente), curto ? TAMANHO_CURTO : tamanho);
   return { volta, titulo: `📝 Simulado${curto ? ' curto' : ''}: ${nomeDoAlvo(mid)}`, simulado: true, curto, mid, itens, i: 0, respostas: [], inicio: Date.now(), semente };
 }
 
@@ -30,7 +49,8 @@ export async function telaSimulado(app, mid = 'geral', curto = false) {
   if (!assuntosDaProva(mid).length || (curto && mid === 'geral')) { location.hash = '#inicio'; return; }
   const cor = mid === 'geral' ? 'var(--revisar)' : `var(--${materia(mid).id})`;
   const voltar = mid === 'geral' ? '#inicio' : curto ? `#vespera/${mid}` : `#materia/${mid}`;
-  const rodada = await prepararSimulado(app, mid, curto);
+  const rodada = rodadaSalva(mid, curto)
+    || await prepararSimulado(app, mid, curto, curto ? 0 : await escolherTamanho(app, mid, cor, voltar));
   const grupos = await gruposDe([...new Set(rodada.itens.map((x) => x.assunto))], rodada.semente);
   const mapa = new Map(grupos.flatMap((g) => g.questoes.map((q) => [q.id, { q, aid: g.aid }])));
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
