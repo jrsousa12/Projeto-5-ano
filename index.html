@@ -7,58 +7,20 @@
 <meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 62 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE: amigável, escolar, a Clau conversa com o aluno.
-   IDEA: uma tela do app "Estude com a Clau" (topo azul-noite, cartões, balão da coruja).
-   PICTURE: o cartão da questão. COLOUR/TYPE: paleta do app (noite, creme, roxo de Português), Nunito.
-   LAYOUT: coluna única até 760px, abas Resumo / Quiz. */
-:root{color-scheme:light;
- --portugues:#7a5cc0;--noite:#2c3b6e;--destaque:#2c3b6e;--fundo:#fbf6ec;--papel:#fff;--linha:#e7dcc7;--texto:#2a2a3a;--suave:#6b6b80;
- --ok:#2e9e62;--ok-fundo:#e5f6ec;--erro:#d9534f;--erro-fundo:#fdecea;--amarelo:#f6c343;--azul-claro:#eef0fa;--roxo-claro:#f3f0fb;--bege:#f3eee3;
- --amarelo-claro:#fff7d6;--amarelo-borda:#f2d675;--amarelo-texto:#8a6d00;
- --s1:#1f9e94;--s2:#2f80d1;--s3:#7a5cc0;
- --raio:18px;--sombra:0 3px 0 rgba(44,59,110,.12),0 6px 18px rgba(44,59,110,.08);
- --fonte:"Nunito","Baloo 2",ui-rounded,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-html[data-tema=escuro]{color-scheme:dark;--noite:#3f55a3;--destaque:#a9b8f0;--fundo:#161a29;--papel:#232a40;--linha:#3a4363;--texto:#eceef7;--suave:#a9adc4;
- --ok:#5cd18f;--ok-fundo:#1d3a2c;--erro:#f07b77;--erro-fundo:#45232a;--azul-claro:#2c3557;--roxo-claro:#2f2a4a;--bege:#2b2f42;
- --amarelo-claro:#3d3520;--amarelo-borda:#8a7330;--amarelo-texto:#f3d77a;--s1:#3cc2b6;--s2:#5ea4ea;--s3:#a58ae6;--sombra:0 3px 0 rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.55 var(--fonte);overflow-x:clip}
-.tela{max-width:760px;margin:0 auto;padding:0 16px 40px}
-button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--destaque);outline-offset:2px;border-radius:6px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cabecalho.css">
+<link rel="stylesheet" href="css/resumo.css">
+<link rel="stylesheet" href="css/quiz.css">
 </head>
 <body>
 <div class="tela">
 
-<style>
-.topo{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:.6rem;margin:0 -16px 1rem;padding:.6rem 16px;background:var(--noite);color:#fff;border-radius:0 0 var(--raio) var(--raio);box-shadow:var(--sombra)}
-.topo svg{width:44px;height:44px;flex:none}
-.topo h1{font-size:1.1rem;margin:0;line-height:1.2;flex:1}
-.topo h1 small{display:block;font-weight:600;font-size:.8rem;opacity:.85}
-.ic{border:0;background:rgba(255,255,255,.18);color:#fff;border-radius:12px;width:44px;height:44px;font-size:1.2rem;cursor:pointer;flex:none}
-.abas{display:flex;gap:6px;background:var(--papel);padding:5px;border-radius:16px;box-shadow:var(--sombra);margin-bottom:1rem}
-.abas button{flex:1;border:0;background:none;padding:.6rem .4rem;border-radius:12px;font-weight:800;color:var(--suave);cursor:pointer;min-height:44px}
-.abas button[aria-selected=true]{background:var(--azul-claro);color:var(--destaque)}
-</style>
 <header class="topo">
   <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
   <h1>Revisão de Língua Portuguesa<small>8º ano · 4ª Avaliação (Volume 4)</small></h1>
   <button class="ic" id="btnTema" aria-label="Alternar modo escuro">🌙</button>
 </header>
 
-<style>
-.cabw{background:var(--papel);border-radius:var(--raio);box-shadow:var(--sombra);margin-bottom:1rem}
-.cabw summary{cursor:pointer;font-weight:800;padding:.7rem 1rem;min-height:44px;color:var(--destaque)}
-.cabw summary span{font-weight:600;color:var(--suave);font-size:.85rem}
-.cab{padding:0 1rem .9rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem .8rem}
-.cab label{font-size:.78rem;font-weight:800;color:var(--suave);display:flex;flex-direction:column;gap:2px}
-.cab input{font:inherit;font-size:16px;font-weight:600;color:var(--texto);background:var(--fundo);border:2px solid var(--linha);border-radius:10px;padding:.45rem .6rem;min-height:44px}
-.cab .largo{grid-column:1/-1}
-@media(max-width:480px){.cab .largo{grid-column:1/-1}}
-</style>
 <details class="cabw" id="cabw" open><summary>🪪 Identificação <span id="cabResumo"></span></summary><section class="cab" aria-label="Identificação">
   <label class="largo">Escola<input id="f-escola" placeholder="Nome da escola" autocomplete="off"></label>
   <label>Turma<input id="f-turma" placeholder="Ex.: 8º ano A" autocomplete="off"></label>
@@ -70,27 +32,6 @@ button{font:inherit;color:inherit}
   <button role="tab" id="t-resumo" aria-controls="v-resumo" data-aba="resumo" aria-selected="true" tabindex="0">📚 Resumo</button>
   <button role="tab" id="t-quiz" aria-controls="v-quiz" data-aba="quiz" aria-selected="false" tabindex="-1">🎯 Quiz</button>
 </nav>
-
-<style>
-.balao{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:1rem}
-.balao svg{width:56px;height:56px;flex:none}
-.balao p{position:relative;margin:0;background:var(--papel);border-radius:var(--raio);padding:.7rem 1rem;box-shadow:var(--sombra);font-weight:600}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
-.chips button{border:2px solid var(--linha);background:var(--papel);border-radius:99px;padding:.4rem .9rem;font-weight:800;font-size:.9rem;cursor:pointer;min-height:40px;color:var(--suave)}
-.chips button[aria-pressed=true]{border-color:var(--c,var(--noite));background:var(--c,var(--noite));color:#fff}
-.cartao{background:var(--papel);border-radius:var(--raio);padding:1rem 1.1rem;box-shadow:var(--sombra);border-left:8px solid var(--c,var(--noite));margin-bottom:1rem}
-.cartao h2{font-size:1.2rem;color:var(--c);margin:0 0 .5rem}
-html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
-.cartao p,.cartao li{font-size:.98rem}
-.cartao ul{padding-left:1.2rem}
-.hl{font-weight:800;color:var(--c)}
-.tab{width:100%;border-collapse:collapse;font-size:.9rem;margin:.5rem 0}
-.tab th,.tab td{border:1px solid var(--linha);padding:6px 8px;text-align:left;vertical-align:top}
-.tab th{background:var(--bege)}
-.dica{background:var(--amarelo-claro);border:2px solid var(--amarelo-borda);color:var(--texto);padding:.55rem .8rem;border-radius:12px;font-size:.92rem}
-.dica b{color:var(--amarelo-texto)}
-[hidden]{display:none!important}
-</style>
 
 <!-- ABA RESUMO -->
 <section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo">
@@ -147,51 +88,6 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
   </article>
 </section>
 
-<style>
-.prog{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;font-size:.85rem;font-weight:800;color:var(--suave)}
-.barra{flex:1;height:12px;background:var(--roxo-claro);border-radius:99px;overflow:hidden}
-.barra span{display:block;height:100%;width:0;background:var(--portugues);border-radius:99px;transition:width .4s}
-.q .num{font-size:.8rem;font-weight:800;color:var(--suave);margin:0 0 .3rem}
-.q .enun{font-weight:800;font-size:1.05rem;margin:0 0 .8rem}
-.ops{display:flex;flex-direction:column;gap:8px}
-.ops button{text-align:left;background:var(--papel);border:2px solid var(--linha);border-radius:14px;padding:.7rem .9rem;min-height:48px;font-size:.98rem;font-weight:600;cursor:pointer;transition:transform .08s}
-.ops button:hover:not(:disabled){border-color:var(--c)}
-.ops button:active:not(:disabled){transform:translateY(2px)}
-.ops button:disabled{cursor:default}
-.ops .certa{background:var(--ok-fundo);border-color:var(--ok);font-weight:800}
-.ops .errada{background:var(--erro-fundo);border-color:var(--erro)}
-.fb{display:flex;gap:.6rem;align-items:flex-start;margin-top:.9rem;background:var(--bege);border-radius:14px;padding:.7rem .8rem;font-size:.95rem}
-.fb svg{width:40px;height:40px;flex:none}
-.fb b.sim{color:var(--ok)}.fb b.nao{color:var(--erro)}
-.nav{display:flex;gap:8px;justify-content:space-between;margin-top:1rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:14px;padding:.7rem 1.2rem;min-height:48px;font-weight:800;color:#fff;background:var(--noite);cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.18)}
-.btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
-.btn:disabled{opacity:.4;cursor:default}
-.btn.sec{background:var(--papel);color:var(--destaque);border:2px solid var(--linha);box-shadow:none}
-.pontos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:1rem}
-.pontos button{width:34px;height:34px;border-radius:50%;border:2px solid var(--linha);background:var(--papel);font-size:.75rem;font-weight:800;cursor:pointer;color:var(--suave)}
-.pontos .at{border-color:var(--noite);color:var(--destaque)}
-.pontos .ok{background:var(--ok);border-color:var(--ok);color:#fff}
-.pontos .no{background:var(--erro);border-color:var(--erro);color:#fff}
-.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.q .enun:focus{outline:none}
-.fb .btn{min-height:44px;padding:.4rem .9rem;margin-top:.6rem;font-size:.9rem}
-.lig .linha{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border:2px solid var(--linha);border-radius:14px;padding:.5rem .7rem;margin-bottom:8px;font-weight:600}
-.lig .linha>span{flex:1 1 170px}
-.lig .linha small{display:block;font-weight:600;color:var(--suave)}
-.lig select{flex:1 1 200px;font:inherit;font-size:16px;min-height:44px;color:var(--texto);background:var(--fundo);border:2px solid var(--linha);border-radius:10px;padding:.3rem .5rem}
-.lig .linha.certa{background:var(--ok-fundo);border-color:var(--ok)}
-.lig .linha.errada{background:var(--erro-fundo);border-color:var(--erro)}
-.aviso{margin:.2rem 0 .6rem;color:var(--erro);font-weight:700;font-size:.9rem}
-.res{text-align:center}
-.res svg{width:96px;height:96px}
-.res .nota{font-size:clamp(2.2rem,9vw,3rem);font-weight:800;color:var(--destaque);margin:0}
-.secres{display:flex;flex-direction:column;gap:8px;text-align:left;margin:1rem 0}
-.secres button{display:flex;justify-content:space-between;gap:10px;align-items:center;border:2px solid var(--linha);background:var(--fundo);border-radius:14px;padding:.6rem .9rem;min-height:48px;font-weight:700;cursor:pointer;text-align:left}
-.secres button.rev{border-color:var(--erro);background:var(--erro-fundo)}
-.secres span:last-child{white-space:nowrap;font-weight:800}
-</style>
-
 <!-- ABA QUIZ -->
 <section id="v-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
   <div class="chips" id="chipsQuiz">
@@ -229,207 +125,8 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
   </symbol>
 </svg>
 
-<script>
-{
-const SEC={1:'Texto Instrucional',2:'Modos e Tempos Verbais',3:'Formas Nominais'};
-const COR={1:'var(--s1)',2:'var(--s2)',3:'var(--s3)'};
-const Q=[
- {s:1,p:'Qual das opções abaixo NÃO é um exemplo de texto instrucional?',o:['Manual de instruções de um celular.','Receita de bolo de cenoura.','Conto de fadas sobre uma princesa.','Guia de montagem de um guarda-roupa.'],c:2,f:'O conto de fadas é um texto narrativo: conta uma história, não ensina o leitor a fazer algo.'},
- {s:1,p:'Em "<u>Misture</u> a farinha e <u>leve</u> ao forno por 30 minutos", os verbos destacados estão em qual modo?',o:['Indicativo','Subjuntivo','Imperativo','Infinitivo'],c:2,f:'"Misture" e "leve" dão instruções ao leitor: é o modo imperativo, típico das receitas. (Infinitivo nem é modo: é forma nominal.)'},
- {s:2,p:'Na frase "Eles <u>venderiam</u> a casa se pudessem", o verbo destacado está em qual tempo e modo?',o:['Futuro do presente do indicativo.','Futuro do pretérito do indicativo.','Pretérito imperfeito do subjuntivo.','Presente do indicativo.'],c:1,f:'"Venderiam" indica uma ação que dependeria de uma condição ("se pudessem"): Futuro do Pretérito do Indicativo.'},
- {s:2,p:'Qual frase expressa uma ação no Pretérito Perfeito do indicativo?',o:['Os alunos viram o filme ontem.','Os alunos viam o filme sempre.','Os alunos verão o filme amanhã.'],c:0,f:'"Viram" (verbo ver) indica uma ação concluída no passado.'},
- {s:2,p:'Em "Quando eu era criança, <u>brincava</u> na rua todos os dias", o verbo destacado está no:',o:['Pretérito perfeito do indicativo','Pretérito imperfeito do indicativo','Pretérito mais-que-perfeito do indicativo','Presente do subjuntivo'],c:1,f:'"Brincava" mostra uma ação habitual, repetida no passado: Pretérito Imperfeito do Indicativo.'},
- {s:2,p:'Em "Quando chegamos ao cinema, o filme já <u>começara</u>", o verbo destacado está no:',o:['Pretérito perfeito do indicativo','Futuro do pretérito do indicativo','Pretérito mais-que-perfeito do indicativo','Pretérito imperfeito do subjuntivo'],c:2,f:'O filme começou ANTES de chegarmos (outra ação passada): Pretérito Mais-que-perfeito. Equivale a "tinha começado".'},
- {s:2,p:'Em "Amanhã eles <u>conversarão</u> com a diretora", o verbo está no:',o:['Futuro do presente do indicativo','Futuro do pretérito do indicativo','Pretérito perfeito do indicativo','Futuro do subjuntivo'],c:0,f:'"Conversarão" indica uma ação que vai acontecer (amanhã): Futuro do Presente do Indicativo.'},
- {s:2,p:'Em "Espero que você <u>estude</u> para a prova", o verbo destacado está no:',o:['Presente do indicativo','Presente do subjuntivo','Imperativo afirmativo','Futuro do subjuntivo'],c:1,f:'Depois de "espero que", o verbo expressa desejo: Presente do Subjuntivo.'},
- {s:2,p:'Em "Se eu <u>tivesse</u> tempo, viajaria", o verbo destacado está no:',o:['Pretérito imperfeito do indicativo','Futuro do pretérito do indicativo','Pretérito imperfeito do subjuntivo','Presente do subjuntivo'],c:2,f:'"Se eu tivesse" expressa uma hipótese: Pretérito Imperfeito do Subjuntivo. ("Viajaria" é que está no futuro do pretérito.)'},
- {s:2,p:'Em "Quando você <u>chegar</u>, me avise", o verbo destacado está no:',o:['Infinitivo (forma nominal)','Futuro do subjuntivo','Futuro do presente do indicativo','Presente do subjuntivo'],c:1,f:'Parece infinitivo, mas vem depois de "quando" e indica algo incerto no futuro: Futuro do Subjuntivo (quando eu chegar, quando nós chegarmos…).'},
- {s:2,p:'"<u>Não corra</u> no corredor!" O verbo está no imperativo negativo. De onde vem essa forma?',o:['Do presente do indicativo sem o -s','Do presente do subjuntivo','Do pretérito perfeito do indicativo','Do infinitivo'],c:1,f:'O imperativo negativo é formado inteiro pelo presente do subjuntivo: (que você) corra → não corra.'},
- {s:2,p:'Qual modo verbal expressa certeza, um fato real?',o:['Indicativo','Subjuntivo','Imperativo'],c:0,f:'O indicativo expressa certeza. O subjuntivo expressa dúvida, desejo ou hipótese; o imperativo, ordem ou pedido.'},
- {s:3,p:'Na frase "Estou <u>estudando</u> muito para a prova", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:1,f:'A terminação "-ndo" indica o Gerúndio, uma ação em andamento.'},
- {s:3,p:'Em "<u>Estudar</u> todos os dias faz diferença", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:0,f:'Termina em "-r": é Infinitivo. Aqui ele funciona como substantivo (sujeito da frase).'},
- {s:3,p:'Qual das opções abaixo apresenta um verbo no Particípio Irregular?',o:['Amarrado','Comido','Pago','Cantando'],c:2,f:'"Pago" é o particípio irregular de "pagar", um verbo abundante (também tem a forma regular "pagado"). "Amarrado" e "comido" são regulares; "cantando" é gerúndio.'},
- {s:3,p:'Complete pela regra tradicional: "A conta já foi ______ pelo cliente." (pagar)',o:['pagado','pago','pagando','pagar'],c:1,f:'Com os auxiliares ser e estar, usa-se o particípio irregular: "foi paga". Com ter e haver, o regular: "tinha pagado".'},
- {s:3,p:'Complete: "O aluno tinha ______ a redação." (escrever)',o:['escrevido','escrito','escrevendo','escrever'],c:1,f:'"Escrever" só tem particípio irregular: "escrito". A forma "escrevido" não existe na norma.'},
- {s:1,p:'Qual característica é típica de um texto instrucional?',o:['Verbos no imperativo e passos organizados.','Personagens vivendo uma grande aventura.','Versos com rimas e estrofes.','Opinião do autor sobre um assunto.'],c:0,f:'Textos instrucionais orientam o leitor: usam verbos no imperativo ("misture", "aperte") e organizam as etapas em passos ou tópicos.'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? Um conto de fadas é um exemplo de texto instrucional.',o:['Verdadeiro','Falso'],c:1,f:'Falso. O conto de fadas é narrativo: conta uma história. Texto instrucional ensina ou orienta a fazer algo, como receitas e manuais.'},
- {s:1,p:'Complete: "A linguagem de um manual de instruções deve ser ______ e objetiva."',o:['clara','enfeitada','misteriosa','poética'],c:0,f:'Quem segue instruções precisa entender cada passo sem dúvida: por isso a linguagem é clara e objetiva.'},
- {s:2,p:'"<u>Estuda</u> com atenção!" (dito a uma pessoa, tratada por "tu"). De onde vem o imperativo afirmativo de "tu"?',o:['Do presente do indicativo, sem o -s final.','Do presente do subjuntivo.','Do pretérito perfeito do indicativo.','Do futuro do subjuntivo.'],c:0,f:'No imperativo afirmativo, "tu" e "vós" vêm do presente do indicativo sem o -s (tu estudas → estuda). As demais pessoas vêm do presente do subjuntivo.'},
- {s:2,t:'lig',p:'Escolha o tempo e o modo de cada verbo destacado.',it:[['Eles <u>conversarão</u> amanhã.',0],['Nós <u>escrevíamos</u> cartas.',1],['Eles <u>venderiam</u> a casa se pudessem.',2],['Quando eu <u>estudar</u>, eu passo.',3]],o:['Futuro do presente','Pretérito imperfeito','Futuro do pretérito','Futuro do subjuntivo'],f:'Conversarão = futuro do presente; escrevíamos = pretérito imperfeito (hábito no passado); venderiam = futuro do pretérito (depende de uma condição); "quando eu estudar" = futuro do subjuntivo.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? O modo imperativo não tem a pessoa "eu".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. O imperativo expressa ordem, pedido ou instrução dirigida a outra pessoa; por isso não existe "eu".'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? O modo subjuntivo expressa certeza, um fato real.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Quem expressa certeza é o indicativo. O subjuntivo expressa dúvida, desejo ou hipótese.'},
- {s:3,p:'Complete: "O livro foi ______ pelo aluno." (abrir)',o:['aberto','abrido','abrindo','abrir'],c:0,f:'"Abrir" tem particípio irregular: "aberto". Com ser e estar, "foi aberto". A forma "abrido" não existe.'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? "Feito" é um particípio irregular.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. "Feito" (de fazer) não termina em -ado/-ido, por isso é irregular. Outros: escrito, aberto, visto, dito.'},
- {s:3,t:'lig',p:'Identifique a forma nominal de cada verbo destacado.',it:[['Eu gosto de <u>cantar</u>.',0],['Ela saiu <u>cantando</u>.',1],['A música foi <u>cantada</u>.',2]],o:['Infinitivo','Gerúndio','Particípio'],f:'-r = infinitivo; -ndo = gerúndio; -ado/-ido = particípio (aqui, "cantada" concorda com "música").'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? Em um texto instrucional, os verbos aparecem principalmente no pretérito perfeito.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Os verbos ficam principalmente no imperativo ("misture", "aperte"), porque o texto orienta o leitor a fazer algo.'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? Manuais de instruções e regras de jogos são textos instrucionais.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Os dois orientam o leitor sobre como fazer ou como agir.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? Em "Quando eu <u>estudar</u>, passo no teste", o verbo está no futuro do subjuntivo.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Depois de "quando", o verbo indica algo incerto no futuro: futuro do subjuntivo.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? Em "Eles <u>venderiam</u> a casa", o verbo está no pretérito perfeito do indicativo.',o:['Verdadeiro','Falso'],c:1,f:'Falso. "Venderiam" está no futuro do pretérito do indicativo (ação que dependeria de uma condição). O pretérito perfeito seria "venderam".'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? No imperativo negativo, todas as pessoas vêm do presente do subjuntivo.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Exemplo: (que você) corra → "não corra"; (que tu) corras → "não corras".'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? Em "Nós <u>escrevíamos</u> cartas", o verbo indica uma ação concluída em um momento exato do passado.',o:['Verdadeiro','Falso'],c:1,f:'Falso. "Escrevíamos" é pretérito imperfeito: indica ação habitual ou contínua no passado. A ação concluída seria "escrevemos".'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? O gerúndio termina em -ado ou -ido.',o:['Verdadeiro','Falso'],c:1,f:'Falso. O gerúndio termina em -ndo (cantando, saindo). Terminar em -ado/-ido é característica do particípio regular.'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? "Pago" é o particípio irregular do verbo "pagar".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. "Pagar" é verbo abundante: tem o particípio regular "pagado" e o irregular "pago".'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? O infinitivo pode funcionar como substantivo, como em "<u>Estudar</u> é importante".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Aqui "estudar" é o sujeito da frase, função típica de substantivo.'},
- {s:1,t:'lig',p:'Escolha o tipo de cada texto.',it:[['Misture os ingredientes e leve ao forno por 30 minutos.',0],['Era uma vez uma princesa que vivia em um castelo.',1],['Eu acho que todos deveriam ler mais livros.',2],['Para montar, encaixe a peça A na peça B.',0]],o:['Texto instrucional','Texto narrativo','Texto de opinião'],f:'Os trechos 1 e 4 dão ordens passo a passo (instrucional). O 2 conta uma história (narrativo). O 3 apresenta um ponto de vista (opinião).'},
- {s:2,t:'lig',p:'Escolha o modo de cada frase.',it:[['<u>Espero</u> que você estude.',1],['Eu <u>estudo</u> todos os dias.',0],['<u>Estude</u> para a prova!',2],['Eles <u>saíram</u> cedo.',0]],o:['Indicativo','Subjuntivo','Imperativo'],f:'"Espero que você estude" expressa desejo (subjuntivo); "estudo" e "saíram" afirmam fatos (indicativo); "Estude para a prova!" é uma ordem (imperativo).'},
- {s:2,t:'lig',p:'Escolha o tempo do passado de cada verbo destacado.',it:[['Os alunos <u>viram</u> o filme ontem.',0],['Quando chegamos, o filme já <u>começara</u>.',2],['Eu <u>brincava</u> na rua todos os dias.',1]],o:['Pretérito perfeito','Pretérito imperfeito','Pretérito mais-que-perfeito'],f:'Viram = ação concluída (perfeito); começara = passado anterior a outro passado (mais-que-perfeito); brincava = hábito no passado (imperfeito).'},
- {s:3,t:'lig',p:'Escolha se cada particípio é regular ou irregular.',it:[['<u>cantado</u>',0],['<u>escrito</u>',1],['<u>comido</u>',0],['<u>aberto</u>',1]],o:['Particípio regular','Particípio irregular'],f:'Cantado e comido terminam em -ado/-ido (regulares). Escrito e aberto são irregulares.'},
- {s:1,p:'Qual das frases abaixo é uma instrução?',o:['Corte a cebola em cubinhos.','A cebola é um legume muito usado.','Ontem eu cortei a cebola.','Talvez a cebola esteja fresca.'],c:0,f:'Só a primeira orienta o leitor a fazer algo, com o verbo "corte" no imperativo. As outras informam, contam ou expressam dúvida.'},
- {s:1,p:'Para que serve a lista de materiais em um texto instrucional?',o:['Mostrar o que será preciso ter antes de começar.','Contar a história de quem inventou o produto.','Dar a opinião do autor sobre o resultado.','Enfeitar o texto com figuras de linguagem.'],c:0,f:'A lista de materiais (ou ingredientes) diz o que o leitor precisa separar antes de seguir os passos.'},
- {s:1,p:'Em um texto instrucional, por que os passos costumam ser numerados ou colocados em tópicos?',o:['Para o leitor seguir cada etapa na ordem certa.','Para o texto ficar mais longo e detalhado.','Para esconder o objetivo principal do texto.','Para dar mais emoção à história contada.'],c:0,f:'A organização em passos ou tópicos deixa claro o que fazer primeiro, depois e por último.'},
- {s:2,p:'Em "Se eu <u>fosse</u> você, estudaria mais", o verbo destacado está no:',o:['Pretérito imperfeito do subjuntivo','Pretérito imperfeito do indicativo','Futuro do pretérito do indicativo','Presente do subjuntivo'],c:0,f:'"Se eu fosse" expressa uma hipótese: pretérito imperfeito do subjuntivo. ("Estudaria" é que está no futuro do pretérito.)'},
- {s:2,p:'Em "Talvez ela <u>venha</u> amanhã", o verbo destacado está no:',o:['Presente do subjuntivo','Presente do indicativo','Futuro do presente do indicativo','Pretérito perfeito do indicativo'],c:0,f:'"Talvez" indica dúvida, e "venha" é presente do subjuntivo. O indicativo expressaria certeza ("ela virá").'},
- {s:2,p:'Qual frase está no futuro do pretérito do indicativo?',o:['Eu viajaria se tivesse dinheiro.','Eu viajarei amanhã.','Eu viajei ontem.','Eu viajava todo verão.'],c:0,f:'"Viajaria" indica uma ação que dependeria de uma condição. "Viajarei" é futuro do presente, "viajei" é pretérito perfeito e "viajava" é pretérito imperfeito.'},
- {s:2,p:'Qual é o imperativo negativo correto do verbo "comer" para "você"?',o:['Não coma','Não come','Não comia','Não comer'],c:0,f:'O imperativo negativo vem do presente do subjuntivo: (que você) coma → "não coma".'},
- {s:3,p:'Em "<u>Saindo</u> de casa, ela viu o carteiro", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:0,f:'A terminação "-ndo" indica o gerúndio, que mostra uma ação em andamento.'},
- {s:3,p:'Qual das palavras abaixo é um particípio?',o:['Escolhido','Escolher','Escolhendo','Escolhia'],c:0,f:'"Escolhido" termina em -ido: é particípio regular. "Escolher" é infinitivo, "escolhendo" é gerúndio e "escolhia" é uma forma conjugada.'},
- {s:3,p:'Qual opção traz os dois particípios do verbo abundante "gastar"?',o:['gastado e gasto','gastado e gastido','gasto e gastando','gastar e gastado'],c:0,f:'Verbos abundantes têm dois particípios: o regular (gastado) e o irregular (gasto).'},
- {s:3,p:'Complete pela regra tradicional: "Ela tinha ______ todo o dinheiro." (gastar)',o:['gastado','gasto','gastando','gastar'],c:0,f:'Com os auxiliares ter e haver, a regra tradicional pede o particípio regular: "tinha gastado". Com ser e estar, o irregular: "foi gasto".'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? Em uma receita, o modo de preparo costuma vir organizado em passos.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Os passos mostram o que fazer em cada etapa, na ordem certa.'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? Textos instrucionais usam linguagem poética e cheia de enfeites para emocionar o leitor.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Eles usam linguagem clara e objetiva, para o leitor entender e seguir cada instrução.'},
- {s:1,t:'vf',p:'Verdadeiro ou falso? A frase "Leia o manual antes de usar o aparelho" é uma instrução.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. O verbo "leia" está no imperativo e orienta o leitor a agir.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? O pretérito mais-que-perfeito indica uma ação que vai acontecer no futuro.',o:['Verdadeiro','Falso'],c:1,f:'Falso. O mais-que-perfeito indica uma ação passada anterior a outra também passada, como em "o filme já começara".'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? "Estudemos" (nós) é uma forma do imperativo afirmativo, vinda do presente do subjuntivo.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. No imperativo afirmativo, "nós" vem do presente do subjuntivo: (que nós) estudemos.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? No imperativo afirmativo, a forma de "tu" vem do presente do subjuntivo.',o:['Verdadeiro','Falso'],c:1,f:'Falso. A forma de "tu" vem do presente do indicativo sem o -s: tu estudas → estuda.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? O pretérito perfeito do indicativo expressa uma ação concluída no passado, como em "Eles <u>conversaram</u>".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. "Conversaram" indica uma ação que já terminou.'},
- {s:2,t:'vf',p:'Verdadeiro ou falso? Em "<u>Chegar</u> cedo é bom", o verbo destacado está no futuro do subjuntivo.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Aqui "chegar" é infinitivo (forma nominal), e funciona como sujeito da frase. O futuro do subjuntivo aparece em "quando você chegar".'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? Em "Estou <u>estudando</u>", a palavra destacada é um gerúndio.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Termina em -ndo e indica ação em andamento.'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? O particípio do verbo "escrever" é "escrevido".',o:['Verdadeiro','Falso'],c:1,f:'Falso. O particípio de "escrever" é "escrito". A forma "escrevido" não existe na norma.'},
- {s:3,t:'vf',p:'Verdadeiro ou falso? Com os auxiliares ser e estar, a regra tradicional pede o particípio irregular dos verbos abundantes, como em "A conta foi <u>paga</u>".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. Com ser e estar: "foi paga", "está aceito". Com ter e haver: "tinha pagado", "havia aceitado".'}
-];
-Q.sort((a,b)=>a.s-b.s);
-const L='abcd';
-const $=s=>document.querySelector(s);
-const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const guarda={get(k){try{return localStorage.getItem('revlp8-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('revlp8-'+k,v)}catch(e){}}};
-const coruja='<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>';
-
-/* Tema */
-const html=document.documentElement;
-function aplicaTema(t){html.dataset.tema=t;$('#btnTema').textContent=t==='escuro'?'☀️':'🌙'}
-let tema=guarda.get('tema');
-if(!tema){tema=(html.dataset.theme==='dark'||(!html.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches))?'escuro':'claro'}
-aplicaTema(tema);
-$('#btnTema').addEventListener('click',()=>{tema=tema==='escuro'?'claro':'escuro';aplicaTema(tema);guarda.set('tema',tema)});
-
-/* Cabeçalho */
-const CAMPOS=['escola','turma','prof','aluno'];
-function resumoCab(){const a=$('#f-aluno').value.trim(),t=$('#f-turma').value.trim();$('#cabResumo').textContent=[a,t].filter(Boolean).join(' · ')}
-CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);resumoCab()})});
-resumoCab();if($('#f-aluno').value.trim())$('#cabw').open=false;
-
-/* Abas */
-function abrirAba(a){
-  document.querySelectorAll('.abas button').forEach(b=>{const s=b.dataset.aba===a;b.setAttribute('aria-selected',s);b.tabIndex=s?0:-1});
-  ['resumo','quiz'].forEach(v=>$('#v-'+v).hidden=v!==a);
-}
-const abasBt=[...document.querySelectorAll('.abas button')];
-abasBt.forEach(b=>b.addEventListener('click',()=>abrirAba(b.dataset.aba)));
-$('.abas').addEventListener('keydown',e=>{
-  const i=abasBt.indexOf(document.activeElement);if(i<0)return;
-  const n={ArrowRight:(i+1)%abasBt.length,ArrowLeft:(i-1+abasBt.length)%abasBt.length,Home:0,End:abasBt.length-1}[e.key];
-  if(n===undefined)return;e.preventDefault();abasBt[n].focus();abrirAba(abasBt[n].dataset.aba);
-});
-
-function chips(sel,fn){
-  const bs=document.querySelectorAll(sel+' button');
-  bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(+b.dataset.s)}));
-}
-function mostraResumo(s){
-  document.querySelectorAll('[data-res]').forEach(a=>a.hidden=+a.dataset.res!==s);
-  document.querySelectorAll('#chipsResumo button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.s===s));
-}
-chips('#chipsResumo',mostraResumo);
-
-/* Quiz */
-function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-let resp,ordem,filtro=0,lista,pos;
-const CH='quiz2';
-function salva(){guarda.set(CH,JSON.stringify({n:Q.length,resp,ordem}))}
-function carrega(){
-  try{const d=JSON.parse(guarda.get(CH));
-    if(d&&d.n===Q.length&&Array.isArray(d.resp)&&d.resp.length===Q.length&&d.resp.every(r=>r===null||typeof r==='object')&&Array.isArray(d.ordem)&&d.ordem.every((o,i)=>Array.isArray(o)&&o.length===Q[i].o.length)){resp=d.resp;ordem=d.ordem;return true}
-  }catch(e){}
-  return false;
-}
-function novoQuiz(zerar){
-  if(zerar||!carrega()){resp=Q.map(()=>null);ordem=Q.map(q=>q.t==='vf'?q.o.map((_,k)=>k):shuffle(q.o.map((_,k)=>k)))}
-  aplicaFiltro(0);salva();
-}
-function aplicaFiltro(s){
-  filtro=s;
-  document.querySelectorAll('#chipsQuiz button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.s===s));
-  lista=Q.map((q,i)=>i).filter(i=>!s||Q[i].s===s);
-  pos=Math.max(0,lista.findIndex(i=>resp[i]===null));
-  desenha();
-}
-chips('#chipsQuiz',aplicaFiltro);
-
-function opcoes(i,q,r){
-  if(q.t==='lig'){
-    let h='<div class="lig">'+q.it.map((it,j)=>{
-      const e=r?r.esc[j]:'',cl=r?(e===it[1]?'certa':'errada'):'';
-      return '<div class="linha '+cl+'"><span>'+(cl==='certa'?'✓ ':cl==='errada'?'✗ ':'')+it[0]+(cl==='errada'?'<small>Certo: '+q.o[it[1]]+'</small>':'')+'</span><select data-j="'+j+'" aria-label="Escolha para o item '+(j+1)+'"'+(r?' disabled':'')+'><option value="">Escolha…</option>'+
-        ordem[i].map(k=>'<option value="'+k+'"'+(e===k?' selected':'')+'>'+q.o[k]+'</option>').join('')+'</select></div>';
-    }).join('')+'</div>';
-    if(!r)h+='<p class="aviso" id="avLig"></p><button class="btn" id="conferir">Conferir</button>';
-    return h;
-  }
-  return '<div class="ops">'+ordem[i].map((k,j)=>{
-    let cl='',m='';
-    if(r!==null){if(k===q.c){cl='certa';m='✓ '}else if(r.esc===k){cl='errada';m='✗ '}}
-    return '<button data-k="'+k+'" class="'+cl+'"'+(r!==null?' disabled':'')+'>'+m+L[j].toUpperCase()+') '+q.o[k]+'</button>';
-  }).join('')+'</div>';
-}
-function desenha(foco){
-  const feitas=lista.filter(i=>resp[i]!==null).length;
-  $('#barra').style.width=(feitas/lista.length*100)+'%';
-  $('#progTxt').textContent=feitas+'/'+lista.length;
-  $('#pontos').innerHTML=lista.map((i,k)=>'<button data-k="'+k+'" class="'+(k===pos?'at ':'')+(resp[i]===null?'':resp[i].ok?'ok':'no')+'" aria-label="Questão '+(k+1)+(resp[i]===null?'':resp[i].ok?' (certa)':' (errada)')+'"'+(k===pos?' aria-current="true"':'')+'>'+(k+1)+'</button>').join('');
-  if(pos>=lista.length){return resultado()}
-  const i=lista[pos],q=Q[i],r=resp[i];
-  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><p class="num">'+SEC[q.s]+' · Questão '+(pos+1)+' de '+lista.length+'</p><p class="enun" tabindex="-1">'+q.p+'</p>'+opcoes(i,q,r);
-  if(r!==null){h+='<div class="fb">'+coruja+'<div>'+(r.ok?'<b class="sim">Isso aí!</b> ':'<b class="nao">Quase!</b> ')+q.f+(r.ok?'':'<br><button class="btn sec" data-rev="'+q.s+'">📖 Ver no resumo</button>')+'</div></div>'}
-  h+='<div class="nav"><button class="btn sec" id="ant"'+(pos===0?' disabled':'')+'>← Anterior</button><button class="btn" id="prox"'+(r===null?' disabled':'')+'>'+(pos===lista.length-1?'Ver resultado':'Próxima →')+'</button></div></article>';
-  $('#palco').innerHTML=h;
-  const alvo=foco==='prox'?$('#prox'):foco==='enun'?$('.q .enun'):null;
-  if(alvo)alvo.focus({preventScroll:true});
-}
-function anuncia(i){$('#anuncio').textContent=(resp[i].ok?'Correto. ':'Incorreto. ')+Q[i].f.replace(/<[^>]+>/g,'')}
-$('#palco').addEventListener('click',e=>{
-  const b=e.target.closest('button');if(!b)return;
-  if(b.id==='ant'){pos--;return desenha('enun')}
-  if(b.id==='prox'){pos++;return desenha('enun')}
-  if(b.id==='refazer'){novoQuiz(true);return}
-  if(b.dataset.rev){abrirAba('resumo');mostraResumo(+b.dataset.rev);window.scrollTo({top:0,behavior:'smooth'});return}
-  if(b.id==='conferir'){
-    const sel=[...document.querySelectorAll('#palco select')],i=lista[pos],q=Q[i];
-    if(sel.some(s=>!s.value)){$('#avLig').textContent='Escolha uma opção em cada linha.';return}
-    const esc=sel.map(s=>+s.value);
-    resp[i]={ok:esc.every((k,j)=>k===q.it[j][1]),esc};salva();desenha('prox');anuncia(i);return;
-  }
-  if(b.dataset.k!==undefined&&!b.disabled){
-    const i=lista[pos],k=+b.dataset.k;
-    resp[i]={ok:k===Q[i].c,esc:k};salva();desenha('prox');anuncia(i);
-  }
-});
-$('#pontos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pos=+b.dataset.k;desenha('enun')}});
-
-function resultado(){
-  const tot=lista.length,ac=lista.filter(i=>resp[i]&&resp[i].ok).length,pend=lista.filter(i=>resp[i]===null).length;
-  const pct=ac/tot;
-  const nome=($('#f-aluno').value||'').trim().split(' ')[0];
-  const msg=pend?'Ainda faltam '+pend+' questão(ões). Toque nos números para voltar.':pct===1?'Perfeito'+(nome?', '+esc(nome):'')+'! Você está pronto(a) para a avaliação! 🎉':pct>=.7?'Muito bem'+(nome?', '+esc(nome):'')+'! Revise as seções em vermelho.':'Vamos juntos? Revise os resumos marcados e tente de novo.';
-  const secs=[1,2,3].filter(s=>!filtro||s===filtro);
-  $('#palco').innerHTML='<article class="cartao res" style="--c:var(--portugues)">'+coruja+'<p class="nota">'+ac+' / '+tot+'</p><p>'+msg+'</p><div class="secres">'+
-    secs.map(s=>{const idx=lista.filter(i=>Q[i].s===s),a=idx.filter(i=>resp[i]&&resp[i].ok).length,rev=a<idx.length;
-      return '<button data-rev="'+s+'" class="'+(rev?'rev':'')+'"><span>'+(rev?'🔁 Revisar ':'✅ ')+SEC[s]+'</span><span>'+a+' / '+idx.length+'</span></button>'}).join('')+
-    '</div><button class="btn" id="refazer">🔄 Refazer (novas posições)</button></article>';
-}
-
-
-novoQuiz();
-}
-</script>
+<script src="js/questoes.js"></script>
+<script src="js/base.js"></script>
+<script src="js/quiz.js"></script>
 </body>
 </html>
