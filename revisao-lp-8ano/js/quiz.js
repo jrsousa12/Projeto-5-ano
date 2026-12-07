@@ -90,7 +90,7 @@ function resultado(){
   const tot=lista.length,ac=lista.filter(i=>resp[i]&&resp[i].ok).length,pend=lista.filter(i=>resp[i]===null).length;
   const pct=ac/tot;
   const nome=($('#f-aluno').value||'').trim().split(' ')[0];
-  const msg=pend?'Ainda faltam '+pend+' questão(ões). Toque nos números para voltar.':pct===1?'Perfeito'+(nome?', '+esc(nome):'')+'! Você está pronto(a) para a avaliação! 🎉':pct>=.7?'Muito bem'+(nome?', '+esc(nome):'')+'! Revise as seções em vermelho.':'Vamos juntos? Revise os resumos marcados e tente de novo.';
+  const msg=pend?'Ainda faltam '+pend+' questão(ões). Toque nos números para voltar.':pct===1?'Perfeito'+(nome?', '+esc(nome):'')+'! Você está pronto(a) para a avaliação! 🎉':pct>=.7?'Muito bem'+(nome?', '+esc(nome):'')+'! Revise os assuntos em vermelho.':'Vamos juntos? Revise os resumos marcados e tente de novo.';
   const secs=[1,2,3].filter(s=>!filtro||s===filtro);
   $('#palco').innerHTML='<article class="cartao res" style="--c:var(--portugues)">'+coruja+'<p class="nota">'+ac+' / '+tot+'</p><p>'+msg+'</p><div class="secres">'+
     secs.map(s=>{const idx=lista.filter(i=>Q[i].s===s),a=idx.filter(i=>resp[i]&&resp[i].ok).length,rev=a<idx.length;
