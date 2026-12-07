@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Revisão LP 8º Ano</title>
-<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo, Quiz (uma questão por vez, em cartões) e Imprimir (lista de exercícios em duas colunas com gabarito opcional). Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro e cabeçalho com escola, turma, professor e aluno.">
+<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 27 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: amigável, escolar, a Clau conversa com o aluno.
    IDEA: uma tela do app "Estude com a Clau" (topo azul-noite, cartões, balão da coruja).
    PICTURE: o cartão da questão. COLOUR/TYPE: paleta do app (noite, creme, roxo de Português), Nunito.
-   LAYOUT: coluna única até 760px, abas Resumo / Quiz / Imprimir. */
+   LAYOUT: coluna única até 760px, abas Resumo / Quiz. */
 :root{color-scheme:light;
  --portugues:#7a5cc0;--noite:#2c3b6e;--destaque:#2c3b6e;--fundo:#fbf6ec;--papel:#fff;--linha:#e7dcc7;--texto:#2a2a3a;--suave:#6b6b80;
  --ok:#2e9e62;--ok-fundo:#e5f6ec;--erro:#d9534f;--erro-fundo:#fdecea;--amarelo:#f6c343;--azul-claro:#eef0fa;--roxo-claro:#f3f0fb;--bege:#f3eee3;
@@ -66,10 +66,9 @@ button{font:inherit;color:inherit}
   <label class="largo">Aluno(a)<input id="f-aluno" placeholder="Seu nome" autocomplete="off"></label>
 </section></details>
 
-<nav class="abas" role="tablist">
-  <button role="tab" data-aba="resumo" aria-selected="true">📚 Resumo</button>
-  <button role="tab" data-aba="quiz" aria-selected="false">🎯 Quiz</button>
-  <button role="tab" data-aba="imprimir" aria-selected="false">🖨️ Imprimir</button>
+<nav class="abas" role="tablist" aria-label="Seções">
+  <button role="tab" id="t-resumo" aria-controls="v-resumo" data-aba="resumo" aria-selected="true" tabindex="0">📚 Resumo</button>
+  <button role="tab" id="t-quiz" aria-controls="v-quiz" data-aba="quiz" aria-selected="false" tabindex="-1">🎯 Quiz</button>
 </nav>
 
 <style>
@@ -94,7 +93,7 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
 </style>
 
 <!-- ABA RESUMO -->
-<section id="v-resumo">
+<section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo">
   <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. 🦉</p></div>
   <div class="chips" id="chipsResumo">
     <button aria-pressed="true" data-s="1" style="--c:var(--s1)">1. Texto instrucional</button>
@@ -170,10 +169,20 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
 .btn:disabled{opacity:.4;cursor:default}
 .btn.sec{background:var(--papel);color:var(--destaque);border:2px solid var(--linha);box-shadow:none}
 .pontos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:1rem}
-.pontos button{width:30px;height:30px;border-radius:50%;border:2px solid var(--linha);background:var(--papel);font-size:.75rem;font-weight:800;cursor:pointer;color:var(--suave)}
+.pontos button{width:34px;height:34px;border-radius:50%;border:2px solid var(--linha);background:var(--papel);font-size:.75rem;font-weight:800;cursor:pointer;color:var(--suave)}
 .pontos .at{border-color:var(--noite);color:var(--destaque)}
 .pontos .ok{background:var(--ok);border-color:var(--ok);color:#fff}
 .pontos .no{background:var(--erro);border-color:var(--erro);color:#fff}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.q .enun:focus{outline:none}
+.fb .btn{min-height:44px;padding:.4rem .9rem;margin-top:.6rem;font-size:.9rem}
+.lig .linha{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border:2px solid var(--linha);border-radius:14px;padding:.5rem .7rem;margin-bottom:8px;font-weight:600}
+.lig .linha>span{flex:1 1 170px}
+.lig .linha small{display:block;font-weight:600;color:var(--suave)}
+.lig select{flex:1 1 200px;font:inherit;font-size:16px;min-height:44px;color:var(--texto);background:var(--fundo);border:2px solid var(--linha);border-radius:10px;padding:.3rem .5rem}
+.lig .linha.certa{background:var(--ok-fundo);border-color:var(--ok)}
+.lig .linha.errada{background:var(--erro-fundo);border-color:var(--erro)}
+.aviso{margin:.2rem 0 .6rem;color:var(--erro);font-weight:700;font-size:.9rem}
 .res{text-align:center}
 .res svg{width:96px;height:96px}
 .res .nota{font-size:clamp(2.2rem,9vw,3rem);font-weight:800;color:var(--destaque);margin:0}
@@ -184,59 +193,19 @@ html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
 </style>
 
 <!-- ABA QUIZ -->
-<section id="v-quiz" hidden>
+<section id="v-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
   <div class="chips" id="chipsQuiz">
     <button aria-pressed="true" data-s="0">Todas</button>
     <button aria-pressed="false" data-s="1" style="--c:var(--s1)">1. Instrucional</button>
     <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
     <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
   </div>
-  <div class="prog"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/17</span></div>
+  <div class="prog"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/0</span></div>
+  <div id="anuncio" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
   <div id="palco"></div>
   <div class="pontos" id="pontos"></div>
 </section>
 
-<style>
-.imp-aviso{font-size:.9rem;color:var(--suave)}
-.imp-acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:.6rem 0 1rem}
-.imp-acoes label{display:flex;gap:.4rem;align-items:center;font-weight:700;min-height:44px}
-.folha{background:#fff;color:#111;border-radius:8px;box-shadow:var(--sombra);padding:18px;font:10pt/1.35 Arial,Helvetica,sans-serif}
-.folha table.fc{width:100%;border-collapse:collapse;margin-bottom:8px}
-.folha .fc td{border:1px solid #333;padding:4px 6px;font-size:9.5pt}
-.folha .fc .tit{background:var(--noite);color:#fff;font-weight:bold;text-align:center;font-size:11pt}
-.folha h3{text-align:center;text-decoration:underline;font-size:11pt;margin:6px 0 8px}
-.folha .cols{columns:2;column-gap:18px;column-rule:1px solid #999}
-.folha .tema{break-inside:avoid;background:#eee;font-weight:bold;padding:2px 6px;margin:6px 0 4px;font-size:9.5pt}
-.folha .iq{break-inside:avoid;margin-bottom:8px}
-.folha .iq p{margin:0 0 2px}
-.folha .iq ol{margin:0;padding-left:20px;list-style:lower-alpha}
-.folha .gab{margin-top:12px;border-top:1px dashed #666;padding-top:6px;font-size:9pt}
-@media(max-width:560px){.folha .cols{columns:1}}
-</style>
-
-<!-- ABA IMPRIMIR -->
-<section id="v-imprimir" hidden>
-  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Aqui está a lista em formato de folha (A4, duas colunas). O cabeçalho usa os dados preenchidos lá em cima.</p></div>
-  <div class="imp-acoes">
-    <button class="btn" id="btnImprimir">🖨️ Imprimir</button>
-    <label><input type="checkbox" id="chkGab"> Incluir gabarito</label>
-  </div>
-  <p class="imp-aviso" id="impAviso">Se o botão não abrir a impressão (no app do Claude ela fica bloqueada), baixe o arquivo HTML e abra no navegador para imprimir.</p>
-  <div class="folha" id="folha"></div>
-</section>
-
-<style>
-@media print{
-  @page{size:A4;margin:12mm}
-  body{background:#fff}
-  .topo,.cabw,.abas,#v-resumo,#v-quiz,#v-imprimir>.balao,.imp-acoes,.imp-aviso{display:none!important}
-  #v-imprimir{display:block!important}
-  .tela{max-width:none;padding:0}
-  .folha{box-shadow:none;padding:0}
-  .folha .fc .tit{background:#2c3b6e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .folha .cols{columns:2!important}
-}
-</style>
 </div>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -281,8 +250,19 @@ const Q=[
  {s:3,p:'Em "<u>Estudar</u> todos os dias faz diferença", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:0,f:'Termina em "-r": é Infinitivo. Aqui ele funciona como substantivo (sujeito da frase).'},
  {s:3,p:'Qual das opções abaixo apresenta um verbo no Particípio Irregular?',o:['Amarrado','Comido','Pago','Cantando'],c:2,f:'"Pago" é o particípio irregular de "pagar", um verbo abundante (também tem a forma regular "pagado"). "Amarrado" e "comido" são regulares; "cantando" é gerúndio.'},
  {s:3,p:'Complete pela regra tradicional: "A conta já foi ______ pelo cliente." (pagar)',o:['pagado','pago','pagando','pagar'],c:1,f:'Com os auxiliares ser e estar, usa-se o particípio irregular: "foi paga". Com ter e haver, o regular: "tinha pagado".'},
- {s:3,p:'Complete: "O aluno tinha ______ a redação." (escrever)',o:['escrevido','escrito','escrevendo','escrever'],c:1,f:'"Escrever" só tem particípio irregular: "escrito". A forma "escrevido" não existe na norma.'}
+ {s:3,p:'Complete: "O aluno tinha ______ a redação." (escrever)',o:['escrevido','escrito','escrevendo','escrever'],c:1,f:'"Escrever" só tem particípio irregular: "escrito". A forma "escrevido" não existe na norma.'},
+ {s:1,p:'Qual característica é típica de um texto instrucional?',o:['Verbos no imperativo e passos organizados.','Personagens vivendo uma grande aventura.','Versos com rimas e estrofes.','Opinião do autor sobre um assunto.'],c:0,f:'Textos instrucionais orientam o leitor: usam verbos no imperativo ("misture", "aperte") e organizam as etapas em passos ou tópicos.'},
+ {s:1,t:'vf',p:'Verdadeiro ou falso? Um conto de fadas é um exemplo de texto instrucional.',o:['Verdadeiro','Falso'],c:1,f:'Falso. O conto de fadas é narrativo: conta uma história. Texto instrucional ensina ou orienta a fazer algo, como receitas e manuais.'},
+ {s:1,p:'Complete: "A linguagem de um manual de instruções deve ser ______ e objetiva."',o:['clara','enfeitada','misteriosa','poética'],c:0,f:'Quem segue instruções precisa entender cada passo sem dúvida: por isso a linguagem é clara e objetiva.'},
+ {s:2,p:'"<u>Estuda</u> com atenção!" (dito a uma pessoa, tratada por "tu"). De onde vem o imperativo afirmativo de "tu"?',o:['Do presente do indicativo, sem o -s final.','Do presente do subjuntivo.','Do pretérito perfeito do indicativo.','Do futuro do subjuntivo.'],c:0,f:'No imperativo afirmativo, "tu" e "vós" vêm do presente do indicativo sem o -s (tu estudas → estuda). As demais pessoas vêm do presente do subjuntivo.'},
+ {s:2,t:'lig',p:'Escolha o tempo e o modo de cada verbo destacado.',it:[['Eles <u>conversarão</u> amanhã.',0],['Nós <u>escrevíamos</u> cartas.',1],['Eles <u>venderiam</u> a casa se pudessem.',2],['Quando eu <u>estudar</u>, eu passo.',3]],o:['Futuro do presente','Pretérito imperfeito','Futuro do pretérito','Futuro do subjuntivo'],f:'Conversarão = futuro do presente; escrevíamos = pretérito imperfeito (hábito no passado); venderiam = futuro do pretérito (depende de uma condição); "quando eu estudar" = futuro do subjuntivo.'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? O modo imperativo não tem a pessoa "eu".',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. O imperativo expressa ordem, pedido ou instrução dirigida a outra pessoa; por isso não existe "eu".'},
+ {s:2,t:'vf',p:'Verdadeiro ou falso? O modo subjuntivo expressa certeza, um fato real.',o:['Verdadeiro','Falso'],c:1,f:'Falso. Quem expressa certeza é o indicativo. O subjuntivo expressa dúvida, desejo ou hipótese.'},
+ {s:3,p:'Complete: "O livro foi ______ pelo aluno." (abrir)',o:['aberto','abrido','abrindo','abrir'],c:0,f:'"Abrir" tem particípio irregular: "aberto". Com ser e estar, "foi aberto". A forma "abrido" não existe.'},
+ {s:3,t:'vf',p:'Verdadeiro ou falso? "Feito" é um particípio irregular.',o:['Verdadeiro','Falso'],c:0,f:'Verdadeiro. "Feito" (de fazer) não termina em -ado/-ido, por isso é irregular. Outros: escrito, aberto, visto, dito.'},
+ {s:3,t:'lig',p:'Identifique a forma nominal de cada verbo destacado.',it:[['Eu gosto de <u>cantar</u>.',0],['Ela saiu <u>cantando</u>.',1],['A música foi <u>cantada</u>.',2]],o:['Infinitivo','Gerúndio','Particípio'],f:'-r = infinitivo; -ndo = gerúndio; -ado/-ido = particípio (aqui, "cantada" concorda com "música").'}
 ];
+Q.sort((a,b)=>a.s-b.s);
 const L='abcd';
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -300,15 +280,21 @@ $('#btnTema').addEventListener('click',()=>{tema=tema==='escuro'?'claro':'escuro
 /* Cabeçalho */
 const CAMPOS=['escola','turma','prof','aluno'];
 function resumoCab(){const a=$('#f-aluno').value.trim(),t=$('#f-turma').value.trim();$('#cabResumo').textContent=[a,t].filter(Boolean).join(' · ')}
-CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);montaFolha();resumoCab()})});
+CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);resumoCab()})});
 resumoCab();if($('#f-aluno').value.trim())$('#cabw').open=false;
 
 /* Abas */
 function abrirAba(a){
-  document.querySelectorAll('.abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.aba===a));
-  ['resumo','quiz','imprimir'].forEach(v=>$('#v-'+v).hidden=v!==a);
+  document.querySelectorAll('.abas button').forEach(b=>{const s=b.dataset.aba===a;b.setAttribute('aria-selected',s);b.tabIndex=s?0:-1});
+  ['resumo','quiz'].forEach(v=>$('#v-'+v).hidden=v!==a);
 }
-document.querySelectorAll('.abas button').forEach(b=>b.addEventListener('click',()=>abrirAba(b.dataset.aba)));
+const abasBt=[...document.querySelectorAll('.abas button')];
+abasBt.forEach(b=>b.addEventListener('click',()=>abrirAba(b.dataset.aba)));
+$('.abas').addEventListener('keydown',e=>{
+  const i=abasBt.indexOf(document.activeElement);if(i<0)return;
+  const n={ArrowRight:(i+1)%abasBt.length,ArrowLeft:(i-1+abasBt.length)%abasBt.length,Home:0,End:abasBt.length-1}[e.key];
+  if(n===undefined)return;e.preventDefault();abasBt[n].focus();abrirAba(abasBt[n].dataset.aba);
+});
 
 function chips(sel,fn){
   const bs=document.querySelectorAll(sel+' button');
@@ -323,10 +309,17 @@ chips('#chipsResumo',mostraResumo);
 /* Quiz */
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 let resp,ordem,filtro=0,lista,pos;
-function novoQuiz(){
-  resp=Q.map(()=>null);
-  ordem=Q.map(q=>shuffle(q.o.map((_,k)=>k)));
-  aplicaFiltro(0);
+const CH='quiz2';
+function salva(){guarda.set(CH,JSON.stringify({n:Q.length,resp,ordem}))}
+function carrega(){
+  try{const d=JSON.parse(guarda.get(CH));
+    if(d&&d.n===Q.length&&Array.isArray(d.resp)&&d.resp.length===Q.length&&d.resp.every(r=>r===null||typeof r==='object')&&Array.isArray(d.ordem)&&d.ordem.every((o,i)=>Array.isArray(o)&&o.length===Q[i].o.length)){resp=d.resp;ordem=d.ordem;return true}
+  }catch(e){}
+  return false;
+}
+function novoQuiz(zerar){
+  if(zerar||!carrega()){resp=Q.map(()=>null);ordem=Q.map(q=>q.t==='vf'?q.o.map((_,k)=>k):shuffle(q.o.map((_,k)=>k)))}
+  aplicaFiltro(0);salva();
 }
 function aplicaFiltro(s){
   filtro=s;
@@ -337,35 +330,55 @@ function aplicaFiltro(s){
 }
 chips('#chipsQuiz',aplicaFiltro);
 
-function desenha(){
-  const feitas=resp.filter(v=>v!==null).length;
-  $('#barra').style.width=(feitas/Q.length*100)+'%';
-  $('#progTxt').textContent=feitas+'/'+Q.length;
-  $('#pontos').innerHTML=lista.map((i,k)=>'<button data-k="'+k+'" class="'+(k===pos?'at ':'')+(resp[i]===null?'':resp[i].ok?'ok':'no')+'" aria-label="Questão '+(k+1)+'">'+(k+1)+'</button>').join('');
+function opcoes(i,q,r){
+  if(q.t==='lig'){
+    let h='<div class="lig">'+q.it.map((it,j)=>{
+      const e=r?r.esc[j]:'',cl=r?(e===it[1]?'certa':'errada'):'';
+      return '<div class="linha '+cl+'"><span>'+(cl==='certa'?'✓ ':cl==='errada'?'✗ ':'')+it[0]+(cl==='errada'?'<small>Certo: '+q.o[it[1]]+'</small>':'')+'</span><select data-j="'+j+'" aria-label="Escolha para o item '+(j+1)+'"'+(r?' disabled':'')+'><option value="">Escolha…</option>'+
+        ordem[i].map(k=>'<option value="'+k+'"'+(e===k?' selected':'')+'>'+q.o[k]+'</option>').join('')+'</select></div>';
+    }).join('')+'</div>';
+    if(!r)h+='<p class="aviso" id="avLig"></p><button class="btn" id="conferir">Conferir</button>';
+    return h;
+  }
+  return '<div class="ops">'+ordem[i].map((k,j)=>{
+    let cl='',m='';
+    if(r!==null){if(k===q.c){cl='certa';m='✓ '}else if(r.esc===k){cl='errada';m='✗ '}}
+    return '<button data-k="'+k+'" class="'+cl+'"'+(r!==null?' disabled':'')+'>'+m+L[j].toUpperCase()+') '+q.o[k]+'</button>';
+  }).join('')+'</div>';
+}
+function desenha(foco){
+  const feitas=lista.filter(i=>resp[i]!==null).length;
+  $('#barra').style.width=(feitas/lista.length*100)+'%';
+  $('#progTxt').textContent=feitas+'/'+lista.length;
+  $('#pontos').innerHTML=lista.map((i,k)=>'<button data-k="'+k+'" class="'+(k===pos?'at ':'')+(resp[i]===null?'':resp[i].ok?'ok':'no')+'" aria-label="Questão '+(k+1)+(resp[i]===null?'':resp[i].ok?' (certa)':' (errada)')+'"'+(k===pos?' aria-current="true"':'')+'>'+(k+1)+'</button>').join('');
   if(pos>=lista.length){return resultado()}
   const i=lista[pos],q=Q[i],r=resp[i];
-  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><p class="num">'+SEC[q.s]+' · Questão '+(pos+1)+' de '+lista.length+'</p><p class="enun">'+q.p+'</p><div class="ops">';
-  h+=ordem[i].map((k,j)=>{
-    let cl='';
-    if(r!==null){if(k===q.c)cl='certa';else if(r.esc===k)cl='errada'}
-    return '<button data-k="'+k+'" class="'+cl+'"'+(r!==null?' disabled':'')+'>'+L[j].toUpperCase()+') '+q.o[k]+'</button>';
-  }).join('')+'</div>';
-  if(r!==null){h+='<div class="fb">'+coruja+'<div>'+(r.ok?'<b class="sim">Isso aí!</b> ':'<b class="nao">Quase!</b> ')+q.f+'</div></div>'}
+  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><p class="num">'+SEC[q.s]+' · Questão '+(pos+1)+' de '+lista.length+'</p><p class="enun" tabindex="-1">'+q.p+'</p>'+opcoes(i,q,r);
+  if(r!==null){h+='<div class="fb">'+coruja+'<div>'+(r.ok?'<b class="sim">Isso aí!</b> ':'<b class="nao">Quase!</b> ')+q.f+(r.ok?'':'<br><button class="btn sec" data-rev="'+q.s+'">📖 Ver no resumo</button>')+'</div></div>'}
   h+='<div class="nav"><button class="btn sec" id="ant"'+(pos===0?' disabled':'')+'>← Anterior</button><button class="btn" id="prox"'+(r===null?' disabled':'')+'>'+(pos===lista.length-1?'Ver resultado':'Próxima →')+'</button></div></article>';
   $('#palco').innerHTML=h;
+  const alvo=foco==='prox'?$('#prox'):foco==='enun'?$('.q .enun'):null;
+  if(alvo)alvo.focus({preventScroll:true});
 }
+function anuncia(i){$('#anuncio').textContent=(resp[i].ok?'Correto. ':'Incorreto. ')+Q[i].f.replace(/<[^>]+>/g,'')}
 $('#palco').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
-  if(b.id==='ant'){pos--;return desenha()}
-  if(b.id==='prox'){pos++;return desenha()}
-  if(b.id==='refazer'){novoQuiz();return}
+  if(b.id==='ant'){pos--;return desenha('enun')}
+  if(b.id==='prox'){pos++;return desenha('enun')}
+  if(b.id==='refazer'){novoQuiz(true);return}
   if(b.dataset.rev){abrirAba('resumo');mostraResumo(+b.dataset.rev);window.scrollTo({top:0,behavior:'smooth'});return}
+  if(b.id==='conferir'){
+    const sel=[...document.querySelectorAll('#palco select')],i=lista[pos],q=Q[i];
+    if(sel.some(s=>!s.value)){$('#avLig').textContent='Escolha uma opção em cada linha.';return}
+    const esc=sel.map(s=>+s.value);
+    resp[i]={ok:esc.every((k,j)=>k===q.it[j][1]),esc};salva();desenha('prox');anuncia(i);return;
+  }
   if(b.dataset.k!==undefined&&!b.disabled){
     const i=lista[pos],k=+b.dataset.k;
-    resp[i]={ok:k===Q[i].c,esc:k};desenha();
+    resp[i]={ok:k===Q[i].c,esc:k};salva();desenha('prox');anuncia(i);
   }
 });
-$('#pontos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pos=+b.dataset.k;desenha()}});
+$('#pontos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pos=+b.dataset.k;desenha('enun')}});
 
 function resultado(){
   const tot=lista.length,ac=lista.filter(i=>resp[i]&&resp[i].ok).length,pend=lista.filter(i=>resp[i]===null).length;
@@ -379,28 +392,8 @@ function resultado(){
     '</div><button class="btn" id="refazer">🔄 Refazer (novas posições)</button></article>';
 }
 
-/* Folha para imprimir */
-function montaFolha(){
-  const v=k=>esc($('#f-'+k).value.trim());
-  const hoje=new Date();const data=String(hoje.getDate()).padStart(2,'0')+'/'+String(hoje.getMonth()+1).padStart(2,'0')+'/'+hoje.getFullYear();
-  let h='<table class="fc"><tr><td class="tit" colspan="3">'+(v('escola')||'ESCOLA: ______________________')+'</td></tr>'+
-    '<tr><td>PROFESSOR(A): '+(v('prof')||'')+'</td><td>TURMA: '+(v('turma')||'')+'</td><td>DATA: '+data+'</td></tr>'+
-    '<tr><td colspan="2">ALUNO(A): '+(v('aluno')||'')+'</td><td>LÍNGUA PORTUGUESA – 8º ANO</td></tr></table>'+
-    '<h3>REVISÃO – 4ª AVALIAÇÃO</h3><div class="cols">';
-  let n=0,sAt=0;
-  Q.forEach(q=>{
-    if(q.s!==sAt){sAt=q.s;h+='<div class="tema">'+sAt+'. '+SEC[sAt].toUpperCase()+'</div>'}
-    n++;h+='<div class="iq"><p><b>'+n+'.</b> '+q.p+'</p><ol>'+q.o.map(o=>'<li>'+o+'</li>').join('')+'</ol></div>';
-  });
-  h+='</div>';
-  if($('#chkGab').checked){h+='<div class="gab"><b>GABARITO:</b> '+Q.map((q,i)=>(i+1)+'-'+L[q.c]).join(' · ')+'</div>'}
-  $('#folha').innerHTML=h;
-}
-$('#chkGab').addEventListener('change',montaFolha);
-$('#btnImprimir').addEventListener('click',()=>{abrirAba('imprimir');try{window.print()}catch(e){$('#impAviso').style.fontWeight='800'}});
 
 novoQuiz();
-montaFolha();
 }
 </script>
 </body>
