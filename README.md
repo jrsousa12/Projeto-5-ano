@@ -1,4 +1,4 @@
-# Revisão de Língua Portuguesa – 8º ano
+# Revisão de Língua Portuguesa – 6º ano
 
 App temporário de revisão (Resumo + Quiz). Abra o `index.html` no navegador; não precisa de servidor nem de instalação.
 
