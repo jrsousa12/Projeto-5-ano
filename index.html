@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revisão LP 8º Ano</title>
+<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo, Quiz (uma questão por vez, em cartões) e Imprimir (lista de exercícios em duas colunas com gabarito opcional). Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro e cabeçalho com escola, turma, professor e aluno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: amigável, escolar, a Clau conversa com o aluno.
+   IDEA: uma tela do app "Estude com a Clau" (topo azul-noite, cartões, balão da coruja).
+   PICTURE: o cartão da questão. COLOUR/TYPE: paleta do app (noite, creme, roxo de Português), Nunito.
+   LAYOUT: coluna única até 760px, abas Resumo / Quiz / Imprimir. */
+:root{color-scheme:light;
+ --portugues:#7a5cc0;--noite:#2c3b6e;--destaque:#2c3b6e;--fundo:#fbf6ec;--papel:#fff;--linha:#e7dcc7;--texto:#2a2a3a;--suave:#6b6b80;
+ --ok:#2e9e62;--ok-fundo:#e5f6ec;--erro:#d9534f;--erro-fundo:#fdecea;--amarelo:#f6c343;--azul-claro:#eef0fa;--roxo-claro:#f3f0fb;--bege:#f3eee3;
+ --amarelo-claro:#fff7d6;--amarelo-borda:#f2d675;--amarelo-texto:#8a6d00;
+ --s1:#1f9e94;--s2:#2f80d1;--s3:#7a5cc0;
+ --raio:18px;--sombra:0 3px 0 rgba(44,59,110,.12),0 6px 18px rgba(44,59,110,.08);
+ --fonte:"Nunito","Baloo 2",ui-rounded,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+html[data-tema=escuro]{color-scheme:dark;--noite:#3f55a3;--destaque:#a9b8f0;--fundo:#161a29;--papel:#232a40;--linha:#3a4363;--texto:#eceef7;--suave:#a9adc4;
+ --ok:#5cd18f;--ok-fundo:#1d3a2c;--erro:#f07b77;--erro-fundo:#45232a;--azul-claro:#2c3557;--roxo-claro:#2f2a4a;--bege:#2b2f42;
+ --amarelo-claro:#3d3520;--amarelo-borda:#8a7330;--amarelo-texto:#f3d77a;--s1:#3cc2b6;--s2:#5ea4ea;--s3:#a58ae6;--sombra:0 3px 0 rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.55 var(--fonte);overflow-x:clip}
+.tela{max-width:760px;margin:0 auto;padding:0 16px 40px}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:2px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="tela">
+
+<style>
+.topo{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:.6rem;margin:0 -16px 1rem;padding:.6rem 16px;background:var(--noite);color:#fff;border-radius:0 0 var(--raio) var(--raio);box-shadow:var(--sombra)}
+.topo svg{width:44px;height:44px;flex:none}
+.topo h1{font-size:1.1rem;margin:0;line-height:1.2;flex:1}
+.topo h1 small{display:block;font-weight:600;font-size:.8rem;opacity:.85}
+.ic{border:0;background:rgba(255,255,255,.18);color:#fff;border-radius:12px;width:44px;height:44px;font-size:1.2rem;cursor:pointer;flex:none}
+.abas{display:flex;gap:6px;background:var(--papel);padding:5px;border-radius:16px;box-shadow:var(--sombra);margin-bottom:1rem}
+.abas button{flex:1;border:0;background:none;padding:.6rem .4rem;border-radius:12px;font-weight:800;color:var(--suave);cursor:pointer;min-height:44px}
+.abas button[aria-selected=true]{background:var(--azul-claro);color:var(--destaque)}
+</style>
+<header class="topo">
+  <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
+  <h1>Revisão de Língua Portuguesa<small>8º ano · 4ª Avaliação (Volume 4)</small></h1>
+  <button class="ic" id="btnTema" aria-label="Alternar modo escuro">🌙</button>
+</header>
+
+<style>
+.cabw{background:var(--papel);border-radius:var(--raio);box-shadow:var(--sombra);margin-bottom:1rem}
+.cabw summary{cursor:pointer;font-weight:800;padding:.7rem 1rem;min-height:44px;color:var(--destaque)}
+.cabw summary span{font-weight:600;color:var(--suave);font-size:.85rem}
+.cab{padding:0 1rem .9rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem .8rem}
+.cab label{font-size:.78rem;font-weight:800;color:var(--suave);display:flex;flex-direction:column;gap:2px}
+.cab input{font:inherit;font-size:16px;font-weight:600;color:var(--texto);background:var(--fundo);border:2px solid var(--linha);border-radius:10px;padding:.45rem .6rem;min-height:44px}
+.cab .largo{grid-column:1/-1}
+@media(max-width:480px){.cab .largo{grid-column:1/-1}}
+</style>
+<details class="cabw" id="cabw" open><summary>🪪 Identificação <span id="cabResumo"></span></summary><section class="cab" aria-label="Identificação">
+  <label class="largo">Escola<input id="f-escola" placeholder="Nome da escola" autocomplete="off"></label>
+  <label>Turma<input id="f-turma" placeholder="Ex.: 8º ano A" autocomplete="off"></label>
+  <label>Professor(a)<input id="f-prof" placeholder="Nome do(a) professor(a)" autocomplete="off"></label>
+  <label class="largo">Aluno(a)<input id="f-aluno" placeholder="Seu nome" autocomplete="off"></label>
+</section></details>
+
+<nav class="abas" role="tablist">
+  <button role="tab" data-aba="resumo" aria-selected="true">📚 Resumo</button>
+  <button role="tab" data-aba="quiz" aria-selected="false">🎯 Quiz</button>
+  <button role="tab" data-aba="imprimir" aria-selected="false">🖨️ Imprimir</button>
+</nav>
+
+<style>
+.balao{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:1rem}
+.balao svg{width:56px;height:56px;flex:none}
+.balao p{position:relative;margin:0;background:var(--papel);border-radius:var(--raio);padding:.7rem 1rem;box-shadow:var(--sombra);font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.chips button{border:2px solid var(--linha);background:var(--papel);border-radius:99px;padding:.4rem .9rem;font-weight:800;font-size:.9rem;cursor:pointer;min-height:40px;color:var(--suave)}
+.chips button[aria-pressed=true]{border-color:var(--c,var(--noite));background:var(--c,var(--noite));color:#fff}
+.cartao{background:var(--papel);border-radius:var(--raio);padding:1rem 1.1rem;box-shadow:var(--sombra);border-left:8px solid var(--c,var(--noite));margin-bottom:1rem}
+.cartao h2{font-size:1.2rem;color:var(--c);margin:0 0 .5rem}
+html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
+.cartao p,.cartao li{font-size:.98rem}
+.cartao ul{padding-left:1.2rem}
+.hl{font-weight:800;color:var(--c)}
+.tab{width:100%;border-collapse:collapse;font-size:.9rem;margin:.5rem 0}
+.tab th,.tab td{border:1px solid var(--linha);padding:6px 8px;text-align:left;vertical-align:top}
+.tab th{background:var(--bege)}
+.dica{background:var(--amarelo-claro);border:2px solid var(--amarelo-borda);color:var(--texto);padding:.55rem .8rem;border-radius:12px;font-size:.92rem}
+.dica b{color:var(--amarelo-texto)}
+[hidden]{display:none!important}
+</style>
+
+<!-- ABA RESUMO -->
+<section id="v-resumo">
+  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. 🦉</p></div>
+  <div class="chips" id="chipsResumo">
+    <button aria-pressed="true" data-s="1" style="--c:var(--s1)">1. Texto instrucional</button>
+    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
+    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+  </div>
+
+  <article class="cartao" data-res="1" style="--c:var(--s1)">
+    <h2>📖 Texto Instrucional (Pág. 3)</h2>
+    <p><strong>O que é?</strong> Texto que tem como objetivo <span class="hl">orientar, instruir ou recomendar</span> como realizar algo.</p>
+    <p><strong>Exemplos:</strong> receitas culinárias, manuais de instruções, guias de montagem, regras de jogos.</p>
+    <p><strong>Características:</strong> verbos no <em>modo imperativo</em> (ex.: "Misture", "Corte", "Aperte"), linguagem clara e objetiva, organização em passos ou tópicos, muitas vezes com lista de materiais.</p>
+  </article>
+
+  <article class="cartao" data-res="2" style="--c:var(--s2)" hidden>
+    <h2>⏳ Modos e Tempos Verbais (Pág. 7)</h2>
+    <p><strong>Modo Indicativo:</strong> expressa <span class="hl">certeza</span>, um fato real.</p>
+    <ul>
+      <li><strong>Presente:</strong> ação atual ou habitual (Eu <em>estudo</em>).</li>
+      <li><strong>Pretérito Perfeito:</strong> ação concluída (Eles <em>conversaram</em>, <em>viram</em>).</li>
+      <li><strong>Pretérito Imperfeito:</strong> ação contínua ou habitual no passado (Nós <em>escrevíamos</em>).</li>
+      <li><strong>Pretérito Mais-que-perfeito:</strong> ação passada anterior a outra também passada (Quando cheguei, o filme já <em>começara</em> / já <em>tinha começado</em>).</li>
+      <li><strong>Futuro do Presente:</strong> ação que vai acontecer (Eles <em>conversarão</em>, <em>amarão</em>).</li>
+      <li><strong>Futuro do Pretérito:</strong> ação que dependeria de uma condição (Eles <em>venderiam</em> a casa se pudessem).</li>
+    </ul>
+    <p><strong>Modo Subjuntivo:</strong> expressa <span class="hl">dúvida, desejo ou hipótese</span>.</p>
+    <table class="tab">
+      <tr><th>Tempo</th><th>Pista</th><th>Exemplo</th></tr>
+      <tr><td>Presente</td><td>que…</td><td>Espero que eu <em>estude</em></td></tr>
+      <tr><td>Pretérito Imperfeito</td><td>se…</td><td>Se eu <em>estudasse</em>…</td></tr>
+      <tr><td>Futuro</td><td>quando… / se…</td><td>Quando eu <em>estudar</em>…</td></tr>
+    </table>
+    <p><strong>Modo Imperativo:</strong> expressa <span class="hl">ordem, pedido, conselho ou instrução</span> (o modo do texto instrucional!). Não tem a pessoa "eu".</p>
+    <ul>
+      <li><strong>Afirmativo:</strong> "tu" e "vós" vêm do presente do indicativo sem o <strong>-s</strong> (tu estudas → <em>estuda</em> tu); as demais pessoas vêm do presente do subjuntivo (<em>estude</em> você, <em>estudemos</em> nós).</li>
+      <li><strong>Negativo:</strong> todas as pessoas vêm do presente do subjuntivo, com "não" antes (<em>não estudes</em> tu, <em>não estude</em> você).</li>
+    </ul>
+    <p class="dica"><b>💡 Cuidado:</b> "chegar" pode ser infinitivo ("Chegar cedo é bom") ou futuro do subjuntivo ("Quando você <em>chegar</em>, avise"). Olhe para a frase inteira!</p>
+  </article>
+
+  <article class="cartao" data-res="3" style="--c:var(--s3)" hidden>
+    <h2>📝 Formas Nominais (Pág. 29)</h2>
+    <p>São formas do verbo que não indicam tempo nem pessoa sozinhas e podem funcionar como nomes (substantivo, adjetivo) ou advérbio:</p>
+    <ul>
+      <li><strong>Infinitivo:</strong> termina em <strong>-R</strong> (cantar, aprender, dividir). Pode funcionar como substantivo: "<em>Estudar</em> é importante".</li>
+      <li><strong>Gerúndio:</strong> termina em <strong>-NDO</strong> (cantando, saindo). Indica ação em andamento.</li>
+      <li><strong>Particípio:</strong> regular em <strong>-ADO / -IDO</strong> (cantado, aprendido) ou <em>irregular</em> (feito, escrito, aberto, visto, dito).</li>
+    </ul>
+    <p><strong>Verbos abundantes</strong> têm dois particípios: pagar (pagado / <em>pago</em>), ganhar (ganhado / <em>ganho</em>), gastar (gastado / <em>gasto</em>), aceitar (aceitado / <em>aceito</em>).</p>
+    <p class="dica"><b>💡 Regra tradicional:</b> particípio <strong>regular</strong> com <em>ter</em> e <em>haver</em> ("Ele tinha pagado a conta"); <strong>irregular</strong> com <em>ser</em> e <em>estar</em> ("A conta foi paga"). No dia a dia, "tinha pago" também é muito usado.</p>
+  </article>
+</section>
+
+<style>
+.prog{display:flex;align-items:center;gap:.6rem;margin-bottom:.8rem;font-size:.85rem;font-weight:800;color:var(--suave)}
+.barra{flex:1;height:12px;background:var(--roxo-claro);border-radius:99px;overflow:hidden}
+.barra span{display:block;height:100%;width:0;background:var(--portugues);border-radius:99px;transition:width .4s}
+.q .num{font-size:.8rem;font-weight:800;color:var(--suave);margin:0 0 .3rem}
+.q .enun{font-weight:800;font-size:1.05rem;margin:0 0 .8rem}
+.ops{display:flex;flex-direction:column;gap:8px}
+.ops button{text-align:left;background:var(--papel);border:2px solid var(--linha);border-radius:14px;padding:.7rem .9rem;min-height:48px;font-size:.98rem;font-weight:600;cursor:pointer;transition:transform .08s}
+.ops button:hover:not(:disabled){border-color:var(--c)}
+.ops button:active:not(:disabled){transform:translateY(2px)}
+.ops button:disabled{cursor:default}
+.ops .certa{background:var(--ok-fundo);border-color:var(--ok);font-weight:800}
+.ops .errada{background:var(--erro-fundo);border-color:var(--erro)}
+.fb{display:flex;gap:.6rem;align-items:flex-start;margin-top:.9rem;background:var(--bege);border-radius:14px;padding:.7rem .8rem;font-size:.95rem}
+.fb svg{width:40px;height:40px;flex:none}
+.fb b.sim{color:var(--ok)}.fb b.nao{color:var(--erro)}
+.nav{display:flex;gap:8px;justify-content:space-between;margin-top:1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:14px;padding:.7rem 1.2rem;min-height:48px;font-weight:800;color:#fff;background:var(--noite);cursor:pointer;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn.sec{background:var(--papel);color:var(--destaque);border:2px solid var(--linha);box-shadow:none}
+.pontos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:1rem}
+.pontos button{width:30px;height:30px;border-radius:50%;border:2px solid var(--linha);background:var(--papel);font-size:.75rem;font-weight:800;cursor:pointer;color:var(--suave)}
+.pontos .at{border-color:var(--noite);color:var(--destaque)}
+.pontos .ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.pontos .no{background:var(--erro);border-color:var(--erro);color:#fff}
+.res{text-align:center}
+.res svg{width:96px;height:96px}
+.res .nota{font-size:clamp(2.2rem,9vw,3rem);font-weight:800;color:var(--destaque);margin:0}
+.secres{display:flex;flex-direction:column;gap:8px;text-align:left;margin:1rem 0}
+.secres button{display:flex;justify-content:space-between;gap:10px;align-items:center;border:2px solid var(--linha);background:var(--fundo);border-radius:14px;padding:.6rem .9rem;min-height:48px;font-weight:700;cursor:pointer;text-align:left}
+.secres button.rev{border-color:var(--erro);background:var(--erro-fundo)}
+.secres span:last-child{white-space:nowrap;font-weight:800}
+</style>
+
+<!-- ABA QUIZ -->
+<section id="v-quiz" hidden>
+  <div class="chips" id="chipsQuiz">
+    <button aria-pressed="true" data-s="0">Todas</button>
+    <button aria-pressed="false" data-s="1" style="--c:var(--s1)">1. Instrucional</button>
+    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
+    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+  </div>
+  <div class="prog"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/17</span></div>
+  <div id="palco"></div>
+  <div class="pontos" id="pontos"></div>
+</section>
+
+<style>
+.imp-aviso{font-size:.9rem;color:var(--suave)}
+.imp-acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:.6rem 0 1rem}
+.imp-acoes label{display:flex;gap:.4rem;align-items:center;font-weight:700;min-height:44px}
+.folha{background:#fff;color:#111;border-radius:8px;box-shadow:var(--sombra);padding:18px;font:10pt/1.35 Arial,Helvetica,sans-serif}
+.folha table.fc{width:100%;border-collapse:collapse;margin-bottom:8px}
+.folha .fc td{border:1px solid #333;padding:4px 6px;font-size:9.5pt}
+.folha .fc .tit{background:var(--noite);color:#fff;font-weight:bold;text-align:center;font-size:11pt}
+.folha h3{text-align:center;text-decoration:underline;font-size:11pt;margin:6px 0 8px}
+.folha .cols{columns:2;column-gap:18px;column-rule:1px solid #999}
+.folha .tema{break-inside:avoid;background:#eee;font-weight:bold;padding:2px 6px;margin:6px 0 4px;font-size:9.5pt}
+.folha .iq{break-inside:avoid;margin-bottom:8px}
+.folha .iq p{margin:0 0 2px}
+.folha .iq ol{margin:0;padding-left:20px;list-style:lower-alpha}
+.folha .gab{margin-top:12px;border-top:1px dashed #666;padding-top:6px;font-size:9pt}
+@media(max-width:560px){.folha .cols{columns:1}}
+</style>
+
+<!-- ABA IMPRIMIR -->
+<section id="v-imprimir" hidden>
+  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Aqui está a lista em formato de folha (A4, duas colunas). O cabeçalho usa os dados preenchidos lá em cima.</p></div>
+  <div class="imp-acoes">
+    <button class="btn" id="btnImprimir">🖨️ Imprimir</button>
+    <label><input type="checkbox" id="chkGab"> Incluir gabarito</label>
+  </div>
+  <p class="imp-aviso" id="impAviso">Se o botão não abrir a impressão (no app do Claude ela fica bloqueada), baixe o arquivo HTML e abra no navegador para imprimir.</p>
+  <div class="folha" id="folha"></div>
+</section>
+
+<style>
+@media print{
+  @page{size:A4;margin:12mm}
+  body{background:#fff}
+  .topo,.cabw,.abas,#v-resumo,#v-quiz,#v-imprimir>.balao,.imp-acoes,.imp-aviso{display:none!important}
+  #v-imprimir{display:block!important}
+  .tela{max-width:none;padding:0}
+  .folha{box-shadow:none;padding:0}
+  .folha .fc .tit{background:#2c3b6e!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .folha .cols{columns:2!important}
+}
+</style>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clau" viewBox="0 0 120 120">
+    <path d="M46 104 l-6 12 l12 -5 z M74 104 l6 12 l-12 -5 z" fill="#2c3b6e"/>
+    <path d="M30 32 l5 -22 l14 16 z M90 32 l-5 -22 l-14 16 z" fill="#3d4f8a"/>
+    <path d="M36 26 l2 -9 l6 7 z M84 26 l-2 -9 l-6 7 z" fill="#5468ae"/>
+    <ellipse cx="60" cy="68" rx="39" ry="45" fill="#3d4f8a"/>
+    <path d="M60 24 C34 24 24 44 29 60 C34 72 48 70 60 66 C72 70 86 72 91 60 C96 44 86 24 60 24 z" fill="#5468ae"/>
+    <path d="M52 24 l3 -6 l3 6 M60 22 l3 -7 l3 7 M68 24 l3 -6 l3 6" fill="none" stroke="#222f5c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M25 62 q-12 20 3 44 l5 -7 l3 8 l5 -10 l4 5 q4 -22 -2 -38 z" fill="#2c3b6e" stroke="#222f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M95 62 q12 20 -3 44 l-5 -7 l-3 8 l-5 -10 l-4 5 q-4 -22 2 -38 z" fill="#2c3b6e" stroke="#222f5c" stroke-width="1" stroke-linejoin="round"/>
+    <ellipse cx="60" cy="84" rx="25" ry="26" fill="#f7ead0"/>
+    <path d="M46 74 q4 5 8 0 q4 5 8 0 q4 5 8 0 M42 84 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 M46 94 q4 5 8 0 q4 5 8 0 q4 5 8 0" fill="none" stroke="#d9c39b" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="46" cy="50" r="12.5" fill="#fff" stroke="#222f5c" stroke-width="1.5"/><circle cx="74" cy="50" r="12.5" fill="#fff" stroke="#222f5c" stroke-width="1.5"/>
+    <path d="M40 50 q6 -8 12 0 M68 50 q6 -8 12 0" fill="none" stroke="#1d2340" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="33" cy="64" rx="5" ry="3" fill="#e86aa6" opacity=".35"/><ellipse cx="87" cy="64" rx="5" ry="3" fill="#e86aa6" opacity=".35"/>
+    <path d="M55 60 l5 9 l5 -9 z" fill="#f2a541"/>
+    <path d="M41 112 l3 -8 l4 8 M48 112 l1 -8 l4 8 M65 112 l3 -8 l4 8 M72 112 l1 -8 l4 8" fill="none" stroke="#f2a541" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="#e86aa6"/><circle cx="80" cy="22" r="3" fill="#e86aa6"/>
+  </symbol>
+</svg>
+
+<script>
+{
+const SEC={1:'Texto Instrucional',2:'Modos e Tempos Verbais',3:'Formas Nominais'};
+const COR={1:'var(--s1)',2:'var(--s2)',3:'var(--s3)'};
+const Q=[
+ {s:1,p:'Qual das opções abaixo NÃO é um exemplo de texto instrucional?',o:['Manual de instruções de um celular.','Receita de bolo de cenoura.','Conto de fadas sobre uma princesa.','Guia de montagem de um guarda-roupa.'],c:2,f:'O conto de fadas é um texto narrativo: conta uma história, não ensina o leitor a fazer algo.'},
+ {s:1,p:'Em "<u>Misture</u> a farinha e <u>leve</u> ao forno por 30 minutos", os verbos destacados estão em qual modo?',o:['Indicativo','Subjuntivo','Imperativo','Infinitivo'],c:2,f:'"Misture" e "leve" dão instruções ao leitor: é o modo imperativo, típico das receitas. (Infinitivo nem é modo: é forma nominal.)'},
+ {s:2,p:'Na frase "Eles <u>venderiam</u> a casa se pudessem", o verbo destacado está em qual tempo e modo?',o:['Futuro do presente do indicativo.','Futuro do pretérito do indicativo.','Pretérito imperfeito do subjuntivo.','Presente do indicativo.'],c:1,f:'"Venderiam" indica uma ação que dependeria de uma condição ("se pudessem"): Futuro do Pretérito do Indicativo.'},
+ {s:2,p:'Qual frase expressa uma ação no Pretérito Perfeito do indicativo?',o:['Os alunos viram o filme ontem.','Os alunos viam o filme sempre.','Os alunos verão o filme amanhã.'],c:0,f:'"Viram" (verbo ver) indica uma ação concluída no passado.'},
+ {s:2,p:'Em "Quando eu era criança, <u>brincava</u> na rua todos os dias", o verbo destacado está no:',o:['Pretérito perfeito do indicativo','Pretérito imperfeito do indicativo','Pretérito mais-que-perfeito do indicativo','Presente do subjuntivo'],c:1,f:'"Brincava" mostra uma ação habitual, repetida no passado: Pretérito Imperfeito do Indicativo.'},
+ {s:2,p:'Em "Quando chegamos ao cinema, o filme já <u>começara</u>", o verbo destacado está no:',o:['Pretérito perfeito do indicativo','Futuro do pretérito do indicativo','Pretérito mais-que-perfeito do indicativo','Pretérito imperfeito do subjuntivo'],c:2,f:'O filme começou ANTES de chegarmos (outra ação passada): Pretérito Mais-que-perfeito. Equivale a "tinha começado".'},
+ {s:2,p:'Em "Amanhã eles <u>conversarão</u> com a diretora", o verbo está no:',o:['Futuro do presente do indicativo','Futuro do pretérito do indicativo','Pretérito perfeito do indicativo','Futuro do subjuntivo'],c:0,f:'"Conversarão" indica uma ação que vai acontecer (amanhã): Futuro do Presente do Indicativo.'},
+ {s:2,p:'Em "Espero que você <u>estude</u> para a prova", o verbo destacado está no:',o:['Presente do indicativo','Presente do subjuntivo','Imperativo afirmativo','Futuro do subjuntivo'],c:1,f:'Depois de "espero que", o verbo expressa desejo: Presente do Subjuntivo.'},
+ {s:2,p:'Em "Se eu <u>tivesse</u> tempo, viajaria", o verbo destacado está no:',o:['Pretérito imperfeito do indicativo','Futuro do pretérito do indicativo','Pretérito imperfeito do subjuntivo','Presente do subjuntivo'],c:2,f:'"Se eu tivesse" expressa uma hipótese: Pretérito Imperfeito do Subjuntivo. ("Viajaria" é que está no futuro do pretérito.)'},
+ {s:2,p:'Em "Quando você <u>chegar</u>, me avise", o verbo destacado está no:',o:['Infinitivo (forma nominal)','Futuro do subjuntivo','Futuro do presente do indicativo','Presente do subjuntivo'],c:1,f:'Parece infinitivo, mas vem depois de "quando" e indica algo incerto no futuro: Futuro do Subjuntivo (quando eu chegar, quando nós chegarmos…).'},
+ {s:2,p:'"<u>Não corra</u> no corredor!" O verbo está no imperativo negativo. De onde vem essa forma?',o:['Do presente do indicativo sem o -s','Do presente do subjuntivo','Do pretérito perfeito do indicativo','Do infinitivo'],c:1,f:'O imperativo negativo é formado inteiro pelo presente do subjuntivo: (que você) corra → não corra.'},
+ {s:2,p:'Qual modo verbal expressa certeza, um fato real?',o:['Indicativo','Subjuntivo','Imperativo'],c:0,f:'O indicativo expressa certeza. O subjuntivo expressa dúvida, desejo ou hipótese; o imperativo, ordem ou pedido.'},
+ {s:3,p:'Na frase "Estou <u>estudando</u> muito para a prova", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:1,f:'A terminação "-ndo" indica o Gerúndio, uma ação em andamento.'},
+ {s:3,p:'Em "<u>Estudar</u> todos os dias faz diferença", a palavra destacada está em qual forma nominal?',o:['Infinitivo','Gerúndio','Particípio'],c:0,f:'Termina em "-r": é Infinitivo. Aqui ele funciona como substantivo (sujeito da frase).'},
+ {s:3,p:'Qual das opções abaixo apresenta um verbo no Particípio Irregular?',o:['Amarrado','Comido','Pago','Cantando'],c:2,f:'"Pago" é o particípio irregular de "pagar", um verbo abundante (também tem a forma regular "pagado"). "Amarrado" e "comido" são regulares; "cantando" é gerúndio.'},
+ {s:3,p:'Complete pela regra tradicional: "A conta já foi ______ pelo cliente." (pagar)',o:['pagado','pago','pagando','pagar'],c:1,f:'Com os auxiliares ser e estar, usa-se o particípio irregular: "foi paga". Com ter e haver, o regular: "tinha pagado".'},
+ {s:3,p:'Complete: "O aluno tinha ______ a redação." (escrever)',o:['escrevido','escrito','escrevendo','escrever'],c:1,f:'"Escrever" só tem particípio irregular: "escrito". A forma "escrevido" não existe na norma.'}
+];
+const L='abcd';
+const $=s=>document.querySelector(s);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const guarda={get(k){try{return localStorage.getItem('revlp8-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('revlp8-'+k,v)}catch(e){}}};
+const coruja='<svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>';
+
+/* Tema */
+const html=document.documentElement;
+function aplicaTema(t){html.dataset.tema=t;$('#btnTema').textContent=t==='escuro'?'☀️':'🌙'}
+let tema=guarda.get('tema');
+if(!tema){tema=(html.dataset.theme==='dark'||(!html.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches))?'escuro':'claro'}
+aplicaTema(tema);
+$('#btnTema').addEventListener('click',()=>{tema=tema==='escuro'?'claro':'escuro';aplicaTema(tema);guarda.set('tema',tema)});
+
+/* Cabeçalho */
+const CAMPOS=['escola','turma','prof','aluno'];
+function resumoCab(){const a=$('#f-aluno').value.trim(),t=$('#f-turma').value.trim();$('#cabResumo').textContent=[a,t].filter(Boolean).join(' · ')}
+CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);montaFolha();resumoCab()})});
+resumoCab();if($('#f-aluno').value.trim())$('#cabw').open=false;
+
+/* Abas */
+function abrirAba(a){
+  document.querySelectorAll('.abas button').forEach(b=>b.setAttribute('aria-selected',b.dataset.aba===a));
+  ['resumo','quiz','imprimir'].forEach(v=>$('#v-'+v).hidden=v!==a);
+}
+document.querySelectorAll('.abas button').forEach(b=>b.addEventListener('click',()=>abrirAba(b.dataset.aba)));
+
+function chips(sel,fn){
+  const bs=document.querySelectorAll(sel+' button');
+  bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));fn(+b.dataset.s)}));
+}
+function mostraResumo(s){
+  document.querySelectorAll('[data-res]').forEach(a=>a.hidden=+a.dataset.res!==s);
+  document.querySelectorAll('#chipsResumo button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.s===s));
+}
+chips('#chipsResumo',mostraResumo);
+
+/* Quiz */
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+let resp,ordem,filtro=0,lista,pos;
+function novoQuiz(){
+  resp=Q.map(()=>null);
+  ordem=Q.map(q=>shuffle(q.o.map((_,k)=>k)));
+  aplicaFiltro(0);
+}
+function aplicaFiltro(s){
+  filtro=s;
+  document.querySelectorAll('#chipsQuiz button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.s===s));
+  lista=Q.map((q,i)=>i).filter(i=>!s||Q[i].s===s);
+  pos=Math.max(0,lista.findIndex(i=>resp[i]===null));
+  desenha();
+}
+chips('#chipsQuiz',aplicaFiltro);
+
+function desenha(){
+  const feitas=resp.filter(v=>v!==null).length;
+  $('#barra').style.width=(feitas/Q.length*100)+'%';
+  $('#progTxt').textContent=feitas+'/'+Q.length;
+  $('#pontos').innerHTML=lista.map((i,k)=>'<button data-k="'+k+'" class="'+(k===pos?'at ':'')+(resp[i]===null?'':resp[i].ok?'ok':'no')+'" aria-label="Questão '+(k+1)+'">'+(k+1)+'</button>').join('');
+  if(pos>=lista.length){return resultado()}
+  const i=lista[pos],q=Q[i],r=resp[i];
+  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><p class="num">'+SEC[q.s]+' · Questão '+(pos+1)+' de '+lista.length+'</p><p class="enun">'+q.p+'</p><div class="ops">';
+  h+=ordem[i].map((k,j)=>{
+    let cl='';
+    if(r!==null){if(k===q.c)cl='certa';else if(r.esc===k)cl='errada'}
+    return '<button data-k="'+k+'" class="'+cl+'"'+(r!==null?' disabled':'')+'>'+L[j].toUpperCase()+') '+q.o[k]+'</button>';
+  }).join('')+'</div>';
+  if(r!==null){h+='<div class="fb">'+coruja+'<div>'+(r.ok?'<b class="sim">Isso aí!</b> ':'<b class="nao">Quase!</b> ')+q.f+'</div></div>'}
+  h+='<div class="nav"><button class="btn sec" id="ant"'+(pos===0?' disabled':'')+'>← Anterior</button><button class="btn" id="prox"'+(r===null?' disabled':'')+'>'+(pos===lista.length-1?'Ver resultado':'Próxima →')+'</button></div></article>';
+  $('#palco').innerHTML=h;
+}
+$('#palco').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.id==='ant'){pos--;return desenha()}
+  if(b.id==='prox'){pos++;return desenha()}
+  if(b.id==='refazer'){novoQuiz();return}
+  if(b.dataset.rev){abrirAba('resumo');mostraResumo(+b.dataset.rev);window.scrollTo({top:0,behavior:'smooth'});return}
+  if(b.dataset.k!==undefined&&!b.disabled){
+    const i=lista[pos],k=+b.dataset.k;
+    resp[i]={ok:k===Q[i].c,esc:k};desenha();
+  }
+});
+$('#pontos').addEventListener('click',e=>{const b=e.target.closest('button');if(b){pos=+b.dataset.k;desenha()}});
+
+function resultado(){
+  const tot=lista.length,ac=lista.filter(i=>resp[i]&&resp[i].ok).length,pend=lista.filter(i=>resp[i]===null).length;
+  const pct=ac/tot;
+  const nome=($('#f-aluno').value||'').trim().split(' ')[0];
+  const msg=pend?'Ainda faltam '+pend+' questão(ões). Toque nos números para voltar.':pct===1?'Perfeito'+(nome?', '+esc(nome):'')+'! Você está pronto(a) para a avaliação! 🎉':pct>=.7?'Muito bem'+(nome?', '+esc(nome):'')+'! Revise as seções em vermelho.':'Vamos juntos? Revise os resumos marcados e tente de novo.';
+  const secs=[1,2,3].filter(s=>!filtro||s===filtro);
+  $('#palco').innerHTML='<article class="cartao res" style="--c:var(--portugues)">'+coruja+'<p class="nota">'+ac+' / '+tot+'</p><p>'+msg+'</p><div class="secres">'+
+    secs.map(s=>{const idx=lista.filter(i=>Q[i].s===s),a=idx.filter(i=>resp[i]&&resp[i].ok).length,rev=a<idx.length;
+      return '<button data-rev="'+s+'" class="'+(rev?'rev':'')+'"><span>'+(rev?'🔁 Revisar ':'✅ ')+SEC[s]+'</span><span>'+a+' / '+idx.length+'</span></button>'}).join('')+
+    '</div><button class="btn" id="refazer">🔄 Refazer (novas posições)</button></article>';
+}
+
+/* Folha para imprimir */
+function montaFolha(){
+  const v=k=>esc($('#f-'+k).value.trim());
+  const hoje=new Date();const data=String(hoje.getDate()).padStart(2,'0')+'/'+String(hoje.getMonth()+1).padStart(2,'0')+'/'+hoje.getFullYear();
+  let h='<table class="fc"><tr><td class="tit" colspan="3">'+(v('escola')||'ESCOLA: ______________________')+'</td></tr>'+
+    '<tr><td>PROFESSOR(A): '+(v('prof')||'')+'</td><td>TURMA: '+(v('turma')||'')+'</td><td>DATA: '+data+'</td></tr>'+
+    '<tr><td colspan="2">ALUNO(A): '+(v('aluno')||'')+'</td><td>LÍNGUA PORTUGUESA – 8º ANO</td></tr></table>'+
+    '<h3>REVISÃO – 4ª AVALIAÇÃO</h3><div class="cols">';
+  let n=0,sAt=0;
+  Q.forEach(q=>{
+    if(q.s!==sAt){sAt=q.s;h+='<div class="tema">'+sAt+'. '+SEC[sAt].toUpperCase()+'</div>'}
+    n++;h+='<div class="iq"><p><b>'+n+'.</b> '+q.p+'</p><ol>'+q.o.map(o=>'<li>'+o+'</li>').join('')+'</ol></div>';
+  });
+  h+='</div>';
+  if($('#chkGab').checked){h+='<div class="gab"><b>GABARITO:</b> '+Q.map((q,i)=>(i+1)+'-'+L[q.c]).join(' · ')+'</div>'}
+  $('#folha').innerHTML=h;
+}
+$('#chkGab').addEventListener('change',montaFolha);
+$('#btnImprimir').addEventListener('click',()=>{abrirAba('imprimir');try{window.print()}catch(e){$('#impAviso').style.fontWeight='800'}});
+
+novoQuiz();
+montaFolha();
+}
+</script>
+</body>
+</html>
