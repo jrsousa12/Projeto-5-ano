@@ -7,12 +7,12 @@ Legenda: ✅ habilidade do 5º ano · ⬆️ habilidade de ano seguinte (o tema 
 
 | Data | Prova | Prioridade |
 |---|---|---|
-| 07/12 (seg) | Língua Portuguesa | 1ª |
+| 10/12 (qui) | Língua Portuguesa | 1ª |
 | 09/12 (qua) | Matemática | 2ª |
 | 15/12 (ter) | História e Geografia | 3ª |
 | 14/12 (seg) | Ciências | 4ª |
 
-## 📝 Língua Portuguesa — 07/12
+## 📝 Língua Portuguesa — 10/12
 
 | Assunto da prova | Habilidades BNCC |
 |---|---|

@@ -18,6 +18,7 @@ _Atualizado em 07/12._
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
 | 09/12 | Matemática | 2 dia(s) | 5 de 5 |
+| 10/12 | Língua Portuguesa | 3 dia(s) | 14 de 14 |
 | 14/12 | Ciências | 7 dia(s) | 4 de 4 |
 | 15/12 | História | 8 dia(s) | 1 de 1 |
 | 15/12 | Geografia | 8 dia(s) | 1 de 1 |
