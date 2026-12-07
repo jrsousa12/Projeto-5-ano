@@ -40,7 +40,19 @@ function opcoes(i,q,r){
     return '<button data-k="'+k+'" class="'+cl+'"'+(r!==null?' disabled':'')+'>'+m+L[j].toUpperCase()+') '+q.o[k]+'</button>';
   }).join('')+'</div>';
 }
+const NOME_CURTO={1:'Instrucional',2:'Modos e tempos',3:'Formas nominais'};
+function painel(){
+  const tot=resp.filter(r=>r!==null).length,ac=resp.filter(r=>r&&r.ok).length;
+  const linhas=[1,2,3].map(s=>{
+    const idx=Q.map((q,i)=>i).filter(i=>Q[i].s===s),f=idx.filter(i=>resp[i]!==null).length,a=idx.filter(i=>resp[i]&&resp[i].ok).length;
+    return '<div class="sec" role="img" aria-label="'+SEC[s]+': '+a+' certas em '+f+' respondidas, de '+idx.length+' questões"><span>'+NOME_CURTO[s]+'</span>'+
+      '<span class="tr"><i style="width:'+a/idx.length*100+'%;background:'+COR[s]+'"></i><i style="width:'+(f-a)/idx.length*100+'%;background:var(--erro)"></i></span>'+
+      '<span>'+(f?a+'/'+f:'–')+'</span></div>';
+  }).join('');
+  $('#painel').innerHTML='<div class="tit">📊 Seu desempenho</div><div class="stats"><div><b>'+tot+'/'+Q.length+'</b><span>respondidas</span></div><div><b>'+ac+'</b><span>acertos</span></div><div><b>'+(tot?Math.round(ac/tot*100)+'%':'–')+'</b><span>aproveitamento</span></div></div>'+linhas;
+}
 function desenha(foco){
+  painel();
   const feitas=lista.filter(i=>resp[i]!==null).length;
   $('#barra').style.width=(feitas/lista.length*100)+'%';
   $('#progTxt').textContent=feitas+'/'+lista.length;

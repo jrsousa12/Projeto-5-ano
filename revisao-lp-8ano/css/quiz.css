@@ -33,6 +33,15 @@
 .lig .linha.certa{background:var(--ok-fundo);border-color:var(--ok)}
 .lig .linha.errada{background:var(--erro-fundo);border-color:var(--erro)}
 .aviso{margin:.2rem 0 .6rem;color:var(--erro);font-weight:700;font-size:.9rem}
+.painel{background:var(--papel);border-radius:var(--raio);box-shadow:var(--sombra);padding:.7rem .9rem;margin-bottom:1rem}
+.painel .tit{font-weight:800;font-size:.85rem;color:var(--suave);margin-bottom:.4rem}
+.painel .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.painel .stats b{display:block;font-size:1.3rem;line-height:1.2;color:var(--destaque)}
+.painel .stats span{font-size:.72rem;font-weight:800;color:var(--suave)}
+.painel .sec{display:grid;grid-template-columns:7.8rem minmax(0,1fr) 3.2rem;gap:8px;align-items:center;font-size:.8rem;font-weight:800;margin-top:.45rem}
+.painel .sec>span:last-child{text-align:right;color:var(--suave)}
+.painel .tr{height:10px;background:var(--roxo-claro);border-radius:99px;overflow:hidden;display:flex}
+.painel .tr i{display:block;height:100%}
 .res{text-align:center}
 .res svg{width:96px;height:96px}
 .res .nota{font-size:clamp(2.2rem,9vw,3rem);font-weight:800;color:var(--destaque);margin:0}
