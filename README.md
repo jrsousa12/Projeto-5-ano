@@ -7,10 +7,10 @@ index.html          página (estrutura e Clau em SVG)
 css/base.css        cores, modo escuro, regras gerais
 css/cabecalho.css   topo, identificação e abas
 css/resumo.css      cartões de resumo e chips
-css/quiz.css        cartões de questão, ligar, resultado
+css/quiz.css        painel de desempenho, cartões de questão, ligar, resultado
 js/questoes.js      banco de questões (editar aqui para incluir/mudar questões)
 js/base.js          utilidades, tema, identificação, abas
-js/quiz.js          sorteio, progresso salvo, cartões e resultado
+js/quiz.js          sorteio, progresso salvo, painel de desempenho, cartões e resultado
 ```
 
 Tipos de questão em `js/questoes.js`: múltipla escolha (sem `t`), `t:'vf'` (verdadeiro ou falso) e `t:'lig'` (ligar). Ao mudar a quantidade de questões, o progresso salvo no navegador é descartado.
