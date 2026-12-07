@@ -1,6 +1,6 @@
 # Revisão de Língua Portuguesa – 6º ano
 
-App temporário de revisão (Resumo + Quiz). Abra o `index.html` no navegador; não precisa de servidor nem de instalação.
+App temporário de revisão (Resumo + Quiz) da 4ª avaliação, volume 4. Temas: texto instrucional (P. 3), modos e tempos verbais (P. 7), formas nominais e locuções verbais (P. 29). Abra o `index.html` no navegador; não precisa de servidor nem de instalação.
 
 ```
 index.html          página (estrutura e Clau em SVG)

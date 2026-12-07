@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Revisão LP 6º Ano</title>
-<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 6º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 62 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, painel de desempenho, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
+<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 6º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 77 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais (indicativo e subjuntivo) e formas nominais com locuções verbais, com modo escuro, painel de desempenho, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
@@ -35,7 +35,7 @@
 
 <!-- ABA RESUMO -->
 <section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo">
-  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. 🦉</p></div>
+  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. Lembre: vale só o volume 4. 🦉</p></div>
   <div class="chips" id="chipsResumo">
     <button aria-pressed="true" data-s="1" style="--c:var(--s1)">1. Texto instrucional</button>
     <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
@@ -43,55 +43,72 @@
   </div>
 
   <article class="cartao" data-res="1" style="--c:var(--s1)">
-    <h2>📖 Texto Instrucional</h2>
-    <p><strong>O que é?</strong> É o texto que <span class="hl">ensina ou orienta</span> o leitor a fazer alguma coisa.</p>
-    <p><strong>Exemplos:</strong> receitas, manuais de instruções, guias de montagem e regras de jogos.</p>
+    <h2>📖 Texto Instrucional (P. 3)</h2>
+    <p><strong>O que é?</strong> É o texto que tem o objetivo de <span class="hl">orientar, instruir ou recomendar</span> como fazer alguma coisa.</p>
+    <p><strong>Exemplos:</strong> receitas culinárias, manuais de instrução e guias de montagem.</p>
     <p><strong>Como ele é:</strong></p>
     <ul>
-      <li>Usa verbos no <em>imperativo</em> (ex.: "Misture", "Corte", "Aperte").</li>
+      <li>Usa verbos no <em>imperativo</em>, que dão ordens ou instruções (ex.: "Misture", "Corte", "Aperte").</li>
       <li>A linguagem é clara e direta.</li>
       <li>As etapas vêm em passos ou tópicos.</li>
       <li>Muitas vezes tem uma lista de materiais.</li>
     </ul>
+    <p class="dica"><b>📘 Livro de atividades:</b> questões 1 a 7.</p>
   </article>
 
   <article class="cartao" data-res="2" style="--c:var(--s2)" hidden>
-    <h2>⏳ Modos e Tempos dos Verbos</h2>
+    <h2>⏳ Modos e Tempos Verbais (P. 7)</h2>
     <p>O <strong>modo</strong> mostra a intenção de quem fala. O <strong>tempo</strong> mostra quando a ação acontece.</p>
-    <p><strong>Modo Indicativo:</strong> mostra <span class="hl">certeza</span>, um fato real.</p>
+    <p><strong>Modo Indicativo:</strong> mostra <span class="hl">certeza</span>, um fato real. Tem três tempos principais: presente, pretérito e futuro.</p>
     <ul>
       <li><strong>Presente:</strong> o que acontece agora ou sempre (Eu <em>estudo</em>).</li>
-      <li><strong>Pretérito Perfeito:</strong> ação que já terminou (Eles <em>conversaram</em>, <em>viram</em>).</li>
-      <li><strong>Pretérito Imperfeito:</strong> ação que se repetia ou durava no passado (Nós <em>escrevíamos</em>).</li>
-      <li><strong>Pretérito Mais-que-perfeito:</strong> passado que veio antes de outro passado (Quando cheguei, o filme já <em>começara</em> / já <em>tinha começado</em>).</li>
-      <li><strong>Futuro do Presente:</strong> ação que vai acontecer (Eles <em>conversarão</em>, <em>amarão</em>).</li>
-      <li><strong>Futuro do Pretérito:</strong> ação que só aconteceria se uma condição fosse cumprida (Eles <em>venderiam</em> a casa se pudessem).</li>
+      <li><strong>Pretérito</strong> (passado), com três tempos:
+        <ul>
+          <li><strong>Perfeito:</strong> ação que já terminou (Eles <em>conversaram</em>, <em>viram</em>, <em>assinaram</em>).</li>
+          <li><strong>Imperfeito:</strong> ação que se repetia ou durava no passado (Nós <em>escrevíamos</em>).</li>
+          <li><strong>Mais-que-perfeito:</strong> passado que veio antes de outro passado (Quando cheguei, o filme já <em>começara</em> / já <em>tinha começado</em>).</li>
+        </ul>
+      </li>
+      <li><strong>Futuro</strong>, com dois tempos:
+        <ul>
+          <li><strong>Do presente:</strong> ação que vai acontecer (Eles <em>distribuirão</em>, <em>amarão</em>).</li>
+          <li><strong>Do pretérito:</strong> ação que só aconteceria se uma condição fosse cumprida (Eles <em>venderiam</em> a casa se pudessem).</li>
+        </ul>
+      </li>
     </ul>
-    <p><strong>Modo Subjuntivo:</strong> mostra <span class="hl">dúvida, desejo ou possibilidade</span> (algo que pode acontecer ou não).</p>
+    <p><strong>Modo Subjuntivo:</strong> mostra <span class="hl">dúvida, desejo ou possibilidade</span> (algo que pode acontecer ou não). Tem três tempos:</p>
     <table class="tab">
       <tr><th>Tempo</th><th>Pista</th><th>Exemplo</th></tr>
       <tr><td>Presente</td><td>que…</td><td>Espero que eu <em>estude</em></td></tr>
       <tr><td>Pretérito Imperfeito</td><td>se…</td><td>Se eu <em>estudasse</em>…</td></tr>
       <tr><td>Futuro</td><td>quando… / se…</td><td>Quando eu <em>estudar</em>…</td></tr>
     </table>
-    <p><strong>Modo Imperativo:</strong> mostra <span class="hl">ordem, pedido, conselho ou instrução</span>. É o modo do texto instrucional! Ele não tem a pessoa "eu".</p>
-    <ul>
-      <li><strong>Afirmativo:</strong> a forma de "tu" vem do presente do indicativo sem o <strong>-s</strong> (tu estudas → <em>estuda</em> tu). As outras pessoas vêm do presente do subjuntivo (<em>estude</em> você, <em>estudemos</em> nós).</li>
-      <li><strong>Negativo:</strong> todas as pessoas vêm do presente do subjuntivo, com "não" antes (<em>não estudes</em> tu, <em>não estude</em> você).</li>
-    </ul>
     <p class="dica"><b>💡 Cuidado:</b> "chegar" pode ser infinitivo ("Chegar cedo é bom") ou futuro do subjuntivo ("Quando você <em>chegar</em>, avise"). Leia a frase inteira!</p>
+    <p class="dica"><b>📘 Livro de atividades:</b> páginas 3, 4, 5 e 6.</p>
   </article>
 
   <article class="cartao" data-res="3" style="--c:var(--s3)" hidden>
-    <h2>📝 Formas Nominais</h2>
-    <p>São formas do verbo que não mostram o tempo nem a pessoa. Elas podem fazer o papel de um nome (substantivo ou adjetivo) ou de advérbio:</p>
+    <h2>📝 Formas Nominais e Locuções Verbais (P. 29)</h2>
+    <p>As <strong>formas nominais</strong> são formas do verbo que não mostram o tempo nem a pessoa. Elas podem fazer o papel de um nome (substantivo ou adjetivo) ou de advérbio:</p>
     <ul>
-      <li><strong>Infinitivo:</strong> termina em <strong>-R</strong> (cantar, aprender, dividir). Pode funcionar como substantivo: "<em>Estudar</em> é importante".</li>
-      <li><strong>Gerúndio:</strong> termina em <strong>-NDO</strong> (cantando, saindo). Mostra uma ação acontecendo.</li>
-      <li><strong>Particípio:</strong> regular em <strong>-ADO / -IDO</strong> (cantado, aprendido) ou <em>irregular</em> (feito, escrito, aberto, visto, dito).</li>
+      <li><strong>Infinitivo:</strong> termina em <strong class="nq">-AR</strong> (cantar), <strong class="nq">-ER</strong> (aprender) ou <strong class="nq">-IR</strong> (dividir). Pode funcionar como substantivo: "<em>Estudar</em> é importante".</li>
+      <li><strong>Particípio:</strong>
+        <ul>
+          <li><strong>Regular:</strong> termina em <strong class="nq">-ADO</strong> (cantado) ou <strong class="nq">-IDO</strong> (aprendido).</li>
+          <li><strong>Irregular:</strong> ganho, pago, salvo.</li>
+        </ul>
+      </li>
+      <li><strong>Gerúndio:</strong> termina em <strong class="nq">-NDO</strong> (cantando, saindo). Mostra uma ação acontecendo.</li>
     </ul>
-    <p><strong>Verbos abundantes</strong> são os que têm dois particípios: pagar (pagado / <em>pago</em>), ganhar (ganhado / <em>ganho</em>), gastar (gastado / <em>gasto</em>), aceitar (aceitado / <em>aceito</em>).</p>
+    <p>Alguns verbos têm <strong>dois particípios</strong>: ganhar (ganhado / <em>ganho</em>), pagar (pagado / <em>pago</em>), salvar (salvado / <em>salvo</em>).</p>
     <p class="dica"><b>💡 Regra da gramática:</b> use o particípio <strong>regular</strong> com <em>ter</em> e <em>haver</em> ("Ele tinha pagado a conta") e o <strong>irregular</strong> com <em>ser</em> e <em>estar</em> ("A conta foi paga"). No dia a dia, "tinha pago" também é muito usado.</p>
+    <p><strong>Locução verbal:</strong> é um grupo de dois ou mais verbos que funcionam como um só. Ela tem um <span class="hl">verbo auxiliar</span> (ter, haver, ser, estar, ir…) e um <span class="hl">verbo principal</span> em uma forma nominal:</p>
+    <ul>
+      <li><em>Vou cantar</em> (infinitivo)</li>
+      <li><em>Estou cantando</em> (gerúndio)</li>
+      <li><em>Tinha cantado</em> (particípio)</li>
+    </ul>
+    <p class="dica"><b>📘 Livro de atividades:</b> páginas 11 e 12, questões 15 a 18.</p>
   </article>
 </section>
 
