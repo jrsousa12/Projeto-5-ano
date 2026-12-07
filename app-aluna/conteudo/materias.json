@@ -124,8 +124,7 @@
       "id": "matematica",
       "nome": "Matemática",
       "icone": "🔢",
-      "prova": null,
-      "provaAdiada": true,
+      "prova": "2026-12-09",
       "assuntos": [
         {
           "id": "ma-quatro-operacoes",
@@ -176,7 +175,7 @@
       "id": "historia",
       "nome": "História",
       "icone": "🏛️",
-      "prova": "2026-12-10",
+      "prova": "2026-12-15",
       "assuntos": [
         {
           "id": "hi-constituicao",
@@ -193,7 +192,7 @@
       "id": "geografia",
       "nome": "Geografia",
       "icone": "🗺️",
-      "prova": "2026-12-10",
+      "prova": "2026-12-15",
       "assuntos": [
         {
           "id": "ge-climas-brasil",

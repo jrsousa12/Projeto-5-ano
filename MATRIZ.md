@@ -8,8 +8,8 @@ Legenda: ✅ habilidade do 5º ano · ⬆️ habilidade de ano seguinte (o tema 
 | Data | Prova | Prioridade |
 |---|---|---|
 | 07/12 (seg) | Língua Portuguesa | 1ª |
-| 08/12 (ter) | Matemática | 2ª |
-| 10/12 (qui) | História e Geografia | 3ª |
+| 09/12 (qua) | Matemática | 2ª |
+| 15/12 (ter) | História e Geografia | 3ª |
 | 14/12 (seg) | Ciências | 4ª |
 
 ## 📝 Língua Portuguesa — 07/12
@@ -31,7 +31,7 @@ Legenda: ✅ habilidade do 5º ano · ⬆️ habilidade de ano seguinte (o tema 
 
 Formas nominais (infinitivo, gerúndio, particípio): não aparecem na BNCC; ligar a EF06LP04 (flexões verbais).
 
-## 🔢 Matemática — 08/12 (livro: p. 46, 48, 52, 55, 154, 156, 160, 181, 183, 185, 187, 189)
+## 🔢 Matemática — 09/12 (livro: p. 46, 48, 52, 55, 154, 156, 160, 181, 183, 185, 187, 189)
 
 | Assunto da prova | Habilidades BNCC |
 |---|---|
@@ -43,13 +43,13 @@ Formas nominais (infinitivo, gerúndio, particípio): não aparecem na BNCC; lig
 
 Pedir ao dono: fotos das páginas do livro (para alinhar exemplos e nível de dificuldade).
 
-## 🏛️ História — 10/12 (conteúdo trabalhado em xerox)
+## 🏛️ História — 15/12 (conteúdo trabalhado em xerox)
 
 | Assunto da prova | Habilidades BNCC |
 |---|---|
 | A Constituição Federal | ✅ EF05HI02 (organização do poder político, ideia de Estado) · ✅ EF05HI04 (cidadania, diversidade, direitos humanos) · ✅ EF05HI05 (cidadania como conquista histórica de direitos) |
 
-## 🗺️ Geografia — 10/12 (conteúdo trabalhado em xerox)
+## 🗺️ Geografia — 15/12 (conteúdo trabalhado em xerox)
 
 | Assunto da prova | Habilidades BNCC |
 |---|---|

@@ -8,7 +8,7 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 06/12._
+_Atualizado em 07/12._
 
 ### 👉 Próxima tarefa
 - Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
@@ -17,9 +17,10 @@ _Atualizado em 06/12._
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 10/12 | História | 4 dia(s) | 1 de 1 |
-| 10/12 | Geografia | 4 dia(s) | 1 de 1 |
-| 14/12 | Ciências | 8 dia(s) | 4 de 4 |
+| 09/12 | Matemática | 2 dia(s) | 5 de 5 |
+| 14/12 | Ciências | 7 dia(s) | 4 de 4 |
+| 15/12 | História | 8 dia(s) | 1 de 1 |
+| 15/12 | Geografia | 8 dia(s) | 1 de 1 |
 
 ### Etapas
 | # | Etapa | Situação | Modelo |
