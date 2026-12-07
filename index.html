@@ -2,132 +2,169 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Revisão LP 6º Ano</title>
 <meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 6º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 77 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais (indicativo e subjuntivo) e formas nominais com locuções verbais, com modo escuro, painel de desempenho, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/cabecalho.css">
+<link rel="stylesheet" href="css/layout.css">
 <link rel="stylesheet" href="css/resumo.css">
 <link rel="stylesheet" href="css/quiz.css">
 </head>
 <body>
-<div class="tela">
 
 <header class="topo">
-  <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
-  <h1>Revisão de Língua Portuguesa<small>6º ano · 4ª Avaliação (Volume 4)</small></h1>
-  <button class="ic" id="btnTema" aria-label="Alternar modo escuro">🌙</button>
+  <div class="topo-in">
+    <svg class="clau" viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
+    <div class="titulo">
+      <h1>Revisão de Português</h1>
+      <p>6º ano · 4ª avaliação</p>
+    </div>
+    <div class="acoes">
+      <button class="perfil" id="btnPerfil" aria-label="Abrir identificação do aluno"><span class="ini" id="perfilIni">?</span><span class="nome" id="perfilNome">Quem estuda?</span></button>
+      <button class="ic" id="btnTema" aria-label="Alternar modo escuro">🌙</button>
+    </div>
+  </div>
 </header>
 
-<details class="cabw" id="cabw" open><summary>🪪 Identificação <span id="cabResumo"></span></summary><section class="cab" aria-label="Identificação">
-  <label class="largo">Escola<input id="f-escola" placeholder="Nome da escola" autocomplete="off"></label>
-  <label>Turma<input id="f-turma" placeholder="Ex.: 6º ano A" autocomplete="off"></label>
-  <label>Professor(a)<input id="f-prof" placeholder="Nome do(a) professor(a)" autocomplete="off"></label>
-  <label class="largo">Aluno(a)<input id="f-aluno" placeholder="Seu nome" autocomplete="off"></label>
-</section></details>
+<dialog id="dlgPerfil" aria-labelledby="dlgTit">
+  <form method="dialog" class="dlg">
+    <h2 id="dlgTit">Quem está estudando?</h2>
+    <p class="suave">Esses dados ficam só neste aparelho. O primeiro nome aparece nas mensagens da Clau.</p>
+    <label>Aluno(a)<input id="f-aluno" placeholder="Seu nome" autocomplete="off"></label>
+    <div class="duas">
+      <label>Turma<input id="f-turma" placeholder="Ex.: 6º ano A" autocomplete="off"></label>
+      <label>Professor(a)<input id="f-prof" placeholder="Nome do(a) professor(a)" autocomplete="off"></label>
+    </div>
+    <label>Escola<input id="f-escola" placeholder="Nome da escola" autocomplete="off"></label>
+    <button class="btn" id="fechaPerfil" value="ok">Pronto</button>
+  </form>
+</dialog>
 
 <nav class="abas" role="tablist" aria-label="Seções">
-  <button role="tab" id="t-resumo" aria-controls="v-resumo" data-aba="resumo" aria-selected="true" tabindex="0">📚 Resumo</button>
-  <button role="tab" id="t-quiz" aria-controls="v-quiz" data-aba="quiz" aria-selected="false" tabindex="-1">🎯 Quiz</button>
+  <button role="tab" id="t-resumo" aria-controls="v-resumo" data-aba="resumo" aria-selected="true" tabindex="0"><span class="ico" aria-hidden="true">📚</span>Resumo</button>
+  <button role="tab" id="t-quiz" aria-controls="v-quiz" data-aba="quiz" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">🎯</span>Quiz</button>
 </nav>
 
+<main class="tela">
+
 <!-- ABA RESUMO -->
-<section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo">
-  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. Lembre: vale só o volume 4. 🦉</p></div>
-  <div class="chips" id="chipsResumo">
-    <button aria-pressed="true" data-s="1" style="--c:var(--s1)">1. Texto instrucional</button>
-    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
-    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+<section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo" class="grade-resumo">
+  <div class="topo-resumo">
+    <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p id="balaoTxt">Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. Lembre: vale só o volume 4. 🦉</p></div>
+    <div class="trilha" id="chipsResumo" role="group" aria-label="Assuntos do resumo">
+      <button aria-pressed="true" data-s="1" style="--c:var(--s1)"><span class="n">1</span><span class="t">Texto instrucional</span><span class="p">Página 3</span></button>
+      <button aria-pressed="false" data-s="2" style="--c:var(--s2)"><span class="n">2</span><span class="t">Modos e tempos verbais</span><span class="p">Página 7</span></button>
+      <button aria-pressed="false" data-s="3" style="--c:var(--s3)"><span class="n">3</span><span class="t">Formas nominais e locuções</span><span class="p">Página 29</span></button>
+    </div>
   </div>
 
+  <div class="conteudo">
   <article class="cartao" data-res="1" style="--c:var(--s1)">
-    <h2>📖 Texto Instrucional (P. 3)</h2>
-    <p><strong>O que é?</strong> É o texto que tem o objetivo de <span class="hl">orientar, instruir ou recomendar</span> como fazer alguma coisa.</p>
-    <p><strong>Exemplos:</strong> receitas culinárias, manuais de instrução e guias de montagem.</p>
-    <p><strong>Como ele é:</strong></p>
-    <ul>
-      <li>Usa verbos no <em>imperativo</em>, que dão ordens ou instruções (ex.: "Misture", "Corte", "Aperte").</li>
-      <li>A linguagem é clara e direta.</li>
-      <li>As etapas vêm em passos ou tópicos.</li>
-      <li>Muitas vezes tem uma lista de materiais.</li>
+    <header class="ch"><span class="n">1</span><div><h2>Texto instrucional</h2><p class="ref">Página 3 · Livro de atividades: questões 1 a 7</p></div></header>
+    <p class="def">É o texto que tem o objetivo de <b>orientar</b>, <b>instruir</b> ou <b>recomendar</b> como fazer alguma coisa.</p>
+    <h3>Exemplos</h3>
+    <ul class="cards c3">
+      <li><span class="e" aria-hidden="true">🍳</span><b>Receitas culinárias</b></li>
+      <li><span class="e" aria-hidden="true">📱</span><b>Manuais de instrução</b></li>
+      <li><span class="e" aria-hidden="true">🪑</span><b>Guias de montagem</b></li>
     </ul>
-    <p class="dica"><b>📘 Livro de atividades:</b> questões 1 a 7.</p>
+    <h3>Como ele é</h3>
+    <ul class="traits">
+      <li><b>Verbos no imperativo</b><span>Dão ordens ou instruções: "Misture", "Corte", "Aperte".</span></li>
+      <li><b>Linguagem clara e direta</b><span>Quem lê precisa entender cada passo sem dúvida.</span></li>
+      <li><b>Passos ou tópicos</b><span>As etapas vêm numeradas, na ordem certa.</span></li>
+      <li><b>Lista de materiais</b><span>Muitas vezes aparece antes dos passos.</span></li>
+    </ul>
   </article>
 
   <article class="cartao" data-res="2" style="--c:var(--s2)" hidden>
-    <h2>⏳ Modos e Tempos Verbais (P. 7)</h2>
-    <p>O <strong>modo</strong> mostra a intenção de quem fala. O <strong>tempo</strong> mostra quando a ação acontece.</p>
-    <p><strong>Modo Indicativo:</strong> mostra <span class="hl">certeza</span>, um fato real. Tem três tempos principais: presente, pretérito e futuro.</p>
-    <ul>
-      <li><strong>Presente:</strong> o que acontece agora ou sempre (Eu <em>estudo</em>).</li>
-      <li><strong>Pretérito</strong> (passado), com três tempos:
-        <ul>
-          <li><strong>Perfeito:</strong> ação que já terminou (Eles <em>conversaram</em>, <em>viram</em>, <em>assinaram</em>).</li>
-          <li><strong>Imperfeito:</strong> ação que se repetia ou durava no passado (Nós <em>escrevíamos</em>).</li>
-          <li><strong>Mais-que-perfeito:</strong> passado que veio antes de outro passado (Quando cheguei, o filme já <em>começara</em> / já <em>tinha começado</em>).</li>
-        </ul>
-      </li>
-      <li><strong>Futuro</strong>, com dois tempos:
-        <ul>
-          <li><strong>Do presente:</strong> ação que vai acontecer (Eles <em>distribuirão</em>, <em>amarão</em>).</li>
-          <li><strong>Do pretérito:</strong> ação que só aconteceria se uma condição fosse cumprida (Eles <em>venderiam</em> a casa se pudessem).</li>
-        </ul>
-      </li>
-    </ul>
-    <p><strong>Modo Subjuntivo:</strong> mostra <span class="hl">dúvida, desejo ou possibilidade</span> (algo que pode acontecer ou não). Tem três tempos:</p>
-    <table class="tab">
-      <tr><th>Tempo</th><th>Pista</th><th>Exemplo</th></tr>
-      <tr><td>Presente</td><td>que…</td><td>Espero que eu <em>estude</em></td></tr>
-      <tr><td>Pretérito Imperfeito</td><td>se…</td><td>Se eu <em>estudasse</em>…</td></tr>
-      <tr><td>Futuro</td><td>quando… / se…</td><td>Quando eu <em>estudar</em>…</td></tr>
-    </table>
-    <p class="dica"><b>💡 Cuidado:</b> "chegar" pode ser infinitivo ("Chegar cedo é bom") ou futuro do subjuntivo ("Quando você <em>chegar</em>, avise"). Leia a frase inteira!</p>
-    <p class="dica"><b>📘 Livro de atividades:</b> páginas 3, 4, 5 e 6.</p>
+    <header class="ch"><span class="n">2</span><div><h2>Modos e tempos verbais</h2><p class="ref">Página 7 · Livro de atividades: páginas 3, 4, 5 e 6</p></div></header>
+    <p class="def">O <b>modo</b> mostra a intenção de quem fala. O <b>tempo</b> mostra quando a ação acontece.</p>
+
+    <section class="modo">
+      <h3>Modo indicativo <small>certeza, um fato real</small></h3>
+      <div class="arvore">
+        <div class="nd"><b>Presente</b><span>O que acontece agora ou sempre.</span><em>Eu estudo</em></div>
+        <div class="grupo">
+          <h4>Pretérito <small>passado</small></h4>
+          <div class="nd"><b>Perfeito</b><span>Ação que já terminou.</span><em>Eles conversaram, viram, assinaram</em></div>
+          <div class="nd"><b>Imperfeito</b><span>Ação que se repetia ou durava no passado.</span><em>Nós escrevíamos</em></div>
+          <div class="nd"><b>Mais-que-perfeito</b><span>Passado que veio antes de outro passado.</span><em>Quando cheguei, o filme já começara (já tinha começado)</em></div>
+        </div>
+        <div class="grupo">
+          <h4>Futuro</h4>
+          <div class="nd"><b>Do presente</b><span>Ação que vai acontecer.</span><em>Eles distribuirão, amarão</em></div>
+          <div class="nd"><b>Do pretérito</b><span>Só aconteceria se uma condição fosse cumprida.</span><em>Eles venderiam a casa se pudessem</em></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="modo sub">
+      <h3>Modo subjuntivo <small>dúvida, desejo ou possibilidade</small></h3>
+      <div class="arvore tres">
+        <div class="nd"><b>Presente</b><span class="pista">pista: que…</span><em>Espero que eu estude</em></div>
+        <div class="nd"><b>Pretérito imperfeito</b><span class="pista">pista: se…</span><em>Se eu estudasse…</em></div>
+        <div class="nd"><b>Futuro</b><span class="pista">pista: quando… / se…</span><em>Quando eu estudar…</em></div>
+      </div>
+    </section>
+
+    <p class="dica"><b>Cuidado:</b> "chegar" pode ser infinitivo ("Chegar cedo é bom") ou futuro do subjuntivo ("Quando você <em>chegar</em>, avise"). Leia a frase inteira!</p>
   </article>
 
   <article class="cartao" data-res="3" style="--c:var(--s3)" hidden>
-    <h2>📝 Formas Nominais e Locuções Verbais (P. 29)</h2>
-    <p>As <strong>formas nominais</strong> são formas do verbo que não mostram o tempo nem a pessoa. Elas podem fazer o papel de um nome (substantivo ou adjetivo) ou de advérbio:</p>
-    <ul>
-      <li><strong>Infinitivo:</strong> termina em <strong class="nq">-AR</strong> (cantar), <strong class="nq">-ER</strong> (aprender) ou <strong class="nq">-IR</strong> (dividir). Pode funcionar como substantivo: "<em>Estudar</em> é importante".</li>
-      <li><strong>Particípio:</strong>
-        <ul>
-          <li><strong>Regular:</strong> termina em <strong class="nq">-ADO</strong> (cantado) ou <strong class="nq">-IDO</strong> (aprendido).</li>
-          <li><strong>Irregular:</strong> ganho, pago, salvo.</li>
-        </ul>
-      </li>
-      <li><strong>Gerúndio:</strong> termina em <strong class="nq">-NDO</strong> (cantando, saindo). Mostra uma ação acontecendo.</li>
+    <header class="ch"><span class="n">3</span><div><h2>Formas nominais e locuções verbais</h2><p class="ref">Página 29 · Livro de atividades: páginas 11 e 12, questões 15 a 18</p></div></header>
+    <p class="def">As <b>formas nominais</b> são formas do verbo que não mostram o tempo nem a pessoa. Elas podem fazer o papel de um nome (substantivo ou adjetivo) ou de advérbio.</p>
+    <div class="formas">
+      <div class="forma"><span class="fim"><span class="nq">-AR</span> <span class="nq">-ER</span> <span class="nq">-IR</span></span><b>Infinitivo</b><em>cantar, aprender, dividir</em><span>Pode funcionar como substantivo: "<em>Estudar</em> é importante".</span></div>
+      <div class="forma"><span class="fim"><span class="nq">-ADO</span> <span class="nq">-IDO</span></span><b>Particípio regular</b><em>cantado, aprendido</em><span>Irregulares: ganho, pago, salvo.</span></div>
+      <div class="forma"><span class="fim"><span class="nq">-NDO</span></span><b>Gerúndio</b><em>cantando, saindo</em><span>Mostra uma ação acontecendo.</span></div>
+    </div>
+
+    <h3>Verbos com dois particípios</h3>
+    <table class="tab">
+      <tr><th>Verbo</th><th>Regular</th><th>Irregular</th></tr>
+      <tr><td>ganhar</td><td>ganhado</td><td><b>ganho</b></td></tr>
+      <tr><td>pagar</td><td>pagado</td><td><b>pago</b></td></tr>
+      <tr><td>salvar</td><td>salvado</td><td><b>salvo</b></td></tr>
+    </table>
+    <p class="dica"><b>Regra da gramática:</b> use o particípio <b>regular</b> com <em>ter</em> e <em>haver</em> ("Ele tinha pagado a conta") e o <b>irregular</b> com <em>ser</em> e <em>estar</em> ("A conta foi paga"). No dia a dia, "tinha pago" também é muito usado.</p>
+
+    <h3>Locução verbal</h3>
+    <p>É um grupo de dois ou mais verbos que funcionam como um só.</p>
+    <div class="formula"><span class="parte">verbo auxiliar</span><span class="mais">+</span><span class="parte">verbo principal <small>em uma forma nominal</small></span></div>
+    <ul class="exs">
+      <li><em>Vou cantar</em><span class="tag">infinitivo</span></li>
+      <li><em>Estou cantando</em><span class="tag">gerúndio</span></li>
+      <li><em>Tinha cantado</em><span class="tag">particípio</span></li>
     </ul>
-    <p>Alguns verbos têm <strong>dois particípios</strong>: ganhar (ganhado / <em>ganho</em>), pagar (pagado / <em>pago</em>), salvar (salvado / <em>salvo</em>).</p>
-    <p class="dica"><b>💡 Regra da gramática:</b> use o particípio <strong>regular</strong> com <em>ter</em> e <em>haver</em> ("Ele tinha pagado a conta") e o <strong>irregular</strong> com <em>ser</em> e <em>estar</em> ("A conta foi paga"). No dia a dia, "tinha pago" também é muito usado.</p>
-    <p><strong>Locução verbal:</strong> é um grupo de dois ou mais verbos que funcionam como um só. Ela tem um <span class="hl">verbo auxiliar</span> (ter, haver, ser, estar, ir…) e um <span class="hl">verbo principal</span> em uma forma nominal:</p>
-    <ul>
-      <li><em>Vou cantar</em> (infinitivo)</li>
-      <li><em>Estou cantando</em> (gerúndio)</li>
-      <li><em>Tinha cantado</em> (particípio)</li>
-    </ul>
-    <p class="dica"><b>📘 Livro de atividades:</b> páginas 11 e 12, questões 15 a 18.</p>
+    <p class="suave">Auxiliares comuns: ter, haver, ser, estar, ir.</p>
   </article>
+  </div>
 </section>
 
 <!-- ABA QUIZ -->
-<section id="v-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
-  <section class="painel" id="painel" aria-label="Seu desempenho"></section>
-  <div class="chips" id="chipsQuiz">
-    <button aria-pressed="true" data-s="0">Todas</button>
-    <button aria-pressed="false" data-s="1" style="--c:var(--s1)">1. Instrucional</button>
-    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
-    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+<section id="v-quiz" role="tabpanel" aria-labelledby="t-quiz" class="grade-quiz" hidden>
+  <div class="principal">
+    <div class="chips" id="chipsQuiz" role="group" aria-label="Filtrar por assunto">
+      <button aria-pressed="true" data-s="0">Todas</button>
+      <button aria-pressed="false" data-s="1" style="--c:var(--s1)">Instrucional</button>
+      <button aria-pressed="false" data-s="2" style="--c:var(--s2)">Modos e tempos</button>
+      <button aria-pressed="false" data-s="3" style="--c:var(--s3)">Formas nominais</button>
+    </div>
+    <div class="prog" aria-label="Progresso"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/0</span></div>
+    <div id="anuncio" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+    <div id="palco"></div>
   </div>
-  <div class="prog"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/0</span></div>
-  <div id="anuncio" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
-  <div id="palco"></div>
-  <div class="pontos" id="pontos"></div>
+  <aside class="lado" aria-label="Desempenho e mapa">
+    <details class="painel" id="detPainel"><summary id="sumPainel">Desempenho</summary><div id="painel"></div></details>
+    <details class="mapa" id="detMapa"><summary>Mapa das questões</summary><div class="pontos" id="pontos"></div></details>
+  </aside>
 </section>
 
-</div>
+</main>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="clau" viewBox="0 0 120 120">
@@ -149,6 +186,7 @@
     <path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="#e86aa6"/><circle cx="80" cy="22" r="3" fill="#e86aa6"/>
   </symbol>
 </svg>
+
 
 <script src="js/questoes.js"></script>
 <script src="js/base.js"></script>

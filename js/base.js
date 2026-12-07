@@ -1,4 +1,4 @@
-/* Utilidades, tema, identificação, abas e resumo. */
+/* Utilidades, tema, identificação do aluno, abas e resumo. */
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const guarda={get(k){try{return localStorage.getItem('revlp8-'+k)}catch(e){return null}},set(k,v){try{localStorage.setItem('revlp8-'+k,v)}catch(e){}}};
@@ -12,11 +12,20 @@ if(!tema){tema=(html.dataset.theme==='dark'||(!html.dataset.theme&&matchMedia('(
 aplicaTema(tema);
 $('#btnTema').addEventListener('click',()=>{tema=tema==='escuro'?'claro':'escuro';aplicaTema(tema);guarda.set('tema',tema)});
 
-/* Cabeçalho */
+/* Identificação do aluno (janelinha aberta pelo botão do topo) */
 const CAMPOS=['escola','turma','prof','aluno'];
-function resumoCab(){const a=$('#f-aluno').value.trim(),t=$('#f-turma').value.trim();$('#cabResumo').textContent=[a,t].filter(Boolean).join(' · ')}
-CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);resumoCab()})});
-resumoCab();if($('#f-aluno').value.trim())$('#cabw').open=false;
+const primeiroNome=()=>$('#f-aluno').value.trim().split(' ')[0];
+function atualizaPerfil(){
+  const n=primeiroNome();
+  $('#perfilIni').textContent=n?n[0].toUpperCase():'?';
+  $('#perfilNome').textContent=n||'Quem estuda?';
+  $('#balaoTxt').textContent=(n?'Oi, '+n+'! ':'Oi! ')+'Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. Lembre: vale só o volume 4. 🦉';
+}
+CAMPOS.forEach(k=>{const el=$('#f-'+k);el.value=guarda.get(k)||'';el.addEventListener('input',()=>{guarda.set(k,el.value);atualizaPerfil()})});
+atualizaPerfil();
+const dlg=$('#dlgPerfil');
+$('#btnPerfil').addEventListener('click',()=>dlg.showModal());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 
 /* Abas */
 function abrirAba(a){
@@ -24,7 +33,7 @@ function abrirAba(a){
   ['resumo','quiz'].forEach(v=>$('#v-'+v).hidden=v!==a);
 }
 const abasBt=[...document.querySelectorAll('.abas button')];
-abasBt.forEach(b=>b.addEventListener('click',()=>abrirAba(b.dataset.aba)));
+abasBt.forEach(b=>b.addEventListener('click',()=>{abrirAba(b.dataset.aba);window.scrollTo({top:0})}));
 $('.abas').addEventListener('keydown',e=>{
   const i=abasBt.indexOf(document.activeElement);if(i<0)return;
   const n={ArrowRight:(i+1)%abasBt.length,ArrowLeft:(i-1+abasBt.length)%abasBt.length,Home:0,End:abasBt.length-1}[e.key];
@@ -40,4 +49,3 @@ function mostraResumo(s){
   document.querySelectorAll('#chipsResumo button').forEach(x=>x.setAttribute('aria-pressed',+x.dataset.s===s));
 }
 chips('#chipsResumo',mostraResumo);
-
