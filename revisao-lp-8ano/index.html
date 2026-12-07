@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revisão LP 8º Ano</title>
+<meta name="claude:search" content="Revisão interativa de Língua Portuguesa do 8º ano no visual do app Estude com a Clau, com a corujinha Clau como guia. Tem abas de Resumo e Quiz com 62 questões, uma por vez, em cartões: múltipla escolha, verdadeiro ou falso e ligar o verbo ao tempo. Cobre texto instrucional, modos e tempos verbais e formas nominais, com modo escuro, progresso salvo e cabeçalho com escola, turma, professor e aluno.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/cabecalho.css">
+<link rel="stylesheet" href="css/resumo.css">
+<link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+<div class="tela">
+
+<header class="topo">
+  <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg>
+  <h1>Revisão de Língua Portuguesa<small>8º ano · 4ª Avaliação (Volume 4)</small></h1>
+  <button class="ic" id="btnTema" aria-label="Alternar modo escuro">🌙</button>
+</header>
+
+<details class="cabw" id="cabw" open><summary>🪪 Identificação <span id="cabResumo"></span></summary><section class="cab" aria-label="Identificação">
+  <label class="largo">Escola<input id="f-escola" placeholder="Nome da escola" autocomplete="off"></label>
+  <label>Turma<input id="f-turma" placeholder="Ex.: 8º ano A" autocomplete="off"></label>
+  <label>Professor(a)<input id="f-prof" placeholder="Nome do(a) professor(a)" autocomplete="off"></label>
+  <label class="largo">Aluno(a)<input id="f-aluno" placeholder="Seu nome" autocomplete="off"></label>
+</section></details>
+
+<nav class="abas" role="tablist" aria-label="Seções">
+  <button role="tab" id="t-resumo" aria-controls="v-resumo" data-aba="resumo" aria-selected="true" tabindex="0">📚 Resumo</button>
+  <button role="tab" id="t-quiz" aria-controls="v-quiz" data-aba="quiz" aria-selected="false" tabindex="-1">🎯 Quiz</button>
+</nav>
+
+<!-- ABA RESUMO -->
+<section id="v-resumo" role="tabpanel" aria-labelledby="t-resumo">
+  <div class="balao"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#clau"/></svg><p>Oi! Eu sou a Clau. Leia o resumo de cada assunto e depois vá para o Quiz. 🦉</p></div>
+  <div class="chips" id="chipsResumo">
+    <button aria-pressed="true" data-s="1" style="--c:var(--s1)">1. Texto instrucional</button>
+    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
+    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+  </div>
+
+  <article class="cartao" data-res="1" style="--c:var(--s1)">
+    <h2>📖 Texto Instrucional (Pág. 3)</h2>
+    <p><strong>O que é?</strong> Texto que tem como objetivo <span class="hl">orientar, instruir ou recomendar</span> como realizar algo.</p>
+    <p><strong>Exemplos:</strong> receitas culinárias, manuais de instruções, guias de montagem, regras de jogos.</p>
+    <p><strong>Características:</strong> verbos no <em>modo imperativo</em> (ex.: "Misture", "Corte", "Aperte"), linguagem clara e objetiva, organização em passos ou tópicos, muitas vezes com lista de materiais.</p>
+  </article>
+
+  <article class="cartao" data-res="2" style="--c:var(--s2)" hidden>
+    <h2>⏳ Modos e Tempos Verbais (Pág. 7)</h2>
+    <p><strong>Modo Indicativo:</strong> expressa <span class="hl">certeza</span>, um fato real.</p>
+    <ul>
+      <li><strong>Presente:</strong> ação atual ou habitual (Eu <em>estudo</em>).</li>
+      <li><strong>Pretérito Perfeito:</strong> ação concluída (Eles <em>conversaram</em>, <em>viram</em>).</li>
+      <li><strong>Pretérito Imperfeito:</strong> ação contínua ou habitual no passado (Nós <em>escrevíamos</em>).</li>
+      <li><strong>Pretérito Mais-que-perfeito:</strong> ação passada anterior a outra também passada (Quando cheguei, o filme já <em>começara</em> / já <em>tinha começado</em>).</li>
+      <li><strong>Futuro do Presente:</strong> ação que vai acontecer (Eles <em>conversarão</em>, <em>amarão</em>).</li>
+      <li><strong>Futuro do Pretérito:</strong> ação que dependeria de uma condição (Eles <em>venderiam</em> a casa se pudessem).</li>
+    </ul>
+    <p><strong>Modo Subjuntivo:</strong> expressa <span class="hl">dúvida, desejo ou hipótese</span>.</p>
+    <table class="tab">
+      <tr><th>Tempo</th><th>Pista</th><th>Exemplo</th></tr>
+      <tr><td>Presente</td><td>que…</td><td>Espero que eu <em>estude</em></td></tr>
+      <tr><td>Pretérito Imperfeito</td><td>se…</td><td>Se eu <em>estudasse</em>…</td></tr>
+      <tr><td>Futuro</td><td>quando… / se…</td><td>Quando eu <em>estudar</em>…</td></tr>
+    </table>
+    <p><strong>Modo Imperativo:</strong> expressa <span class="hl">ordem, pedido, conselho ou instrução</span> (o modo do texto instrucional!). Não tem a pessoa "eu".</p>
+    <ul>
+      <li><strong>Afirmativo:</strong> "tu" e "vós" vêm do presente do indicativo sem o <strong>-s</strong> (tu estudas → <em>estuda</em> tu); as demais pessoas vêm do presente do subjuntivo (<em>estude</em> você, <em>estudemos</em> nós).</li>
+      <li><strong>Negativo:</strong> todas as pessoas vêm do presente do subjuntivo, com "não" antes (<em>não estudes</em> tu, <em>não estude</em> você).</li>
+    </ul>
+    <p class="dica"><b>💡 Cuidado:</b> "chegar" pode ser infinitivo ("Chegar cedo é bom") ou futuro do subjuntivo ("Quando você <em>chegar</em>, avise"). Olhe para a frase inteira!</p>
+  </article>
+
+  <article class="cartao" data-res="3" style="--c:var(--s3)" hidden>
+    <h2>📝 Formas Nominais (Pág. 29)</h2>
+    <p>São formas do verbo que não indicam tempo nem pessoa sozinhas e podem funcionar como nomes (substantivo, adjetivo) ou advérbio:</p>
+    <ul>
+      <li><strong>Infinitivo:</strong> termina em <strong>-R</strong> (cantar, aprender, dividir). Pode funcionar como substantivo: "<em>Estudar</em> é importante".</li>
+      <li><strong>Gerúndio:</strong> termina em <strong>-NDO</strong> (cantando, saindo). Indica ação em andamento.</li>
+      <li><strong>Particípio:</strong> regular em <strong>-ADO / -IDO</strong> (cantado, aprendido) ou <em>irregular</em> (feito, escrito, aberto, visto, dito).</li>
+    </ul>
+    <p><strong>Verbos abundantes</strong> têm dois particípios: pagar (pagado / <em>pago</em>), ganhar (ganhado / <em>ganho</em>), gastar (gastado / <em>gasto</em>), aceitar (aceitado / <em>aceito</em>).</p>
+    <p class="dica"><b>💡 Regra tradicional:</b> particípio <strong>regular</strong> com <em>ter</em> e <em>haver</em> ("Ele tinha pagado a conta"); <strong>irregular</strong> com <em>ser</em> e <em>estar</em> ("A conta foi paga"). No dia a dia, "tinha pago" também é muito usado.</p>
+  </article>
+</section>
+
+<!-- ABA QUIZ -->
+<section id="v-quiz" role="tabpanel" aria-labelledby="t-quiz" hidden>
+  <div class="chips" id="chipsQuiz">
+    <button aria-pressed="true" data-s="0">Todas</button>
+    <button aria-pressed="false" data-s="1" style="--c:var(--s1)">1. Instrucional</button>
+    <button aria-pressed="false" data-s="2" style="--c:var(--s2)">2. Modos e tempos</button>
+    <button aria-pressed="false" data-s="3" style="--c:var(--s3)">3. Formas nominais</button>
+  </div>
+  <div class="prog"><div class="barra"><span id="barra"></span></div><span id="progTxt">0/0</span></div>
+  <div id="anuncio" class="so-leitor" aria-live="polite" aria-atomic="true"></div>
+  <div id="palco"></div>
+  <div class="pontos" id="pontos"></div>
+</section>
+
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="clau" viewBox="0 0 120 120">
+    <path d="M46 104 l-6 12 l12 -5 z M74 104 l6 12 l-12 -5 z" fill="#2c3b6e"/>
+    <path d="M30 32 l5 -22 l14 16 z M90 32 l-5 -22 l-14 16 z" fill="#3d4f8a"/>
+    <path d="M36 26 l2 -9 l6 7 z M84 26 l-2 -9 l-6 7 z" fill="#5468ae"/>
+    <ellipse cx="60" cy="68" rx="39" ry="45" fill="#3d4f8a"/>
+    <path d="M60 24 C34 24 24 44 29 60 C34 72 48 70 60 66 C72 70 86 72 91 60 C96 44 86 24 60 24 z" fill="#5468ae"/>
+    <path d="M52 24 l3 -6 l3 6 M60 22 l3 -7 l3 7 M68 24 l3 -6 l3 6" fill="none" stroke="#222f5c" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M25 62 q-12 20 3 44 l5 -7 l3 8 l5 -10 l4 5 q4 -22 -2 -38 z" fill="#2c3b6e" stroke="#222f5c" stroke-width="1" stroke-linejoin="round"/>
+    <path d="M95 62 q12 20 -3 44 l-5 -7 l-3 8 l-5 -10 l-4 5 q-4 -22 2 -38 z" fill="#2c3b6e" stroke="#222f5c" stroke-width="1" stroke-linejoin="round"/>
+    <ellipse cx="60" cy="84" rx="25" ry="26" fill="#f7ead0"/>
+    <path d="M46 74 q4 5 8 0 q4 5 8 0 q4 5 8 0 M42 84 q4 5 8 0 q4 5 8 0 q4 5 8 0 q4 5 8 0 M46 94 q4 5 8 0 q4 5 8 0 q4 5 8 0" fill="none" stroke="#d9c39b" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="46" cy="50" r="12.5" fill="#fff" stroke="#222f5c" stroke-width="1.5"/><circle cx="74" cy="50" r="12.5" fill="#fff" stroke="#222f5c" stroke-width="1.5"/>
+    <path d="M40 50 q6 -8 12 0 M68 50 q6 -8 12 0" fill="none" stroke="#1d2340" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="33" cy="64" rx="5" ry="3" fill="#e86aa6" opacity=".35"/><ellipse cx="87" cy="64" rx="5" ry="3" fill="#e86aa6" opacity=".35"/>
+    <path d="M55 60 l5 9 l5 -9 z" fill="#f2a541"/>
+    <path d="M41 112 l3 -8 l4 8 M48 112 l1 -8 l4 8 M65 112 l3 -8 l4 8 M72 112 l1 -8 l4 8" fill="none" stroke="#f2a541" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 22 l10 -6 l0 12 z M90 22 l-10 -6 l0 12 z" fill="#e86aa6"/><circle cx="80" cy="22" r="3" fill="#e86aa6"/>
+  </symbol>
+</svg>
+
+<script src="js/questoes.js"></script>
+<script src="js/base.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

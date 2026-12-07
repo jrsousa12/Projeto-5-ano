@@ -1,0 +1,18 @@
+.balao{display:flex;gap:.7rem;align-items:flex-start;margin-bottom:1rem}
+.balao svg{width:56px;height:56px;flex:none}
+.balao p{position:relative;margin:0;background:var(--papel);border-radius:var(--raio);padding:.7rem 1rem;box-shadow:var(--sombra);font-weight:600}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.chips button{border:2px solid var(--linha);background:var(--papel);border-radius:99px;padding:.4rem .9rem;font-weight:800;font-size:.9rem;cursor:pointer;min-height:40px;color:var(--suave)}
+.chips button[aria-pressed=true]{border-color:var(--c,var(--noite));background:var(--c,var(--noite));color:#fff}
+.cartao{background:var(--papel);border-radius:var(--raio);padding:1rem 1.1rem;box-shadow:var(--sombra);border-left:8px solid var(--c,var(--noite));margin-bottom:1rem}
+.cartao h2{font-size:1.2rem;color:var(--c);margin:0 0 .5rem}
+html[data-tema=escuro] .cartao h2{filter:brightness(1.15)}
+.cartao p,.cartao li{font-size:.98rem}
+.cartao ul{padding-left:1.2rem}
+.hl{font-weight:800;color:var(--c)}
+.tab{width:100%;border-collapse:collapse;font-size:.9rem;margin:.5rem 0}
+.tab th,.tab td{border:1px solid var(--linha);padding:6px 8px;text-align:left;vertical-align:top}
+.tab th{background:var(--bege)}
+.dica{background:var(--amarelo-claro);border:2px solid var(--amarelo-borda);color:var(--texto);padding:.55rem .8rem;border-radius:12px;font-size:.92rem}
+.dica b{color:var(--amarelo-texto)}
+[hidden]{display:none!important}
