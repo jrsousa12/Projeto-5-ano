@@ -66,7 +66,7 @@ function desenha(foco){
   $('#pontos').innerHTML=lista.map((i,k)=>'<button data-k="'+k+'" class="'+(k===pos?'at ':'')+(resp[i]===null?'':resp[i].ok?'ok':'no')+'" aria-label="Questão '+(k+1)+(resp[i]===null?'':resp[i].ok?' (certa)':' (errada)')+'"'+(k===pos?' aria-current="true"':'')+'>'+(k+1)+'</button>').join('');
   if(pos>=lista.length){return resultado()}
   const i=lista[pos],q=Q[i],r=resp[i];
-  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><div class="q-topo"><span class="tag assunto">'+NOME_CURTO[q.s]+'</span><span class="tag">'+TIPO[q.t||'m']+'</span><span class="num">Questão '+(pos+1)+' de '+lista.length+'</span></div><p class="enun" tabindex="-1">'+q.p+'</p>'+opcoes(i,q,r);
+  let h='<article class="cartao q" style="--c:'+COR[q.s]+'"><div class="q-topo"><span class="tag assunto">'+NOME_CURTO[q.s]+'</span><span class="tag">'+TIPO[q.t||'m']+'</span>'+(q.g?'<span class="tag">'+q.g+'</span>':'')+'<span class="num">Questão '+(pos+1)+' de '+lista.length+'</span></div><p class="enun" tabindex="-1">'+q.p+'</p>'+opcoes(i,q,r);
   if(r!==null){h+='<div class="fb '+(r.ok?'ok':'no')+'">'+coruja+'<div>'+(r.ok?'<b class="sim">Isso aí!</b> ':'<b class="nao">Quase!</b> ')+q.f+(r.ok?'':'<br><button class="btn sec peq" data-rev="'+q.s+'">📖 Ver no resumo</button>')+'</div></div>'}
   h+='<div class="nav"><button class="btn sec" id="ant"'+(pos===0?' disabled':'')+'>← Anterior</button><button class="btn" id="prox"'+(r===null?' disabled':'')+'>'+(pos===lista.length-1?'Ver resultado':'Próxima →')+'</button></div></article>';
   $('#palco').innerHTML=h;

@@ -30,7 +30,7 @@ jobs:
       - name: Montar o site
         run: |
           mkdir -p _site
-          cp -r index.html app-aluna painel-professor revisao-lp-8ano _site/
+          cp -r index.html app-aluna painel-professor revisao-lp-6ano _site/
       - uses: actions/upload-pages-artifact@v3
         if: github.ref_name == 'main'
 
