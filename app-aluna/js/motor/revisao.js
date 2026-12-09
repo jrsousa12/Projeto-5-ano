@@ -41,9 +41,11 @@ export function registrarResposta(estado, q, assuntoId, certa, hoje) {
 }
 
 // Questões do caderno que já chegaram no dia de revisar.
-export function paraRevisarHoje(estado, hoje) {
+// aids (opcional): só os assuntos dessa lista (ex.: os da próxima prova).
+export function paraRevisarHoje(estado, hoje, aids = null) {
+  const so = aids?.length ? new Set(aids) : null;
   return Object.entries(estado.caderno)
-    .filter(([, c]) => c.proxima <= hoje)
+    .filter(([, c]) => c.proxima <= hoje && (!so || so.has(c.assunto)))
     .map(([id, c]) => ({ id, assunto: c.assunto }));
 }
 

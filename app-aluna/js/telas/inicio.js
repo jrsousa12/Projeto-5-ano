@@ -5,7 +5,7 @@ import { clauFala } from '../clau.js';
 import { saudacao } from '../motor/clau-falas.js';
 import { ordemPorProva } from '../util/ordem-provas.js';
 import { listaMaterias, proximaProva, disponivel, assunto } from '../conteudo.js';
-import { assuntosDaProva } from '../grupos.js';
+import { assuntosDaProva, assuntosDaProximaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
@@ -74,7 +74,7 @@ function diasParada(e, d) {
 export function telaInicio(app) {
   const e = app.estado;
   const saud = saudacao(esc(e.nome), diasParada(e, hoje()), sequenciaDias(e.dias, hoje()));
-  const revisar = paraRevisarHoje(e, hoje()).length;
+  const revisar = paraRevisarHoje(e, hoje(), assuntosDaProximaProva(hoje())).length;
   const rodada = lerRodada();
   const abertas = tarefasAbertas(e);
   const tarefa = abertas.length ? (() => {

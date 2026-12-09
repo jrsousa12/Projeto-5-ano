@@ -3,7 +3,7 @@ import { esc } from './util/html.js';
 import { clau } from './clau.js';
 import { hoje } from './util/datas.js';
 import { listaMaterias, proximaProva, disponivel } from './conteudo.js';
-import { assuntosDaProva } from './grupos.js';
+import { assuntosDaProva, assuntosDaProximaProva } from './grupos.js';
 import { barra } from './comum.js';
 import { situacaoMissao, QUESTOES_MISSAO } from './motor/missao.js';
 import { paraRevisarHoje } from './motor/revisao.js';
@@ -23,7 +23,7 @@ export function cartaoMissao(estado) {
   const s = situacaoMissao(estado, d);
   const liberados = m.assuntos.filter((a) => disponivel(a.id));
   const maisFraco = [...liberados].sort((x, y) => (estado.assuntos[x.id]?.estrelas || 0) - (estado.assuntos[y.id]?.estrelas || 0))[0];
-  const praticar = paraRevisarHoje(estado, d).length ? '#revisar' : `#praticar/${maisFraco.id}`;
+  const praticar = paraRevisarHoje(estado, d, assuntosDaProximaProva(d)).length ? '#revisar' : `#praticar/${maisFraco.id}`;
   const jogos = jogosDaMateria(m.id, disponivel);
   const dia = Number(d.slice(-2));
   const jogo = jogos.length && dia % 3 ? `#jogo/${jogos[dia % jogos.length].id}` : `#memoria/${m.id}`;

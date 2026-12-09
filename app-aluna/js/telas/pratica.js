@@ -13,7 +13,7 @@ import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
 import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
 import { questoesSorteadas, assuntosSorteados, TREINOS } from '../motor/sorteio.js';
 import { montarRelampago } from '../motor/simulado.js';
-import { assuntosDaProva, gruposDe } from '../grupos.js';
+import { assuntosDaProva, assuntosDaProximaProva, gruposDe } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
@@ -64,7 +64,7 @@ async function prepararRodada(app, alvo, treino, mid) {
       .map((id) => ({ id, assunto: alvo }));
     return { volta, titulo: `Praticar: ${a.titulo}`, alvo, itens: ids, i: 0, acertos: 0, semente };
   }
-  const itens = paraRevisarHoje(app.estado, hoje()).slice(0, 15);
+  const itens = paraRevisarHoje(app.estado, hoje(), assuntosDaProximaProva(hoje())).slice(0, 15);
   return { volta, titulo: 'Revisão do dia', alvo: null, itens, i: 0, acertos: 0, semente };
 }
 

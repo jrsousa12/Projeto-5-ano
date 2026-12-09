@@ -24,6 +24,10 @@ test('revisão espaçada: erro entra, 2 acertos seguidos tiram do caderno', () =
   assert.equal(e.caderno['x-q01'].proxima, '2026-12-03');
   assert.deepEqual(paraRevisarHoje(e, '2026-12-02'), []);
   assert.equal(paraRevisarHoje(e, '2026-12-03').length, 1);
+  // Filtro por assuntos (revisão do dia só com a próxima prova)
+  assert.equal(paraRevisarHoje(e, '2026-12-03', ['x']).length, 1);
+  assert.equal(paraRevisarHoje(e, '2026-12-03', ['outro']).length, 0);
+  assert.equal(paraRevisarHoje(e, '2026-12-03', []).length, 1); // lista vazia = sem filtro
   registrarResposta(e, q, 'x', true, '2026-12-03');
   assert.equal(e.caderno['x-q01'].proxima, '2026-12-06');
   registrarResposta(e, q, 'x', true, '2026-12-06');

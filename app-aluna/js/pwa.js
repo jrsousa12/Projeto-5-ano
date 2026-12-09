@@ -29,12 +29,24 @@ export function avisarConexao() {
   window.addEventListener('online', () => toast('📶 A internet voltou!', 2500));
 }
 
+// Aviso de versão nova: fica na tela até a aluna clicar em Atualizar (não some sozinho).
+function avisarNovidade() {
+  if (document.getElementById('aviso-atualizar')) return;
+  const el = document.createElement('div');
+  el.id = 'aviso-atualizar';
+  el.className = 'toast';
+  el.setAttribute('role', 'alert');
+  el.innerHTML = '🦉 Tem novidade no app! <button class="btn mini" type="button">Atualizar</button>';
+  el.querySelector('button').addEventListener('click', () => location.reload());
+  document.body.append(el);
+}
+
 export function registrarSW() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
   const tinhaControle = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.register('sw.js').catch(() => {});
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (!tinhaControle) return;
-    toast('🦉 Tem novidade no app! <button class="btn mini" onclick="location.reload()">Atualizar</button>', 8000);
+    avisarNovidade();
   });
 }
