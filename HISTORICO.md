@@ -3,7 +3,13 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 2e3511d -->
+<!-- ultimo-commit: b17710f -->
+
+## 08/12/2026
+- 📦 `6ff733a` Atualiza relatório do motor especialista (Português)
+- 📦 `b463678` Registra o código 'separe o artefato' (remove a revisão temporária de LP da publicação principal)
+- 📦 `b9d2cdf` Merge branch 'main' into ccr-a207a4ed-wk888z
+- 📦 `b17710f` Revisão de LP do 6º ano: 100 questões em blocos; pasta renomeada para revisao-lp-6ano
 
 ## 07/12/2026
 - 🔧 Novas datas (cartaz do dono, 07/12): Matemática 09/12; História e Geografia 15/12; Português (adiada) e Ciências (14/12) sem mudança
@@ -11,6 +17,12 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `e98648d` Novas datas das provas: Matemática 09/12 e História/Geografia 15/12
 - 📦 `2e3511d` Prova de Português em 10/12
 - 🔧 Simulado: aluna escolhe 10, 15 ou 20 questões
+- 📦 `4ba9bcc` Simulado: a aluna escolhe 10, 15 ou 20 questões
+- 📦 `e386ea3` Publica o app temporário de revisão de LP do 8º ano em /revisao-lp-8ano/
+- 📦 `7d52d01` Revisão LP 8º ano: painel de desempenho no quiz
+- 📦 `2806e86` Revisão LP: linguagem adaptada para o 6º ano; corrige gabarito da questão do gerúndio
+- 📦 `5466cd7` Revisão LP: conteúdo alinhado aos quadros e ao cartaz (indicativo e subjuntivo, locuções verbais)
+- 📦 `ee462fe` Revisão LP: visual repaginado (menu inferior, resumo em cartões, painel lateral no quiz)
 
 ## 06/12/2026
 - ✅ Resolvido: Corrigir os achados do motor especialista (relatorios/especialista.md): dica que entrega a resposta (ma-medidas-q26); questões repetidas (lp-verbos-q10 = lp-verbos-2conj-q13 = lp-verbos-3conj-q13; lp-verbos-2conj-q21 ~ q01; lp-verbos-3conj-q21 ~ q01; lp-verbos-q04 ~ lp-verbos-1conj-q01; ma-medidas-q37 ~ q17); porque copiado (lp-pronomes-obliquos-q07). Usar corrigir.js; rodar especialista.js depois — Achados do especialista corrigidos com corrigir.js (roteiros/correcoes/especialista-1.json): dica de ma-medidas-q26 não entrega mais o 1 000; repetidas reescritas (lp-verbos-q10 com 'jogar', 2conj-q13 com 'escrever', 2conj-q21 e 3conj-q21 pedem a conjugação de um verbo flexionado na frase, lp-verbos-q04 pede o grupo só da 1ª, ma-medidas-q37 virou a torneira pingando 500 mL/10 min); porques de lp-pronomes-obliquos-q07 diferenciados. Especialista: 0 graves, 25 avisos leves de linguagem.

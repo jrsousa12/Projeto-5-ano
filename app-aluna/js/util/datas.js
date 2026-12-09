@@ -15,6 +15,12 @@ export function somarDias(txt, n) {
   return hoje(d);
 }
 
+// Primeiro dia cujas provas ainda contam: depois das 12h de hoje, as provas de hoje já "passaram"
+// (as alunas estudam de manhã), então as indicações viram a próxima prova.
+export function diaDeReferencia(dia, agora = new Date()) {
+  return dia === hoje(agora) && agora.getHours() >= 12 ? somarDias(dia, 1) : dia;
+}
+
 export function diasEntre(de, ate) {
   return Math.round((paraData(ate) - paraData(de)) / 86400000);
 }

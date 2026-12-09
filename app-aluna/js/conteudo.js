@@ -1,6 +1,7 @@
 // Carrega o índice das matérias e os assuntos (arquivos JSON em conteudo/).
 import { previaLigada } from './estado.js';
 import { aplicarAjustes } from './motor/ajustes-professor.js';
+import { diaDeReferencia } from './util/datas.js';
 
 let materias = null;
 let indice = null;
@@ -46,8 +47,10 @@ export async function assunto(aid) {
 }
 
 // Próxima prova a partir de hoje (data e matérias do dia).
-export function proximaProva(hoje) {
-  const futuras = materias.materias.filter((m) => m.prova && m.prova >= hoje).sort((a, b) => a.prova.localeCompare(b.prova));
+// Depois das 12h, as provas de hoje não contam mais (ver diaDeReferencia).
+export function proximaProva(hoje, agora = new Date()) {
+  const ref = diaDeReferencia(hoje, agora);
+  const futuras = materias.materias.filter((m) => m.prova && m.prova >= ref).sort((a, b) => a.prova.localeCompare(b.prova));
   if (!futuras.length) return null;
   const data = futuras[0].prova;
   return { data, materias: futuras.filter((m) => m.prova === data) };
