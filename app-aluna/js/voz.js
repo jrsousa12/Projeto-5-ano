@@ -32,28 +32,50 @@ function marcar(modo) {
   b.classList.toggle('tocando', modo !== 'parado');
 }
 
-function tocar() {
-  speechSynthesis.cancel();
-  const g = ++geracao;
-  const inicio = leitura.i;
+function dizer(g, inicio) {
   const resto = leitura.frases.slice(inicio);
   vozEscolhida ||= escolherVoz();
+  let comecou = false;
   resto.forEach((f, k) => {
     const u = new SpeechSynthesisUtterance(f);
     u.lang = 'pt-BR';
     u.rate = 0.95;
     if (vozEscolhida) u.voice = vozEscolhida;
-    u.onstart = () => { if (g === geracao) leitura.i = inicio + k; };
+    u.onstart = () => { comecou = true; if (g === geracao) leitura.i = inicio + k; };
+    u.onerror = (e) => {
+      if (g !== geracao || e.error === 'canceled' || e.error === 'interrupted') return;
+      marcar('parado');
+    };
     if (k === resto.length - 1) u.onend = () => { if (g === geracao) marcar('parado'); };
     speechSynthesis.speak(u);
   });
+  // Motor de voz travado (comum em tablets): se nada começou, reinicia e tenta de novo, uma vez.
+  setTimeout(() => {
+    if (g !== geracao || comecou || leitura.modo !== 'falando') return;
+    speechSynthesis.cancel();
+    setTimeout(() => {
+      if (g !== geracao) return;
+      speechSynthesis.resume();
+      dizer(g, inicio);
+    }, 150);
+  }, 2500);
   marcar(resto.length ? 'falando' : 'parado');
+}
+
+function tocar() {
+  speechSynthesis.cancel();
+  speechSynthesis.resume(); // destrava motor que ficou pausado
+  const g = ++geracao;
+  const inicio = leitura.i;
+  // Pequena espera depois do cancel(): falar na mesma hora falha em vários Androids.
+  marcar(leitura.frases.length > inicio ? 'falando' : 'parado');
+  setTimeout(() => { if (g === geracao) dizer(g, inicio); }, 80);
 }
 
 export function falar(texto, botao = null) {
   if (!temVoz()) return;
   calar();
-  leitura = { frases: semMarcas(texto).split(/(?<=[.!?])\s+/).filter(Boolean), i: 0, botao, modo: 'parado' };
+  leitura = { frases: (semMarcas(texto).match(/[^.!?]+[.!?]*\s*/g) || []).map((f) => f.trim()).filter(Boolean), i: 0, botao, modo: 'parado' };
   tocar();
 }
 

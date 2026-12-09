@@ -13,6 +13,7 @@ const VOZ_FALSA = () => {
     getVoices: () => [], onvoiceschanged: null,
     speak(u) { fila.push(u); if (fila.length === 1) u.onstart?.(); },
     cancel() { const v = fila.splice(0); v.forEach((u) => u.onend?.()); },
+    resume() {},
   } });
   window.__proxima = () => { const u = fila.shift(); if (!u) return; window.__ditas.push(u.text); u.onend?.(); fila[0]?.onstart?.(); };
 };
@@ -37,11 +38,13 @@ try {
 
   await btn.click();
   conferir((await btn.innerText()) === '⏸️' && (await btn.getAttribute('aria-label')) === 'Pausar a leitura', '🔊 vira ⏸️ ao começar a ler');
+  await p.waitForTimeout(150); // a fala começa após uma pequena espera
   await p.evaluate(() => window.__proxima()); // 1ª frase lida; começa a 2ª
   await btn.click();
   conferir((await btn.innerText()) === '▶️', '⏸️ pausa e mostra ▶️');
   await btn.click();
   conferir((await btn.innerText()) === '⏸️', '▶️ continua a leitura');
+  await p.waitForTimeout(150);
   for (let k = 1; k < total; k++) await p.evaluate(() => window.__proxima());
   const ditas = await p.evaluate(() => window.__ditas);
   conferir(ditas.length === total && new Set(ditas).size === total, 'continua da frase em que parou (sem repetir nem pular)');
