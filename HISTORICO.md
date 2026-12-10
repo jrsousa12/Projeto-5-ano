@@ -3,12 +3,16 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 44917b9 -->
+<!-- ultimo-commit: 8def0ae -->
+
+## 10/12/2026
+- 🔧 Prova de História e Geografia antecipada para 11/12
 
 ## 09/12/2026
 - 📦 `891a45e` Provas: depois das 12h as indicações passam para a próxima prova
 - 🔧 Leitura em voz alta mais robusta no tablet: espera após cancelar, destrava motor, nova tentativa se travar, sem regex incompatível com Safari antigo
 - 📦 `44917b9` Voz: leitura mais robusta em tablets (reinicia motor travado, sem lookbehind)
+- 📦 `8def0ae` Revisão do dia só com a próxima prova; aviso de atualização fixo até clicar
 
 ## 08/12/2026
 - 📦 `6ff733a` Atualiza relatório do motor especialista (Português)

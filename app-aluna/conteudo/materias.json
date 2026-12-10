@@ -174,7 +174,7 @@
       "id": "historia",
       "nome": "História",
       "icone": "🏛️",
-      "prova": "2026-12-15",
+      "prova": "2026-12-11",
       "assuntos": [
         {
           "id": "hi-constituicao",
@@ -191,7 +191,7 @@
       "id": "geografia",
       "nome": "Geografia",
       "icone": "🗺️",
-      "prova": "2026-12-15",
+      "prova": "2026-12-11",
       "assuntos": [
         {
           "id": "ge-climas-brasil",
