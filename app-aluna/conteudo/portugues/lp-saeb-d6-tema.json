@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d6-tema",
+  "materia": "portugues",
+  "titulo": "Leitura: qual é o tema do texto",
+  "habilidades": [
+    "EF35LP03"
+  ],
+  "revisada": false,
+  "clau": "Olá, pensadora! Vamos descobrir como olhar o texto inteiro de cima, igual a uma corujinha no galho, para achar a ideia principal!",
+  "objetivos": [
+    "Vou aprender a identificar o assunto principal que atravessa o texto inteiro.",
+    "Vou aprender a separar o tema geral de pequenos detalhes que aparecem só em uma frase.",
+    "Vou aprender a escolher um resumo curto que explique bem do que o texto trata."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é o **tema**",
+      "texto": "O **tema** é o assunto principal de um texto. É aquilo sobre o que o texto todo conversa, do começo ao fim. Se alguém perguntar \"sobre o que você leu?\", a sua resposta curta e direta será o tema.",
+      "exemplo": "Uma notícia que fala de plantar sementes, regar canteiros e colher alface na escola tem como tema a criação de uma horta escolar."
+    },
+    {
+      "titulo": "Olhe o **título** e a primeira frase",
+      "texto": "Em muitos textos, o **título** já entrega uma pista forte sobre o assunto central. A primeira e a última frase também costumam repetir ou resumir a ideia mais importante.",
+      "exemplo": "Um verbete chamado \"Tatu-bola\" que descreve onde ele vive, o que come e como se enrola trata das características desse animal."
+    },
+    {
+      "titulo": "Tema não é um **detalhe** isolado",
+      "texto": "Um erro muito comum é confundir o tema com um pequeno **detalhe** que apareceu em uma única frase. O tema precisa abraçar o texto inteiro, e não apenas uma parte pequena dele.",
+      "exemplo": "Se uma fábula inteira fala sobre amizade e em uma frase cita um chapéu azul, o tema é a amizade, e não o chapéu azul."
+    },
+    {
+      "titulo": "Cuidado com o tema **amplo demais**",
+      "texto": "Um assunto **amplo demais** fala de algo gigantesco que não combina só com aquele texto. Prefira a opção que seja específica o bastante para explicar exatamente o que você acabou de ler.",
+      "exemplo": "Se o texto ensina como preparar salada de frutas, \"a alimentação no mundo inteiro\" é amplo demais; o certo é \"o preparo de uma salada de frutas\"."
+    },
+    {
+      "titulo": "Teste da pergunta única",
+      "texto": "Depois de ler, faça o teste: \"todas as frases do texto ajudam a falar sobre essa alternativa?\". Se a resposta for sim, você encontrou a **ideia central**. Se só uma frase falar daquilo, é apenas um detalhe.",
+      "exemplo": "Em um aviso sobre vacinação de cães e gatos, todas as frases tratam do dia, hora e local de vacinar os bichinhos: esse é o tema."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Sempre desconfie de alternativas que copiam apenas um pequeno pedaço do início ou do fim do texto — isso costuma ser um detalhe, não o tema.",
+    "Evite também respostas vagas demais, que serviriam para qualquer livro ou notícia parecida.",
+    "Faça a si mesma a pergunta: \"qual frase resume o texto inteiro?\" antes de escolher a resposta."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Tema",
+      "significado": "Assunto principal tratado ao longo do texto inteiro."
+    },
+    {
+      "termo": "Ideia central",
+      "significado": "Resumo mais importante do que o texto quer comunicar."
+    },
+    {
+      "termo": "Detalhe",
+      "significado": "Informação pequena que aparece em só uma parte do texto."
+    },
+    {
+      "termo": "Título",
+      "significado": "Nome do texto que costuma dar pistas sobre o assunto principal."
+    },
+    {
+      "termo": "Amplo demais",
+      "significado": "Ideia grande e vaga demais, que não resume com precisão o texto lido."
+    }
+  ],
+  "resumao": [
+    "O tema é o assunto principal do texto inteiro, do começo ao fim.",
+    "O título, a primeira e a última frase ajudam a descobrir a ideia central.",
+    "Não confunda o tema com um pequeno detalhe de uma frase só.",
+    "Não escolha uma resposta ampla demais ou vaga demais.",
+    "Teste se todas as partes do texto se ligam à alternativa escolhida.",
+    "Pense em como resumiria o texto em poucas palavras para uma amiga."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d6-tema-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Bilhete\n\nLucas,\n\nNão esqueça de separar o uniforme azul, a meia branca e o tênis para o jogo de amanhã de manhã. Também coloquei sua garrafa de água na geladeira para levar bem gelada. O técnico avisou que o aquecimento começa cedo, então vá dormir logo depois do jantar.\n\nBeijo,\nMamãe",
+      "enunciado": "Qual é o assunto principal desse bilhete?",
+      "alternativas": [
+        "A preparação para um jogo.",
+        "A compra de uma garrafa nova para a escola.",
+        "As regras do jantar em família durante a semana.",
+        "O tamanho do uniforme azul usado pelo time."
+      ],
+      "porque": [
+        "A garrafa já existia e foi posta na geladeira; o bilhete trata de todos os preparos para o jogo.",
+        "O jantar aparece só como referência para Lucas ir dormir cedo antes do jogo.",
+        "O texto não discute o tamanho do uniforme, apenas lembra Lucas de separá-lo."
+      ],
+      "explicacao": "Separar uniforme, meia, tênis, água gelada e dormir cedo giram todos em torno de uma mesma ideia: preparar-se para o jogo do dia seguinte.",
+      "dica": "Pense para qual evento todos os itens do bilhete foram lembrados."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q02",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Convite\n\nVenha celebrar a tarde de jogos de tabuleiro da turma do 5º ano!\nTraga seu jogo favorito, um suco para dividir e muita vontade de se divertir em grupo. Teremos mesas para dama, dominó e memória na varanda coberta da escola.\n\nSábado, das 15h às 17h30. Esperamos vocês!",
+      "enunciado": "Esse convite trata principalmente de",
+      "alternativas": [
+        "um encontro para jogar em grupo.",
+        "a história antiga dos jogos de tabuleiro no Brasil.",
+        "o preparo de sucos naturais na varanda da escola.",
+        "as regras completas do jogo de dama e dominó."
+      ],
+      "porque": [
+        "O texto não conta a história antiga dos jogos, apenas convida para uma tarde divertida.",
+        "O suco é apenas um detalhe para dividir durante o lanche do encontro.",
+        "Dama e dominó são apenas exemplos de jogos disponíveis, sem explicar regras."
+      ],
+      "explicacao": "Todo o convite apresenta dia, horário, local e sugestões para uma tarde de jogos de tabuleiro entre colegas.",
+      "dica": "Procure a ideia que aparece logo na primeira frase e reúne todo o convite."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q03",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Aviso\n\nCuidando dos livros da biblioteca\n\nAntes de abrir um livro, verifique se suas mãos estão limpas e secas. Não dobre o canto das páginas para marcar onde parou; peça um marcador colorido no balcão. Ao terminar a leitura, guarde o exemplar no lugar combinado para que o próximo leitor também aproveite.",
+      "enunciado": "Qual é o tema central desse aviso?",
+      "alternativas": [
+        "Conservação dos livros da biblioteca.",
+        "A entrega de marcadores coloridos na escola inteira.",
+        "Os melhores horários para ler livros em casa.",
+        "A criação de uma história sobre limpeza das mãos."
+      ],
+      "porque": [
+        "Pedir um marcador é apenas uma das dicas para cuidar das páginas, e não o assunto todo.",
+        "O aviso não cita horários de leitura nem atividades feitas em casa.",
+        "Lavar as mãos é um detalhe de cuidado antes de abrir o livro, não uma história."
+      ],
+      "explicacao": "Mãos limpas, não dobrar páginas e guardar corretamente ensinam a cuidar e conservar os livros da biblioteca.",
+      "dica": "Observe o título e junte todas as orientações dadas no texto."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Receita de Brigadeiro de Colher\n\nEm uma panela, coloque uma lata de leite condensado, duas colheres de chocolate em pó e uma colher de manteiga. Peça a um adulto para mexer em fogo baixo até desgrudar levemente do fundo. Espere esfriar um pouco, distribua em potinhos e decore com granulado.",
+      "enunciado": "Qual é o assunto principal desse texto?",
+      "alternativas": [
+        "Como fazer brigadeiro de colher.",
+        "Como cultivar cacau para produzir chocolate em pó.",
+        "A importância de usar potinhos decorados em festas.",
+        "Os cuidados gerais com o fogão da cozinha inteira."
+      ],
+      "porque": [
+        "O texto não explica como se planta cacau, apenas usa chocolate em pó na receita.",
+        "Os potinhos aparecem só na última frase, como forma de servir o doce pronto.",
+        "Falar de fogão inteiro é amplo demais; o foco é apenas o preparo do doce."
+      ],
+      "explicacao": "Ingredientes e modo de fazer explicam passo a passo como preparar um brigadeiro de colher.",
+      "dica": "Olhe o título e veja que ação todo o texto ensina."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q05",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Cartaz\n\nCampanha de Vacinação de Cães e Gatos\n\nProteja seu melhor amigo! Neste sábado, das 8h às 16h, a equipe de saúde vai aplicar a vacina gratuita contra a raiva na praça do bairro. Traga a carteirinha do animal e mantenha cães na coleira e gatos em caixa de transporte.",
+      "enunciado": "Sobre o que esse cartaz informa principalmente?",
+      "alternativas": [
+        "Vacinação gratuita de cães e gatos.",
+        "A venda de coleiras novas na praça do bairro.",
+        "A história das doenças de animais no planeta inteiro.",
+        "A adoção de filhotes encontrados perto da praça."
+      ],
+      "porque": [
+        "A coleira é citada apenas como regra de segurança para levar os cães ao local.",
+        "Falar de doenças no planeta inteiro é amplo demais para esse cartaz local.",
+        "O cartaz trata de vacinar animais que já têm dono, e não de adoção."
+      ],
+      "explicacao": "O cartaz traz dia, horário, local e regras para a campanha de vacinação gratuita de cães e gatos.",
+      "dica": "Leia a frase em destaque no topo do cartaz."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q06",
+      "tipo": "vf",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Bilhete\n\nCamila,\n\nHoje a vovó vai nos ensinar a plantar temperos em vasos pequenos na varanda. Já comprei terra fofa, pedrinhas para o fundo e sementes de manjericão e cebolinha. Quando voltar do curso de desenho, vista uma roupa que possa sujar um pouquinho.\n\nAté logo,\nTia Júlia",
+      "afirmacao": "O assunto principal do bilhete é o plantio de temperos em vasos na varanda.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Quase todas as frases falam dos materiais, das sementes e da roupa para plantar temperos com a vovó.",
+      "dica": "Repare no que a vovó, a terra, as pedrinhas e as sementes têm em comum."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q07",
+      "tipo": "vf",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Diálogo\n\n— Que tal organizarmos nossa mochila da escola hoje à noite? — sugeriu o pai.\n— Boa ideia! Assim eu já deixo o estojo pronto, separo os livros de português e guardo a garrafinha — respondeu Sofia.\n— E amanhã saímos bem tranquilos, sem pressa!",
+      "afirmacao": "O assunto principal desse diálogo é a cor dos livros de português de Sofia.",
+      "resposta": false,
+      "explicacao": "Falso! O diálogo nem cita cor de livros; o assunto principal é organizar a mochila à noite para sair sem pressa no dia seguinte.",
+      "dica": "Observe o que pai e filha combinam fazer na primeira fala."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP03",
+      "nivel": 1,
+      "texto": "Aviso da Quadra\n\nHorário de uso das bicicletas\n\nPara garantir a segurança de todos, o uso de bicicletas e patins na praça interna só está permitido depois das 17h. Durante a entrada e a saída das aulas, os pequenos costumam correr pelo espaço. Pedimos atenção especial às famílias.",
+      "enunciado": "O texto tem como assunto principal ___ na praça interna.",
+      "alternativas": [
+        "a regra de horário para bicicletas e patins",
+        "o preço de patins novos vendidos perto da escola",
+        "a reforma completa de várias praças da cidade",
+        "o treino diário dos corredores menores da escola"
+      ],
+      "porque": [
+        "O aviso não fala em vender patins nem menciona preços em nenhum momento.",
+        "Não se trata de reforma da cidade inteira, e sim de um horário em uma praça.",
+        "As crianças correndo são citadas apenas para explicar por que existe o horário."
+      ],
+      "explicacao": "Tanto o título quanto o corpo do aviso tratam do horário certo para andar de bicicleta e patins com segurança.",
+      "dica": "Relacione o título do aviso ao horário citado no texto."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nEscola cria feira de ciências com sucata\n\nOs alunos do 5º ano transformaram garrafas plásticas, tampinhas e caixas de papelão em brinquedos que se movem com o vento. Durante a feira, cada grupo explicou para os visitantes como o vento faz as rodas girarem. A escola destacou que a atividade juntou diversão e reaproveitamento de materiais.",
+      "enunciado": "Qual frase resume melhor a ideia central dessa notícia?",
+      "alternativas": [
+        "Alunos fizeram brinquedos com sucata.",
+        "Visitantes aprenderam a fabricar caixas de papelão.",
+        "A escola explicou como surgem os ventos fortes no país.",
+        "Os grupos juntaram tampinhas para guardar na sala."
+      ],
+      "porque": [
+        "As caixas foram reaproveitadas pelos alunos, e não fabricadas pelos visitantes.",
+        "Explicar todos os ventos do país é amplo demais; o texto só fala da feira.",
+        "As tampinhas viraram brinquedos que giram com o vento, não ficaram guardadas."
+      ],
+      "explicacao": "A notícia inteira mostra como os estudantes usaram sucata para montar brinquedos movidos a vento na feira de ciências.",
+      "dica": "Procure a opção que une sucata, brinquedos e feira ao mesmo tempo."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Fábula\n\nO leão e o passarinho\n\nUm pequeno passarinho levou água no bico todos os dias para um leão que estava machucado perto do rio. Dias depois, quando o passarinho ficou preso em uma teia grossa, o leão já forte correu e soltou o amigo com cuidado. Assim, os dois aprenderam que ninguém é pequeno demais para ajudar.",
+      "enunciado": "Qual é a ideia central dessa fábula?",
+      "alternativas": [
+        "A troca de ajuda entre amigos.",
+        "A vida dos animais que moram perto do rio.",
+        "A força das teias grossas encontradas na floresta.",
+        "O tamanho do bico usado para carregar água fresca."
+      ],
+      "porque": [
+        "Falar de todos os animais perto do rio é amplo demais para a história dos dois.",
+        "A teia aparece em uma única cena para mostrar o momento do resgate.",
+        "O bico do passarinho é um detalhe da primeira ação, não a lição inteira."
+      ],
+      "explicacao": "Primeiro o passarinho ajuda o leão; depois o leão retribui soltando o amigo. A história inteira trata da ajuda mútua e da amizade.",
+      "dica": "Observe o que o passarinho faz no início e o que o leão faz no final."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q11",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Conto\n\nA receita da amizade\n\nQuando Beatriz mudou de escola, sentiu muita timidez no primeiro recreio. Sentou em um banco sozinha, segurando seu lanche. Logo chegou Lorena com duas maçãs e perguntou se podia sentar ali. Elas conversaram sobre desenhos, dividiram as frutas e combinaram de brincar juntas todos os dias. Na volta para casa, Beatriz já sorria animada.",
+      "enunciado": "Do que trata principalmente essa história?",
+      "alternativas": [
+        "O começo de uma amizade nova.",
+        "A diferença entre dois tipos de maçãs doces.",
+        "Como arrumar o banco do pátio antes do recreio.",
+        "Os motivos que levam famílias a mudar de bairro."
+      ],
+      "porque": [
+        "As maçãs servem só como gesto de carinho no encontro das duas meninas.",
+        "O banco é apenas o lugar onde Beatriz estava sentada no início do conto.",
+        "O texto não explica por que Beatriz mudou de escola, só conta o recreio."
+      ],
+      "explicacao": "Da timidez inicial de Beatriz até o sorriso na volta para casa, o conto mostra como nasceu uma nova amizade no recreio.",
+      "dica": "Compare como Beatriz estava no começo e como ficou no final da história."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q12",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Poema\n\nMinha rua tem som\n\nDe manhã o galo canta,\no portão faz um rangido,\na bicicleta passa leve\ncom seu sino divertido.\n\nDe tarde riem as crianças,\no vendedor traz o pregão,\ne à noite o vento sopra baixo\ncomo doce canção.",
+      "enunciado": "Qual é o tema principal do poema?",
+      "alternativas": [
+        "Os sons do dia a dia na rua.",
+        "O barulho irritante das bicicletas na cidade inteira.",
+        "As brincadeiras que acontecem dentro da escola.",
+        "Como cuidar de galos que acordam cedo no quintal."
+      ],
+      "porque": [
+        "O poema fala da bicicleta com carinho, como um sino divertido, não como algo irritante.",
+        "O texto trata dos sons da rua ao longo do dia, sem citar a escola.",
+        "O galo aparece em um só verso, entre vários outros sons da manhã."
+      ],
+      "explicacao": "Galo, portão, sino da bicicleta, riso de crianças, pregão e vento formam um retrato dos sons da rua da manhã até a noite.",
+      "dica": "Leia o título e repare no que todas as estrofes têm em comum."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Verbete\n\nBeija-flor\n\nO beija-flor é uma das menores aves da natureza e se destaca pelas penas brilhantes. Ele bate as asas tão depressa que consegue ficar parado no ar enquanto bebe o néctar das flores. Além disso, ajuda as plantas levando pólen de uma flor para outra durante seus voos diários.",
+      "enunciado": "Qual é o assunto principal desse verbete?",
+      "alternativas": [
+        "Características e hábitos do beija-flor.",
+        "O tamanho das diferentes flores encontradas nas matas.",
+        "A receita do néctar doce produzido pelas plantas.",
+        "A diferença entre asas curtas e penas escuras."
+      ],
+      "porque": [
+        "As flores aparecem apenas para explicar do que a ave se alimenta.",
+        "O texto não dá nenhuma receita nem explica como o néctar é produzido.",
+        "O verbete não compara diferentes tipos de asas e penas de várias aves."
+      ],
+      "explicacao": "O verbete apresenta o tamanho, as penas brilhantes, o jeito de voar, o alimento e a ajuda do beija-flor às plantas.",
+      "dica": "Observe que todas as frases falam sobre a mesma ave."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q14",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Diálogo\n\n— Nina, você viu que o nosso canteiro de girassóis brotou? — perguntou Pedro.\n— Vi sim! As folhinhas verdes já estão aparecendo na terra — disse Nina, empolgada.\n— Vamos continuar regando toda manhã sem encharcar demais.\n— Combinado! Logo teremos flores amarelas enfeitando o pátio inteiro.",
+      "enunciado": "Sobre o que Nina e Pedro conversam principalmente?",
+      "alternativas": [
+        "O crescimento dos girassóis.",
+        "A melhor cor de tinta para pintar o pátio.",
+        "A quantidade de chuva que cai durante o ano.",
+        "O tamanho dos vasos usados dentro da sala."
+      ],
+      "porque": [
+        "O amarelo citado no fim vem das flores dos girassóis, não de tinta.",
+        "Os colegas falam em regar o canteiro, sem discutir chuvas do ano inteiro.",
+        "O texto fala de um canteiro no pátio, e não de vasos dentro da sala."
+      ],
+      "explicacao": "As quatro falas giram em torno dos girassóis brotando, de como regá-los e da alegria de vê-los florir no pátio.",
+      "dica": "Veja qual planta acompanha a conversa da primeira à última fala."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q15",
+      "tipo": "vf",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nVoluntários recolhem lixo na beira do rio\n\nNa manhã de domingo, cerca de quarenta moradores se juntaram com sacos e luvas para retirar plásticos e garrafas deixados às margens do rio Verde. Ao fim da ação, a equipe separou o material reciclável e instalou placas pedindo que todos cuidem da natureza local.",
+      "afirmacao": "O assunto principal da notícia é a ação de moradores para limpar a beira do rio.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Todo o texto descreve o grupo de moradores retirando lixo, separando recicláveis e pedindo cuidado com o rio.",
+      "dica": "Confira se o título e o corpo da notícia tratam da mesma ação."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q16",
+      "tipo": "vf",
+      "habilidade": "EF35LP03",
+      "nivel": 2,
+      "texto": "Fábula\n\nA tartaruga e a ponte\n\nUma tartaruga queria atravessar o riacho para visitar o pomar, mas a ponte de madeira era comprida. Ela respirou fundo e deu um passo de cada vez, sem desistir mesmo quando os bichos mais apressados riam. Horas depois, chegou calma e feliz ao outro lado do riacho.",
+      "afirmacao": "A ideia principal dessa fábula é explicar como construir uma ponte de madeira sobre riachos.",
+      "resposta": false,
+      "explicacao": "Falso! A ponte apenas faz parte do cenário; a ideia principal é mostrar que seguir com persistência ajuda a chegar ao objetivo.",
+      "dica": "Pense no ensinamento que a atitude da tartaruga deixa no final."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q17",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 3,
+      "texto": "Conto\n\nO caderno de receitas da vovó\n\nClara encontrou um caderno antigo cheio de manchas de açúcar e farinha na gaveta da avó. Em cada página havia uma história junto da receita: o bolo da chuva, o pão de queijo do domingo e o doce de leite da festa junina. Clara resolveu passar tudo a limpo com a avó para guardar essas memórias para sempre.",
+      "enunciado": "Qual alternativa expressa melhor o tema central desse conto?",
+      "alternativas": [
+        "Preservar memórias de família.",
+        "A lista completa de ingredientes da festa junina.",
+        "O modo certo de limpar gavetas antigas da cozinha.",
+        "Como evitar manchas de açúcar em folhas de caderno."
+      ],
+      "porque": [
+        "A festa junina aparece como apenas um dos exemplos dentro do caderno antigo.",
+        "A gaveta é só o lugar onde o caderno foi achado, não o foco do conto.",
+        "As manchas mostram que o caderno foi muito usado, sem ensinar a limpá-las."
+      ],
+      "explicacao": "Ao passar a limpo as receitas cheias de histórias com a avó, Clara busca guardar e valorizar as lembranças da família.",
+      "dica": "Repare na frase final do conto: o que Clara quer guardar para sempre?"
+    },
+    {
+      "id": "lp-saeb-d6-tema-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 3,
+      "texto": "Notícia curta\n\nCrianças criam jornal mural na escola\n\nUma vez por mês, estudantes do 5º ano escolhem notícias do bairro, entrevistam funcionários e desenham tirinhas para o jornal mural fixado perto da entrada. Os colegas param para ler durante o recreio e deixam sugestões em uma caixa ao lado. Para a diretora, o projeto incentiva a leitura e aproxima as turmas.",
+      "enunciado": "Qual é a ideia central dessa notícia?",
+      "alternativas": [
+        "Um jornal feito pelos alunos.",
+        "A invenção da imprensa no mundo inteiro.",
+        "O horário certo para desenhar tirinhas no recreio.",
+        "Como construir uma caixa para guardar sugestões."
+      ],
+      "porque": [
+        "Falar da imprensa no mundo inteiro é amplo demais para uma notícia escolar.",
+        "As tirinhas são apenas uma das partes do jornal mural, não o tema todo.",
+        "A caixa de sugestões é apenas um detalhe usado para ouvir os leitores."
+      ],
+      "explicacao": "A notícia apresenta o funcionamento, os leitores e os benefícios do jornal mural produzido pelos alunos do 5º ano.",
+      "dica": "Volte ao título e confira se todas as frases falam desse mesmo projeto."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q19",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "nivel": 3,
+      "texto": "Verbete\n\nPolinização\n\nA polinização é a troca de pólen que permite às plantas produzir frutos e sementes. Abelhas, borboletas e até o vento ajudam nesse transporte enquanto passam de uma flor para outra. Sem esse processo natural, muitas árvores e hortas teriam dificuldade para gerar alimentos usados por pessoas e animais.",
+      "enunciado": "Qual é o assunto principal explicado pelo verbete?",
+      "alternativas": [
+        "A importância da polinização.",
+        "Como as abelhas constroem colmeias em árvores.",
+        "Os alimentos consumidos pelo mundo inteiro.",
+        "A velocidade do vento em dias quentes de verão."
+      ],
+      "porque": [
+        "As abelhas aparecem apenas como um exemplo de quem leva o pólen, sem citar colmeias.",
+        "Os alimentos são mencionados para mostrar o efeito da polinização, não listados no mundo todo.",
+        "O vento é citado como ajudante natural, sem falar em velocidade nem em verão."
+      ],
+      "explicacao": "O texto define o que é polinização, cita quem realiza esse transporte e mostra por que ele é essencial para gerar alimentos.",
+      "dica": "Junte a primeira frase à última frase do verbete."
+    },
+    {
+      "id": "lp-saeb-d6-tema-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP03",
+      "nivel": 3,
+      "texto": "Poema\n\nTempo de colher\n\nPrimeiro escolho a semente,\npreparo o solo com calma,\nrego de leve o canteiro\ncom o mesmo carinho da alma.\n\nDepois espero os dias,\no broto rompe o chão,\ne o fruto doce na mesa\npremia minha atenção.",
+      "enunciado": "O poema tem como tema central ___.",
+      "alternativas": [
+        "a paciência ao cultivar uma planta",
+        "a compra de sementes raras em uma feira grande",
+        "o sabor das frutas colhidas no país",
+        "as ferramentas usadas para cavar buracos fundos"
+      ],
+      "porque": [
+        "O poema fala em escolher a semente com calma, sem citar compra nem feira.",
+        "Falar de todas as frutas do país é amplo demais para esses oito versos.",
+        "Nenhuma ferramenta de cavar é mencionada no texto."
+      ],
+      "explicacao": "Da escolha da semente até o fruto na mesa, o poema celebra o cuidado e a paciência necessários durante todo o cultivo.",
+      "dica": "Observe as palavras calma, espero os dias e atenção ao longo do poema."
+    }
+  ]
+}
