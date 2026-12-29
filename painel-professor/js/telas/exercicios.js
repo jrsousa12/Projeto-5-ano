@@ -1,14 +1,20 @@
 // Exercícios para imprimir: escolher o assunto e a quantidade → folha A4 com espaço para o nome e gabarito no fim.
 // As alternativas são embaralhadas (no arquivo, a 1ª é a certa).
 import { esc, md } from '../../../app-aluna/js/util/html.js';
+import { textoHtml } from '../../../app-aluna/js/questoes/montar.js';
 import { embaralhar } from '../../../app-aluna/js/util/sorteio.js';
 import { listaMaterias, pronto, assunto, infoAssunto } from '../conteudo.js';
 
 const LETRAS = 'abcdefgh';
 const lacuna = (txt) => md(txt).replace(/_{2,}/g, '<span class="linha-lacuna"></span>');
 
-// Cada questão vira { html, gabarito }.
+// Cada questão vira { html, gabarito }; o texto de leitura, se houver, vai antes da pergunta.
 function folhaQuestao(q) {
+  const f = folhaSemTexto(q);
+  return q.texto ? { ...f, html: textoHtml(q) + f.html } : f;
+}
+
+function folhaSemTexto(q) {
   if (q.tipo === 'vf') return { html: `<p>( &nbsp; ) ${md(q.afirmacao)}</p><p class="dica">Escreva V (verdadeiro) ou F (falso).</p>`, gabarito: q.resposta ? 'V' : 'F' };
   if (q.tipo === 'multipla' || q.tipo === 'lacuna') {
     const alts = embaralhar(q.alternativas);

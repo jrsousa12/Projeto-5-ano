@@ -31,6 +31,16 @@ const FOCO = {
   'ci-animais-grupos': 'Abertura do capítulo: o que é animal, hábitat (terrestres, aquáticos, anfíbios), locomoção, comunicação, ovíparos e vivíparos, invertebrados × vertebrados e Zoologia.',
 };
 
+// Assuntos de leitura do Saeb: levam as regras de roteiros/regras-leitura-saeb.md e um foco por descritor.
+const FOCO_LEITURA = {
+  'lp-saeb-d1-localizar': 'Descritor D1: localizar informações explícitas (quem, o quê, onde, quando), escritas no texto. Os distratores usam outros dados do próprio texto.',
+  'lp-saeb-d3-sentido': 'Descritor D3: inferir o sentido de uma palavra ou expressão pelo contexto. Os distratores são outros sentidos possíveis da palavra fora daquele texto.',
+  'lp-saeb-d4-implicita': 'Descritor D4: inferir uma informação implícita (o que dá para concluir por pistas, sem estar escrito). Os distratores são conclusões apressadas ou frases copiadas do texto que não respondem.',
+  'lp-saeb-d6-tema': 'Descritor D6: identificar o tema (o assunto principal do texto todo). Os distratores são detalhes do texto ou temas amplos demais.',
+};
+Object.entries(FOCO_LEITURA).forEach(([id, f]) => { FOCO[id] = `assunto de LEITURA (modelo Saeb). ${f} Os cartões ensinam a estratégia de leitura, com exemplos curtos.`; });
+const REGRAS_LEITURA = join(RAIZ, 'roteiros', 'regras-leitura-saeb.md');
+
 const habilidades = lerJson(join(CONTEUDO, 'habilidades.json'));
 
 function materialDe(id) {
@@ -56,6 +66,8 @@ export function montarPrompt(id) {
     .replace('{{MATERIA}}', m.id)
     .replace('{{HABILIDADES}}', habs + foco)
     .replace('{{MATERIAL}}', materialDe(id));
+  // As regras de leitura entram antes do formato da resposta (no lote, aparecem uma vez só).
+  if (FOCO_LEITURA[id]) corpo = corpo.replace('### Formato da resposta', () => `${readFileSync(REGRAS_LEITURA, 'utf8').trim()}\n\n### Formato da resposta`);
   return `${corpo}\n`;
 }
 

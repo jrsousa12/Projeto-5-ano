@@ -66,6 +66,10 @@ export const REGRAS = {
   'lp-pronomes-retos': pronomes,
   'lp-pronomes-obliquos': pronomes,
   'lp-pronomes-tratamento': [{ d: 'LP-D10' }],
+  'lp-saeb-d1-localizar': [{ d: 'LP-D1' }],
+  'lp-saeb-d3-sentido': [{ d: 'LP-D3' }],
+  'lp-saeb-d4-implicita': [{ d: 'LP-D4' }],
+  'lp-saeb-d6-tema': [{ d: 'LP-D6' }],
   'ma-quatro-operacoes': [
     { re: VOCABULARIO, d: null },
     { hab: 'EF05MA07', re: SO_CONTA, d: 'MA-D17' },

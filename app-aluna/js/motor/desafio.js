@@ -34,7 +34,7 @@ export function itemDaQuestao(q, aid, rotulos = MODOS.desafio.vf) {
 }
 
 // Questões de vários assuntos: [{ q, aid }] → só os tipos pedidos (padrão: os de tocar numa opção).
-export const questoesRapidas = (lista, tipos = RAPIDAS) => lista.filter(({ q }) => tipos.includes(q.tipo));
+export const questoesRapidas = (lista, tipos = RAPIDAS) => lista.filter(({ q }) => tipos.includes(q.tipo) && !q.texto);
 
 // Monta o "jogo" do desafio (ou do mitos). carregar(aid) devolve o assunto com as questões.
 export async function montarDesafio(m, disponivel, carregar, modo = 'desafio') {

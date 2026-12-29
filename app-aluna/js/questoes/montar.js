@@ -5,7 +5,14 @@ import { montarOrdenar } from './ordenar.js';
 import { md } from '../util/html.js';
 import { respostaCerta } from './corrigir.js';
 
+// q.texto (opcional): texto de leitura mostrado antes da pergunta (quebras de linha valem).
+export const textoHtml = (q) => (q.texto ? `<div class="texto-leitura">${md(q.texto)}</div>` : '');
+
 export function enunciado(q) {
+  return textoHtml(q) + pergunta(q);
+}
+
+function pergunta(q) {
   if (q.tipo === 'ligar' || q.tipo === 'ordenar') return `<p class="enunciado">${md(q.enunciado)}</p>`;
   return enunciadoHtml(q);
 }
@@ -24,6 +31,10 @@ export const explicacaoHtml = (q, extra = '') => `<p class="explicacao"><span>${
 
 // Texto da questão para a voz.
 export function textoParaOuvir(q) {
+  return q.texto ? `${q.texto} ${perguntaParaOuvir(q)}` : perguntaParaOuvir(q);
+}
+
+function perguntaParaOuvir(q) {
   if (q.tipo === 'vf') return `Verdadeiro ou falso? ${q.afirmacao}`;
   // Só o enunciado: ler as alternativas na ordem do arquivo entregaria a certa (é sempre a 1ª).
   return q.enunciado || '';

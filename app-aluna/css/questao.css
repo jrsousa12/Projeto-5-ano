@@ -2,6 +2,7 @@
 .placar { display: flex; justify-content: space-between; font-weight: 800; color: var(--suave); }
 .nivel { font-size: .8rem; font-weight: 800; color: var(--cor); background: var(--roxo-claro); padding: .2rem .6rem; border-radius: 99px; }
 .enunciado { font-size: 1.2rem; font-weight: 700; }
+.texto-leitura { background: var(--papel); border-left: 4px solid var(--noite); border-radius: 8px; padding: .7rem .9rem; margin: .5rem 0; white-space: pre-line; line-height: 1.6; }
 .selo-vf { font-size: .8rem; color: var(--cor); text-transform: uppercase; letter-spacing: .05em; }
 .lacuna { display: inline-block; min-width: 3.5em; border-bottom: 3px solid var(--cor); text-align: center; color: var(--cor); }
 .dica { margin: .4rem 0 .8rem; background: var(--amarelo-claro); border-radius: 12px; padding: .5rem .8rem; }

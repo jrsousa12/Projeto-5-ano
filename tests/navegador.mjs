@@ -1,7 +1,7 @@
 // Teste de ponta a ponta no Chromium, com tela de celular: entrada, boas-vindas, matérias,
 // lição, prática (1 erro + acertos), resultado, construção, revisão, perfil, impressão e offline.
 // Uso: node tests/navegador.mjs   (FOTOS=pasta salva capturas)
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { responder as responderQuestao } from './ajudantes/responder.mjs';
 import { questoesSorteadas } from '../app-aluna/js/motor/sorteio.js';
@@ -47,7 +47,8 @@ async function conferirBloqueios() {
   await p2.waitForSelector('.grade-materias');
   conferir(await ver('?previa=1#materia/matematica') === ids('matematica').length, 'assunto sem conteúdo fica bloqueado (em construção)');
   conferir(await ver('?previa=0#materia/portugues') === totalLP, 'sem prévia, assunto não revisado fica bloqueado');
-  conferir(await ver('?previa=1#materia/portugues') === 0, 'com prévia, assunto não revisado abre');
+  const vaziosLP = ids('portugues').filter((id) => !existsSync(new URL(`../app-aluna/conteudo/portugues/${id}.json`, import.meta.url))).length;
+  conferir(await ver('?previa=1#materia/portugues') === vaziosLP, 'com prévia, assunto não revisado abre (só o sem conteúdo fica bloqueado)');
   // Assunto sem conteúdo aberto direto pelo link mostra o aviso da Clau (antes era a matéria Arte, removida em 02/12).
   await p2.goto(`${srv.url}/app-aluna/?previa=1#assunto/${ids('matematica')[0]}`);
   conferir(await p2.getByText('Ainda estamos construindo').isVisible(), 'assunto sem conteúdo mostra "Ainda estamos construindo"');

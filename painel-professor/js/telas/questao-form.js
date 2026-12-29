@@ -60,9 +60,9 @@ export function lerForm(form, base) {
 
 // Questão do arquivo → modelo para o formulário (lacuna vira múltipla escolha).
 export function modeloDe(q) {
-  if (q.tipo === 'vf') return { tipo: 'vf', afirmacao: q.afirmacao, resposta: q.resposta, explicacao: q.explicacao, nivel: q.nivel, habilidade: q.habilidade, dica: q.dica };
+  if (q.tipo === 'vf') return { tipo: 'vf', texto: q.texto, afirmacao: q.afirmacao, resposta: q.resposta, explicacao: q.explicacao, nivel: q.nivel, habilidade: q.habilidade, dica: q.dica };
   if (q.tipo === 'multipla' || q.tipo === 'lacuna') {
-    return { tipo: 'multipla', enunciado: q.enunciado, alternativas: q.alternativas.slice(0, MAX_ALTERNATIVAS), explicacao: q.explicacao, nivel: q.nivel, habilidade: q.habilidade, dica: q.dica };
+    return { tipo: 'multipla', texto: q.texto, enunciado: q.enunciado, alternativas: q.alternativas.slice(0, MAX_ALTERNATIVAS), explicacao: q.explicacao, nivel: q.nivel, habilidade: q.habilidade, dica: q.dica };
   }
   return null;
 }

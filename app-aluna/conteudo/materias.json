@@ -116,6 +116,34 @@
             "EF03LP09",
             "EF04LP07"
           ]
+        },
+        {
+          "id": "lp-saeb-d1-localizar",
+          "titulo": "Leitura: achar informações no texto",
+          "habilidades": [
+            "EF15LP03"
+          ]
+        },
+        {
+          "id": "lp-saeb-d3-sentido",
+          "titulo": "Leitura: o sentido das palavras no texto",
+          "habilidades": [
+            "EF35LP05"
+          ]
+        },
+        {
+          "id": "lp-saeb-d4-implicita",
+          "titulo": "Leitura: o que o texto não diz direto",
+          "habilidades": [
+            "EF35LP04"
+          ]
+        },
+        {
+          "id": "lp-saeb-d6-tema",
+          "titulo": "Leitura: qual é o tema do texto",
+          "habilidades": [
+            "EF35LP03"
+          ]
         }
       ]
     },

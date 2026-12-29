@@ -12,7 +12,7 @@ export function numeroDoDia(data) {
 
 // Fatos de um assunto: [{ texto, extra, aid }].
 export function fatosDoAssunto(a) {
-  const vf = (a.questoes || []).filter((q) => q.tipo === 'vf' && q.resposta === true)
+  const vf = (a.questoes || []).filter((q) => q.tipo === 'vf' && q.resposta === true && !q.texto)
     .map((q) => ({ texto: q.afirmacao, extra: q.explicacao || '', aid: a.id }));
   if (vf.length) return vf;
   return (a.palavrasChave || []).map((p) => ({ texto: `**${p.termo}**: ${p.significado}`, extra: '', aid: a.id }));

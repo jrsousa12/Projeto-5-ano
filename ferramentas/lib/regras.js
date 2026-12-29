@@ -42,6 +42,8 @@ export function validarAssunto(a, materias) {
     if (!habs.has(q.habilidade)) qe(`habilidade "${q.habilidade}" não está nas habilidades do assunto`);
     if (![1, 2, 3].includes(q.nivel)) qe('nivel deve ser 1, 2 ou 3');
     if (!texto(q.explicacao)) qe('falta explicação');
+    if (q.texto !== undefined && !texto(q.texto)) qe('"texto" de leitura vazio');
+    if (String(a.id).startsWith('lp-saeb-') && !texto(q.texto)) qe('falta "texto" (questão de leitura precisa do texto)');
     if (q.tipo === 'vf') {
       if (!texto(q.afirmacao)) qe('falta afirmação');
       if (typeof q.resposta !== 'boolean') qe('resposta deve ser true ou false');
