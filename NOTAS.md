@@ -9,7 +9,6 @@
 2. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d1-localizar, lp-saeb-d3-sentido → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 3. Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática — modelo **Opus**
 4. Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código) — modelo **Opus**
-5. Colar no Gemini o roteiros/lotes/lote-11.md (leitura D4 e D6) e enviar a resposta — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

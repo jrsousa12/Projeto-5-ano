@@ -212,13 +212,13 @@
       "alternativas": [
         "ao ar livre",
         "no laboratório fechado da escola",
-        "assistindo a um filme em silêncio",
-        "sem sair da carteira durante a manhã"
+        "dentro da sala de vídeo da escola",
+        "com todos sentados nas carteiras"
       ],
       "porque": [
         "O aviso fala em jardim com chão úmido da chuva, não em laboratório fechado.",
-        "Com lupas, folhas e formigas no jardim, a atividade é prática e não um filme.",
-        "Para observar o chão úmido do jardim, a turma precisará sair da carteira."
+        "A turma vai observar folhas e formigas com lupas no jardim, e não ver um vídeo.",
+        "Para observar o chão do jardim, a turma precisará sair das carteiras."
       ],
       "explicacao": "Observar folhas e formigas no jardim e precisar de sapato fechado por causa do chão úmido indicam que a aula acontecerá ao ar livre.",
       "dica": "Repare onde a turma vai usar as lupas segundo o aviso."
@@ -231,7 +231,7 @@
       "texto": "Notícia curta\n\nQuadra do bairro recebe pintura nova\n\nNo fim de semana, pais e estudantes se reuniram com rolos e latas de tinta para renovar a quadra esportiva da Vila Clara. As linhas brancas voltaram a aparecer com nitidez e as tabelas de basquete ganharam redes novas. Na segunda-feira de manhã, o espaço já estava cheio de crianças jogando.",
       "enunciado": "O que o texto permite concluir sobre o trabalho feito no fim de semana?",
       "alternativas": [
-        "A comunidade ajudou junta.",
+        "A comunidade se uniu no mutirão.",
         "O espaço continuou proibido para as crianças.",
         "As tabelas de basquete foram retiradas da quadra.",
         "A pintura das linhas brancas não ficou visível."
@@ -442,7 +442,7 @@
       "texto": "Fábula\n\nOs dois viajantes e o pote de água\n\nSob o sol forte da estrada de terra, dois viajantes caminhavam com muita sede. Um deles encontrou um pequeno pote de barro cheio de água fresca à sombra de uma pedra. Em vez de beber tudo sozinho, ele dividiu o líquido em duas partes iguais e entregou uma metade ao companheiro. Mais adiante, quando o primeiro torceu o pé, o amigo o apoiou até a vila.",
       "enunciado": "Pelo desfecho da fábula, dá para concluir que a atitude do primeiro viajante ___.",
       "alternativas": [
-        "gerou ajuda de volta",
+        "fez o amigo ajudá-lo depois",
         "fez os dois voltarem sem água pela estrada",
         "impediu que o amigo chegasse até a vila",
         "acabou com a amizade entre os viajantes"

@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d1-localizar, lp-saeb-d3-sentido → `node ferramentas/aprovar.js <id>`
+- Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d4-implicita, lp-saeb-d6-tema → `node ferramentas/aprovar.js <id>`
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 - **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
 

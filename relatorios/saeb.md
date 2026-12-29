@@ -1,15 +1,15 @@
 # Cobertura dos descritores do Saeb (gerado por ferramentas/saeb.js)
 
-## Língua Portuguesa: 2 de 15 descritores com questões
+## Língua Portuguesa: 6 de 15 descritores com questões
 
 | Descritor | Questões | Texto |
 |---|---|---|
-| D1 | **0** | Localizar informações explícitas em um texto. |
+| D1 | 20 | Localizar informações explícitas em um texto. |
 | D2 | 40 | Estabelecer relações entre partes de um texto, identificando repetições ou substituições que contribuem para a continuidade de um texto. |
-| D3 | **0** | Inferir o sentido de uma palavra ou expressão. |
-| D4 | **0** | Inferir uma informação implícita em um texto. |
+| D3 | 20 | Inferir o sentido de uma palavra ou expressão. |
+| D4 | 20 | Inferir uma informação implícita em um texto. |
 | D5 | **0** | Interpretar texto com auxílio de material gráfico diverso (propagandas, quadrinhos, foto etc.). |
-| D6 | **0** | Identificar o tema de um texto. |
+| D6 | 20 | Identificar o tema de um texto. |
 | D7 | **0** | Identificar o conflito gerador do enredo e os elementos que constroem a narrativa. |
 | D8 | **0** | Estabelecer relação causa/consequência entre partes e elementos do texto. |
 | D9 | **0** | Identificar a finalidade de textos de diferentes gêneros. |
