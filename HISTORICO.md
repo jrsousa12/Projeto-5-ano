@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 23b9ed6 -->
+<!-- ultimo-commit: 6ea34ea -->
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
@@ -39,6 +39,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: aprovação de lp-saeb-d4-implicita, lp-saeb-d6-tema (assuntos aprovados)
 - 🔧 Dono aprovou os 4 assuntos de leitura do Saeb (D1, D3, D4, D6): liberados para as alunas
 - 📦 `23b9ed6` Alonga alternativas erradas em 19 questões (certa não é mais a mais comprida)
+- 🔧 Cartões de D1 e D3: 'descritor D1/D3' trocado por linguagem de criança
+- 📦 `6ea34ea` Aprova os 4 assuntos de leitura do Saeb (D1, D3, D4, D6); tira ** dos títulos dos cartões
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12

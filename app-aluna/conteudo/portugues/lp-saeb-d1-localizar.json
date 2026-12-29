@@ -20,7 +20,7 @@
     },
     {
       "titulo": "As quatro perguntas de ouro",
-      "texto": "Em provas de leitura como o Saeb (uma avaliação que mede o que aprendemos na escola), o **descritor D1** cobra quatro perguntas básicas: **quem** fez a ação, **o quê** aconteceu, **onde** ocorreu e **quando** aconteceu.",
+      "texto": "Em provas de leitura como o Saeb (uma avaliação que mede o que aprendemos na escola), são muito comuns quatro perguntas básicas: **quem** fez a ação, **o quê** aconteceu, **onde** ocorreu e **quando** aconteceu.",
       "exemplo": "Na frase \"No sábado, Júlia plantou girassóis no quintal\", achamos: quem (Júlia), o quê (plantou girassóis), onde (no quintal) e quando (no sábado)."
     },
     {
@@ -48,10 +48,6 @@
     {
       "termo": "Informação explícita",
       "significado": "Dado que aparece escrito diretamente no texto."
-    },
-    {
-      "termo": "Descritor D1",
-      "significado": "Meta de leitura que avalia a localização de informações escritas no texto."
     },
     {
       "termo": "Palavra-chave",

@@ -20,7 +20,7 @@
     },
     {
       "titulo": "Uma palavra, vários sentidos",
-      "texto": "Muitas palavras da língua portuguesa mudam de sentido conforme a frase em que aparecem. Esse desafio é avaliado no **descritor D3** do Saeb: não basta saber um sentido de cabeça, é preciso ver qual deles combina com aquele texto.",
+      "texto": "Muitas palavras da língua portuguesa mudam de sentido conforme a frase em que aparecem. Esse desafio aparece em provas de leitura como o Saeb (uma avaliação que mede o que aprendemos na escola): não basta saber um sentido de cabeça, é preciso ver qual deles combina com aquele texto.",
       "exemplo": "A palavra \"manga\" pode ser uma fruta doce ou a parte da camisa que cobre o braço. O resto da frase mostra qual delas é."
     },
     {
@@ -40,7 +40,7 @@
     }
   ],
   "fiqueDeOlho": [
-    "Nas questões do descritor D3, quase todas as alternativas erradas mostram sentidos que a palavra realmente tem em outros textos, mas não naquele.",
+    "Nas perguntas sobre o sentido das palavras, quase todas as alternativas erradas mostram sentidos que a palavra realmente tem em outros textos, mas não naquele.",
     "Sempre faça o teste da troca: coloque a alternativa no lugar da palavra original e veja se a frase continua fazendo sentido.",
     "Não entenda expressões populares ao pé da letra; olhe para a situação do personagem antes e depois da fala."
   ],
@@ -52,10 +52,6 @@
     {
       "termo": "Inferir sentido",
       "significado": "Descobrir o significado de uma palavra usando pistas do próprio texto."
-    },
-    {
-      "termo": "Descritor D3",
-      "significado": "Meta de leitura que avalia a descoberta do sentido de palavras ou expressões."
     },
     {
       "termo": "Sentido figurado",
