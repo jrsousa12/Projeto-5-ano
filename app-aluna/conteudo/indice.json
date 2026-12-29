@@ -24,19 +24,19 @@
     "questoes": 20
   },
   "lp-saeb-d1-localizar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d3-sentido": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d4-implicita": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d6-tema": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-silaba-tonica": {

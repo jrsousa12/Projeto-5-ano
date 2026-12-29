@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d4-implicita, lp-saeb-d6-tema → `node ferramentas/aprovar.js <id>` — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

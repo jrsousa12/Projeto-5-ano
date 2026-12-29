@@ -11,15 +11,14 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d4-implicita, lp-saeb-d6-tema → `node ferramentas/aprovar.js <id>`
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
+- Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
 | 09/12 | Matemática | já foi | 5 de 5 |
-| 10/12 | Língua Portuguesa | já foi | 14 de 18 |
+| 10/12 | Língua Portuguesa | já foi | 18 de 18 |
 | 11/12 | História | já foi | 1 de 1 |
 | 11/12 | Geografia | já foi | 1 de 1 |
 | 14/12 | Ciências | já foi | 4 de 4 |
@@ -48,9 +47,9 @@ _Atualizado em 29/12._
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
 
-### Conteúdo (26 no app · 4 aguardando o dono · 0 com prompt pronto)
+### Conteúdo (30 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
-- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.) · 🔎 Leitura: achar informações no texto (20 q.) · 🔎 Leitura: o sentido das palavras no texto (20 q.) · 🔎 Leitura: o que o texto não diz direto (20 q.) · 🔎 Leitura: qual é o tema do texto (20 q.)
+- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.) · ✅ Leitura: achar informações no texto (20 q.) · ✅ Leitura: o sentido das palavras no texto (20 q.) · ✅ Leitura: o que o texto não diz direto (20 q.) · ✅ Leitura: qual é o tema do texto (20 q.)
 - **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.)
 - **História**: ✅ A Constituição Federal (40 q.)
 - **Geografia**: ✅ Climas do Brasil (40 q.)

@@ -5,7 +5,7 @@
   "habilidades": [
     "EF35LP05"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Olá, exploradora de palavras! Hoje vamos descobrir como o próprio texto funciona como uma pista mágica para explicar palavras diferentes!",
   "objetivos": [
     "Vou aprender a descobrir o sentido de palavras desconhecidas usando o contexto da frase.",
@@ -14,7 +14,7 @@
   ],
   "cartoes": [
     {
-      "titulo": "O que é **contexto**",
+      "titulo": "O que é contexto",
       "texto": "O **contexto** é o conjunto de palavras e ideias que cercam uma palavra dentro da frase ou do texto. Mesmo sem abrir o dicionário, essas pistas ao redor ajudam você a entender o que a palavra significa naquele momento.",
       "exemplo": "Na frase \"A mochila estava tão leve que parecia uma pluma\", o termo \"pluma\" indica algo muito leve, quase sem peso."
     },
@@ -34,7 +34,7 @@
       "exemplo": "\"Choveu muito e a rua ficou alagada. Por isso, o passeio foi adiado.\" Mesmo sem conhecer \"adiado\", a chuva mostra que o passeio foi deixado para outro dia."
     },
     {
-      "titulo": "Expressões com **sentido figurado**",
+      "titulo": "Expressões com sentido figurado",
       "texto": "Às vezes, um grupo de palavras não deve ser entendido ao pé da letra. Isso é o **sentido figurado**, muito comum em contos, bilhetes, diálogos e poemas. Pense na imagem que a expressão cria dentro da situação vivida pela personagem.",
       "exemplo": "Quando alguém diz \"me deu um branco na hora da prova\", não significa que a folha ficou branca de tinta, e sim que a pessoa esqueceu tudo por um instante."
     }

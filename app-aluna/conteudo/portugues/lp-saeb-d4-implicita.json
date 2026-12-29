@@ -5,7 +5,7 @@
   "habilidades": [
     "EF35LP04"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, detetive da leitura! Hoje vamos procurar pistas escondidas para descobrir o que o texto deixa nas entrelinhas!",
   "objetivos": [
     "Vou aprender a descobrir informações que não estão escritas de forma direta no texto.",
@@ -14,12 +14,12 @@
   ],
   "cartoes": [
     {
-      "titulo": "O que é **informação implícita**",
+      "titulo": "O que é informação implícita",
       "texto": "A **informação implícita** é uma ideia que não aparece escrita com todas as letras no texto. Mesmo assim, o autor deixa pistas claras para que você descubra o que aconteceu ou o que a personagem sentiu.",
       "exemplo": "No bilhete \"Pegue o guarda-chuva antes de sair, o céu está cheio de nuvens escuras\", dá para concluir que vai chover, mesmo sem a palavra chuva."
     },
     {
-      "titulo": "Vire uma **detetive das pistas**",
+      "titulo": "Vire uma detetive das pistas",
       "texto": "Para ler nas entrelinhas, observe as ações, os objetos e as falas das personagens. Pergunte a si mesma: o que essa atitude mostra? Quem sorri, abraça ou treme está dando pistas importantes sem precisar explicar.",
       "exemplo": "Em \"Bia guardou a medalha no peito e ligou para a avó com a voz alegre\", a pista mostra que ela ficou muito orgulhosa do resultado."
     },
@@ -29,12 +29,12 @@
       "exemplo": "Se no início o texto diz que o bolo saiu do forno às 15h e no fim conta que só restavam migalhas às 15h20, concluímos que as visitas gostaram muito do bolo."
     },
     {
-      "titulo": "Cuidado com a **conclusão apressada**",
+      "titulo": "Cuidado com a conclusão apressada",
       "texto": "Uma **conclusão apressada** é quando a leitora imagina algo que o texto não apoia ou copia uma frase solta que não responde à pergunta. Toda boa conclusão precisa ser confirmada pelas pistas do próprio texto.",
       "exemplo": "Se uma menina correu para a sala ofegante, podemos concluir que estava com pressa, mas não que perdeu a mochila ou que brigou com alguém."
     },
     {
-      "titulo": "Dê atenção ao **sentimento** escondido",
+      "titulo": "Dê atenção ao sentimento escondido",
       "texto": "Em contos, fábulas e diálogos, o narrador nem sempre escreve \"ela ficou triste\" ou \"ele ficou aliviado\". Repare em frases como \"soltou um suspiro tranquilo\" ou \"baixou os olhos\" para descobrir como a personagem se sente.",
       "exemplo": "Quando Lucas \"olhou para a janela, viu o sol voltar e deu um pulo\", entendemos que ele ficou feliz porque poderá brincar lá fora."
     }

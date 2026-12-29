@@ -5,7 +5,7 @@
   "habilidades": [
     "EF35LP03"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Olá, pensadora! Vamos descobrir como olhar o texto inteiro de cima, igual a uma corujinha no galho, para achar a ideia principal!",
   "objetivos": [
     "Vou aprender a identificar o assunto principal que atravessa o texto inteiro.",
@@ -14,22 +14,22 @@
   ],
   "cartoes": [
     {
-      "titulo": "O que é o **tema**",
+      "titulo": "O que é o tema",
       "texto": "O **tema** é o assunto principal de um texto. É aquilo sobre o que o texto todo conversa, do começo ao fim. Se alguém perguntar \"sobre o que você leu?\", a sua resposta curta e direta será o tema.",
       "exemplo": "Uma notícia que fala de plantar sementes, regar canteiros e colher alface na escola tem como tema a criação de uma horta escolar."
     },
     {
-      "titulo": "Olhe o **título** e a primeira frase",
+      "titulo": "Olhe o título e a primeira frase",
       "texto": "Em muitos textos, o **título** já entrega uma pista forte sobre o assunto central. A primeira e a última frase também costumam repetir ou resumir a ideia mais importante.",
       "exemplo": "Um verbete chamado \"Tatu-bola\" que descreve onde ele vive, o que come e como se enrola trata das características desse animal."
     },
     {
-      "titulo": "Tema não é um **detalhe** isolado",
+      "titulo": "Tema não é um detalhe isolado",
       "texto": "Um erro muito comum é confundir o tema com um pequeno **detalhe** que apareceu em uma única frase. O tema precisa abraçar o texto inteiro, e não apenas uma parte pequena dele.",
       "exemplo": "Se uma fábula inteira fala sobre amizade e em uma frase cita um chapéu azul, o tema é a amizade, e não o chapéu azul."
     },
     {
-      "titulo": "Cuidado com o tema **amplo demais**",
+      "titulo": "Cuidado com o tema amplo demais",
       "texto": "Um assunto **amplo demais** fala de algo gigantesco que não combina só com aquele texto. Prefira a opção que seja específica o bastante para explicar exatamente o que você acabou de ler.",
       "exemplo": "Se o texto ensina como preparar salada de frutas, \"a alimentação no mundo inteiro\" é amplo demais; o certo é \"o preparo de uma salada de frutas\"."
     },

@@ -2,28 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "aprovar-lp-saeb-d4-implicita-lp-saeb-d6-tema",
-      "tipo": "revisar",
-      "detalhes": [],
-      "titulo": "aprovação de lp-saeb-d4-implicita, lp-saeb-d6-tema",
-      "aprovar": [
-        "lp-saeb-d4-implicita",
-        "lp-saeb-d6-tema"
-      ],
-      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d4-implicita, lp-saeb-d6-tema → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "aprovar-lp-saeb-d1-localizar-lp-saeb-d3-sentido",
-      "tipo": "revisar",
-      "detalhes": [],
-      "titulo": "aprovação de lp-saeb-d1-localizar, lp-saeb-d3-sentido",
-      "aprovar": [
-        "lp-saeb-d1-localizar",
-        "lp-saeb-d3-sentido"
-      ],
-      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d1-localizar, lp-saeb-d3-sentido → `node ferramentas/aprovar.js <id>`"
-    },
-    {
       "id": "pmy90aejf",
       "tipo": "planejamento",
       "detalhes": [],

@@ -5,7 +5,7 @@
   "habilidades": [
     "EF15LP03"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, leitora! Vamos treinar nosso olhar de corujinha para encontrar respostas que estão bem ali, escritas no texto!",
   "objetivos": [
     "Vou aprender a localizar informações explícitas sobre quem, o quê, onde e quando em textos variados.",
@@ -14,7 +14,7 @@
   ],
   "cartoes": [
     {
-      "titulo": "O que é **informação explícita**",
+      "titulo": "O que é informação explícita",
       "texto": "A **informação explícita** é um dado que está escrito de forma clara no texto. Você não precisa inventar nem adivinhar nada. Basta ler com calma e achar a frase exata que responde à pergunta.",
       "exemplo": "No bilhete \"Camila, deixe a mochila azul na sala 4\", onde a mochila deve ficar? Na sala 4. Essa resposta está escrita no texto."
     },
