@@ -85,7 +85,7 @@ Valem mais que as regras gerais quando houver diferença.
 ## ERROS QUE VOCÊ NÃO PODE COMETER
 1. Pergunta que dá para responder **sem ler o texto**.
 2. Duas alternativas corretas, ou uma correta que depende de interpretação pessoal.
-3. Alternativa certa **mais longa** ou mais detalhada que as erradas.
+3. Alternativa certa **mais longa** ou mais detalhada que as erradas. **Confira uma por uma, contando as letras**: em cada `multipla` e `lacuna`, pelo menos uma alternativa errada tem de ser MAIS COMPRIDA que a certa.
 4. Palavras como "apenas", "somente", "nunca", "sempre" ou "todos" só nas alternativas erradas.
 5. Alternativa certa que **repete as palavras do enunciado** enquanto as erradas não repetem (entrega a resposta). Quando der, escreva a certa com palavras diferentes das do texto.
 6. "Todas as anteriores", "nenhuma das anteriores" ou "as alternativas A e B".
@@ -98,6 +98,9 @@ Valem mais que as regras gerais quando houver diferença.
 13. Mais de 65% das `vf` verdadeiras (ou falsas).
 14. Erro de ortografia, concordância ou pontuação em qualquer texto, e vocabulário difícil demais para 10 e 11 anos (a não ser a palavra que a questão pede para descobrir).
 15. Citar "alternativa A", "letra B" ou a posição de uma opção: o app embaralha.
+16. Alternativa **inventada**, com algo que o texto nem cita (ex.: o texto tem caixas vermelha, amarela e azul, e a errada fala em "caixa marrom"). Se só houver 3 opções possíveis, use 3 alternativas.
+17. Pergunta confusa ou mal escrita. Releia em voz alta: uma criança precisa entender de primeira.
+18. Escrever "descritor", "D4", "D6" ou "Saeb" nos textos que a aluna lê (cartões, fiqueDeOlho, palavrasChave, resumao, explicacao). Fale em linguagem de criança.
 
 ## FORMATO DA RESPOSTA
 Responda com **exatamente 2 blocos de código JSON**, um para cada assunto, na ordem: lp-saeb-d4-implicita, lp-saeb-d6-tema. Cada bloco é um JSON válido e completo, **sem comentários**. Não escreva nenhum texto antes, entre ou depois dos blocos. **Não junte os 2 em uma lista**: são 2 blocos separados. Cada um segue este formato:
