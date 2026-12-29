@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d1-localizar",
+  "materia": "portugues",
+  "titulo": "Leitura: achar informações no texto",
+  "habilidades": [
+    "EF15LP03"
+  ],
+  "revisada": false,
+  "clau": "Oi, leitora! Vamos treinar nosso olhar de corujinha para encontrar respostas que estão bem ali, escritas no texto!",
+  "objetivos": [
+    "Vou aprender a localizar informações explícitas sobre quem, o quê, onde e quando em textos variados.",
+    "Vou aprender a voltar ao texto para conferir dados antes de marcar uma alternativa.",
+    "Vou aprender a diferenciar a resposta pedida de outros dados que também aparecem no texto."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é **informação explícita**",
+      "texto": "A **informação explícita** é um dado que está escrito de forma clara no texto. Você não precisa inventar nem adivinhar nada. Basta ler com calma e achar a frase exata que responde à pergunta.",
+      "exemplo": "No bilhete \"Camila, deixe a mochila azul na sala 4\", onde a mochila deve ficar? Na sala 4. Essa resposta está escrita no texto."
+    },
+    {
+      "titulo": "As quatro perguntas de ouro",
+      "texto": "Em provas de leitura como o Saeb (uma avaliação que mede o que aprendemos na escola), o **descritor D1** cobra quatro perguntas básicas: **quem** fez a ação, **o quê** aconteceu, **onde** ocorreu e **quando** aconteceu.",
+      "exemplo": "Na frase \"No sábado, Júlia plantou girassóis no quintal\", achamos: quem (Júlia), o quê (plantou girassóis), onde (no quintal) e quando (no sábado)."
+    },
+    {
+      "titulo": "Leia a pergunta antes de voltar ao texto",
+      "texto": "Primeiro leia o texto inteiro para entender o assunto. Depois leia a pergunta com atenção e sublinhe a **palavra-chave** do que ela pede, como um dia, um lugar ou um nome. Em seguida, volte ao texto para procurar esse detalhe.",
+      "exemplo": "Se o aviso fala sobre terça e quinta, e a pergunta quer saber o dia da entrega, procure apenas a frase que fala em entrega."
+    },
+    {
+      "titulo": "Cuidado com as iscas do próprio texto",
+      "texto": "Uma **isca** (alternativa errada que parece certa) costuma usar outros nomes, lugares ou horários que realmente existem no texto. O segredo é conferir se aquele dado responde à pergunta certa, e não a outra parte da história.",
+      "exemplo": "Se Clara foi ao parque às 9h e à biblioteca às 14h, a pergunta \"A que horas ela foi à biblioteca?\" pede 14h, e não 9h."
+    },
+    {
+      "titulo": "Juntando duas pistas próximas",
+      "texto": "Em textos um pouco mais longos, o nome da pessoa pode aparecer em uma frase e a ação dela na frase seguinte. Leia uma frase antes e uma depois do trecho encontrado para ter certeza de que ligou os dados certos.",
+      "exemplo": "\"A avó de Lívia preparou um bolo de cenoura. Depois, ela colocou a forma sobre a mesa da varanda.\" Quem colocou a forma? A avó de Lívia."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Na prova, quase todas as alternativas erradas mostram informações que realmente estão no texto, mas respondem a outra pergunta.",
+    "Não confie só na memória: mesmo que o texto pareça fácil, volte à linha onde o fato aparece antes de escolher a resposta.",
+    "Fique atenta a datas, horários e nomes parecidos, especialmente em convites, avisos, cartazes e notícias curtas."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Informação explícita",
+      "significado": "Dado que aparece escrito diretamente no texto."
+    },
+    {
+      "termo": "Descritor D1",
+      "significado": "Meta de leitura que avalia a localização de informações escritas no texto."
+    },
+    {
+      "termo": "Palavra-chave",
+      "significado": "Palavra principal da pergunta que ajuda a achar o trecho certo."
+    },
+    {
+      "termo": "Isca",
+      "significado": "Alternativa errada que usa um dado real do texto, mas fora do que foi pedido."
+    },
+    {
+      "termo": "Saeb",
+      "significado": "Avaliação nacional de leitura e matemática aplicada nas escolas."
+    }
+  ],
+  "resumao": [
+    "Informação explícita é aquela que está escrita no próprio texto.",
+    "Use as perguntas quem, o quê, onde e quando para guiar sua leitura.",
+    "Leia o texto todo primeiro e depois procure a palavra-chave da pergunta.",
+    "Confira a frase anterior e a seguinte quando o texto for mais longo.",
+    "Desconfie de alternativas que trazem um dado real, mas de outra parte do texto.",
+    "Nunca responda por opinião ou memória: ache a prova dentro do texto."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d1-localizar-q01",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Bilhete\n\nBeatriz,\n\nHoje vou sair mais cedo para levar o gato Tico ao veterinário. Deixei o lanche de queijo dentro da lancheira vermelha, em cima da bancada da cozinha. O seu caderno de desenho ficou na estante da sala, ao lado dos livros da titia. Quando terminar o dever de matemática, regue a samambaia da varanda.\n\nUm beijo,\nMamãe",
+      "enunciado": "De acordo com o bilhete, onde a mãe deixou o caderno de desenho de Beatriz?",
+      "alternativas": [
+        "Na estante da sala.",
+        "Na bancada da cozinha.",
+        "Dentro da lancheira vermelha.",
+        "Na varanda da casa."
+      ],
+      "porque": [
+        "A bancada da cozinha é o lugar onde ficou a lancheira com o lanche, não o caderno.",
+        "Dentro da lancheira vermelha estava o lanche de queijo, e não o caderno de desenho.",
+        "A varanda é onde está a samambaia que Beatriz precisa regar depois do dever."
+      ],
+      "explicacao": "O bilhete diz claramente que o caderno de desenho ficou na estante da sala, ao lado dos livros da titia.",
+      "dica": "Procure no texto a frase que fala exatamente no caderno de desenho."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q02",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Convite\n\nVamos comemorar o aniversário de 10 anos da Mariana!\nVenha brincar de amarelinha, pintura no rosto e caça ao tesouro.\n\nDia: sábado, 14 de junho\nHorário: das 15h às 18h\nLocal: Salão do Jardim das Flores, Rua Ipê, nº 28\nTraje: roupa confortável e tênis\n\nConfirme sua presença com a tia Rosa até quarta-feira, 11 de junho.",
+      "enunciado": "Segundo o convite, em que data a festa de aniversário de Mariana vai acontecer?",
+      "alternativas": [
+        "Sábado, 14 de junho.",
+        "Quarta-feira, 11 de junho.",
+        "Sábado, 11 de junho.",
+        "Quarta-feira, 14 de junho."
+      ],
+      "porque": [
+        "Quarta-feira, 11 de junho, é o prazo para confirmar presença com a tia Rosa, não o dia da festa.",
+        "Essa opção mistura o dia da semana da festa com a data do prazo de confirmação.",
+        "Essa opção mistura o dia da semana do prazo de confirmação com a data da festa."
+      ],
+      "explicacao": "O campo Dia do convite informa que a festa será no sábado, 14 de junho, enquanto 11 de junho é a data limite para confirmar.",
+      "dica": "Observe a linha que começa com a palavra Dia no convite."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q03",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Aviso da Biblioteca\n\nAtenção, turmas do 4º e do 5º ano!\n\nNa próxima terça-feira, a biblioteca ficará fechada durante a manhã para arrumação das novas prateleiras de histórias em quadrinhos. A troca de livros acontecerá normalmente a partir das 13h30. Os livros com prazo de devolução para esse dia poderão ser entregues na quarta-feira sem nenhum problema.\n\nEquipe da Biblioteca",
+      "enunciado": "A que horas a troca de livros começará na terça-feira?",
+      "alternativas": [
+        "A partir das 13h30.",
+        "Logo no início da manhã.",
+        "Durante a terça-feira inteira.",
+        "Na manhã de quarta-feira."
+      ],
+      "porque": [
+        "Pela manhã, a biblioteca estará fechada para arrumação das prateleiras de quadrinhos.",
+        "A biblioteca não ficará fechada o dia todo, pois abre à tarde para a troca de livros.",
+        "A quarta-feira é o prazo extra para devolver livros que venceriam na terça-feira, não o início da troca."
+      ],
+      "explicacao": "O aviso informa que, apesar do fechamento pela manhã, a troca de livros ocorrerá normalmente a partir das 13h30.",
+      "dica": "Leia a frase que contém as palavras troca de livros."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q04",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Vitamina de Banana e Aveia\n\nIngredientes:\n- 2 bananas maduras\n- 1 copo de leite bem gelado\n- 2 colheres de sopa de aveia\n- 1 colher de chá de mel\n\nModo de preparo:\nDescasque as bananas e corte em rodelas. Coloque o leite, as bananas, a aveia e o mel no liquidificador. Bata por dois minutos até ficar cremoso. Sirva logo em seguida com gelo, se desejar.",
+      "enunciado": "Por quanto tempo é preciso bater os ingredientes no liquidificador?",
+      "alternativas": [
+        "Por dois minutos.",
+        "Por uma colher de chá.",
+        "Até a banana amadurecer.",
+        "Por vinte minutos."
+      ],
+      "porque": [
+        "Uma colher de chá é a medida usada para o mel, e não o tempo de preparo.",
+        "A receita pede bananas que já estejam maduras antes de cortar em rodelas.",
+        "O texto indica dois minutos, e não vinte minutos, no modo de preparo."
+      ],
+      "explicacao": "No modo de preparo, a receita diz claramente para bater os ingredientes por dois minutos até a vitamina ficar cremosa.",
+      "dica": "Volte ao parágrafo chamado Modo de preparo."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q05",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Cartaz\n\nFeira de Troca de Brinquedos\nTraga um brinquedo limpo e em bom estado para trocar por outro!\n\nQuando: domingo, das 9h às 12h\nOnde: Quadra coberta da Escola Sol Nascente\nPúblico: crianças de 6 a 12 anos acompanhadas de um adulto\n\nEntrada gratuita. Traga sua garrafinha de água para se hidratar!",
+      "enunciado": "Onde será realizada a Feira de Troca de Brinquedos?",
+      "alternativas": [
+        "Na quadra coberta da escola.",
+        "No pátio aberto do bairro.",
+        "Na biblioteca da escola.",
+        "No jardim da entrada."
+      ],
+      "porque": [
+        "O cartaz fala em quadra coberta da Escola Sol Nascente, e não em pátio aberto do bairro.",
+        "A biblioteca não é citada em nenhum trecho desse cartaz.",
+        "O texto não menciona jardim nem entrada como local do evento."
+      ],
+      "explicacao": "Na linha Onde, o cartaz indica que a feira acontecerá na quadra coberta da Escola Sol Nascente.",
+      "dica": "Procure no cartaz o item que responde à pergunta onde."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q06",
+      "tipo": "vf",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Bilhete\n\nSofia,\n\nPassei na casa da vovó Helena para entregar as laranjas do sítio. Volto antes do jantar. Enquanto isso, não esqueça de alimentar a cadelinha Pipoca com a ração do pote verde e de guardar os sapatos que ficaram perto da porta do quintal.\n\nAté já,\nPapai",
+      "afirmacao": "De acordo com o bilhete, o pai foi até a casa da vovó Helena para levar laranjas.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Logo na primeira frase do bilhete, o pai conta que passou na casa da vovó Helena para entregar as laranjas do sítio.",
+      "dica": "Releia a primeira frase escrita pelo pai."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q07",
+      "tipo": "vf",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Aviso do Clube de Leitura\n\nO nosso próximo encontro será na sexta-feira, às 14h, na sala de vídeo. Vamos conversar sobre o livro O Segredo do Farol e escolher a leitura do mês seguinte. Quem quiser pode trazer um lápis de cor para fazer o marcador de páginas.",
+      "afirmacao": "O próximo encontro do Clube de Leitura acontecerá na biblioteca da escola.",
+      "resposta": false,
+      "explicacao": "Falso! O aviso diz que o encontro será na sala de vídeo, e não na biblioteca da escola.",
+      "dica": "Confira qual sala aparece na primeira frase do aviso."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP03",
+      "nivel": 1,
+      "texto": "Diálogo\n\n— Lucas, você viu onde foi parar a minha borracha azul? — perguntou Amanda.\n— Ela rolou para baixo da carteira da Júlia durante o recreio — respondeu Lucas.\n— Que susto! Achei que tinha ficado no pátio perto da quadra — disse Amanda, sorrindo.",
+      "enunciado": "Segundo Lucas, a borracha de Amanda rolou para baixo da carteira de ___.",
+      "alternativas": [
+        "Júlia",
+        "Amanda",
+        "Lucas",
+        "uma colega da quadra"
+      ],
+      "porque": [
+        "Amanda é a dona da borracha, e não a dona da carteira onde ela caiu.",
+        "Lucas é quem contou onde a borracha estava, mas não disse que ficou embaixo da carteira dele.",
+        "A quadra foi apenas o lugar onde Amanda achou que tivesse esquecido a borracha."
+      ],
+      "explicacao": "Lucas responde exatamente que a borracha rolou para baixo da carteira da Júlia durante o recreio.",
+      "dica": "Leia a fala de Lucas para descobrir o nome da colega."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q09",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nHorta escolar ganha prêmio municipal\n\nOs alunos do 5º ano da Escola Municipal Rio Verde receberam uma medalha na segunda-feira por causa da horta criada no terreno lateral do prédio. O projeto começou em março com cinco canteiros de alface e coentro. Hoje, a horta tem também tomate, cenoura e manjericão, tudo colhido para a merenda dos estudantes.",
+      "enunciado": "O que os alunos usam para aproveitar o que é colhido na horta da escola?",
+      "alternativas": [
+        "Preparam a merenda dos estudantes.",
+        "Vendem os legumes na feira do bairro.",
+        "Entregam cestas na prefeitura local.",
+        "Guardam tudo no prédio lateral."
+      ],
+      "porque": [
+        "O texto não fala em vender legumes em feira do bairro.",
+        "A notícia conta que os alunos receberam uma medalha municipal, não que entregam cestas na prefeitura.",
+        "O terreno lateral é apenas o lugar onde a horta foi construída."
+      ],
+      "explicacao": "A última frase da notícia informa que tudo o que é colhido na horta serve para a merenda dos estudantes.",
+      "dica": "Junte a ideia de tudo colhido com o final da notícia."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q10",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Fábula\n\nO esquilo e o melro\n\nDurante o outono, o esquilo guardava nozes no oco de um carvalho. O melro, que pousava no galho mais alto, cantava o dia inteiro e ria do trabalho do amigo. Quando chegou o vento frio do inverno, as frutas do campo desapareceram. Com fome, o melro voou até o carvalho e pediu ajuda. O esquilo dividiu suas nozes e convidou o pássaro para entrar.",
+      "enunciado": "Em qual estação do ano o melro ficou com fome e foi pedir ajuda ao esquilo?",
+      "alternativas": [
+        "No inverno.",
+        "No outono.",
+        "Na primavera.",
+        "No verão."
+      ],
+      "porque": [
+        "No outono, o esquilo estava guardando as nozes enquanto o melro cantava no galho.",
+        "A primavera não é citada na fábula em nenhum momento.",
+        "O verão também não aparece mencionado nessa história."
+      ],
+      "explicacao": "A história conta que foi no inverno, quando o vento frio chegou e as frutas sumiram, que o melro pediu ajuda ao esquilo.",
+      "dica": "Compare a estação em que o esquilo trabalhou com a estação em que as frutas acabaram."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q11",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Conto\n\nA pipa de papel verde\n\nPedro passou a manhã construindo uma pipa com papel de seda verde e rabiola de fita amarela. Depois do almoço, ele e sua irmã Carolina correram até o campo perto da lagoa. Primeiro, o vento estava fraco demais e a pipa nem saiu do chão. Só perto das quatro da tarde uma brisa forte levantou a pipa bem alto, acima das copas das mangueiras.",
+      "enunciado": "Quando a pipa construída por Pedro finalmente conseguiu subir alto?",
+      "alternativas": [
+        "Perto das quatro da tarde.",
+        "Durante a manhã inteira.",
+        "Logo depois do almoço.",
+        "Antes de chegar ao campo."
+      ],
+      "porque": [
+        "De manhã, Pedro ainda estava construindo a pipa com papel e fita.",
+        "Logo depois do almoço eles foram ao campo, mas o vento estava fraco demais.",
+        "Eles só soltaram a pipa quando já estavam no campo perto da lagoa."
+      ],
+      "explicacao": "O conto relata que a pipa só subiu alto perto das quatro da tarde, quando chegou uma brisa forte.",
+      "dica": "Observe a diferença entre o horário da construção e o horário da brisa forte."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q12",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Poema\n\nA janela da cozinha\n\nDe manhã entra o cheirinho\ndo café recém-passado,\ne o bem-te-vi no galhinho\ncanta feliz ao meu lado.\n\nÀ tarde pousa a borboleta\nna flor vermelha do vaso,\ne o sol pinta uma aquarela\nquando se esconde no ocaso.",
+      "enunciado": "Segundo o poema, onde a borboleta pousa no período da tarde?",
+      "alternativas": [
+        "Na flor vermelha do vaso.",
+        "No galhinho do bem-te-vi.",
+        "Dentro da xícara de café.",
+        "Em cima da janela."
+      ],
+      "porque": [
+        "O galhinho é o lugar onde o bem-te-vi canta pela manhã, não onde a borboleta pousa.",
+        "O poema fala apenas do cheirinho do café, sem mencionar xícara nem borboleta ali.",
+        "A janela aparece no título, mas não é onde a borboleta pousa na segunda estrofe."
+      ],
+      "explicacao": "Na segunda estrofe, os versos mostram que à tarde a borboleta pousa na flor vermelha do vaso.",
+      "dica": "Leia com calma a segunda estrofe, que fala da tarde."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q13",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Verbete de enciclopédia infantil\n\nArara-canindé\n\nA arara-canindé é uma ave brasileira muito conhecida pelas penas azuis nas costas e amarelas na barriga. Ela costuma viver em bandos próximos a rios e palmeiras. Sua alimentação é formada principalmente por sementes, frutos e castanhas. Essa ave constrói seus ninhos em troncos altos e ocos de árvores, onde cuida dos filhotes.",
+      "enunciado": "Onde a arara-canindé costuma fazer o seu ninho?",
+      "alternativas": [
+        "Em troncos altos e ocos.",
+        "Dentro das águas dos rios.",
+        "No chão perto das castanhas.",
+        "Entre as penas amarelas."
+      ],
+      "porque": [
+        "Os bandos vivem próximos a rios, mas o ninho não é feito dentro da água.",
+        "As castanhas são alimentos da ave, e não o lugar onde ela faz o ninho.",
+        "As penas azuis e amarelas são características do corpo da arara-canindé."
+      ],
+      "explicacao": "A frase final do verbete afirma que a ave constrói seus ninhos em troncos altos e ocos de árvores.",
+      "dica": "Procure a palavra ninhos no último período do texto."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q14",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Diálogo\n\n— Rafaela, você trouxe a cartolina azul para o trabalho de ciências? — perguntou Bruno.\n— Eu trouxe a cola e os marcadores, Bruno. A cartolina ficou com a Helena, que foi comprar mais uma folha branca na papelaria — explicou Rafaela.\n— Ótimo! Então eu recorto as figuras dos planetas enquanto ela não chega — disse Bruno.",
+      "enunciado": "Qual material ficou sob a responsabilidade de Helena levar para o grupo?",
+      "alternativas": [
+        "A cartolina azul.",
+        "A cola líquida.",
+        "Os marcadores coloridos.",
+        "As figuras dos planetas."
+      ],
+      "porque": [
+        "A cola foi trazida por Rafaela, conforme ela mesma diz na segunda fala.",
+        "Os marcadores também foram levados por Rafaela para o trabalho.",
+        "As figuras dos planetas estavam com Bruno, que ia recortá-las."
+      ],
+      "explicacao": "Rafaela explica que a cartolina ficou com a Helena, que ainda passou na papelaria para comprar mais uma folha branca.",
+      "dica": "Leia a frase onde o nome de Helena aparece no diálogo."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q15",
+      "tipo": "vf",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Receita de Salada de Frutas\n\nIngredientes: 1 maçã, 1 mamão pequeno, 1 cacho de uvas sem semente e 1 copo de suco de laranja natural.\n\nPreparo: lave muito bem todas as frutas. Peça ajuda a um adulto para cortar a maçã e o mamão em cubos pequenos. Misture as uvas inteiras em uma tigela funda e despeje o suco de laranja por cima.",
+      "afirmacao": "Na receita, as uvas devem ser colocadas inteiras na tigela, sem precisar cortá-las.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! O texto manda cortar apenas a maçã e o mamão em cubos e misturar as uvas inteiras na tigela funda.",
+      "dica": "Compare o que a receita pede para fazer com a maçã, o mamão e as uvas."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q16",
+      "tipo": "vf",
+      "habilidade": "EF15LP03",
+      "nivel": 2,
+      "texto": "Convite de Teatro\n\nA turma do 5º ano B convida todas as famílias para a peça A Viagem da Tartaruga.\n\nA apresentação será na sexta-feira, 22 de agosto, às 19h, no auditório da escola. Os alunos devem chegar às 18h15 para vestir os figurinos na sala de artes. As famílias podem entrar a partir das 18h40.",
+      "afirmacao": "Segundo o convite, as famílias devem chegar às 18h15 para entrar no auditório.",
+      "resposta": false,
+      "explicacao": "Falso! Às 18h15 chegam apenas os alunos para vestir os figurinos na sala de artes; as famílias podem entrar a partir das 18h40.",
+      "dica": "Observe quem deve chegar às 18h15 e quem entra às 18h40."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q17",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 3,
+      "texto": "Notícia curta\n\nBiblioteca itinerante visita três bairros no sábado\n\nO ônibus colorido da biblioteca itinerante vai estacionar em três pontos diferentes neste sábado. Das 8h às 10h, ele fica na Praça do Cruzeiro, com empréstimo gratuito de livros infantis. Das 10h30 às 12h30, o veículo segue para o Largo das Palmeiras, onde haverá contação de histórias. No período da tarde, das 14h às 17h, a parada final será em frente ao posto de saúde da Vila Nova, com oficina de dobraduras.",
+      "enunciado": "Qual atividade acontecerá no Largo das Palmeiras entre 10h30 e 12h30?",
+      "alternativas": [
+        "Contação de histórias.",
+        "Empréstimo de livros infantis.",
+        "Oficina de dobraduras.",
+        "Exposição de pinturas."
+      ],
+      "porque": [
+        "O empréstimo gratuito de livros infantis acontece das 8h às 10h, na Praça do Cruzeiro.",
+        "A oficina de dobraduras será à tarde, das 14h às 17h, na Vila Nova.",
+        "O texto não menciona nenhuma exposição de pinturas durante o sábado."
+      ],
+      "explicacao": "A notícia relaciona cada parada a uma atividade: no Largo das Palmeiras, das 10h30 às 12h30, haverá contação de histórias.",
+      "dica": "Ligue cada horário ao bairro exato antes de escolher a atividade."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q18",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 3,
+      "texto": "Conto\n\nAs três caixas da vovó\n\nNo sábado chuvoso, Marina e sua prima Giovana subiram ao sótão com a vovó Teresa. Ela guardava três caixas de madeira. Na caixa vermelha, ficavam cartas antigas e selos coloridos. Na caixa amarela, estavam fotografias da família na praia e no sítio. Já na caixa azul, havia linhas de crochê, agulhas grandes e botões de vários formatos. Marina escolheu abrir primeiro a caixa que tinha lembranças da praia.",
+      "enunciado": "Qual caixa Marina decidiu abrir primeiro quando subiu ao sótão?",
+      "alternativas": [
+        "A caixa amarela.",
+        "A caixa vermelha.",
+        "A caixa azul.",
+        "A caixa marrom."
+      ],
+      "porque": [
+        "A caixa vermelha guardava cartas antigas e selos coloridos, não lembranças da praia.",
+        "A caixa azul guardava linhas de crochê, agulhas e botões variados.",
+        "O texto diz que as três caixas eram vermelha, amarela e azul, sem citar caixa marrom."
+      ],
+      "explicacao": "A frase final diz que Marina abriu primeiro a caixa com lembranças da praia; voltando duas frases, vemos que as fotos da praia ficavam na caixa amarela.",
+      "dica": "Relacione a escolha de Marina na última frase com a descrição de cada cor."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q19",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "nivel": 3,
+      "texto": "Verbete\n\nOnça-pintada\n\nA onça-pintada é o maior felino encontrado no Brasil e em toda a América. Diferente de muitos gatos que evitam se molhar, ela é uma excelente nadadora e atravessa rios com facilidade. Seus pelos têm manchas escuras chamadas rosetas, que ajudam o animal a se esconder entre as folhas da mata. Embora seja mais ativa ao entardecer e à noite, às vezes também é vista descansando em galhos baixos durante o dia.",
+      "enunciado": "Para que servem as rosetas nos pelos da onça-pintada, segundo o verbete?",
+      "alternativas": [
+        "Ajudar o animal a se esconder na mata.",
+        "Permitir que ela nade mais depressa.",
+        "Ajudar a onça a descansar em galhos.",
+        "Proteger o corpo durante a noite fria."
+      ],
+      "porque": [
+        "O texto conta que ela é ótima nadadora, mas não liga isso às manchas escuras dos pelos.",
+        "Descansar em galhos baixos é um hábito diurno, sem relação explicada com as rosetas.",
+        "O verbete não afirma que as manchas servem para proteger do frio da noite."
+      ],
+      "explicacao": "O texto explica que as rosetas, manchas escuras no pelo, ajudam a onça-pintada a se esconder entre as folhas da mata.",
+      "dica": "Ache a palavra rosetas e leia a parte da frase que vem logo depois."
+    },
+    {
+      "id": "lp-saeb-d1-localizar-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP03",
+      "nivel": 3,
+      "texto": "Fábula\n\nA formiga, a cigarra e o besouro\n\nNa manhã de sol, a formiga carregava folhas para o formigueiro enquanto a cigarra afinava seu violino na sombra da mangueira. Perto dali, um besouro dourado recolhia pequenas pedrinhas para fechar a entrada da sua toca antes da chuva anunciada pelo vento. Quando as primeiras gotas caíram, a formiga já estava abrigada, o besouro tinha fechado a porta e a cigarra correu para a folha larga da mangueira.",
+      "enunciado": "Segundo a fábula, o besouro dourado recolhia pedrinhas para ___.",
+      "alternativas": [
+        "fechar a entrada da sua toca",
+        "carregar até o formigueiro",
+        "afinar o violino na sombra",
+        "cobrir a folha da mangueira"
+      ],
+      "porque": [
+        "Quem levava material para o formigueiro era a formiga, carregando folhas.",
+        "Quem afinava o violino na sombra da mangueira era a cigarra.",
+        "A folha larga da mangueira serviu de abrigo para a cigarra quando a chuva começou."
+      ],
+      "explicacao": "O texto diz diretamente que o besouro dourado recolhia pedrinhas para fechar a entrada da sua toca antes da chuva.",
+      "dica": "Leia com cuidado a ação atribuída ao besouro, sem misturar com a formiga ou a cigarra."
+    }
+  ]
+}

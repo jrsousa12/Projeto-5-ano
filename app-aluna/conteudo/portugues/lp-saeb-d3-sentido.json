@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d3-sentido",
+  "materia": "portugues",
+  "titulo": "Leitura: o sentido das palavras no texto",
+  "habilidades": [
+    "EF35LP05"
+  ],
+  "revisada": false,
+  "clau": "Olá, exploradora de palavras! Hoje vamos descobrir como o próprio texto funciona como uma pista mágica para explicar palavras diferentes!",
+  "objetivos": [
+    "Vou aprender a descobrir o sentido de palavras desconhecidas usando o contexto da frase.",
+    "Vou aprender a escolher o significado certo de palavras que têm mais de um sentido.",
+    "Vou aprender a interpretar expressões usadas no dia a dia dentro de textos curtos."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é **contexto**",
+      "texto": "O **contexto** é o conjunto de palavras e ideias que cercam uma palavra dentro da frase ou do texto. Mesmo sem abrir o dicionário, essas pistas ao redor ajudam você a entender o que a palavra significa naquele momento.",
+      "exemplo": "Na frase \"A mochila estava tão leve que parecia uma pluma\", o termo \"pluma\" indica algo muito leve, quase sem peso."
+    },
+    {
+      "titulo": "Uma palavra, vários sentidos",
+      "texto": "Muitas palavras da língua portuguesa mudam de sentido conforme a frase em que aparecem. Esse desafio é avaliado no **descritor D3** do Saeb: não basta saber um sentido de cabeça, é preciso ver qual deles combina com aquele texto.",
+      "exemplo": "A palavra \"manga\" pode ser uma fruta doce ou a parte da camisa que cobre o braço. O resto da frase mostra qual delas é."
+    },
+    {
+      "titulo": "A técnica da troca",
+      "texto": "Quando ficar em dúvida sobre uma palavra, experimente trocar essa palavra por cada uma das alternativas. Leia a frase inteira de novo. A opção certa mantém a ideia original do texto sem ficar estranha ou mudar a história.",
+      "exemplo": "Em \"Júlia devorou o livro de aventura em dois dias\", trocar \"devorou\" por \"leu muito rápido\" faz sentido; já \"mastigou\" não combina com um livro."
+    },
+    {
+      "titulo": "Olhe antes e depois da palavra",
+      "texto": "As pistas mais fortes nem sempre estão na mesma linha da palavra difícil. Leia a frase anterior e a frase seguinte para perceber se o personagem está feliz, cansado, com pressa ou falando de uma tarefa específica.",
+      "exemplo": "\"Choveu muito e a rua ficou alagada. Por isso, o passeio foi adiado.\" Mesmo sem conhecer \"adiado\", a chuva mostra que o passeio foi deixado para outro dia."
+    },
+    {
+      "titulo": "Expressões com **sentido figurado**",
+      "texto": "Às vezes, um grupo de palavras não deve ser entendido ao pé da letra. Isso é o **sentido figurado**, muito comum em contos, bilhetes, diálogos e poemas. Pense na imagem que a expressão cria dentro da situação vivida pela personagem.",
+      "exemplo": "Quando alguém diz \"me deu um branco na hora da prova\", não significa que a folha ficou branca de tinta, e sim que a pessoa esqueceu tudo por um instante."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Nas questões do descritor D3, quase todas as alternativas erradas mostram sentidos que a palavra realmente tem em outros textos, mas não naquele.",
+    "Sempre faça o teste da troca: coloque a alternativa no lugar da palavra original e veja se a frase continua fazendo sentido.",
+    "Não entenda expressões populares ao pé da letra; olhe para a situação do personagem antes e depois da fala."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Contexto",
+      "significado": "As frases e ideias ao redor de uma palavra que revelam seu sentido."
+    },
+    {
+      "termo": "Inferir sentido",
+      "significado": "Descobrir o significado de uma palavra usando pistas do próprio texto."
+    },
+    {
+      "termo": "Descritor D3",
+      "significado": "Meta de leitura que avalia a descoberta do sentido de palavras ou expressões."
+    },
+    {
+      "termo": "Sentido figurado",
+      "significado": "Uso de palavras com significado diferente do literal, criando uma imagem."
+    },
+    {
+      "termo": "Sinônimo",
+      "significado": "Palavra com sentido parecido que pode substituir outra na frase."
+    }
+  ],
+  "resumao": [
+    "Use as pistas ao redor da palavra para entender seu significado sem dicionário.",
+    "O contexto decide qual sentido vale quando uma palavra tem mais de um.",
+    "Experimente trocar a palavra destacada por cada alternativa dentro da frase.",
+    "Leia a frase anterior e a seguinte antes de fechar a resposta.",
+    "Expressões populares quase sempre usam sentido figurado, e não literal.",
+    "Cuidado com alternativas que trazem um sentido real da palavra, mas de outra situação."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d3-sentido-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Bilhete\n\nClara,\n\nHoje a apresentação de dança da escola vai ser incrível! Vi você ensaiando a semana inteira no quintal e sei que vai tirar de letra. Não fique nervosa se a música começar um pouquinho alta. Depois, vou te esperar perto do portão com um suco bem gelado.\n\nBoa sorte!\nTia Marta",
+      "enunciado": "No bilhete, a expressão \"tirar de letra\" significa que Clara vai",
+      "alternativas": [
+        "conseguir fazer com facilidade.",
+        "escrever a letra da música.",
+        "esquecer os passos de dança.",
+        "retirar um bilhete do bolso."
+      ],
+      "porque": [
+        "A tia não fala em escrever nenhuma letra musical, e sim em dançar bem.",
+        "A frase anterior elogia o ensaio da semana inteira, mostrando confiança e não esquecimento.",
+        "Essa opção entende a expressão ao pé da letra, como pegar um papel escrito."
+      ],
+      "explicacao": "Como Clara ensaiou a semana inteira, \"tirar de letra\" significa que ela vai se sair muito bem e realizar a dança com facilidade.",
+      "dica": "Pense por que a tia está confiante depois de ver Clara ensaiar toda a semana."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q02",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Convite\n\nPrepare seu sorriso e sua fantasia mais colorida!\nNo domingo, nossa rua vai virar um espaço muito animado com brincadeiras antigas, barraca de pipoca e contação de histórias. A festa será pontual: começamos exatamente às 14h para aproveitar todo o sol da tarde.\n\nEsperamos você na esquina da Rua das Acácias!",
+      "enunciado": "Nesse convite, a palavra \"pontual\" significa que a festa vai",
+      "alternativas": [
+        "começar na hora marcada.",
+        "terminar muito rapidamente.",
+        "acontecer em um só ponto.",
+        "ter jogos com pontuação."
+      ],
+      "porque": [
+        "O texto diz que querem aproveitar todo o sol da tarde, não acabar logo.",
+        "Apesar da palavra ponto parecer com pontual, a frase seguinte explica que o foco é o horário exato de início.",
+        "A palavra vem logo antes da explicação \"começamos exatamente às 14h\", sem falar em pontos de jogo."
+      ],
+      "explicacao": "Os dois-pontos explicam logo em seguida o sentido de \"pontual\": começar exatamente às 14h, sem atraso.",
+      "dica": "Leia o trecho que vem logo depois dos dois-pontos."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q03",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Aviso da Sala de Arte\n\nQueridas alunas e alunos,\n\nOs pincéis novos da nossa escola chegaram hoje! Pedimos que todos cuidem do material com muito zelo: lavem as cerdas em água corrente logo depois de usar e guardem os cabos virados para cima no pote azul. Assim eles vão durar o ano inteiro.",
+      "enunciado": "De acordo com o aviso, cuidar do material com \"zelo\" significa cuidar com",
+      "alternativas": [
+        "carinho e cuidado.",
+        "pressa e barulho.",
+        "medo de sujar.",
+        "vontade de esconder."
+      ],
+      "porque": [
+        "Lavar os pincéis com água e guardar do jeito certo exige atenção, não pressa nem barulho.",
+        "Os pincéis serão usados normalmente; o aviso não pede para ter medo de sujar.",
+        "A orientação é guardar no pote azul para usar o ano todo, e não esconder."
+      ],
+      "explicacao": "As ações explicadas depois dos dois-pontos — lavar e guardar direito — mostram que \"zelo\" quer dizer cuidado, capricho e atenção.",
+      "dica": "Observe os exemplos de atitude que vêm logo após a palavra zelo."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Receita de Bolo Simples\n\nEm uma tigela grande, bata os ovos com o açúcar usando uma colher de pau. Em seguida, coloque o leite e a farinha de trigo aos poucos, mexendo bem para incorporar todos os ingredientes. Quando a massa ficar lisa e sem bolinhas, despeje na forma untada.",
+      "enunciado": "Na receita, a palavra \"incorporar\" tem o sentido de",
+      "alternativas": [
+        "misturar completamente.",
+        "assar em forno alto.",
+        "guardar na geladeira.",
+        "dividir em pedaços."
+      ],
+      "porque": [
+        "O texto ainda está na fase de mexer na tigela, antes de levar ao forno.",
+        "A receita não fala em esfriar nem guardar a massa na geladeira.",
+        "A frase pede para deixar a massa lisa e junta, e não separada em pedaços."
+      ],
+      "explicacao": "Na cozinha, \"incorporar\" os ingredientes significa misturá-los muito bem até virarem uma massa única e lisa.",
+      "dica": "Veja como a massa deve ficar depois de mexer bem."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q05",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Cartaz\n\nCampanha do Agasalho Solidário\n\nO frio está chegando e muitas famílias precisam de ajuda. Traga casacos, cobertores e meias em bom estado para a caixa localizada na entrada da escola. Um gesto simples pode aquecer o inverno de quem mais precisa!\n\nArrecadação até 30 de maio.",
+      "enunciado": "No cartaz, a palavra \"arrecadação\" significa o período de",
+      "alternativas": [
+        "recolher as doações.",
+        "lavar os casacos.",
+        "vender as roupas.",
+        "costurar cobertores."
+      ],
+      "porque": [
+        "O cartaz pede agasalhos já em bom estado, sem mencionar serviço de lavagem.",
+        "Trata-se de uma campanha solidária de ajuda, e não de venda de roupas.",
+        "O texto não convida ninguém para costurar, apenas para trazer doações."
+      ],
+      "explicacao": "Como o cartaz convida a levar roupas até a caixa na escola, \"arrecadação\" é o tempo em que as doações são recolhidas.",
+      "dica": "Relacione a última frase ao convite para colocar roupas na caixa."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q06",
+      "tipo": "vf",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Bilhete\n\nGabriel,\n\nVocê deixou a luz do quarto acesa e a porta da geladeira encostada. Por favor, lembre-se de conferir tudo antes de sair para o futebol. Não quero que a conta de energia fique nas nuvens no fim do mês!\n\nBeijo,\nMamãe",
+      "afirmacao": "No bilhete, a expressão \"fique nas nuvens\" significa que a conta de energia pode ficar muito cara.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! A mãe pede para apagar a luz e fechar a geladeira para evitar um valor muito alto, ou seja, uma conta muito cara.",
+      "dica": "Pense no efeito de deixar luzes acesas e a geladeira mal fechada."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q07",
+      "tipo": "vf",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Diálogo\n\n— Quando ouvi o barulho alto no telhado de noite, eu gelei! — contou Júlia para a amiga.\n— Nossa, eu também levaria um susto! E o que era? — perguntou Lara.\n— Era só um gato andando pelas telhas — riu Júlia.",
+      "afirmacao": "No diálogo, a palavra \"gelei\" significa que Júlia sentiu muito frio dentro do quarto.",
+      "resposta": false,
+      "explicacao": "Falso! O contexto mostra que Júlia ouviu um barulho à noite e que Lara também levaria um susto; então \"gelei\" significa que ela ficou com muito medo.",
+      "dica": "Leia a resposta de Lara para entender o sentimento de Júlia."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP05",
+      "nivel": 1,
+      "texto": "Aviso da Quadra\n\nPor causa da chuva forte que começou agora cedo e deixou o piso muito escorregadio, a direção decidiu suspender a aula de educação física ao ar livre. As turmas terão uma atividade de jogos de tabuleiro na sala de aula até que o tempo melhore.",
+      "enunciado": "No texto, a palavra \"suspender\" tem o sentido de ___ a aula ao ar livre.",
+      "alternativas": [
+        "interromper por um tempo",
+        "pendurar no alto",
+        "começar mais cedo",
+        "repetir no sábado"
+      ],
+      "porque": [
+        "Pendurar no alto é outro sentido real de suspender, usado para objetos, mas não combina com aula.",
+        "A chuva impediu a aula na quadra, em vez de fazê-la começar mais cedo.",
+        "O aviso não marca nenhuma aula para o sábado, apenas troca o local pela sala."
+      ],
+      "explicacao": "Por causa do piso molhado, a direção precisou parar temporariamente a aula fora da sala; nesse contexto, \"suspender\" significa interromper por um tempo.",
+      "dica": "Substitua a palavra suspender por cada alternativa e veja qual faz sentido com chuva forte."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nAbrigo da cidade recebe dezenas de filhotes\n\nNo sábado, a feira de adoção conseguiu abrigar quinze cachorrinhos que viviam sem casa perto da praça. Segundo os voluntários, todas as famílias que levaram um animal assinaram um termo de cuidado e receberam orientações sobre vacinação e passeios diários.",
+      "enunciado": "Na notícia, a palavra \"abrigar\" significa",
+      "alternativas": [
+        "dar lar e proteção.",
+        "deixar de lado na rua.",
+        "construir uma praça.",
+        "treinar para corridas."
+      ],
+      "porque": [
+        "O texto conta o oposto: os animais saíram da rua e foram adotados por famílias.",
+        "A praça é só o lugar onde os filhotes viviam antes da feira de adoção.",
+        "Os voluntários falaram de vacinas e passeios diários, e não de corridas."
+      ],
+      "explicacao": "Dentro da feira de adoção, \"abrigar\" quer dizer acolher os cachorrinhos que não tinham casa, dando a eles lar e proteção.",
+      "dica": "Ligue a palavra abrigar à ideia de feira de adoção."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Fábula\n\nA raposa e a coruja\n\nUma raposa muito astuta percebeu que o pomar estava cercado por um muro alto. Em vez de tentar pular sem conseguir, ela observou os movimentos do vento e descobriu uma pequena tábua solta no portão dos fundos. Assim, soube resolver o problema usando a inteligência.",
+      "enunciado": "De acordo com a fábula, dizer que a raposa era \"astuta\" significa que ela era",
+      "alternativas": [
+        "esperta e atenta.",
+        "alta e muito forte.",
+        "rápida para pular.",
+        "tímida e assustada."
+      ],
+      "porque": [
+        "O muro era alto, mas a raposa não usou altura nem força física para entrar.",
+        "A história diz que ela resolveu o problema sem tentar pular o muro.",
+        "A raposa agiu com calma para observar a tábua solta, sem demonstrar medo."
+      ],
+      "explicacao": "O final da fábula confirma o significado: a raposa resolveu tudo usando a inteligência, mostrando que \"astuta\" quer dizer esperta.",
+      "dica": "Leia a última frase para confirmar que qualidade a raposa usou."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q11",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Conto\n\nTarde de chuva\n\nEnquanto a chuva batia fraca na vidraça, Alice se acomodou na poltrona com um romance de mistério. A história estava tão envolvente que ela nem ouviu o relógio bater as horas. Em apenas um fim de tarde, Alice devorou todas as duzentas páginas do livro e correu para contar o final à irmã.",
+      "enunciado": "No conto, a palavra \"devorou\" significa que Alice",
+      "alternativas": [
+        "leu com muita rapidez.",
+        "rasgou as folhas do livro.",
+        "comeu um lanche gostoso.",
+        "emprestou o livro à irmã."
+      ],
+      "porque": [
+        "Ela ficou tão interessada na história que contou o final à irmã, sem destruir o livro.",
+        "Comer é o sentido comum de devorar, mas aqui a palavra se refere às duzentas páginas.",
+        "A menina correu apenas para contar o final da história, não para emprestar o livro."
+      ],
+      "explicacao": "Quando alguém \"devora\" um livro em uma só tarde, significa que leu todas as páginas muito rápido por estar encantada com a leitura.",
+      "dica": "Observe o que vem logo depois da palavra devorou: duzentas páginas."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q12",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Poema\n\nQuando o dia dorme\n\nTodo fim de tarde,\no sol guarda sua lanterna\natrás da serra azulada,\ne a noite mansa abraça\ntoda a rua silenciada.\n\nAcendem-se as luzinhas\nnas casas da vizinhança,\ne cada estrela vigia\no sono doce da criança.",
+      "enunciado": "No verso \"e a noite mansa abraça toda a rua\", a palavra \"abraça\" dá a ideia de que a noite",
+      "alternativas": [
+        "envolve e cobre a rua.",
+        "aperta com dois braços.",
+        "sacode os portões de ferro.",
+        "ilumina como uma lanterna."
+      ],
+      "porque": [
+        "A noite não tem braços de verdade; aqui a palavra está em sentido figurado.",
+        "O poema fala em rua silenciada e noite mansa, transmitindo calma e não agitação.",
+        "Quem tem a ideia de lanterna é o sol na primeira estrofe, que vai embora."
+      ],
+      "explicacao": "No poema, dizer que a noite \"abraça\" a rua cria a imagem de que o escuro da noite envolve e cobre toda a rua com suavidade.",
+      "dica": "Lembre que a noite não é uma pessoa e pense no que acontece quando escurece."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Verbete\n\nTatu-bola\n\nO tatu-bola é um animal encontrado no Brasil que chama atenção por um hábito curioso. Quando sente algum perigo por perto, ele junta a cabeça, as patas e a cauda dentro da própria carapaça dura. Assim, o bichinho fica fechado como uma esfera para se proteger.",
+      "enunciado": "De acordo com as pistas do verbete, a palavra \"carapaça\" significa",
+      "alternativas": [
+        "casca dura que protege o corpo.",
+        "bola usada para jogar futebol.",
+        "buraco cavado debaixo da terra.",
+        "cauda comprida e muito peluda."
+      ],
+      "porque": [
+        "A comparação com uma esfera mostra apenas o formato quando o tatu se fecha.",
+        "O verbete não menciona nenhum buraco na terra, apenas o próprio corpo do animal.",
+        "A cauda é citada separadamente, como uma das partes guardadas dentro da carapaça."
+      ],
+      "explicacao": "As pistas \"dura\", \"junta a cabeça, as patas e a cauda dentro\" e \"se proteger\" mostram que carapaça é a casca protetora do tatu-bola.",
+      "dica": "Veja o que o tatu guarda dentro da carapaça quando sente perigo."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q14",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Diálogo\n\n— Mateus, preciso levar todas essas caixas de livros até a sala do 3º ano, mas estão muito pesadas! — disse a professora Ana.\n— Pode deixar, professora! Eu e a Lívia vamos dar uma força para a senhora agora mesmo — respondeu Mateus.\n— Muito obrigada! Com três pessoas vai ser bem rápido.",
+      "enunciado": "Na fala de Mateus, a expressão \"dar uma força\" significa",
+      "alternativas": [
+        "ajudar na tarefa.",
+        "empurrar uma porta.",
+        "ganhar uma competição.",
+        "descansar um pouco."
+      ],
+      "porque": [
+        "O diálogo trata de carregar caixas de livros até outra sala, não de empurrar porta.",
+        "Não existe nenhum jogo ou disputa acontecendo na cena.",
+        "A professora agradece porque agora há três pessoas levando as caixas rapidamente."
+      ],
+      "explicacao": "Ao dizer que vai \"dar uma força\", Mateus se oferece para ajudar a professora a carregar as caixas pesadas de livros.",
+      "dica": "Observe por que a professora diz que com três pessoas será bem rápido."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q15",
+      "tipo": "vf",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nParque ganha nova área de leitura\n\nA prefeitura inaugurou no domingo um quiosque de madeira no Parque das Águas. A construção abriu pela primeira vez com mesas, bancos e prateleiras cheias de revistas e histórias infantis para quem quiser ler à sombra das árvores.",
+      "afirmacao": "Na notícia, o verbo \"inaugurou\" tem o sentido de abrir e estrear um espaço novo para o público.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! A frase seguinte reforça que a construção \"abriu pela primeira vez\", confirmando que inaugurar significa estrear um lugar novo.",
+      "dica": "Compare a palavra inaugurou com a expressão abriu pela primeira vez."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q16",
+      "tipo": "vf",
+      "habilidade": "EF35LP05",
+      "nivel": 2,
+      "texto": "Fábula\n\nA pavoa e o pardal\n\nTodas as manhãs, a pavoa abria a cauda cheia de cores e passava horas se olhando no espelho do lago. Como era muito vaidosa, achava que nenhuma outra ave do jardim merecia receber elogios. O pequeno pardal apenas sorria e seguia cantando alegre no galho.",
+      "afirmacao": "Na fábula, dizer que a pavoa era \"vaidosa\" significa que ela estava com sono e sem vontade de sair do lago.",
+      "resposta": false,
+      "explicacao": "Falso! Ela se olhava horas no lago e achava que só ela merecia elogios; logo, \"vaidosa\" quer dizer orgulhosa da própria aparência.",
+      "dica": "Repare no que a pavoa fazia diante do espelho do lago e no que pensava das outras aves."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q17",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 3,
+      "texto": "Conto\n\nA decisão de Luísa\n\nQuando a capitã do time precisou se mudar de cidade, a treinadora convidou Luísa para assumir o posto. Naquela noite, a menina ficou acordada pensando no peso daquela escolha. Sabia que teria de animar as colegas nos treinos e organizar o grupo antes dos jogos. No dia seguinte, respirou fundo e aceitou o desafio com coragem.",
+      "enunciado": "No conto, a palavra \"peso\" indica",
+      "alternativas": [
+        "grande responsabilidade.",
+        "tamanho da mochila.",
+        "cansaço após correr.",
+        "falta de equilíbrio."
+      ],
+      "porque": [
+        "O texto não fala de mochila nem de objeto físico pesado para carregar.",
+        "Luísa estava pensando à noite na decisão, e não sentindo cansaço físico depois de treino.",
+        "Não há nenhuma queda ou problema de equilíbrio físico na narrativa."
+      ],
+      "explicacao": "Nesse contexto, \"peso\" não é algo medido em quilos, mas sim a responsabilidade de liderar e animar o time.",
+      "dica": "Veja quais tarefas Luísa teria de assumir caso aceitasse ser capitã."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 3,
+      "texto": "Notícia curta\n\nMuseu das Ciências abre as portas no feriado\n\nO Museu das Ciências vai abrir as portas gratuitamente durante todo o feriado de quinta-feira. As famílias poderão visitar as salas de astronomia, mexer em maquetes de vulcões e assistir a experimentos rápidos. O objetivo da equipe é permitir que mais crianças conheçam o local.",
+      "enunciado": "Na notícia, a expressão \"abrir as portas\" significa",
+      "alternativas": [
+        "receber os visitantes.",
+        "consertar fechaduras.",
+        "ventilar o corredor.",
+        "esvaziar as salas."
+      ],
+      "porque": [
+        "A notícia trata de visitas gratuitas para famílias, e não de reparo em fechaduras.",
+        "O objetivo explicado é permitir que crianças conheçam o museu, não apenas ventilar o local.",
+        "Pelo contrário, o museu espera receber mais visitantes durante o feriado."
+      ],
+      "explicacao": "No jornalismo e no dia a dia, \"abrir as portas\" significa funcionar e receber o público para uma visita ou evento.",
+      "dica": "Observe o que as famílias poderão fazer durante o feriado segundo o texto."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q19",
+      "tipo": "multipla",
+      "habilidade": "EF35LP05",
+      "nivel": 3,
+      "texto": "Verbete\n\nCorredeira\n\nUma corredeira é um trecho de rio onde as águas descem por pedras e ficam mais agitadas. Nesse ponto, a corrente fica muito forte e o barco precisa ser guiado com cuidado pelos remadores. Muitas pessoas usam capacete e colete salva-vidas quando passam por lá.",
+      "enunciado": "No verbete, a palavra \"corrente\" significa",
+      "alternativas": [
+        "movimento da água do rio.",
+        "pedaço de metal com elos.",
+        "energia que liga lâmpadas.",
+        "fila de pessoas de mãos dadas."
+      ],
+      "porque": [
+        "Uma corrente de metal é outro sentido possível da palavra, mas não aparece em um rio com remadores.",
+        "Corrente elétrica faz sentido com fios e lâmpadas, não com águas descendo por pedras.",
+        "O texto descreve a força da água do rio, e não uma fila de pessoas."
+      ],
+      "explicacao": "Ao falar de um rio cheio de pedras, barcos e remadores, \"corrente\" indica o fluxo, o movimento forte da água.",
+      "dica": "Repare em que ambiente o texto acontece: um trecho de rio agitado."
+    },
+    {
+      "id": "lp-saeb-d3-sentido-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP05",
+      "nivel": 3,
+      "texto": "Poema\n\nA velha colcha de retalhos\n\nNa cama da minha avó\nhá um jardim feito de pano,\nonde a agulha paciente\ncostura pedaços do ano.\n\nO azul é o dia na praia,\no verde é o sítio em flor,\ne o vermelho aquece o inverno\ncom lembranças e amor.",
+      "enunciado": "No poema, o verso \"costura pedaços do ano\" passa a ideia de que a colcha ___.",
+      "alternativas": [
+        "reúne lembranças de vários momentos",
+        "marca os meses igual a um calendário",
+        "guarda roupas usadas no frio",
+        "foi comprada em uma loja nova"
+      ],
+      "porque": [
+        "O texto fala em praia, sítio e inverno como memórias de cores, e não em datas de calendário.",
+        "A colcha traz lembranças em forma de retalhos coloridos, e não um depósito de roupas.",
+        "A avó uniu pedaços de pano com agulha e afeto; o poema não fala em loja."
+      ],
+      "explicacao": "Na segunda estrofe, cada cor de retalho representa uma lembrança especial (praia, sítio, inverno). Por isso, \"costura pedaços do ano\" significa reunir lembranças de vários momentos.",
+      "dica": "Leia o que as cores azul, verde e vermelho representam na segunda estrofe."
+    }
+  ]
+}

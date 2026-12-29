@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 77a1573 -->
+<!-- ultimo-commit: f855a97 -->
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
@@ -18,6 +18,9 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `b24e38d` Saeb 2027: descritores de LP e Matemática e metas por descritor
 - 🔧 Etapa 10.5: campo "texto" (leitura), 4 assuntos de leitura D1/D3/D4/D6 e prompts lote-10 e lote-11 com regras de elaboração
 - 📦 `77a1573` Corrige corrida no teste de usabilidade (aviso de arquivo errado)
+- 📦 `f855a97` Leitura do Saeb: campo texto, assuntos D1/D3/D4/D6 e prompts do Gemini
+- 📥 Importado do Gemini: lp-saeb-d1-localizar (20 questões)
+- 📥 Importado do Gemini: lp-saeb-d3-sentido (20 questões)
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12
