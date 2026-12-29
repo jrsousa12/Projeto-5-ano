@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Tudo feito! Escolher novas funcionalidades em `funcionalidades.md`.
+- Etapa 10: metas (80%) e alertas por habilidade em LP e Matemática (aguarda autorização do dono para o código)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -41,6 +41,10 @@ _Atualizado em 29/12._
 | 7 | Desafio contra o relógio, atividades em casa, planilhas das notas e editor de questões do professor | ✅ feito (04/12) | Opus |
 | 8 | Plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas | ✅ feito (04/12) | Opus |
 | 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
+| 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ⏳ pendente | Opus |
+| 11 | Acompanhamento: calendário de provas e tarefas | ⏳ pendente | Opus |
+| 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
+| 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
 
 ### Conteúdo (26 no app · 0 aguardando o dono · 0 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
@@ -92,6 +96,19 @@ Critério: só o que ainda **não existe** no app e ajuda a prova seguinte; cada
 
 **Depois das provas** (não agora): tema escuro, vários perfis no aparelho, cópia de segurança por código, XP e níveis, botão "Anterior", compartilhar resultado.
 Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini (`roteiros/codigo-gemini.md`).
+
+## Acompanhamento escolar (plano aprovado em 29/12/2026) — foco em LP e Matemática
+**Decisões do dono:** o app vira acompanhamento escolar de **Língua Portuguesa e Matemática** (as outras matérias ficam no projeto com `"ativa": false` e fora do app; já publicado) · usuários: **professor, alunas e pais** · **sem servidor por enquanto** (relatório e tarefas por link, como hoje; LGPD e repositório público) · **meta de domínio = 80%** de acertos · ordem pedida: metas/alertas → calendário → diário → pais.
+
+| Etapa | O que entrega | Observações |
+|---|---|---|
+| 10 | **Metas e alertas por habilidade.** Cada habilidade BNCC ganha estado: 🟢 dominada (≥ 80% nas últimas 10 questões), 🟡 em progresso, 🔴 precisa de atenção. Painel mostra "o que está fraco" e sugere assuntos para reforçar; a aluna vê versão leve com a Clau. | Usa os dados que o app já coleta; sem servidor. **Começa aqui.** |
+| 11 | **Calendário de provas e tarefas.** O professor cadastra provas, trabalhos e entregas (hoje as datas ficam no `materias.json`); aluna e pais veem, com a contagem regressiva que já existe. | Datas viajam por link (`#t=`), como as tarefas. |
+| 12 | **Diário e observações do professor**, por aluna, com data e habilidade opcional. Só o marcado como "compartilhar" chega aos pais. | Só o primeiro nome da aluna; nada no Git. |
+| 13 | **Visão dos pais**: tela simples, sem PIN de professor, com progresso, alertas, calendário e observações compartilhadas. | Por link/arquivo; servidor só se for realmente preciso (ver abaixo). |
+
+**Servidor (adiado):** sincronizar entre aparelhos exigiria banco (ex.: Supabase), login de pais e professor e consentimento dos responsáveis (LGPD, dados de crianças). Reavaliar depois da etapa 13; hoje a decisão é **não usar**.
+**Antes de cada etapa:** o dono autoriza o código (regra de ouro). Modelo indicado: Sonnet para a etapa 10; Opus para planejar o servidor, se um dia entrar.
 
 ## Ideias para as próximas etapas (não aprovadas)
 - Gerador automático de questões de verbos (regulares -AR/-ER/-IR, pôr e auxiliares, todos os modos), a partir das tabelas do material de sala.

@@ -3,10 +3,12 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c0d53f6 -->
+<!-- ultimo-commit: 85ef9f5 -->
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
+- 🔧 Plano do acompanhamento escolar gravado no PLANO.md (etapas 10 a 13)
+- 📦 `85ef9f5` Desativa no app as matérias além de LP e Matemática (ativa: false); conteúdo continua no projeto
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12

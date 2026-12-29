@@ -105,6 +105,30 @@
       "status": "feito",
       "tipo": "codigo-novo",
       "data": "04/12"
+    },
+    {
+      "n": "10",
+      "nome": "Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática",
+      "status": "pendente",
+      "tipo": "codigo-novo"
+    },
+    {
+      "n": "11",
+      "nome": "Acompanhamento: calendário de provas e tarefas",
+      "status": "pendente",
+      "tipo": "codigo-novo"
+    },
+    {
+      "n": "12",
+      "nome": "Acompanhamento: diário e observações do professor",
+      "status": "pendente",
+      "tipo": "codigo-novo"
+    },
+    {
+      "n": "13",
+      "nome": "Acompanhamento: visão dos pais (sem servidor, por link)",
+      "status": "pendente",
+      "tipo": "codigo-novo"
     }
   ]
 }
