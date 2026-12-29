@@ -2,8 +2,11 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)**
+**Etapa 10.5: Matriz Saeb 2027 (descritores LP D1-D15 e Mat D1-D28, metas por descritor, recomposição, conteúdo de leitura) — aguarda autorização do dono para o código**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+
+### Depois, nesta ordem
+2. Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

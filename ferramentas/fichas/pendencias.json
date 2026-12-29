@@ -2,6 +2,12 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmy8zxn8x",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Etapa 10.5: Matriz Saeb 2027 (descritores LP D1-D15 e Mat D1-D28, metas por descritor, recomposição, conteúdo de leitura) — aguarda autorização do dono para o código"
+    },
+    {
       "id": "pmy8ztlfr",
       "tipo": "planejamento",
       "detalhes": [],

@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)
+- Etapa 10.5: Matriz Saeb 2027 (descritores LP D1-D15 e Mat D1-D28, metas por descritor, recomposição, conteúdo de leitura) — aguarda autorização do dono para o código
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -42,6 +42,7 @@ _Atualizado em 29/12._
 | 8 | Plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas | ✅ feito (04/12) | Opus |
 | 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
 | 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ✅ feito (29/12) | Opus |
+| 10.5 | Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens | ⏳ pendente | Opus |
 | 11 | Acompanhamento: calendário de provas e tarefas | ⏳ pendente | Opus |
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
@@ -100,9 +101,12 @@ Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini
 ## Acompanhamento escolar (plano aprovado em 29/12/2026) — foco em LP e Matemática
 **Decisões do dono:** o app vira acompanhamento escolar de **Língua Portuguesa e Matemática** (as outras matérias ficam no projeto com `"ativa": false` e fora do app; já publicado) · usuários: **professor, alunas e pais** · **sem servidor por enquanto** (relatório e tarefas por link, como hoje; LGPD e repositório público) · **meta de domínio = 80%** de acertos · ordem pedida: metas/alertas → calendário → diário → pais.
 
+**Foco no Saeb 2027 (dono, 29/12/2026):** o app mira o **Saeb 2027** (5º ano, LP e Matemática) e a **recomposição das aprendizagens**. Pesquisa de 29/12: o Saeb está sendo alinhado à BNCC, com consolidação prevista para 2027 (sujeita a mudanças); não há cronograma oficial nem formato do 5º ano confirmados; conferir no Inep (gov.br/inep) antes de fixar datas. Lacuna principal: o conteúdo de LP é quase só gramática, e o Saeb avalia **leitura e interpretação**.
+
 | Etapa | O que entrega | Observações |
 |---|---|---|
 | 10 | **Metas e alertas por habilidade.** Cada habilidade BNCC ganha estado: 🟢 dominada (≥ 80% nas últimas 10 questões), 🟡 em progresso, 🔴 precisa de atenção. Painel mostra "o que está fraco" e sugere assuntos para reforçar; a aluna vê versão leve com a Clau. | Usa os dados que o app já coleta; sem servidor. **Começa aqui.** |
+| 10.5 | **Matriz Saeb 2027 (5º ano).** (1) Gravar os descritores como ficha fixa: **LP D1 a D15** (leitura: localizar informação, inferir, tema, fato × opinião, gêneros, coesão, ironia, pontuação…) e **Matemática D1 a D28** (espaço e forma, grandezas e medidas, números e operações, tratamento da informação), copiados das matrizes oficiais do Saeb. (2) Ligar cada assunto e questão a um descritor, ao lado do código BNCC. (3) Refazer as metas da etapa 10 **por descritor** (mesmos 80% nas últimas 10). (4) **Recomposição das aprendizagens:** diagnóstico inicial por descritor e trilha de reforço que volta a habilidades de anos anteriores quando o descritor está fraco. (5) **Conteúdo novo** (Gemini, `prompt-gemini.js`): LP em leitura e interpretação (textos curtos + questões por descritor) e Matemática nas lacunas. | Vem **antes** do calendário (etapa 11). O conteúdo novo começa **depois** do mapeamento (itens 1 a 3), para saber o que falta de verdade. |
 | 11 | **Calendário de provas e tarefas.** O professor cadastra provas, trabalhos e entregas (hoje as datas ficam no `materias.json`); aluna e pais veem, com a contagem regressiva que já existe. | Datas viajam por link (`#t=`), como as tarefas. |
 | 12 | **Diário e observações do professor**, por aluna, com data e habilidade opcional. Só o marcado como "compartilhar" chega aos pais. | Só o primeiro nome da aluna; nada no Git. |
 | 13 | **Visão dos pais**: tela simples, sem PIN de professor, com progresso, alertas, calendário e observações compartilhadas. | Por link/arquivo; servidor só se for realmente preciso (ver abaixo). |

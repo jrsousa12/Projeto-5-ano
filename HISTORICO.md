@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f37a4d7 -->
+<!-- ultimo-commit: e220065 -->
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
@@ -11,6 +11,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `85ef9f5` Desativa no app as matérias além de LP e Matemática (ativa: false); conteúdo continua no projeto
 - 📦 `f37a4d7` Plano do acompanhamento escolar (etapas 10 a 13)
 - ✅ Resolvido: Etapa 10: metas (80%) e alertas por habilidade em LP e Matemática (aguarda autorização do dono para o código) — Etapa 10 feita: metas 80% nas últimas 10 questões, 🟢🟡🔴 no perfil da aluna e no painel, alertas e reforço sugerido
+- 🔧 Etapa 10.5 (Matriz Saeb 2027 e recomposição) gravada no PLANO.md
+- 📦 `e220065` Etapa 10: metas de 80% e alertas por habilidade (app da aluna e painel)
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12
