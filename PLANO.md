@@ -11,8 +11,9 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Colar no Gemini o roteiros/lotes/lote-10.md (leitura D1 e D3) e enviar a resposta; depois o lote-11 (D4 e D6)
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d1-localizar, lp-saeb-d3-sentido → `node ferramentas/aprovar.js <id>`
+- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+- **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

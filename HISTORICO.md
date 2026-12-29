@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f855a97 -->
+<!-- ultimo-commit: e44388f -->
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
@@ -21,6 +21,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `f855a97` Leitura do Saeb: campo texto, assuntos D1/D3/D4/D6 e prompts do Gemini
 - 📥 Importado do Gemini: lp-saeb-d1-localizar (20 questões)
 - 📥 Importado do Gemini: lp-saeb-d3-sentido (20 questões)
+- ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-10.md (leitura D1 e D3) e enviar a resposta; depois o lote-11 (D4 e D6) — D1 e D3 importados (aguardam aprovação); q09 e q18 de D1 corrigidas
+- 📦 `e44388f` Importa lp-saeb-d1-localizar, lp-saeb-d3-sentido (aguarda aprovação)
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12

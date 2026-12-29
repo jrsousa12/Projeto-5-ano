@@ -168,13 +168,13 @@
       "enunciado": "Onde será realizada a Feira de Troca de Brinquedos?",
       "alternativas": [
         "Na quadra coberta da escola.",
-        "No pátio aberto do bairro.",
-        "Na biblioteca da escola.",
-        "No jardim da entrada."
+        "No pátio descoberto do bairro.",
+        "Na sala de leitura da escola.",
+        "No jardim da entrada principal."
       ],
       "porque": [
-        "O cartaz fala em quadra coberta da Escola Sol Nascente, e não em pátio aberto do bairro.",
-        "A biblioteca não é citada em nenhum trecho desse cartaz.",
+        "O cartaz fala em quadra coberta da Escola Sol Nascente, e não em pátio descoberto do bairro.",
+        "A sala de leitura não é citada em nenhum trecho desse cartaz.",
         "O texto não menciona jardim nem entrada como local do evento."
       ],
       "explicacao": "Na linha Onde, o cartaz indica que a feira acontecerá na quadra coberta da Escola Sol Nascente.",
@@ -229,12 +229,12 @@
       "habilidade": "EF15LP03",
       "nivel": 2,
       "texto": "Notícia curta\n\nHorta escolar ganha prêmio municipal\n\nOs alunos do 5º ano da Escola Municipal Rio Verde receberam uma medalha na segunda-feira por causa da horta criada no terreno lateral do prédio. O projeto começou em março com cinco canteiros de alface e coentro. Hoje, a horta tem também tomate, cenoura e manjericão, tudo colhido para a merenda dos estudantes.",
-      "enunciado": "O que os alunos usam para aproveitar o que é colhido na horta da escola?",
+      "enunciado": "Segundo a notícia, o que é feito com os alimentos colhidos na horta?",
       "alternativas": [
-        "Preparam a merenda dos estudantes.",
-        "Vendem os legumes na feira do bairro.",
-        "Entregam cestas na prefeitura local.",
-        "Guardam tudo no prédio lateral."
+        "São usados na merenda dos estudantes.",
+        "São vendidos na feira do bairro.",
+        "São entregues em cestas na prefeitura.",
+        "São guardados no prédio da escola."
       ],
       "porque": [
         "O texto não fala em vender legumes em feira do bairro.",
@@ -274,9 +274,9 @@
       "enunciado": "Quando a pipa construída por Pedro finalmente conseguiu subir alto?",
       "alternativas": [
         "Perto das quatro da tarde.",
-        "Durante a manhã inteira.",
-        "Logo depois do almoço.",
-        "Antes de chegar ao campo."
+        "Durante a manhã, bem cedinho.",
+        "Logo depois da hora do almoço.",
+        "Antes de chegarem até o campo."
       ],
       "porque": [
         "De manhã, Pedro ainda estava construindo a pipa com papel e fita.",
@@ -402,13 +402,11 @@
       "alternativas": [
         "A caixa amarela.",
         "A caixa vermelha.",
-        "A caixa azul.",
-        "A caixa marrom."
+        "A caixa azul."
       ],
       "porque": [
         "A caixa vermelha guardava cartas antigas e selos coloridos, não lembranças da praia.",
-        "A caixa azul guardava linhas de crochê, agulhas e botões variados.",
-        "O texto diz que as três caixas eram vermelha, amarela e azul, sem citar caixa marrom."
+        "A caixa azul guardava linhas de crochê, agulhas e botões variados."
       ],
       "explicacao": "A frase final diz que Marina abriu primeiro a caixa com lembranças da praia; voltando duas frases, vemos que as fotos da praia ficavam na caixa amarela.",
       "dica": "Relacione a escolha de Marina na última frase com a descrição de cada cor."
@@ -443,9 +441,9 @@
       "enunciado": "Segundo a fábula, o besouro dourado recolhia pedrinhas para ___.",
       "alternativas": [
         "fechar a entrada da sua toca",
-        "carregar até o formigueiro",
-        "afinar o violino na sombra",
-        "cobrir a folha da mangueira"
+        "carregar até o formigueiro dela",
+        "afinar o violino lá na sombra",
+        "cobrir a folha larga da mangueira"
       ],
       "porque": [
         "Quem levava material para o formigueiro era a formiga, carregando folhas.",

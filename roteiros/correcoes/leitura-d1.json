@@ -1,0 +1,9 @@
+[
+  { "id": "lp-saeb-d1-localizar-q09",
+    "enunciado": "Segundo a notícia, o que é feito com os alimentos colhidos na horta?",
+    "alternativas": ["São usados na merenda dos estudantes.", "São vendidos na feira do bairro.", "São entregues em cestas na prefeitura.", "São guardados no prédio da escola."],
+    "trocarCerta": true },
+  { "id": "lp-saeb-d1-localizar-q18",
+    "alternativas": ["A caixa amarela.", "A caixa vermelha.", "A caixa azul."],
+    "porque": ["A caixa vermelha guardava cartas antigas e selos coloridos, não lembranças da praia.", "A caixa azul guardava linhas de crochê, agulhas e botões variados."] }
+]

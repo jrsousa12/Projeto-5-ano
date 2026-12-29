@@ -1,0 +1,11 @@
+[
+ {"id":"lp-saeb-d1-localizar-q05","alternativas":["Na quadra coberta da escola.","No pátio descoberto do bairro.","Na sala de leitura da escola.","No jardim da entrada principal."],
+  "porque":["O cartaz fala em quadra coberta da Escola Sol Nascente, e não em pátio descoberto do bairro.","A sala de leitura não é citada em nenhum trecho desse cartaz.","O texto não menciona jardim nem entrada como local do evento."]},
+ {"id":"lp-saeb-d1-localizar-q11","alternativas":["Perto das quatro da tarde.","Durante a manhã, bem cedinho.","Logo depois da hora do almoço.","Antes de chegarem até o campo."]},
+ {"id":"lp-saeb-d1-localizar-q20","alternativas":["fechar a entrada da sua toca","carregar até o formigueiro dela","afinar o violino lá na sombra","cobrir a folha larga da mangueira"]},
+ {"id":"lp-saeb-d3-sentido-q01","alternativas":["conseguir fazer com facilidade.","escrever toda a letra da música.","esquecer alguns passos de dança.","retirar um bilhete de dentro do bolso."]},
+ {"id":"lp-saeb-d3-sentido-q04","alternativas":["misturar completamente.","assar em um forno bem alto.","guardar dentro da geladeira.","dividir em vários pedaços."]},
+ {"id":"lp-saeb-d3-sentido-q08","alternativas":["interromper por um tempo","pendurar em um lugar alto","começar um pouco mais cedo","repetir de novo no sábado"]},
+ {"id":"lp-saeb-d3-sentido-q17","alternativas":["grande responsabilidade.","o tamanho da mochila dela.","o cansaço depois de correr.","a falta de equilíbrio dela."]},
+ {"id":"lp-saeb-d3-sentido-q18","alternativas":["receber os visitantes.","consertar as fechaduras.","ventilar os corredores.","esvaziar todas as salas."]}
+]

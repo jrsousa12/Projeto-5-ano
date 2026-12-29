@@ -14,10 +14,10 @@ const ATIVAS = MATERIAS.filter((m) => m.ativa !== false);
 const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
 const INDICE = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
 const ids = (m) => MATERIAS.find((x) => x.id === m).assuntos.map((a) => a.id);
-// Todas as questões de Português (para responder o simulado e a revisão-relâmpago).
+// Questões de Português com conteúdo (o teste usa a prévia, que mostra também os não aprovados).
 const lerAssunto = (id) => JSON.parse(readFileSync(new URL(`../app-aluna/conteudo/portugues/${id}.json`, import.meta.url)));
-const assuntosLP = ids('portugues').filter((id) => INDICE[id]?.revisada).length;
-const questoesLP = new Map(ids('portugues').filter((id) => INDICE[id]?.revisada).flatMap((id) => lerAssunto(id).questoes.map((q) => [q.id, q])));
+const assuntosLP = ids('portugues').filter((id) => INDICE[id]).length;
+const questoesLP = new Map(ids('portugues').filter((id) => INDICE[id]).flatMap((id) => lerAssunto(id).questoes.map((q) => [q.id, q])));
 // Questão da rodada: escrita ou sorteada (verbos), refeita com a semente da rodada.
 const questaoLP = (r, id) => questoesLP.get(id) || questoesSorteadas(id.replace(/-qs-.*$/, ''), { semente: r.semente }).find((q) => q.id === id);
 

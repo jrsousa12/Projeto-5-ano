@@ -13,12 +13,6 @@
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d1-localizar, lp-saeb-d3-sentido → `node ferramentas/aprovar.js <id>`"
     },
     {
-      "id": "pmy914vcn",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Colar no Gemini o roteiros/lotes/lote-10.md (leitura D1 e D3) e enviar a resposta; depois o lote-11 (D4 e D6)"
-    },
-    {
       "id": "pmy90aejf",
       "tipo": "planejamento",
       "detalhes": [],
@@ -29,6 +23,12 @@
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)"
+    },
+    {
+      "id": "pmy92b58a",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Colar no Gemini o roteiros/lotes/lote-11.md (leitura D4 e D6) e enviar a resposta"
     }
   ]
 }

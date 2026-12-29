@@ -6,9 +6,9 @@
 - Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Colar no Gemini o roteiros/lotes/lote-10.md (leitura D1 e D3) e enviar a resposta; depois o lote-11 (D4 e D6) — modelo **Opus**
-3. Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática — modelo **Opus**
-4. Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código) — modelo **Opus**
+2. Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática — modelo **Opus**
+3. Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código) — modelo **Opus**
+4. Colar no Gemini o roteiros/lotes/lote-11.md (leitura D4 e D6) e enviar a resposta — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

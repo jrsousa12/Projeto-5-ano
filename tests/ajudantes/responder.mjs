@@ -5,11 +5,11 @@ import { semMarcas } from '../../app-aluna/js/util/html.js';
 
 const ler = (rel) => JSON.parse(readFileSync(new URL(`../../app-aluna/conteudo/${rel}`, import.meta.url)));
 
-// Mapa id → questão de todos os assuntos revisados de uma matéria.
+// Mapa id → questão de todos os assuntos com conteúdo de uma matéria (a prévia mostra também os não aprovados).
 export function questoesDaMateria(mid) {
   const indice = ler('indice.json');
   const m = ler('materias.json').materias.find((x) => x.id === mid);
-  return new Map(m.assuntos.map((a) => a.id).filter((id) => indice[id]?.revisada)
+  return new Map(m.assuntos.map((a) => a.id).filter((id) => indice[id])
     .flatMap((id) => ler(`${mid}/${id}.json`).questoes.map((q) => [q.id, q])));
 }
 
