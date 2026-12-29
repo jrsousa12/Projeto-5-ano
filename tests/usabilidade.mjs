@@ -59,8 +59,10 @@ try {
 
   await p.evaluate(() => { const e = JSON.parse(localStorage.getItem('clau-v1')); e.nome = 'Outra'; localStorage.setItem('clau-v1', JSON.stringify(e)); });
   await p.locator('[data-backup="arquivo"]').setInputFiles({ name: 'ruim.json', mimeType: 'application/json', buffer: Buffer.from('{"oi":1}') });
-  await p.waitForSelector('.toast');
-  conferir((await p.locator('.toast').last().innerText()).includes('não é uma cópia'), 'arquivo errado é recusado com aviso');
+  // Espera o aviso certo: o de "Progresso guardado" ainda pode estar na tela.
+  const recusa = p.locator('.toast', { hasText: 'não é uma cópia' });
+  await recusa.waitFor({ timeout: 5000 }).catch(() => {});
+  conferir((await recusa.count()) > 0, 'arquivo errado é recusado com aviso');
   await p.locator('[data-backup="arquivo"]').setInputFiles(caminho);
   await p.getByRole('button', { name: 'Restaurar', exact: true }).click();
   await p.waitForSelector('.perfil, .grade-materias', { timeout: 5000 });
