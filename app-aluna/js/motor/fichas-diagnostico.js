@@ -1,0 +1,35 @@
+// Ficha do diagnóstico ("Meu ponto de partida"): nome de cada descritor do Saeb em linguagem de criança
+// e as frases do resultado. Calibrar = editar aqui. Descritor novo com questões: incluir o nome dele.
+export const NOMES = {
+  'LP-D1': 'Achar informações no texto',
+  'LP-D2': 'Saber a quem o pronome se refere',
+  'LP-D3': 'Descobrir o sentido das palavras',
+  'LP-D4': 'Entender o que o texto não diz direto',
+  'LP-D6': 'Descobrir o tema do texto',
+  'LP-D10': 'Perceber quem fala e com quem fala',
+  'MA-D7': 'Problemas com metros, quilos e litros',
+  'MA-D8': 'Horas, minutos e segundos',
+  'MA-D9': 'Hora de começar, de terminar e duração',
+  'MA-D11': 'Perímetro: a medida do contorno',
+  'MA-D12': 'Área: a medida de dentro da figura',
+  'MA-D17': 'Contas de mais e de menos',
+  'MA-D18': 'Contas de vezes e de dividir',
+  'MA-D19': 'Problemas de mais e de menos',
+  'MA-D20': 'Problemas de vezes e de dividir',
+  'MA-D21': 'Frações iguais escritas de outro jeito',
+  'MA-D24': 'O que a fração representa',
+  'MA-D26': 'Porcentagem',
+};
+
+// Pontos (0 a 3): errou as duas, só a fácil, só a média, média e difícil.
+export const PARTIDAS = [
+  { icone: '🌱', nome: 'Vamos começar juntas', fraco: true },
+  { icone: '🌿', nome: 'Vale treinar', fraco: true },
+  { icone: '🌼', nome: 'Quase lá', fraco: false },
+  { icone: '🌳', nome: 'Você já sabe', fraco: false },
+];
+
+export const MATERIAS_BLOCO = [
+  { sigla: 'LP', id: 'lp', nome: 'Português', icone: '📝', materia: 'portugues' },
+  { sigla: 'MA', id: 'ma', nome: 'Matemática', icone: '➗', materia: 'matematica' },
+];

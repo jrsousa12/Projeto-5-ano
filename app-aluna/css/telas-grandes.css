@@ -47,6 +47,7 @@
   /* Leitura e questões: coluna confortável, sem linhas longas demais. */
   body[data-rota="assunto"] .tela, body[data-rota="praticar"] .tela, body[data-rota="revisar"] .tela,
   body[data-rota="treino"] .tela, body[data-rota="relampago"] .tela,
+  body[data-rota="diagnostico"] .tela,
   body[data-rota="simulado"] .tela { max-width: 860px; }
   body[data-rota="imprimir"] .tela { max-width: 900px; }
   .opcoes-vf { max-width: 560px; margin: 0 auto; }

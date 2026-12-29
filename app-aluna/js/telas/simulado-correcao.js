@@ -12,6 +12,16 @@ import { marcarVespera } from '../motor/vespera.js';
 
 const tituloDe = (aid) => materiaDoAssunto(aid)?.assuntos.find((a) => a.id === aid)?.titulo || aid;
 
+// Correção das questões erradas; achar(id) devolve { q }.
+export async function correcaoDasErradas(respostas, achar) {
+  return (await Promise.all(respostas.filter((r) => !r.certa && achar(r.id)).map(async (r) => {
+    const { q } = achar(r.id);
+    return `<article class="correcao-item">${enunciado(q)}
+      ${respostaCertaHtml(q)}${explicacaoHtml(q)}
+      ${await caixaReveja(r.assunto, q)}</article>`;
+  }))).join('');
+}
+
 export async function mostrarCorrecao(app, rodada, mapa, cor) {
   const total = rodada.respostas.length;
   const acertos = rodada.respostas.filter((r) => r.certa).length;
@@ -30,12 +40,7 @@ export async function mostrarCorrecao(app, rodada, mapa, cor) {
     return `<li class="${fraco ? 'fraco' : ''}"><span>${esc(tituloDe(a.assunto))}</span><b>${a.acertos} de ${a.total}</b>
       ${fraco ? `<a href="#assunto/${a.assunto}">📖 Rever</a>` : '✅'}</li>`;
   }).join('');
-  const erradas = (await Promise.all(rodada.respostas.filter((r) => !r.certa && mapa.has(r.id)).map(async (r) => {
-    const { q } = mapa.get(r.id);
-    return `<article class="correcao-item">${enunciado(q)}
-      ${respostaCertaHtml(q)}${explicacaoHtml(q)}
-      ${await caixaReveja(r.assunto, q)}</article>`;
-  }))).join('');
+  const erradas = await correcaoDasErradas(rodada.respostas, (id) => mapa.get(id));
 
   app.tela.innerHTML = `${cabecalho('Correção do simulado', '#inicio', cor)}
     <section class="resultado simulado-fim" style="--cor:${cor}">

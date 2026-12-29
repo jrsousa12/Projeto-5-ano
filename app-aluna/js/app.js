@@ -14,6 +14,7 @@ import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
 import { telaTarefas } from './telas/tarefas.js';
 import { telaSimulado } from './telas/simulado.js';
+import { telaDiagnostico } from './telas/diagnostico.js';
 import { telaChefao } from './telas/chefao.js';
 import { telaCartoes } from './telas/cartoes.js';
 import { telaJogo } from './telas/jogo.js';
@@ -66,6 +67,7 @@ const ROTAS = {
   vespera: telaVespera,
   resumao: telaResumaoMateria,
   simuladocurto: (app, mid) => telaSimulado(app, mid, true),
+  diagnostico: telaDiagnostico,
   chefao: telaChefao,
   sujeito: telaSujeito,
   conjugador: telaConjugador,

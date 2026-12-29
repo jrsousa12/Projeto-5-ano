@@ -98,3 +98,7 @@
 .por-assunto li.fraco { border-left: 6px solid var(--erro); }
 .correcao-item { background: var(--papel); border-radius: var(--raio); padding: .8rem 1rem; margin: .6rem 0; box-shadow: var(--sombra); border-top: 6px solid var(--erro); }
 .escolha-simulado { display: grid; gap: .7rem; margin-top: 1rem; }
+/* Meu ponto de partida (diagnóstico) */
+.cartao.partida { border-left-color: var(--revisar); }
+.diagnostico-fim .por-assunto a { white-space: nowrap; }
+.diagnostico .nivel { visibility: hidden; } /* o nível entregaria se acertou a anterior */

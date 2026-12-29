@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática
+- Etapa 10.5, item 4, parte 2: trilha de reforço (até 3 descritores, 4 passos, revisão em 7 dias) — autorizada pelo dono em 29/12
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

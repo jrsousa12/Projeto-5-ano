@@ -9,6 +9,8 @@ import { assuntosDaProva, assuntosDaProximaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
+import { blocosDoApp } from './diagnostico.js';
+import { blocoFeito } from '../motor/diagnostico.js';
 import { cartaoMissao } from '../missao-cartao.js';
 import { situacaoVespera } from '../motor/vespera.js';
 import { curiosidadeDoDia } from '../motor/curiosidade.js';
@@ -59,6 +61,15 @@ function contagem(estado) {
     <span>Prova de ${esc(nomes)} (${dataBonita(p.data)})</span></a>${relampago}`;
 }
 
+// Convite para descobrir o ponto de partida; some quando todas as partes estão feitas (depois, pelo Perfil).
+function convitePartida(e) {
+  const bs = blocosDoApp();
+  const feitos = bs.filter((b) => blocoFeito(e, b)).length;
+  if (feitos === bs.length) return '';
+  return `<a class="cartao partida" href="#diagnostico">🧭 <strong>Meu ponto de partida</strong><br>
+    <span>Descubra o que você já sabe (${feitos} de ${bs.length} partes feitas)</span></a>`;
+}
+
 function progressoMateria(m, estado) {
   const total = m.assuntos.length * 3;
   const tem = m.assuntos.reduce((s, a) => s + (estado.assuntos[a.id]?.estrelas || 0), 0);
@@ -97,6 +108,7 @@ export function telaInicio(app) {
     ${contagem(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
+    ${convitePartida(e)}
     ${cartaoMissao(e)}
     <h2 class="titulo-secao">Matérias</h2>
     <div class="grade-materias">${cartoes}</div>

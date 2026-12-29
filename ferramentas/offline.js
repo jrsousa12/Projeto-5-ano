@@ -16,6 +16,11 @@ function listar(pasta) {
   });
 }
 
+// Vários nomes por linha: a lista cresce a cada recurso e o sw.js não pode passar de 300 linhas.
+const POR_LINHA = 4;
+const emLinhas = (lista) => Array.from({ length: Math.ceil(lista.length / POR_LINHA) }, (_, i) =>
+  `  ${lista.slice(i * POR_LINHA, (i + 1) * POR_LINHA).map((a) => `'${a}',`).join(' ')}`).join('\n');
+
 // fontes: pastas cujos arquivos entram na lista, com o caminho visto a partir da pasta do sw.js.
 function gerarSw(pastaSw, prefixo, fontes, conferir) {
   const swCaminho = join(pastaSw, 'sw.js');
@@ -29,7 +34,7 @@ function gerarSw(pastaSw, prefixo, fontes, conferir) {
   const sw = readFileSync(swCaminho, 'utf8');
   const novo = sw
     .replace(/const VERSAO = '[^']*';/, `const VERSAO = '${versao}';`)
-    .replace(/const ARQUIVOS = \[[\s\S]*?\];/, `const ARQUIVOS = [\n${lista.map((a) => `  '${a}',`).join('\n')}\n];`);
+    .replace(/const ARQUIVOS = \[[\s\S]*?\];/, `const ARQUIVOS = [\n${emLinhas(lista)}\n];`);
   if (novo === sw) return { ok: true, versao, total: lista.length };
   if (conferir) return { ok: false, versao, total: lista.length };
   writeFileSync(swCaminho, novo);

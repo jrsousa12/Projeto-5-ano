@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmy90aejf",
+      "id": "pmy97dggw",
       "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática"
+      "texto": "Etapa 10.5, item 4, parte 2: trilha de reforço (até 3 descritores, 4 passos, revisão em 7 dias) — autorizada pelo dono em 29/12"
     },
     {
       "id": "pmy8ztlfr",
@@ -18,6 +18,18 @@
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa"
+    },
+    {
+      "id": "pmy97dghm",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12"
+    },
+    {
+      "id": "pmy97dgib",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20)"
     }
   ]
 }
