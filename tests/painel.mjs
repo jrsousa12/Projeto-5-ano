@@ -23,10 +23,10 @@ try {
   await aluna.goto(`${srv.url}/app-aluna/`);
   await aluna.evaluate(() => localStorage.setItem('clau-v1', JSON.stringify({
     nome: 'Bia', dias: [new Date().toISOString().slice(0, 10)],
-    assuntos: { 'ci-vertebrados': { lido: true, melhor: 0.8, estrelas: 2, rodadas: 1 } },
+    assuntos: { 'ma-porcentagem': { lido: true, melhor: 0.8, estrelas: 2, rodadas: 1 } },
     habilidades: { EF03CI06: { acertos: 1, erros: 5 } },
-    caderno: { a: { assunto: 'ci-vertebrados' }, b: { assunto: 'ci-vertebrados' }, c: { assunto: 'ci-vertebrados' } },
-    historico: [{ data: '2026-12-03', assunto: 'ci-vertebrados', acertos: 8, total: 10 }],
+    caderno: { a: { assunto: 'ma-porcentagem' }, b: { assunto: 'ma-porcentagem' }, c: { assunto: 'ma-porcentagem' } },
+    historico: [{ data: '2026-12-03', assunto: 'ma-porcentagem', acertos: 8, total: 10 }],
   })));
   await aluna.reload();
   await aluna.goto(`${srv.url}/app-aluna/#perfil`);
@@ -48,8 +48,8 @@ try {
 
   // Tarefa: professor cria o link, aluna abre.
   await prof.goto(`${srv.url}/painel-professor/#tarefa`);
-  await prof.locator('input[value="ci-vertebrados"]').check();
-  await prof.locator('input[value="ci-invertebrados"]').check();
+  await prof.locator('input[value="ma-porcentagem"]').check();
+  await prof.locator('input[value="ma-medidas"]').check();
   await prof.getByRole('button', { name: 'Criar link da tarefa' }).click();
   const linkTarefa = await prof.locator('.link-pronto input').inputValue();
   conferir(linkTarefa.includes('/app-aluna/#t='), 'link da tarefa criado');
@@ -62,7 +62,7 @@ try {
   conferir(await aluna.locator('.tarefa-cartao').isVisible(), 'cartão da tarefa no início da aluna');
 
   // Aluna completa e manda novo relatório: o painel mostra a tarefa completa.
-  await aluna.evaluate(() => { const e = JSON.parse(localStorage.getItem('clau-v1')); e.assuntos['ci-invertebrados'] = { lido: true, melhor: 0.9, estrelas: 3, rodadas: 2 }; localStorage.setItem('clau-v1', JSON.stringify(e)); });
+  await aluna.evaluate(() => { const e = JSON.parse(localStorage.getItem('clau-v1')); e.assuntos['ma-medidas'] = { lido: true, melhor: 0.9, estrelas: 3, rodadas: 2 }; localStorage.setItem('clau-v1', JSON.stringify(e)); });
   await prof.goto(srv.url + caminho(await linkDaAluna()));
   await prof.waitForSelector('.relatorio');
   conferir((await prof.locator('.relatorio').innerText()).includes('2 de 2 feitos'), 'painel mostra a tarefa feita (2 de 2)');
@@ -80,7 +80,7 @@ try {
   await foto(prof, 'p5-inicio');
 
   // Exercícios para imprimir com gabarito.
-  await prof.goto(`${srv.url}/painel-professor/#exercicios/ci-vertebrados`);
+  await prof.goto(`${srv.url}/painel-professor/#exercicios/ma-porcentagem`);
   await prof.waitForSelector('.questoes-papel');
   const nq = await prof.locator('.questoes-papel > li').count();
   conferir(nq === 10 && await prof.locator('.gabarito li').count() === nq, 'folha com 10 questões e gabarito');

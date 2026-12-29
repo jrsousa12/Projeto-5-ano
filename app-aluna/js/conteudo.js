@@ -21,7 +21,9 @@ export async function iniciarConteudo() {
   return materias.materias;
 }
 
-export const listaMaterias = () => materias.materias;
+// Matérias com "ativa": false ficam no projeto, mas fora do app (foco em LP e Matemática).
+const ativas = () => materias.materias.filter((m) => m.ativa !== false);
+export const listaMaterias = ativas;
 export const listaAtividades = () => atividades;
 export function definirAjustes(a) { ajustes = a || null; }
 export const materia = (id) => materias.materias.find((m) => m.id === id);
@@ -50,7 +52,7 @@ export async function assunto(aid) {
 // Depois das 12h, as provas de hoje não contam mais (ver diaDeReferencia).
 export function proximaProva(hoje, agora = new Date()) {
   const ref = diaDeReferencia(hoje, agora);
-  const futuras = materias.materias.filter((m) => m.prova && m.prova >= ref).sort((a, b) => a.prova.localeCompare(b.prova));
+  const futuras = ativas().filter((m) => m.prova && m.prova >= ref).sort((a, b) => a.prova.localeCompare(b.prova));
   if (!futuras.length) return null;
   const data = futuras[0].prova;
   return { data, materias: futuras.filter((m) => m.prova === data) };

@@ -17,8 +17,13 @@ export async function iniciarConteudo() {
   materias = m.materias; indice = i; habilidades = h; atividades = at;
 }
 
-export const listaMaterias = () => materias;
-export const listaAtividades = () => atividades;
+// Matérias com "ativa": false ficam no projeto, mas fora do app.
+export const listaMaterias = () => materias.filter((m) => m.ativa !== false);
+// Atividades de casa só das matérias ativas.
+export const listaAtividades = () => atividades.filter((x) => {
+  const i = infoAssunto(x.assunto);
+  return !i || i.m.ativa !== false;
+});
 export function definirAjustes(a) { ajustes = a || null; }
 export const pronto = (aid) => Boolean(indice[aid]?.revisada);
 export const textoHabilidade = (cod) => habilidades[cod] || '';

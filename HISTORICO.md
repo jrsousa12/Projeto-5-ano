@@ -3,10 +3,14 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 8def0ae -->
+<!-- ultimo-commit: c0d53f6 -->
+
+## 29/12/2026
+- 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12
+- 📦 `c0d53f6` Prova de História e Geografia antecipada para 11/12
 
 ## 09/12/2026
 - 📦 `891a45e` Provas: depois das 12h as indicações passam para a próxima prova

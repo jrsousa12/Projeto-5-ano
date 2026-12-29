@@ -10,6 +10,7 @@ import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
 const ASSUNTO = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/portugues/lp-pronomes-retos.json', import.meta.url)));
 const MATERIAS = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
 const totalLP = MATERIAS.find((m) => m.id === 'portugues').assuntos.length;
+const ATIVAS = MATERIAS.filter((m) => m.ativa !== false);
 const porId = new Map(ASSUNTO.questoes.map((q) => [q.id, q]));
 const INDICE = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
 const ids = (m) => MATERIAS.find((x) => x.id === m).assuntos.map((a) => a.id);
@@ -61,7 +62,7 @@ try {
   await foto(p, '01-boasvindas');
   await p.getByRole('button', { name: 'Começar!' }).click();
   await p.waitForSelector('.grade-materias');
-  conferir(await p.locator('.materia').count() === MATERIAS.length, `${MATERIAS.length} matérias na tela inicial`);
+  conferir(await p.locator('.materia').count() === ATIVAS.length, `${ATIVAS.length} matérias na tela inicial`);
   conferir((await p.locator('.balao').first().innerText()).includes('Ana'), 'nome com letra maiúscula na saudação');
   await foto(p, '02-inicio');
 

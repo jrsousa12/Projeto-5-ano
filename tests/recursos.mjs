@@ -96,14 +96,15 @@ try {
   await prof.goto(srv.url + caminho(linkRel));
   await prof.waitForSelector('.relatorio');
   const rel = await prof.locator('.relatorio').innerText();
-  conferir(rel.includes('1 acertos em 90 s') && rel.includes('Os direitos perto de mim') && rel.includes('já recebeu'), 'painel mostra desafio, casa e questões recebidas');
+  // História está desativada no app: o painel não lista o desafio nem a casa dela, mas mostra o que a aluna recebeu.
+  conferir(!rel.includes('acertos em 90 s') && !rel.includes('Os direitos perto de mim') && rel.includes('já recebeu'), 'painel esconde desafio e casa de matéria desativada e mostra questões recebidas');
   await foto(prof, 'r4-relatorio');
 
   // Planilha das notas.
   await prof.goto(`${srv.url}/painel-professor/#inicio`);
   const [baixa] = await Promise.all([prof.waitForEvent('download'), prof.getByRole('button', { name: '📊 Planilha das notas' }).click()]);
   const csv = readFileSync(await baixa.path(), 'utf8');
-  conferir(csv.startsWith('﻿Aluna;') && csv.includes('Ana;') && csv.includes('A Constituição Federal'), 'planilha das notas baixada');
+  conferir(csv.startsWith('﻿Aluna;') && csv.includes('Ana;') && !csv.includes('A Constituição Federal'), 'planilha das notas baixada (sem matéria desativada)');
   const [baixa2] = await Promise.all([prof.waitForEvent('download'), prof.getByRole('button', { name: '📊 Planilha das habilidades' }).click()]);
   conferir(readFileSync(await baixa2.path(), 'utf8').includes('EF05HI'), 'planilha das habilidades baixada');
 
