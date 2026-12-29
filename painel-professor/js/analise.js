@@ -1,6 +1,7 @@
 // Leitura do relatório de uma aluna: números gerais, habilidades e pontos de atenção.
 import { somarDias, diasEntre, dataBonita } from '../../app-aluna/js/util/datas.js';
 import { listaMaterias, pronto, tituloAssunto } from './conteudo.js';
+import { situacaoHabilidade } from '../../app-aluna/js/motor/metas.js';
 
 const soma = (lista) => lista.reduce((s, x) => s + x, 0);
 
@@ -20,7 +21,7 @@ export function resumo(r) {
 
 export function habilidades(r) {
   return Object.entries(r.h)
-    .map(([cod, [a, e]]) => ({ cod, total: a + e, taxa: a / Math.max(1, a + e) }))
+    .map(([cod, [a, e, rec]]) => ({ cod, total: a + e, taxa: a / Math.max(1, a + e), meta: situacaoHabilidade(a, e, rec) }))
     .filter((x) => x.total > 0)
     .sort((x, y) => x.taxa - y.taxa);
 }
@@ -34,8 +35,8 @@ export function quatorzeDias(r) {
 // Avisos curtos para o professor agir (hoje = data de hoje, para as provas que estão chegando).
 export function pontosDeAtencao(r, hoje) {
   const lista = [];
-  habilidades(r).filter((x) => x.total >= 4 && x.taxa < 0.6)
-    .forEach((x) => lista.push(`🎯 <b>${x.cod}</b>: só ${Math.round(x.taxa * 100)}% de acertos em ${x.total} questões.`));
+  habilidades(r).filter((x) => x.meta.nivel === 'atencao')
+    .forEach((x) => lista.push(`🔴 <b>${x.cod}</b>: só ${Math.round(x.meta.taxa * 100)}% nas últimas ${x.meta.n} questões (meta: 80%).`));
   Object.entries(r.c || {}).filter(([, n]) => n >= 3)
     .forEach(([aid, n]) => lista.push(`📒 ${tituloAssunto(aid)}: ${n} questões no caderno de erros.`));
   listaMaterias().filter((m) => m.prova && m.prova >= hoje && diasEntre(hoje, m.prova) <= 7).forEach((m) => {

@@ -6,6 +6,7 @@ import { barra, estrelas } from '../../../app-aluna/js/comum.js';
 import { situacaoTarefa } from '../../../app-aluna/js/motor/tarefas.js';
 import { listaMaterias, textoHabilidade, tituloAssunto, pronto, listaAtividades } from '../conteudo.js';
 import { ultimo } from '../armazem.js';
+import { metasHtml } from './metas.js';
 import { resumo, habilidades, quatorzeDias, pontosDeAtencao } from '../analise.js';
 
 const pct = (x) => (x === null ? '—' : `${Math.round(x * 100)}%`);
@@ -42,7 +43,7 @@ function assuntos(r) {
 function listaHabilidades(r) {
   const l = habilidades(r);
   if (!l.length) return '<p class="nota">Ainda sem prática.</p>';
-  return `<ul class="desempenho">${l.map((h) => `<li><span><strong>${h.cod}</strong> · ${pct(h.taxa)} de acertos (${h.total})</span>
+  return `${metasHtml(l)}<ul class="desempenho">${l.map((h) => `<li><span>${h.meta.icone} <strong>${h.cod}</strong> · ${pct(h.meta.taxa)} nas últimas ${h.meta.n} (${h.total} no total)</span>
     ${barra(h.taxa)}<small>${esc(textoHabilidade(h.cod))}</small></li>`).join('')}</ul>`;
 }
 

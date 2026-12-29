@@ -2,7 +2,7 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 10: metas (80%) e alertas por habilidade em LP e Matemática (aguarda autorização do dono para o código)**
+**Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._

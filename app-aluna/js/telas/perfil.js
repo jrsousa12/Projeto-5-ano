@@ -6,6 +6,7 @@ import { cabecalho, barra, toast } from '../comum.js';
 import { MEDALHAS } from '../motor/medalhas.js';
 import { trofeusHtml } from '../trofeus-chefao.js';
 import { habilidadesFracas } from '../motor/revisao.js';
+import { META, JANELA } from '../motor/metas.js';
 import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
 import { ligarSons } from '../sons.js';
@@ -14,11 +15,21 @@ import { backupHtml, ligarBackup } from '../backup-botoes.js';
 import { botaoRelatorio, ligarRelatorio } from '../enviar-relatorio.js';
 import { visualClauHtml, ligarVisualClau } from '../visual-clau.js';
 
+// Frase encorajadora para cada situação.
+function dica(m) {
+  if (m.nivel === 'dominada') return '<small>Parabéns! 🦉 Meta batida.</small>';
+  if (m.nivel === 'atencao') return '<small>Vamos reforçar? Pratique de novo esse assunto. 💪</small>';
+  return `<small>${m.faltam ? `Responda mais ${m.faltam} questão(ões) para ver se já dominou.` : 'Quase lá! Falta pouco para a meta. 🌟'}</small>`;
+}
+
 function desempenho(e) {
   const habs = habilidadesFracas(e);
   if (!habs.length) return '<p class="nota">Faça uma prática para ver seu desempenho aqui.</p>';
-  return `<ul class="desempenho">${habs.map((h) => `<li><span><strong>${h.cod}</strong> · ${Math.round(h.taxa * 100)}% de acertos (${h.total})</span>
-    ${barra(h.taxa)}</li>`).join('')}</ul>`;
+  const dominadas = habs.filter((h) => h.meta.nivel === 'dominada').length;
+  return `<p class="nota">🎯 Meta: ${Math.round(META * 100)}% de acertos nas últimas ${JANELA} questões de cada habilidade.
+    Você já domina <strong>${dominadas}</strong> de ${habs.length}!</p>
+    <ul class="desempenho">${habs.map((h) => `<li><span>${h.meta.icone} <strong>${h.cod}</strong> · ${Math.round(h.meta.taxa * 100)}% nas últimas ${h.meta.n} · ${h.meta.nome}</span>
+    ${barra(h.meta.taxa)}${dica(h.meta)}</li>`).join('')}</ul>`;
 }
 
 function estrelasPorMateria(e) {
@@ -44,7 +55,7 @@ export function telaPerfil(app) {
       ${visualClauHtml(e)}
       <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
       <a class="btn jogo-btn" href="#album">📒 Álbum dos animais</a></div>
-      <h2 class="titulo-secao">Habilidades (da mais difícil para a mais fácil)</h2>${desempenho(e)}
+      <h2 class="titulo-secao">Habilidades e metas (da mais difícil para a mais fácil)</h2>${desempenho(e)}
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
       ${botaoRelatorio()}

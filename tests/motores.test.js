@@ -93,3 +93,25 @@ test('amostra-questoes: gera o relatório só com as questões pedidas (--desde)
   assert.equal(ids.length, 3);
   assert.ok(ids.every((n) => n >= 21));
 });
+
+test('metas: 80% nas últimas 10 questões decide 🟢 🟡 🔴', async () => {
+  const { situacaoHabilidade, juntarRecente } = await import('../app-aluna/js/motor/metas.js');
+  assert.equal(situacaoHabilidade(0, 0, '').nivel, 'progresso');
+  assert.equal(situacaoHabilidade(3, 0, '111').nivel, 'progresso'); // poucas questões
+  assert.equal(situacaoHabilidade(5, 0, '11111').nivel, 'dominada');
+  assert.equal(situacaoHabilidade(8, 2, '1111111100').nivel, 'dominada'); // 8 de 10 = 80%
+  assert.equal(situacaoHabilidade(7, 3, '1111111000').nivel, 'progresso'); // 70%
+  assert.equal(situacaoHabilidade(2, 3, '10100').nivel, 'atencao'); // 40%
+  assert.equal(situacaoHabilidade(1, 3).nivel, 'atencao'); // dados antigos, sem janela
+  assert.equal(situacaoHabilidade(20, 0, '0000011111').taxa, 0.5); // só vale a janela
+  assert.equal(juntarRecente('1'.repeat(10), false), '1'.repeat(9) + '0');
+});
+
+test('metas: registrarResposta guarda a janela e o relatório leva', async () => {
+  const { montarRelatorio } = await import('../app-aluna/js/motor/relatorio.js');
+  const e = base();
+  for (let i = 0; i < 12; i++) registrarResposta(e, { ...q, id: `x-q${i}` }, 'lp-x', i % 2 === 0, '2026-12-01');
+  assert.equal(e.habilidades.EF35LP14.recentes.length, 10);
+  assert.equal(habilidadesFracas(e)[0].meta.n, 10);
+  assert.equal(montarRelatorio(e, '2026-12-01').h.EF35LP14[2], e.habilidades.EF35LP14.recentes);
+});

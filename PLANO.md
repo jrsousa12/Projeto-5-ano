@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 29/12._
 
 ### 👉 Próxima tarefa
-- Etapa 10: metas (80%) e alertas por habilidade em LP e Matemática (aguarda autorização do dono para o código)
+- Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -41,7 +41,7 @@ _Atualizado em 29/12._
 | 7 | Desafio contra o relógio, atividades em casa, planilhas das notas e editor de questões do professor | ✅ feito (04/12) | Opus |
 | 8 | Plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas | ✅ feito (04/12) | Opus |
 | 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
-| 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ⏳ pendente | Opus |
+| 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ✅ feito (29/12) | Opus |
 | 11 | Acompanhamento: calendário de provas e tarefas | ⏳ pendente | Opus |
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |

@@ -28,6 +28,10 @@ export function definirAjustes(a) { ajustes = a || null; }
 export const pronto = (aid) => Boolean(indice[aid]?.revisada);
 export const textoHabilidade = (cod) => habilidades[cod] || '';
 
+// Assuntos prontos (de matérias ativas) que trabalham a habilidade, para sugerir reforço.
+export const assuntosDaHabilidade = (cod) => listaMaterias().flatMap((m) =>
+  m.assuntos.filter((a) => pronto(a.id) && a.habilidades?.includes(cod)).map((a) => ({ id: a.id, titulo: a.titulo, icone: m.icone })));
+
 export function infoAssunto(aid) {
   for (const m of materias) {
     const a = m.assuntos.find((x) => x.id === aid);

@@ -3,6 +3,7 @@
 // sai depois de 2 acertos seguidos.
 import { somarDias } from '../util/datas.js';
 import { contarResposta } from './missao.js';
+import { juntarRecente, situacaoHabilidade } from './metas.js';
 import { daFigurinha, ganharFigurinha } from './figurinhas.js';
 
 const INTERVALOS = [1, 3, 7];
@@ -17,6 +18,7 @@ export function registrarResposta(estado, q, assuntoId, certa, hoje) {
   if (q.habilidade) {
     const h = (estado.habilidades[q.habilidade] ||= { acertos: 0, erros: 0 });
     certa ? h.acertos++ : h.erros++;
+    h.recentes = juntarRecente(h.recentes, certa);
   }
 
   estado.seqAcertos = certa ? estado.seqAcertos + 1 : 0;
@@ -52,7 +54,7 @@ export function paraRevisarHoje(estado, hoje, aids = null) {
 // Acerto (0 a 1) de cada habilidade, da mais fraca para a mais forte.
 export function habilidadesFracas(estado) {
   return Object.entries(estado.habilidades)
-    .map(([cod, h]) => ({ cod, total: h.acertos + h.erros, taxa: h.acertos / Math.max(1, h.acertos + h.erros) }))
+    .map(([cod, h]) => ({ cod, total: h.acertos + h.erros, taxa: h.acertos / Math.max(1, h.acertos + h.erros), meta: situacaoHabilidade(h.acertos, h.erros, h.recentes) }))
     .filter((h) => h.total > 0)
     .sort((a, b) => a.taxa - b.taxa);
 }

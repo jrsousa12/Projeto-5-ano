@@ -1,5 +1,5 @@
 // Relatório da aluna para o professor (vai por link, #r=...). Formato curto para caber no WhatsApp:
-// { v, n: nome, d: data, a: { assunto: [lido, melhor %, estrelas, rodadas] }, h: { habilidade: [acertos, erros] },
+// { v, n: nome, d: data, a: { assunto: [lido, melhor %, estrelas, rodadas] }, h: { habilidade: [acertos, erros, últimas 10 respostas em 1/0] },
 //   c: { assunto: questões no caderno }, m: medalhas, s: dias estudados (14 dias), r: últimas rodadas, t: tarefas recebidas,
 //   k: recordes dos jogos e desafios, f: atividades de casa feitas, e: id dos ajustes do professor recebidos }
 import { somarDias } from '../util/datas.js';
@@ -12,7 +12,7 @@ export function montarRelatorio(estado, hoje) {
     a[id] = [x.lido ? 1 : 0, Math.round((x.melhor || 0) * 100), x.estrelas || 0, x.rodadas || 0];
   });
   const h = {};
-  Object.entries(estado.habilidades).forEach(([cod, x]) => { h[cod] = [x.acertos, x.erros]; });
+  Object.entries(estado.habilidades).forEach(([cod, x]) => { h[cod] = [x.acertos, x.erros, x.recentes || '']; });
   const c = {};
   Object.values(estado.caderno).forEach((x) => { c[x.assunto] = (c[x.assunto] || 0) + 1; });
   const desde = somarDias(hoje, -13);
