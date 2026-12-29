@@ -1,0 +1,38 @@
+// Descritores do Saeb: ficha, ligação das questões e metas por descritor.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { base } from '../app-aluna/js/estado.js';
+import { registrarResposta } from '../app-aluna/js/motor/revisao.js';
+import { montarRelatorio } from '../app-aluna/js/motor/relatorio.js';
+import { DESCRITORES, REGRAS } from '../app-aluna/js/motor/fichas-saeb.js';
+import { descritorDe, assuntosDoDescritor } from '../app-aluna/js/motor/saeb.js';
+
+const q = (habilidade, enunciado) => ({ id: 'x', habilidade, enunciado });
+
+test('ficha: 15 descritores de LP, 28 de Matemática e regras só com códigos que existem', () => {
+  assert.equal(DESCRITORES.filter((d) => d.cod.startsWith('LP')).length, 15);
+  assert.equal(DESCRITORES.filter((d) => d.cod.startsWith('MA')).length, 28);
+  const cods = new Set(DESCRITORES.map((d) => d.cod));
+  assert.equal(cods.size, 43);
+  Object.values(REGRAS).flat().forEach((r) => assert.ok(r.d === null || cods.has(r.d), r.d));
+});
+
+test('ligação: conta, problema, vocabulário e medidas', () => {
+  const contas = 'ma-quatro-operacoes';
+  assert.equal(descritorDe(q('EF05MA07', 'Ao somar 3 + 4, escrevemos:'), contas), 'MA-D17');
+  assert.equal(descritorDe(q('EF05MA08', 'Mariana dividiu 125 balas entre 4 amigas.'), contas), 'MA-D20');
+  assert.equal(descritorDe(q('EF05MA08', 'Na divisão 84 ÷ 4, qual é o **dividendo**?'), contas), null);
+  assert.equal(descritorDe(q('EF04MA22', 'O jogo começou às 19h30. Quando termina?'), 'ma-medidas'), 'MA-D9');
+  assert.equal(descritorDe(q('EF05MA19', 'Meio litro equivale a quantos mL?'), 'ma-medidas'), 'MA-D7');
+  assert.equal(descritorDe(q('EF05MA03', 'Pinte'), 'ma-operacoes-fracoes'), null);
+  assert.equal(descritorDe({ ...q('EF05LP05', 'x'), descritor: 'LP-D1' }, 'lp-verbos'), 'LP-D1');
+  assert.deepEqual(assuntosDoDescritor('LP-D10'), ['lp-pronomes-tratamento']);
+});
+
+test('metas por descritor: a resposta conta e vai no relatório', () => {
+  const e = base();
+  registrarResposta(e, q('EF05MA06', 'Quanto é 50% de 10?'), 'ma-porcentagem', true, '2026-12-01');
+  registrarResposta(e, q('EF05LP05', 'Qual é o tempo verbal?'), 'lp-verbos', false, '2026-12-01');
+  assert.deepEqual(Object.keys(e.descritores), ['MA-D26']);
+  assert.deepEqual(montarRelatorio(e, '2026-12-01').q, { 'MA-D26': [1, 0, '1'] });
+});

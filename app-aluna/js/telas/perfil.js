@@ -7,6 +7,7 @@ import { MEDALHAS } from '../motor/medalhas.js';
 import { trofeusHtml } from '../trofeus-chefao.js';
 import { habilidadesFracas } from '../motor/revisao.js';
 import { META, JANELA } from '../motor/metas.js';
+import { doEstado, listaDescritores } from '../saeb-metas.js';
 import { listaMaterias } from '../conteudo.js';
 import { podeInstalar, instalar } from '../pwa.js';
 import { ligarSons } from '../sons.js';
@@ -20,6 +21,12 @@ function dica(m) {
   if (m.nivel === 'dominada') return '<small>Parabéns! 🦉 Meta batida.</small>';
   if (m.nivel === 'atencao') return '<small>Vamos reforçar? Pratique de novo esse assunto. 💪</small>';
   return `<small>${m.faltam ? `Responda mais ${m.faltam} questão(ões) para ver se já dominou.` : 'Quase lá! Falta pouco para a meta. 🌟'}</small>`;
+}
+
+function saeb(e) {
+  const l = doEstado(e);
+  if (!l.length) return '<p class="nota">Pratique Português ou Matemática para ver suas metas do Saeb aqui.</p>';
+  return `<p class="nota">🎯 Meta: ${Math.round(META * 100)}% nas últimas ${JANELA} questões de cada descritor.</p>${listaDescritores(l, (d) => `<br>${dica(d.meta)}`)}`;
 }
 
 function desempenho(e) {
@@ -55,6 +62,7 @@ export function telaPerfil(app) {
       ${visualClauHtml(e)}
       <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
       <a class="btn jogo-btn" href="#album">📒 Álbum dos animais</a></div>
+      <h2 class="titulo-secao">Minhas metas do Saeb</h2>${saeb(e)}
       <h2 class="titulo-secao">Habilidades e metas (da mais difícil para a mais fácil)</h2>${desempenho(e)}
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>

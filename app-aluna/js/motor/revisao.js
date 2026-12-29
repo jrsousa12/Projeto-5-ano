@@ -4,10 +4,18 @@
 import { somarDias } from '../util/datas.js';
 import { contarResposta } from './missao.js';
 import { juntarRecente, situacaoHabilidade } from './metas.js';
+import { descritorDe } from './saeb.js';
 import { daFigurinha, ganharFigurinha } from './figurinhas.js';
 
 const INTERVALOS = [1, 3, 7];
 const ACERTOS_PARA_SAIR = 2;
+
+// Soma a resposta na habilidade (BNCC) ou no descritor (Saeb), com a janela das últimas.
+function contar(mapa, cod, certa) {
+  const x = (mapa[cod] ||= { acertos: 0, erros: 0 });
+  certa ? x.acertos++ : x.erros++;
+  x.recentes = juntarRecente(x.recentes, certa);
+}
 
 export function registrarResposta(estado, q, assuntoId, certa, hoje) {
   const reg = (estado.questoes[q.id] ||= { vistas: 0, acertos: 0, erros: 0, ultima: hoje });
@@ -15,11 +23,9 @@ export function registrarResposta(estado, q, assuntoId, certa, hoje) {
   reg.ultima = hoje;
   certa ? reg.acertos++ : reg.erros++;
 
-  if (q.habilidade) {
-    const h = (estado.habilidades[q.habilidade] ||= { acertos: 0, erros: 0 });
-    certa ? h.acertos++ : h.erros++;
-    h.recentes = juntarRecente(h.recentes, certa);
-  }
+  if (q.habilidade) contar(estado.habilidades, q.habilidade, certa);
+  const d = descritorDe(q, assuntoId);
+  if (d) contar((estado.descritores ||= {}), d, certa);
 
   estado.seqAcertos = certa ? estado.seqAcertos + 1 : 0;
   estado.maiorSeq = Math.max(estado.maiorSeq, estado.seqAcertos);

@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-3253e6be37';
+const VERSAO = 'clau-painel-c0f6df63f1';
 const ARQUIVOS = [
   './',
   '../app-aluna/conteudo/atividades.json',
@@ -146,6 +146,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/fichas-palavra-escondida.js',
   '../app-aluna/js/motor/fichas-pistas.js',
   '../app-aluna/js/motor/fichas-quem-e.js',
+  '../app-aluna/js/motor/fichas-saeb.js',
   '../app-aluna/js/motor/fichas-sujeito.js',
   '../app-aluna/js/motor/figurinhas.js',
   '../app-aluna/js/motor/jogos.js',
@@ -176,6 +177,7 @@ const ARQUIVOS = [
   '../app-aluna/js/motor/relatorio.js',
   '../app-aluna/js/motor/reveja.js',
   '../app-aluna/js/motor/revisao.js',
+  '../app-aluna/js/motor/saeb.js',
   '../app-aluna/js/motor/sessao.js',
   '../app-aluna/js/motor/simulado.js',
   '../app-aluna/js/motor/sorteio.js',
@@ -195,6 +197,7 @@ const ARQUIVOS = [
   '../app-aluna/js/reveja-botao.js',
   '../app-aluna/js/rever-anterior.js',
   '../app-aluna/js/rodada-jogo.js',
+  '../app-aluna/js/saeb-metas.js',
   '../app-aluna/js/sair-rodada.js',
   '../app-aluna/js/sons.js',
   '../app-aluna/js/telas/album.js',

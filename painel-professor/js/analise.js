@@ -2,6 +2,7 @@
 import { somarDias, diasEntre, dataBonita } from '../../app-aluna/js/util/datas.js';
 import { listaMaterias, pronto, tituloAssunto } from './conteudo.js';
 import { situacaoHabilidade } from '../../app-aluna/js/motor/metas.js';
+import { doRelatorio } from '../../app-aluna/js/saeb-metas.js';
 
 const soma = (lista) => lista.reduce((s, x) => s + x, 0);
 
@@ -35,6 +36,8 @@ export function quatorzeDias(r) {
 // Avisos curtos para o professor agir (hoje = data de hoje, para as provas que estão chegando).
 export function pontosDeAtencao(r, hoje) {
   const lista = [];
+  doRelatorio(r).filter((x) => x.meta.nivel === 'atencao')
+    .forEach((x) => lista.push(`🔴 <b>Saeb ${x.cod}</b>: só ${Math.round(x.meta.taxa * 100)}% nas últimas ${x.meta.n} questões.`));
   habilidades(r).filter((x) => x.meta.nivel === 'atencao')
     .forEach((x) => lista.push(`🔴 <b>${x.cod}</b>: só ${Math.round(x.meta.taxa * 100)}% nas últimas ${x.meta.n} questões (meta: 80%).`));
   Object.entries(r.c || {}).filter(([, n]) => n >= 3)

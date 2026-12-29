@@ -2,7 +2,7 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 10.5: Matriz Saeb 2027 (descritores LP D1-D15 e Mat D1-D28, metas por descritor, recomposição, conteúdo de leitura) — aguarda autorização do dono para o código**
+**Etapa 10.5, item 4: recomposição (diagnóstico por descritor e trilha de reforço) — depois o item 5, conteúdo de leitura de LP e lacunas de Matemática**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem

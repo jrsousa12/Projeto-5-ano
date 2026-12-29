@@ -6,7 +6,7 @@ import { barra, estrelas } from '../../../app-aluna/js/comum.js';
 import { situacaoTarefa } from '../../../app-aluna/js/motor/tarefas.js';
 import { listaMaterias, textoHabilidade, tituloAssunto, pronto, listaAtividades } from '../conteudo.js';
 import { ultimo } from '../armazem.js';
-import { metasHtml } from './metas.js';
+import { metasHtml, saebHtml } from './metas.js';
 import { resumo, habilidades, quatorzeDias, pontosDeAtencao } from '../analise.js';
 
 const pct = (x) => (x === null ? '—' : `${Math.round(x * 100)}%`);
@@ -78,6 +78,7 @@ export function telaAluna(painel, k) {
       <h2 class="titulo-secao">📌 Tarefas</h2>${tarefas(painel, r)}
       <h2 class="titulo-secao">📚 Assuntos</h2>${assuntos(r)}
       ${extras(r, painel.dados.ajustes)}
+      <h2 class="titulo-secao">🎯 Descritores do Saeb</h2>${saebHtml(r)}
       <h2 class="titulo-secao">🎯 Habilidades BNCC (da mais difícil para a mais fácil)</h2>${listaHabilidades(r)}
       <h2 class="titulo-secao">✏️ Últimas práticas</h2>${rodadas ? `<ul class="lista-simples">${rodadas}</ul>` : '<p class="nota">Nenhuma ainda.</p>'}
       <h2 class="titulo-secao">🗂️ Relatórios recebidos</h2><ul class="lista-simples">${hist}</ul>
