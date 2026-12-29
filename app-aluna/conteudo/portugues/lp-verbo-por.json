@@ -220,9 +220,9 @@
       "enunciado": "Qual alternativa identifica corretamente 'punha' quanto à pessoa, ao tempo e ao modo?",
       "alternativas": [
         "1ª ou 3ª pessoa do singular, pretérito imperfeito do indicativo",
-        "1ª pessoa do plural, futuro do pretérito do indicativo",
-        "2ª pessoa do singular, futuro do presente do indicativo",
-        "2ª pessoa do plural, pretérito imperfeito do subjuntivo"
+        "1ª ou 3ª pessoa do plural, futuro do pretérito do indicativo",
+        "2ª pessoa do singular, futuro do presente do modo indicativo",
+        "2ª pessoa do plural, pretérito imperfeito do modo subjuntivo"
       ],
       "porque": [
         "1ª pessoa do plural no futuro do pretérito seria 'poríamos'.",

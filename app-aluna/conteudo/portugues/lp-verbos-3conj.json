@@ -221,9 +221,9 @@
       "enunciado": "Qual frase apresenta o verbo no modo subjuntivo, indicando hipótese?",
       "alternativas": [
         "Se você dividisse o lanche, todos comeriam.",
-        "Você divide o lanche com a turma.",
-        "Divide o lanche com a turma.",
-        "Você dividiu o lanche com a turma."
+        "Você divide o lanche com toda a turma.",
+        "Divide o seu lanche com toda a turma.",
+        "Você dividiu o lanche com toda a turma."
       ],
       "porque": [
         "Divide apresenta um fato no presente do indicativo.",
@@ -355,9 +355,9 @@
       "enunciado": "Qual alternativa apresenta uma frase no subjuntivo com verbo da 3ª conjugação?",
       "alternativas": [
         "Quando você partir, mande notícias para nós.",
-        "Você parte cedo na viagem de férias.",
-        "Parte cedo na viagem de férias.",
-        "Você partirá cedo na viagem de férias."
+        "Você parte bem cedo na viagem de férias.",
+        "Parte bem cedo para a sua viagem de férias.",
+        "Você partirá bem cedo na viagem de férias."
       ],
       "porque": [
         "Parte expressa um fato no presente do indicativo.",
@@ -605,9 +605,9 @@
       "enunciado": "Qual frase traz um verbo da 3ª conjugação no **pretérito imperfeito do subjuntivo** (indicando hipótese com 'se')?",
       "alternativas": [
         "Se eu abrisse o presente agora, ficaria surpresa.",
-        "Quando eu abrir o presente, mostro a você.",
-        "Que eu abra o presente com muito cuidado.",
-        "Eu abri o presente ontem à noite."
+        "Quando eu abrir o presente, vou mostrar a você.",
+        "Que eu abra o meu presente com muito cuidado.",
+        "Eu abri o meu presente ontem, já bem de noite."
       ],
       "porque": [
         "A expressão 'Quando eu abrir' está no futuro do subjuntivo, e não no pretérito imperfeito do subjuntivo.",

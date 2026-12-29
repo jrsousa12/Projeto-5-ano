@@ -214,14 +214,14 @@
       "enunciado": "Qual é o sujeito na frase: 'Chegaram cedo as amigas de Laura'?",
       "alternativas": [
         "as amigas de Laura",
-        "Chegaram cedo",
-        "cedo",
-        "de Laura"
+        "Chegaram bem cedo",
+        "cedo (na frase)",
+        "a menina Laura"
       ],
       "porque": [
         "Chegaram cedo é parte do predicado e traz o verbo.",
         "Cedo indica o momento da chegada, não quem chegou.",
-        "De Laura é apenas parte do sujeito, não o sujeito completo."
+        "Laura não é quem chegou: o sujeito é o grupo das amigas dela."
       ],
       "explicacao": "Mesmo vindo depois do verbo, 'as amigas de Laura' é quem chegou e forma o sujeito. O verbo 'chegaram' concorda com esse plural."
     },
@@ -592,9 +592,9 @@
       "enunciado": "Na frase 'A avó preparou um lanche saboroso para os netos', qual parte é o **predicado**?",
       "alternativas": [
         "Preparou um lanche saboroso para os netos.",
-        "A avó preparou um lanche saboroso.",
-        "Um lanche saboroso para os netos.",
-        "A avó preparou para os netos."
+        "A avó preparou um lanche bem saboroso.",
+        "Um lanche muito saboroso para os netos.",
+        "A avó preparou tudo para os netos."
       ],
       "porque": [
         "Começa com 'A avó', que é o sujeito: o predicado não inclui o sujeito.",

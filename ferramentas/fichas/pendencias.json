@@ -34,6 +34,12 @@
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)"
+    },
+    {
+      "id": "pmy949rsr",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa"
     }
   ]
 }

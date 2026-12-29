@@ -131,9 +131,9 @@
       "enunciado": "Em 'Sofia preparou um sanduíche e comeu-o no lanche', o pronome 'o' retoma qual palavra?",
       "alternativas": [
         "um sanduíche",
-        "Sofia",
-        "lanche",
-        "hora"
+        "a própria Sofia",
+        "o lanche da tarde",
+        "a hora de comer"
       ],
       "porque": [
         "Sofia é quem comeu o sanduíche, não o que foi comido.",
@@ -221,9 +221,9 @@
       "enunciado": "Leia: 'Lucas regou as plantas do quintal. Depois, observou-as com atenção.' A quem 'as' se refere?",
       "alternativas": [
         "às plantas do quintal",
-        "a Lucas",
-        "ao quintal",
-        "à atenção"
+        "ao menino chamado Lucas",
+        "ao quintal da casa dele",
+        "à atenção que ele teve"
       ],
       "porque": [
         "Lucas é quem regou e observou as plantas.",

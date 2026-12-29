@@ -221,9 +221,9 @@
       "enunciado": "Qual frase apresenta o verbo no modo subjuntivo, indicando hipótese?",
       "alternativas": [
         "Se você cantasse bem, entraria no coral.",
-        "Você canta bem no coral da escola.",
-        "Cante mais alto no coral da escola.",
-        "Você cantou bem no coral da escola."
+        "Você canta muito bem no coral da escola.",
+        "Cante um pouco mais alto no coral da escola.",
+        "Você cantou muito bem no coral da escola."
       ],
       "porque": [
         "Canta apresenta o fato como certeza no indicativo.",
@@ -557,9 +557,9 @@
       "enunciado": "Na frase 'Meninos, **não andem** correndo no corredor da escola!', o verbo destacado está no:",
       "alternativas": [
         "imperativo negativo, expressando proibição ou pedido.",
-        "imperativo afirmativo, dando uma permissão.",
-        "presente do indicativo, contando uma certeza.",
-        "futuro do subjuntivo, mostrando uma condição."
+        "imperativo afirmativo, expressando uma permissão dada.",
+        "presente do indicativo, expressando uma certeza do fato.",
+        "futuro do subjuntivo, expressando uma condição possível."
       ],
       "porque": [
         "A palavra 'não' antes do verbo indica proibição, mostrando o imperativo negativo, e não o afirmativo.",

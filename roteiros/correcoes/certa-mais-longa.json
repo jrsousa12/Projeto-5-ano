@@ -1,0 +1,184 @@
+[
+ {
+  "id": "lp-pronomes-obliquos-q04",
+  "alternativas": [
+   "um sanduíche",
+   "a própria Sofia",
+   "o lanche da tarde",
+   "a hora de comer"
+  ]
+ },
+ {
+  "id": "lp-pronomes-obliquos-q10",
+  "alternativas": [
+   "às plantas do quintal",
+   "ao menino chamado Lucas",
+   "ao quintal da casa dele",
+   "à atenção que ele teve"
+  ]
+ },
+ {
+  "id": "lp-pronomes-tratamento-q13",
+  "alternativas": [
+   "Vovó fez biscoitos. A senhora deixou a forma esfriar.",
+   "Vovó fez biscoitos. Vovó fez muitos biscoitos de novo.",
+   "Os biscoitos bem quentinhos saíram do forno na cozinha.",
+   "A cozinha inteira ficou cheirosa depois daquele lanche."
+  ]
+ },
+ {
+  "id": "lp-pronomes-tratamento-q18",
+  "alternativas": [
+   "Retoma a diretora para evitar repetição e manter a continuidade.",
+   "Substitui as regras do projeto que foram explicadas durante a reunião.",
+   "Indica o horário em que o novo projeto começou a funcionar na escola.",
+   "Mostra o nome do projeto que foi escolhido pelas alunas naquele dia."
+  ]
+ },
+ {
+  "id": "lp-verbos-1conj-q10",
+  "alternativas": [
+   "Se você cantasse bem, entraria no coral.",
+   "Você canta muito bem no coral da escola.",
+   "Cante um pouco mais alto no coral da escola.",
+   "Você cantou muito bem no coral da escola."
+  ]
+ },
+ {
+  "id": "lp-verbos-1conj-q30",
+  "alternativas": [
+   "imperativo negativo, expressando proibição ou pedido.",
+   "imperativo afirmativo, expressando uma permissão dada.",
+   "presente do indicativo, expressando uma certeza do fato.",
+   "futuro do subjuntivo, expressando uma condição possível."
+  ]
+ },
+ {
+  "id": "lp-verbos-2conj-q10",
+  "alternativas": [
+   "Se você comesse a fruta, ficaria forte.",
+   "Você come a fruta na hora do lanche.",
+   "Come a fruta que está no seu prato.",
+   "Você comeu a fruta na hora do lanche."
+  ]
+ },
+ {
+  "id": "lp-verbos-2conj-q18",
+  "alternativas": [
+   "Quando você escrever o texto, mostre para mim.",
+   "Você escreve o texto com bastante atenção.",
+   "Escreve o seu texto com bastante atenção.",
+   "Você escreverá o texto com bastante atenção."
+  ]
+ },
+ {
+  "id": "lp-verbos-3conj-q10",
+  "alternativas": [
+   "Se você dividisse o lanche, todos comeriam.",
+   "Você divide o lanche com toda a turma.",
+   "Divide o seu lanche com toda a turma.",
+   "Você dividiu o lanche com toda a turma."
+  ]
+ },
+ {
+  "id": "lp-verbos-3conj-q18",
+  "alternativas": [
+   "Quando você partir, mande notícias para nós.",
+   "Você parte bem cedo na viagem de férias.",
+   "Parte bem cedo para a sua viagem de férias.",
+   "Você partirá bem cedo na viagem de férias."
+  ]
+ },
+ {
+  "id": "lp-verbos-3conj-q33",
+  "alternativas": [
+   "Se eu abrisse o presente agora, ficaria surpresa.",
+   "Quando eu abrir o presente, vou mostrar a você.",
+   "Que eu abra o meu presente com muito cuidado.",
+   "Eu abri o meu presente ontem, já bem de noite."
+  ]
+ },
+ {
+  "id": "lp-verbo-por-q10",
+  "alternativas": [
+   "1ª ou 3ª pessoa do singular, pretérito imperfeito do indicativo",
+   "1ª ou 3ª pessoa do plural, futuro do pretérito do indicativo",
+   "2ª pessoa do singular, futuro do presente do modo indicativo",
+   "2ª pessoa do plural, pretérito imperfeito do modo subjuntivo"
+  ]
+ },
+ {
+  "id": "lp-verbos-auxiliares-q13",
+  "alternativas": [
+   "Se eu estivesse em casa, faria bolo de milho.",
+   "Quando eu estiver em casa, vou fazer o bolo.",
+   "Que eu esteja bem atenta na aula de hoje.",
+   "Eu estive em casa ontem, durante toda a tarde."
+  ]
+ },
+ {
+  "id": "lp-sujeito-predicado-q10",
+  "alternativas": [
+   "as amigas de Laura",
+   "Chegaram bem cedo",
+   "cedo (na frase)",
+   "a menina Laura"
+  ],
+  "porque": [
+   "Chegaram cedo é parte do predicado e traz o verbo.",
+   "Cedo indica o momento da chegada, não quem chegou.",
+   "Laura não é quem chegou: o sujeito é o grupo das amigas dela."
+  ]
+ },
+ {
+  "id": "lp-sujeito-predicado-q33",
+  "alternativas": [
+   "Preparou um lanche saboroso para os netos.",
+   "A avó preparou um lanche bem saboroso.",
+   "Um lanche muito saboroso para os netos.",
+   "A avó preparou tudo para os netos."
+  ]
+ },
+ {
+  "id": "lp-am-ao-q04",
+  "alternativas": [
+   "Os monitores nos acompanharão amanhã.",
+   "Elas bateram a porta com força ontem.",
+   "Vocês andaram muito no parque da cidade.",
+   "Eles chegaram bem depois da aula de arte."
+  ]
+ },
+ {
+  "id": "lp-adjetivos-patrios-q18",
+  "alternativas": [
+   "Porque o adjetivo pátrio de Salvador é soteropolitano.",
+   "Porque Salvador não é uma cidade do estado da Bahia.",
+   "Porque o adjetivo pátrio de Salvador é goianiense.",
+   "Porque cidades e capitais não têm adjetivo pátrio."
+  ]
+ },
+ {
+  "id": "ma-operacoes-fracoes-q17",
+  "alternativas": [
+   "5/2, ou 2 1/2 de fita",
+   "5/10, ou 1/2 de fita",
+   "1/10 de uma só fita",
+   "3/2, ou 1 1/2 de fita"
+  ],
+  "porque": [
+   "Não multiplicamos o denominador 2 por 5.",
+   "1/10 seria muito menos que uma única metade.",
+   "3/2 seria o resultado para 3 fitas, e não 5."
+  ]
+ },
+ {
+  "id": "ma-medidas-q01",
+  "alternativas": [
+   "1/2 hora",
+   "1/4 de hora",
+   "1/3 de hora",
+   "2 horas"
+  ],
+  "trocarCerta": true
+ }
+]

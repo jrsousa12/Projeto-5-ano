@@ -273,9 +273,9 @@
       "enunciado": "Em qual trecho o pronome de tratamento funciona como recurso anafórico para evitar repetição?",
       "alternativas": [
         "Vovó fez biscoitos. A senhora deixou a forma esfriar.",
-        "Vovó fez biscoitos. Vovó fez biscoitos de novo.",
-        "Biscoitos quentes saíram do forno na cozinha.",
-        "A cozinha ficou cheirosa depois do lanche."
+        "Vovó fez biscoitos. Vovó fez muitos biscoitos de novo.",
+        "Os biscoitos bem quentinhos saíram do forno na cozinha.",
+        "A cozinha inteira ficou cheirosa depois daquele lanche."
       ],
       "porque": [
         "A frase repete 'Vovó fez biscoitos' e não usa pronome de tratamento.",
@@ -354,9 +354,9 @@
       "enunciado": "Leia: 'A diretora conversou com as alunas sobre o projeto. Em seguida, a senhora explicou as regras.' O que 'a senhora' faz no texto?",
       "alternativas": [
         "Retoma a diretora para evitar repetição e manter a continuidade.",
-        "Substitui as regras do projeto explicadas na reunião.",
-        "Indica o horário em que o projeto começou na escola.",
-        "Mostra o nome do projeto escolhido pelas alunas."
+        "Substitui as regras do projeto que foram explicadas durante a reunião.",
+        "Indica o horário em que o novo projeto começou a funcionar na escola.",
+        "Mostra o nome do projeto que foi escolhido pelas alunas naquele dia."
       ],
       "porque": [
         "As regras são o que foi explicado, não quem explicou.",
