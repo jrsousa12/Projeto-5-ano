@@ -75,6 +75,11 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
   const cor = m ? `var(--${m.id})` : 'var(--revisar)';
   const voltar = mid ? `#materia/${mid}` : treino ? `#materia/${treino}` : alvo ? `#assunto/${alvo}` : '#inicio';
   const rodada = await prepararRodada(app, alvo, treino, mid);
+  await jogarRodada(app, rodada, { cor, voltar, fim: () => mostrarResultado(app, rodada, cor) });
+}
+
+// Joga uma rodada já montada (prática, revisão, treino, relâmpago e trilha), com correção na hora.
+export async function jogarRodada(app, rodada, { cor, voltar, fim }) {
   const mapa = await questoesDe(rodada.itens, rodada.semente);
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
 
@@ -88,7 +93,7 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
 
   const desenhar = () => {
     calar();
-    if (rodada.i >= rodada.itens.length) { gravarRodada(null); mostrarResultado(app, rodada, cor); return; }
+    if (rodada.i >= rodada.itens.length) { gravarRodada(null); fim(); return; }
     const { q, aid } = mapa.get(rodada.itens[rodada.i].id);
     app.tela.innerHTML = `${cabecalho(rodada.titulo, voltar, cor)}
       <section class="pratica" style="--cor:${cor}">

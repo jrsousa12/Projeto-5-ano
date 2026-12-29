@@ -2,18 +2,16 @@
 // Sem correção na hora; o resultado vem no fim. Fica guardado no progresso: dá para parar e continuar.
 import { hoje } from '../util/datas.js';
 import { clauFala } from '../clau.js';
-import { disponivel, assunto, materia } from '../conteudo.js';
 import { cabecalho, barra } from '../comum.js';
 import { cartaoQuestao } from '../questoes/cartao.js';
 import { montarQuestao } from '../questoes/montar.js';
 import { correta } from '../questoes/corrigir.js';
 import { registrarResposta } from '../motor/revisao.js';
-import { blocos, blocoFeito, porDescritor, iniciarBloco, proxima, totalDoBloco, rodadaServe, concluirBloco } from '../motor/diagnostico.js';
+import { blocoFeito, iniciarBloco, proxima, totalDoBloco, rodadaServe, concluirBloco } from '../motor/diagnostico.js';
+import { questoesPorDescritor, blocosDoApp } from '../questoes-descritor.js';
 import { ligarSaida } from '../sair-rodada.js';
 import { calar } from '../voz.js';
 import { mostrarPartida } from './diagnostico-fim.js';
-
-export const blocosDoApp = () => blocos(disponivel);
 
 function situacao(e, b) {
   const r = e.diagnostico.andamento[b.id];
@@ -32,17 +30,12 @@ function telaEscolha(app) {
     </section>`;
 }
 
-async function carregarQuestoes(mid) {
-  const aids = materia(mid).assuntos.map((a) => a.id).filter(disponivel);
-  return porDescritor(await Promise.all(aids.map(async (aid) => ({ aid, questoes: (await assunto(aid)).questoes }))));
-}
-
 export async function telaDiagnostico(app, id) {
   const bloco = blocosDoApp().find((b) => b.id === id);
   if (!bloco) { telaEscolha(app); return; }
   const e = app.estado;
   const cor = `var(--${bloco.materia})`;
-  const questoes = await carregarQuestoes(bloco.materia);
+  const questoes = await questoesPorDescritor(bloco.materia);
   const achar = (qid) => Object.values(questoes).flat().find((x) => x.q.id === qid);
   const { andamento } = e.diagnostico;
   const comecar = () => { andamento[bloco.id] = iniciarBloco(bloco, questoes, e); app.salvar(); desenhar(); };

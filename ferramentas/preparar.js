@@ -60,6 +60,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste do Passo a passo', '
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Desafio da Clau (chefão)', 'node tests/chefao.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Ciclo de vida do sapo', 'node tests/ciclo.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Meu ponto de partida (diagnóstico)', 'node tests/diagnostico.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste da Minha trilha (reforço)', 'node tests/trilha.mjs');
 
 console.log(falhou ? 'FALHOU' : 'TUDO OK');
 process.exit(falhou ? 1 : 0);

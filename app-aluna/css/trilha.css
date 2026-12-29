@@ -1,0 +1,10 @@
+/* Minha trilha de reforço */
+.cartao.trilha-cartao { border-left-color: var(--revisar); }
+.trilha-item { display: block; }
+.trilha-item h2 { margin: 0 0 .5rem; font-size: 1.1rem; }
+.trilha-passos { list-style: none; display: flex; gap: .4rem; padding: 0; margin: 0 0 .8rem; }
+.trilha-passos li { flex: 1; min-width: 0; text-align: center; opacity: .8; border-top: 4px solid var(--linha); padding-top: .35rem; }
+.trilha-passos li.feito { opacity: 1; border-color: var(--ok); }
+.trilha-passos li.agora { opacity: 1; border-color: var(--revisar); font-weight: 700; }
+.trilha-passos small { display: block; font-size: .78rem; line-height: 1.2; }
+.trilha-cartoes .cartao-licao { margin-bottom: 1rem; }

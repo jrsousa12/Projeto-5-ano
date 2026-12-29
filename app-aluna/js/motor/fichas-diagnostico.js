@@ -1,5 +1,7 @@
 // Ficha do diagnóstico ("Meu ponto de partida"): nome de cada descritor do Saeb em linguagem de criança
 // e as frases do resultado. Calibrar = editar aqui. Descritor novo com questões: incluir o nome dele.
+import { descritor } from './saeb.js';
+
 export const NOMES = {
   'LP-D1': 'Achar informações no texto',
   'LP-D2': 'Saber a quem o pronome se refere',
@@ -20,6 +22,8 @@ export const NOMES = {
   'MA-D24': 'O que a fração representa',
   'MA-D26': 'Porcentagem',
 };
+
+export const nomeDescritor = (cod) => NOMES[cod] || descritor(cod).texto;
 
 // Pontos (0 a 3): errou as duas, só a fácil, só a média, média e difícil.
 export const PARTIDAS = [

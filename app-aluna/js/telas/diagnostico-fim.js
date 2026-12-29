@@ -3,14 +3,14 @@ import { esc } from '../util/html.js';
 import { clauFala } from '../clau.js';
 import { disponivel } from '../conteudo.js';
 import { cabecalho } from '../comum.js';
-import { assuntosDoDescritor, descritor } from '../motor/saeb.js';
+import { assuntosDoDescritor } from '../motor/saeb.js';
 import { resultadoDe } from '../motor/diagnostico.js';
-import { NOMES } from '../motor/fichas-diagnostico.js';
+import { nomeDescritor } from '../motor/fichas-diagnostico.js';
 import { correcaoDasErradas } from './simulado-correcao.js';
 
 function linha(r) {
   const aid = r.fraco && assuntosDoDescritor(r.cod).find(disponivel);
-  return `<li class="${r.fraco ? 'fraco' : ''}"><span>${r.icone} <strong>${esc(NOMES[r.cod] || descritor(r.cod).texto)}</strong><br><small>${r.nome}</small></span>
+  return `<li class="${r.fraco ? 'fraco' : ''}"><span>${r.icone} <strong>${esc(nomeDescritor(r.cod))}</strong><br><small>${r.nome}</small></span>
     ${aid ? `<a href="#assunto/${aid}">📖 Rever</a>` : ''}</li>`;
 }
 
@@ -31,7 +31,8 @@ export async function mostrarPartida(app, bloco, refazer, respostas = [], achar 
       <ul class="por-assunto">${lista.map(linha).join('')}</ul>
       ${erradas ? `<h2 class="titulo-secao">Vamos entender o que errou</h2>${erradas}` : ''}
       <div class="acoes-final">
-        <a class="btn grande" href="#diagnostico">🧭 Ver as outras partes</a>
+        ${sabe < lista.length ? '<a class="btn grande" href="#trilha">🛤️ Ir para a minha trilha</a>' : ''}
+        <a class="btn ${sabe < lista.length ? 'sec' : 'grande'}" href="#diagnostico">🧭 Ver as outras partes</a>
         <button class="btn sec refazer" type="button">🔁 Fazer de novo</button>
         <a class="btn sec" href="#inicio">🏠 Início</a>
       </div>

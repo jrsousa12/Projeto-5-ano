@@ -33,3 +33,15 @@ export function cartaoDaQuestao(a, q) {
   });
   return pontos >= 1 ? melhor : -1;
 }
+
+// Os cartões que mais ajudam num grupo de questões ([{ q, aid }]), na ordem da lição: [{ aid, i, c }].
+export function cartoesPara(licoes, questoes, maximo = 3) {
+  const todos = licoes.flatMap((a) => a.cartoes.map((c, i) => ({ aid: a.id, i, c, votos: 0 })));
+  for (const { q, aid } of questoes) {
+    const k = cartaoDaQuestao(licoes.find((a) => a.id === aid), q);
+    const alvo = todos.find((x) => x.aid === aid && x.i === k);
+    if (alvo) alvo.votos++;
+  }
+  const melhores = new Set([...todos].sort((a, b) => b.votos - a.votos).slice(0, maximo));
+  return todos.filter((x) => melhores.has(x)).map(({ aid, i, c }) => ({ aid, i, c }));
+}

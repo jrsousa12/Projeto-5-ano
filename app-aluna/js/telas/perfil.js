@@ -63,7 +63,8 @@ export function telaPerfil(app) {
       <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
       <a class="btn jogo-btn" href="#album">📒 Álbum dos animais</a></div>
       <h2 class="titulo-secao">Minhas metas do Saeb</h2>
-      <p><a class="btn sec" href="#diagnostico">🧭 Meu ponto de partida</a></p>${saeb(e)}
+      <p><a class="btn sec" href="#diagnostico">🧭 Meu ponto de partida</a>
+      <a class="btn sec" href="#trilha">🛤️ Minha trilha</a></p>${saeb(e)}
       <h2 class="titulo-secao">Habilidades e metas (da mais difícil para a mais fácil)</h2>${desempenho(e)}
       <h2 class="titulo-secao">Professor</h2>
       <p class="nota">O relatório mostra ao professor suas estrelas, acertos e tarefas. <a href="#tarefas">📌 Ver tarefas</a></p>
