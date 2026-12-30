@@ -156,7 +156,7 @@ try {
     const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada') || 'null'));
     const q = r && questaoLP(r, r.itens[r.i]?.id);
     if (!q) { conferir(false, `simulado: questão desconhecida (${r?.itens[r.i]?.id})`); break; }
-    if (n === 0) conferir(r.itens.length === 20 && new Set(r.itens.map((x) => x.assunto)).size === assuntosLP, 'simulado com 20 questões de todos os assuntos');
+    if (n === 0) conferir(r.itens.length === 20 && new Set(r.itens.map((x) => x.assunto)).size === Math.min(20, assuntosLP), 'simulado com 20 questões, sem repetir assunto enquanto houver outro');
     if (n === 0) await foto(p, '11-simulado-questao');
     await responder(q, n !== 0);
     await p.waitForSelector('.caixa-retorno.guardada');
