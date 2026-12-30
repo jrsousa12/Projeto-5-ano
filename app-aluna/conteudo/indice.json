@@ -39,6 +39,14 @@
     "revisada": true,
     "questoes": 20
   },
+  "lp-saeb-d7-enredo": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "lp-saeb-d8-causa": {
+    "revisada": false,
+    "questoes": 20
+  },
   "lp-silaba-tonica": {
     "revisada": true,
     "questoes": 20
