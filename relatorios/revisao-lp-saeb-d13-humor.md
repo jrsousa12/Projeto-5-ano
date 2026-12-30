@@ -73,7 +73,7 @@ O que provoca humor (e ironia) na última fala da mãe?
 
 Por que essa piada fica engraçada?
 - ✅ Pelo duplo sentido de cortar.
-- ◻️ Pelo tamanho da sala. — _O tamanho da sala nem é citado nem gera humor na piada._
+- ◻️ Pelo tamanho da tesoura. — _A tesoura enorme chama a atenção, mas o riso vem do motivo que Lucas dá para trazê-la._
 - ◻️ Por causa da pergunta feita pela professora. — _A pergunta da professora só abre a conversa para a resposta divertida._
 - ◻️ Por ser uma aula de português naquela manhã. — _Ser aula de português faz parte do cenário normal._
 - **Gabarito:** Pelo duplo sentido de cortar.
@@ -85,11 +85,11 @@ Por que essa piada fica engraçada?
 > — Escolhemos um dia super seco para sair de casa!
 
 Por que a fala de Clara é um exemplo de ironia?
-- ✅ Chovia muito na hora da fala.
+- ✅ Ela chama de seco um dia de temporal.
 - ◻️ Era um domingo tranquilo. — _Ser domingo é apenas um dado comum do cenário, sem ironia._
 - ◻️ As toalhas foram estendidas no gramado verde. — _Estender toalhas aconteceu antes de a chuva começar._
 - ◻️ Todo mundo correu rápido para o quiosque. — _Correr para o quiosque é a ação prática, mas a ironia está no comentário de Clara._
-- **Gabarito:** Chovia muito na hora da fala.
+- **Gabarito:** Ela chama de seco um dia de temporal.
 - **Explicação:** Chamar um dia de temporal de "super seco" é dizer exatamente o contrário da realidade para fazer humor.
 - **Dica:** Compare as palavras super seco com o tempo real do texto.
 
@@ -142,14 +142,14 @@ O que dá graça à piada é o fato de a menina fazer prova na escola durante a 
 
 ### 8. Completar · nível 1 · EF05LP10 · `lp-saeb-d13-humor-q08`
 > O gato Mingau derrubou o vaso de plástico, espalhou o novelo de lã pela sala inteira e ainda deitou bem em cima da almofada limpa. Quando viu a cena, Beatriz suspirou e disse:
-> — Como meu gato é organizado!" e começou a rir.
+> — Como meu gato é organizado! — e começou a rir.
 
-Ao chamar Mingau de "organizado" diante da bagunça, Beatriz usou ___.
-- ✅ ironia
-- ◻️ soma — _Beatriz não está somando ideias; ela vê perfeitamente toda a bagunça._
-- ◻️ uma receita de arrumação — _Não existem instruções de arrumação na fala dela._
-- ◻️ um aviso sobre o vaso quebrado — _O vaso era de plástico e ela não está fazendo nenhum aviso de segurança._
-- **Gabarito:** ironia
+Ao chamar Mingau de "organizado" diante da bagunça, Beatriz fez ___.
+- ✅ uma ironia sobre a bagunça
+- ◻️ um elogio sincero — _A palavra é de elogio, mas a sala está toda bagunçada: ela não fala a sério._
+- ◻️ um pedido de ajuda — _Beatriz não pede nada a ninguém; ela suspira, comenta e ri._
+- ◻️ um aviso sobre o vaso derrubado — _Ela viu o vaso no chão, mas a fala é sobre o jeito do gato, não um alerta._
+- **Gabarito:** uma ironia sobre a bagunça
 - **Explicação:** Dizer "como é organizado" vendo lã espalhada e vaso derrubado é ironia: significa exatamente o oposto.
 - **Dica:** Compare a palavra organizado com o estado real da sala.
 
@@ -174,8 +174,8 @@ O que provoca humor e ironia na entrada de Marcos?
 
 Qual recurso gera o humor nessa piada?
 - ✅ O duplo sentido de impressão.
-- ◻️ A biblioteca da escola. — _A biblioteca é apenas o lugar onde a piada foi contada._
-- ◻️ O fato de duas amigas conversarem baixinho. — _Duas amigas conversando não gera humor sem o jogo de palavras._
+- ◻️ Os livros coloridos. — _Os livros só mostram o que as amigas faziam enquanto riam._
+- ◻️ A conversa entre duas amigas na biblioteca. — _Conversar na biblioteca é o cenário; sem o jogo de palavras, não haveria graça._
 - ◻️ A resposta dizendo que não fazia ideia. — _Dizer "não faço ideia" só abre espaço para a piada final._
 - **Gabarito:** O duplo sentido de impressão.
 - **Explicação:** "Impressão" pode significar o trabalho feito pela impressora ou "achar que algo é assim"; essa dupla leitura cria o humor.
@@ -213,7 +213,7 @@ O que deixa o final desse poema engraçado?
 - ✅ Elogiarem uma música que só tinha um coax.
 - ◻️ O sapo gostar de cantar. — _Gostar de cantar é apenas o desejo inicial do personagem._
 - ◻️ O sapo treinar durante uma semana bem longa. — _Treinar a semana inteira mostra esforço, preparando o contraste final._
-- ◻️ A mangueira ficar perto do local do show. — _A mangueira aparece só como cenário da primeira estrofe._
+- ◻️ O sapo cantar em cima da mangueira. — _A mangueira é o lugar do treino, na primeira estrofe; a pergunta é sobre o final._
 - **Gabarito:** Elogiarem uma música que só tinha um coax.
 - **Explicação:** A plateia reage com ironia divertida, elogiando a música como "curtinha e boa" quando o sapo só sabia fazer um som.
 - **Dica:** Leia as aspas da segunda estrofe comparando com o treino do sapo.
@@ -230,7 +230,7 @@ De onde vem a graça na última fala de Júlio?
 - ◻️ A salada tinha tomate e alface no prato. — _Os ingredientes da salada não provocam humor._
 - ◻️ A avó olhou para o prato cheio do neto. — _Olhar o prato mostra a realidade, preparando a resposta criativa final._
 - **Gabarito:** Ele inventou uma desculpa engraçada.
-- **Explicação:** A surpresa divertida vem do mal-entendido criativo "comi só com os olhos", brincando com uma expressão popular.
+- **Explicação:** A surpresa vem da desculpa de Júlio: ele brinca com a expressão "comer com os olhos", que significa olhar a comida com vontade.
 - **Dica:** Repare na resposta inesperada que Júlio dá ao ver que foi descoberto.
 
 ### 14. Múltipla escolha · nível 2 · EF05LP10 · `lp-saeb-d13-humor-q14`
@@ -250,7 +250,8 @@ A última fala do pai mostra humor porque usa
 
 ### 15. Verdadeiro ou falso · nível 2 · EF05LP10 · `lp-saeb-d13-humor-q15`
 > A família entrou na cozinha e viu o bolo de chocolate todo torto, com cobertura escorrendo para o lado. Helena sorriu orgulhosa e disse:
-> — Ficou exatamente igual ao da revista... se a revista tivesse caído no chão!" Todos deram muita risada na cozinha.
+> — Ficou exatamente igual ao da revista... se a revista tivesse caído no chão!
+> Todos deram muita risada na cozinha.
 
 O humor da fala de Helena vem da surpresa divertida no final, quebrando o elogio inicial.
 - **Gabarito:** Verdadeiro
@@ -290,12 +291,12 @@ Qual recurso provoca o humor no comentário final do irmão?
 > — Continuou dormindo até o meio-dia para não gastar nem a lâmpada da sala durante a manhã!
 
 O que causa o riso na explicação final dessa conversa?
-- ✅ O mal-entendido bem-humorado.
+- ✅ A desculpa absurda para dormir mais.
 - ◻️ A conversa no ponto. — _Estar no ponto de ônibus é só o lugar da conversa._
 - ◻️ O desejo inicial de economizar energia em casa. — _Economizar energia é uma atitude comum e séria fora da piada._
 - ◻️ A pergunta feita pela amiga na segunda fala. — _A pergunta da amiga serve apenas para levar à resposta inesperada._
-- **Gabarito:** O mal-entendido bem-humorado.
-- **Explicação:** A surpresa divertida acontece porque dormir até meio-dia contradiz a ideia de acordar cedo, criando uma desculpa engraçada.
+- **Gabarito:** A desculpa absurda para dormir mais.
+- **Explicação:** O irmão disse que acordou cedo, mas dormiu até o meio-dia. A desculpa de economizar a lâmpada é tão absurda que faz rir.
 - **Dica:** Compare acordar cedo na primeira fala com dormir até meio-dia na última.
 
 ### 19. Múltipla escolha · nível 3 · EF05LP10 · `lp-saeb-d13-humor-q19`
@@ -309,15 +310,15 @@ O que causa o riso na explicação final dessa conversa?
 > Depois cortei uma fatia
 > com esforço sem parar:
 > o bolo era tão duro
-> que até quis me ajudar.
+> que a faca quis se aposentar.
 > Bolo mais duro eu não vi.
 
 Qual recurso é usado para deixar esse poema divertido?
-- ✅ Ironia ao chamar de macio.
+- ✅ A ironia de chamar o bolo de macio.
 - ◻️ Fazer bolo na cozinha. — _Cozinhar na casa da tia é apenas o cenário normal da narrativa._
 - ◻️ Usar uma colher durante o preparo da receita. — _Usar colher é algo comum na cozinha e não cria humor sozinho._
 - ◻️ Cortar uma fatia depois que o bolo ficou pronto. — _Cortar fatia só prepara a revelação de que o bolo estava duro._
-- **Gabarito:** Ironia ao chamar de macio.
+- **Gabarito:** A ironia de chamar o bolo de macio.
 - **Explicação:** Chamar um bolo duríssimo de "tão macio" na primeira estrofe cria ironia divertida quando a segunda revela a verdade.
 - **Dica:** Compare o adjetivo da primeira estrofe com o da segunda.
 
@@ -325,7 +326,8 @@ Qual recurso é usado para deixar esse poema divertido?
 > — Você viu o meu relógio que caiu na sala?
 > — Vi sim! Ele estava andando para lá e para cá perto do sofá.
 > — Nossa, então está com muita pressa mesmo!
-> — Não, é que ele está atrasado!" Os dois riram juntos.
+> — Não, é que ele está atrasado!
+> Os dois riram juntos.
 
 O humor do diálogo nasce do ___ com as palavras "andando" e "atrasado".
 - ✅ duplo sentido

@@ -294,7 +294,7 @@
       "texto": "Poema\n\nSe a tarde ficar cinzenta,\nfecho o livro bem devagar,\nguardo o lápis na mochila\ne vou a chuva escutar.\n\nDepois que o sol voltar,\nabro a porta do jardim,\ne conto cada gotinha\nque brilha perto de mim.",
       "enunciado": "No verso \"Depois que o sol voltar\", a expressão \"Depois que\" marca ideia de",
       "alternativas": [
-        "tempo na sequência.",
+        "tempo.",
         "soma.",
         "oposição entre sol e chuva.",
         "dúvida sobre abrir a porta."
@@ -354,7 +354,7 @@
       "tipo": "vf",
       "habilidade": "EF05LP07",
       "nivel": 2,
-      "texto": "Notícia curta\n\nOs moradores plantaram mudas de ipê amarelo ao longo da ciclovia. A ação ocorreu logo cedo para que a sombra ajude ciclistas e pedestres nos dias mais quentes de verão em nossa cidade inteira perto da praça central.",
+      "texto": "Notícia curta\n\nOs moradores plantaram mudas de ipê amarelo ao longo da ciclovia. A ação ocorreu logo cedo para que a sombra ajude ciclistas e pedestres nos dias mais quentes de verão na nossa cidade.",
       "afirmacao": "No trecho \"para que a sombra ajude\", a expressão \"para que\" indica finalidade.",
       "resposta": true,
       "explicacao": "Verdadeiro! \"Para que\" apresenta o objetivo (finalidade) do plantio das mudas: oferecer sombra nos dias quentes.",
@@ -418,8 +418,8 @@
       "tipo": "multipla",
       "habilidade": "EF05LP07",
       "nivel": 3,
-      "texto": "Verbete\n\nO pinguim vive em regiões geladas e mergulha com facilidade para caçar peixes. Portanto, suas asas curtas funcionam como ótimas nadadeiras embaixo da água, ajudando o animal a se mover com rapidez e encontrar alimento no oceano frio durante o inverno inteiro.",
-      "enunciado": "No trecho \"Portanto, suas asas curtas funcionam como ótimas nadadeiras\", a palavra \"Portanto\" indica",
+      "texto": "Verbete\n\nO pinguim vive em regiões geladas e não consegue voar, mas é um grande mergulhador. Suas asas são curtas, duras e achatadas. Portanto, elas funcionam como ótimas nadadeiras embaixo da água e ajudam o animal a se mover com rapidez para encontrar peixes no oceano.",
+      "enunciado": "No trecho \"Portanto, elas funcionam como ótimas nadadeiras\", a palavra \"Portanto\" indica",
       "alternativas": [
         "uma conclusão do texto.",
         "dúvida.",
@@ -431,7 +431,7 @@
         "O lugar aparece na primeira frase (\"regiões geladas\"), não em \"portanto\".",
         "Não indica duração nem momento do mergulho."
       ],
-      "explicacao": "\"Portanto\" apresenta uma conclusão (como \"por isso\" ou \"então\"), ligando o modo de vida do pinguim à forma das suas asas.",
+      "explicacao": "\"Portanto\" apresenta uma conclusão (como \"por isso\" ou \"então\"): se as asas são curtas, duras e achatadas, elas servem bem para nadar.",
       "dica": "Troque Portanto por Por isso e confira o sentido."
     },
     {
@@ -439,7 +439,7 @@
       "tipo": "lacuna",
       "habilidade": "EF05LP07",
       "nivel": 3,
-      "texto": "Poema\n\nO gato dorme no sofá,\ncom a barriga para cima,\ntalvez sonhe com sardinhas,\ntalvez com leite de cima.\n\nMas basta ouvir o saquinho\nque ele acorda de repente,\nnum pulo bem ligeirinho\ne mia todo contente\nesperando sua ração.",
+      "texto": "Poema\n\nO gato dorme no sofá,\ncom a barriga para cima,\ntalvez sonhe com sardinhas,\ntalvez nade na piscina.\n\nMas basta ouvir o saquinho\nque ele acorda de repente,\nnum pulo bem ligeirinho\ne mia todo contente\nesperando sua ração.",
       "enunciado": "No poema, a palavra \"talvez\" expressa ideia de ___, enquanto \"Mas\" expressa ideia de oposição.",
       "alternativas": [
         "dúvida",

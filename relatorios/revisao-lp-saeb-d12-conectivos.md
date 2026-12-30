@@ -223,11 +223,11 @@ No trecho "ficou olhando pela janela porque a chuva atrasou o passeio", a palavr
 > que brilha perto de mim.
 
 No verso "Depois que o sol voltar", a expressão "Depois que" marca ideia de
-- ✅ tempo na sequência.
+- ✅ tempo.
 - ◻️ soma. — _A expressão não adiciona objetos, mas organiza quando cada ação acontece._
 - ◻️ oposição entre sol e chuva. — _Não há contraste; apenas uma ação que acontece após outra._
 - ◻️ dúvida sobre abrir a porta. — _Não existe incerteza no verso, apenas uma marca de momento._
-- **Gabarito:** tempo na sequência.
+- **Gabarito:** tempo.
 - **Explicação:** "Depois que" organiza a ordem dos acontecimentos no tempo: primeiro o sol volta, e só em seguida a porta do jardim é aberta.
 - **Dica:** Observe como as duas estrofes mostram o antes e o depois da chuva.
 
@@ -264,7 +264,7 @@ No trecho "Além disso, escrevi um cartão", a expressão "Além disso" transmit
 ### 15. Verdadeiro ou falso · nível 2 · EF05LP07 · `lp-saeb-d12-conectivos-q15`
 > Notícia curta
 > 
-> Os moradores plantaram mudas de ipê amarelo ao longo da ciclovia. A ação ocorreu logo cedo para que a sombra ajude ciclistas e pedestres nos dias mais quentes de verão em nossa cidade inteira perto da praça central.
+> Os moradores plantaram mudas de ipê amarelo ao longo da ciclovia. A ação ocorreu logo cedo para que a sombra ajude ciclistas e pedestres nos dias mais quentes de verão na nossa cidade.
 
 No trecho "para que a sombra ajude", a expressão "para que" indica finalidade.
 - **Gabarito:** Verdadeiro
@@ -312,15 +312,15 @@ No trecho "Caso apareçam mais voluntários", a palavra "Caso" expressa ideia de
 ### 19. Múltipla escolha · nível 3 · EF05LP07 · `lp-saeb-d12-conectivos-q19`
 > Verbete
 > 
-> O pinguim vive em regiões geladas e mergulha com facilidade para caçar peixes. Portanto, suas asas curtas funcionam como ótimas nadadeiras embaixo da água, ajudando o animal a se mover com rapidez e encontrar alimento no oceano frio durante o inverno inteiro.
+> O pinguim vive em regiões geladas e não consegue voar, mas é um grande mergulhador. Suas asas são curtas, duras e achatadas. Portanto, elas funcionam como ótimas nadadeiras embaixo da água e ajudam o animal a se mover com rapidez para encontrar peixes no oceano.
 
-No trecho "Portanto, suas asas curtas funcionam como ótimas nadadeiras", a palavra "Portanto" indica
+No trecho "Portanto, elas funcionam como ótimas nadadeiras", a palavra "Portanto" indica
 - ✅ uma conclusão do texto.
 - ◻️ dúvida. — _Não há incerteza; o verbete afirma com segurança o papel das asas._
 - ◻️ o lugar onde o pinguim mora. — _O lugar aparece na primeira frase ("regiões geladas"), não em "portanto"._
 - ◻️ o tempo que o pinguim mergulha. — _Não indica duração nem momento do mergulho._
 - **Gabarito:** uma conclusão do texto.
-- **Explicação:** "Portanto" apresenta uma conclusão (como "por isso" ou "então"), ligando o modo de vida do pinguim à forma das suas asas.
+- **Explicação:** "Portanto" apresenta uma conclusão (como "por isso" ou "então"): se as asas são curtas, duras e achatadas, elas servem bem para nadar.
 - **Dica:** Troque Portanto por Por isso e confira o sentido.
 
 ### 20. Completar · nível 3 · EF05LP07 · `lp-saeb-d12-conectivos-q20`
@@ -329,7 +329,7 @@ No trecho "Portanto, suas asas curtas funcionam como ótimas nadadeiras", a pala
 > O gato dorme no sofá,
 > com a barriga para cima,
 > talvez sonhe com sardinhas,
-> talvez com leite de cima.
+> talvez nade na piscina.
 > 
 > Mas basta ouvir o saquinho
 > que ele acorda de repente,

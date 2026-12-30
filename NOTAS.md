@@ -2,11 +2,11 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>`**
-- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+**Colar no Gemini o roteiros/lotes/lote-15.md (leitura D14 e D15) e enviar a resposta; depois os assuntos com figura (o ciclo.js gera os lotes)**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Colar no Gemini o roteiros/lotes/lote-14.md (leitura D12 e D13) e enviar a resposta; depois D14/D15 e os assuntos com figura (o ciclo.js gera os lotes) — modelo **Opus**
+2. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 3. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 4. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 5. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**

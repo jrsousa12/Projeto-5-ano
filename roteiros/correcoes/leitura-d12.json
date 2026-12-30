@@ -1,0 +1,33 @@
+[
+ {
+  "id": "lp-saeb-d12-conectivos-q12",
+  "trocarCerta": true,
+  "alternativas": [
+   "tempo.",
+   "soma.",
+   "oposição entre sol e chuva.",
+   "dúvida sobre abrir a porta."
+  ],
+  "porque": [
+   "A expressão não adiciona objetos, mas organiza quando cada ação acontece.",
+   "Não há contraste; apenas uma ação que acontece após outra.",
+   "Não existe incerteza no verso, apenas uma marca de momento."
+  ]
+ },
+ {
+  "id": "lp-saeb-d12-conectivos-q19",
+  "enunciado": "No trecho \"Portanto, elas funcionam como ótimas nadadeiras\", a palavra \"Portanto\" indica",
+  "explicacao": "\"Portanto\" apresenta uma conclusão (como \"por isso\" ou \"então\"): se as asas são curtas, duras e achatadas, elas servem bem para nadar.",
+  "alternativas": [
+   "uma conclusão do texto.",
+   "dúvida.",
+   "o lugar onde o pinguim mora.",
+   "o tempo que o pinguim mergulha."
+  ],
+  "porque": [
+   "Não há incerteza; o verbete afirma com segurança o papel das asas.",
+   "O lugar aparece na primeira frase (\"regiões geladas\"), não em \"portanto\".",
+   "Não indica duração nem momento do mergulho."
+  ]
+ }
+]

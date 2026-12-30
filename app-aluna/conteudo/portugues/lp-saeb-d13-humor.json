@@ -105,12 +105,12 @@
       "enunciado": "Por que essa piada fica engraçada?",
       "alternativas": [
         "Pelo duplo sentido de cortar.",
-        "Pelo tamanho da sala.",
+        "Pelo tamanho da tesoura.",
         "Por causa da pergunta feita pela professora.",
         "Por ser uma aula de português naquela manhã."
       ],
       "porque": [
-        "O tamanho da sala nem é citado nem gera humor na piada.",
+        "A tesoura enorme chama a atenção, mas o riso vem do motivo que Lucas dá para trazê-la.",
         "A pergunta da professora só abre a conversa para a resposta divertida.",
         "Ser aula de português faz parte do cenário normal."
       ],
@@ -125,7 +125,7 @@
       "texto": "Num domingo de piquenique, as famílias estenderam toalhas no parque. Cinco minutos depois, começou uma chuva bem forte e todo mundo correu encharcado para o quiosque. Clara olhou para o céu cinzento e comentou sorrindo:\n— Escolhemos um dia super seco para sair de casa!",
       "enunciado": "Por que a fala de Clara é um exemplo de ironia?",
       "alternativas": [
-        "Chovia muito na hora da fala.",
+        "Ela chama de seco um dia de temporal.",
         "Era um domingo tranquilo.",
         "As toalhas foram estendidas no gramado verde.",
         "Todo mundo correu rápido para o quiosque."
@@ -207,18 +207,18 @@
       "tipo": "lacuna",
       "habilidade": "EF05LP10",
       "nivel": 1,
-      "texto": "O gato Mingau derrubou o vaso de plástico, espalhou o novelo de lã pela sala inteira e ainda deitou bem em cima da almofada limpa. Quando viu a cena, Beatriz suspirou e disse:\n— Como meu gato é organizado!\" e começou a rir.",
-      "enunciado": "Ao chamar Mingau de \"organizado\" diante da bagunça, Beatriz usou ___.",
+      "texto": "O gato Mingau derrubou o vaso de plástico, espalhou o novelo de lã pela sala inteira e ainda deitou bem em cima da almofada limpa. Quando viu a cena, Beatriz suspirou e disse:\n— Como meu gato é organizado! — e começou a rir.",
+      "enunciado": "Ao chamar Mingau de \"organizado\" diante da bagunça, Beatriz fez ___.",
       "alternativas": [
-        "ironia",
-        "soma",
-        "uma receita de arrumação",
-        "um aviso sobre o vaso quebrado"
+        "uma ironia sobre a bagunça",
+        "um elogio sincero",
+        "um pedido de ajuda",
+        "um aviso sobre o vaso derrubado"
       ],
       "porque": [
-        "Beatriz não está somando ideias; ela vê perfeitamente toda a bagunça.",
-        "Não existem instruções de arrumação na fala dela.",
-        "O vaso era de plástico e ela não está fazendo nenhum aviso de segurança."
+        "A palavra é de elogio, mas a sala está toda bagunçada: ela não fala a sério.",
+        "Beatriz não pede nada a ninguém; ela suspira, comenta e ri.",
+        "Ela viu o vaso no chão, mas a fala é sobre o jeito do gato, não um alerta."
       ],
       "explicacao": "Dizer \"como é organizado\" vendo lã espalhada e vaso derrubado é ironia: significa exatamente o oposto.",
       "dica": "Compare a palavra organizado com o estado real da sala."
@@ -253,13 +253,13 @@
       "enunciado": "Qual recurso gera o humor nessa piada?",
       "alternativas": [
         "O duplo sentido de impressão.",
-        "A biblioteca da escola.",
-        "O fato de duas amigas conversarem baixinho.",
+        "Os livros coloridos.",
+        "A conversa entre duas amigas na biblioteca.",
         "A resposta dizendo que não fazia ideia."
       ],
       "porque": [
-        "A biblioteca é apenas o lugar onde a piada foi contada.",
-        "Duas amigas conversando não gera humor sem o jogo de palavras.",
+        "Os livros só mostram o que as amigas faziam enquanto riam.",
+        "Conversar na biblioteca é o cenário; sem o jogo de palavras, não haveria graça.",
         "Dizer \"não faço ideia\" só abre espaço para a piada final."
       ],
       "explicacao": "\"Impressão\" pode significar o trabalho feito pela impressora ou \"achar que algo é assim\"; essa dupla leitura cria o humor.",
@@ -297,12 +297,12 @@
         "Elogiarem uma música que só tinha um coax.",
         "O sapo gostar de cantar.",
         "O sapo treinar durante uma semana bem longa.",
-        "A mangueira ficar perto do local do show."
+        "O sapo cantar em cima da mangueira."
       ],
       "porque": [
         "Gostar de cantar é apenas o desejo inicial do personagem.",
         "Treinar a semana inteira mostra esforço, preparando o contraste final.",
-        "A mangueira aparece só como cenário da primeira estrofe."
+        "A mangueira é o lugar do treino, na primeira estrofe; a pergunta é sobre o final."
       ],
       "explicacao": "A plateia reage com ironia divertida, elogiando a música como \"curtinha e boa\" quando o sapo só sabia fazer um som.",
       "dica": "Leia as aspas da segunda estrofe comparando com o treino do sapo."
@@ -325,7 +325,7 @@
         "Os ingredientes da salada não provocam humor.",
         "Olhar o prato mostra a realidade, preparando a resposta criativa final."
       ],
-      "explicacao": "A surpresa divertida vem do mal-entendido criativo \"comi só com os olhos\", brincando com uma expressão popular.",
+      "explicacao": "A surpresa vem da desculpa de Júlio: ele brinca com a expressão \"comer com os olhos\", que significa olhar a comida com vontade.",
       "dica": "Repare na resposta inesperada que Júlio dá ao ver que foi descoberto."
     },
     {
@@ -354,7 +354,7 @@
       "tipo": "vf",
       "habilidade": "EF05LP10",
       "nivel": 2,
-      "texto": "A família entrou na cozinha e viu o bolo de chocolate todo torto, com cobertura escorrendo para o lado. Helena sorriu orgulhosa e disse:\n— Ficou exatamente igual ao da revista... se a revista tivesse caído no chão!\" Todos deram muita risada na cozinha.",
+      "texto": "A família entrou na cozinha e viu o bolo de chocolate todo torto, com cobertura escorrendo para o lado. Helena sorriu orgulhosa e disse:\n— Ficou exatamente igual ao da revista... se a revista tivesse caído no chão!\nTodos deram muita risada na cozinha.",
       "afirmacao": "O humor da fala de Helena vem da surpresa divertida no final, quebrando o elogio inicial.",
       "resposta": true,
       "explicacao": "Verdadeiro! Primeiro ela elogia dizendo que ficou igual ao da revista, depois quebra a expectativa imaginando a revista caída no chão.",
@@ -400,7 +400,7 @@
       "texto": "No ponto de ônibus, duas amigas conversavam:\n— Meu irmão disse que acordou cedo só para economizar energia hoje.\n— E como ele conseguiu economizar energia?\n— Continuou dormindo até o meio-dia para não gastar nem a lâmpada da sala durante a manhã!",
       "enunciado": "O que causa o riso na explicação final dessa conversa?",
       "alternativas": [
-        "O mal-entendido bem-humorado.",
+        "A desculpa absurda para dormir mais.",
         "A conversa no ponto.",
         "O desejo inicial de economizar energia em casa.",
         "A pergunta feita pela amiga na segunda fala."
@@ -410,7 +410,7 @@
         "Economizar energia é uma atitude comum e séria fora da piada.",
         "A pergunta da amiga serve apenas para levar à resposta inesperada."
       ],
-      "explicacao": "A surpresa divertida acontece porque dormir até meio-dia contradiz a ideia de acordar cedo, criando uma desculpa engraçada.",
+      "explicacao": "O irmão disse que acordou cedo, mas dormiu até o meio-dia. A desculpa de economizar a lâmpada é tão absurda que faz rir.",
       "dica": "Compare acordar cedo na primeira fala com dormir até meio-dia na última."
     },
     {
@@ -418,10 +418,10 @@
       "tipo": "multipla",
       "habilidade": "EF05LP10",
       "nivel": 3,
-      "texto": "Poema\n\nFiz um bolo tão macio\nna cozinha da titia,\nque bati com a colher\ne a colher não queria.\n\nDepois cortei uma fatia\ncom esforço sem parar:\no bolo era tão duro\nque até quis me ajudar.\nBolo mais duro eu não vi.",
+      "texto": "Poema\n\nFiz um bolo tão macio\nna cozinha da titia,\nque bati com a colher\ne a colher não queria.\n\nDepois cortei uma fatia\ncom esforço sem parar:\no bolo era tão duro\nque a faca quis se aposentar.\nBolo mais duro eu não vi.",
       "enunciado": "Qual recurso é usado para deixar esse poema divertido?",
       "alternativas": [
-        "Ironia ao chamar de macio.",
+        "A ironia de chamar o bolo de macio.",
         "Fazer bolo na cozinha.",
         "Usar uma colher durante o preparo da receita.",
         "Cortar uma fatia depois que o bolo ficou pronto."
@@ -439,7 +439,7 @@
       "tipo": "lacuna",
       "habilidade": "EF05LP10",
       "nivel": 3,
-      "texto": "— Você viu o meu relógio que caiu na sala?\n— Vi sim! Ele estava andando para lá e para cá perto do sofá.\n— Nossa, então está com muita pressa mesmo!\n— Não, é que ele está atrasado!\" Os dois riram juntos.",
+      "texto": "— Você viu o meu relógio que caiu na sala?\n— Vi sim! Ele estava andando para lá e para cá perto do sofá.\n— Nossa, então está com muita pressa mesmo!\n— Não, é que ele está atrasado!\nOs dois riram juntos.",
       "enunciado": "O humor do diálogo nasce do ___ com as palavras \"andando\" e \"atrasado\".",
       "alternativas": [
         "duplo sentido",

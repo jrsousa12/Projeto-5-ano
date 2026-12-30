@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 8eee031 -->
+<!-- ultimo-commit: 8a33ca4 -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -30,6 +30,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `8eee031` Teste do simulado: Português passou de 20 assuntos
 - 📥 Importado do Gemini: lp-saeb-d12-conectivos (20 questões; 1 conserto(s) automático(s))
 - 📥 Importado do Gemini: lp-saeb-d13-humor (20 questões; 1 conserto(s) automático(s))
+- ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-14.md (leitura D12 e D13) e enviar a resposta; depois D14/D15 e os assuntos com figura (o ciclo.js gera os lotes) — D12 e D13 importados; alternativas inventadas, textos e um gabarito impreciso corrigidos
+- 📦 `8a33ca4` Importa lp-saeb-d12-conectivos, lp-saeb-d13-humor (aguarda aprovação)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

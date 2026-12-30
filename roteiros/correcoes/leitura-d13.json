@@ -1,0 +1,110 @@
+[
+ {
+  "id": "lp-saeb-d13-humor-q02",
+  "alternativas": [
+   "Pelo duplo sentido de cortar.",
+   "Pelo tamanho da tesoura.",
+   "Por causa da pergunta feita pela professora.",
+   "Por ser uma aula de português naquela manhã."
+  ],
+  "porque": [
+   "A tesoura enorme chama a atenção, mas o riso vem do motivo que Lucas dá para trazê-la.",
+   "A pergunta da professora só abre a conversa para a resposta divertida.",
+   "Ser aula de português faz parte do cenário normal."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q03",
+  "trocarCerta": true,
+  "alternativas": [
+   "Ela chama de seco um dia de temporal.",
+   "Era um domingo tranquilo.",
+   "As toalhas foram estendidas no gramado verde.",
+   "Todo mundo correu rápido para o quiosque."
+  ],
+  "porque": [
+   "Ser domingo é apenas um dado comum do cenário, sem ironia.",
+   "Estender toalhas aconteceu antes de a chuva começar.",
+   "Correr para o quiosque é a ação prática, mas a ironia está no comentário de Clara."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q08",
+  "enunciado": "Ao chamar Mingau de \"organizado\" diante da bagunça, Beatriz fez ___.",
+  "trocarCerta": true,
+  "alternativas": [
+   "uma ironia sobre a bagunça",
+   "um elogio sincero",
+   "um pedido de ajuda",
+   "um aviso sobre o vaso derrubado"
+  ],
+  "porque": [
+   "A palavra é de elogio, mas a sala está toda bagunçada: ela não fala a sério.",
+   "Beatriz não pede nada a ninguém; ela suspira, comenta e ri.",
+   "Ela viu o vaso no chão, mas a fala é sobre o jeito do gato, não um alerta."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q10",
+  "alternativas": [
+   "O duplo sentido de impressão.",
+   "Os livros coloridos.",
+   "A conversa entre duas amigas na biblioteca.",
+   "A resposta dizendo que não fazia ideia."
+  ],
+  "porque": [
+   "Os livros só mostram o que as amigas faziam enquanto riam.",
+   "Conversar na biblioteca é o cenário; sem o jogo de palavras, não haveria graça.",
+   "Dizer \"não faço ideia\" só abre espaço para a piada final."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q12",
+  "alternativas": [
+   "Elogiarem uma música que só tinha um coax.",
+   "O sapo gostar de cantar.",
+   "O sapo treinar durante uma semana bem longa.",
+   "O sapo cantar em cima da mangueira."
+  ],
+  "porque": [
+   "Gostar de cantar é apenas o desejo inicial do personagem.",
+   "Treinar a semana inteira mostra esforço, preparando o contraste final.",
+   "A mangueira é o lugar do treino, na primeira estrofe; a pergunta é sobre o final."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q13",
+  "explicacao": "A surpresa vem da desculpa de Júlio: ele brinca com a expressão \"comer com os olhos\", que significa olhar a comida com vontade."
+ },
+ {
+  "id": "lp-saeb-d13-humor-q18",
+  "explicacao": "O irmão disse que acordou cedo, mas dormiu até o meio-dia. A desculpa de economizar a lâmpada é tão absurda que faz rir.",
+  "trocarCerta": true,
+  "alternativas": [
+   "A desculpa absurda para dormir mais.",
+   "A conversa no ponto.",
+   "O desejo inicial de economizar energia em casa.",
+   "A pergunta feita pela amiga na segunda fala."
+  ],
+  "porque": [
+   "Estar no ponto de ônibus é só o lugar da conversa.",
+   "Economizar energia é uma atitude comum e séria fora da piada.",
+   "A pergunta da amiga serve apenas para levar à resposta inesperada."
+  ]
+ },
+ {
+  "id": "lp-saeb-d13-humor-q19",
+  "trocarCerta": true,
+  "alternativas": [
+   "A ironia de chamar o bolo de macio.",
+   "Fazer bolo na cozinha.",
+   "Usar uma colher durante o preparo da receita.",
+   "Cortar uma fatia depois que o bolo ficou pronto."
+  ],
+  "porque": [
+   "Cozinhar na casa da tia é apenas o cenário normal da narrativa.",
+   "Usar colher é algo comum na cozinha e não cria humor sozinho.",
+   "Cortar fatia só prepara a revelação de que o bolo estava duro."
+  ]
+ }
+]
