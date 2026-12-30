@@ -12,7 +12,7 @@
 - ✅ Nenhuma pista que entregue a resposta.
 
 ## 🎓 Especialista (fatos, gabarito × explicação, escrita)
-- ⚠️ `ma-saeb-d1-mapas-q03` (risco 25): dica entrega a resposta: a dica já traz a resposta "Norte"
+- ✅ Nada importante encontrado.
 
 ## O que vou aprender
 - Vou aprender a encontrar a coluna e a linha de qualquer lugar em um mapa quadriculado.
@@ -76,7 +76,6 @@ De acordo com o mapa, que lugar fica na casa E2?
 - ✅ Parque
 - ◻️ Casa — _A Casa está localizada na coluna C e na linha 1 (C1)._
 - ◻️ Mercado — _O Mercado fica na parte de baixo à esquerda, na coordenada B4._
-- ◻️ Escola — _Não existe Escola desenhada nesse mapa._
 - **Gabarito:** Parque
 - **Explicação:** Na coluna E e na linha 2 aparece o símbolo do Parque.
 - **Dica:** Encontre primeiro a última coluna à direita (E) e desça até a linha 2.
@@ -86,21 +85,21 @@ De acordo com o mapa, que lugar fica na casa E2?
 >
 > 📚 Livraria em C3 · 🍦 Sorveteria em C1 · 💊 Farmácia em E3
 
-Olhando para a Livraria em C3, em que direção está a Sorveteria?
+Observe o mapa. Para quem está na Livraria, em que direção fica a Sorveteria?
 - ✅ Norte
 - ◻️ Sul — _Ir para o sul seria descer para as linhas 4 ou 5, mas a Sorveteria está na linha 1._
 - ◻️ Leste — _Ir para o leste levaria à Farmácia, na coluna E._
 - ◻️ Oeste — _Ir para o oeste levaria para as colunas A ou B, à esquerda da Livraria._
 - **Gabarito:** Norte
 - **Explicação:** A Sorveteria está na mesma coluna C, mas acima da Livraria (linha 1), portanto ao norte.
-- **Dica:** Lembre que o norte fica na parte de cima do mapa.
+- **Dica:** A linha 1 fica no alto do mapa: a Sorveteria está acima ou abaixo da Livraria?
 
 ### 4. Múltipla escolha · nível 1 · EF05MA14 · `ma-saeb-d1-mapas-q04`
 > 🖼️ Mapa em quadrados, com colunas de A a E e linhas de 1 a 4. O norte fica em cima. Lugares: Cinema, Museu, Feira.
 >
 > 🎬 Cinema em B2 · 🏛️ Museu em D2 · 🍎 Feira em B4
 
-Comparando com o Cinema (B2), qual direção aponta para o Museu?
+Observe o mapa. Para quem está no Cinema, em que direção fica o Museu?
 - ✅ Leste
 - ◻️ Oeste — _Oeste é para a esquerda (coluna A), mas o Museu está à direita na coluna D._
 - ◻️ Norte — _Norte fica para cima (linha 1), fora da posição do Museu._
@@ -114,11 +113,10 @@ Comparando com o Cinema (B2), qual direção aponta para o Museu?
 >
 > 🏦 Banco em D3 · 📮 Correio em A3 · 🏥 Hospital em D1
 
-Qual lugar está localizado ao sul do Hospital (D1)?
+Observe o mapa. Qual lugar está localizado ao sul do Hospital?
 - ✅ Banco
-- ◻️ Correio — _O Correio está na mesma linha do Banco, mas bem à esquerda na coluna A._
-- ◻️ Hospital — _O Hospital é o ponto de partida na linha 1, não está ao sul de si mesmo._
-- ◻️ Padaria — _A Padaria não aparece nesse mapa._
+- ◻️ Correio — _O Correio está na mesma linha do Banco, mas bem à esquerda, na coluna A._
+- ◻️ Nenhum lugar — _Quem respondeu isso olhou para cima do Hospital; o sul fica para baixo, e lá está o Banco._
 - **Gabarito:** Banco
 - **Explicação:** Descendo duas casas a partir de D1 na mesma coluna D, chegamos ao Banco em D3.
 - **Dica:** Procure um lugar na mesma coluna do Hospital, mas em uma linha abaixo.
@@ -137,9 +135,9 @@ No mapa, a Praia está localizada a oeste do Clube.
 >
 > 📖 Biblioteca em C4 · 🏀 Quadra em C2
 
-A Biblioteca fica na coordenada C4, ao sul da Quadra.
+No mapa, a Biblioteca fica ao sul da Quadra.
 - **Gabarito:** Verdadeiro
-- **Explicação:** Correto. C4 está na coluna C e duas casas abaixo de C2, então fica ao sul da Quadra.
+- **Explicação:** Correto. A Biblioteca (C4) está na mesma coluna da Quadra (C2), duas casas abaixo, então fica ao sul.
 
 ### 8. Múltipla escolha · nível 1 · EF05MA15 · `ma-saeb-d1-mapas-q08`
 > 🖼️ Mapa em quadrados, com colunas de A a F e linhas de 1 a 4. O norte fica em cima. Lugares: Casa, Escola. Há um caminho desenhado.
@@ -180,11 +178,10 @@ Observe o caminho da Escola até a Praça. Qual é o total de passos dados?
 >
 > caminho: B4 → C4 → D4 → E4 → E3 → E2
 
-Ao sair da Casa andando para o leste até E4, para qual lado a pessoa vira para subir até a Padaria?
+A pessoa sai da Casa e segue o caminho marcado. Para que lado ela vira na única curva?
 - ✅ Para a esquerda
-- ◻️ Para a direita — _Quem anda para o leste (direita da tela) e vira à direita desceria para o sul, não subiria._
-- ◻️ Para trás — _Virar para trás seria voltar para o oeste em direção à Casa._
-- ◻️ Para o sul — _O sul fica na parte de baixo do mapa, longe da Padaria em E2._
+- ◻️ Para a direita — _Quem anda para o leste e vira à direita desce para o sul, mas o caminho sobe para o norte._
+- ◻️ Ela não vira — _O caminho faz uma curva em E4: antes ia para o leste e depois sobe para o norte._
 - **Gabarito:** Para a esquerda
 - **Explicação:** Caminhando voltada para o leste, o norte fica à esquerda da pessoa.
 - **Dica:** Imagine que você está andando da esquerda para a direita na tela.
@@ -206,15 +203,14 @@ Quantas casas o caminho anda para o sul e quantas anda para o leste?
 - **Dica:** Conte primeiro as casas da descida na coluna A.
 
 ### 12. Múltipla escolha · nível 2 · EF05MA14 · `ma-saeb-d1-mapas-q12`
-> 🖼️ Mapa em quadrados, com colunas de A a F e linhas de 1 a 5. O norte fica em cima. Lugares: Sorveteria, Banca, Igreja, Feira.
+> 🖼️ Mapa em quadrados, com colunas de A a F e linhas de 1 a 5. O norte fica em cima. Lugares: Sorveteria, Banca, Escola, Feira.
 >
-> 🍦 Sorveteria em C2 · 📰 Banca em F2 · 🏫 Igreja em C5 · 🍎 Feira em A2
+> 🍦 Sorveteria em C2 · 📰 Banca em F2 · 🏫 Escola em C5 · 🍎 Feira em A2
 
-Qual lugar fica exatamente 3 casas a leste da Sorveteria (C2)?
+Qual lugar fica exatamente 3 casas a leste da Sorveteria?
 - ✅ Banca
 - ◻️ Feira — _A Feira (A2) fica 2 casas a oeste da Sorveteria._
-- ◻️ Igreja — _A Igreja (C5) fica 3 casas ao sul, na mesma coluna C._
-- ◻️ Praça — _Não existe Praça desenhada nesse mapa._
+- ◻️ Escola — _A Escola (C5) fica 3 casas ao sul, na mesma coluna C._
 - **Gabarito:** Banca
 - **Explicação:** De C2 andando 3 colunas para a direita: D2 (1), E2 (2) e F2 (3), onde está a Banca.
 - **Dica:** Avance 3 letras a partir da coluna C mantendo a linha 2.
@@ -242,9 +238,9 @@ Para ir do Parque até a Loja pelo caminho marcado, a pessoa anda 2 casas para o
 >
 > caminho: B1 → B2 → B3 → C3 → D3
 
-Quem sai de B1 indo para o sul até B3 e vai para D3 vira para a esquerda em B3.
+Quem segue o caminho marcado do Início até o Fim vira para a esquerda na curva.
 - **Gabarito:** Verdadeiro
-- **Explicação:** Correto. Caminhando olhando para o sul (para baixo na tela), o lado leste (coluna C e D) fica à esquerda.
+- **Explicação:** Correto. A pessoa desce olhando para o sul até B3; nessa posição, o leste (colunas C e D) fica à esquerda dela.
 
 ### 15. Completar · nível 2 · EF05MA14 · `ma-saeb-d1-mapas-q15`
 > 🖼️ Mapa em quadrados, com colunas de A a F e linhas de 1 a 5. O norte fica em cima. Lugares: Correio, Escola.
@@ -267,7 +263,7 @@ No mapa, o Correio está localizado na casa ___.
 >
 > caminho: A4 → B4 → C4 → D4
 
-O caminho de A4 até D4 tem 4 passos para o leste.
+O caminho da Casa até a Escola tem 4 passos para o leste.
 - **Gabarito:** Falso
 - **Explicação:** Falso. Contando apenas os deslocamentos (A4→B4, B4→C4, C4→D4), são 3 passos para o leste.
 
@@ -292,7 +288,7 @@ Quantas mudanças de direção (curvas) o caminho faz da Casa até o Parque?
 >
 > 🏫 Escola em B2 · 🛒 Mercado em E2 · 🌳 Praça em B5
 
-Para formar um quadrado no mapa usando Escola (B2), Mercado (E2) e Praça (B5), em que casa deve ficar o 4º lugar?
+A Escola, o Mercado e a Praça são três cantos de um quadrado. Em que casa fica o 4º canto?
 - ✅ E5
 - ◻️ D5 — _D5 formaria um lado menor embaixo (de B até D), e não um quadrado._
 - ◻️ E4 — _E4 deixaria o lado direito mais curto (de 2 até 4)._
@@ -306,14 +302,14 @@ Para formar um quadrado no mapa usando Escola (B2), Mercado (E2) e Praça (B5), 
 >
 > 🏛️ Museu em D3 · 🚉 Estação em B5
 
-Uma turista está no Museu (D3) e anda 2 casas a oeste e 2 ao sul. Onde ela chega?
-- ✅ Na Estação (B5)
-- ◻️ Em F5 (leste) — _F5 fica 2 casas a leste (para a direita), não a oeste._
-- ◻️ Em B1 (norte) — _B1 fica 2 casas ao norte (para cima), não ao sul._
-- ◻️ Em C4 — _C4 resulta de andar só 1 casa a oeste e 1 ao sul._
-- **Gabarito:** Na Estação (B5)
-- **Explicação:** De D3, andar 2 a oeste leva a B3; depois, andar 2 ao sul leva a B5 (Estação).
-- **Dica:** Diminua duas letras de D e some dois ao número 3.
+Uma turista está no Museu e anda 2 casas a oeste e 2 casas ao sul. Em que casa ela chega?
+- ✅ B5
+- ◻️ F5 — _F5 fica 2 casas a leste (para a direita), não a oeste._
+- ◻️ B1 — _B1 fica 2 casas ao norte (para cima), não ao sul._
+- ◻️ C4 — _C4 resulta de andar só 1 casa a oeste e 1 ao sul._
+- **Gabarito:** B5
+- **Explicação:** Do Museu (D3), andar 2 a oeste leva a B3; depois, andar 2 ao sul leva a B5, onde está a Estação.
+- **Dica:** Oeste é para a esquerda e sul é para baixo.
 
 ### 20. Múltipla escolha · nível 3 · EF05MA15 · `ma-saeb-d1-mapas-q20`
 > 🖼️ Mapa em quadrados, com colunas de A a F e linhas de 1 a 6. O norte fica em cima. Lugares: Padaria, Cinema. Há um caminho desenhado.
@@ -322,14 +318,14 @@ Uma turista está no Museu (D3) e anda 2 casas a oeste e 2 ao sul. Onde ela cheg
 >
 > caminho: E5 → D5 → C5 → B5 → B4 → B3 → B2
 
-Saindo da Padaria (E5) pelo caminho marcado, quantos passos são dados e para que lado vira em B5?
+Quem sai da Padaria pelo caminho marcado dá quantos passos e vira para que lado na curva?
 - ✅ 6 passos; vira para a direita
 - ◻️ 6 passos; vira para a esquerda — _Olhando para o oeste (esquerda da tela), o norte fica à direita da pessoa._
 - ◻️ 7 passos; vira para a direita — _7 passos incluem a casa de saída (E5) na contagem._
-- ◻️ 5 passos; vira para cima — _O trajeto tem 3 passos para oeste e 3 para norte, totalizando 6._
+- ◻️ 5 passos; vira para a esquerda — _O trajeto tem 3 passos para oeste e 3 para norte, totalizando 6._
 - **Gabarito:** 6 passos; vira para a direita
 - **Explicação:** São 3 passos a oeste (E5→B5) e 3 ao norte (B5→B2), somando 6; andando para oeste, virar para cima é virar à direita.
-- **Dica:** Imagine você olhando para a esquerda na linha 5 ao chegar em B5.
+- **Dica:** Imagine que você caminha para o oeste e chega à curva: de que lado fica o norte?
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-saeb-d1-mapas`

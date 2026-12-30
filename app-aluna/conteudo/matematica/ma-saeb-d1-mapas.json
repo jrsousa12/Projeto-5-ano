@@ -149,13 +149,11 @@
       "alternativas": [
         "Parque",
         "Casa",
-        "Mercado",
-        "Escola"
+        "Mercado"
       ],
       "porque": [
         "A Casa está localizada na coluna C e na linha 1 (C1).",
-        "O Mercado fica na parte de baixo à esquerda, na coordenada B4.",
-        "Não existe Escola desenhada nesse mapa."
+        "O Mercado fica na parte de baixo à esquerda, na coordenada B4."
       ],
       "explicacao": "Na coluna E e na linha 2 aparece o símbolo do Parque.",
       "dica": "Encontre primeiro a última coluna à direita (E) e desça até a linha 2."
@@ -187,7 +185,7 @@
           }
         ]
       },
-      "enunciado": "Olhando para a Livraria em C3, em que direção está a Sorveteria?",
+      "enunciado": "Observe o mapa. Para quem está na Livraria, em que direção fica a Sorveteria?",
       "alternativas": [
         "Norte",
         "Sul",
@@ -200,7 +198,7 @@
         "Ir para o oeste levaria para as colunas A ou B, à esquerda da Livraria."
       ],
       "explicacao": "A Sorveteria está na mesma coluna C, mas acima da Livraria (linha 1), portanto ao norte.",
-      "dica": "Lembre que o norte fica na parte de cima do mapa."
+      "dica": "A linha 1 fica no alto do mapa: a Sorveteria está acima ou abaixo da Livraria?"
     },
     {
       "id": "ma-saeb-d1-mapas-q04",
@@ -229,7 +227,7 @@
           }
         ]
       },
-      "enunciado": "Comparando com o Cinema (B2), qual direção aponta para o Museu?",
+      "enunciado": "Observe o mapa. Para quem está no Cinema, em que direção fica o Museu?",
       "alternativas": [
         "Leste",
         "Oeste",
@@ -271,17 +269,15 @@
           }
         ]
       },
-      "enunciado": "Qual lugar está localizado ao sul do Hospital (D1)?",
+      "enunciado": "Observe o mapa. Qual lugar está localizado ao sul do Hospital?",
       "alternativas": [
         "Banco",
         "Correio",
-        "Hospital",
-        "Padaria"
+        "Nenhum lugar"
       ],
       "porque": [
-        "O Correio está na mesma linha do Banco, mas bem à esquerda na coluna A.",
-        "O Hospital é o ponto de partida na linha 1, não está ao sul de si mesmo.",
-        "A Padaria não aparece nesse mapa."
+        "O Correio está na mesma linha do Banco, mas bem à esquerda, na coluna A.",
+        "Quem respondeu isso olhou para cima do Hospital; o sul fica para baixo, e lá está o Banco."
       ],
       "explicacao": "Descendo duas casas a partir de D1 na mesma coluna D, chegamos ao Banco em D3.",
       "dica": "Procure um lugar na mesma coluna do Hospital, mas em uma linha abaixo."
@@ -334,9 +330,9 @@
           }
         ]
       },
-      "afirmacao": "A Biblioteca fica na coordenada C4, ao sul da Quadra.",
+      "afirmacao": "No mapa, a Biblioteca fica ao sul da Quadra.",
       "resposta": true,
-      "explicacao": "Correto. C4 está na coluna C e duas casas abaixo de C2, então fica ao sul da Quadra."
+      "explicacao": "Correto. A Biblioteca (C4) está na mesma coluna da Quadra (C2), duas casas abaixo, então fica ao sul."
     },
     {
       "id": "ma-saeb-d1-mapas-q08",
@@ -457,17 +453,15 @@
           "E2"
         ]
       },
-      "enunciado": "Ao sair da Casa andando para o leste até E4, para qual lado a pessoa vira para subir até a Padaria?",
+      "enunciado": "A pessoa sai da Casa e segue o caminho marcado. Para que lado ela vira na única curva?",
       "alternativas": [
         "Para a esquerda",
         "Para a direita",
-        "Para trás",
-        "Para o sul"
+        "Ela não vira"
       ],
       "porque": [
-        "Quem anda para o leste (direita da tela) e vira à direita desceria para o sul, não subiria.",
-        "Virar para trás seria voltar para o oeste em direção à Casa.",
-        "O sul fica na parte de baixo do mapa, longe da Padaria em E2."
+        "Quem anda para o leste e vira à direita desce para o sul, mas o caminho sobe para o norte.",
+        "O caminho faz uma curva em E4: antes ia para o leste e depois sobe para o norte."
       ],
       "explicacao": "Caminhando voltada para o leste, o norte fica à esquerda da pessoa.",
       "dica": "Imagine que você está andando da esquerda para a direita na tela."
@@ -538,7 +532,7 @@
             "em": "F2"
           },
           {
-            "nome": "Igreja",
+            "nome": "Escola",
             "icone": "🏫",
             "em": "C5"
           },
@@ -549,17 +543,15 @@
           }
         ]
       },
-      "enunciado": "Qual lugar fica exatamente 3 casas a leste da Sorveteria (C2)?",
+      "enunciado": "Qual lugar fica exatamente 3 casas a leste da Sorveteria?",
       "alternativas": [
         "Banca",
         "Feira",
-        "Igreja",
-        "Praça"
+        "Escola"
       ],
       "porque": [
         "A Feira (A2) fica 2 casas a oeste da Sorveteria.",
-        "A Igreja (C5) fica 3 casas ao sul, na mesma coluna C.",
-        "Não existe Praça desenhada nesse mapa."
+        "A Escola (C5) fica 3 casas ao sul, na mesma coluna C."
       ],
       "explicacao": "De C2 andando 3 colunas para a direita: D2 (1), E2 (2) e F2 (3), onde está a Banca.",
       "dica": "Avance 3 letras a partir da coluna C mantendo a linha 2."
@@ -635,9 +627,9 @@
           "D3"
         ]
       },
-      "afirmacao": "Quem sai de B1 indo para o sul até B3 e vai para D3 vira para a esquerda em B3.",
+      "afirmacao": "Quem segue o caminho marcado do Início até o Fim vira para a esquerda na curva.",
       "resposta": true,
-      "explicacao": "Correto. Caminhando olhando para o sul (para baixo na tela), o lado leste (coluna C e D) fica à esquerda."
+      "explicacao": "Correto. A pessoa desce olhando para o sul até B3; nessa posição, o leste (colunas C e D) fica à esquerda dela."
     },
     {
       "id": "ma-saeb-d1-mapas-q15",
@@ -704,7 +696,7 @@
           "D4"
         ]
       },
-      "afirmacao": "O caminho de A4 até D4 tem 4 passos para o leste.",
+      "afirmacao": "O caminho da Casa até a Escola tem 4 passos para o leste.",
       "resposta": false,
       "explicacao": "Falso. Contando apenas os deslocamentos (A4→B4, B4→C4, C4→D4), são 3 passos para o leste."
     },
@@ -784,7 +776,7 @@
           }
         ]
       },
-      "enunciado": "Para formar um quadrado no mapa usando Escola (B2), Mercado (E2) e Praça (B5), em que casa deve ficar o 4º lugar?",
+      "enunciado": "A Escola, o Mercado e a Praça são três cantos de um quadrado. Em que casa fica o 4º canto?",
       "alternativas": [
         "E5",
         "D5",
@@ -821,20 +813,20 @@
           }
         ]
       },
-      "enunciado": "Uma turista está no Museu (D3) e anda 2 casas a oeste e 2 ao sul. Onde ela chega?",
+      "enunciado": "Uma turista está no Museu e anda 2 casas a oeste e 2 casas ao sul. Em que casa ela chega?",
       "alternativas": [
-        "Na Estação (B5)",
-        "Em F5 (leste)",
-        "Em B1 (norte)",
-        "Em C4"
+        "B5",
+        "F5",
+        "B1",
+        "C4"
       ],
       "porque": [
         "F5 fica 2 casas a leste (para a direita), não a oeste.",
         "B1 fica 2 casas ao norte (para cima), não ao sul.",
         "C4 resulta de andar só 1 casa a oeste e 1 ao sul."
       ],
-      "explicacao": "De D3, andar 2 a oeste leva a B3; depois, andar 2 ao sul leva a B5 (Estação).",
-      "dica": "Diminua duas letras de D e some dois ao número 3."
+      "explicacao": "Do Museu (D3), andar 2 a oeste leva a B3; depois, andar 2 ao sul leva a B5, onde está a Estação.",
+      "dica": "Oeste é para a esquerda e sul é para baixo."
     },
     {
       "id": "ma-saeb-d1-mapas-q20",
@@ -867,12 +859,12 @@
           "B2"
         ]
       },
-      "enunciado": "Saindo da Padaria (E5) pelo caminho marcado, quantos passos são dados e para que lado vira em B5?",
+      "enunciado": "Quem sai da Padaria pelo caminho marcado dá quantos passos e vira para que lado na curva?",
       "alternativas": [
         "6 passos; vira para a direita",
         "6 passos; vira para a esquerda",
         "7 passos; vira para a direita",
-        "5 passos; vira para cima"
+        "5 passos; vira para a esquerda"
       ],
       "porque": [
         "Olhando para o oeste (esquerda da tela), o norte fica à direita da pessoa.",
@@ -880,7 +872,7 @@
         "O trajeto tem 3 passos para oeste e 3 para norte, totalizando 6."
       ],
       "explicacao": "São 3 passos a oeste (E5→B5) e 3 ao norte (B5→B2), somando 6; andando para oeste, virar para cima é virar à direita.",
-      "dica": "Imagine você olhando para a esquerda na linha 5 ao chegar em B5."
+      "dica": "Imagine que você caminha para o oeste e chega à curva: de que lado fica o norte?"
     }
   ]
 }

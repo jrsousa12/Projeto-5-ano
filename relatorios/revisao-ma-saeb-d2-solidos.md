@@ -9,7 +9,7 @@
 - ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
 
 ## 🦉 Fácil de chutar? (motor de teoria)
-- ⚠️ `ma-saeb-d2-solidos-q12`: certa bem mais longa que as erradas (certa 48 letras × erradas 26)
+- ✅ Nenhuma pista que entregue a resposta.
 
 ## 🎓 Especialista (fatos, gabarito × explicação, escrita)
 - ⚠️ `ma-saeb-d2-solidos-q05` (risco 35): explicação fala da alternativa errada: a explicação fala de "4 vértices" (errada) e não fala de "5 vértices" (certa)
@@ -147,11 +147,11 @@ O sólido A possui todas as 6 faces com forma de triângulo.
 >
 > A = plan-cone
 
-A planificação A tem um círculo e uma parte arredondada em forma de leque. Qual sólido ela forma?
+Observe a planificação A. Qual sólido ela forma?
 - ✅ Cone
 - ◻️ Cilindro — _O cilindro tem dois círculos e um retângulo._
-- ◻️ Esfera — _A esfera não pode ser planificada com um círculo e um leque._
-- ◻️ Pirâmide triangular — _A pirâmide triangular é formada somente por triângulos retos._
+- ◻️ Esfera — _A esfera não pode ser aberta em um molde no papel._
+- ◻️ Pirâmide triangular — _A pirâmide triangular é formada somente por triângulos._
 - **Gabarito:** Cone
 - **Explicação:** A base circular com o lado em forma de leque fecha um cone, parecido com um chapéu de festa.
 - **Dica:** Pense em um chapéu de aniversário aberto sobre a mesa.
@@ -179,7 +179,7 @@ Observe o sólido A. Quantas arestas (linhas de encontro entre faces) ele possui
 - ✅ 12 arestas
 - ◻️ 8 arestas — _8 é o número de vértices (cantinhos) do bloco._
 - ◻️ 6 arestas — _6 é o número de faces planas do bloco._
-- ◻️ 10 arestas — _Contar 10 arestas deixa de fora dois lados da base ou do topo._
+- ◻️ 10 arestas — _Quem contou 10 esqueceu duas linhas, talvez as que ficam atrás._
 - **Gabarito:** 12 arestas
 - **Explicação:** O bloco retangular tem 4 arestas em cima, 4 arestas embaixo e 4 arestas em pé: 4 + 4 + 4 = 12.
 - **Dica:** Conte as linhas do teto, do chão e as paredes verticais.
@@ -204,11 +204,11 @@ Ao dobrar a planificação A, que tipo de sólido será montado?
 > A = prisma-triangular · B = piramide-triangular
 
 Comparando os sólidos A e B, qual característica aparece somente no sólido A?
-- ✅ Tem 3 faces retangulares e 2 bases triangulares.
-- ◻️ Tem 4 faces em forma de triângulo. — _Ter todas as faces triangulares é característica da pirâmide triangular (B)._
-- ◻️ Tem uma única ponta no alto. — _A única ponta no topo (ápice) caracteriza a pirâmide (B)._
-- ◻️ Consegue rolar. — _Tanto A quanto B são poliedros; nenhum deles rola._
-- **Gabarito:** Tem 3 faces retangulares e 2 bases triangulares.
+- ✅ Tem faces retangulares.
+- ◻️ Tem só faces triangulares. — _Ter só faces triangulares é uma marca da pirâmide triangular (B)._
+- ◻️ Tem uma única ponta no alto. — _Quem tem uma única ponta no alto é a pirâmide (B)._
+- ◻️ Rola em cima da mesa. — _Nenhum dos dois rola, porque todas as faces deles são planas._
+- **Gabarito:** Tem faces retangulares.
 - **Explicação:** O prisma triangular (A) tem duas bases triangulares e três lados retangulares; a pirâmide (B) tem 4 triângulos.
 - **Dica:** Compare o formato das faces laterais dos dois sólidos.
 
@@ -254,7 +254,7 @@ Ao montar a planificação A, as faces se fecham formando um ___.
 >
 > A = plan-piramide-triangular
 
-A planificação A tem 4 triângulos e serve para montar um cubo.
+A planificação A serve para montar um cubo.
 - **Gabarito:** Falso
 - **Explicação:** Falso. Quatro triângulos fecham uma pirâmide triangular; para montar um cubo são necessários 6 quadrados.
 
@@ -312,7 +312,7 @@ Qual diferença separa o sólido B dos sólidos A e C ao apoiar cada um em uma m
 - ◻️ O sólido B é um poliedro. — _Todos os três são corpos redondos porque têm superfícies arredondadas._
 - **Gabarito:** O sólido B tem duas bases planas circulares.
 - **Explicação:** O cilindro (B) tem duas bases planas circulares; o cone (A) tem uma, e a esfera (C) não tem nenhuma.
-- **Dica:** Conte quantas faces circulares planas cada sólido consegue apoiar na mesa.
+- **Dica:** Conte quantas partes planas cada sólido tem.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-saeb-d2-solidos`

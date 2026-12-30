@@ -286,7 +286,7 @@
           }
         ]
       },
-      "enunciado": "A planificação A tem um círculo e uma parte arredondada em forma de leque. Qual sólido ela forma?",
+      "enunciado": "Observe a planificação A. Qual sólido ela forma?",
       "alternativas": [
         "Cone",
         "Cilindro",
@@ -295,8 +295,8 @@
       ],
       "porque": [
         "O cilindro tem dois círculos e um retângulo.",
-        "A esfera não pode ser planificada com um círculo e um leque.",
-        "A pirâmide triangular é formada somente por triângulos retos."
+        "A esfera não pode ser aberta em um molde no papel.",
+        "A pirâmide triangular é formada somente por triângulos."
       ],
       "explicacao": "A base circular com o lado em forma de leque fecha um cone, parecido com um chapéu de festa.",
       "dica": "Pense em um chapéu de aniversário aberto sobre a mesa."
@@ -354,7 +354,7 @@
       "porque": [
         "8 é o número de vértices (cantinhos) do bloco.",
         "6 é o número de faces planas do bloco.",
-        "Contar 10 arestas deixa de fora dois lados da base ou do topo."
+        "Quem contou 10 esqueceu duas linhas, talvez as que ficam atrás."
       ],
       "explicacao": "O bloco retangular tem 4 arestas em cima, 4 arestas embaixo e 4 arestas em pé: 4 + 4 + 4 = 12.",
       "dica": "Conte as linhas do teto, do chão e as paredes verticais."
@@ -408,15 +408,15 @@
       },
       "enunciado": "Comparando os sólidos A e B, qual característica aparece somente no sólido A?",
       "alternativas": [
-        "Tem 3 faces retangulares e 2 bases triangulares.",
-        "Tem 4 faces em forma de triângulo.",
+        "Tem faces retangulares.",
+        "Tem só faces triangulares.",
         "Tem uma única ponta no alto.",
-        "Consegue rolar."
+        "Rola em cima da mesa."
       ],
       "porque": [
-        "Ter todas as faces triangulares é característica da pirâmide triangular (B).",
-        "A única ponta no topo (ápice) caracteriza a pirâmide (B).",
-        "Tanto A quanto B são poliedros; nenhum deles rola."
+        "Ter só faces triangulares é uma marca da pirâmide triangular (B).",
+        "Quem tem uma única ponta no alto é a pirâmide (B).",
+        "Nenhum dos dois rola, porque todas as faces deles são planas."
       ],
       "explicacao": "O prisma triangular (A) tem duas bases triangulares e três lados retangulares; a pirâmide (B) tem 4 triângulos.",
       "dica": "Compare o formato das faces laterais dos dois sólidos."
@@ -515,7 +515,7 @@
           }
         ]
       },
-      "afirmacao": "A planificação A tem 4 triângulos e serve para montar um cubo.",
+      "afirmacao": "A planificação A serve para montar um cubo.",
       "resposta": false,
       "explicacao": "Falso. Quatro triângulos fecham uma pirâmide triangular; para montar um cubo são necessários 6 quadrados."
     },
@@ -657,7 +657,7 @@
         "Todos os três são corpos redondos porque têm superfícies arredondadas."
       ],
       "explicacao": "O cilindro (B) tem duas bases planas circulares; o cone (A) tem uma, e a esfera (C) não tem nenhuma.",
-      "dica": "Conte quantas faces circulares planas cada sólido consegue apoiar na mesa."
+      "dica": "Conte quantas partes planas cada sólido tem."
     }
   ]
 }
