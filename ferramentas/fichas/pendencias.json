@@ -2,6 +2,12 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmy9ixoze",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Colar no Gemini o roteiros/lotes/lote-13.md (leitura D9 e D11) e enviar a resposta; depois D12/D13, D14/D15 e os assuntos com figura (o ciclo.js gera os lotes)"
+    },
+    {
       "id": "aprovar-lp-saeb-d7-enredo-lp-saeb-d8-causa",
       "tipo": "revisar",
       "detalhes": [],
@@ -11,12 +17,6 @@
         "lp-saeb-d8-causa"
       ],
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "pmy9fwd4j",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Colar no Gemini o roteiros/lotes/lote-12.md (leitura D7 e D8) e enviar a resposta; depois D9/D11, D12/D13 e D14/D15 (o ciclo.js gera os lotes)"
     },
     {
       "id": "pmy9dqz9n",
@@ -29,6 +29,12 @@
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5)"
+    },
+    {
+      "id": "pmy9ixp05",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Leitura D4 e D6 (já no app): a alternativa certa é a mais curta em 16 de 16 questões; reescrever com o corrigir.js (D3: 10 de 16)"
     }
   ]
 }

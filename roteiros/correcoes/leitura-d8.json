@@ -1,0 +1,224 @@
+[
+ {
+  "id": "lp-saeb-d8-causa-q01",
+  "trocarCerta": true,
+  "alternativas": [
+   "O forno de casa parou de funcionar.",
+   "O suco devia ir à geladeira.",
+   "Ele deixou tudo dentro do pote azul na mesa.",
+   "Marina pediu pão de queijo para o lanche."
+  ],
+  "porque": [
+   "Guardar o suco na geladeira é um pedido para Marina depois do lanche, não o motivo da compra.",
+   "Deixar o pão no pote azul foi o que ele fez depois de comprar, não a causa.",
+   "Quem escreve é o pai, e o bilhete não mostra nenhum pedido de Marina."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q02",
+  "trocarCerta": true,
+  "alternativas": [
+   "As aulas da tarde só vão começar às 14h.",
+   "Os alunos vão limpar o bebedouro na quarta.",
+   "A limpeza geral das caixas acontecerá na sexta.",
+   "As famílias não mandarão garrafinha."
+  ],
+  "porque": [
+   "O aviso não pede para alunos limparem o bebedouro, apenas trazerem garrafinha cheia.",
+   "A limpeza está marcada para quarta-feira, conforme a primeira frase do aviso.",
+   "Pelo contrário, as famílias devem mandar a garrafinha cheia de água de casa."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q03",
+  "trocarCerta": true,
+  "alternativas": [
+   "A chuva fina prevista para todo o sábado.",
+   "O horário da festa, às 15h da tarde.",
+   "O bingo das famílias planejado para o encontro.",
+   "As pessoas levarem um casaquinho leve na bolsa."
+  ],
+  "porque": [
+   "Começar às 15h é apenas o horário marcado, não o motivo de usar a varanda coberta.",
+   "O bingo é uma brincadeira da festa, não a razão de proteger o evento da chuva.",
+   "Levar casaquinho leve é uma orientação causada pelo tempo chuvoso, não a causa."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q04",
+  "trocarCerta": true,
+  "alternativas": [
+   "A massa cresce bem e não afunda no forno.",
+   "As cenouras ficam mais doces dentro do copo.",
+   "O bolo afunda no meio enquanto está no forno.",
+   "Os ovos batem por mais tempo."
+  ],
+  "porque": [
+   "As cenouras já foram batidas no início com ovos e óleo antes do fermento.",
+   "A receita diz justamente o oposto: evita que a massa afunde no meio.",
+   "Os ovos não voltam para o liquidificador depois que o fermento entra."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q05",
+  "trocarCerta": true,
+  "alternativas": [
+   "Os papéis levados pelo vento até os ralos.",
+   "As embalagens coloridas trazidas pelos alunos.",
+   "A colocação de mais lixeiras dentro da escola.",
+   "A limpeza feita depois que o vento parou."
+  ],
+  "porque": [
+   "Ter embalagens não formaria poças se elas não tivessem sido levadas aos ralos.",
+   "O cartaz pede para jogar lixo na lixeira justamente para evitar sujeira e poças.",
+   "O texto não relata limpeza depois do vento, apenas avisa para evitar o lixo solto."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q08",
+  "trocarCerta": true,
+  "alternativas": [
+   "a sala ficou abafada sem o ventilador",
+   "a cantina estava preparando o lanche cedo",
+   "as histórias de hoje falavam sobre árvores",
+   "o pátio tinha menos livros"
+  ],
+  "porque": [
+   "A cantina aparece apenas como ponto de referência para achar o pátio sombreado.",
+   "O aviso não diz qual é o assunto das histórias contadas naquele dia.",
+   "O texto não fala sobre quantidade de livros no pátio."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q09",
+  "alternativas": [
+   "Dezenas de famílias foram ao ginásio.",
+   "As escolas ficaram fechadas durante o sábado.",
+   "O ginásio municipal ficou fechado.",
+   "O próximo semestre começou naquele mesmo dia."
+  ],
+  "porque": [
+   "A notícia não informa que as escolas fecharam no sábado.",
+   "O ginásio recebeu dezenas de famílias naquele sábado; portanto, estava aberto.",
+   "Repetir o evento no próximo semestre é um plano futuro, não algo que começou naquele dia."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q10",
+  "trocarCerta": true,
+  "alternativas": [
+   "Ela pegou no sono antes de o sol se pôr.",
+   "O arco-íris apareceu durante a manhã inteira.",
+   "A garoa caiu antes que o ninho fosse consertado.",
+   "Ela ainda consertava o ninho."
+  ],
+  "porque": [
+   "O texto diz que o arco-íris surgiu logo após a garoa do entardecer, não de manhã.",
+   "Primeiro ela consertou o ninho pela manhã; só no entardecer veio a garoa.",
+   "O ninho foi consertado de manhã; no entardecer a coruja já dormia."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q11",
+  "alternativas": [
+   "Folhas amareladas e terra rachada.",
+   "A viagem de Gabriela para a praia durou mais.",
+   "As margaridas cresceram altas.",
+   "O portão da casa ficou aberto na volta da viagem."
+  ],
+  "porque": [
+   "O esquecimento não mudou a duração da viagem de Gabriela.",
+   "Sem água no calor, as plantas secaram em vez de crescer altas.",
+   "Foi Gabriela quem abriu o portão quando voltou para casa."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q12",
+  "trocarCerta": true,
+  "alternativas": [
+   "Um puxão dado pelo vento muito forte.",
+   "O capim alto atrás da praça.",
+   "O ponto azul que sumiu bem longe no céu.",
+   "A criança soltou a linha de propósito."
+  ],
+  "porque": [
+   "O capim é onde a pipa sumiu depois de escapar, não o motivo de escapar.",
+   "Ver o ponto azul longe foi a consequência de a pipa já ter fugido.",
+   "O poema mostra que a pipa fugiu por causa do tirão do vento forte."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q13",
+  "trocarCerta": true,
+  "alternativas": [
+   "Crescem muitas algas e plantas no fundo.",
+   "O mar fica mais profundo.",
+   "Os pequenos peixes deixam de procurar alimento.",
+   "A iluminação desaparece completamente da água."
+  ],
+  "porque": [
+   "As áreas rasas perto da praia são justamente o oposto das regiões bem profundas.",
+   "Pelo contrário, os peixes aproveitam as algas como alimento nesses lugares.",
+   "É nas regiões profundas que quase não entra luz, não nas áreas rasas."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q14",
+  "trocarCerta": true,
+  "alternativas": [
+   "As ruas estavam com pouco trânsito.",
+   "A avó fez um bolo para o lanche da tarde.",
+   "Nina queria fazer logo o dever.",
+   "O ônibus precisou esperar na avenida larga."
+  ],
+  "porque": [
+   "O bolo foi uma consequência gostosa de ter sobrado tempo, não a causa da chegada cedo.",
+   "Nina não disse que veio correndo para fazer o dever.",
+   "Pelo contrário, o ônibus veio rapidinho porque não havia congestionamento."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q17",
+  "trocarCerta": true,
+  "alternativas": [
+   "Ele se vestiu com pressa e sem luz no quarto.",
+   "Os amigos riram dele no vestiário.",
+   "O irmão mais novo acordou muito cedo na terça.",
+   "A aula de educação física exigia trocar o tênis."
+  ],
+  "porque": [
+   "As risadas foram a consequência final na escola, não o motivo de pegar meias trocadas.",
+   "Beto deixou a luz apagada justamente para evitar acordar o irmão mais novo.",
+   "Tirar o tênis apenas revelou o engano que já tinha acontecido em casa."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q18",
+  "trocarCerta": true,
+  "alternativas": [
+   "A biblioteca recebeu o dobro de visitas.",
+   "A biblioteca fechou o empréstimo de histórias.",
+   "O bairro ganhou uma praça.",
+   "As crianças deixaram de pedir carteirinha nova."
+  ],
+  "porque": [
+   "Pelo contrário, muitas crianças pediram carteirinha para levar livros para casa.",
+   "O texto fala em um cantinho dentro da biblioteca, e não em construir praça nova.",
+   "A notícia afirma justamente que muitas crianças passaram a pedir carteirinha."
+  ]
+ },
+ {
+  "id": "lp-saeb-d8-causa-q20",
+  "alternativas": [
+   "a janela ficar aberta",
+   "o vento soprar durante a manhã inteira",
+   "a criança fechar a janela antes de sair",
+   "a criança brincar com desenhos no chão"
+  ],
+  "porque": [
+   "O poema diz que veio o vento da tarde, não durante a manhã inteira.",
+   "Fechar a janela é o que ela lembra de fazer agora; naquele dia, a janela ficou aberta.",
+   "Os papéis só foram para o chão depois que o vento entrou e os espalhou."
+  ]
+ }
+]

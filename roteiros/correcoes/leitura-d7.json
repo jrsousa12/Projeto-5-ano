@@ -1,0 +1,207 @@
+[
+ {
+  "id": "lp-saeb-d7-enredo-q01",
+  "trocarCerta": true,
+  "alternativas": [
+   "O sanduíche de Luana sumiu da lancheira no recreio.",
+   "Luana levou maçã e sanduíche de queijo na terça.",
+   "Bia dividiu metade do próprio biscoito com Luana.",
+   "As meninas brincaram de elástico no pátio da escola."
+  ],
+  "porque": [
+   "Levar o lanche na terça-feira é a situação inicial, antes de surgir qualquer problema.",
+   "Bia dividir o biscoito é a resolução no final, depois que o problema já aconteceu.",
+   "Brincar de elástico é apenas o que Luana fez antes de descobrir o sumiço do sanduíche."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q02",
+  "trocarCerta": true,
+  "alternativas": [
+   "A ponte era estreita demais para os dois passarem.",
+   "A festa dos bichos acontecia no bosque em tarde de sol.",
+   "A lebre esperou paciente perto do barranco do riacho.",
+   "Os dois animais seguiram juntos depois da travessia."
+  ],
+  "porque": [
+   "A festa em tarde de sol apenas apresenta o cenário inicial da fábula.",
+   "Esperar paciente no barranco foi a atitude usada para resolver o impasse.",
+   "Seguir juntos até a festa é o desfecho tranquilo da história."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q03",
+  "trocarCerta": true,
+  "alternativas": [
+   "Do lado de fora do sítio, junto ao portão.",
+   "Na cozinha da casa deles, perto da mesa.",
+   "Perto das árvores do pomar dentro do sítio.",
+   "Na casa do vizinho seu Antônio, ao lado."
+  ],
+  "porque": [
+   "A mesa da cozinha foi onde o chaveiro ficou esquecido antes da viagem.",
+   "Os irmãos apenas olharam para o pomar pelo lado de fora, sem conseguir entrar.",
+   "Seu Antônio viu a espera e ligou para a vovó, mas o relato não ocorre dentro da casa dele."
+  ],
+  "enunciado": "Onde os irmãos estavam quando perceberam que faltava o chaveiro?",
+  "dica": "Releia a segunda frase do relato."
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q04",
+  "trocarCerta": true,
+  "alternativas": [
+   "A menina que ia comprar um caderno de estrelas.",
+   "A mãe que trouxe o guarda-chuva grande na bolsa.",
+   "Um observador de fora que acompanha a cena.",
+   "A dona da papelaria onde vendem o caderno."
+  ],
+  "porque": [
+   "A mãe é citada em terceira pessoa (\"minha mãe\"), não é quem narra o relato.",
+   "O texto usa \"eu saí\", \"cheguei\" e \"minha sandália\", mostrando que o narrador participa.",
+   "A dona da papelaria não aparece nem fala em nenhum momento do texto."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q08",
+  "alternativas": [
+   "primeira",
+   "terceira",
+   "segunda"
+  ],
+  "porque": [
+   "Em terceira pessoa o texto diria \"ela montou\", mas aqui aparece \"eu e minha prima\".",
+   "A segunda pessoa conversaria diretamente com quem lê, o que não acontece no relato."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q09",
+  "alternativas": [
+   "A professora alcançou a fita com o bambu.",
+   "Sofia preparou uma dança com chapéu de palha.",
+   "A fita vermelha voou até a cortina.",
+   "Sofia pensou em desistir de usar o enfeite."
+  ],
+  "porque": [
+   "Preparar a dança e o chapéu aconteceu antes de surgir qualquer problema.",
+   "A fita voar até a cortina é o conflito, e não a solução.",
+   "Pensar em desistir mostra a reação de Sofia antes de receber ajuda."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q10",
+  "alternativas": [
+   "Ele esqueceu onde guardou as sementes.",
+   "Ele riscava marcas de estrela nos troncos.",
+   "A pica-pau lembrou das marcas nos troncos.",
+   "Téo encontrou seu alimento."
+  ],
+  "porque": [
+   "Riscar marcas em forma de estrela aconteceu antes, quando ele guardava as sementes.",
+   "A ajuda da pica-pau faz parte do caminho para resolver o problema.",
+   "Encontrar o alimento é o desfecho final depois de resolver a dificuldade."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q11",
+  "trocarCerta": true,
+  "alternativas": [
+   "Ele chama a personagem pelo nome, Renato.",
+   "Ele diz que ouviu o apito às quatro e dez.",
+   "Ele explica a história usando eu e meu avô.",
+   "Ele coloca travessão antes de cada fala."
+  ],
+  "porque": [
+   "O texto diz que Renato não ouviu apito às quatro e dez; além disso, isso não marca pessoa verbal.",
+   "A crônica não usa \"eu\" nem \"meu avô\" em nenhum momento.",
+   "Não há nenhum travessão nesse texto."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q12",
+  "trocarCerta": true,
+  "alternativas": [
+   "A estrela caiu do céu e foi parar na lagoa.",
+   "Os peixinhos prateados nadaram em roda na água.",
+   "A estrela voltou a brilhar entre as nuvens.",
+   "Os antigos pescadores contaram essa história."
+  ],
+  "porque": [
+   "Nadar em roda batendo as caudas foi o esforço dos peixinhos para solucionar o problema.",
+   "Voltar às nuvens é a resolução que encerra a narrativa.",
+   "A referência aos antigos pescadores apenas introduz quem conta a lenda."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q13",
+  "alternativas": [
+   "a fala direta da personagem Clara.",
+   "a explicação de como o tio soltou a pipa.",
+   "o resumo final do que aconteceu no campo.",
+   "a descrição da mangueira."
+  ],
+  "porque": [
+   "O tio João só chega no final do texto, muito depois dessa primeira fala.",
+   "A frase não resume o final; ela acontece logo no começo da tentativa.",
+   "A mangueira só aparece na frase seguinte, depois do travessão."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q14",
+  "trocarCerta": true,
+  "alternativas": [
+   "O relógio parou e ninguém viu a hora passar.",
+   "As crianças ensaiaram uma peça de teatro.",
+   "A tia da cantina abriu a porta e avisou a hora.",
+   "Os alunos correram guardando os figurinos no fim."
+  ],
+  "porque": [
+   "Ensaiar a peça é o cenário inicial que já acontecia antes do problema.",
+   "O aviso da tia da cantina foi o que resolveu a situação.",
+   "Guardar os figurinos correndo aconteceu depois do aviso, para sair a tempo."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q17",
+  "trocarCerta": true,
+  "alternativas": [
+   "Lucas levou para casa a mochila da vizinha.",
+   "Lucas abriu a mochila no quarto para o dever.",
+   "Lucas foi com a mãe até a casa ao lado.",
+   "Cada um recuperou seus próprios cadernos no fim."
+  ],
+  "porque": [
+   "Abrir o zíper no quarto é apenas o momento em que ele descobre o problema já criado.",
+   "Caminhar até a casa ao lado já faz parte da tentativa de resolver a troca.",
+   "Recuperar os cadernos é a resolução final que encerra a história."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q18",
+  "trocarCerta": true,
+  "alternativas": [
+   "O passarinho cantou alto e o sol se levantou.",
+   "O sol dormia escondido atrás da montanha alta.",
+   "Os pássaros da mata não conseguiam acordar cedo.",
+   "A história se passa em tempos muito antigos."
+  ],
+  "porque": [
+   "O sol dormir atrás da montanha faz parte do problema inicial da lenda.",
+   "Os pássaros não acordarem cedo é o conflito que exigia uma solução.",
+   "Falar em tempos antigos indica o tempo da narrativa, não a resolução."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q19",
+  "alternativas": [
+   "Primeira pessoa, ao pôr do sol.",
+   "Terceira pessoa, de manhã.",
+   "Primeira pessoa, durante uma madrugada de chuva.",
+   "Terceira pessoa, ao meio-dia na praia vazia."
+  ],
+  "porque": [
+   "O texto usa \"Helena e eu\" e \"encontramos\", mostrando primeira pessoa, e cita o pôr do sol.",
+   "O relato não acontece de madrugada nem fala em chuva em momento algum.",
+   "Não é terceira pessoa nem ocorre ao meio-dia; os dois chegam ao pôr do sol."
+  ]
+ }
+]

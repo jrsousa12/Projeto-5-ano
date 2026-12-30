@@ -22,7 +22,7 @@ Valem mais que as regras gerais quando houver diferença.
 ### Erros que você NÃO pode cometer
 1. Pergunta que dá para responder **sem ler o texto**.
 2. Duas alternativas corretas, ou uma correta que depende de interpretação pessoal.
-3. Alternativa certa **mais longa** ou mais detalhada que as erradas. **Confira uma por uma, contando as letras**: em cada `multipla` e `lacuna`, pelo menos uma alternativa errada tem de ser MAIS COMPRIDA que a certa.
+3. Alternativa certa **mais longa** ou mais detalhada que as erradas. **Confira uma por uma, contando as letras**: em cada `multipla` e `lacuna`, pelo menos uma alternativa errada tem de ser MAIS COMPRIDA que a certa **e pelo menos uma tem de ser MAIS CURTA**. A certa não pode ser sempre a menor: isso também entrega a resposta.
 4. Palavras como "apenas", "somente", "nunca", "sempre" ou "todos" só nas alternativas erradas.
 5. Alternativa certa que **repete as palavras do enunciado** enquanto as erradas não repetem (entrega a resposta). Quando der, escreva a certa com palavras diferentes das do texto.
 6. "Todas as anteriores", "nenhuma das anteriores" ou "as alternativas A e B".

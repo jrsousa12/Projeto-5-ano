@@ -7,6 +7,10 @@ const doisDigitos = (n) => String(n).padStart(2, '0');
 
 export function consertarAssunto(a, correcoes = [], pendencias = []) {
   a.revisada = false;
+  // O título do cartão já sai em destaque: os ** apareceriam na tela.
+  const marcados = (a.cartoes || []).filter((c) => String(c.titulo).includes('**'));
+  marcados.forEach((c) => { c.titulo = c.titulo.replaceAll('**', ''); });
+  if (marcados.length) correcoes.push(`${marcados.length} título(s) de cartão com ** (tirei)`);
   (a.questoes || []).forEach((q, i) => {
     // ids das questões sempre com o id do assunto (q01, q02…).
     if (!String(q.id || '').startsWith(`${a.id}-q`)) {

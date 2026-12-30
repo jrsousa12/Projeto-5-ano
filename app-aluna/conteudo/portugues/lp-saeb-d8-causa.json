@@ -14,7 +14,7 @@
   ],
   "cartoes": [
     {
-      "titulo": "O que é **causa** e **consequência**",
+      "titulo": "O que é causa e consequência",
       "texto": "A **causa** é o motivo que faz alguma coisa acontecer. A **consequência** é o resultado, aquilo que acontece por causa desse motivo. Uma vem para explicar a outra.",
       "exemplo": "Em \"Choveu muito, por isso a rua alagou\": a chuva forte é a causa (o que provocou) e a rua alagada é a consequência (o resultado)."
     },
@@ -29,12 +29,12 @@
       "exemplo": "Em \"Já que o suco acabou, vamos beber água\", a expressão \"já que\" apresenta o motivo (o suco acabou)."
     },
     {
-      "titulo": "E quando não tem a palavra **porque**?",
+      "titulo": "E quando não tem a palavra porque?",
       "texto": "Muitos textos não usam \"porque\" nem \"por isso\". Mesmo assim, a ligação está ali! Basta olhar a ordem dos acontecimentos e testar se um fato provocou o outro.",
       "exemplo": "Em \"O pneu furou na estrada. O ônibus atrasou meia hora\", não há \"porque\", mas sabemos que o pneu furado provocou o atraso."
     },
     {
-      "titulo": "Cuidado para não **inverter** a ordem",
+      "titulo": "Cuidado para não inverter a ordem",
       "texto": "A causa nem sempre aparece escrita primeiro na frase. Às vezes o texto mostra primeiro o resultado e só depois explica o motivo. Leia com calma para não trocar os dois.",
       "exemplo": "Em \"A planta murchou. Ninguém regou o vaso na viagem\": a falta de água (segunda frase) é a causa; murchar (primeira frase) é a consequência."
     }
@@ -83,15 +83,15 @@
       "texto": "Bilhete\n\nMarina,\n\nHoje o forno de casa estragou bem antes do almoço, por isso comprei pão de queijo fresco na padaria da esquina. Deixei tudo dentro do pote azul na mesa da cozinha. Não esqueça de guardar a garrafa de suco na geladeira depois que terminar de lanchar.\n\nUm beijo,\nPapai",
       "enunciado": "Por que o pai comprou pão de queijo na padaria da esquina?",
       "alternativas": [
-        "O forno de casa estragou.",
-        "O suco precisava ficar na geladeira.",
+        "O forno de casa parou de funcionar.",
+        "O suco devia ir à geladeira.",
         "Ele deixou tudo dentro do pote azul na mesa.",
-        "Ele queria fazer um bolo antes do almoço."
+        "Marina pediu pão de queijo para o lanche."
       ],
       "porque": [
         "Guardar o suco na geladeira é um pedido para Marina depois do lanche, não o motivo da compra.",
         "Deixar o pão no pote azul foi o que ele fez depois de comprar, não a causa.",
-        "O bilhete não menciona bolo; diz claramente que o forno de casa estragou."
+        "Quem escreve é o pai, e o bilhete não mostra nenhum pedido de Marina."
       ],
       "explicacao": "A expressão \"por isso\" liga o motivo ao resultado: como o forno estragou (causa), o pai comprou pão de queijo na padaria (consequência).",
       "dica": "Leia o trecho que vem logo antes de por isso."
@@ -104,10 +104,10 @@
       "texto": "Aviso da Escola\n\nPrezadas famílias,\n\nAs caixas-d'água passarão por limpeza geral na quarta-feira. Por esse motivo, as aulas do turno da tarde começarão somente às 14h. Pedimos que os alunos tragam garrafinha cheia de água de casa durante toda a semana para evitar filas no bebedouro.",
       "enunciado": "Qual será a consequência da limpeza geral das caixas-d'água na quarta-feira?",
       "alternativas": [
-        "As aulas começarão às 14h.",
+        "As aulas da tarde só vão começar às 14h.",
         "Os alunos vão limpar o bebedouro na quarta.",
         "A limpeza geral das caixas acontecerá na sexta.",
-        "As famílias não precisarão mandar garrafinha."
+        "As famílias não mandarão garrafinha."
       ],
       "porque": [
         "O aviso não pede para alunos limparem o bebedouro, apenas trazerem garrafinha cheia.",
@@ -125,8 +125,8 @@
       "texto": "Convite\n\nVamos comemorar o aniversário da Clara!\n\nA nossa festa será na varanda coberta do salão, porque a previsão do tempo anunciou chuva fina para todo o sábado. Traga um casaquinho leve e prepare o sorriso para o bingo das famílias!\n\nHorário: das 15h às 18h.",
       "enunciado": "Qual é a causa de a festa ser feita na varanda coberta?",
       "alternativas": [
-        "A previsão de chuva no sábado.",
-        "O horário da festa começar às 15h da tarde.",
+        "A chuva fina prevista para todo o sábado.",
+        "O horário da festa, às 15h da tarde.",
         "O bingo das famílias planejado para o encontro.",
         "As pessoas levarem um casaquinho leve na bolsa."
       ],
@@ -146,10 +146,10 @@
       "texto": "Receita de Bolo de Cenoura\n\nBata as cenouras, os ovos e o óleo no liquidificador até ficar bem liso. Misture o açúcar e a farinha aos poucos. Adicione o fermento por último e mexa devagar, assim a massa cresce fofinha no forno sem afundar no meio.",
       "enunciado": "Segundo a receita, o que acontece como resultado de mexer o fermento devagar?",
       "alternativas": [
-        "A massa cresce fofinha.",
+        "A massa cresce bem e não afunda no forno.",
         "As cenouras ficam mais doces dentro do copo.",
         "O bolo afunda no meio enquanto está no forno.",
-        "Os ovos precisam ser batidos por mais tempo."
+        "Os ovos batem por mais tempo."
       ],
       "porque": [
         "As cenouras já foram batidas no início com ovos e óleo antes do fermento.",
@@ -167,7 +167,7 @@
       "texto": "Cartaz\n\nCuidado com o lixo no pátio!\n\nOntem várias embalagens voaram pela quadra. O vento levou os papéis para os ralos e a chuva do fim da tarde formou grandes poças. Jogue o lixo sempre na lixeira para manter nossa escola limpa e segura.",
       "enunciado": "Mesmo sem a palavra \"porque\", o que provocou a formação de grandes poças na quadra?",
       "alternativas": [
-        "O lixo cobrindo os ralos.",
+        "Os papéis levados pelo vento até os ralos.",
         "As embalagens coloridas trazidas pelos alunos.",
         "A colocação de mais lixeiras dentro da escola.",
         "A limpeza feita depois que o vento parou."
@@ -210,10 +210,10 @@
       "texto": "Aviso da Biblioteca\n\nO ventilador da sala de leitura parou de funcionar nesta manhã. Já que o espaço está muito abafado, os encontros de contação de histórias de hoje acontecerão no pátio sombreado ao lado da cantina. Tragam suas almofadas para ouvir as histórias com conforto.",
       "enunciado": "O encontro de histórias mudou para o pátio sombreado porque ___.",
       "alternativas": [
-        "a sala ficou abafada",
+        "a sala ficou abafada sem o ventilador",
         "a cantina estava preparando o lanche cedo",
         "as histórias de hoje falavam sobre árvores",
-        "o pátio tinha menos livros nas prateleiras"
+        "o pátio tinha menos livros"
       ],
       "porque": [
         "A cantina aparece apenas como ponto de referência para achar o pátio sombreado.",
@@ -233,12 +233,12 @@
       "alternativas": [
         "Dezenas de famílias foram ao ginásio.",
         "As escolas ficaram fechadas durante o sábado.",
-        "O ginásio municipal ganhou pintura nova fora.",
+        "O ginásio municipal ficou fechado.",
         "O próximo semestre começou naquele mesmo dia."
       ],
       "porque": [
         "A notícia não informa que as escolas fecharam no sábado.",
-        "Não há menção nenhuma a pintura no ginásio municipal.",
+        "O ginásio recebeu dezenas de famílias naquele sábado; portanto, estava aberto.",
         "Repetir o evento no próximo semestre é um plano futuro, não algo que começou naquele dia."
       ],
       "explicacao": "Sem usar \"por isso\", o texto mostra o resultado imediato: a divulgação atraiu dezenas de famílias ao ginásio municipal.",
@@ -252,15 +252,15 @@
       "texto": "Fábula\n\nA coruja que dormiu cedo\n\nNo domingo, a coruja passou a manhã inteira ajudando os passarinhos a consertar um ninho caído. Cansada demais, ela acabou adormecendo antes de o sol se pôr. Por isso, não viu o arco-íris enorme que coloriu o céu logo após a garoa do entardecer.",
       "enunciado": "Qual foi a causa de a coruja perder o arco-íris no céu?",
       "alternativas": [
-        "Ela dormiu antes do entardecer.",
+        "Ela pegou no sono antes de o sol se pôr.",
         "O arco-íris apareceu durante a manhã inteira.",
         "A garoa caiu antes que o ninho fosse consertado.",
-        "Os passarinhos não avisaram sobre o sol forte."
+        "Ela ainda consertava o ninho."
       ],
       "porque": [
         "O texto diz que o arco-íris surgiu logo após a garoa do entardecer, não de manhã.",
         "Primeiro ela consertou o ninho pela manhã; só no entardecer veio a garoa.",
-        "Os passarinhos não são culpados; a coruja dormiu por estar muito cansada."
+        "O ninho foi consertado de manhã; no entardecer a coruja já dormia."
       ],
       "explicacao": "A expressão \"Por isso\" aponta a consequência (não ver o arco-íris); a causa está na frase anterior: ter adormecido cedo demais.",
       "dica": "Volte à frase que fica imediatamente antes de Por isso."
@@ -275,7 +275,7 @@
       "alternativas": [
         "Folhas amareladas e terra rachada.",
         "A viagem de Gabriela para a praia durou mais.",
-        "As margaridas cresceram altas durante a semana.",
+        "As margaridas cresceram altas.",
         "O portão da casa ficou aberto na volta da viagem."
       ],
       "porque": [
@@ -294,10 +294,10 @@
       "texto": "Poema\n\nTarde de pipa\n\nSoprava um vento tão forte\nque a pipa deu um tirão,\nescorregou dos meus dedos\ne fugiu pela amplidão.\n\nSubiu por cima da praça,\nsumiu atrás do capim,\ne eu fiquei só olhando\no ponto azul longe assim.",
       "enunciado": "O que fez a pipa escorregar dos dedos da criança?",
       "alternativas": [
-        "O vento muito forte.",
-        "O capim alto que ficava atrás da praça.",
+        "Um puxão dado pelo vento muito forte.",
+        "O capim alto atrás da praça.",
         "O ponto azul que sumiu bem longe no céu.",
-        "A criança soltou a linha de propósito ali."
+        "A criança soltou a linha de propósito."
       ],
       "porque": [
         "O capim é onde a pipa sumiu depois de escapar, não o motivo de escapar.",
@@ -315,8 +315,8 @@
       "texto": "Verbete\n\nMares\n\nNas áreas rasas perto das praias, a luz do sol consegue chegar até o fundo da água. Graças a essa iluminação, muitas algas e plantas marinhas crescem ali e servem de alimento para pequenos peixes. Já em regiões bem profundas, quase não entra luz e há menos plantas.",
       "enunciado": "De acordo com o verbete, qual é a consequência de a luz do sol chegar ao fundo nas áreas rasas?",
       "alternativas": [
-        "Crescem algas e plantas marinhas.",
-        "O mar fica muito profundo perto das praias.",
+        "Crescem muitas algas e plantas no fundo.",
+        "O mar fica mais profundo.",
         "Os pequenos peixes deixam de procurar alimento.",
         "A iluminação desaparece completamente da água."
       ],
@@ -336,9 +336,9 @@
       "texto": "Diálogo\n\n— Nina, você chegou bem mais cedo hoje! — disse a avó.\n— É que o trânsito estava livre e o ônibus veio rapidinho pela avenida — explicou Nina.\n— Que maravilha! Assim dá tempo de lanchar um bolo antes do dever.",
       "enunciado": "Qual foi o motivo de Nina chegar mais cedo à casa da avó?",
       "alternativas": [
-        "O trânsito estava livre.",
+        "As ruas estavam com pouco trânsito.",
         "A avó fez um bolo para o lanche da tarde.",
-        "Nina queria terminar o dever muito rápido.",
+        "Nina queria fazer logo o dever.",
         "O ônibus precisou esperar na avenida larga."
       ],
       "porque": [
@@ -379,8 +379,8 @@
       "texto": "Conto\n\nAs meias trocadas\n\nBeto acordou atrasado na terça-feira e se vestiu sem acender a luz do quarto para não acordar o irmão mais novo. Só percebeu na hora da educação física, quando tirou o tênis no vestiário: estava usando uma meia verde no pé direito e uma meia listrada no pé esquerdo. Todos os amigos caíram na risada.",
       "enunciado": "Qual é a causa de Beto ter calçado duas meias diferentes?",
       "alternativas": [
-        "Ele se vestiu no escuro.",
-        "Os amigos deram risada no vestiário da escola.",
+        "Ele se vestiu com pressa e sem luz no quarto.",
+        "Os amigos riram dele no vestiário.",
         "O irmão mais novo acordou muito cedo na terça.",
         "A aula de educação física exigia trocar o tênis."
       ],
@@ -400,9 +400,9 @@
       "texto": "Notícia curta\n\nBiblioteca dobra número de visitantes\n\nNo mês passado, a biblioteca pública do bairro criou um cantinho com almofadas, tapete macio e livros novos de aventura. Em poucas semanas, o movimento dobrou e muitas crianças passaram a pedir carteirinha de empréstimo para levar histórias para casa.",
       "enunciado": "Qual foi a consequência de criar o cantinho novo com livros de aventura?",
       "alternativas": [
-        "O número de visitantes dobrou.",
+        "A biblioteca recebeu o dobro de visitas.",
         "A biblioteca fechou o empréstimo de histórias.",
-        "O bairro construiu uma nova praça de leitura.",
+        "O bairro ganhou uma praça.",
         "As crianças deixaram de pedir carteirinha nova."
       ],
       "porque": [
@@ -444,12 +444,12 @@
       "alternativas": [
         "a janela ficar aberta",
         "o vento soprar durante a manhã inteira",
-        "as folhas caírem por falta de cola branca",
+        "a criança fechar a janela antes de sair",
         "a criança brincar com desenhos no chão"
       ],
       "porque": [
         "O poema diz que veio o vento da tarde, não durante a manhã inteira.",
-        "Nenhuma cola branca é citada no poema como causa da bagunça.",
+        "Fechar a janela é o que ela lembra de fazer agora; naquele dia, a janela ficou aberta.",
         "Os papéis só foram para o chão depois que o vento entrou e os espalhou."
       ],
       "explicacao": "Esquecer a janela aberta permitiu ao vento entrar e espalhar os desenhos pelo salão, obrigando a criança a catar tudo por uma hora.",

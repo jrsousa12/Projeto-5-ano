@@ -17,15 +17,15 @@
 - Vou aprender a diferenciar um narrador em primeira pessoa de um em terceira pessoa.
 
 ## Cartões
-1. **Os elementos da **narrativa****: Uma **narrativa** conta uma história com começo, meio e fim. Para entendê-la bem, observe quatro peças: **quem** participa (personagens), **onde** acontece (lugar ou espaço), **quando** acontece (tempo) e **como** termina (resolução).
+1. **Os elementos da narrativa**: Uma **narrativa** conta uma história com começo, meio e fim. Para entendê-la bem, observe quatro peças: **quem** participa (personagens), **onde** acontece (lugar ou espaço), **quando** acontece (tempo) e **como** termina (resolução).
    - Exemplo: Em um conto sobre Marina perdendo o caderno no pátio durante o recreio, Marina é a personagem, o pátio é o lugar e o recreio é o tempo.
-2. **O que é o **conflito****: O **conflito** (também chamado de problema) é o acontecimento que muda a situação normal e faz a história andar. Sem ele, nada precisaria ser resolvido pelas personagens.
+2. **O que é o conflito**: O **conflito** (também chamado de problema) é o acontecimento que muda a situação normal e faz a história andar. Sem ele, nada precisaria ser resolvido pelas personagens.
    - Exemplo: Se as crianças brincavam tranquilas e de repente a bola caiu no telhado da escola, esse é o conflito da história.
-3. **Conflito não é o começo nem o **final****: Não confunda o conflito com a apresentação do início nem com a **resolução** do final. Primeiro conhecemos a rotina tranquila; depois surge o problema; por fim, alguém resolve a situação.
+3. **Conflito não é o começo nem o final**: Não confunda o conflito com a apresentação do início nem com a **resolução** do final. Primeiro conhecemos a rotina tranquila; depois surge o problema; por fim, alguém resolve a situação.
    - Exemplo: No conto do bolo: preparar a massa é o início; faltar açúcar no meio da receita é o conflito; pedir à vizinha e assar o bolo é a resolução.
-4. **Quem conta a história: **narrador****: O **narrador** é a voz que conta os fatos. Quando ele participa da história e usa palavras como "eu", "meu" e "nós", está em **primeira pessoa**. Quando observa de fora e usa "ele", "ela" e os nomes das personagens, está em **terceira pessoa**.
+4. **Quem conta a história: narrador**: O **narrador** é a voz que conta os fatos. Quando ele participa da história e usa palavras como "eu", "meu" e "nós", está em **primeira pessoa**. Quando observa de fora e usa "ele", "ela" e os nomes das personagens, está em **terceira pessoa**.
    - Exemplo: "Eu abri o portão e vi um gatinho" está em primeira pessoa. "Ana abriu o portão e viu um gatinho" está em terceira pessoa.
-5. **Personagem principal e **discurso direto****: A **personagem central** é aquela em torno de quem o conflito gira. Em muitas histórias, as falas das personagens aparecem com travessão (o **discurso direto**), mostrando exatamente o que cada uma disse.
+5. **Personagem principal e discurso direto**: A **personagem central** é aquela em torno de quem o conflito gira. Em muitas histórias, as falas das personagens aparecem com travessão (o **discurso direto**), mostrando exatamente o que cada uma disse.
    - Exemplo: Em "— Vamos dividir o guarda-chuva! — disse Bia", o travessão marca a fala direta da personagem Bia.
 
 ## Fique de olho
@@ -58,11 +58,11 @@
 > Na terça-feira de manhã, Luana levou uma maçã e um sanduíche de queijo para a escola. Durante o recreio, ela colocou a lancheira no banco do pátio para brincar de elástico com as amigas. Quando voltou para lanchar, a lancheira estava aberta e o sanduíche tinha sumido. Luana e a amiga Bia procuraram por perto e viram o cachorro da rua com o papel do lanche. Então, Bia dividiu metade do próprio biscoito com Luana.
 
 Qual é o conflito que faz essa história acontecer?
-- ✅ O sanduíche de Luana desapareceu.
+- ✅ O sanduíche de Luana sumiu da lancheira no recreio.
 - ◻️ Luana levou maçã e sanduíche de queijo na terça. — _Levar o lanche na terça-feira é a situação inicial, antes de surgir qualquer problema._
 - ◻️ Bia dividiu metade do próprio biscoito com Luana. — _Bia dividir o biscoito é a resolução no final, depois que o problema já aconteceu._
 - ◻️ As meninas brincaram de elástico no pátio da escola. — _Brincar de elástico é apenas o que Luana fez antes de descobrir o sumiço do sanduíche._
-- **Gabarito:** O sanduíche de Luana desapareceu.
+- **Gabarito:** O sanduíche de Luana sumiu da lancheira no recreio.
 - **Explicação:** O problema central que muda a rotina e exige uma solução é o desaparecimento do sanduíche de Luana durante o recreio.
 - **Dica:** Procure o momento em que a tranquilidade do recreio é quebrada por um problema.
 
@@ -74,11 +74,11 @@ Qual é o conflito que faz essa história acontecer?
 > Em uma tarde de sol, a lebre caminhava apressada para a festa dos bichos no bosque. No meio do caminho, havia uma ponte estreita de madeira sobre o riacho. Um pequeno jabuti já atravessava devagar bem no centro da ponte, e não sobrava espaço para os dois passarem ao mesmo tempo. Em vez de empurrar o amigo, a lebre esperou paciente no barranco até o jabuti chegar ao outro lado e seguiram juntos.
 
 Qual problema precisa ser resolvido nessa fábula?
-- ✅ Não cabiam os dois juntos na ponte.
+- ✅ A ponte era estreita demais para os dois passarem.
 - ◻️ A festa dos bichos acontecia no bosque em tarde de sol. — _A festa em tarde de sol apenas apresenta o cenário inicial da fábula._
 - ◻️ A lebre esperou paciente perto do barranco do riacho. — _Esperar paciente no barranco foi a atitude usada para resolver o impasse._
 - ◻️ Os dois animais seguiram juntos depois da travessia. — _Seguir juntos até a festa é o desfecho tranquilo da história._
-- **Gabarito:** Não cabiam os dois juntos na ponte.
+- **Gabarito:** A ponte era estreita demais para os dois passarem.
 - **Explicação:** O conflito surge quando a lebre encontra o jabuti no meio da ponte estreita e não há espaço para ambos passarem juntos.
 - **Dica:** Veja o que impediu a lebre de continuar andando depressa.
 
@@ -89,14 +89,14 @@ Qual problema precisa ser resolvido nessa fábula?
 > 
 > Eu e meu irmão Pedro acordamos cedo para visitar o sítio da vovó no domingo. Quando chegamos ao portão de ferro, percebemos que o chaveiro tinha ficado em cima da mesa da cozinha em casa. Ficamos preocupados olhando para as árvores do pomar. Por sorte, o vizinho seu Antônio viu nossa espera e ligou para a vovó, que veio nos abrir sorrindo com a chave reserva.
 
-Em que lugar começou o problema vivido pelos irmãos?
-- ✅ No portão de ferro do sítio.
-- ◻️ Em cima da mesa da cozinha da casa deles. — _A mesa da cozinha foi onde o chaveiro ficou esquecido antes da viagem._
+Onde os irmãos estavam quando perceberam que faltava o chaveiro?
+- ✅ Do lado de fora do sítio, junto ao portão.
+- ◻️ Na cozinha da casa deles, perto da mesa. — _A mesa da cozinha foi onde o chaveiro ficou esquecido antes da viagem._
 - ◻️ Perto das árvores do pomar dentro do sítio. — _Os irmãos apenas olharam para o pomar pelo lado de fora, sem conseguir entrar._
 - ◻️ Na casa do vizinho seu Antônio, ao lado. — _Seu Antônio viu a espera e ligou para a vovó, mas o relato não ocorre dentro da casa dele._
-- **Gabarito:** No portão de ferro do sítio.
+- **Gabarito:** Do lado de fora do sítio, junto ao portão.
 - **Explicação:** Os irmãos descobriram que estavam sem o chaveiro bem na frente do portão de ferro do sítio, onde precisaram esperar ajuda.
-- **Dica:** Observe onde os irmãos estavam quando perceberam a falta do chaveiro.
+- **Dica:** Releia a segunda frase do relato.
 
 ### 4. Múltipla escolha · nível 1 · EF35LP29 · `lp-saeb-d7-enredo-q04`
 > Crônica
@@ -106,11 +106,11 @@ Em que lugar começou o problema vivido pelos irmãos?
 > Eu saí da sala muito animada na sexta-feira porque ia comprar um caderno de estrelas com a minha mãe. Assim que cheguei ao corredor, começou um temporal forte e a rua ficou cheia de poças. Eu olhei para a minha sandália fina e suspirei. Minha mãe trouxe um guarda-chuva grande, me emprestou suas galochas azuis da bolsa e nós rimos o caminho inteiro até a papelaria.
 
 Quem está contando essa história?
-- ✅ A própria menina que saiu da sala.
+- ✅ A menina que ia comprar um caderno de estrelas.
 - ◻️ A mãe que trouxe o guarda-chuva grande na bolsa. — _A mãe é citada em terceira pessoa ("minha mãe"), não é quem narra o relato._
 - ◻️ Um observador de fora que acompanha a cena. — _O texto usa "eu saí", "cheguei" e "minha sandália", mostrando que o narrador participa._
 - ◻️ A dona da papelaria onde vendem o caderno. — _A dona da papelaria não aparece nem fala em nenhum momento do texto._
-- **Gabarito:** A própria menina que saiu da sala.
+- **Gabarito:** A menina que ia comprar um caderno de estrelas.
 - **Explicação:** Como o texto usa "eu saí", "cheguei" e "minha mãe", percebemos um narrador em primeira pessoa: a própria menina.
 - **Dica:** Repare nas palavras eu, cheguei e minha no início da crônica.
 
@@ -163,9 +163,8 @@ O conflito da fábula é o momento em que a mãe abraça a corujinha aliviada no
 
 A narrativa está escrita em ___ pessoa, porque quem conta participa da aventura.
 - ✅ primeira
-- ◻️ terceira pessoa, só observando — _Em terceira pessoa o texto diria "ela montou", mas aqui aparece "eu e minha prima"._
-- ◻️ segunda pessoa, falando direto com Laura — _A segunda pessoa conversaria diretamente com quem lê, o que não acontece no relato._
-- ◻️ terceira pessoa, contada pelo tio Carlos — _O tio Carlos é apenas citado no final como alguém que ajudou as duas meninas._
+- ◻️ terceira — _Em terceira pessoa o texto diria "ela montou", mas aqui aparece "eu e minha prima"._
+- ◻️ segunda — _A segunda pessoa conversaria diretamente com quem lê, o que não acontece no relato._
 - **Gabarito:** primeira
 - **Explicação:** As palavras "eu" e "minha" mostram que a narradora participa da aventura, caracterizando a primeira pessoa.
 - **Dica:** Veja como a história começa: Eu e minha prima Laura.
@@ -180,7 +179,7 @@ A narrativa está escrita em ___ pessoa, porque quem conta participa da aventura
 Qual fato representa a resolução do problema nesse conto?
 - ✅ A professora alcançou a fita com o bambu.
 - ◻️ Sofia preparou uma dança com chapéu de palha. — _Preparar a dança e o chapéu aconteceu antes de surgir qualquer problema._
-- ◻️ A fita vermelha voou até a cortina pesada. — _A fita voar até a cortina é o conflito, e não a solução._
+- ◻️ A fita vermelha voou até a cortina. — _A fita voar até a cortina é o conflito, e não a solução._
 - ◻️ Sofia pensou em desistir de usar o enfeite. — _Pensar em desistir mostra a reação de Sofia antes de receber ajuda._
 - **Gabarito:** A professora alcançou a fita com o bambu.
 - **Explicação:** O conflito é resolvido quando a professora de artes usa a vara de bambu para pegar a fita presa na cortina.
@@ -197,7 +196,7 @@ Qual é o conflito principal enfrentado pelo esquilo Téo?
 - ✅ Ele esqueceu onde guardou as sementes.
 - ◻️ Ele riscava marcas de estrela nos troncos. — _Riscar marcas em forma de estrela aconteceu antes, quando ele guardava as sementes._
 - ◻️ A pica-pau lembrou das marcas nos troncos. — _A ajuda da pica-pau faz parte do caminho para resolver o problema._
-- ◻️ Téo finalmente encontrou todo o seu alimento. — _Encontrar o alimento é o desfecho final depois de resolver a dificuldade._
+- ◻️ Téo encontrou seu alimento. — _Encontrar o alimento é o desfecho final depois de resolver a dificuldade._
 - **Gabarito:** Ele esqueceu onde guardou as sementes.
 - **Explicação:** Quando a neve cobriu o chão e Téo esqueceu o esconderijo das sementes, surgiu o problema central que moveu a fábula.
 - **Dica:** Note o que deixou Téo com a barriga roncando e precisando de ajuda.
@@ -210,11 +209,11 @@ Qual é o conflito principal enfrentado pelo esquilo Téo?
 > Toda quarta-feira, Renato acompanha o avô até a janela da sala para ver o trem passar às quatro em ponto. Naquela semana, o ponteiro marcou quatro e dez e nada de ouvir o apito distante. Renato ficou inquieto batendo os pés no tapete. Só às quatro e vinte o apito ecoou pelo vale e o avô explicou com calma que uma árvore caída atrasara a viagem.
 
 Que pista do texto mostra que o narrador está em terceira pessoa?
-- ✅ Ele conta tudo usando o nome Renato.
+- ✅ Ele chama a personagem pelo nome, Renato.
 - ◻️ Ele diz que ouviu o apito às quatro e dez. — _O texto diz que Renato não ouviu apito às quatro e dez; além disso, isso não marca pessoa verbal._
 - ◻️ Ele explica a história usando eu e meu avô. — _A crônica não usa "eu" nem "meu avô" em nenhum momento._
 - ◻️ Ele coloca travessão antes de cada fala. — _Não há nenhum travessão nesse texto._
-- **Gabarito:** Ele conta tudo usando o nome Renato.
+- **Gabarito:** Ele chama a personagem pelo nome, Renato.
 - **Explicação:** O narrador não participa da cena: ele fala de fora, usando o nome Renato e "o avô", o que indica terceira pessoa.
 - **Dica:** Confira se quem conta a história aparece dentro dela usando eu ou falando de Renato.
 
@@ -226,11 +225,11 @@ Que pista do texto mostra que o narrador está em terceira pessoa?
 > Contam os antigos pescadores que uma estrela brilhante escorregou do céu numa noite de vento e caiu dentro da lagoa serena. Com medo de perder sua luz, a lua pediu ajuda aos peixinhos prateados. Eles nadaram em roda batendo as caudas até levantar uma grande onda que lançou a estrela de volta às nuvens.
 
 Qual é o conflito dessa lenda?
-- ✅ A estrela caiu dentro da lagoa.
+- ✅ A estrela caiu do céu e foi parar na lagoa.
 - ◻️ Os peixinhos prateados nadaram em roda na água. — _Nadar em roda batendo as caudas foi o esforço dos peixinhos para solucionar o problema._
 - ◻️ A estrela voltou a brilhar entre as nuvens. — _Voltar às nuvens é a resolução que encerra a narrativa._
 - ◻️ Os antigos pescadores contaram essa história. — _A referência aos antigos pescadores apenas introduz quem conta a lenda._
-- **Gabarito:** A estrela caiu dentro da lagoa.
+- **Gabarito:** A estrela caiu do céu e foi parar na lagoa.
 - **Explicação:** O problema que faz a lua pedir ajuda e os peixinhos agirem é o fato de a estrela ter caído dentro da lagoa.
 - **Dica:** Descubra o motivo que levou a lua a pedir ajuda aos peixinhos.
 
@@ -246,7 +245,7 @@ No relato, a frase "— Puxa mais devagar, Mateus! —" mostra
 - ✅ a fala direta da personagem Clara.
 - ◻️ a explicação de como o tio soltou a pipa. — _O tio João só chega no final do texto, muito depois dessa primeira fala._
 - ◻️ o resumo final do que aconteceu no campo. — _A frase não resume o final; ela acontece logo no começo da tentativa._
-- ◻️ a descrição do galho alto da mangueira. — _A mangueira só aparece na frase seguinte, depois do travessão._
+- ◻️ a descrição da mangueira. — _A mangueira só aparece na frase seguinte, depois do travessão._
 - **Gabarito:** a fala direta da personagem Clara.
 - **Explicação:** O travessão indica o discurso direto: a fala exata de Clara para o irmão Mateus.
 - **Dica:** Observe a pontuação usada no início e no fim da frase.
@@ -259,11 +258,11 @@ No relato, a frase "— Puxa mais devagar, Mateus! —" mostra
 > Durante o ensaio da peça de teatro, o relógio grande da parede quebrou e marcou sempre meio-dia. As crianças do 5º ano quase perderam o horário do ônibus escolar porque não perceberam o tempo passar. Quando a tia da cantina abriu a porta anunciando a hora de ir embora, todos correram guardando os figurinos e chegaram ao portão a tempo.
 
 Qual problema quase atrapalhou os alunos no fim do ensaio?
-- ✅ O relógio da parede quebrou.
+- ✅ O relógio parou e ninguém viu a hora passar.
 - ◻️ As crianças ensaiaram uma peça de teatro. — _Ensaiar a peça é o cenário inicial que já acontecia antes do problema._
 - ◻️ A tia da cantina abriu a porta e avisou a hora. — _O aviso da tia da cantina foi o que resolveu a situação._
 - ◻️ Os alunos correram guardando os figurinos no fim. — _Guardar os figurinos correndo aconteceu depois do aviso, para sair a tempo._
-- **Gabarito:** O relógio da parede quebrou.
+- **Gabarito:** O relógio parou e ninguém viu a hora passar.
 - **Explicação:** O conflito começou quando o relógio quebrou e parou no meio-dia, fazendo as crianças perderem a noção do tempo.
 - **Dica:** Leia a primeira frase para encontrar a falha que gerou a correria.
 
@@ -299,11 +298,11 @@ A personagem principal do conflito na fábula é o ganso, mas o narrador conta e
 > Depois da aula de natação, Lucas pegou sua mochila azul às pressas e correu para casa. Só quando abriu o zíper no quarto para fazer o dever de matemática percebeu que dentro havia sapatilhas de balé e um livro de poemas. Era a mochila idêntica de sua vizinha Sofia! Lucas caminhou com a mãe até a casa ao lado, riu da confusão e cada um recuperou seus próprios cadernos.
 
 Qual acontecimento marca exatamente o conflito desse conto?
-- ✅ Lucas pegou a mochila da vizinha.
+- ✅ Lucas levou para casa a mochila da vizinha.
 - ◻️ Lucas abriu a mochila no quarto para o dever. — _Abrir o zíper no quarto é apenas o momento em que ele descobre o problema já criado._
-- ◻️ Lucas caminhou com a mãe até a casa ao lado. — _Caminhar até a casa ao lado já faz parte da tentativa de resolver a troca._
+- ◻️ Lucas foi com a mãe até a casa ao lado. — _Caminhar até a casa ao lado já faz parte da tentativa de resolver a troca._
 - ◻️ Cada um recuperou seus próprios cadernos no fim. — _Recuperar os cadernos é a resolução final que encerra a história._
-- **Gabarito:** Lucas pegou a mochila da vizinha.
+- **Gabarito:** Lucas levou para casa a mochila da vizinha.
 - **Explicação:** O problema central nasce da troca involuntária das mochilas azuis idênticas entre Lucas e Sofia após a natação.
 - **Dica:** Pense qual engano causou toda a confusão no restante do conto.
 
@@ -315,11 +314,11 @@ Qual acontecimento marca exatamente o conflito desse conto?
 > Conta-se que, em tempos antigos, os pássaros da mata não conseguiam acordar cedo porque o sol dormia atrás da montanha sem ninguém para chamá-lo. Um pequeno passarinho de peito amarelo voou bem alto até o topo da serra e cantou três vezes bem forte. O sol ouviu o chamado, abriu os olhos dourados e iluminou toda a floresta.
 
 Qual é a resolução apresentada no final dessa lenda?
-- ✅ O passarinho cantou e o sol acordou.
+- ✅ O passarinho cantou alto e o sol se levantou.
 - ◻️ O sol dormia escondido atrás da montanha alta. — _O sol dormir atrás da montanha faz parte do problema inicial da lenda._
 - ◻️ Os pássaros da mata não conseguiam acordar cedo. — _Os pássaros não acordarem cedo é o conflito que exigia uma solução._
 - ◻️ A história se passa em tempos muito antigos. — _Falar em tempos antigos indica o tempo da narrativa, não a resolução._
-- **Gabarito:** O passarinho cantou e o sol acordou.
+- **Gabarito:** O passarinho cantou alto e o sol se levantou.
 - **Explicação:** O problema (falta de sol) é resolvido quando o bem-te-vi canta no topo da serra e faz o sol iluminar a floresta.
 - **Dica:** Leia as duas últimas frases da lenda.
 
@@ -332,7 +331,7 @@ Qual é a resolução apresentada no final dessa lenda?
 
 Qual alternativa reúne corretamente narrador e tempo desse relato?
 - ✅ Primeira pessoa, ao pôr do sol.
-- ◻️ Terceira pessoa, no início da manhã de domingo. — _O texto usa "Helena e eu" e "encontramos", mostrando primeira pessoa, e cita o pôr do sol._
+- ◻️ Terceira pessoa, de manhã. — _O texto usa "Helena e eu" e "encontramos", mostrando primeira pessoa, e cita o pôr do sol._
 - ◻️ Primeira pessoa, durante uma madrugada de chuva. — _O relato não acontece de madrugada nem fala em chuva em momento algum._
 - ◻️ Terceira pessoa, ao meio-dia na praia vazia. — _Não é terceira pessoa nem ocorre ao meio-dia; os dois chegam ao pôr do sol._
 - **Gabarito:** Primeira pessoa, ao pôr do sol.

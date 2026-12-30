@@ -15,27 +15,27 @@
   ],
   "cartoes": [
     {
-      "titulo": "Os elementos da **narrativa**",
+      "titulo": "Os elementos da narrativa",
       "texto": "Uma **narrativa** conta uma história com começo, meio e fim. Para entendê-la bem, observe quatro peças: **quem** participa (personagens), **onde** acontece (lugar ou espaço), **quando** acontece (tempo) e **como** termina (resolução).",
       "exemplo": "Em um conto sobre Marina perdendo o caderno no pátio durante o recreio, Marina é a personagem, o pátio é o lugar e o recreio é o tempo."
     },
     {
-      "titulo": "O que é o **conflito**",
+      "titulo": "O que é o conflito",
       "texto": "O **conflito** (também chamado de problema) é o acontecimento que muda a situação normal e faz a história andar. Sem ele, nada precisaria ser resolvido pelas personagens.",
       "exemplo": "Se as crianças brincavam tranquilas e de repente a bola caiu no telhado da escola, esse é o conflito da história."
     },
     {
-      "titulo": "Conflito não é o começo nem o **final**",
+      "titulo": "Conflito não é o começo nem o final",
       "texto": "Não confunda o conflito com a apresentação do início nem com a **resolução** do final. Primeiro conhecemos a rotina tranquila; depois surge o problema; por fim, alguém resolve a situação.",
       "exemplo": "No conto do bolo: preparar a massa é o início; faltar açúcar no meio da receita é o conflito; pedir à vizinha e assar o bolo é a resolução."
     },
     {
-      "titulo": "Quem conta a história: **narrador**",
+      "titulo": "Quem conta a história: narrador",
       "texto": "O **narrador** é a voz que conta os fatos. Quando ele participa da história e usa palavras como \"eu\", \"meu\" e \"nós\", está em **primeira pessoa**. Quando observa de fora e usa \"ele\", \"ela\" e os nomes das personagens, está em **terceira pessoa**.",
       "exemplo": "\"Eu abri o portão e vi um gatinho\" está em primeira pessoa. \"Ana abriu o portão e viu um gatinho\" está em terceira pessoa."
     },
     {
-      "titulo": "Personagem principal e **discurso direto**",
+      "titulo": "Personagem principal e discurso direto",
       "texto": "A **personagem central** é aquela em torno de quem o conflito gira. Em muitas histórias, as falas das personagens aparecem com travessão (o **discurso direto**), mostrando exatamente o que cada uma disse.",
       "exemplo": "Em \"— Vamos dividir o guarda-chuva! — disse Bia\", o travessão marca a fala direta da personagem Bia."
     }
@@ -84,7 +84,7 @@
       "texto": "Conto\n\nO lanche desaparecido\n\nNa terça-feira de manhã, Luana levou uma maçã e um sanduíche de queijo para a escola. Durante o recreio, ela colocou a lancheira no banco do pátio para brincar de elástico com as amigas. Quando voltou para lanchar, a lancheira estava aberta e o sanduíche tinha sumido. Luana e a amiga Bia procuraram por perto e viram o cachorro da rua com o papel do lanche. Então, Bia dividiu metade do próprio biscoito com Luana.",
       "enunciado": "Qual é o conflito que faz essa história acontecer?",
       "alternativas": [
-        "O sanduíche de Luana desapareceu.",
+        "O sanduíche de Luana sumiu da lancheira no recreio.",
         "Luana levou maçã e sanduíche de queijo na terça.",
         "Bia dividiu metade do próprio biscoito com Luana.",
         "As meninas brincaram de elástico no pátio da escola."
@@ -105,7 +105,7 @@
       "texto": "Fábula\n\nA lebre e a ponte estreita\n\nEm uma tarde de sol, a lebre caminhava apressada para a festa dos bichos no bosque. No meio do caminho, havia uma ponte estreita de madeira sobre o riacho. Um pequeno jabuti já atravessava devagar bem no centro da ponte, e não sobrava espaço para os dois passarem ao mesmo tempo. Em vez de empurrar o amigo, a lebre esperou paciente no barranco até o jabuti chegar ao outro lado e seguiram juntos.",
       "enunciado": "Qual problema precisa ser resolvido nessa fábula?",
       "alternativas": [
-        "Não cabiam os dois juntos na ponte.",
+        "A ponte era estreita demais para os dois passarem.",
         "A festa dos bichos acontecia no bosque em tarde de sol.",
         "A lebre esperou paciente perto do barranco do riacho.",
         "Os dois animais seguiram juntos depois da travessia."
@@ -124,10 +124,10 @@
       "habilidade": "EF35LP26",
       "nivel": 1,
       "texto": "Relato de aventura\n\nA chave do portão\n\nEu e meu irmão Pedro acordamos cedo para visitar o sítio da vovó no domingo. Quando chegamos ao portão de ferro, percebemos que o chaveiro tinha ficado em cima da mesa da cozinha em casa. Ficamos preocupados olhando para as árvores do pomar. Por sorte, o vizinho seu Antônio viu nossa espera e ligou para a vovó, que veio nos abrir sorrindo com a chave reserva.",
-      "enunciado": "Em que lugar começou o problema vivido pelos irmãos?",
+      "enunciado": "Onde os irmãos estavam quando perceberam que faltava o chaveiro?",
       "alternativas": [
-        "No portão de ferro do sítio.",
-        "Em cima da mesa da cozinha da casa deles.",
+        "Do lado de fora do sítio, junto ao portão.",
+        "Na cozinha da casa deles, perto da mesa.",
         "Perto das árvores do pomar dentro do sítio.",
         "Na casa do vizinho seu Antônio, ao lado."
       ],
@@ -137,7 +137,7 @@
         "Seu Antônio viu a espera e ligou para a vovó, mas o relato não ocorre dentro da casa dele."
       ],
       "explicacao": "Os irmãos descobriram que estavam sem o chaveiro bem na frente do portão de ferro do sítio, onde precisaram esperar ajuda.",
-      "dica": "Observe onde os irmãos estavam quando perceberam a falta do chaveiro."
+      "dica": "Releia a segunda frase do relato."
     },
     {
       "id": "lp-saeb-d7-enredo-q04",
@@ -147,7 +147,7 @@
       "texto": "Crônica\n\nA chuva da saída\n\nEu saí da sala muito animada na sexta-feira porque ia comprar um caderno de estrelas com a minha mãe. Assim que cheguei ao corredor, começou um temporal forte e a rua ficou cheia de poças. Eu olhei para a minha sandália fina e suspirei. Minha mãe trouxe um guarda-chuva grande, me emprestou suas galochas azuis da bolsa e nós rimos o caminho inteiro até a papelaria.",
       "enunciado": "Quem está contando essa história?",
       "alternativas": [
-        "A própria menina que saiu da sala.",
+        "A menina que ia comprar um caderno de estrelas.",
         "A mãe que trouxe o guarda-chuva grande na bolsa.",
         "Um observador de fora que acompanha a cena.",
         "A dona da papelaria onde vendem o caderno."
@@ -212,14 +212,12 @@
       "enunciado": "A narrativa está escrita em ___ pessoa, porque quem conta participa da aventura.",
       "alternativas": [
         "primeira",
-        "terceira pessoa, só observando",
-        "segunda pessoa, falando direto com Laura",
-        "terceira pessoa, contada pelo tio Carlos"
+        "terceira",
+        "segunda"
       ],
       "porque": [
         "Em terceira pessoa o texto diria \"ela montou\", mas aqui aparece \"eu e minha prima\".",
-        "A segunda pessoa conversaria diretamente com quem lê, o que não acontece no relato.",
-        "O tio Carlos é apenas citado no final como alguém que ajudou as duas meninas."
+        "A segunda pessoa conversaria diretamente com quem lê, o que não acontece no relato."
       ],
       "explicacao": "As palavras \"eu\" e \"minha\" mostram que a narradora participa da aventura, caracterizando a primeira pessoa.",
       "dica": "Veja como a história começa: Eu e minha prima Laura."
@@ -234,7 +232,7 @@
       "alternativas": [
         "A professora alcançou a fita com o bambu.",
         "Sofia preparou uma dança com chapéu de palha.",
-        "A fita vermelha voou até a cortina pesada.",
+        "A fita vermelha voou até a cortina.",
         "Sofia pensou em desistir de usar o enfeite."
       ],
       "porque": [
@@ -256,7 +254,7 @@
         "Ele esqueceu onde guardou as sementes.",
         "Ele riscava marcas de estrela nos troncos.",
         "A pica-pau lembrou das marcas nos troncos.",
-        "Téo finalmente encontrou todo o seu alimento."
+        "Téo encontrou seu alimento."
       ],
       "porque": [
         "Riscar marcas em forma de estrela aconteceu antes, quando ele guardava as sementes.",
@@ -274,7 +272,7 @@
       "texto": "Crônica\n\nO trem da tarde\n\nToda quarta-feira, Renato acompanha o avô até a janela da sala para ver o trem passar às quatro em ponto. Naquela semana, o ponteiro marcou quatro e dez e nada de ouvir o apito distante. Renato ficou inquieto batendo os pés no tapete. Só às quatro e vinte o apito ecoou pelo vale e o avô explicou com calma que uma árvore caída atrasara a viagem.",
       "enunciado": "Que pista do texto mostra que o narrador está em terceira pessoa?",
       "alternativas": [
-        "Ele conta tudo usando o nome Renato.",
+        "Ele chama a personagem pelo nome, Renato.",
         "Ele diz que ouviu o apito às quatro e dez.",
         "Ele explica a história usando eu e meu avô.",
         "Ele coloca travessão antes de cada fala."
@@ -295,7 +293,7 @@
       "texto": "Lenda\n\nA estrela que caiu na lagoa\n\nContam os antigos pescadores que uma estrela brilhante escorregou do céu numa noite de vento e caiu dentro da lagoa serena. Com medo de perder sua luz, a lua pediu ajuda aos peixinhos prateados. Eles nadaram em roda batendo as caudas até levantar uma grande onda que lançou a estrela de volta às nuvens.",
       "enunciado": "Qual é o conflito dessa lenda?",
       "alternativas": [
-        "A estrela caiu dentro da lagoa.",
+        "A estrela caiu do céu e foi parar na lagoa.",
         "Os peixinhos prateados nadaram em roda na água.",
         "A estrela voltou a brilhar entre as nuvens.",
         "Os antigos pescadores contaram essa história."
@@ -319,7 +317,7 @@
         "a fala direta da personagem Clara.",
         "a explicação de como o tio soltou a pipa.",
         "o resumo final do que aconteceu no campo.",
-        "a descrição do galho alto da mangueira."
+        "a descrição da mangueira."
       ],
       "porque": [
         "O tio João só chega no final do texto, muito depois dessa primeira fala.",
@@ -337,7 +335,7 @@
       "texto": "Conto\n\nO relógio da escola\n\nDurante o ensaio da peça de teatro, o relógio grande da parede quebrou e marcou sempre meio-dia. As crianças do 5º ano quase perderam o horário do ônibus escolar porque não perceberam o tempo passar. Quando a tia da cantina abriu a porta anunciando a hora de ir embora, todos correram guardando os figurinos e chegaram ao portão a tempo.",
       "enunciado": "Qual problema quase atrapalhou os alunos no fim do ensaio?",
       "alternativas": [
-        "O relógio da parede quebrou.",
+        "O relógio parou e ninguém viu a hora passar.",
         "As crianças ensaiaram uma peça de teatro.",
         "A tia da cantina abriu a porta e avisou a hora.",
         "Os alunos correram guardando os figurinos no fim."
@@ -380,9 +378,9 @@
       "texto": "Conto\n\nA mochila trocada\n\nDepois da aula de natação, Lucas pegou sua mochila azul às pressas e correu para casa. Só quando abriu o zíper no quarto para fazer o dever de matemática percebeu que dentro havia sapatilhas de balé e um livro de poemas. Era a mochila idêntica de sua vizinha Sofia! Lucas caminhou com a mãe até a casa ao lado, riu da confusão e cada um recuperou seus próprios cadernos.",
       "enunciado": "Qual acontecimento marca exatamente o conflito desse conto?",
       "alternativas": [
-        "Lucas pegou a mochila da vizinha.",
+        "Lucas levou para casa a mochila da vizinha.",
         "Lucas abriu a mochila no quarto para o dever.",
-        "Lucas caminhou com a mãe até a casa ao lado.",
+        "Lucas foi com a mãe até a casa ao lado.",
         "Cada um recuperou seus próprios cadernos no fim."
       ],
       "porque": [
@@ -401,7 +399,7 @@
       "texto": "Lenda\n\nO canto do bem-te-vi\n\nConta-se que, em tempos antigos, os pássaros da mata não conseguiam acordar cedo porque o sol dormia atrás da montanha sem ninguém para chamá-lo. Um pequeno passarinho de peito amarelo voou bem alto até o topo da serra e cantou três vezes bem forte. O sol ouviu o chamado, abriu os olhos dourados e iluminou toda a floresta.",
       "enunciado": "Qual é a resolução apresentada no final dessa lenda?",
       "alternativas": [
-        "O passarinho cantou e o sol acordou.",
+        "O passarinho cantou alto e o sol se levantou.",
         "O sol dormia escondido atrás da montanha alta.",
         "Os pássaros da mata não conseguiam acordar cedo.",
         "A história se passa em tempos muito antigos."
@@ -423,7 +421,7 @@
       "enunciado": "Qual alternativa reúne corretamente narrador e tempo desse relato?",
       "alternativas": [
         "Primeira pessoa, ao pôr do sol.",
-        "Terceira pessoa, no início da manhã de domingo.",
+        "Terceira pessoa, de manhã.",
         "Primeira pessoa, durante uma madrugada de chuva.",
         "Terceira pessoa, ao meio-dia na praia vazia."
       ],

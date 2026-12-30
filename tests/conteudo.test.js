@@ -60,3 +60,11 @@ test('situação: próxima tarefa e modelo indicado seguem a ordem certa', async
   assert.match(c.texto, /a1\.md/);
   assert.equal(proximaTarefa([m('2026-12-01', ['falta'])], etapas, modelos, '2026-12-02').modelo, 'Opus');
 });
+
+test('conserto: título de cartão perde os ** (apareceriam na tela)', async () => {
+  const { consertarAssunto } = await import('../ferramentas/lib/consertos.js');
+  const feito = [];
+  const a = consertarAssunto({ id: 'x', cartoes: [{ titulo: 'O **conflito**', texto: 'O **conflito** é…' }], questoes: [] }, feito);
+  assert.deepEqual(a.cartoes[0], { titulo: 'O conflito', texto: 'O **conflito** é…' });
+  assert.equal(feito.length, 1);
+});
