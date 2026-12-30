@@ -31,7 +31,7 @@ Valem mais que as regras gerais quando houver diferença.
 9. `dica` que entrega a resposta ou copia a alternativa certa.
 10. `porque` genérico ("está errado", "não está no texto") ou repetido: diga qual foi o engano e onde olhar no texto.
 11. Questões quase iguais, ou o mesmo enunciado em textos parecidos.
-12. `lacuna` com dois `___`, ou em que mais de uma alternativa completa bem a frase.
+12. `lacuna` com dois `___`, ou em que mais de uma alternativa completa bem a frase. Todas as alternativas têm de encaixar na frase (masculino/feminino, singular/plural); se só a certa encaixa, a resposta fica entregue.
 13. Mais de 65% das `vf` verdadeiras (ou falsas).
 14. Erro de ortografia, concordância ou pontuação em qualquer texto, e vocabulário difícil demais para 10 e 11 anos (a não ser a palavra que a questão pede para descobrir).
 15. Citar "alternativa A", "letra B" ou a posição de uma opção: o app embaralha.

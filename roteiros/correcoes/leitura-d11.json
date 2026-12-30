@@ -1,0 +1,179 @@
+[
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q01",
+  "alternativas": [
+   "Eu achei a leitura divertidíssima!",
+   "O livro foi publicado neste ano.",
+   "Ele possui 96 páginas ilustradas.",
+   "A história acompanha três primos nas férias."
+  ],
+  "porque": [
+   "O ano de publicação é um dado que pode ser conferido na capa ou na ficha do livro.",
+   "A quantidade de páginas ilustradas é um fato que qualquer pessoa pode contar.",
+   "A presença de três primos na trama é um fato verificável dentro da história."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q02",
+  "alternativas": [
+   "O parque abre às 9h da manhã.",
+   "O passeio é o mais legal.",
+   "Os monitores foram muito simpáticos."
+  ],
+  "porque": [
+   "Dizer que é o passeio mais legal depende do gosto pessoal de quem visita.",
+   "A simpatia dos monitores é uma percepção pessoal, não um dado fixo."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q04",
+  "alternativas": [
+   "Os vizinhos plantaram mudas na terça.",
+   "Gostei muito da matéria.",
+   "Cuidar das plantas deixa a rua muito mais alegre."
+  ],
+  "porque": [
+   "Gostar muito da matéria expressa o sentimento pessoal de quem escreveu a carta.",
+   "Considerar a rua mais alegre é uma opinião sobre como o espaço parece."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q05",
+  "alternativas": [
+   "Banana deixa a salada deliciosa.",
+   "O lanche foi no recreio.",
+   "Cada copinho tinha pedaços de maçã e mamão.",
+   "A cantina serviu salada de frutas."
+  ],
+  "porque": [
+   "O horário do lanche é um fato: todos viram que foi no recreio.",
+   "Os ingredientes dentro do copinho podem ser conferidos por qualquer um.",
+   "O que a cantina serviu é um fato que todos os alunos viram."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q08",
+  "enunciado": "A frase \"Achei o desenho a coisa mais fofa\" mostra ___.",
+  "trocarCerta": true,
+  "alternativas": [
+   "a opinião de quem comprou",
+   "um fato sobre o caderno",
+   "uma medida que dá para contar",
+   "uma informação escrita na capa"
+  ],
+  "porque": [
+   "Fato seria dizer que o caderno tem cem folhas; achar fofo depende do gosto.",
+   "Dá para contar as folhas, mas ninguém consegue medir o quanto algo é fofo.",
+   "A capa tem o desenho da corujinha; o elogio é de quem escreveu o comentário."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q10",
+  "alternativas": [
+   "A rede antiga estava rasgada.",
+   "Fiquei feliz com a reforma.",
+   "Os jogos do fim de semana ficarão incríveis."
+  ],
+  "porque": [
+   "Sentir felicidade é um sentimento pessoal do leitor que escreveu a carta.",
+   "Dizer que os jogos ficarão incríveis é uma expectativa e opinião pessoal."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q11",
+  "trocarCerta": true,
+  "alternativas": [
+   "Ver o tiranossauro é o mais impressionante.",
+   "São quinze esqueletos.",
+   "Os esqueletos ficam no salão principal do museu.",
+   "Os visitantes caminham por passarelas elevadas."
+  ],
+  "porque": [
+   "O número quinze pode ser contado por qualquer visitante na exposição.",
+   "A localização no salão principal é um fato concreto do espaço.",
+   "As passarelas elevadas existem de verdade e podem ser vistas por quem visita."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q12",
+  "alternativas": [
+   "Perdi duas partidas seguidas.",
+   "O tabuleiro é elegante.",
+   "Dama é um ótimo exercício para o raciocínio."
+  ],
+  "porque": [
+   "Achar o tabuleiro elegante é uma opinião estética de quem olhou.",
+   "Avaliar o jogo como ótimo depende do ponto de vista de cada pessoa."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q13",
+  "alternativas": [
+   "As cores dos tapetes eram lindas demais!",
+   "Visitamos a feira no domingo.",
+   "A feira ficava perto da estação de trem.",
+   "Havia mais de vinte barracas vendendo cestos."
+  ],
+  "porque": [
+   "O dia da visita é um fato verificável no calendário.",
+   "A localização perto da estação de trem pode ser conferida no mapa.",
+   "Contar mais de vinte barracas é um dado real de quantidade."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q14",
+  "alternativas": [
+   "O experimento foi um verdadeiro sucesso.",
+   "O foguete é de garrafa plástica.",
+   "Ele alcançou trinta metros de altura no pátio.",
+   "Três turmas do 5º ano assistiram ao lançamento."
+  ],
+  "porque": [
+   "O material usado na construção (garrafa plástica) é um fato visível.",
+   "Trinta metros de altura é uma medida que pode ser comprovada.",
+   "A presença de três turmas é um fato que dá para contar."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q18",
+  "alternativas": [
+   "A massa demorou cinco minutos para dourar.",
+   "Ficou espetacular!",
+   "Essa é bem melhor do que a panqueca comum."
+  ],
+  "porque": [
+   "Chamar o sabor de espetacular expressa o gosto pessoal de quem comeu.",
+   "Comparar como bem melhor que outra panqueca é uma preferência individual."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q19",
+  "alternativas": [
+   "Projetos assim são os mais valiosos.",
+   "O ônibus ficou na praça.",
+   "Quarenta crianças pegaram livros emprestados.",
+   "Os empréstimos aconteceram em uma tarde."
+  ],
+  "porque": [
+   "O local onde o ônibus estacionou é um fato visível para todos.",
+   "Quarenta crianças é um número exato registrado nos empréstimos.",
+   "A duração de uma tarde é um dado real de tempo."
+  ]
+ },
+ {
+  "id": "lp-saeb-d11-fato-opiniao-q20",
+  "enunciado": "No relato, dizer que o segundo livro foi o mais emocionante mostra ___.",
+  "trocarCerta": true,
+  "alternativas": [
+   "uma opinião pessoal",
+   "um fato comprovado",
+   "o horário exato da leitura",
+   "a quantidade de mapas do livro"
+  ],
+  "porque": [
+   "Fato é ter lido três livros nas férias; ser o mais emocionante depende de quem leu.",
+   "O relato cita o mês de julho, não um horário de leitura.",
+   "O relato só diz que havia mapas; a frase elogia o livro, sem contar nada."
+  ]
+ }
+]

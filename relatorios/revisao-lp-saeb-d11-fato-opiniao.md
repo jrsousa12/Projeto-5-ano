@@ -58,7 +58,7 @@
 Qual trecho desse texto expressa uma opinião?
 - ✅ Eu achei a leitura divertidíssima!
 - ◻️ O livro foi publicado neste ano. — _O ano de publicação é um dado que pode ser conferido na capa ou na ficha do livro._
-- ◻️ Ele possui 96 páginas ilustradas com cores. — _A quantidade de páginas ilustradas é um fato que qualquer pessoa pode contar._
+- ◻️ Ele possui 96 páginas ilustradas. — _A quantidade de páginas ilustradas é um fato que qualquer pessoa pode contar._
 - ◻️ A história acompanha três primos nas férias. — _A presença de três primos na trama é um fato verificável dentro da história._
 - **Gabarito:** Eu achei a leitura divertidíssima!
 - **Explicação:** A palavra "achei" e o elogio "divertidíssima" mostram o sentimento pessoal de quem leu; outra pessoa pode pensar diferente.
@@ -72,8 +72,7 @@ Qual trecho desse texto expressa uma opinião?
 Qual alternativa apresenta um fato contado no comentário?
 - ✅ O parque abre às 9h da manhã.
 - ◻️ O passeio é o mais legal. — _Dizer que é o passeio mais legal depende do gosto pessoal de quem visita._
-- ◻️ Os monitores foram muito simpáticos com todos. — _A simpatia dos monitores é uma percepção pessoal, não um dado fixo._
-- ◻️ A visita foi a melhor do ano inteiro. — _Classificar a visita como a melhor expressa opinião pessoal._
+- ◻️ Os monitores foram muito simpáticos. — _A simpatia dos monitores é uma percepção pessoal, não um dado fixo._
 - **Gabarito:** O parque abre às 9h da manhã.
 - **Explicação:** O horário de abertura (9h) é um fato que pode ser conferido por qualquer visitante no portão do parque.
 - **Dica:** Procure uma informação que não muda de acordo com o gosto de cada pessoa.
@@ -101,7 +100,6 @@ Qual trecho da carta de leitor traz um fato?
 - ✅ Os vizinhos plantaram mudas na terça.
 - ◻️ Gostei muito da matéria. — _Gostar muito da matéria expressa o sentimento pessoal de quem escreveu a carta._
 - ◻️ Cuidar das plantas deixa a rua muito mais alegre. — _Considerar a rua mais alegre é uma opinião sobre como o espaço parece._
-- ◻️ Eu acho o bairro o lugar mais bonito daqui. — _Chamar o bairro de mais bonito depende do gosto de cada morador._
 - **Gabarito:** Os vizinhos plantaram mudas na terça.
 - **Explicação:** O plantio das mudas de alface na terça-feira é uma ação concreta que realmente aconteceu e pode ser confirmada.
 - **Dica:** Separe o que foi visto acontecendo do que a autora achou bonito.
@@ -113,9 +111,9 @@ Qual trecho da carta de leitor traz um fato?
 
 Qual frase do relato apresenta a opinião da narradora?
 - ✅ Banana deixa a salada deliciosa.
-- ◻️ Serviu salada hoje. — _O cardápio servido na cantina é um fato que todos os alunos viram._
+- ◻️ O lanche foi no recreio. — _O horário do lanche é um fato: todos viram que foi no recreio._
 - ◻️ Cada copinho tinha pedaços de maçã e mamão. — _Os ingredientes dentro do copinho podem ser conferidos por qualquer um._
-- ◻️ O lanche foi servido durante o recreio escolar. — _O horário do recreio é um fato concreto do dia escolar._
+- ◻️ A cantina serviu salada de frutas. — _O que a cantina serviu é um fato que todos os alunos viram._
 - **Gabarito:** Banana deixa a salada deliciosa.
 - **Explicação:** O trecho "Eu acho que... deliciosa" mostra preferência pessoal, tanto que a própria amiga prefere outra fruta.
 - **Dica:** Veja onde a autora fala de um gosto que até a amiga discorda.
@@ -145,12 +143,12 @@ Dizer que "as músicas são muito repetitivas" é um fato que pode ser provado e
 > 
 > Comprei um caderno novo de capa dura com cem folhas pautadas na papelaria da esquina. Achei o desenho de corujinha na capa a coisa mais fofa que já vi neste ano escolar! Acho que vou usar esse caderno na aula de português.
 
-A frase "Achei o desenho a coisa mais fofa" expressa uma ___.
-- ✅ opinião
-- ◻️ fato — _Não existe nenhum dado fixo sendo informado nessa frase._
-- ◻️ medida que dá para contar — _Fofa não pode ser contada com régua nem número._
-- ◻️ informação registrada na capa — _O número de folhas (cem) é um dado fixo, mas achar fofo vem de quem olha._
-- **Gabarito:** opinião
+A frase "Achei o desenho a coisa mais fofa" mostra ___.
+- ✅ a opinião de quem comprou
+- ◻️ um fato sobre o caderno — _Fato seria dizer que o caderno tem cem folhas; achar fofo depende do gosto._
+- ◻️ uma medida que dá para contar — _Dá para contar as folhas, mas ninguém consegue medir o quanto algo é fofo._
+- ◻️ uma informação escrita na capa — _A capa tem o desenho da corujinha; o elogio é de quem escreveu o comentário._
+- **Gabarito:** a opinião de quem comprou
 - **Explicação:** As expressões "Achei" e "mais fofa" indicam o gosto pessoal de quem comprou o caderno, portanto uma opinião.
 - **Dica:** Repare na palavra Achei no começo da segunda frase.
 
@@ -177,7 +175,6 @@ Qual alternativa traz um fato mencionado na carta?
 - ✅ A rede antiga estava rasgada.
 - ◻️ Fiquei feliz com a reforma. — _Sentir felicidade é um sentimento pessoal do leitor que escreveu a carta._
 - ◻️ Os jogos do fim de semana ficarão incríveis. — _Dizer que os jogos ficarão incríveis é uma expectativa e opinião pessoal._
-- ◻️ Acredito que a pintura deixou tudo perfeito. — _Chamar a pintura de perfeita depende da avaliação de cada pessoa._
 - **Gabarito:** A rede antiga estava rasgada.
 - **Explicação:** A rede estar rasgada era uma condição real e visível da quadra antes da reforma, podendo ser confirmada.
 - **Dica:** Observe o que existia concretamente antes da reforma começar.
@@ -188,11 +185,11 @@ Qual alternativa traz um fato mencionado na carta?
 > A Mostra de Dinossauros reúne quinze esqueletos em tamanho real no salão principal do museu. Os visitantes podem caminhar por passarelas elevadas para observar os detalhes. Na minha visão, o momento mais impressionante é chegar bem perto do tiranossauro gigante.
 
 Qual alternativa expressa uma opinião presente na resenha?
-- ✅ A parte mais impressionante é o gigante.
+- ✅ Ver o tiranossauro é o mais impressionante.
 - ◻️ São quinze esqueletos. — _O número quinze pode ser contado por qualquer visitante na exposição._
 - ◻️ Os esqueletos ficam no salão principal do museu. — _A localização no salão principal é um fato concreto do espaço._
 - ◻️ Os visitantes caminham por passarelas elevadas. — _As passarelas elevadas existem de verdade e podem ser vistas por quem visita._
-- **Gabarito:** A parte mais impressionante é o gigante.
+- **Gabarito:** Ver o tiranossauro é o mais impressionante.
 - **Explicação:** Usar "Na minha visão" e "mais impressionante" revela o que mais encantou a autora, mas outro visitante pode preferir outro ponto.
 - **Dica:** Procure a expressão Na minha visão no final do texto.
 
@@ -205,7 +202,6 @@ Qual dos trechos abaixo é um fato?
 - ✅ Perdi duas partidas seguidas.
 - ◻️ O tabuleiro é elegante. — _Achar o tabuleiro elegante é uma opinião estética de quem olhou._
 - ◻️ Dama é um ótimo exercício para o raciocínio. — _Avaliar o jogo como ótimo depende do ponto de vista de cada pessoa._
-- ◻️ Essa foi uma tarde divertida na casa do primo. — _Considerar a tarde divertida mostra o sentimento pessoal do narrador._
 - **Gabarito:** Perdi duas partidas seguidas.
 - **Explicação:** Perder duas partidas seguidas é um resultado concreto que aconteceu e pode ser conferido por quem jogou.
 - **Dica:** Escolha a opção que apresenta um resultado exato com número.
@@ -217,7 +213,7 @@ Qual dos trechos abaixo é um fato?
 
 Qual trecho apresenta uma opinião do relato?
 - ✅ As cores dos tapetes eram lindas demais!
-- ◻️ Visitamos a feira no domingo de manhã. — _O dia da visita é um fato verificável no calendário._
+- ◻️ Visitamos a feira no domingo. — _O dia da visita é um fato verificável no calendário._
 - ◻️ A feira ficava perto da estação de trem. — _A localização perto da estação de trem pode ser conferida no mapa._
 - ◻️ Havia mais de vinte barracas vendendo cestos. — _Contar mais de vinte barracas é um dado real de quantidade._
 - **Gabarito:** As cores dos tapetes eram lindas demais!
@@ -231,7 +227,7 @@ Qual trecho apresenta uma opinião do relato?
 
 Qual trecho representa uma opinião citada na notícia?
 - ✅ O experimento foi um verdadeiro sucesso.
-- ◻️ Foi feito de plástico. — _O material usado na construção (garrafa plástica) é um fato visível._
+- ◻️ O foguete é de garrafa plástica. — _O material usado na construção (garrafa plástica) é um fato visível._
 - ◻️ Ele alcançou trinta metros de altura no pátio. — _Trinta metros de altura é uma medida que pode ser comprovada._
 - ◻️ Três turmas do 5º ano assistiram ao lançamento. — _A presença de três turmas é um fato que dá para contar._
 - **Gabarito:** O experimento foi um verdadeiro sucesso.
@@ -249,7 +245,7 @@ O trecho "Ela tem quatro quilômetros de extensão" é um fato do texto.
 - **Dica:** Veja se a frase traz um número medido ou um julgamento pessoal.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF05LP15 · `lp-saeb-d11-fato-opiniao-q16`
-> Resenha de caderno
+> Resenha de álbum
 > 
 > O álbum de figurinhas dos animais brasileiros vem com cento e cinquenta espaços numerados. Eu achei difícil encontrar as últimas páginas completas, e acho que a coleção deveria ter mais desenhos de pássaros coloridos. Minha prima também começou a completar o mesmo álbum no sábado.
 
@@ -279,9 +275,8 @@ Qual trecho apresenta uma opinião dos moradores?
 
 Qual das frases traz um fato sobre o preparo descrito?
 - ✅ A massa demorou cinco minutos para dourar.
-- ◻️ Ficou espetacular pronta. — _Chamar o sabor de espetacular expressa o gosto pessoal de quem comeu._
+- ◻️ Ficou espetacular! — _Chamar o sabor de espetacular expressa o gosto pessoal de quem comeu._
 - ◻️ Essa é bem melhor do que a panqueca comum. — _Comparar como bem melhor que outra panqueca é uma preferência individual._
-- ◻️ O café da manhã inteiro pareceu inesquecível. — _Dizer que o café pareceu inesquecível revela um sentimento pessoal._
 - **Gabarito:** A massa demorou cinco minutos para dourar.
 - **Explicação:** O tempo de cinco minutos para dourar pode ser cronometrado por qualquer pessoa, portanto é um fato.
 - **Dica:** Escolha a frase que traz uma medida exata de tempo.
@@ -293,9 +288,9 @@ Qual das frases traz um fato sobre o preparo descrito?
 
 Qual alternativa reúne somente opinião expressa na carta?
 - ✅ Projetos assim são os mais valiosos.
-- ◻️ Estacionou na praça. — _O local onde o ônibus estacionou é um fato visível para todos._
+- ◻️ O ônibus ficou na praça. — _O local onde o ônibus estacionou é um fato visível para todos._
 - ◻️ Quarenta crianças pegaram livros emprestados. — _Quarenta crianças é um número exato registrado nos empréstimos._
-- ◻️ A ação aconteceu durante uma tarde inteira. — _A duração de uma tarde é um dado real de tempo._
+- ◻️ Os empréstimos aconteceram em uma tarde. — _A duração de uma tarde é um dado real de tempo._
 - **Gabarito:** Projetos assim são os mais valiosos.
 - **Explicação:** A expressão "Eu penso que" seguida de "os mais valiosos" apresenta a avaliação pessoal do leitor sobre a importância do projeto.
 - **Dica:** Procure o trecho introduzido pelas palavras Eu penso que.
@@ -305,12 +300,12 @@ Qual alternativa reúne somente opinião expressa na carta?
 > 
 > Durante as férias de julho, li três livros de aventura na casa dos meus avós. Cada história tinha mapas coloridos e enigmas para resolver. O segundo livro da série foi, sem dúvida, o mais emocionante que já li até hoje.
 
-No relato, dizer que o segundo livro foi o mais emocionante expressa um(a) ___.
-- ✅ opinião pessoal
-- ◻️ fato real — _Emoção não pode ser medida com fatos como a quantidade de livros lidos._
-- ◻️ horário exato da leitura nas férias — _O relato cita o mês de julho, não um horário de leitura._
-- ◻️ quantidade real de mapas encontrados — _Dizer que é o mais emocionante avalia a qualidade, sem contar mapas._
-- **Gabarito:** opinião pessoal
+No relato, dizer que o segundo livro foi o mais emocionante mostra ___.
+- ✅ uma opinião pessoal
+- ◻️ um fato comprovado — _Fato é ter lido três livros nas férias; ser o mais emocionante depende de quem leu._
+- ◻️ o horário exato da leitura — _O relato cita o mês de julho, não um horário de leitura._
+- ◻️ a quantidade de mapas do livro — _O relato só diz que havia mapas; a frase elogia o livro, sem contar nada._
+- **Gabarito:** uma opinião pessoal
 - **Explicação:** Ler três livros em julho é fato; já achar um deles "o mais emocionante" depende do gosto e sentimento de quem leu.
 - **Dica:** Pense se outra criança poderia achar o primeiro livro mais emocionante.
 

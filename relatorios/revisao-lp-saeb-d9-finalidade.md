@@ -161,11 +161,11 @@ A finalidade principal desse texto é convidar as pessoas para visitar os lagos.
 > Escolas da região plantaram trezentas mudas de árvores nativas no sábado passado. A ação contou com a ajuda de alunos, pais e professores. As mudas foram colocadas em terrenos vazios perto da avenida principal para aumentar a sombra e refrescar o bairro nos próximos anos.
 
 A finalidade principal desse texto é ___ sobre um plantio de árvores.
-- ✅ informar
-- ◻️ ensinar — _O texto relata o plantio que já aconteceu, sem dar passos de como plantar uma muda._
-- ◻️ convidar as famílias para o próximo sábado — _O evento ocorreu no sábado passado; ninguém está sendo chamado para comparecer._
-- ◻️ divertir com uma piada sobre o bairro — _O tom é sério e direto, sem brincadeiras nem humor._
-- **Gabarito:** informar
+- ✅ dar uma notícia
+- ◻️ dar instruções — _O texto conta um plantio que já aconteceu, sem dar os passos de como plantar uma muda._
+- ◻️ fazer piada — _O tom é sério e direto, sem brincadeiras nem humor._
+- ◻️ fazer um convite — _O plantio foi no sábado passado; ninguém está sendo chamado para participar._
+- **Gabarito:** dar uma notícia
 - **Explicação:** O texto apresenta quem participou, quando, onde e por que o plantio aconteceu, cumprindo a função de informar sobre um fato real.
 - **Dica:** Observe o tempo dos verbos: plantaram, contou, foram colocadas.
 
@@ -186,12 +186,12 @@ Para que esse texto foi escrito?
 > — Trouxe sim, está no bolso da frente da mochila — respondeu Pedro.
 > — Ótimo! Então vou recortar as fotos dos planetas enquanto você desenha as órbitas na folha.
 
-Esse texto representa principalmente
-- ✅ uma conversa entre colegas.
-- ◻️ um aviso para a turma. — _Nenhuma direção ou professor está enviando alerta para uma turma inteira._
-- ◻️ uma lista com o passo a passo de um cartaz. — _Eles só dividem duas tarefas, sem ensinar como montar um cartaz passo a passo._
-- ◻️ um pedido para comprar cola branca nova. — _Pedro já trouxe a cola branca na mochila; ninguém precisa comprar outra._
-- **Gabarito:** uma conversa entre colegas.
+Para que serve essa troca de falas?
+- ✅ Combinar um trabalho em dupla.
+- ◻️ Pedir cola emprestada. — _Lara só confere se Pedro trouxe a cola; ninguém pede nada emprestado._
+- ◻️ Ensinar a montar um cartaz de planetas. — _Eles dividem as tarefas entre si, sem explicar a ninguém o passo a passo._
+- ◻️ Contar uma aventura no espaço. — _Os planetas são o tema do trabalho de ciências; não há aventura nenhuma._
+- **Gabarito:** Combinar um trabalho em dupla.
 - **Explicação:** Os travessões mostram duas pessoas falando diretamente uma com a outra para combinar o trabalho em grupo.
 - **Dica:** Observe quem faz perguntas e quem responde usando travessões.
 
@@ -226,7 +226,7 @@ Qual é o principal objetivo desse texto?
 
 Qual é a finalidade central desse texto?
 - ✅ Incentivar a troca de livros.
-- ◻️ Falar de uma gaveta. — _A gaveta é só o lugar onde livros antigos ficam parados, sem história._
+- ◻️ Vender livros usados. — _O texto fala em caixa de trocas e em dividir histórias; não há preço nem venda._
 - ◻️ Explicar como encapar livros gastos em casa. — _Não há passos nem materiais ensinando a encapar livros._
 - ◻️ Divulgar o resultado de uma feira que já acabou. — _A ação ainda está aberta, convidando as crianças a trazer exemplares._
 - **Gabarito:** Incentivar a troca de livros.
@@ -276,7 +276,7 @@ Esse texto foi escrito principalmente para divertir as crianças com uma histór
 
 Qual é a finalidade principal desse texto?
 - ✅ Solicitar uma melhoria à escola.
-- ◻️ Divulgar uma corrida. — _Não há convite nem data de nenhuma corrida ou competição._
+- ◻️ Agradecer à direção. — _O agradecimento só encerra o texto com educação; o motivo de escrever vem antes._
 - ◻️ Ensinar a prender o cadeado com segurança. — _O texto menciona prender bicicletas com segurança, mas não ensina o passo a passo._
 - ◻️ Informar a distância da ciclovia do bairro. — _A ciclovia é apenas citada para mostrar que muitos alunos chegam pedalando._
 - **Gabarito:** Solicitar uma melhoria à escola.
@@ -290,7 +290,7 @@ Qual é a finalidade principal desse texto?
 
 Qual objetivo explica melhor por que esse texto circula nos bairros?
 - ✅ Orientar e incentivar a vacinação.
-- ◻️ Falar dos postos de saúde. — _O posto aparece apenas como local para procurar, sem contar sua história._
+- ◻️ Informar o horário do posto. — _O texto manda procurar o posto, mas não diz a que horas ele abre._
 - ◻️ Ensinar a preencher uma caderneta em casa. — _Não existem instruções de como escrever ou preencher a caderneta._
 - ◻️ Divertir as crianças antes da ida ao médico. — _O tom é de cuidado e saúde, sem piadas nem brincadeiras._
 - **Gabarito:** Orientar e incentivar a vacinação.
@@ -322,7 +322,7 @@ Qual é a finalidade desse texto?
 > Voava livre pelo vento
 > em uma tarde bonita.
 
-Pelos versos e imagens criativas, a finalidade do texto é ___.
+A finalidade principal desse texto é ___.
 - ✅ encantar e divertir o leitor
 - ◻️ ensinar a fazer uma rabiola — _A rabiola de fita aparece na imagem poética, sem instruções de montagem._
 - ◻️ informar a altura das nuvens brancas no céu — _Não há números nem dados reais medindo a altura das nuvens._

@@ -85,7 +85,7 @@
       "alternativas": [
         "Eu achei a leitura divertidíssima!",
         "O livro foi publicado neste ano.",
-        "Ele possui 96 páginas ilustradas com cores.",
+        "Ele possui 96 páginas ilustradas.",
         "A história acompanha três primos nas férias."
       ],
       "porque": [
@@ -106,13 +106,11 @@
       "alternativas": [
         "O parque abre às 9h da manhã.",
         "O passeio é o mais legal.",
-        "Os monitores foram muito simpáticos com todos.",
-        "A visita foi a melhor do ano inteiro."
+        "Os monitores foram muito simpáticos."
       ],
       "porque": [
         "Dizer que é o passeio mais legal depende do gosto pessoal de quem visita.",
-        "A simpatia dos monitores é uma percepção pessoal, não um dado fixo.",
-        "Classificar a visita como a melhor expressa opinião pessoal."
+        "A simpatia dos monitores é uma percepção pessoal, não um dado fixo."
       ],
       "explicacao": "O horário de abertura (9h) é um fato que pode ser conferido por qualquer visitante no portão do parque.",
       "dica": "Procure uma informação que não muda de acordo com o gosto de cada pessoa."
@@ -148,13 +146,11 @@
       "alternativas": [
         "Os vizinhos plantaram mudas na terça.",
         "Gostei muito da matéria.",
-        "Cuidar das plantas deixa a rua muito mais alegre.",
-        "Eu acho o bairro o lugar mais bonito daqui."
+        "Cuidar das plantas deixa a rua muito mais alegre."
       ],
       "porque": [
         "Gostar muito da matéria expressa o sentimento pessoal de quem escreveu a carta.",
-        "Considerar a rua mais alegre é uma opinião sobre como o espaço parece.",
-        "Chamar o bairro de mais bonito depende do gosto de cada morador."
+        "Considerar a rua mais alegre é uma opinião sobre como o espaço parece."
       ],
       "explicacao": "O plantio das mudas de alface na terça-feira é uma ação concreta que realmente aconteceu e pode ser confirmada.",
       "dica": "Separe o que foi visto acontecendo do que a autora achou bonito."
@@ -168,14 +164,14 @@
       "enunciado": "Qual frase do relato apresenta a opinião da narradora?",
       "alternativas": [
         "Banana deixa a salada deliciosa.",
-        "Serviu salada hoje.",
+        "O lanche foi no recreio.",
         "Cada copinho tinha pedaços de maçã e mamão.",
-        "O lanche foi servido durante o recreio escolar."
+        "A cantina serviu salada de frutas."
       ],
       "porque": [
-        "O cardápio servido na cantina é um fato que todos os alunos viram.",
+        "O horário do lanche é um fato: todos viram que foi no recreio.",
         "Os ingredientes dentro do copinho podem ser conferidos por qualquer um.",
-        "O horário do recreio é um fato concreto do dia escolar."
+        "O que a cantina serviu é um fato que todos os alunos viram."
       ],
       "explicacao": "O trecho \"Eu acho que... deliciosa\" mostra preferência pessoal, tanto que a própria amiga prefere outra fruta.",
       "dica": "Veja onde a autora fala de um gosto que até a amiga discorda."
@@ -208,17 +204,17 @@
       "habilidade": "EF05LP15",
       "nivel": 1,
       "texto": "Comentário\n\nComprei um caderno novo de capa dura com cem folhas pautadas na papelaria da esquina. Achei o desenho de corujinha na capa a coisa mais fofa que já vi neste ano escolar! Acho que vou usar esse caderno na aula de português.",
-      "enunciado": "A frase \"Achei o desenho a coisa mais fofa\" expressa uma ___.",
+      "enunciado": "A frase \"Achei o desenho a coisa mais fofa\" mostra ___.",
       "alternativas": [
-        "opinião",
-        "fato",
-        "medida que dá para contar",
-        "informação registrada na capa"
+        "a opinião de quem comprou",
+        "um fato sobre o caderno",
+        "uma medida que dá para contar",
+        "uma informação escrita na capa"
       ],
       "porque": [
-        "Não existe nenhum dado fixo sendo informado nessa frase.",
-        "Fofa não pode ser contada com régua nem número.",
-        "O número de folhas (cem) é um dado fixo, mas achar fofo vem de quem olha."
+        "Fato seria dizer que o caderno tem cem folhas; achar fofo depende do gosto.",
+        "Dá para contar as folhas, mas ninguém consegue medir o quanto algo é fofo.",
+        "A capa tem o desenho da corujinha; o elogio é de quem escreveu o comentário."
       ],
       "explicacao": "As expressões \"Achei\" e \"mais fofa\" indicam o gosto pessoal de quem comprou o caderno, portanto uma opinião.",
       "dica": "Repare na palavra Achei no começo da segunda frase."
@@ -254,13 +250,11 @@
       "alternativas": [
         "A rede antiga estava rasgada.",
         "Fiquei feliz com a reforma.",
-        "Os jogos do fim de semana ficarão incríveis.",
-        "Acredito que a pintura deixou tudo perfeito."
+        "Os jogos do fim de semana ficarão incríveis."
       ],
       "porque": [
         "Sentir felicidade é um sentimento pessoal do leitor que escreveu a carta.",
-        "Dizer que os jogos ficarão incríveis é uma expectativa e opinião pessoal.",
-        "Chamar a pintura de perfeita depende da avaliação de cada pessoa."
+        "Dizer que os jogos ficarão incríveis é uma expectativa e opinião pessoal."
       ],
       "explicacao": "A rede estar rasgada era uma condição real e visível da quadra antes da reforma, podendo ser confirmada.",
       "dica": "Observe o que existia concretamente antes da reforma começar."
@@ -273,7 +267,7 @@
       "texto": "Resenha de exposição\n\nA Mostra de Dinossauros reúne quinze esqueletos em tamanho real no salão principal do museu. Os visitantes podem caminhar por passarelas elevadas para observar os detalhes. Na minha visão, o momento mais impressionante é chegar bem perto do tiranossauro gigante.",
       "enunciado": "Qual alternativa expressa uma opinião presente na resenha?",
       "alternativas": [
-        "A parte mais impressionante é o gigante.",
+        "Ver o tiranossauro é o mais impressionante.",
         "São quinze esqueletos.",
         "Os esqueletos ficam no salão principal do museu.",
         "Os visitantes caminham por passarelas elevadas."
@@ -296,13 +290,11 @@
       "alternativas": [
         "Perdi duas partidas seguidas.",
         "O tabuleiro é elegante.",
-        "Dama é um ótimo exercício para o raciocínio.",
-        "Essa foi uma tarde divertida na casa do primo."
+        "Dama é um ótimo exercício para o raciocínio."
       ],
       "porque": [
         "Achar o tabuleiro elegante é uma opinião estética de quem olhou.",
-        "Avaliar o jogo como ótimo depende do ponto de vista de cada pessoa.",
-        "Considerar a tarde divertida mostra o sentimento pessoal do narrador."
+        "Avaliar o jogo como ótimo depende do ponto de vista de cada pessoa."
       ],
       "explicacao": "Perder duas partidas seguidas é um resultado concreto que aconteceu e pode ser conferido por quem jogou.",
       "dica": "Escolha a opção que apresenta um resultado exato com número."
@@ -316,7 +308,7 @@
       "enunciado": "Qual trecho apresenta uma opinião do relato?",
       "alternativas": [
         "As cores dos tapetes eram lindas demais!",
-        "Visitamos a feira no domingo de manhã.",
+        "Visitamos a feira no domingo.",
         "A feira ficava perto da estação de trem.",
         "Havia mais de vinte barracas vendendo cestos."
       ],
@@ -337,7 +329,7 @@
       "enunciado": "Qual trecho representa uma opinião citada na notícia?",
       "alternativas": [
         "O experimento foi um verdadeiro sucesso.",
-        "Foi feito de plástico.",
+        "O foguete é de garrafa plástica.",
         "Ele alcançou trinta metros de altura no pátio.",
         "Três turmas do 5º ano assistiram ao lançamento."
       ],
@@ -365,7 +357,7 @@
       "tipo": "vf",
       "habilidade": "EF05LP15",
       "nivel": 2,
-      "texto": "Resenha de caderno\n\nO álbum de figurinhas dos animais brasileiros vem com cento e cinquenta espaços numerados. Eu achei difícil encontrar as últimas páginas completas, e acho que a coleção deveria ter mais desenhos de pássaros coloridos. Minha prima também começou a completar o mesmo álbum no sábado.",
+      "texto": "Resenha de álbum\n\nO álbum de figurinhas dos animais brasileiros vem com cento e cinquenta espaços numerados. Eu achei difícil encontrar as últimas páginas completas, e acho que a coleção deveria ter mais desenhos de pássaros coloridos. Minha prima também começou a completar o mesmo álbum no sábado.",
       "afirmacao": "A frase \"a coleção deveria ter mais desenhos de pássaros\" é um fato comprovável.",
       "resposta": false,
       "explicacao": "Falso! A palavra \"deveria\" combinada com \"acho que\" expressa uma sugestão e opinião pessoal sobre o álbum, não um fato.",
@@ -401,14 +393,12 @@
       "enunciado": "Qual das frases traz um fato sobre o preparo descrito?",
       "alternativas": [
         "A massa demorou cinco minutos para dourar.",
-        "Ficou espetacular pronta.",
-        "Essa é bem melhor do que a panqueca comum.",
-        "O café da manhã inteiro pareceu inesquecível."
+        "Ficou espetacular!",
+        "Essa é bem melhor do que a panqueca comum."
       ],
       "porque": [
         "Chamar o sabor de espetacular expressa o gosto pessoal de quem comeu.",
-        "Comparar como bem melhor que outra panqueca é uma preferência individual.",
-        "Dizer que o café pareceu inesquecível revela um sentimento pessoal."
+        "Comparar como bem melhor que outra panqueca é uma preferência individual."
       ],
       "explicacao": "O tempo de cinco minutos para dourar pode ser cronometrado por qualquer pessoa, portanto é um fato.",
       "dica": "Escolha a frase que traz uma medida exata de tempo."
@@ -422,9 +412,9 @@
       "enunciado": "Qual alternativa reúne somente opinião expressa na carta?",
       "alternativas": [
         "Projetos assim são os mais valiosos.",
-        "Estacionou na praça.",
+        "O ônibus ficou na praça.",
         "Quarenta crianças pegaram livros emprestados.",
-        "A ação aconteceu durante uma tarde inteira."
+        "Os empréstimos aconteceram em uma tarde."
       ],
       "porque": [
         "O local onde o ônibus estacionou é um fato visível para todos.",
@@ -440,17 +430,17 @@
       "habilidade": "EF05LP15",
       "nivel": 3,
       "texto": "Relato de leitura\n\nDurante as férias de julho, li três livros de aventura na casa dos meus avós. Cada história tinha mapas coloridos e enigmas para resolver. O segundo livro da série foi, sem dúvida, o mais emocionante que já li até hoje.",
-      "enunciado": "No relato, dizer que o segundo livro foi o mais emocionante expressa um(a) ___.",
+      "enunciado": "No relato, dizer que o segundo livro foi o mais emocionante mostra ___.",
       "alternativas": [
-        "opinião pessoal",
-        "fato real",
-        "horário exato da leitura nas férias",
-        "quantidade real de mapas encontrados"
+        "uma opinião pessoal",
+        "um fato comprovado",
+        "o horário exato da leitura",
+        "a quantidade de mapas do livro"
       ],
       "porque": [
-        "Emoção não pode ser medida com fatos como a quantidade de livros lidos.",
+        "Fato é ter lido três livros nas férias; ser o mais emocionante depende de quem leu.",
         "O relato cita o mês de julho, não um horário de leitura.",
-        "Dizer que é o mais emocionante avalia a qualidade, sem contar mapas."
+        "O relato só diz que havia mapas; a frase elogia o livro, sem contar nada."
       ],
       "explicacao": "Ler três livros em julho é fato; já achar um deles \"o mais emocionante\" depende do gosto e sentimento de quem leu.",
       "dica": "Pense se outra criança poderia achar o primeiro livro mais emocionante."

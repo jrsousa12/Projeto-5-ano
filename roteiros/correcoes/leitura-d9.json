@@ -1,0 +1,79 @@
+[
+ {
+  "id": "lp-saeb-d9-finalidade-q08",
+  "trocarCerta": true,
+  "alternativas": [
+   "dar uma notícia",
+   "dar instruções",
+   "fazer piada",
+   "fazer um convite"
+  ],
+  "porque": [
+   "O texto conta um plantio que já aconteceu, sem dar os passos de como plantar uma muda.",
+   "O tom é sério e direto, sem brincadeiras nem humor.",
+   "O plantio foi no sábado passado; ninguém está sendo chamado para participar."
+  ]
+ },
+ {
+  "id": "lp-saeb-d9-finalidade-q10",
+  "enunciado": "Para que serve essa troca de falas?",
+  "trocarCerta": true,
+  "alternativas": [
+   "Combinar um trabalho em dupla.",
+   "Pedir cola emprestada.",
+   "Ensinar a montar um cartaz de planetas.",
+   "Contar uma aventura no espaço."
+  ],
+  "porque": [
+   "Lara só confere se Pedro trouxe a cola; ninguém pede nada emprestado.",
+   "Eles dividem as tarefas entre si, sem explicar a ninguém o passo a passo.",
+   "Os planetas são o tema do trabalho de ciências; não há aventura nenhuma."
+  ]
+ },
+ {
+  "id": "lp-saeb-d9-finalidade-q13",
+  "alternativas": [
+   "Incentivar a troca de livros.",
+   "Vender livros usados.",
+   "Explicar como encapar livros gastos em casa.",
+   "Divulgar o resultado de uma feira que já acabou."
+  ],
+  "porque": [
+   "O texto fala em caixa de trocas e em dividir histórias; não há preço nem venda.",
+   "Não há passos nem materiais ensinando a encapar livros.",
+   "A ação ainda está aberta, convidando as crianças a trazer exemplares."
+  ]
+ },
+ {
+  "id": "lp-saeb-d9-finalidade-q17",
+  "alternativas": [
+   "Solicitar uma melhoria à escola.",
+   "Agradecer à direção.",
+   "Ensinar a prender o cadeado com segurança.",
+   "Informar a distância da ciclovia do bairro."
+  ],
+  "porque": [
+   "O agradecimento só encerra o texto com educação; o motivo de escrever vem antes.",
+   "O texto menciona prender bicicletas com segurança, mas não ensina o passo a passo.",
+   "A ciclovia é apenas citada para mostrar que muitos alunos chegam pedalando."
+  ]
+ },
+ {
+  "id": "lp-saeb-d9-finalidade-q18",
+  "alternativas": [
+   "Orientar e incentivar a vacinação.",
+   "Informar o horário do posto.",
+   "Ensinar a preencher uma caderneta em casa.",
+   "Divertir as crianças antes da ida ao médico."
+  ],
+  "porque": [
+   "O texto manda procurar o posto, mas não diz a que horas ele abre.",
+   "Não existem instruções de como escrever ou preencher a caderneta.",
+   "O tom é de cuidado e saúde, sem piadas nem brincadeiras."
+  ]
+ },
+ {
+  "id": "lp-saeb-d9-finalidade-q20",
+  "enunciado": "A finalidade principal desse texto é ___."
+ }
+]

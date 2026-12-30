@@ -2,6 +2,12 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmy9vm2bo",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Colar no Gemini o roteiros/lotes/lote-14.md (leitura D12 e D13) e enviar a resposta; depois D14/D15 e os assuntos com figura (o ciclo.js gera os lotes)"
+    },
+    {
       "id": "aprovar-lp-saeb-d9-finalidade-lp-saeb-d11-fato-opiniao",
       "tipo": "revisar",
       "detalhes": [],
@@ -11,12 +17,6 @@
         "lp-saeb-d11-fato-opiniao"
       ],
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "pmy9ixoze",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Colar no Gemini o roteiros/lotes/lote-13.md (leitura D9 e D11) e enviar a resposta; depois D12/D13, D14/D15 e os assuntos com figura (o ciclo.js gera os lotes)"
     },
     {
       "id": "aprovar-lp-saeb-d7-enredo-lp-saeb-d8-causa",

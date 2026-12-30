@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 30/12._
 
 ### 👉 Próxima tarefa
-- Colar no Gemini o roteiros/lotes/lote-13.md (leitura D9 e D11) e enviar a resposta; depois D12/D13, D14/D15 e os assuntos com figura (o ciclo.js gera os lotes)
+- Colar no Gemini o roteiros/lotes/lote-14.md (leitura D12 e D13) e enviar a resposta; depois D14/D15 e os assuntos com figura (o ciclo.js gera os lotes)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
