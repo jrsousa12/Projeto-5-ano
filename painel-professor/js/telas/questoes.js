@@ -8,6 +8,7 @@ import { respostaCerta } from '../../../app-aluna/js/questoes/corrigir.js';
 import { novoIdQuestao } from '../../../app-aluna/js/motor/ajustes-professor.js';
 import { toast } from '../../../app-aluna/js/comum.js';
 import { listaMaterias, pronto, assuntoOriginal, infoAssunto, definirAjustes } from '../conteudo.js';
+import { apoioHtml } from '../../../app-aluna/js/questoes/montar.js';
 import { formQuestaoHtml, ligarForm, lerForm, modeloDe } from './questao-form.js';
 
 const vazio = () => ({ id: '', d: '', o: [], q: [], mudou: false });
@@ -67,7 +68,7 @@ function escolher(painel) {
   ligarEnviar(painel);
 }
 
-const resumoQuestao = (q) => `${q.tipo === 'vf' ? md(q.afirmacao) : md(q.enunciado)}<br><small>✅ ${md(respostaCerta(q))} · nível ${q.nivel} · ${esc(q.habilidade || '')}</small>`;
+const resumoQuestao = (q) => `${apoioHtml(q)}${q.tipo === 'vf' ? md(q.afirmacao) : md(q.enunciado)}<br><small>✅ ${md(respostaCerta(q))} · nível ${q.nivel} · ${esc(q.habilidade || '')}</small>`;
 
 export async function telaQuestoes(painel, aid) {
   if (!aid || !pronto(aid)) { escolher(painel); return; }

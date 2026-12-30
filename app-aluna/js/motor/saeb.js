@@ -8,7 +8,7 @@ export const descritor = (cod) => porCod.get(cod) || null;
 export function descritorDe(q, assuntoId) {
   if (q.descritor !== undefined) return porCod.has(q.descritor) ? q.descritor : null;
   const texto = String(q.enunciado || q.afirmacao || '').replace(/\*\*/g, '').trim().toLowerCase();
-  const regra = (REGRAS[assuntoId] || []).find((r) => (!r.hab || r.hab === q.habilidade) && (!r.re || r.re.test(texto)));
+  const regra = (REGRAS[assuntoId] || []).find((r) => (!r.hab || r.hab === q.habilidade) && (!r.fig || r.fig === q.figura?.tipo) && (!r.re || r.re.test(texto)));
   return regra?.d || null;
 }
 

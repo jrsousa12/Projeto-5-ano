@@ -11,6 +11,11 @@
   --noite: #2c3b6e;
   --fundo: #fbf6ec;
   --papel: #ffffff;
+  /* figuras das questões: cartão claro nos dois temas */
+  --fig-papel: #ffffff;
+  --fig-texto: #2a2a3a;
+  --fig-linha: #b9c0d4;
+  --fig-faixa: #edf2fb;
   --linha: #e7dcc7;
   --texto: #2a2a3a;
   --suave: #6b6b80;

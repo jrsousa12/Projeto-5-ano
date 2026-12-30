@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 49c1361 -->
+<!-- ultimo-commit: 39e15b2 -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -13,6 +13,9 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `d564eb3` Calendário de provas, trabalhos e entregas (etapa 11)
 - 📦 `49c1361` Testes: botões achados pelo texto exato (fim da falha por sorteio no ideias.mjs)
 - 🔧 Etapa 10.5, item 5: 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15) e prompt lote-12 (D7 e D8)
+- 🔧 Questões com figura (etapa 10.5, item 5): 8 tipos de desenho no app, painel, folha impressa, validador, relatório e prompts; 7 assuntos cadastrados (LP D5; MA D1 a D5, D14, D22, D27, D28)
+- 📦 `39e15b2` Leitura do Saeb: 8 assuntos novos (D7 a D15) e prompt lote-12 do Gemini
+- ✅ Resolvido: Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — Assuntos de leitura e de figura cadastrados; o resto virou pendência própria
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

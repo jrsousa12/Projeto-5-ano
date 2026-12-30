@@ -5,6 +5,7 @@
 - **Dados para calibrar** ficam em fichas (`motor/fichas-*.js` etc.), nunca no motor. Caixa de pergunta: `js/dialogo.js` (nunca `confirm()`). Arrastar: `js/arrastar.js`.
 - **Rotas**: `js/app.js`. Uma tela por arquivo em `js/telas/`.
 - **Questões**: um tipo por arquivo em `js/questoes/`; resposta certa só pela regra única `corrigir.js`.
+- **Figuras das questões** (`q.figura`, 30/12): dados no JSON, desenho em `js/figuras/` (um arquivo por tipo: tabela, grafico, reta, malha, mapa, formas, quadrinhos, cartaz; ficha das formas em `fichas-formas.js`; cada um com `desenhar`/`descrever`/`conferir`); `apoioHtml(q)` = texto + figura. Formatos e modelos: `roteiros/regras-figuras.md` (os testes usam os modelos de lá). `"figura": true` no assunto (`materias.json`) → toda questão precisa de desenho. Testes: `tests/figuras.*`.
 - **Motores** (`js/motor/`): revisão espaçada, sessão/prática, estrelas, medalhas, tarefas, relatório.
 - **Questões "nova"** (acrescentadas, ainda sem aprovação): `conteudo.js` esconde fora do modo prévia; o painel nunca mostra.
 - **Progresso**: `localStorage` `clau-v1`; campo novo entra em `base()` de `js/estado.js` (o `carregar()` mescla). Rodada em andamento: `clau-rodada`.

@@ -4,6 +4,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, acharAssunto } from './lib/arquivos.js';
 import { respostaCerta } from '../app-aluna/js/questoes/corrigir.js';
+import { apoioTexto } from './lib/apoio.js';
 import { conferirAssunto } from './lib/conferir-contas.js';
 import { conferirAssunto as conferirTeoria, TIPOS } from './lib/teoria.js';
 import { sugestoesAssunto } from './lib/fichas-teoria.js';
@@ -36,6 +37,8 @@ export function relatorio(a) {
     ...a.palavrasChave.map((p) => `- **${p.termo}**: ${p.significado}`), '', '## Resumão', ...a.resumao.map((x) => `- ${x}`), '', '## Questões');
   a.questoes.forEach((q, i) => {
     l.push('', `### ${q.nova ? '🆕 ' : ''}${i + 1}. ${TIPO[q.tipo]} · nível ${q.nivel} · ${q.habilidade} · \`${q.id}\``);
+    const apoio = apoioTexto(q);
+    if (apoio.length) l.push(...apoio, '');
     l.push(q.tipo === 'vf' ? q.afirmacao : q.enunciado);
     if (q.alternativas) q.alternativas.forEach((x, j) => l.push(`- ${j === 0 ? '✅' : '◻️'} ${x}${j > 0 && q.porque ? ` — _${q.porque[j - 1]}_` : ''}`));
     l.push(`- **Gabarito:** ${respostaCerta(q)}`, `- **Explicação:** ${q.explicacao}`);

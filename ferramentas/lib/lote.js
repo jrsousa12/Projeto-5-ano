@@ -8,10 +8,14 @@ const LOTES = join(RAIZ, 'roteiros', 'lotes');
 const trecho = (t, de, ate) => t.slice(t.indexOf(de), ate ? t.indexOf(ate) : undefined);
 
 // Os próximos `n` assuntos de materias.json que ainda não têm conteúdo.
-// Leitura do Saeb vai de 2 em 2: cada questão leva um texto, e a resposta do Gemini fica longa.
+// Assuntos do Saeb vão de 2 em 2 (cada questão leva um texto ou uma figura, e a resposta fica longa) e só com
+// outros de mesmas regras: leitura com leitura, figura com figura, da mesma matéria.
 export function proximosSemConteudo(n = 3) {
-  return materias().flatMap((m) => m.assuntos.map((a) => a.id)).filter((id) => !acharAssunto(id))
-    .slice(0, n).filter((id, i, l) => i < 2 || !l.some((x) => x.startsWith('lp-saeb-')));
+  const faltam = materias().flatMap((m) => m.assuntos.map((a) => ({ id: a.id, saeb: a.id.includes('-saeb-'), regras: `${m.id} ${Boolean(a.figura)}` })))
+    .filter((a) => !acharAssunto(a.id));
+  const [primeiro] = faltam;
+  if (!primeiro?.saeb) return faltam.filter((a) => !a.saeb).slice(0, n).map((a) => a.id);
+  return faltam.filter((a) => a.saeb && a.regras === primeiro.regras).slice(0, Math.min(n, 2)).map((a) => a.id);
 }
 
 function montarLote(ids, montarPrompt) {
@@ -26,7 +30,7 @@ function montarLote(ids, montarPrompt) {
     .replace('## REGRAS PEDAGÓGICAS', '## REGRAS PEDAGÓGICAS (valem para todos os assuntos)')
     .replace('## QUANTIDADES', '## QUANTIDADES (para cada assunto)')
     .replace('uma das habilidades acima', 'uma das habilidades do respectivo assunto');
-  const ini = prompts[0].indexOf('```json');
+  const ini = prompts[0].indexOf('```json', prompts[0].indexOf('### Formato da resposta'));
   const exemplo = prompts[0].slice(ini, prompts[0].indexOf('```', ini + 7) + 3).replace('"materia": "portugues"', '"materia": "a matéria indicada no assunto"');
   const revisao = prompts[0].slice(prompts[0].indexOf('Antes de responder, revise:')).trim()
     .replace('revise:', `revise cada um dos ${ids.length} JSONs:`).replace('da lista acima', 'da lista do respectivo assunto');

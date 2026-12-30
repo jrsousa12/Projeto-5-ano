@@ -4,6 +4,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, acharAssunto } from './lib/arquivos.js';
+import { apoioTexto } from './lib/apoio.js';
 import { embaralhar } from '../app-aluna/js/util/sorteio.js';
 
 const args = process.argv.slice(2);
@@ -15,7 +16,7 @@ const mostrar = (q) => {
     : q.tipo === 'ligar' ? q.pares.map(([a, b]) => `- ${a} ↔ ${b}`)
     : q.tipo === 'ordenar' ? q.itens.map((x, i) => `- ${i + 1}. ${x}`)
     : (q.alternativas || []).map((x, j) => `- ${j ? '◻️' : '✅'} ${x}${q.porque?.[j - 1] ? ` — _${q.porque[j - 1]}_` : ''}`);
-  return [`**${q.id}** (${q.tipo}, ${q.habilidade}, nível ${q.nivel}) ${q.enunciado || ''}`, ...c, `- **Explicação:** ${q.explicacao}`, ''];
+  return [`**${q.id}** (${q.tipo}, ${q.habilidade}, nível ${q.nivel}) ${q.enunciado || ''}`, ...apoioTexto(q), ...c, `- **Explicação:** ${q.explicacao}`, ''];
 };
 const l = ['# Amostra de questões aprovadas', '', 'Leia com olho de professora: o gabarito está certo? O texto serve para o 5º ano?', ''];
 for (const id of String(ids || '').split(',').filter(Boolean)) {

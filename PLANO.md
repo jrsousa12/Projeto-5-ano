@@ -17,8 +17,8 @@ _Atualizado em 30/12._
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |
 |---|---|---|---|
-| 09/12 | Matemática | já foi | 5 de 5 |
-| 10/12 | Língua Portuguesa | já foi | 18 de 26 |
+| 09/12 | Matemática | já foi | 5 de 11 |
+| 10/12 | Língua Portuguesa | já foi | 18 de 27 |
 | 11/12 | História | já foi | 1 de 1 |
 | 11/12 | Geografia | já foi | 1 de 1 |
 | 14/12 | Ciências | já foi | 4 de 4 |
@@ -47,10 +47,10 @@ _Atualizado em 30/12._
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
 
-### Conteúdo (30 no app · 0 aguardando o dono · 8 com prompt pronto)
+### Conteúdo (30 no app · 0 aguardando o dono · 15 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
-- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.) · ✅ Leitura: achar informações no texto (20 q.) · ✅ Leitura: o sentido das palavras no texto (20 q.) · ✅ Leitura: o que o texto não diz direto (20 q.) · ✅ Leitura: qual é o tema do texto (20 q.) · 📝 Leitura: o problema que move a história · 📝 Leitura: causa e consequência · 📝 Leitura: para que serve o texto · 📝 Leitura: fato ou opinião? · 📝 Leitura: palavras que ligam as ideias · 📝 Leitura: o que tem graça no texto · 📝 Leitura: o que a pontuação quer dizer · 📝 Leitura: comparar dois textos
-- **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.)
+- **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.) · ✅ Leitura: achar informações no texto (20 q.) · ✅ Leitura: o sentido das palavras no texto (20 q.) · ✅ Leitura: o que o texto não diz direto (20 q.) · ✅ Leitura: qual é o tema do texto (20 q.) · 📝 Leitura: o problema que move a história · 📝 Leitura: causa e consequência · 📝 Leitura: para que serve o texto · 📝 Leitura: fato ou opinião? · 📝 Leitura: palavras que ligam as ideias · 📝 Leitura: o que tem graça no texto · 📝 Leitura: o que a pontuação quer dizer · 📝 Leitura: comparar dois textos · 📝 Leitura: tirinhas e cartazes
+- **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.) · 📝 Mapas: localização e caminhos · 📝 Sólidos geométricos e planificações · 📝 Polígonos: lados, ângulos e quadriláteros · 📝 Ampliar e reduzir figuras na malha · 📝 Números na reta numérica · 📝 Tabelas e gráficos
 - **História**: ✅ A Constituição Federal (40 q.)
 - **Geografia**: ✅ Climas do Brasil (40 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)

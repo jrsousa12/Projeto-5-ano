@@ -1,17 +1,17 @@
 // Exercícios para imprimir: escolher o assunto e a quantidade → folha A4 com espaço para o nome e gabarito no fim.
 // As alternativas são embaralhadas (no arquivo, a 1ª é a certa).
 import { esc, md } from '../../../app-aluna/js/util/html.js';
-import { textoHtml } from '../../../app-aluna/js/questoes/montar.js';
+import { apoioHtml } from '../../../app-aluna/js/questoes/montar.js';
 import { embaralhar } from '../../../app-aluna/js/util/sorteio.js';
 import { listaMaterias, pronto, assunto, infoAssunto } from '../conteudo.js';
 
 const LETRAS = 'abcdefgh';
 const lacuna = (txt) => md(txt).replace(/_{2,}/g, '<span class="linha-lacuna"></span>');
 
-// Cada questão vira { html, gabarito }; o texto de leitura, se houver, vai antes da pergunta.
+// Cada questão vira { html, gabarito }; o texto de leitura e a figura, se houver, vão antes da pergunta.
 function folhaQuestao(q) {
   const f = folhaSemTexto(q);
-  return q.texto ? { ...f, html: textoHtml(q) + f.html } : f;
+  return f && { ...f, html: apoioHtml(q) + f.html };
 }
 
 function folhaSemTexto(q) {

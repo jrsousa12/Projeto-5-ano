@@ -8,16 +8,16 @@
       "texto": "Colar no Gemini o roteiros/lotes/lote-12.md (leitura D7 e D8) e enviar a resposta; depois D9/D11, D12/D13 e D14/D15 (o ciclo.js gera os lotes)"
     },
     {
-      "id": "pmy97dgib",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20)"
-    },
-    {
       "id": "pmy9dqz9n",
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes)"
+    },
+    {
+      "id": "pmy9i9uld",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5)"
     }
   ]
 }

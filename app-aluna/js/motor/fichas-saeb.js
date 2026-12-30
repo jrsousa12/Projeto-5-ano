@@ -57,7 +57,7 @@ const montar = (sigla, materia, linhas) => linhas.map(([n, texto, bncc]) => ({
 export const DESCRITORES = [...montar('LP', 'portugues', LP), ...montar('MA', 'matematica', MA)];
 
 // Regras por assunto, na ordem: vale a primeira que casar. d: null = sem descritor no Saeb.
-// hab: código BNCC da questão · re: palavras no enunciado (em minúsculas).
+// hab: código BNCC da questão · fig: tipo da figura (q.figura) · re: palavras no enunciado (em minúsculas).
 const VOCABULARIO = /chamad|recebe o nome|minuendo|dividendo|divisor|termo/;
 const SO_CONTA = /^(ao (somar|dividir)|na (subtração|divisão|adição|multiplicação)|ligue|coloque)/;
 const pronomes = [{ d: 'LP-D2' }];
@@ -78,6 +78,13 @@ export const REGRAS = {
   'lp-saeb-d13-humor': [{ d: 'LP-D13' }],
   'lp-saeb-d14-pontuacao': [{ d: 'LP-D14' }],
   'lp-saeb-d15-comparar': [{ d: 'LP-D15' }],
+  'lp-saeb-d5-imagem': [{ d: 'LP-D5' }],
+  'ma-saeb-d1-mapas': [{ d: 'MA-D1' }],
+  'ma-saeb-d2-solidos': [{ d: 'MA-D2' }],
+  'ma-saeb-d3-poligonos': [{ re: /quadrilátero|paralel|perpendicular|trapézio|losango/, d: 'MA-D4' }, { d: 'MA-D3' }],
+  'ma-saeb-d5-ampliar': [{ d: 'MA-D5' }],
+  'ma-saeb-d14-reta': [{ hab: 'EF05MA01', d: 'MA-D14' }, { hab: 'EF05MA02', d: 'MA-D22' }],
+  'ma-saeb-d28-graficos': [{ fig: 'tabela', d: 'MA-D27' }, { fig: 'grafico', d: 'MA-D28' }],
   'ma-quatro-operacoes': [
     { re: VOCABULARIO, d: null },
     { hab: 'EF05MA07', re: SO_CONTA, d: 'MA-D17' },

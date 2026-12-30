@@ -6,8 +6,8 @@
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
-3. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
+2. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
+3. Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
@@ -17,7 +17,10 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 ## 30/12/2026 — etapa 10.5, item 5 (leitura que falta)
 - 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15), sem conteúdo ainda. Vão ao Gemini de 2 em 2; o `ciclo.js` gera o lote seguinte sozinho.
 - **Conferir com a BNCC original**: os textos de EF15LP01, EF35LP26, EF35LP29, EF05LP04, EF05LP07, EF05LP10, EF05LP15 e EF05LP16 em `habilidades.json` foram escritos sem acesso ao documento (rede bloqueada).
-- **D5 (texto com imagem) e parte da Matemática (D1 a D5, D14, D22, D27, D28) precisam de figura, tabela ou gráfico na questão**: o app ainda não tem isso; exige código e autorização do dono. O resto da Matemática só precisa de texto.
+- **Figuras nas questões: autorizadas pelo dono e prontas (30/12)**. A questão guarda só os dados (`figura`); o app desenha: tabela, gráfico de colunas, reta numérica, malha, mapa, formas, tirinha e cartaz (as duas últimas com emojis). 7 assuntos cadastrados: LP D5 e Matemática D1, D2, D3+D4, D5, D14+D22, D27+D28.
+- **Também a conferir com a BNCC original**: EF15LP04, EF15LP14, EF05MA01, EF05MA02, EF05MA14 a EF05MA18 e EF05MA24.
+- **Falta cadastrar (só texto)**: Matemática D6, D10, D13, D15, D16, D23, D25; e mais questões de D8, D9, D11 e D20 (D11 pode usar malha).
+- Editor do professor: questão com texto de leitura ou figura não vira modelo (o formulário não guarda os dois, e a pergunta chegaria à aluna sem eles).
 
 ## 30/12/2026 — etapa 11 (calendário)
 - Dono aprovou: **um calendário só para as duas alunas**; link com o **calendário inteiro** (não um link por prova: corrigir ou apagar ficaria confuso); prazo opcional nas tarefas; pais veem no aparelho da aluna até a etapa 13.

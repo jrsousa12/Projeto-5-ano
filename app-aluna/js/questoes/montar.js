@@ -4,12 +4,17 @@ import { montarLigar } from './ligar.js';
 import { montarOrdenar } from './ordenar.js';
 import { md } from '../util/html.js';
 import { respostaCerta } from './corrigir.js';
+import { figuraHtml, descreverFigura } from '../figuras/index.js';
 
 // q.texto (opcional): texto de leitura mostrado antes da pergunta (quebras de linha valem).
-export const textoHtml = (q) => (q.texto ? `<div class="texto-leitura">${md(q.texto)}</div>` : '');
+const textoHtml = (q) => (q.texto ? `<div class="texto-leitura">${md(q.texto)}</div>` : '');
+
+
+// Tudo o que a aluna olha antes da pergunta: texto de leitura e figura (q.figura: tabela, gráfico, malha…).
+export const apoioHtml = (q) => textoHtml(q) + (q.figura ? figuraHtml(q.figura) : '');
 
 export function enunciado(q) {
-  return textoHtml(q) + pergunta(q);
+  return apoioHtml(q) + pergunta(q);
 }
 
 function pergunta(q) {
@@ -31,7 +36,7 @@ export const explicacaoHtml = (q, extra = '') => `<p class="explicacao"><span>${
 
 // Texto da questão para a voz.
 export function textoParaOuvir(q) {
-  return q.texto ? `${q.texto} ${perguntaParaOuvir(q)}` : perguntaParaOuvir(q);
+  return [q.texto, q.figura && descreverFigura(q.figura), perguntaParaOuvir(q)].filter(Boolean).join(' ');
 }
 
 function perguntaParaOuvir(q) {

@@ -45,9 +45,21 @@ const FOCO_LEITURA = {
   'lp-saeb-d13-humor': 'Descritor D13: identificar o que provoca humor ou ironia no texto (duplo sentido, surpresa no final, exagero, mal-entendido, dizer o contrário do que se pensa). Use piadas, anedotas, tirinhas contadas em diálogo, crônicas e poemas divertidos, todos inéditos. Pelo menos 6 questões são de ironia. O humor nunca zomba de aparência, origem, deficiência ou família de ninguém. Os distratores são partes verdadeiras do texto que não causam a graça.',
   'lp-saeb-d14-pontuacao': 'Descritor D14: identificar o efeito de sentido da pontuação e de outras notações no texto (reticências, exclamação, interrogação, aspas, parênteses, travessão, dois-pontos, LETRAS MAIÚSCULAS, letras repetidas como em "looongo"). Cite o trecho no enunciado e pergunte o que o sinal mostra ali (dúvida, surpresa, pausa, fala, explicação), nunca a regra gramatical. Os distratores são efeitos que o mesmo sinal pode ter em outros textos.',
   'lp-saeb-d15-comparar': 'Descritor D15: comparar dois textos curtos sobre o mesmo tema e perceber como cada um trata a informação (o que os dois dizem, o que só um diz, a finalidade e o público de cada um, qual é mais confiável e por quê). Em TODA questão o campo `texto` traz os dois textos, com as linhas "Texto 1" e "Texto 2" antes de cada um, com 30 a 70 palavras cada (vale no lugar do limite de 40 a 120). A resposta depende de ler os dois. Os distratores trocam um texto pelo outro ou valem só para um deles.',
+  'lp-saeb-d5-imagem': 'Descritor D5: interpretar texto com ajuda de imagem. Use figuras dos tipos `quadrinhos` (pelo menos 12 questões) e `cartaz`. A figura fica no lugar do texto de leitura: o campo `texto` é opcional neste assunto. A resposta depende de juntar as palavras com os emojis, o balão, as LETRAS MAIÚSCULAS ou a ordem dos quadros. Os distratores leem só a fala ou só a imagem.',
 };
 Object.entries(FOCO_LEITURA).forEach(([id, f]) => { FOCO[id] = `assunto de LEITURA (modelo Saeb). ${f} Os cartões ensinam a estratégia de leitura, com exemplos curtos.`; });
 const REGRAS_LEITURA = join(RAIZ, 'roteiros', 'regras-leitura-saeb.md');
+
+// Assuntos de Matemática com figura desenhada pelo app ("figura": true em materias.json; regras em roteiros/regras-figuras.md).
+Object.assign(FOCO, {
+  'ma-saeb-d1-mapas': 'Localizar lugares e seguir caminhos em mapas. Use só figuras do tipo `mapa`: em que quadrado fica um lugar, qual lugar está ao norte, ao sul, a leste ou a oeste de outro, quantos quadrados andar, para que lado virar. Metade das questões é de localização, e a outra metade, de caminho.',
+  'ma-saeb-d2-solidos': 'Comparar sólidos (poliedros e corpos redondos) e ligar cada um à sua planificação. Use só figuras do tipo `formas`, com sólidos e planificações: contar faces, vértices e arestas, ver quais rolam, descobrir que sólido se monta.',
+  'ma-saeb-d3-poligonos': 'Comparar polígonos. Use só figuras do tipo `formas`, com formas planas. Metade das questões trata do número de lados e dos ângulos (retos, menores e maiores que o reto). A outra metade trata de quadriláteros e de lados paralelos e perpendiculares; nessas, use no enunciado a palavra "quadrilátero", "paralelos" ou "perpendiculares".',
+  'ma-saeb-d5-ampliar': 'Perceber o que muda e o que não muda quando uma figura é ampliada ou reduzida. Use só figuras do tipo `malha`, com a figura original e a ampliada ou reduzida (ou uma só, para imaginar a outra). Compare lados, perímetro, área e ângulos. Erro típico: achar que, se os lados dobram, a área também só dobra.',
+  'ma-saeb-d14-reta': 'Localizar números na reta. Use só figuras do tipo `reta`. Metade das questões usa números naturais (habilidade EF05MA01), com passos de 1, 2, 5, 10, 50, 100 e 1000. A outra metade usa decimais (habilidade EF05MA02), com passos de 0.1, 0.2, 0.25, 0.5 e 0.01. Nas alternativas, escreva os decimais com vírgula.',
+  'ma-saeb-d28-graficos': 'Ler e comparar dados. Use figuras do tipo `tabela` em 10 questões e do tipo `grafico` nas outras 10. Pergunte o maior, o menor, a diferença, o total e o que se pode concluir, com temas da escola, de saúde, trânsito e natureza.',
+});
+const REGRAS_FIGURA = join(RAIZ, 'roteiros', 'regras-figuras.md');
 
 const habilidades = lerJson(join(CONTEUDO, 'habilidades.json'));
 
@@ -74,8 +86,10 @@ export function montarPrompt(id) {
     .replace('{{MATERIA}}', m.id)
     .replace('{{HABILIDADES}}', habs + foco)
     .replace('{{MATERIAL}}', materialDe(id));
-  // As regras de leitura entram antes do formato da resposta (no lote, aparecem uma vez só).
-  if (FOCO_LEITURA[id]) corpo = corpo.replace('### Formato da resposta', () => `${readFileSync(REGRAS_LEITURA, 'utf8').trim()}\n\n### Formato da resposta`);
+  // As regras de leitura e de figura entram antes do formato da resposta (no lote, aparecem uma vez só).
+  for (const regras of [FOCO_LEITURA[id] && REGRAS_LEITURA, a.figura && REGRAS_FIGURA].filter(Boolean)) {
+    corpo = corpo.replace('### Formato da resposta', () => `${readFileSync(regras, 'utf8').trim()}\n\n### Formato da resposta`);
+  }
   return `${corpo}\n`;
 }
 

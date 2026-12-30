@@ -26,6 +26,10 @@ test('ligação: conta, problema, vocabulário e medidas', () => {
   assert.equal(descritorDe(q('EF05MA19', 'Meio litro equivale a quantos mL?'), 'ma-medidas'), 'MA-D7');
   assert.equal(descritorDe(q('EF05MA03', 'Pinte'), 'ma-operacoes-fracoes'), null);
   assert.equal(descritorDe({ ...q('EF05LP05', 'x'), descritor: 'LP-D1' }, 'lp-verbos'), 'LP-D1');
+  const graf = 'ma-saeb-d28-graficos';
+  assert.equal(descritorDe({ ...q('EF05MA24', 'x'), figura: { tipo: 'tabela' } }, graf), 'MA-D27');
+  assert.equal(descritorDe({ ...q('EF05MA24', 'x'), figura: { tipo: 'grafico' } }, graf), 'MA-D28');
+  assert.equal(descritorDe(q('EF05MA17', 'Qual **quadrilátero** aparece?'), 'ma-saeb-d3-poligonos'), 'MA-D4');
   assert.deepEqual(assuntosDoDescritor('LP-D10'), ['lp-pronomes-tratamento']);
 });
 

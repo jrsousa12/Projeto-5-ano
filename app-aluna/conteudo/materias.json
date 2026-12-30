@@ -201,6 +201,15 @@
           "habilidades": [
             "EF05LP16"
           ]
+        },
+        {
+          "id": "lp-saeb-d5-imagem",
+          "titulo": "Leitura: tirinhas e cartazes",
+          "habilidades": [
+            "EF15LP04",
+            "EF15LP14"
+          ],
+          "figura": true
         }
       ]
     },
@@ -252,6 +261,56 @@
             "EF04MA22",
             "EF04MA23"
           ]
+        },
+        {
+          "id": "ma-saeb-d1-mapas",
+          "titulo": "Mapas: localização e caminhos",
+          "habilidades": [
+            "EF05MA14",
+            "EF05MA15"
+          ],
+          "figura": true
+        },
+        {
+          "id": "ma-saeb-d2-solidos",
+          "titulo": "Sólidos geométricos e planificações",
+          "habilidades": [
+            "EF05MA16"
+          ],
+          "figura": true
+        },
+        {
+          "id": "ma-saeb-d3-poligonos",
+          "titulo": "Polígonos: lados, ângulos e quadriláteros",
+          "habilidades": [
+            "EF05MA17"
+          ],
+          "figura": true
+        },
+        {
+          "id": "ma-saeb-d5-ampliar",
+          "titulo": "Ampliar e reduzir figuras na malha",
+          "habilidades": [
+            "EF05MA18"
+          ],
+          "figura": true
+        },
+        {
+          "id": "ma-saeb-d14-reta",
+          "titulo": "Números na reta numérica",
+          "habilidades": [
+            "EF05MA01",
+            "EF05MA02"
+          ],
+          "figura": true
+        },
+        {
+          "id": "ma-saeb-d28-graficos",
+          "titulo": "Tabelas e gráficos",
+          "habilidades": [
+            "EF05MA24"
+          ],
+          "figura": true
         }
       ]
     },

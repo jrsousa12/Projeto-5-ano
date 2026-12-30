@@ -1,6 +1,7 @@
 // Regras do conteúdo de um assunto (usadas pelo validador, pelo importador e pelos testes).
 import { TIPOS } from '../../app-aluna/js/questoes/corrigir.js';
 import { conferirAssunto } from './conferir-contas.js';
+import { errosFigura } from '../../app-aluna/js/figuras/index.js';
 
 const texto = (x) => typeof x === 'string' && x.trim().length > 0;
 const semRepetir = (l) => new Set(l.map((x) => String(x).trim().toLowerCase())).size === l.length;
@@ -43,7 +44,9 @@ export function validarAssunto(a, materias) {
     if (![1, 2, 3].includes(q.nivel)) qe('nivel deve ser 1, 2 ou 3');
     if (!texto(q.explicacao)) qe('falta explicação');
     if (q.texto !== undefined && !texto(q.texto)) qe('"texto" de leitura vazio');
-    if (String(a.id).startsWith('lp-saeb-') && !texto(q.texto)) qe('falta "texto" (questão de leitura precisa do texto)');
+    if (q.figura !== undefined) errosFigura(q.figura).forEach((x) => qe(`figura: ${x}`));
+    else if (ref?.figura) qe('falta "figura" (todas as questões deste assunto têm desenho)');
+    if (String(a.id).startsWith('lp-saeb-') && !ref?.figura && !texto(q.texto)) qe('falta "texto" (questão de leitura precisa do texto)');
     if (q.tipo === 'vf') {
       if (!texto(q.afirmacao)) qe('falta afirmação');
       if (typeof q.resposta !== 'boolean') qe('resposta deve ser true ou false');
