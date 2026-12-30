@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d13-humor",
+  "materia": "portugues",
+  "titulo": "Leitura: o que tem graça no texto",
+  "habilidades": [
+    "EF05LP10"
+  ],
+  "revisada": false,
+  "clau": "Oi, leitora! Vamos rir e investigar os truques escondidos nas piadas, diálogos e histórias engraçadas!",
+  "objetivos": [
+    "Vou aprender a descobrir o que provoca humor em piadas, diálogos, crônicas e poemas.",
+    "Vou aprender a perceber ironia, quando alguém diz o contrário do que realmente pensa.",
+    "Vou aprender a identificar surpresa no final, duplo sentido, exagero e mal-entendido."
+  ],
+  "cartoes": [
+    {
+      "titulo": "A surpresa no final",
+      "texto": "Em muitas piadas e anedotas, o texto leva você a imaginar uma coisa normal e, na última frase, muda tudo com uma **surpresa**. É essa quebra do esperado que provoca o riso.",
+      "exemplo": "Um menino disse que nunca esquecia a lição em casa. A professora elogiou, e ele completou: \"É que eu deixo ela sempre dentro do caderno em branco\"."
+    },
+    {
+      "titulo": "O duplo sentido",
+      "texto": "Algumas palavras têm mais de um significado. Quando uma personagem entende um sentido e a outra pensa em outro diferente, acontece um **duplo sentido** (ou mal-entendido) muito divertido.",
+      "exemplo": "\"Por que você trouxe uma escada para a aula?\" \"Porque a professora falou que eu ia subir de nota!\""
+    },
+    {
+      "titulo": "O que é ironia",
+      "texto": "A **ironia** acontece quando alguém diz o contrário do que está pensando ou sentindo, para brincar ou mostrar insatisfação de um jeito leve. Repare na situação inteira para não levar a fala ao pé da letra.",
+      "exemplo": "Quando chove bem no dia do piquenique e alguém fala \"Que sol maravilhoso para passear!\", isso é ironia."
+    },
+    {
+      "titulo": "O exagero engraçado",
+      "texto": "Às vezes o autor aumenta tanto uma situação que ela fica impossível e divertida. Esse recurso se chama **exagero** e é muito comum em crônicas do dia a dia e poemas.",
+      "exemplo": "Dizer \"A fila da cantina dava três voltas no planeta inteiro\" é um exagero para mostrar que a fila estava muito grande."
+    },
+    {
+      "titulo": "Não confunda graça com o cenário",
+      "texto": "O lugar onde a cena acontece ou um detalhe verdadeiro do começo raramente é o que dá graça ao texto. O humor costuma nascer da **oposição** entre o que foi dito e o que aconteceu de verdade.",
+      "exemplo": "Se uma personagem diz \"Como sou rápida!\" depois de demorar duas horas para arrumar a mochila, a graça está nessa contradição, e não na mochila."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Na ironia, a frase parece positiva (\"que maravilha!\", \"muito organizado!\"), mas a cena inteira mostra o contrário.",
+    "Desconfie de alternativas que só repetem um fato verdadeiro do começo da piada — o humor quase sempre explode no contraste ou no final.",
+    "Em diálogos com duplo sentido, procure a palavra que pode significar duas coisas diferentes na conversa."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Ironia",
+      "significado": "Dizer o contrário do que se pensa ou sente, usando o contraste da situação."
+    },
+    {
+      "termo": "Duplo sentido",
+      "significado": "Uso de uma palavra que pode ser entendida de duas maneiras diferentes."
+    },
+    {
+      "termo": "Surpresa",
+      "significado": "Final inesperado que muda o rumo imaginado pelo leitor."
+    },
+    {
+      "termo": "Exagero",
+      "significado": "Aumentar demais uma característica ou situação para gerar humor."
+    },
+    {
+      "termo": "Mal-entendido",
+      "significado": "Confusão divertida quando alguém entende uma frase de outro jeito."
+    }
+  ],
+  "resumao": [
+    "O humor pode vir da surpresa no final, do duplo sentido ou de um exagero.",
+    "Na ironia, a personagem diz o oposto do que a cena mostra.",
+    "Leia a fala junto com a situação para perceber se há ironia.",
+    "Duplo sentido brinca com duas interpretações da mesma palavra.",
+    "Não confunda o cenário inicial verdadeiro com o motivo da graça.",
+    "A última fala da piada quase sempre revela a quebra esperada."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d13-humor-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "— Mãe, posso pegar dois biscoitos do pote?\n— Pode sim, mas guarde o resto para mais tarde.\nMinutos depois a mãe abre o pote e vê apenas farelos no fundo.\n— Que maravilha, filho, você deixou o pacote inteiro para a família!",
+      "enunciado": "O que provoca humor (e ironia) na última fala da mãe?",
+      "alternativas": [
+        "Ela diz o contrário do que vê.",
+        "O filho pediu biscoitos.",
+        "O pote ficou vazio minutos depois da conversa.",
+        "A mãe autorizou o filho a pegar dois biscoitos."
+      ],
+      "porque": [
+        "Pedir biscoitos no começo é apenas uma situação comum, sem graça.",
+        "Ver o pote vazio prepara a cena, mas o humor vem da reação irônica da mãe.",
+        "Autorizar pegar dois biscoitos acontece antes de qualquer contraste."
+      ],
+      "explicacao": "Isso é ironia: ao ver só farelos no fundo, a mãe diz \"que maravilha, deixou o pacote inteiro\", querendo dizer o contrário.",
+      "dica": "Compare o que a mãe encontrou no pote com as palavras que ela disse."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "Na escola, a professora perguntou:\n— Lucas, por que você trouxe uma tesoura enorme para a aula de português?\n— É que a senhora falou para a gente cortar os erros do texto!\nA turma inteira caiu na risada naquele dia.",
+      "enunciado": "Por que essa piada fica engraçada?",
+      "alternativas": [
+        "Pelo duplo sentido de cortar.",
+        "Pelo tamanho da sala.",
+        "Por causa da pergunta feita pela professora.",
+        "Por ser uma aula de português naquela manhã."
+      ],
+      "porque": [
+        "O tamanho da sala nem é citado nem gera humor na piada.",
+        "A pergunta da professora só abre a conversa para a resposta divertida.",
+        "Ser aula de português faz parte do cenário normal."
+      ],
+      "explicacao": "Lucas entendeu \"cortar\" no sentido de usar tesoura, quando a professora queria dizer apagar ou riscar os erros.",
+      "dica": "Observe qual verbo Lucas interpretou ao pé da letra."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "Num domingo de piquenique, as famílias estenderam toalhas no parque. Cinco minutos depois, começou uma chuva bem forte e todo mundo correu encharcado para o quiosque. Clara olhou para o céu cinzento e comentou sorrindo:\n— Escolhemos um dia super seco para sair de casa!",
+      "enunciado": "Por que a fala de Clara é um exemplo de ironia?",
+      "alternativas": [
+        "Chovia muito na hora da fala.",
+        "Era um domingo tranquilo.",
+        "As toalhas foram estendidas no gramado verde.",
+        "Todo mundo correu rápido para o quiosque."
+      ],
+      "porque": [
+        "Ser domingo é apenas um dado comum do cenário, sem ironia.",
+        "Estender toalhas aconteceu antes de a chuva começar.",
+        "Correr para o quiosque é a ação prática, mas a ironia está no comentário de Clara."
+      ],
+      "explicacao": "Chamar um dia de temporal de \"super seco\" é dizer exatamente o contrário da realidade para fazer humor.",
+      "dica": "Compare as palavras super seco com o tempo real do texto."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "O cachorrinho Totó sempre dorme quando a família quer passear. No sábado, colocaram a coleira, abriram o portão e chamaram bem animado. Totó bocejou, virou de lado e voltou a roncar no tapete.\n— Nossa, que campeão de corrida! — brincou o pai.",
+      "enunciado": "O humor na fala final do pai nasce porque ele",
+      "alternativas": [
+        "chamou de campeão um cão que dormiu.",
+        "abriu o portão no sábado.",
+        "colocou a coleira para passear com o cachorrinho.",
+        "brincou perto do tapete dentro da sala."
+      ],
+      "porque": [
+        "Abrir o portão no sábado faz parte do preparo normal do passeio.",
+        "Colocar a coleira não tem graça sozinho; a graça vem da reação de Totó.",
+        "O tapete é apenas o lugar onde Totó continuou dormindo."
+      ],
+      "explicacao": "Ao chamar de \"campeão de corrida\" um cachorro que voltou a roncar, o pai usa ironia para brincar com a preguiça de Totó.",
+      "dica": "Observe o contraste entre o apelido dado pelo pai e a atitude do cachorro."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "No recreio, dois colegas conversavam perto do banco:\n— Você sabe qual é o cúmulo da distração?\n— Não, qual é?\n— Procurar os óculos por dez minutos na casa inteira usando eles no alto da própria cabeça o tempo inteiro!",
+      "enunciado": "Qual recurso principal torna essa anedota divertida?",
+      "alternativas": [
+        "O exagero e a surpresa final.",
+        "O banco do pátio.",
+        "Os colegas conversarem durante o recreio.",
+        "A pergunta feita logo no começo da conversa."
+      ],
+      "porque": [
+        "O banco é apenas o cenário da conversa entre as crianças.",
+        "Conversar no recreio é comum e não provoca riso.",
+        "A pergunta inicial apenas prepara o terreno para a resposta engraçada."
+      ],
+      "explicacao": "A surpresa de descobrir que os óculos estiveram o tempo inteiro na cabeça gera humor ao mostrar uma distração exagerada.",
+      "dica": "Veja onde estavam os óculos que a pessoa procurou tanto."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q06",
+      "tipo": "vf",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "A mochila de Pedro estava tão cheia de livros, cadernos e estojos que, quando ele colocou nos ombros, parecia carregar um elefante sentado ali. Ele caminhou bem devagarinho até o portão rindo da própria situação diante dos colegas que passavam ali.",
+      "afirmacao": "O humor da comparação com um elefante vem do exagero usado para mostrar que a mochila estava pesada.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Dizer que parecia carregar um elefante exagera muito o peso real da mochila para criar uma imagem engraçada.",
+      "dica": "Pense se realmente existe um elefante sentado na mochila de Pedro."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q07",
+      "tipo": "vf",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "— Professor, o senhor pode me ajudar? Esqueci meu nome!\n— Como assim, Bia?\n— Olha só: eu assinei a prova como \"Ana\"!\nO professor riu e disse: \"Pelo menos a letra ficou linda!\". Toda a turma riu junto naquela manhã.",
+      "afirmacao": "O que dá graça à piada é o fato de a menina fazer prova na escola durante a semana.",
+      "resposta": false,
+      "explicacao": "Falso! Fazer prova é algo comum; a graça nasce da distração engraçada de assinar o próprio nome errado.",
+      "dica": "Procure a parte inesperada da fala de Bia."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP10",
+      "nivel": 1,
+      "texto": "O gato Mingau derrubou o vaso de plástico, espalhou o novelo de lã pela sala inteira e ainda deitou bem em cima da almofada limpa. Quando viu a cena, Beatriz suspirou e disse:\n— Como meu gato é organizado!\" e começou a rir.",
+      "enunciado": "Ao chamar Mingau de \"organizado\" diante da bagunça, Beatriz usou ___.",
+      "alternativas": [
+        "ironia",
+        "soma",
+        "uma receita de arrumação",
+        "um aviso sobre o vaso quebrado"
+      ],
+      "porque": [
+        "Beatriz não está somando ideias; ela vê perfeitamente toda a bagunça.",
+        "Não existem instruções de arrumação na fala dela.",
+        "O vaso era de plástico e ela não está fazendo nenhum aviso de segurança."
+      ],
+      "explicacao": "Dizer \"como é organizado\" vendo lã espalhada e vaso derrubado é ironia: significa exatamente o oposto.",
+      "dica": "Compare a palavra organizado com o estado real da sala."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "No primeiro dia de verão, o ventilador da sala parou de girar e todo mundo abanava o caderno para refrescar. Marcos entrou segurando um casaco de lã grosso e disse rindo:\n— Ufa, que friozinho bom está fazendo hoje aqui dentro!",
+      "enunciado": "O que provoca humor e ironia na entrada de Marcos?",
+      "alternativas": [
+        "Ele falar em frio num dia muito quente.",
+        "O verão começar logo.",
+        "As crianças estarem sentadas dentro da sala.",
+        "O ventilador ser usado no começo da estação."
+      ],
+      "porque": [
+        "O início do verão é apenas a época do ano em que a cena acontece.",
+        "Estar sentado na sala faz parte da rotina escolar.",
+        "Usar ventilador no calor é normal e não cria humor sozinho."
+      ],
+      "explicacao": "Num ambiente abafado onde todos se abanam, falar em \"friozinho bom\" é uma ironia que inverte a realidade.",
+      "dica": "Observe o contraste entre as pessoas se abanando e a fala de Marcos."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "— O que uma impressora falou para a outra?\n— Não faço ideia!\n— Essa folha aí é sua ou é impressão minha?\nAs duas amigas começaram a rir no meio da biblioteca enquanto guardavam os livros coloridos nas prateleiras.",
+      "enunciado": "Qual recurso gera o humor nessa piada?",
+      "alternativas": [
+        "O duplo sentido de impressão.",
+        "A biblioteca da escola.",
+        "O fato de duas amigas conversarem baixinho.",
+        "A resposta dizendo que não fazia ideia."
+      ],
+      "porque": [
+        "A biblioteca é apenas o lugar onde a piada foi contada.",
+        "Duas amigas conversando não gera humor sem o jogo de palavras.",
+        "Dizer \"não faço ideia\" só abre espaço para a piada final."
+      ],
+      "explicacao": "\"Impressão\" pode significar o trabalho feito pela impressora ou \"achar que algo é assim\"; essa dupla leitura cria o humor.",
+      "dica": "Repare na palavra repetida com outro sentido na última pergunta."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "Crônica\n\nNa hora de dormir, meu despertador toca cedo demais. Todos os dias eu prometo que vou pular da cama no primeiro bip. Mas quando olho para o travesseiro fofo, ele parece me segurar com supercola e só me solta dez minutos depois.",
+      "enunciado": "Qual recurso dá tom divertido a esse pequeno relato?",
+      "alternativas": [
+        "O exagero da supercola no travesseiro.",
+        "O relógio tocar cedo.",
+        "A promessa feita na hora de dormir à noite.",
+        "A criança acordar dez minutos mais tarde."
+      ],
+      "porque": [
+        "O despertador tocar cedo é algo comum na rotina escolar.",
+        "Prometer acordar cedo sozinho não causa humor.",
+        "Acordar dez minutos depois explica o atraso, mas a graça está na imagem."
+      ],
+      "explicacao": "Dizer que o travesseiro segura a pessoa com supercola é um exagero divertido para descrever a vontade de continuar dormindo.",
+      "dica": "Procure a imagem impossível criada sobre o travesseiro."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "Poema\n\nO sapo queria ser cantor\ne treinou a semana inteira,\nmas só sabia fazer \"coax\"\nem cima da mangueira.\n\nQuando entrou no grande show,\ntoda a plateia aplaudiu:\n\"Que música curtinha e boa,\no resto ninguém ouviu!\"\nE o sapo saiu feliz.",
+      "enunciado": "O que deixa o final desse poema engraçado?",
+      "alternativas": [
+        "Elogiarem uma música que só tinha um coax.",
+        "O sapo gostar de cantar.",
+        "O sapo treinar durante uma semana bem longa.",
+        "A mangueira ficar perto do local do show."
+      ],
+      "porque": [
+        "Gostar de cantar é apenas o desejo inicial do personagem.",
+        "Treinar a semana inteira mostra esforço, preparando o contraste final.",
+        "A mangueira aparece só como cenário da primeira estrofe."
+      ],
+      "explicacao": "A plateia reage com ironia divertida, elogiando a música como \"curtinha e boa\" quando o sapo só sabia fazer um som.",
+      "dica": "Leia as aspas da segunda estrofe comparando com o treino do sapo."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "No almoço de domingo, Júlio disse animado:\n— Vó, eu comi a salada tão depressa que nem senti o gosto!\n— Mas Júlio, seu prato ainda está cheinho de tomate e alface — respondeu a avó, rindo.\n— É que eu comi rápido só com os olhos!",
+      "enunciado": "De onde vem a graça na última fala de Júlio?",
+      "alternativas": [
+        "Ele inventou uma desculpa engraçada.",
+        "Era almoço de domingo.",
+        "A salada tinha tomate e alface no prato.",
+        "A avó olhou para o prato cheio do neto."
+      ],
+      "porque": [
+        "Almoço de domingo é só o contexto normal da cena.",
+        "Os ingredientes da salada não provocam humor.",
+        "Olhar o prato mostra a realidade, preparando a resposta criativa final."
+      ],
+      "explicacao": "A surpresa divertida vem do mal-entendido criativo \"comi só com os olhos\", brincando com uma expressão popular.",
+      "dica": "Repare na resposta inesperada que Júlio dá ao ver que foi descoberto."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "— Pedro, você estudou para a prova de matemática?\n— Estudei o livro inteiro, pai! Só faltou entender os números.\nO pai riu baixinho e respondeu:\n— Então estamos bem prontos mesmo, hein! Vamos revisar juntos antes de dormir hoje à noite!",
+      "enunciado": "A última fala do pai mostra humor porque usa",
+      "alternativas": [
+        "ironia ao dizer prontos.",
+        "dúvida real.",
+        "um aviso sobre o livro de matemática.",
+        "uma explicação passo a passo dos números."
+      ],
+      "porque": [
+        "O pai não está em dúvida; ele entendeu bem a brincadeira do filho.",
+        "Não há nenhum aviso prático na fala do pai.",
+        "Ele não explica matemática nenhuma, apenas brinca com o filho."
+      ],
+      "explicacao": "Se faltou entender os números, eles não estão prontos; dizer \"estamos bem prontos\" é uma ironia bem-humorada.",
+      "dica": "Compare a frase do pai com o que Pedro confessou antes."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q15",
+      "tipo": "vf",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "A família entrou na cozinha e viu o bolo de chocolate todo torto, com cobertura escorrendo para o lado. Helena sorriu orgulhosa e disse:\n— Ficou exatamente igual ao da revista... se a revista tivesse caído no chão!\" Todos deram muita risada na cozinha.",
+      "afirmacao": "O humor da fala de Helena vem da surpresa divertida no final, quebrando o elogio inicial.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Primeiro ela elogia dizendo que ficou igual ao da revista, depois quebra a expectativa imaginando a revista caída no chão.",
+      "dica": "Observe o efeito das reticências antes da última parte da frase."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP10",
+      "nivel": 2,
+      "texto": "— O que o zero disse para o oito?\n— Não sei!\n— Que cinto bonito você está usando!\nOs alunos da sala acharam a comparação muito criativa e contaram para a professora de matemática logo depois do recreio na terça-feira.",
+      "afirmacao": "A graça dessa piada está no fato de os alunos estarem dentro da sala de aula.",
+      "resposta": false,
+      "explicacao": "Falso! Estar na sala é apenas o cenário; o humor surge ao imaginar que a forma do número oito parece um zero apertado por um cinto.",
+      "dica": "Imagine visualmente os formatos dos números 0 e 8."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 3,
+      "texto": "Crônica\n\nResolvi organizar minha mesa de estudos. Tirei três borrachas perdidas, cinco canetas sem tampa e um desenho antigo do ano passado. Quando terminei, chamei meu irmão para mostrar o resultado. Ele olhou a pilha de papéis ainda em cima da cadeira e comentou:\n— Uau, mudou tudo... de lugar!",
+      "enunciado": "Qual recurso provoca o humor no comentário final do irmão?",
+      "alternativas": [
+        "A ironia sobre a pilha parada.",
+        "A quantidade de borrachas.",
+        "O desenho guardado desde o ano passado.",
+        "A ideia inicial de organizar a mesa toda."
+      ],
+      "porque": [
+        "Achar borrachas e canetas só prepara a cena da arrumação.",
+        "O desenho antigo é apenas um objeto encontrado durante a limpeza.",
+        "Decidir arrumar a mesa acontece no começo e não tem graça sozinho."
+      ],
+      "explicacao": "O irmão começa parecendo elogiar (\"mudou tudo...\") e termina revelando com ironia que a bagunça só trocou de móvel.",
+      "dica": "Preste atenção na pausa das reticências antes de de lugar."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 3,
+      "texto": "No ponto de ônibus, duas amigas conversavam:\n— Meu irmão disse que acordou cedo só para economizar energia hoje.\n— E como ele conseguiu economizar energia?\n— Continuou dormindo até o meio-dia para não gastar nem a lâmpada da sala durante a manhã!",
+      "enunciado": "O que causa o riso na explicação final dessa conversa?",
+      "alternativas": [
+        "O mal-entendido bem-humorado.",
+        "A conversa no ponto.",
+        "O desejo inicial de economizar energia em casa.",
+        "A pergunta feita pela amiga na segunda fala."
+      ],
+      "porque": [
+        "Estar no ponto de ônibus é só o lugar da conversa.",
+        "Economizar energia é uma atitude comum e séria fora da piada.",
+        "A pergunta da amiga serve apenas para levar à resposta inesperada."
+      ],
+      "explicacao": "A surpresa divertida acontece porque dormir até meio-dia contradiz a ideia de acordar cedo, criando uma desculpa engraçada.",
+      "dica": "Compare acordar cedo na primeira fala com dormir até meio-dia na última."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05LP10",
+      "nivel": 3,
+      "texto": "Poema\n\nFiz um bolo tão macio\nna cozinha da titia,\nque bati com a colher\ne a colher não queria.\n\nDepois cortei uma fatia\ncom esforço sem parar:\no bolo era tão duro\nque até quis me ajudar.\nBolo mais duro eu não vi.",
+      "enunciado": "Qual recurso é usado para deixar esse poema divertido?",
+      "alternativas": [
+        "Ironia ao chamar de macio.",
+        "Fazer bolo na cozinha.",
+        "Usar uma colher durante o preparo da receita.",
+        "Cortar uma fatia depois que o bolo ficou pronto."
+      ],
+      "porque": [
+        "Cozinhar na casa da tia é apenas o cenário normal da narrativa.",
+        "Usar colher é algo comum na cozinha e não cria humor sozinho.",
+        "Cortar fatia só prepara a revelação de que o bolo estava duro."
+      ],
+      "explicacao": "Chamar um bolo duríssimo de \"tão macio\" na primeira estrofe cria ironia divertida quando a segunda revela a verdade.",
+      "dica": "Compare o adjetivo da primeira estrofe com o da segunda."
+    },
+    {
+      "id": "lp-saeb-d13-humor-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP10",
+      "nivel": 3,
+      "texto": "— Você viu o meu relógio que caiu na sala?\n— Vi sim! Ele estava andando para lá e para cá perto do sofá.\n— Nossa, então está com muita pressa mesmo!\n— Não, é que ele está atrasado!\" Os dois riram juntos.",
+      "enunciado": "O humor do diálogo nasce do ___ com as palavras \"andando\" e \"atrasado\".",
+      "alternativas": [
+        "duplo sentido",
+        "exagero",
+        "pedido de desculpa",
+        "aviso sobre o sofá"
+      ],
+      "porque": [
+        "Não há tamanho nem quantidade exagerada na conversa.",
+        "Ninguém pediu desculpas durante o diálogo.",
+        "O sofá aparece apenas como referência do local onde o relógio estava."
+      ],
+      "explicacao": "\"Andando\" e \"atrasado\" servem tanto para pessoas quanto para relógios, criando o humor pelo duplo sentido.",
+      "dica": "Pense em dois jeitos diferentes de entender a palavra atrasado."
+    }
+  ]
+}

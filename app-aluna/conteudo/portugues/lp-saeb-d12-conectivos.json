@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d12-conectivos",
+  "materia": "portugues",
+  "titulo": "Leitura: palavras que ligam as ideias",
+  "habilidades": [
+    "EF05LP07"
+  ],
+  "revisada": false,
+  "clau": "Oi, leitora! Pequenas palavras podem mudar o sentido de uma frase inteira. Vamos descobrir as pontes que ligam as ideias do texto!",
+  "objetivos": [
+    "Vou aprender a perceber que ideia palavras como \"mas\", \"quando\", \"se\" e \"talvez\" indicam no texto.",
+    "Vou aprender a testar trocas de palavras de ligação para entender o sentido da frase.",
+    "Vou aprender a diferenciar ideias de tempo, lugar, oposição, condição, soma, finalidade, conclusão e dúvida."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Palavras que funcionam como pontes",
+      "texto": "Algumas palavras curtinhas ligam duas partes de uma frase e mostram como uma ideia combina com a outra. Sem elas, o texto fica solto e mais difícil de entender.",
+      "exemplo": "Em \"Eu gosto de morango, mas prefiro uva\", a palavra \"mas\" liga dois gostos e mostra uma oposição."
+    },
+    {
+      "titulo": "Ideia de oposição, soma e conclusão",
+      "texto": "A palavra **mas** (e \"porém\") indica uma ideia contrária (**oposição**). **Também** e **e** juntam informações (**soma**). Já **então** e **por isso** apresentam um resultado (**conclusão**).",
+      "exemplo": "\"Corremos rápido, porém o ônibus já saiu\" (oposição). \"Levei bolo e também suco\" (soma). \"Choveu, então ficamos em casa\" (conclusão)."
+    },
+    {
+      "titulo": "Ideia de tempo, lugar e dúvida",
+      "texto": "Palavras como **ontem**, **hoje**, **depois** e **quando** marcam **tempo**. **Ali**, **lá**, **aqui** e **perto** indicam **lugar**. **Talvez** e **quem sabe** mostram **dúvida** (algo sem certeza).",
+      "exemplo": "\"Ontem fomos ali na praça e talvez voltemos domingo\": tempo (ontem), lugar (ali) e dúvida (talvez)."
+    },
+    {
+      "titulo": "Ideia de condição e finalidade",
+      "texto": "A palavra **se** indica uma **condição** (algo que precisa acontecer primeiro). Já **para que** e **a fim de** mostram uma **finalidade** (o objetivo de uma ação).",
+      "exemplo": "\"Se fizer sol, vamos nadar\" (condição). \"Estudei cedo para que sobrasse tempo de brincar\" (finalidade)."
+    },
+    {
+      "titulo": "Olhe o sentido da frase inteira",
+      "texto": "Não decore a palavra sozinha: releia o que vem antes e o que vem depois dela. Às vezes a mesma palavra ajuda a entender se há certeza, motivo, tempo ou contraste dentro daquela frase.",
+      "exemplo": "Em \"Como choveu, levei capa\", \"como\" dá ideia de motivo; já em \"Cante como um pássaro\", faz uma comparação."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Antes de marcar a resposta, releia a frase inteira colocando a palavra destacada entre aspas no meio dela.",
+    "Não confunda \"mas\" (ideia contrária) com \"então\" (resultado ou conclusão) nem com \"se\" (condição).",
+    "Cuidado com palavras de lugar (ali, lá, aqui) e de tempo (ontem, depois, quando): uma responde onde e a outra responde quando."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Oposição",
+      "significado": "Ideia contrária ou de contraste, como em \"mas\" e \"porém\"."
+    },
+    {
+      "termo": "Condição",
+      "significado": "Algo que precisa acontecer para que outra coisa ocorra, como em \"se\"."
+    },
+    {
+      "termo": "Finalidade",
+      "significado": "Objetivo ou motivo de uma ação, como em \"para\" e \"para que\"."
+    },
+    {
+      "termo": "Conclusão",
+      "significado": "Resultado de uma situação anterior, como em \"então\" e \"por isso\"."
+    },
+    {
+      "termo": "Dúvida",
+      "significado": "Falta de certeza sobre algo, como em \"talvez\"."
+    }
+  ],
+  "resumao": [
+    "\"Mas\" e \"porém\" mostram ideia contrária (oposição).",
+    "\"Também\" e \"além disso\" acrescentam ideias (soma).",
+    "\"Então\" e \"por isso\" mostram resultado (conclusão).",
+    "\"Ontem\", \"depois\" e \"quando\" marcam tempo; \"ali\", \"aqui\" e \"lá\" marcam lugar.",
+    "\"Se\" indica condição; \"para que\" indica objetivo (finalidade).",
+    "\"Talvez\" mostra dúvida, e \"porque\" explica um motivo (causa)."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d12-conectivos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Bilhete\n\nClara,\n\nEu preparei o lanche de queijo, mas esqueci de cortar a maçã para levar na lancheira. Quando chegar da escola, lave as mãos e coloque a mochila no quarto. Deixei um copo de água fresca na mesa perto da janela.\n\nBeijo,\nMamãe",
+      "enunciado": "No trecho \"preparei o lanche de queijo, mas esqueci de cortar a maçã\", a palavra \"mas\" indica ideia de",
+      "alternativas": [
+        "oposição.",
+        "tempo.",
+        "soma de alimentos novos.",
+        "dúvida sobre o lanche."
+      ],
+      "porque": [
+        "Tempo seria marcado por palavras como \"quando\" ou \"ontem\", e não por \"mas\".",
+        "Para somar ideias usaríamos \"também\" ou \"e\", não um contraste entre fazer e esquecer.",
+        "Não há incerteza; a mãe afirma com clareza que esqueceu de cortar a maçã."
+      ],
+      "explicacao": "A palavra \"mas\" liga uma ação feita (preparar o lanche) a um contraste (esquecer a maçã), indicando oposição.",
+      "dica": "Compare a primeira parte da frase com o que vem depois de mas."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Convite\n\nVamos fazer uma tarde de cinema na varanda!\nSe fizer calor no sábado, vamos distribuir picolé de fruta para toda a turma. Traga uma almofada bem macia e chegue às 16h para escolher o melhor lugar na frente da tela.",
+      "enunciado": "No trecho \"Se fizer calor no sábado, vamos distribuir picolé\", a palavra \"Se\" indica ideia de",
+      "alternativas": [
+        "condição.",
+        "lugar.",
+        "dúvida sobre o horário.",
+        "soma de duas comidas."
+      ],
+      "porque": [
+        "Lugar seria indicado por palavras como \"ali\" ou \"aqui\", não pela palavra \"se\".",
+        "O horário já está certo (16h); \"se\" estabelece o que precisa acontecer para ter picolé.",
+        "A frase não está somando duas comidas, e sim impondo um requisito de clima."
+      ],
+      "explicacao": "A palavra \"Se\" mostra uma condição: os picolés só serão distribuídos caso faça calor no sábado.",
+      "dica": "Veja se distribuir picolé depende de alguma coisa acontecer antes."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Aviso da Sala\n\nOntem a nossa turma organizou os livros da estante por tamanho e cor. Hoje pela manhã, vamos escolher o primeiro livro de aventura do mês. Pedimos que cada estudante mantenha o silêncio durante a escolha para que todos ouçam as sugestões.",
+      "enunciado": "No trecho \"Ontem a nossa turma organizou os livros\", a palavra \"Ontem\" expressa ideia de",
+      "alternativas": [
+        "tempo.",
+        "soma.",
+        "dúvida sobre o evento.",
+        "oposição entre turmas."
+      ],
+      "porque": [
+        "Soma junta ideias, mas \"ontem\" só responde quando a arrumação aconteceu.",
+        "Não há incerteza nenhuma; a turma realmente organizou os livros no dia anterior.",
+        "A palavra não cria contraste com outra turma, apenas situa o dia."
+      ],
+      "explicacao": "\"Ontem\" indica o momento em que a ação aconteceu, marcando ideia de tempo passado.",
+      "dica": "Pergunte: a palavra ontem responde onde, por quê ou quando?"
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Receita de Salada de Frutas\n\nColoque a maçã e o mamão picados em uma tigela funda. Acrescente uvas sem semente e também rodelas finas de banana madura. Misture delicadamente com suco de laranja natural e leve à geladeira por trinta minutos antes de servir.",
+      "enunciado": "No trecho \"uvas sem semente e também rodelas finas de banana\", a palavra \"também\" indica ideia de",
+      "alternativas": [
+        "soma de ingredientes.",
+        "dúvida.",
+        "oposição entre as frutas.",
+        "condição para servir."
+      ],
+      "porque": [
+        "Não existe incerteza na receita; a banana faz parte da mistura.",
+        "A palavra não contrapõe uvas e banana, ela junta as duas na tigela.",
+        "Para indicar condição apareceria \"se\", mas aqui há adição de ingrediente."
+      ],
+      "explicacao": "A palavra \"também\" serve para acrescentar mais um ingrediente (banana) aos que já estavam na receita, dando ideia de soma.",
+      "dica": "Observe se a receita está tirando ou acrescentando frutas."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Cartaz\n\nDeixe sua garrafinha ali no suporte azul ao lado da porta antes de entrar na quadra. Assim o espaço fica livre para as corridas e brincadeiras. Ao final da aula, recolha seus pertences com calma e beba bastante água fresca.",
+      "enunciado": "No trecho \"Deixe sua garrafinha ali no suporte azul\", a palavra \"ali\" marca ideia de",
+      "alternativas": [
+        "lugar.",
+        "soma.",
+        "tempo de guardar objetos.",
+        "oposição de posições."
+      ],
+      "porque": [
+        "Não há adição de itens, apenas indicação de onde deixar a garrafinha.",
+        "A palavra não marca horário nem dia, e sim a posição no espaço.",
+        "\"Ali\" aponta um ponto específico ao lado da porta, sem ideia contrária."
+      ],
+      "explicacao": "A palavra \"ali\" aponta exatamente onde a garrafinha deve ficar, indicando ideia de lugar.",
+      "dica": "Pergunte: ali responde a quando ou a onde?"
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q06",
+      "tipo": "vf",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Bilhete\n\nTiago,\n\nTalvez a tia Rosa chegue antes do jantar para trazer os livros de quadrinhos. Se ela ligar avisando o horário, anote no caderno da cozinha. Deixei o suco de laranja na geladeira e volto às 19h.\n\nBeijo,\nPapai",
+      "afirmacao": "No trecho \"Talvez a tia Rosa chegue antes do jantar\", a palavra \"Talvez\" indica ideia de dúvida.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! \"Talvez\" mostra que o pai não tem certeza absoluta de que a tia Rosa vai chegar antes do jantar.",
+      "dica": "Veja se o pai tem certeza ou está fazendo uma suposição."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q07",
+      "tipo": "vf",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Diálogo\n\n— Quando o sinal bater, vamos correr para a biblioteca! — combinou Nina.\n— Ótimo! Quero pegar aquele livro de mistério sobre o farol antigo — respondeu Pedro.\n— Tomara que ele ainda esteja disponível na prateleira da escola hoje.",
+      "afirmacao": "No trecho \"Quando o sinal bater\", a palavra \"Quando\" expressa ideia de lugar.",
+      "resposta": false,
+      "explicacao": "Falso! \"Quando\" indica o momento em que o sinal vai bater, marcando ideia de tempo, e não de lugar.",
+      "dica": "Confira se \"quando\" aponta um horário ou um local."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP07",
+      "nivel": 1,
+      "texto": "Aviso do Clube\n\nA reunião de hoje começou mais cedo para que as crianças possam ensaiar a música nova com calma. Depois do ensaio, faremos uma votação para escolher a cor do painel da entrada. Agradeço a pontualidade de cada participante!",
+      "enunciado": "No trecho \"para que as crianças possam ensaiar\", a expressão \"para que\" mostra ideia de ___.",
+      "alternativas": [
+        "finalidade",
+        "dúvida",
+        "tempo passado no ensaio",
+        "lugar onde vão ensaiar"
+      ],
+      "porque": [
+        "Não há incerteza; a reunião começou mais cedo exatamente com um propósito.",
+        "A expressão não indica passado nem data, mas sim um objetivo futuro.",
+        "\"Para que\" não responde onde o ensaio ocorre, mas sim qual é o objetivo."
+      ],
+      "explicacao": "\"Para que\" explica o objetivo (finalidade) de a reunião ter começado mais cedo: permitir ensaiar com calma.",
+      "dica": "Pergunte: com qual objetivo a reunião começou mais cedo?"
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nA feira de ciências estava cheia de experimentos de energia solar. Muitas famílias chegaram antes das 10h, então a equipe escolar abriu duas mesas extras de inscrição perto do pátio. Todos os grupos apresentaram seus projetos até o meio-dia.",
+      "enunciado": "No trecho \"chegaram antes das 10h, então a equipe escolar abriu duas mesas\", a palavra \"então\" indica",
+      "alternativas": [
+        "uma conclusão ou resultado.",
+        "uma dúvida.",
+        "um lugar dentro do pátio.",
+        "uma ideia contrária ao texto."
+      ],
+      "porque": [
+        "Não há incerteza sobre o fato de as mesas terem sido abertas.",
+        "O lugar aparece em \"perto do pátio\", e não na palavra \"então\".",
+        "Não existe contraste aqui; abrir mesas foi a consequência de muita gente chegar."
+      ],
+      "explicacao": "A palavra \"então\" mostra que abrir duas mesas extras foi a conclusão prática (resultado) da chegada cedo de muitas famílias.",
+      "dica": "Observe se abrir duas mesas é um contraste ou um resultado da frase anterior."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Fábula\n\nA formiga carregava uma folha pesada por um caminho cheio de pedras. Embora estivesse muito cansada, ela não largou sua carga até chegar perto do formigueiro. Lá, duas companheiras vieram ajudar com o último trecho da subida até o topo.",
+      "enunciado": "No trecho \"Embora estivesse muito cansada, ela não largou sua carga\", a palavra \"Embora\" traz ideia de",
+      "alternativas": [
+        "oposição entre fatos.",
+        "lugar.",
+        "tempo futuro da viagem.",
+        "soma de novas tarefas."
+      ],
+      "porque": [
+        "Lugar é indicado depois por \"lá\", e não pela palavra \"embora\".",
+        "A palavra não fala de quando algo vai ocorrer no futuro.",
+        "Estar cansada e não largar a carga não são ideias somadas, mas contrastantes."
+      ],
+      "explicacao": "\"Embora\" mostra um contraste inesperado (oposição): mesmo cansada, a formiga continuou carregando a folha.",
+      "dica": "Pense no que se espera de alguém muito cansado carregando algo pesado."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Conto\n\nLucas ficou olhando pela janela porque a chuva atrasou o passeio de bicicleta até a praça. Depois que o céu abriu um pouco, ele pegou o capacete azul e chamou a irmã. Os dois deram três voltas felizes na pista seca.",
+      "enunciado": "No trecho \"ficou olhando pela janela porque a chuva atrasou o passeio\", a palavra \"porque\" indica",
+      "alternativas": [
+        "a causa ou motivo.",
+        "uma dúvida.",
+        "o lugar onde a irmã estava.",
+        "uma condição para sair depois."
+      ],
+      "porque": [
+        "Não há incerteza; a chuva realmente atrasou o passeio.",
+        "O lugar aparece em \"pela janela\", e não na palavra \"porque\".",
+        "Condição seria indicada por \"se\", e não pela explicação do motivo."
+      ],
+      "explicacao": "A palavra \"porque\" explica a causa (o motivo) de Lucas estar parado olhando pela janela: a chuva atrasou o passeio.",
+      "dica": "Note que a frase após porque responde por que ele ficou na janela."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Poema\n\nSe a tarde ficar cinzenta,\nfecho o livro bem devagar,\nguardo o lápis na mochila\ne vou a chuva escutar.\n\nDepois que o sol voltar,\nabro a porta do jardim,\ne conto cada gotinha\nque brilha perto de mim.",
+      "enunciado": "No verso \"Depois que o sol voltar\", a expressão \"Depois que\" marca ideia de",
+      "alternativas": [
+        "tempo na sequência.",
+        "soma.",
+        "oposição entre sol e chuva.",
+        "dúvida sobre abrir a porta."
+      ],
+      "porque": [
+        "A expressão não adiciona objetos, mas organiza quando cada ação acontece.",
+        "Não há contraste; apenas uma ação que acontece após outra.",
+        "Não existe incerteza no verso, apenas uma marca de momento."
+      ],
+      "explicacao": "\"Depois que\" organiza a ordem dos acontecimentos no tempo: primeiro o sol volta, e só em seguida a porta do jardim é aberta.",
+      "dica": "Observe como as duas estrofes mostram o antes e o depois da chuva."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Verbete\n\nAs formigas cortadeiras carregam pedaços de folhas para o formigueiro. Porém, elas não comem as folhas diretamente. Na verdade, usam esses pedaços para cultivar um pequeno fungo subterrâneo que serve de alimento para toda a colônia de formigas dentro da terra.",
+      "enunciado": "No trecho \"Porém, elas não comem as folhas diretamente\", a palavra \"Porém\" indica ideia de",
+      "alternativas": [
+        "contraste ou oposição.",
+        "causa.",
+        "condição para plantar fungo.",
+        "tempo em que vivem juntas."
+      ],
+      "porque": [
+        "Não explica o motivo de carregarem folhas; quebra uma ideia esperada.",
+        "Condição seria marcada por \"se\", e aqui há uma afirmação direta.",
+        "A palavra não informa época nem duração de tempo."
+      ],
+      "explicacao": "\"Porém\" tem o mesmo papel de \"mas\": quebra o que o leitor imaginava e mostra uma oposição à primeira frase.",
+      "dica": "Experimente trocar Porém por Mas e veja se o sentido continua igual."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Diálogo\n\n— Você colocou a fita amarela no presente da vovó? — perguntou Bia.\n— Coloquei sim! Além disso, escrevi um cartão bem caprichado com flores desenhadas.\n— Vai ficar lindo quando ela abrir hoje à noite com toda a família!",
+      "enunciado": "No trecho \"Além disso, escrevi um cartão\", a expressão \"Além disso\" transmite ideia de",
+      "alternativas": [
+        "soma de uma nova ação.",
+        "dúvida.",
+        "lugar onde o cartão ficou.",
+        "oposição ao presente feito."
+      ],
+      "porque": [
+        "A pessoa tem certeza de que escreveu o cartão.",
+        "A expressão não indica lugar algum na casa.",
+        "Escrever o cartão não contraria colocar a fita; complementa a ação."
+      ],
+      "explicacao": "\"Além disso\" acrescenta mais uma informação positiva ao que já foi dito, funcionando como ideia de soma.",
+      "dica": "Experimente trocar Além disso por E também."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q15",
+      "tipo": "vf",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nOs moradores plantaram mudas de ipê amarelo ao longo da ciclovia. A ação ocorreu logo cedo para que a sombra ajude ciclistas e pedestres nos dias mais quentes de verão em nossa cidade inteira perto da praça central.",
+      "afirmacao": "No trecho \"para que a sombra ajude\", a expressão \"para que\" indica finalidade.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! \"Para que\" apresenta o objetivo (finalidade) do plantio das mudas: oferecer sombra nos dias quentes.",
+      "dica": "Pergunte com que objetivo os moradores plantaram os ipês."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP07",
+      "nivel": 2,
+      "texto": "Fábula\n\nA tartaruga caminhou muito devagar, mas chegou à linha de chegada antes do coelho distraído. Todos os bichos bateram palmas e comemoraram o esforço da amiga até o fim da tarde ensolarada na floresta verde com muita alegria e união.",
+      "afirmacao": "No trecho \"caminhou muito devagar, mas chegou antes\", a palavra \"mas\" indica ideia de soma.",
+      "resposta": false,
+      "explicacao": "Falso! \"Mas\" indica oposição (contraste): mesmo caminhando devagar, a tartaruga venceu o coelho.",
+      "dica": "Veja se as duas ideias se somam ou criam uma surpresa contrária."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 3,
+      "texto": "Conto\n\nAna guardou o guarda-chuva dentro da mochila, ainda que o sol brilhasse forte pela manhã. Quando saiu da escola às cinco da tarde, caiu um aguaceiro repentino. Ela abriu o guarda-chuva e caminhou seca até casa ouvindo a chuva cair.",
+      "enunciado": "No trecho \"ainda que o sol brilhasse forte\", a expressão \"ainda que\" expressa ideia de",
+      "alternativas": [
+        "oposição ou contraste.",
+        "causa.",
+        "condição para abrir a mochila.",
+        "lugar onde o sol brilhava."
+      ],
+      "porque": [
+        "Não explica o motivo de levar o guarda-chuva; contrasta com o sol forte.",
+        "Ana já guardou o guarda-chuva antes de sair, sem depender de condição.",
+        "A expressão não indica local, mas sim um contraste com o tempo bom."
+      ],
+      "explicacao": "\"Ainda que\" tem sentido parecido com \"embora\": mostra um contraste entre levar o guarda-chuva e o sol brilhar forte.",
+      "dica": "Troque ainda que por mesmo que e releia a frase."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 3,
+      "texto": "Notícia curta\n\nO clube comunitário recebeu doações de cinco caixas de brinquedos. Caso apareçam mais voluntários neste sábado, a equipe abrirá uma sala extra para embalar todos os presentes em menos tempo para entregar às crianças do bairro antes do domingo.",
+      "enunciado": "No trecho \"Caso apareçam mais voluntários\", a palavra \"Caso\" expressa ideia de",
+      "alternativas": [
+        "condição para a sala abrir.",
+        "tempo.",
+        "conclusão sobre as caixas.",
+        "oposição entre os voluntários."
+      ],
+      "porque": [
+        "A data do sábado aparece depois; \"caso\" não marca o tempo em si.",
+        "Conclusão seria um resultado já certo, mas abrir a sala depende dos voluntários.",
+        "Não há contraste entre pessoas, e sim uma hipótese necessária."
+      ],
+      "explicacao": "\"Caso\" funciona como \"se\": apresenta a condição para que a equipe abra a sala extra no sábado.",
+      "dica": "Troque Caso por Se e observe o sentido da frase."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05LP07",
+      "nivel": 3,
+      "texto": "Verbete\n\nO pinguim vive em regiões geladas e mergulha com facilidade para caçar peixes. Portanto, suas asas curtas funcionam como ótimas nadadeiras embaixo da água, ajudando o animal a se mover com rapidez e encontrar alimento no oceano frio durante o inverno inteiro.",
+      "enunciado": "No trecho \"Portanto, suas asas curtas funcionam como ótimas nadadeiras\", a palavra \"Portanto\" indica",
+      "alternativas": [
+        "uma conclusão do texto.",
+        "dúvida.",
+        "o lugar onde o pinguim mora.",
+        "o tempo que o pinguim mergulha."
+      ],
+      "porque": [
+        "Não há incerteza; o verbete afirma com segurança o papel das asas.",
+        "O lugar aparece na primeira frase (\"regiões geladas\"), não em \"portanto\".",
+        "Não indica duração nem momento do mergulho."
+      ],
+      "explicacao": "\"Portanto\" apresenta uma conclusão (como \"por isso\" ou \"então\"), ligando o modo de vida do pinguim à forma das suas asas.",
+      "dica": "Troque Portanto por Por isso e confira o sentido."
+    },
+    {
+      "id": "lp-saeb-d12-conectivos-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP07",
+      "nivel": 3,
+      "texto": "Poema\n\nO gato dorme no sofá,\ncom a barriga para cima,\ntalvez sonhe com sardinhas,\ntalvez com leite de cima.\n\nMas basta ouvir o saquinho\nque ele acorda de repente,\nnum pulo bem ligeirinho\ne mia todo contente\nesperando sua ração.",
+      "enunciado": "No poema, a palavra \"talvez\" expressa ideia de ___, enquanto \"Mas\" expressa ideia de oposição.",
+      "alternativas": [
+        "dúvida",
+        "soma",
+        "tempo passado no sofá",
+        "condição para acordar"
+      ],
+      "porque": [
+        "Não há soma de duas certezas; a palavra \"talvez\" mostra incerteza.",
+        "A palavra não informa quando o gato sonhou no passado.",
+        "Não há condição para acordar na palavra \"talvez\", apenas imaginação."
+      ],
+      "explicacao": "\"Talvez\" mostra que o narrador não tem certeza sobre o que o gato sonha (dúvida), e \"Mas\" contrasta o sono profundo com o pulo ao ouvir o saquinho.",
+      "dica": "Veja se alguém pode saber com certeza o conteúdo do sonho de um gato."
+    }
+  ]
+}
