@@ -1,4 +1,4 @@
-Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Estude com a Clau** (mascote: a **Clau, uma corujinha**) já tem a lição e 20 questões deste assunto. Agora escreva **20 questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.
+Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Estude com a Clau** (mascote: a **Clau, uma corujinha**) já tem a lição e 40 questões deste assunto. Agora escreva **20 questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.
 
 **Assunto**: Medidas de tempo, massa, capacidade, temperatura e área
 **id**: ma-medidas
@@ -73,8 +73,34 @@ Os problemas são de situação do dia a dia, com respostas curtas e conta ao la
 18. Para um piquenique da escola, compraram 1 kg e 400 g de queijo, 2 kg e 900 g de presunto e 1,5 kg de pão. Quantos quilogramas de alimentos foram comprados, aproximadamente?
 19. Em um papel quadriculado com quadradinhos de 1 cm de lado, uma figura formada por 6 quadradinhos inteiros e 4 meios quadradinhos tem área igual a ___ cm².
 20. No papel quadriculado, um retângulo de 2 quadradinhos por 6 quadradinhos e um retângulo de 3 quadradinhos por 4 quadradinhos têm a mesma área (12 cm²), mas perímetros diferentes.
+21. Uma partida de futebol começou às 19h30 e cada tempo dura 45 minutos. A que horas terminou o 1º tempo?
+22. Sabendo que 1 L = 1 000 mL, um quarto de litro (1/4 L) equivale a 250 mL.
+23. Na praia, o termômetro de rua marcava 31 graus Celsius. Usando o símbolo da unidade de temperatura, escrevemos 31 ___.
+24. Na merenda da escola, serviram duas porções de frutas: uma de 400 g e outra de 600 g. Juntas, essas duas porções medem:
+25. Meia tonelada (1/2 t) corresponde a 50 quilogramas (50 kg).
+26. Para transformar 1 grama em miligramas, lembramos que 1 g equivale a ___ mg.
+27. Um curativo quadrado cujos lados medem 1 centímetro tem área igual a 1 cm².
+28. Com um galão de 20 L de água, quantas garrafas de 500 mL podem ser enchidas completamente?
+29. Ligue cada grandeza à unidade ou ao símbolo trabalhado no livro:
+30. Marcos sai do trabalho às 19h e demora 1h30 para chegar em casa. Se o 2º tempo de um jogo atrasado começa às 20h30, o que acontece?
+31. Uma jarra tem 2,5 L (2 500 mL) de leite. Se a família tomar a metade dessa quantidade, ainda vão sobrar 1 250 mL.
+32. Um filtro enche um copo de 200 mL em 8 segundos. Para encher 1 L (5 copos de 200 mL), o filtro leva ___ segundos.
+33. Para uma obra na escola, compraram 0,5 t de cimento, 1 t e 800 kg de areia e 2,5 t de pedra. Quantas toneladas de material foram compradas, aproximadamente?
+34. Ligue cada intervalo de tempo à sua duração equivalente:
+35. Em um papel quadriculado com quadradinhos de 1 cm de lado, 6 meios quadradinhos juntos formam 6 cm² de área.
+36. Na previsão do tempo para amanhã, os jornais informam a data, o local, a temperatura máxima prevista e a temperatura ___ prevista.
+37. Uma torneira pingando enche uma garrafa de 500 mL em 10 minutos. Em 1 hora, quantos litros de água ela desperdiça?
+38. Em papel quadriculado de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e outro de 2 por 4 têm a mesma área (8 cm²), mas perímetros diferentes.
+39. Coloque as capacidades abaixo em ordem crescente (da menor para a maior):
+40. Ligue cada figura desenhada no papel quadriculado (quadradinho de 1 cm de lado) à sua área em **cm²**:
 
-Cubra principalmente o que as questões acima ainda não cobrem do material de sala, com outros exemplos e outros ângulos.
+Use outras situações e outros números.
+
+### O que as questões novas devem treinar (isto manda mais que as regras abaixo)
+As 20 questões novas são só destes três tipos. Cada questão traz também o campo `descritor`, com o código indicado:
+- **7 questões com `"descritor": "MA-D8"`** (habilidade EF05MA19): relações entre unidades de tempo, só com hora, minuto e segundo (2 horas e meia em minutos, 150 segundos em minutos e segundos), como manda o material de sala. Erro típico: tratar a hora como se tivesse 100 minutos.
+- **7 questões com `"descritor": "MA-D9"`** (habilidade EF04MA22): horário de início, horário de término e duração de um acontecimento. Varie o que se pergunta e passe de uma hora para outra (das 9h45 às 11h10). Diga se é de manhã ou de tarde, ou use horas de 0 a 23.
+- **6 questões com `"descritor": "MA-D11"`** (habilidade EF05MA20): perímetro de figuras desenhadas na malha quadriculada. Só estas 6 levam o campo `figura`, do tipo `malha`, com lados só na horizontal e na vertical. O enunciado diz "Observe a figura", usa a palavra "perímetro" e não repete as medidas dos lados. Use lado de 1 cm em 4 delas e outro valor inteiro (2 cm, 5 m) nas outras 2. São do tipo `multipla`. Erros típicos: contar os quadradinhos de dentro (área) e esquecer um lado.
 
 ### Regras pedagógicas
 1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que foram usados em sala. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
@@ -108,6 +134,14 @@ Todas as questões têm: `id` (o id do assunto + `-q01`, `-q02`…), `tipo`, `ha
 - `**palavra**` deixa em **negrito**. Use para o termo principal de cada cartão.
 - Não use HTML, emojis no meio das frases nem listas com marcadores; uma ideia por frase.
 
+### Figura (campo `figura`)
+O aplicativo **desenha a figura sozinho** a partir dos dados. Não mande imagem, link nem SVG. Confira a resposta contando na própria figura.
+
+**Malha quadriculada** (3 a 16 colunas, 3 a 14 linhas; `pontos` = os cantos da figura, **em ordem, dando a volta nela**, como [coluna, linha]; [0, 0] é o canto de cima à esquerda; as figuras não se encostam por cima uma da outra)
+```json
+{ "tipo": "malha", "colunas": 10, "linhas": 6, "lado": "1 cm", "figuras": [{ "nome": "A", "pontos": [[1, 1], [3, 1], [3, 3], [1, 3]] }, { "nome": "B", "pontos": [[5, 1], [9, 1], [9, 5], [7, 5], [7, 3], [5, 3]] }] }
+```
+
 ### Formato da resposta
 Responda **somente** com um bloco JSON válido, sem comentários e sem texto antes ou depois, neste formato:
 
@@ -118,21 +152,21 @@ Responda **somente** com um bloco JSON válido, sem comentários e sem texto ant
   "titulo": "Medidas de tempo, massa, capacidade, temperatura e área",
   "habilidades": ["EF05MA19","EF05MA20","EF04MA22","EF04MA23"],
   "questoes": [
-    { "id": "ma-medidas-q01", "tipo": "multipla", "habilidade": "EF05MA19", "nivel": 1,
+    { "id": "ma-medidas-q01", "tipo": "multipla", "habilidade": "EF05MA19", "descritor": "MA-D8", "nivel": 1,
       "enunciado": "…", "alternativas": ["correta", "errada 1", "errada 2", "errada 3"],
       "porque": ["por que a errada 1 está errada", "…", "…"],
       "explicacao": "…", "dica": "…" },
-    { "id": "ma-medidas-q02", "tipo": "vf", "habilidade": "EF05MA19", "nivel": 1,
+    { "id": "ma-medidas-q02", "tipo": "vf", "habilidade": "EF05MA19", "descritor": "MA-D8", "nivel": 1,
       "afirmacao": "…", "resposta": true, "explicacao": "…" },
-    { "id": "ma-medidas-q03", "tipo": "lacuna", "habilidade": "EF05MA19", "nivel": 2,
+    { "id": "ma-medidas-q03", "tipo": "lacuna", "habilidade": "EF05MA19", "descritor": "MA-D8", "nivel": 2,
       "enunciado": "Frase com ___ no lugar da palavra.", "alternativas": ["certa", "errada", "errada"],
       "explicacao": "…" },
-    { "id": "ma-medidas-q04", "tipo": "ligar", "habilidade": "EF05MA19", "nivel": 2,
+    { "id": "ma-medidas-q04", "tipo": "ligar", "habilidade": "EF05MA19", "descritor": "MA-D8", "nivel": 2,
       "enunciado": "Ligue …", "pares": [["…", "…"], ["…", "…"], ["…", "…"]], "explicacao": "…" },
-    { "id": "ma-medidas-q05", "tipo": "ordenar", "habilidade": "EF05MA19", "nivel": 3,
+    { "id": "ma-medidas-q05", "tipo": "ordenar", "habilidade": "EF05MA19", "descritor": "MA-D8", "nivel": 3,
       "enunciado": "Coloque em ordem …", "itens": ["1º", "2º", "3º"], "explicacao": "…" }
   ]
 }
 ```
 
-Antes de responder, revise: (1) o JSON é válido; (2) são 20 questões novas, nenhuma igual às que já existem; (3) todas têm `habilidade` da lista acima; (4) a primeira alternativa é a correta; (5) toda `multipla` e toda `lacuna` têm `porque` com uma frase para cada alternativa errada; (6) cada `lacuna` tem só um `___`; (7) nenhum `ligar` repete item (3 a 5 pares); (8) todo `ordenar` tem de 3 a 6 itens; (9) cerca de metade das `vf` é falsa; (10) todos os fatos estão corretos e de acordo com o material de sala.
+Antes de responder, revise: (1) o JSON é válido; (2) são 20 questões novas, nenhuma igual às que já existem; (3) todas têm `habilidade` da lista acima; (4) a primeira alternativa é a correta; (5) toda `multipla` e toda `lacuna` têm `porque` com uma frase para cada alternativa errada; (6) cada `lacuna` tem só um `___`; (7) nenhum `ligar` repete item (3 a 5 pares); (8) todo `ordenar` tem de 3 a 6 itens; (9) cerca de metade das `vf` é falsa; (10) todos os fatos estão corretos e de acordo com o material de sala; (11) toda questão tem o campo `descritor` com o código pedido.

@@ -33,7 +33,7 @@ function tarefas(painel, r) {
 
 function assuntos(r) {
   return listaMaterias().filter((m) => m.assuntos.some((a) => pronto(a.id))).map((m) => `<h3>${m.icone} ${esc(m.nome)}</h3>
-    <table class="tabela"><thead><tr><th>Assunto</th><th>Lição</th><th>Práticas</th><th>Melhor</th><th>Estrelas</th><th>Caderno</th></tr></thead><tbody>
+    <table class="tabela por-assunto"><thead><tr><th>Assunto</th><th>Lição</th><th>Práticas</th><th>Melhor</th><th>Estrelas</th><th>Caderno</th></tr></thead><tbody>
     ${m.assuntos.filter((a) => pronto(a.id)).map((a) => {
     const [lido, melhor, est, rod] = r.a[a.id] || [0, 0, 0, 0];
     return `<tr><td>${esc(a.titulo)}</td><td>${lido ? '✅' : '—'}</td><td>${rod}</td><td>${rod ? `${melhor}%` : '—'}</td>

@@ -1,4 +1,4 @@
-Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Estude com a Clau** (mascote: a **Clau, uma corujinha**) já tem a lição e 20 questões deste assunto. Agora escreva **20 questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.
+Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Estude com a Clau** (mascote: a **Clau, uma corujinha**) já tem a lição e 40 questões deste assunto. Agora escreva **20 questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.
 
 **Assunto**: As 4 operações
 **id**: ma-quatro-operacoes
@@ -58,8 +58,35 @@ Conta armada com colunas **UM, C, D, U** (e DM), cada passo explicado; problemas
 18. Um gráfico de barras mostra os empréstimos de livros de uma escola: 2023 teve 2 450, 2024 teve 3 180 e 2025 teve 2 790. De quantos empréstimos foi a diminuição de 2024 para 2025?
 19. Coloque na ordem certa os passos para dividir 187 ÷ 5 pelo algoritmo usual.
 20. Lucas digitou 14 200 na calculadora e quer fazer aparecer 2 450 usando apenas a tecla − e os números. Ele deve subtrair ___.
+21. Na adição **14 250 + 23 415 = 37 665**, como são chamados os números **14 250** e **23 415**?
+22. Na subtração **38 750 − 14 220 = 24 530**, o número **38 750** é o **minuendo**.
+23. Na multiplicação **32 × 12 = 384**, os números **32** e **12** são chamados de ___.
+24. Na divisão **84 ÷ 4 = 21** (com resto **0**), qual número é o **dividendo**?
+25. Na adição **2 408 + 1 796**, se somarmos sem fazer o 'vai um' nas ordens, o resultado correto é **4 204**.
+26. Uma tabela mostra que passaram **11 240** pessoas por um parque na 1ª hora e **13 515** na 2ª hora. Nas duas primeiras horas passaram ___ pessoas.
+27. Na divisão **139 ÷ 4** do livro, **1 centena ÷ 4** não forma centena no quociente, então trocamos **1 centena** por dezenas e continuamos dividindo.
+28. Sofia tinha **2 100 reais** e recebeu mais **890 reais**. Fazendo um cálculo aproximado, com quantos reais ela ficou?
+29. Ligue cada termo matemático à operação a que ele pertence no livro:
+30. A escola levou **1 800** lápis para uma gincana e usou **1 120** nas duas primeiras provas. Foram usados mais ou menos da metade dos lápis?
+31. Na subtração **35 420 − 18 765**, quando não dá para tirar **7 centenas** de **4 centenas**, trocamos **1 unidade de milhar** por **10 centenas**.
+32. Luísa digitou **1 500** na calculadora e quer que apareça **4 835** usando apenas a tecla **+** e os números. Ela deve somar ___.
+33. Uma monitora guiou **12** grupos de **135** visitantes ao longo do ano. Quantas pessoas ela guiou ao todo?
+34. Ligue cada multiplicação ao seu produto correto:
+35. Uma ciclista completou **2 950** metros de uma prova; na 2ª etapa pedalou **1 850** metros, então a 1ª etapa teve **menos de 800 m**.
+36. Rafael digitou **15 400** na calculadora e quer fazer aparecer **3 250** usando apenas a tecla **−** e os números. Ele deve subtrair ___.
+37. Um gráfico de barras mostra o público de um teatro: em 2022 foram **3 120** pessoas, em 2023 foram **3 890** e em 2024 foram **3 410**. Quantas pessoas foram ao todo nos três anos?
+38. Na divisão **139 ÷ 4** por estimativa, cabem **30** grupos de **4** (**30 × 4 = 120**) e sobram **19**. Cabem mais **4** grupos de **4** (**4 × 4 = 16**) e restam **3**. Então o quociente é **34** e o resto é **3**.
+39. Coloque na ordem certa os passos para calcular **142 × 14** no modelo do livro:
+40. Ligue cada operação com números do livro ao seu resultado exato:
 
-Cubra principalmente o que as questões acima ainda não cobrem do material de sala, com outros exemplos e outros ângulos.
+Use outras situações e outros números.
+
+### O que as questões novas devem treinar (isto manda mais que as regras abaixo)
+As 20 questões novas são todas problemas de multiplicação ou divisão com números naturais, com a habilidade EF05MA08. Cada questão traz também o campo `"descritor": "MA-D20"`. Distribua assim:
+- 7 de grupos iguais (tantas turmas com tantas pessoas em cada uma);
+- 5 de comparação (o dobro, o triplo, 4 vezes a quantidade, a metade);
+- 8 de divisão em partes iguais ou de "quantos cabem", com 3 em que o resto muda a resposta (quantos carros são precisos para levar todos?).
+Toda questão conta uma situação; não pergunte conta solta nem nome de termo. Não use `ligar` nem `ordenar`. Erros típicos: somar em vez de multiplicar, trocar a divisão pela multiplicação e ignorar o resto.
 
 ### Regras pedagógicas
 1. **Siga o material de sala**: use os mesmos termos, nomes dos tempos verbais, exemplos e o estilo de questão que foram usados em sala. Crie questões novas parecidas com as atividades do material (sem copiar as respostas prontas) e complete com a BNCC o que faltar.
@@ -103,21 +130,21 @@ Responda **somente** com um bloco JSON válido, sem comentários e sem texto ant
   "titulo": "As 4 operações",
   "habilidades": ["EF05MA07","EF05MA08"],
   "questoes": [
-    { "id": "ma-quatro-operacoes-q01", "tipo": "multipla", "habilidade": "EF05MA07", "nivel": 1,
+    { "id": "ma-quatro-operacoes-q01", "tipo": "multipla", "habilidade": "EF05MA08", "descritor": "MA-D20", "nivel": 1,
       "enunciado": "…", "alternativas": ["correta", "errada 1", "errada 2", "errada 3"],
       "porque": ["por que a errada 1 está errada", "…", "…"],
       "explicacao": "…", "dica": "…" },
-    { "id": "ma-quatro-operacoes-q02", "tipo": "vf", "habilidade": "EF05MA07", "nivel": 1,
+    { "id": "ma-quatro-operacoes-q02", "tipo": "vf", "habilidade": "EF05MA08", "descritor": "MA-D20", "nivel": 1,
       "afirmacao": "…", "resposta": true, "explicacao": "…" },
-    { "id": "ma-quatro-operacoes-q03", "tipo": "lacuna", "habilidade": "EF05MA07", "nivel": 2,
+    { "id": "ma-quatro-operacoes-q03", "tipo": "lacuna", "habilidade": "EF05MA08", "descritor": "MA-D20", "nivel": 2,
       "enunciado": "Frase com ___ no lugar da palavra.", "alternativas": ["certa", "errada", "errada"],
       "explicacao": "…" },
-    { "id": "ma-quatro-operacoes-q04", "tipo": "ligar", "habilidade": "EF05MA07", "nivel": 2,
+    { "id": "ma-quatro-operacoes-q04", "tipo": "ligar", "habilidade": "EF05MA08", "descritor": "MA-D20", "nivel": 2,
       "enunciado": "Ligue …", "pares": [["…", "…"], ["…", "…"], ["…", "…"]], "explicacao": "…" },
-    { "id": "ma-quatro-operacoes-q05", "tipo": "ordenar", "habilidade": "EF05MA07", "nivel": 3,
+    { "id": "ma-quatro-operacoes-q05", "tipo": "ordenar", "habilidade": "EF05MA08", "descritor": "MA-D20", "nivel": 3,
       "enunciado": "Coloque em ordem …", "itens": ["1º", "2º", "3º"], "explicacao": "…" }
   ]
 }
 ```
 
-Antes de responder, revise: (1) o JSON é válido; (2) são 20 questões novas, nenhuma igual às que já existem; (3) todas têm `habilidade` da lista acima; (4) a primeira alternativa é a correta; (5) toda `multipla` e toda `lacuna` têm `porque` com uma frase para cada alternativa errada; (6) cada `lacuna` tem só um `___`; (7) nenhum `ligar` repete item (3 a 5 pares); (8) todo `ordenar` tem de 3 a 6 itens; (9) cerca de metade das `vf` é falsa; (10) todos os fatos estão corretos e de acordo com o material de sala.
+Antes de responder, revise: (1) o JSON é válido; (2) são 20 questões novas, nenhuma igual às que já existem; (3) todas têm `habilidade` da lista acima; (4) a primeira alternativa é a correta; (5) toda `multipla` e toda `lacuna` têm `porque` com uma frase para cada alternativa errada; (6) cada `lacuna` tem só um `___`; (7) nenhum `ligar` repete item (3 a 5 pares); (8) todo `ordenar` tem de 3 a 6 itens; (9) cerca de metade das `vf` é falsa; (10) todos os fatos estão corretos e de acordo com o material de sala; (11) toda questão tem o campo `descritor` com o código pedido.

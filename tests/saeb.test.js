@@ -5,6 +5,10 @@ import { base } from '../app-aluna/js/estado.js';
 import { registrarResposta } from '../app-aluna/js/motor/revisao.js';
 import { montarRelatorio } from '../app-aluna/js/motor/relatorio.js';
 import { DESCRITORES, REGRAS } from '../app-aluna/js/motor/fichas-saeb.js';
+import { montarPromptMais } from '../ferramentas/lib/prompt-mais.js';
+import { montarPrompt } from '../ferramentas/prompt-gemini.js';
+import { validarAssunto } from '../ferramentas/lib/regras.js';
+import { materias, acharAssunto } from '../ferramentas/lib/arquivos.js';
 import { descritorDe, assuntosDoDescritor } from '../app-aluna/js/motor/saeb.js';
 
 const q = (habilidade, enunciado) => ({ id: 'x', habilidade, enunciado });
@@ -39,4 +43,29 @@ test('metas por descritor: a resposta conta e vai no relatório', () => {
   registrarResposta(e, q('EF05LP05', 'Qual é o tempo verbal?'), 'lp-verbos', false, '2026-12-01');
   assert.deepEqual(Object.keys(e.descritores), ['MA-D26']);
   assert.deepEqual(montarRelatorio(e, '2026-12-01').q, { 'MA-D26': [1, 0, '1'] });
+});
+
+test('Matemática só com texto: todo descritor tem assunto, com foco próprio no prompt', () => {
+  DESCRITORES.filter((d) => d.cod.startsWith('MA')).forEach((d) => assert.ok(assuntosDoDescritor(d.cod).length, `${d.cod} sem assunto`));
+  const ids = materias().find((m) => m.id === 'matematica').assuntos.filter((a) => a.id.includes('-saeb-') && !a.figura).map((a) => a.id);
+  assert.equal(ids.length, 7);
+  ids.forEach((id) => {
+    assert.ok(REGRAS[id], id);
+    const p = montarPrompt(id);
+    assert.match(p, /Foco deste assunto/);
+    assert.doesNotMatch(p, /campo `figura`/);
+  });
+});
+
+test('mais questões por descritor: o prompt pede o campo e o validador confere o código', () => {
+  const medidas = montarPromptMais('ma-medidas', montarPrompt);
+  ['MA-D8', 'MA-D9', 'MA-D11', '"tipo": "malha"'].forEach((x) => assert.ok(medidas.includes(x), x));
+  assert.doesNotMatch(medidas, /"tipo": "mapa"/);
+  assert.match(montarPromptMais('ma-quatro-operacoes', montarPrompt), /"descritor": "MA-D20", "nivel"/);
+  assert.doesNotMatch(montarPromptMais('ma-porcentagem', montarPrompt), /descritor/);
+  const a = structuredClone(acharAssunto('ma-medidas').dados);
+  a.questoes[0].descritor = 'MA-D8';
+  assert.deepEqual(validarAssunto(a, materias()), []);
+  a.questoes[0].descritor = 'D8';
+  assert.match(validarAssunto(a, materias()).join(), /descritor "D8" não existe/);
 });

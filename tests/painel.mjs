@@ -52,6 +52,14 @@ try {
   conferir(d3.includes('Poucas para avaliar') && d3.includes('Passo 3 de 4') && d3.includes('2 vezes'), 'recomposição: passo da trilha e voltas');
   conferir(d26.includes('Acertou as duas') && d26.includes('Caiu'), 'recomposição: descritor que caiu');
   conferir(await prof.locator('.recomposicao').evaluate((t) => t.scrollWidth <= t.clientWidth + 1 && t.getBoundingClientRect().right <= 390), 'tabela da recomposição cabe na largura do celular');
+  const largas = await prof.locator('.tabela').evaluateAll((ts) => ts.filter((t) => t.getBoundingClientRect().right > 390 || t.scrollWidth > t.clientWidth + 1).map((t) => `${t.className} (${Math.round(t.getBoundingClientRect().right)}px)`));
+  conferir(!largas.length, `todas as tabelas do relatório cabem na largura do celular ${largas.join(', ')}`);
+  const apertadas = await prof.locator('.por-assunto').evaluateAll((ts) => ts.flatMap((t) => {
+    const umaLinha = [...t.querySelectorAll('th')].filter((c) => { const r = document.createRange(); r.selectNodeContents(c); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1; });
+    return [...umaLinha, ...[...t.querySelectorAll('td')].filter((c) => c.scrollWidth > c.clientWidth + 1)].map((c) => c.innerText);
+  }));
+  conferir(!apertadas.length, `tabela Assuntos: títulos em uma linha e nada invade a coluna vizinha ${[...new Set(apertadas)].join(', ')}`);
+  conferir(await prof.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'relatório não rola para o lado no celular');
   await prof.locator('.recomposicao').scrollIntoViewIfNeeded();
   await foto(prof, 'p2b-recomposicao');
   const guardado = await prof.evaluate(() => localStorage.getItem('clau-painel'));

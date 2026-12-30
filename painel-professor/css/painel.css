@@ -25,6 +25,17 @@
 .tabela { width: 100%; border-collapse: collapse; font-size: .85rem; background: #fff; margin-bottom: .8rem; }
 .tabela th, .tabela td { border: 1px solid var(--linha); padding: .3rem .4rem; text-align: left; }
 .tabela thead th { background: #eef0fa; }
+@media screen and (max-width: 520px) {
+  .por-assunto { table-layout: fixed; }
+  .por-assunto th { width: 14.5%; }
+  .por-assunto th:first-child { width: 28%; }
+  .por-assunto th:nth-child(2) { width: 12%; }
+  .por-assunto th:nth-child(5) { width: 16.5%; }
+  .por-assunto .estrelas { font-size: .85rem; letter-spacing: 0; white-space: nowrap; }
+  .por-assunto th, .por-assunto td { padding: .3rem .12rem; overflow-wrap: break-word; }
+  .por-assunto th { font-size: .64rem; }
+  .por-assunto td:not(:first-child), .por-assunto th:not(:first-child) { text-align: center; }
+}
 .recomposicao { table-layout: fixed; }
 .recomposicao th:first-child { width: 29%; }
 .recomposicao th, .recomposicao td { vertical-align: top; overflow-wrap: break-word; }

@@ -85,6 +85,13 @@ export const REGRAS = {
   'ma-saeb-d5-ampliar': [{ d: 'MA-D5' }],
   'ma-saeb-d14-reta': [{ hab: 'EF05MA01', d: 'MA-D14' }, { hab: 'EF05MA02', d: 'MA-D22' }],
   'ma-saeb-d28-graficos': [{ fig: 'tabela', d: 'MA-D27' }, { fig: 'grafico', d: 'MA-D28' }],
+  'ma-saeb-d6-estimar': [{ d: 'MA-D6' }],
+  'ma-saeb-d10-trocas': [{ d: 'MA-D10' }],
+  'ma-saeb-d13-ordens': [{ d: 'MA-D13' }],
+  'ma-saeb-d15-decompor': [{ d: 'MA-D15' }],
+  'ma-saeb-d16-multiplicar': [{ d: 'MA-D16' }],
+  'ma-saeb-d23-precos': [{ d: 'MA-D23' }],
+  'ma-saeb-d25-decimais': [{ d: 'MA-D25' }],
   'ma-quatro-operacoes': [
     { re: VOCABULARIO, d: null },
     { hab: 'EF05MA07', re: SO_CONTA, d: 'MA-D17' },

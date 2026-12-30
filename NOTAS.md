@@ -13,8 +13,7 @@
 6. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 7. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 8. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-9. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
-10. Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5) — modelo **Opus**
+9. Colar no Gemini, um de cada vez, roteiros/prompts/ma-medidas-mais.md (D8, D9, D11) e roteiros/prompts/ma-quatro-operacoes-mais.md (D20); a resposta entra com ciclo.js --acrescentar — modelo **Sonnet**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
@@ -27,7 +26,9 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Conferir com a BNCC original**: os textos de EF15LP01, EF35LP26, EF35LP29, EF05LP04, EF05LP07, EF05LP10, EF05LP15 e EF05LP16 em `habilidades.json` foram escritos sem acesso ao documento (rede bloqueada).
 - **Figuras nas questões: autorizadas pelo dono e prontas (30/12)**. A questão guarda só os dados (`figura`); o app desenha: tabela, gráfico de colunas, reta numérica, malha, mapa, formas, tirinha e cartaz (as duas últimas com emojis). 7 assuntos cadastrados: LP D5 e Matemática D1, D2, D3+D4, D5, D14+D22, D27+D28.
 - **Também a conferir com a BNCC original**: EF15LP04, EF15LP14, EF05MA01, EF05MA02, EF05MA14 a EF05MA18 e EF05MA24.
-- **Falta cadastrar (só texto)**: Matemática D6, D10, D13, D15, D16, D23, D25; e mais questões de D8, D9, D11 e D20 (D11 pode usar malha).
+- **Matemática só com texto: cadastrada (30/12)**: D6, D13, D15, D16, D10, D23 e D25, um assunto para cada (`ma-saeb-*`). Depois do lote-19, o `ciclo.js` gera os lotes deles de 2 em 2, sozinho.
+- **Mais questões de D8, D9, D11 (`ma-medidas`) e D20 (`ma-quatro-operacoes`)**: prompts prontos em `roteiros/prompts/<id>-mais.md`; a resposta entra com `ciclo.js <arquivo> --acrescentar`. Cada questão traz o campo `descritor`, que manda na ligação. Focos em `ferramentas/lib/prompt-mais.js`.
+- **Limite respeitado nesses pedidos**: as regras do material de sala. D8 só com hora, minuto e segundo; D20 sem combinações, proporção nem fileiras e colunas (não estão nas páginas do livro). Para cobrir isso, o dono precisa liberar.
 - Editor do professor: questão com texto de leitura ou figura não vira modelo (o formulário não guarda os dois, e a pergunta chegaria à aluna sem eles).
 
 ## 30/12/2026 — etapa 11 (calendário)

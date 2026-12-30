@@ -84,16 +84,10 @@
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>`"
     },
     {
-      "id": "pmy9dqz9n",
-      "tipo": "planejamento",
+      "id": "pmyae8fo2",
+      "tipo": "conteudo",
       "detalhes": [],
-      "texto": "Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes)"
-    },
-    {
-      "id": "pmy9i9uld",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5)"
+      "texto": "Colar no Gemini, um de cada vez, roteiros/prompts/ma-medidas-mais.md (D8, D9, D11) e roteiros/prompts/ma-quatro-operacoes-mais.md (D20); a resposta entra com ciclo.js --acrescentar"
     }
   ]
 }

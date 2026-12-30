@@ -311,6 +311,55 @@
             "EF05MA24"
           ],
           "figura": true
+        },
+        {
+          "id": "ma-saeb-d6-estimar",
+          "titulo": "Estimar medidas",
+          "habilidades": [
+            "EF05MA19"
+          ]
+        },
+        {
+          "id": "ma-saeb-d13-ordens",
+          "titulo": "Ordens, classes e valor dos algarismos",
+          "habilidades": [
+            "EF05MA01"
+          ]
+        },
+        {
+          "id": "ma-saeb-d15-decompor",
+          "titulo": "Decompor números",
+          "habilidades": [
+            "EF05MA01"
+          ]
+        },
+        {
+          "id": "ma-saeb-d16-multiplicar",
+          "titulo": "Números escritos com multiplicações",
+          "habilidades": [
+            "EF05MA01"
+          ]
+        },
+        {
+          "id": "ma-saeb-d10-trocas",
+          "titulo": "Dinheiro: trocas de cédulas e moedas",
+          "habilidades": [
+            "EF05MA07"
+          ]
+        },
+        {
+          "id": "ma-saeb-d23-precos",
+          "titulo": "Dinheiro: preços, compras e troco",
+          "habilidades": [
+            "EF05MA07"
+          ]
+        },
+        {
+          "id": "ma-saeb-d25-decimais",
+          "titulo": "Problemas com números decimais",
+          "habilidades": [
+            "EF05MA07"
+          ]
         }
       ]
     },
