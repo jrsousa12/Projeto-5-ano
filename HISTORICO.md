@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 9f49010 -->
+<!-- ultimo-commit: 34bbb13 -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -21,6 +21,9 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: lp-saeb-d8-causa (20 questões)
 - ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-12.md (leitura D7 e D8) e enviar a resposta; depois D9/D11, D12/D13 e D14/D15 (o ciclo.js gera os lotes) — D7 e D8 importados; alternativas reescritas (a certa era sempre a mais curta)
 - 📦 `9f49010` Importa lp-saeb-d7-enredo, lp-saeb-d8-causa (aguarda aprovação)
+- 📦 `34bbb13` Leitura D7 e D8: alternativas equilibradas, títulos sem ** e prompt lote-13
+- 📥 Importado do Gemini: lp-saeb-d9-finalidade (20 questões; 1 conserto(s) automático(s))
+- 📥 Importado do Gemini: lp-saeb-d11-fato-opiniao (20 questões; 1 conserto(s) automático(s))
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

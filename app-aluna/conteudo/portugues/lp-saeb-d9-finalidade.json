@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d9-finalidade",
+  "materia": "portugues",
+  "titulo": "Leitura: para que serve o texto",
+  "habilidades": [
+    "EF15LP01"
+  ],
+  "revisada": false,
+  "clau": "Oi, leitora! Todo texto nasce com um objetivo: contar, ensinar, convencer ou chamar alguém. Vamos descobrir o motivo de cada um!",
+  "objetivos": [
+    "Vou aprender a descobrir para que serve cada texto que eu leio no dia a dia.",
+    "Vou aprender a observar o jeito e as pistas do texto para reconhecer seu objetivo.",
+    "Vou aprender a diferenciar textos feitos para informar, ensinar, convidar, avisar, convencer e divertir."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Todo texto tem uma finalidade",
+      "texto": "A **finalidade** é o motivo pelo qual alguém escreveu o texto. Antes de responder, pergunte a si mesma: \"quem escreveu isso queria o quê?\". A resposta pode ser informar, ensinar, convidar, avisar, convencer ou divertir.",
+      "exemplo": "Uma lista com ingredientes e modo de preparo foi feita para ensinar a fazer uma comida."
+    },
+    {
+      "titulo": "Olhe o formato e as palavras",
+      "texto": "O jeito como o texto é escrito entrega muitas pistas. Datas, horários e local costumam aparecer quando a ideia é **convidar** ou **avisar**. Passos numerados e medidas mostram a intenção de **ensinar a fazer** algo.",
+      "exemplo": "\"Venha brincar neste sábado às 15h na praça\" tem data, hora e lugar: serve para convidar."
+    },
+    {
+      "titulo": "Informar não é contar uma história",
+      "texto": "Textos que **informam** trazem dados reais sobre um acontecimento ou assunto, como uma descoberta ou evento do bairro. Já textos que **contam uma história** criam personagens, tempo e um problema vivido por elas.",
+      "exemplo": "Uma reportagem sobre a nova biblioteca informa um fato real; uma fábula sobre uma raposa conta uma história."
+    },
+    {
+      "titulo": "Quando o texto tenta convencer",
+      "texto": "Alguns textos dão motivos e pedem uma atitude de quem lê, como economizar água, adotar um animal ou cuidar da praça. A finalidade deles é **convencer** o leitor a agir ou pensar de um jeito.",
+      "exemplo": "\"Não deixe lixo na rua! Uma cidade limpa faz bem a todos\" tenta convencer as pessoas a cuidar do espaço."
+    },
+    {
+      "titulo": "Textos feitos para divertir ou emocionar",
+      "texto": "Piadas, quadrinhos, tirinhas e poemas leves costumam buscar fazer o leitor rir, imaginar ou se emocionar. Fique atenta ao tom do texto: se ele brinca com palavras ou rimas, pode estar ali para **divertir** e encantar.",
+      "exemplo": "Uma quadrinha rimada sobre um sapo que tropeçou na própria bota serve para divertir quem lê."
+    }
+  ],
+  "fiqueDeOlho": [
+    "As alternativas erradas costumam falar do mesmo assunto do texto, mas com um objetivo diferente. Leia o verbo inicial de cada opção com atenção.",
+    "Não olhe só para o assunto (como água, bolo ou cachorro): olhe para o que o autor quer que o leitor faça depois de ler.",
+    "Cuidado para não confundir avisar (dar um alerta prático) com convencer (pedir uma mudança de atitude com argumentos)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Finalidade",
+      "significado": "Objetivo ou motivo pelo qual um texto foi escrito."
+    },
+    {
+      "termo": "Informar",
+      "significado": "Apresentar dados ou fatos reais para deixar o leitor sabendo de algo."
+    },
+    {
+      "termo": "Convencer",
+      "significado": "Usar argumentos ou pedidos para levar o leitor a mudar uma atitude."
+    },
+    {
+      "termo": "Ensinar a fazer",
+      "significado": "Explicar passo a passo como preparar ou montar alguma coisa."
+    },
+    {
+      "termo": "Entreter",
+      "significado": "Divertir, distrair ou emocionar quem está lendo."
+    }
+  ],
+  "resumao": [
+    "Pergunte sempre: para que alguém escreveu esse texto?",
+    "Data, hora e local indicam que o texto pode convidar ou avisar.",
+    "Ingredientes e modo de preparo servem para ensinar a fazer.",
+    "Fatos reais e dados servem para informar; personagens e enredo contam histórias.",
+    "Pedidos e bons motivos indicam a tentativa de convencer o leitor.",
+    "Rimas, humor e brincadeiras de palavras buscam divertir ou emocionar."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d9-finalidade-q01",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Júlia,\n\nHoje vou chegar um pouquinho mais tarde porque passei no mercado para comprar leite e frutas. Deixei a chave reserva dentro do pote de flor azul na varanda. Quando entrar em casa, coloque a roupa suja no cesto do banheiro e alimente a gatinha.\n\nUm beijo,\nMamãe",
+      "enunciado": "Para que esse texto foi escrito?",
+      "alternativas": [
+        "Deixar recado para a filha.",
+        "Divertir a família.",
+        "Ensinar uma receita com leite e frutas.",
+        "Vender um pote azul encontrado na varanda."
+      ],
+      "porque": [
+        "O texto traz tarefas práticas do cotidiano, sem humor nem intenção de divertir.",
+        "Leite e frutas são apenas compras citadas, sem nenhum passo de preparo.",
+        "O pote azul serve só para guardar a chave reserva, não está à venda."
+      ],
+      "explicacao": "A mãe escreveu o texto para dar um recado curto à filha Júlia sobre seu atraso, a chave e pequenas tarefas em casa.",
+      "dica": "Observe quem fala, para quem escreve e que informações práticas são passadas."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q02",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Vamos festejar os 10 anos da Sofia!\n\nVenha passar uma tarde bem animada com brincadeiras no jardim, pipoca quente e bolo de chocolate.\n\nDia: domingo, 18 de outubro\nHorário: das 15h às 18h\nLocal: Rua das Flores, número 42\n\nConfirme sua presença até sexta-feira com a tia Beatriz!",
+      "enunciado": "Qual é o principal objetivo desse texto?",
+      "alternativas": [
+        "Chamar para uma festa.",
+        "Avisar de uma aula.",
+        "Ensinar a preparar bolo de chocolate.",
+        "Contar como foi o domingo de Sofia no jardim."
+      ],
+      "porque": [
+        "O texto não fala sobre aulas nem sobre mudanças escolares.",
+        "O bolo aparece citado como parte da festa, sem ingredientes nem preparo.",
+        "A data ainda vai acontecer; o texto chama as pessoas em vez de narrar o passado."
+      ],
+      "explicacao": "Data, horário, local e pedido para confirmar presença mostram que o texto serve para chamar as pessoas para uma festa.",
+      "dica": "Veja que ação a frase inicial Venha passar pede ao leitor."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q03",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Ingredientes:\n2 bananas maduras\n1 copo de leite gelado\n1 colher de aveia\n\nModo de fazer:\nDescasque as bananas e corte em pedaços pequenos. Coloque tudo no liquidificador e bata por um minuto até ficar bem cremoso. Despeje em um copo grande e beba logo em seguida.",
+      "enunciado": "Esse texto serve principalmente para",
+      "alternativas": [
+        "ensinar a fazer uma bebida.",
+        "divertir com frutas.",
+        "vender bananas maduras na feira do bairro.",
+        "alertar sobre os perigos do liquidificador."
+      ],
+      "porque": [
+        "O texto dá medidas e instruções sérias, sem piadas nem rimas.",
+        "Não há preço nem propaganda para comprar bananas em feira.",
+        "O liquidificador é citado apenas como aparelho para bater os ingredientes."
+      ],
+      "explicacao": "A divisão entre ingredientes e modo de fazer mostra que o texto ensina passo a passo a preparar uma vitamina.",
+      "dica": "Repare nos verbos no começo das ações: descasque, corte, coloque e bata."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q04",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Atenção, alunos!\n\nAmanhã a quadra coberta estará fechada durante todo o período da manhã por causa da pintura das novas linhas. As aulas de educação física acontecerão no pátio sombreado ao lado da biblioteca. Pedimos que tragam garrafinha cheia de água.",
+      "enunciado": "Qual é a finalidade principal desse texto?",
+      "alternativas": [
+        "Avisar sobre uma mudança.",
+        "Convidar para um jogo.",
+        "Explicar como pintar linhas em uma quadra.",
+        "Contar a história da biblioteca da escola."
+      ],
+      "porque": [
+        "Ninguém é chamado para assistir ou participar de jogo; é uma informação prática.",
+        "A pintura é citada apenas como motivo do fechamento, sem ensinar técnicas.",
+        "A biblioteca serve só como ponto de referência perto do pátio sombreado."
+      ],
+      "explicacao": "O texto alerta os alunos de que a quadra ficará fechada e orienta onde acontecerão as aulas de educação física.",
+      "dica": "Observe o alerta logo nas primeiras palavras e a orientação para o dia seguinte."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q05",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Cuide bem da nossa praça!\n\nJogue embalagens e garrafas plásticas na lixeira. Uma praça limpa evita insetos e protege as crianças que brincam no parquinho todos os dias. Faça a sua parte hoje mesmo e ajude a deixar nosso bairro mais bonito!",
+      "enunciado": "Quem escreveu esse texto queria principalmente",
+      "alternativas": [
+        "convencer a manter a praça limpa.",
+        "divertir com rimas.",
+        "noticiar a inauguração de um parquinho novo.",
+        "ensinar a construir uma lixeira de plástico."
+      ],
+      "porque": [
+        "O texto menciona crianças no parquinho de modo sério, sem humor.",
+        "Não há data nem notícia sobre inauguração de parquinho.",
+        "Nenhuma instrução de montagem de lixeira aparece no texto."
+      ],
+      "explicacao": "Com pedidos diretos e bons motivos (evitar insetos e proteger crianças), o texto tenta convencer as pessoas a não jogar lixo no chão.",
+      "dica": "Repare nos pedidos feitos ao leitor: Jogue e Faça a sua parte."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q06",
+      "tipo": "vf",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Por que o sapo não lava o pé?\nDeu um pulo na lagoa,\nmolhou a bota e a meia,\ne disse: \"Que água boa!\".\n\nDepois sentou na pedra,\nabriu o seu guarda-chuva,\ne cantou bem desafinado\ncom uma dona saúva.",
+      "afirmacao": "Esse texto foi escrito principalmente para divertir o leitor com rimas e humor.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! O texto usa rimas e cenas engraçadas de um sapo de bota, meia e guarda-chuva para divertir quem lê.",
+      "dica": "Observe o tom leve e as cenas imaginárias criadas pelos versos."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q07",
+      "tipo": "vf",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "A capivara é o maior roedor do mundo e vive em grupos perto de rios, lagos e brejos da América do Sul. Ela se alimenta de capim, plantas aquáticas e cascas de árvores. É uma excelente nadadora e pode passar alguns minutos debaixo da água.",
+      "afirmacao": "A finalidade principal desse texto é convidar as pessoas para visitar os lagos.",
+      "resposta": false,
+      "explicacao": "Falso! O texto não traz data, local de encontro nem convite; ele traz informações científicas sobre onde a capivara vive e o que come.",
+      "dica": "Veja se o texto faz algum chamado ao leitor ou apresenta dados sobre o animal."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP01",
+      "nivel": 1,
+      "texto": "Escolas da região plantaram trezentas mudas de árvores nativas no sábado passado. A ação contou com a ajuda de alunos, pais e professores. As mudas foram colocadas em terrenos vazios perto da avenida principal para aumentar a sombra e refrescar o bairro nos próximos anos.",
+      "enunciado": "A finalidade principal desse texto é ___ sobre um plantio de árvores.",
+      "alternativas": [
+        "informar",
+        "ensinar",
+        "convidar as famílias para o próximo sábado",
+        "divertir com uma piada sobre o bairro"
+      ],
+      "porque": [
+        "O texto relata o plantio que já aconteceu, sem dar passos de como plantar uma muda.",
+        "O evento ocorreu no sábado passado; ninguém está sendo chamado para comparecer.",
+        "O tom é sério e direto, sem brincadeiras nem humor."
+      ],
+      "explicacao": "O texto apresenta quem participou, quando, onde e por que o plantio aconteceu, cumprindo a função de informar sobre um fato real.",
+      "dica": "Observe o tempo dos verbos: plantaram, contou, foram colocadas."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q09",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "Um corvo estava com muita sede e achou um jarro com um pouco de água bem no fundo. Seu bico não alcançava o líquido. Esperto, ele pegou pedrinhas uma por uma e jogou dentro do jarro. A água subiu até a borda e o corvo bebeu satisfeito. Quem pensa com calma encontra soluções.",
+      "enunciado": "Para que esse texto foi escrito?",
+      "alternativas": [
+        "Contar uma história com lição.",
+        "Ensinar a encher um jarro.",
+        "Informar onde os corvos bebem água na cidade.",
+        "Avisar sobre a falta de pedrinhas na região."
+      ],
+      "porque": [
+        "As pedrinhas no jarro fazem parte da ação do corvo, não de um guia doméstico.",
+        "O texto não apresenta dados reais nem notícias sobre corvos em cidades.",
+        "Não há nenhum alerta prático dirigido aos moradores de uma região."
+      ],
+      "explicacao": "O texto narra uma história imaginada com animal e termina com um ensinamento moral: quem pensa com calma encontra soluções.",
+      "dica": "Releia a última frase para perceber a intenção do texto."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q10",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "— Você trouxe a cola branca para o trabalho de ciências? — perguntou Lara.\n— Trouxe sim, está no bolso da frente da mochila — respondeu Pedro.\n— Ótimo! Então vou recortar as fotos dos planetas enquanto você desenha as órbitas na folha.",
+      "enunciado": "Esse texto representa principalmente",
+      "alternativas": [
+        "uma conversa entre colegas.",
+        "um aviso para a turma.",
+        "uma lista com o passo a passo de um cartaz.",
+        "um pedido para comprar cola branca nova."
+      ],
+      "porque": [
+        "Nenhuma direção ou professor está enviando alerta para uma turma inteira.",
+        "Eles só dividem duas tarefas, sem ensinar como montar um cartaz passo a passo.",
+        "Pedro já trouxe a cola branca na mochila; ninguém precisa comprar outra."
+      ],
+      "explicacao": "Os travessões mostram duas pessoas falando diretamente uma com a outra para combinar o trabalho em grupo.",
+      "dica": "Observe quem faz perguntas e quem responde usando travessões."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q11",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "Separe uma caixa vazia de sapatos, tinta guache e tampinhas de garrafa. Pinte a caixa por fora e espere secar por trinta minutos. Cole as tampinhas nos quatro cantos da parte de baixo para fazer as rodinhas. Por fim, prenda um barbante na frente para puxar seu novo brinquedo.",
+      "enunciado": "Qual é a finalidade desse texto?",
+      "alternativas": [
+        "Ensinar a montar um brinquedo.",
+        "Vender uma caixa de sapatos.",
+        "Convencer crianças a parar de usar tampinhas.",
+        "Contar a história de um menino que ganhou um carro."
+      ],
+      "porque": [
+        "O texto orienta o leitor a usar uma caixa que já tem, sem anunciar venda.",
+        "As tampinhas são aproveitadas como rodinhas do brinquedo, não proibidas.",
+        "Não existem personagens nem problema vivido em uma história."
+      ],
+      "explicacao": "A lista de materiais e as instruções em ordem (separe, pinte, cole, prenda) ensinam o leitor a montar um brinquedo com sucata.",
+      "dica": "Repare na ordem das ações descritas da primeira à última frase."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q12",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "No sábado passado, o pequeno Duda perdeu seu boné verde no ônibus da volta para casa. Na segunda-feira, enquanto a turma desenhava na sala, a professora entrou trazendo um boné igualzinho na mão. Duda abriu um sorriso enorme quando reconheceu o desenho de estrela costurado na aba. Foi o melhor começo de semana!",
+      "enunciado": "Qual é o principal objetivo desse texto?",
+      "alternativas": [
+        "Narrar um acontecimento.",
+        "Ensinar a costurar.",
+        "Avisar os passageiros sobre objetos perdidos.",
+        "Vender bonés verdes parecidos com o de Duda."
+      ],
+      "porque": [
+        "A estrela costurada é apenas o detalhe que ajudou Duda a reconhecer o boné.",
+        "Não há telefone, endereço nem regra de achados e perdidos de ônibus.",
+        "Nenhum preço ou propaganda de venda aparece nesse texto."
+      ],
+      "explicacao": "O texto apresenta um fato vivido por Duda e pela professora, com início, problema e desfecho alegre: serve para narrar um acontecimento.",
+      "dica": "Observe se o texto dá instruções, faz propaganda ou conta um episódio vivido."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q13",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "Dê uma segunda vida aos seus livros!\n\nAquele livro que você já leu e guardou no fundo da gaveta pode fazer outra criança sorrir. Traga exemplares em bom estado até a caixa de trocas na entrada da escola. Ler abre caminhos novos e dividir histórias multiplica a alegria.",
+      "enunciado": "Qual é a finalidade central desse texto?",
+      "alternativas": [
+        "Incentivar a troca de livros.",
+        "Falar de uma gaveta.",
+        "Explicar como encapar livros gastos em casa.",
+        "Divulgar o resultado de uma feira que já acabou."
+      ],
+      "porque": [
+        "A gaveta é só o lugar onde livros antigos ficam parados, sem história.",
+        "Não há passos nem materiais ensinando a encapar livros.",
+        "A ação ainda está aberta, convidando as crianças a trazer exemplares."
+      ],
+      "explicacao": "O texto usa argumentos positivos e um pedido direto para convencer as crianças a doarem ou trocarem livros já lidos.",
+      "dica": "Veja que frase incentiva o leitor a fazer uma boa ação."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q14",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "O que é, o que é?\n\nTem dentes, mas não come.\nTem cabo, mas não é panela.\nAnda pela cabeça da gente\nquando o cabelo vira confusão\ne deixa tudo bem arrumadinho\nantes da foto da escola.\nQuem sou eu para vocês?",
+      "enunciado": "Para que esse texto foi feito?",
+      "alternativas": [
+        "Brincar com uma adivinha.",
+        "Ensinar a pentear.",
+        "Vender um modelo novo de panela com cabo.",
+        "Informar a data da foto escolar das turmas."
+      ],
+      "porque": [
+        "O texto dá pistas engraçadas para adivinhar um objeto, sem ensinar a pentear.",
+        "A panela aparece apenas como comparação para confundir e divertir.",
+        "A foto da escola é só uma dica final, sem informar data alguma."
+      ],
+      "explicacao": "Começar com \"O que é, o que é?\" e oferecer pistas curiosas mostra que o objetivo é divertir e desafiar o leitor com uma adivinha.",
+      "dica": "Pense no tipo de brincadeira que começa perguntando O que é, o que é?."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q15",
+      "tipo": "vf",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "A biblioteca municipal reabriu suas portas nesta terça-feira após dois meses de reforma. O prédio ganhou mesas maiores, iluminação nova e uma sala dedicada apenas às crianças menores de oito anos. O atendimento gratuito funciona de segunda a sexta-feira, das 8h às 17h.",
+      "afirmacao": "A finalidade principal desse texto é informar sobre a reabertura e o funcionamento da biblioteca.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! O texto reúne dados objetivos sobre a data de reabertura, melhorias feitas e horários gratuitos de atendimento.",
+      "dica": "Confira se o texto apresenta fatos reais sobre a reforma e os horários."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q16",
+      "tipo": "vf",
+      "habilidade": "EF15LP01",
+      "nivel": 2,
+      "texto": "Antes de atravessar a rua, pare na calçada e olhe para os dois lados. Procure a faixa de pedestres e espere os carros pararem por completo. Se houver semáforo para pedestres, aguarde a luz verde acender antes de dar o primeiro passo.",
+      "afirmacao": "Esse texto foi escrito principalmente para divertir as crianças com uma história inventada.",
+      "resposta": false,
+      "explicacao": "Falso! Não há personagens nem humor; o objetivo é orientar as pessoas a atravessarem a rua com segurança.",
+      "dica": "Observe as ações indicadas: pare, olhe, procure e aguarde."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q17",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 3,
+      "texto": "Prezada direção,\n\nEscrevo em nome das turmas do 5º ano para pedir a colocação de mais um bicicletário no pátio da entrada. Muitos alunos vêm pedalando pela ciclovia do bairro e às vezes falta espaço para prender todas as bicicletas com segurança. Agradecemos a atenção desde já!",
+      "enunciado": "Qual é a finalidade principal desse texto?",
+      "alternativas": [
+        "Solicitar uma melhoria à escola.",
+        "Divulgar uma corrida.",
+        "Ensinar a prender o cadeado com segurança.",
+        "Informar a distância da ciclovia do bairro."
+      ],
+      "porque": [
+        "Não há convite nem data de nenhuma corrida ou competição.",
+        "O texto menciona prender bicicletas com segurança, mas não ensina o passo a passo.",
+        "A ciclovia é apenas citada para mostrar que muitos alunos chegam pedalando."
+      ],
+      "explicacao": "Ao explicar um problema e pedir mais um bicicletário com educação, o texto serve para solicitar uma melhoria à direção da escola.",
+      "dica": "Repare na saudação Prezada direção e no verbo pedir na primeira frase."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q18",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 3,
+      "texto": "Fique ligado no calendário de vacinação!\n\nMantenha a caderneta das crianças em dia. A vacina protege contra doenças sérias e ajuda a cuidar da saúde de toda a escola. Procure o posto do bairro mais próximo levando o documento da criança e a carteirinha.",
+      "enunciado": "Qual objetivo explica melhor por que esse texto circula nos bairros?",
+      "alternativas": [
+        "Orientar e incentivar a vacinação.",
+        "Falar dos postos de saúde.",
+        "Ensinar a preencher uma caderneta em casa.",
+        "Divertir as crianças antes da ida ao médico."
+      ],
+      "porque": [
+        "O posto aparece apenas como local para procurar, sem contar sua história.",
+        "Não existem instruções de como escrever ou preencher a caderneta.",
+        "O tom é de cuidado e saúde, sem piadas nem brincadeiras."
+      ],
+      "explicacao": "O texto mistura orientação prática (levar documento e carteirinha) e incentivo para que as famílias vacinem as crianças.",
+      "dica": "Observe os benefícios da vacina e a orientação sobre o posto."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q19",
+      "tipo": "multipla",
+      "habilidade": "EF15LP01",
+      "nivel": 3,
+      "texto": "Fotossíntese é o processo pelo qual as plantas produzem o próprio alimento usando luz do sol, água retirada pelas raízes e gás carbônico do ar. Durante esse processo, elas também liberam oxigênio, gás essencial para a respiração de muitos seres vivos no planeta.",
+      "enunciado": "Qual é a finalidade desse texto?",
+      "alternativas": [
+        "Explicar um conceito da natureza.",
+        "Pedir árvores na rua.",
+        "Narrar a aventura de uma folha no jardim.",
+        "Ensinar a regar vasos de plantas em casa."
+      ],
+      "porque": [
+        "O texto explica como a planta funciona, sem fazer campanha de plantio.",
+        "Não existem personagens nem acontecimentos inventados com folhas.",
+        "Nenhuma quantidade de água ou horário de rega é ensinado."
+      ],
+      "explicacao": "Por definir o termo fotossíntese com linguagem clara e objetiva, o texto tem a função de explicar um conceito científico.",
+      "dica": "Note como a primeira frase começa definindo o que é fotossíntese."
+    },
+    {
+      "id": "lp-saeb-d9-finalidade-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP01",
+      "nivel": 3,
+      "texto": "A água bateu no copo,\no vento bateu no mar,\nminha pipa subiu alto\ncom vontade de dançar.\n\nNo meio das nuvens brancas\nfez uma curva bem bonita,\ne mandou um tchau de longe\ncom sua rabiola de fita.\nVoava livre pelo vento\nem uma tarde bonita.",
+      "enunciado": "Pelos versos e imagens criativas, a finalidade do texto é ___.",
+      "alternativas": [
+        "encantar e divertir o leitor",
+        "ensinar a fazer uma rabiola",
+        "informar a altura das nuvens brancas no céu",
+        "alertar sobre os ventos fortes perto do mar"
+      ],
+      "porque": [
+        "A rabiola de fita aparece na imagem poética, sem instruções de montagem.",
+        "Não há números nem dados reais medindo a altura das nuvens.",
+        "O vento entra como parte leve do cenário, sem nenhum alerta de perigo."
+      ],
+      "explicacao": "Rimas, ritmo e imagens imaginativas (pipa com vontade de dançar e dando tchau) mostram que o texto existe para encantar e divertir.",
+      "dica": "Observe se o texto dá dados sérios ou cria imagens bonitas e rimadas."
+    }
+  ]
+}

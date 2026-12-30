@@ -1,0 +1,459 @@
+{
+  "id": "lp-saeb-d11-fato-opiniao",
+  "materia": "portugues",
+  "titulo": "Leitura: fato ou opinião?",
+  "habilidades": [
+    "EF05LP15"
+  ],
+  "revisada": false,
+  "clau": "Oi, leitora atenta! Hoje vamos aprender a separar o que realmente aconteceu do que alguém apenas achou ou sentiu!",
+  "objetivos": [
+    "Vou aprender a diferenciar um fato de uma opinião dentro do mesmo texto.",
+    "Vou aprender a identificar palavras que costumam marcar opiniões pessoais.",
+    "Vou aprender a conferir se uma afirmação pode ser comprovada ou expressa só o gosto de alguém."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é um fato",
+      "texto": "Um **fato** é algo que aconteceu de verdade e pode ser conferido ou comprovado por qualquer pessoa. Datas, números, horários e ações realizadas costumam mostrar fatos.",
+      "exemplo": "\"A escola abriu a biblioteca na segunda-feira às 8h\" é um fato: dá para conferir o dia e a hora em que aconteceu."
+    },
+    {
+      "titulo": "O que é uma opinião",
+      "texto": "Uma **opinião** é o que alguém pensa, acha, sente ou prefere sobre alguma coisa. Outra pessoa pode pensar diferente e nenhuma das duas está errada em ter seu gosto.",
+      "exemplo": "\"A nova biblioteca ficou linda e muito agradável\" é uma opinião: outra pessoa pode achar simples ou barulhenta."
+    },
+    {
+      "titulo": "Palavras que sinalizam opinião",
+      "texto": "Algumas palavras costumam mostrar que a frase traz uma opinião: **acho**, **penso**, **parece**, **melhor**, **pior**, **lindo**, **chato**, **incrível**, **delicioso** e **importante demais**.",
+      "exemplo": "Em \"Na minha opinião, o bolo de fubá é o mais gostoso da cantina\", as palavras \"minha opinião\" e \"mais gostoso\" revelam gosto pessoal."
+    },
+    {
+      "titulo": "O teste da comprovação",
+      "texto": "Quando ficar na dúvida, faça o teste: \"dá para medir, contar ou provar que isso é igual para todo mundo?\". Se sim, é **fato**. Se depende do gosto ou sentimento de quem fala, é **opinião**.",
+      "exemplo": "\"O livro tem 120 páginas\" é fato (dá para contar). \"O livro tem uma história maravilhosa\" é opinião (cada leitor sente de um jeito)."
+    },
+    {
+      "titulo": "Notícias e comentários misturam os dois",
+      "texto": "Em comentários, cartas de leitor, resenhas e até notícias com entrevistas, fatos e opiniões aparecem bem pertinho um do outro. Leia cada trecho separado antes de decidir qual é qual.",
+      "exemplo": "\"O filme estreou ontem com vinte sessões. Achei o final emocionante!\" A primeira frase é fato; a segunda é opinião."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Se a pergunta pede uma OPINIÃO, todas as outras alternativas serão FATOS reais do mesmo texto — e vice-versa.",
+    "Um fato continua sendo fato mesmo quando parece bonito ou diferente, desde que dê para conferir (números, datas, ações).",
+    "Repare quando o autor muda de contar o que aconteceu para dizer \"eu achei\", \"foi o melhor\" ou \"ficou incrível\"."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Fato",
+      "significado": "Acontecimento ou dado real que pode ser comprovado."
+    },
+    {
+      "termo": "Opinião",
+      "significado": "Pensamento, sentimento ou preferência pessoal sobre um assunto."
+    },
+    {
+      "termo": "Comprovar",
+      "significado": "Conferir se algo aconteceu mesmo por meio de dados ou observação."
+    },
+    {
+      "termo": "Resenha",
+      "significado": "Texto que conta sobre um livro ou filme e traz a opinião de quem leu ou viu."
+    },
+    {
+      "termo": "Carta de leitor",
+      "significado": "Mensagem enviada por leitores comentando uma notícia ou evento."
+    }
+  ],
+  "resumao": [
+    "Fato é algo que aconteceu de verdade e pode ser conferido.",
+    "Opinião mostra o que alguém acha, gosta ou sente.",
+    "Datas, horários e números costumam indicar fatos.",
+    "Palavras como acho, melhor, lindo, chato e incrível costumam indicar opiniões.",
+    "Resenhas, comentários e relatos muitas vezes misturam fatos e opiniões.",
+    "Leia cada frase separada para não confundir o evento com o sentimento sobre ele."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Resenha de livro\n\nO Mistério da Ilha Verde foi publicado neste ano e possui 96 páginas ilustradas. A história acompanha três primos que encontram uma garrafa na praia durante as férias. Eu achei a leitura divertidíssima e perfeita para as tardes de chuva!",
+      "enunciado": "Qual trecho desse texto expressa uma opinião?",
+      "alternativas": [
+        "Eu achei a leitura divertidíssima!",
+        "O livro foi publicado neste ano.",
+        "Ele possui 96 páginas ilustradas com cores.",
+        "A história acompanha três primos nas férias."
+      ],
+      "porque": [
+        "O ano de publicação é um dado que pode ser conferido na capa ou na ficha do livro.",
+        "A quantidade de páginas ilustradas é um fato que qualquer pessoa pode contar.",
+        "A presença de três primos na trama é um fato verificável dentro da história."
+      ],
+      "explicacao": "A palavra \"achei\" e o elogio \"divertidíssima\" mostram o sentimento pessoal de quem leu; outra pessoa pode pensar diferente.",
+      "dica": "Procure a frase em que a autora conta como ela própria se sentiu ao ler."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Comentário de visita\n\nNo sábado fui com minha família conhecer o Parque das Borboletas. O lugar abre às 9h e tem um viveiro bem grande com flores amarelas. Os monitores foram muito simpáticos e, na minha opinião, esse é o passeio mais legal da cidade!",
+      "enunciado": "Qual alternativa apresenta um fato contado no comentário?",
+      "alternativas": [
+        "O parque abre às 9h da manhã.",
+        "O passeio é o mais legal.",
+        "Os monitores foram muito simpáticos com todos.",
+        "A visita foi a melhor do ano inteiro."
+      ],
+      "porque": [
+        "Dizer que é o passeio mais legal depende do gosto pessoal de quem visita.",
+        "A simpatia dos monitores é uma percepção pessoal, não um dado fixo.",
+        "Classificar a visita como a melhor expressa opinião pessoal."
+      ],
+      "explicacao": "O horário de abertura (9h) é um fato que pode ser conferido por qualquer visitante no portão do parque.",
+      "dica": "Procure uma informação que não muda de acordo com o gosto de cada pessoa."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Notícia curta\n\nA Escola Sol Nascente realizou sua feira de leitura na sexta-feira passada. Ao todo, foram expostos duzentos livros escritos ou desenhados pelos estudantes. Para a aluna Camila, do 5º ano, esse foi o evento mais bonito que a escola já organizou.",
+      "enunciado": "Qual trecho da notícia mostra uma opinião?",
+      "alternativas": [
+        "Esse foi o evento mais bonito.",
+        "A feira foi na sexta.",
+        "Foram expostos duzentos livros na feira.",
+        "Os livros foram feitos pelos estudantes."
+      ],
+      "porque": [
+        "A data da feira é um fato que pode ser confirmado no calendário escolar.",
+        "Duzentos livros expostos é uma quantidade exata que dá para contar.",
+        "Quem fez os livros é um fato objetivo sobre a produção do evento."
+      ],
+      "explicacao": "Chamar a feira de \"o evento mais bonito\" é a avaliação pessoal de Camila, e não um dado que se mede ou conta.",
+      "dica": "Note qual frase mostra um elogio feito por uma pessoa específica."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Carta de leitor\n\nGostei muito da matéria sobre a horta da nossa praça. Eu moro bem em frente e vi os vizinhos plantando mudas de alface na terça-feira. Acho que cuidar das plantas deixa a rua muito mais alegre e bonita para quem passa.",
+      "enunciado": "Qual trecho da carta de leitor traz um fato?",
+      "alternativas": [
+        "Os vizinhos plantaram mudas na terça.",
+        "Gostei muito da matéria.",
+        "Cuidar das plantas deixa a rua muito mais alegre.",
+        "Eu acho o bairro o lugar mais bonito daqui."
+      ],
+      "porque": [
+        "Gostar muito da matéria expressa o sentimento pessoal de quem escreveu a carta.",
+        "Considerar a rua mais alegre é uma opinião sobre como o espaço parece.",
+        "Chamar o bairro de mais bonito depende do gosto de cada morador."
+      ],
+      "explicacao": "O plantio das mudas de alface na terça-feira é uma ação concreta que realmente aconteceu e pode ser confirmada.",
+      "dica": "Separe o que foi visto acontecendo do que a autora achou bonito."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Relato de lanche\n\nHoje a cantina serviu salada de frutas no recreio. Cada copinho veio com pedaços de maçã, mamão e banana bem madura. Eu acho que banana deixa qualquer salada muito mais doce e deliciosa, mas minha amiga prefere só maçã.",
+      "enunciado": "Qual frase do relato apresenta a opinião da narradora?",
+      "alternativas": [
+        "Banana deixa a salada deliciosa.",
+        "Serviu salada hoje.",
+        "Cada copinho tinha pedaços de maçã e mamão.",
+        "O lanche foi servido durante o recreio escolar."
+      ],
+      "porque": [
+        "O cardápio servido na cantina é um fato que todos os alunos viram.",
+        "Os ingredientes dentro do copinho podem ser conferidos por qualquer um.",
+        "O horário do recreio é um fato concreto do dia escolar."
+      ],
+      "explicacao": "O trecho \"Eu acho que... deliciosa\" mostra preferência pessoal, tanto que a própria amiga prefere outra fruta.",
+      "dica": "Veja onde a autora fala de um gosto que até a amiga discorda."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q06",
+      "tipo": "vf",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Notícia curta\n\nO time feminino de vôlei da escola venceu o torneio do bairro no domingo por dois sets a zero. A partida durou cinquenta minutos na quadra central. Muitos torcedores afirmaram que esse foi o jogo mais emocionante do ano.",
+      "afirmacao": "A frase \"o time venceu por dois sets a zero\" apresenta um fato comprovável.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! O placar de dois sets a zero é um dado objetivo que fica registrado e não depende de gosto pessoal.",
+      "dica": "Pergunte se o placar pode ser conferido por qualquer torcedor."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q07",
+      "tipo": "vf",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Resenha de filme\n\nA animação Viagem nas Estrelas tem duração de uma hora e vinte minutos e conta a jornada de um robozinho curioso. Eu considerei as músicas muito repetitivas, mas a história continua sendo interessante para crianças. Os ingressos custaram vinte reais cada um na bilheteria.",
+      "afirmacao": "Dizer que \"as músicas são muito repetitivas\" é um fato que pode ser provado em números.",
+      "resposta": false,
+      "explicacao": "Falso! Chamar as músicas de repetitivas é a opinião de quem assistiu; outra pessoa pode achá-las animadas e agradáveis.",
+      "dica": "Observe as palavras Eu considerei antes do comentário sobre as músicas."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q08",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP15",
+      "nivel": 1,
+      "texto": "Comentário\n\nComprei um caderno novo de capa dura com cem folhas pautadas na papelaria da esquina. Achei o desenho de corujinha na capa a coisa mais fofa que já vi neste ano escolar! Acho que vou usar esse caderno na aula de português.",
+      "enunciado": "A frase \"Achei o desenho a coisa mais fofa\" expressa uma ___.",
+      "alternativas": [
+        "opinião",
+        "fato",
+        "medida que dá para contar",
+        "informação registrada na capa"
+      ],
+      "porque": [
+        "Não existe nenhum dado fixo sendo informado nessa frase.",
+        "Fofa não pode ser contada com régua nem número.",
+        "O número de folhas (cem) é um dado fixo, mas achar fofo vem de quem olha."
+      ],
+      "explicacao": "As expressões \"Achei\" e \"mais fofa\" indicam o gosto pessoal de quem comprou o caderno, portanto uma opinião.",
+      "dica": "Repare na palavra Achei no começo da segunda frase."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nA biblioteca do bairro recebeu trezentos novos livros infantis na última quarta-feira. As prateleiras da sala de leitura agora estão separadas por cores. Segundo a bibliotecária Marta, a nova organização deixou o espaço muito mais acolhedor para as crianças.",
+      "enunciado": "Qual trecho da notícia expressa a opinião da bibliotecária?",
+      "alternativas": [
+        "A organização deixou o espaço acolhedor.",
+        "Chegaram trezentos livros.",
+        "Os livros chegaram na última quarta-feira.",
+        "As prateleiras foram separadas por cores."
+      ],
+      "porque": [
+        "Trezentos livros é um número exato que pode ser contado nas prateleiras.",
+        "A data de chegada dos livros é um fato verificável no calendário.",
+        "Separar prateleiras por cores é uma mudança concreta que todos podem ver."
+      ],
+      "explicacao": "A palavra \"acolhedor\" traduz uma impressão pessoal da bibliotecária Marta sobre como o espaço passou a parecer.",
+      "dica": "Leia a frase que começa com Segundo a bibliotecária Marta."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Carta de leitor\n\nLi a notícia sobre a reforma da quadra e fiquei muito feliz. Antes, o chão estava cheio de buracos e a rede estava rasgada. Agora, acredito que os jogos do fim de semana ficarão incríveis com a pintura nova e as linhas bem brancas.",
+      "enunciado": "Qual alternativa traz um fato mencionado na carta?",
+      "alternativas": [
+        "A rede antiga estava rasgada.",
+        "Fiquei feliz com a reforma.",
+        "Os jogos do fim de semana ficarão incríveis.",
+        "Acredito que a pintura deixou tudo perfeito."
+      ],
+      "porque": [
+        "Sentir felicidade é um sentimento pessoal do leitor que escreveu a carta.",
+        "Dizer que os jogos ficarão incríveis é uma expectativa e opinião pessoal.",
+        "Chamar a pintura de perfeita depende da avaliação de cada pessoa."
+      ],
+      "explicacao": "A rede estar rasgada era uma condição real e visível da quadra antes da reforma, podendo ser confirmada.",
+      "dica": "Observe o que existia concretamente antes da reforma começar."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Resenha de exposição\n\nA Mostra de Dinossauros reúne quinze esqueletos em tamanho real no salão principal do museu. Os visitantes podem caminhar por passarelas elevadas para observar os detalhes. Na minha visão, o momento mais impressionante é chegar bem perto do tiranossauro gigante.",
+      "enunciado": "Qual alternativa expressa uma opinião presente na resenha?",
+      "alternativas": [
+        "A parte mais impressionante é o gigante.",
+        "São quinze esqueletos.",
+        "Os esqueletos ficam no salão principal do museu.",
+        "Os visitantes caminham por passarelas elevadas."
+      ],
+      "porque": [
+        "O número quinze pode ser contado por qualquer visitante na exposição.",
+        "A localização no salão principal é um fato concreto do espaço.",
+        "As passarelas elevadas existem de verdade e podem ser vistas por quem visita."
+      ],
+      "explicacao": "Usar \"Na minha visão\" e \"mais impressionante\" revela o que mais encantou a autora, mas outro visitante pode preferir outro ponto.",
+      "dica": "Procure a expressão Na minha visão no final do texto."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Comentário sobre jogo\n\nJoguei ontem a nova partida de dama na casa do meu primo durante uma hora e meia. Eu achei o tabuleiro de madeira elegante demais, mas perdi duas partidas seguidas. Mesmo assim, acho que dama é um ótimo exercício para o raciocínio.",
+      "enunciado": "Qual dos trechos abaixo é um fato?",
+      "alternativas": [
+        "Perdi duas partidas seguidas.",
+        "O tabuleiro é elegante.",
+        "Dama é um ótimo exercício para o raciocínio.",
+        "Essa foi uma tarde divertida na casa do primo."
+      ],
+      "porque": [
+        "Achar o tabuleiro elegante é uma opinião estética de quem olhou.",
+        "Avaliar o jogo como ótimo depende do ponto de vista de cada pessoa.",
+        "Considerar a tarde divertida mostra o sentimento pessoal do narrador."
+      ],
+      "explicacao": "Perder duas partidas seguidas é um resultado concreto que aconteceu e pode ser conferido por quem jogou.",
+      "dica": "Escolha a opção que apresenta um resultado exato com número."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Relato de passeio\n\nNo domingo visitamos a feira de artesanato perto da estação de trem. Contamos mais de vinte barracas vendendo cestos, colares e bordados feitos à mão. Os preços pareciam um pouco altos para algumas peças, mas as cores dos tapetes eram lindas demais!",
+      "enunciado": "Qual trecho apresenta uma opinião do relato?",
+      "alternativas": [
+        "As cores dos tapetes eram lindas demais!",
+        "Visitamos a feira no domingo de manhã.",
+        "A feira ficava perto da estação de trem.",
+        "Havia mais de vinte barracas vendendo cestos."
+      ],
+      "porque": [
+        "O dia da visita é um fato verificável no calendário.",
+        "A localização perto da estação de trem pode ser conferida no mapa.",
+        "Contar mais de vinte barracas é um dado real de quantidade."
+      ],
+      "explicacao": "Dizer que as cores eram \"lindas demais\" expressa o gosto pessoal de quem escreveu; outras pessoas podem ter preferências diferentes.",
+      "dica": "Procure um adjetivo que mostra elogio pessoal."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Notícia curta\n\nO clube de ciências construiu um foguete de garrafa plástica que alcançou trinta metros de altura no pátio. O lançamento aconteceu diante de três turmas do 5º ano. O professor Lucas disse que o experimento foi um verdadeiro sucesso entre os jovens.",
+      "enunciado": "Qual trecho representa uma opinião citada na notícia?",
+      "alternativas": [
+        "O experimento foi um verdadeiro sucesso.",
+        "Foi feito de plástico.",
+        "Ele alcançou trinta metros de altura no pátio.",
+        "Três turmas do 5º ano assistiram ao lançamento."
+      ],
+      "porque": [
+        "O material usado na construção (garrafa plástica) é um fato visível.",
+        "Trinta metros de altura é uma medida que pode ser comprovada.",
+        "A presença de três turmas é um fato que dá para contar."
+      ],
+      "explicacao": "O professor Lucas avalia o evento como \"um verdadeiro sucesso\", expressando sua opinião positiva sobre a experiência.",
+      "dica": "Leia com cuidado o que o professor Lucas declarou na última frase."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q15",
+      "tipo": "vf",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Carta de leitor\n\nParabéns pela reportagem sobre a ciclovia nova. Ela tem quatro quilômetros de extensão e liga o parque ao centro da cidade. Na minha opinião, ficou muito mais seguro andar de bicicleta por ali depois da pintura amarela.",
+      "afirmacao": "O trecho \"Ela tem quatro quilômetros de extensão\" é um fato do texto.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Quatro quilômetros é uma medida exata que qualquer pessoa pode conferir; a opinião aparece na frase seguinte (\"muito mais seguro\").",
+      "dica": "Veja se a frase traz um número medido ou um julgamento pessoal."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP15",
+      "nivel": 2,
+      "texto": "Resenha de caderno\n\nO álbum de figurinhas dos animais brasileiros vem com cento e cinquenta espaços numerados. Eu achei difícil encontrar as últimas páginas completas, e acho que a coleção deveria ter mais desenhos de pássaros coloridos. Minha prima também começou a completar o mesmo álbum no sábado.",
+      "afirmacao": "A frase \"a coleção deveria ter mais desenhos de pássaros\" é um fato comprovável.",
+      "resposta": false,
+      "explicacao": "Falso! A palavra \"deveria\" combinada com \"acho que\" expressa uma sugestão e opinião pessoal sobre o álbum, não um fato.",
+      "dica": "Observe as palavras acho que e deveria na frase."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 3,
+      "texto": "Notícia curta\n\nA prefeitura plantou oitenta árvores na avenida central durante a semana do meio ambiente. As mudas já têm mais de um metro de altura. Moradores da rua comentaram que a avenida ficou muito mais fresca e agradável para caminhar no fim da tarde.",
+      "enunciado": "Qual trecho apresenta uma opinião dos moradores?",
+      "alternativas": [
+        "A avenida ficou muito mais agradável.",
+        "Plantaram oitenta árvores.",
+        "O plantio aconteceu na semana do meio ambiente.",
+        "As mudas já têm mais de um metro de altura."
+      ],
+      "porque": [
+        "Oitenta árvores é um número que pode ser conferido ao longo da avenida.",
+        "A semana do meio ambiente é a data real em que o plantio ocorreu.",
+        "A altura de mais de um metro pode ser medida com uma fita métrica."
+      ],
+      "explicacao": "Dizer que o lugar ficou \"mais agradável\" depende da sensação de cada morador ao caminhar, sendo uma opinião.",
+      "dica": "Compare os dados medidos com a sensação contada pelos moradores."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 3,
+      "texto": "Comentário de receita\n\nTestei a receita de panqueca de banana ontem pela manhã. Usei duas bananas amassadas, um ovo e duas colheres de aveia na frigideira. A massa demorou cerca de cinco minutos para dourar dos dois lados. Ficou espetacular, bem melhor do que a panqueca comum!",
+      "enunciado": "Qual das frases traz um fato sobre o preparo descrito?",
+      "alternativas": [
+        "A massa demorou cinco minutos para dourar.",
+        "Ficou espetacular pronta.",
+        "Essa é bem melhor do que a panqueca comum.",
+        "O café da manhã inteiro pareceu inesquecível."
+      ],
+      "porque": [
+        "Chamar o sabor de espetacular expressa o gosto pessoal de quem comeu.",
+        "Comparar como bem melhor que outra panqueca é uma preferência individual.",
+        "Dizer que o café pareceu inesquecível revela um sentimento pessoal."
+      ],
+      "explicacao": "O tempo de cinco minutos para dourar pode ser cronometrado por qualquer pessoa, portanto é um fato.",
+      "dica": "Escolha a frase que traz uma medida exata de tempo."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05LP15",
+      "nivel": 3,
+      "texto": "Carta de leitor\n\nAcompanhei a reportagem sobre o ônibus-biblioteca estacionado na praça. Em apenas uma tarde, quarenta crianças pegaram livros emprestados ali. Eu penso que projetos assim são os mais valiosos para incentivar a leitura e deveriam chegar a outros bairros logo.",
+      "enunciado": "Qual alternativa reúne somente opinião expressa na carta?",
+      "alternativas": [
+        "Projetos assim são os mais valiosos.",
+        "Estacionou na praça.",
+        "Quarenta crianças pegaram livros emprestados.",
+        "A ação aconteceu durante uma tarde inteira."
+      ],
+      "porque": [
+        "O local onde o ônibus estacionou é um fato visível para todos.",
+        "Quarenta crianças é um número exato registrado nos empréstimos.",
+        "A duração de uma tarde é um dado real de tempo."
+      ],
+      "explicacao": "A expressão \"Eu penso que\" seguida de \"os mais valiosos\" apresenta a avaliação pessoal do leitor sobre a importância do projeto.",
+      "dica": "Procure o trecho introduzido pelas palavras Eu penso que."
+    },
+    {
+      "id": "lp-saeb-d11-fato-opiniao-q20",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP15",
+      "nivel": 3,
+      "texto": "Relato de leitura\n\nDurante as férias de julho, li três livros de aventura na casa dos meus avós. Cada história tinha mapas coloridos e enigmas para resolver. O segundo livro da série foi, sem dúvida, o mais emocionante que já li até hoje.",
+      "enunciado": "No relato, dizer que o segundo livro foi o mais emocionante expressa um(a) ___.",
+      "alternativas": [
+        "opinião pessoal",
+        "fato real",
+        "horário exato da leitura nas férias",
+        "quantidade real de mapas encontrados"
+      ],
+      "porque": [
+        "Emoção não pode ser medida com fatos como a quantidade de livros lidos.",
+        "O relato cita o mês de julho, não um horário de leitura.",
+        "Dizer que é o mais emocionante avalia a qualidade, sem contar mapas."
+      ],
+      "explicacao": "Ler três livros em julho é fato; já achar um deles \"o mais emocionante\" depende do gosto e sentimento de quem leu.",
+      "dica": "Pense se outra criança poderia achar o primeiro livro mais emocionante."
+    }
+  ]
+}

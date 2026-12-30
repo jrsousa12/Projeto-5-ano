@@ -27,6 +27,10 @@
     "revisada": true,
     "questoes": 20
   },
+  "lp-saeb-d11-fato-opiniao": {
+    "revisada": false,
+    "questoes": 20
+  },
   "lp-saeb-d3-sentido": {
     "revisada": true,
     "questoes": 20
@@ -44,6 +48,10 @@
     "questoes": 20
   },
   "lp-saeb-d8-causa": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "lp-saeb-d9-finalidade": {
     "revisada": false,
     "questoes": 20
   },
