@@ -1,7 +1,7 @@
 // Service worker do painel do professor: "rede primeiro", com cópia para usar sem internet.
 // Guarda os arquivos do painel e os do app da aluna que ele reaproveita (js, css, ícones, conteúdo).
 // ARQUIVOS e VERSAO são gerados por ferramentas/offline.js (não editar à mão).
-const VERSAO = 'clau-painel-74368b948b';
+const VERSAO = 'clau-painel-c04335c4d2';
 const ARQUIVOS = [
   './', '../app-aluna/conteudo/atividades.json', '../app-aluna/conteudo/ciencias/ci-animais-grupos.json', '../app-aluna/conteudo/ciencias/ci-cadeia-alimentar.json',
   '../app-aluna/conteudo/ciencias/ci-invertebrados.json', '../app-aluna/conteudo/ciencias/ci-vertebrados.json', '../app-aluna/conteudo/educacao-fisica/ef-campo-taco.json', '../app-aluna/conteudo/geografia/ge-climas-brasil.json',
@@ -70,9 +70,9 @@ const ARQUIVOS = [
   '../app-aluna/js/util/sorteio.js', '../app-aluna/js/visual-clau.js', '../app-aluna/js/voz.js', './css/folha.css',
   './css/painel.css', './index.html', './js/analise.js', './js/armazem.js',
   './js/conteudo.js', './js/painel.js', './js/pin.js', './js/planilha.js',
-  './js/telas/aluna.js', './js/telas/entrar.js', './js/telas/exercicios.js', './js/telas/lista.js',
-  './js/telas/metas.js', './js/telas/questao-form.js', './js/telas/questoes.js', './js/telas/tarefa.js',
-  './manifest.json',
+  './js/recomposicao.js', './js/telas/aluna.js', './js/telas/entrar.js', './js/telas/exercicios.js',
+  './js/telas/lista.js', './js/telas/metas.js', './js/telas/questao-form.js', './js/telas/questoes.js',
+  './js/telas/recomposicao.js', './js/telas/tarefa.js', './manifest.json',
 ];
 
 self.addEventListener('install', (ev) => {

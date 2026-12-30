@@ -27,6 +27,10 @@ try {
     habilidades: { EF03CI06: { acertos: 1, erros: 5 } },
     caderno: { a: { assunto: 'ma-porcentagem' }, b: { assunto: 'ma-porcentagem' }, c: { assunto: 'ma-porcentagem' } },
     historico: [{ data: '2026-12-03', assunto: 'ma-porcentagem', acertos: 8, total: 10 }],
+    descritores: { 'LP-D1': { acertos: 9, erros: 1, recentes: '1111111110' }, 'MA-D26': { acertos: 3, erros: 7, recentes: '0100100100' }, 'LP-D3': { acertos: 1, erros: 1, recentes: '01' } },
+    diagnostico: { andamento: {}, resultados: { 'LP-D1': { inicio: 0, pts: 2, data: '2026-12-20' }, 'LP-D3': { inicio: 1, pts: 1, data: '2026-12-20' }, 'MA-D26': { inicio: 3, pts: 3, data: '2026-12-20' } } },
+    trilha: { 'LP-D1': { passo: 'desafio', rever: false, voltas: 0, ultimas: [], desde: '2026-12-20', lembrar: '2026-12-28', concluida: '2026-12-28' },
+      'LP-D3': { passo: 'media', rever: true, voltas: 2, ultimas: [], desde: '2026-12-20', lembrar: '', concluida: '' } },
   })));
   await aluna.reload();
   await aluna.goto(`${srv.url}/app-aluna/#perfil`);
@@ -42,6 +46,14 @@ try {
   conferir((await prof.locator('.topo h1').innerText()).includes('Bia'), 'relatório da Bia aberto depois de criar o PIN');
   conferir(await prof.locator('.avisos li', { hasText: 'EF03CI06' }).count() === 1, 'ponto de atenção da habilidade fraca');
   conferir(await prof.locator('.avisos li', { hasText: 'caderno de erros' }).count() === 1, 'ponto de atenção do caderno de erros');
+  const linha = (t) => prof.locator('.recomposicao tbody tr', { hasText: t }).innerText();
+  const [d1, d3, d26] = [await linha('Achar informações'), await linha('sentido das palavras'), await linha('Porcentagem')];
+  conferir(d1.includes('Errou as duas') && d1.includes('Avançou') && d1.includes('Concluída em 28/12'), 'recomposição: descritor que avançou e concluiu a trilha');
+  conferir(d3.includes('Poucas para avaliar') && d3.includes('Passo 3 de 4') && d3.includes('2 vezes'), 'recomposição: passo da trilha e voltas');
+  conferir(d26.includes('Acertou as duas') && d26.includes('Caiu'), 'recomposição: descritor que caiu');
+  conferir(await prof.locator('.recomposicao').evaluate((t) => t.scrollWidth <= t.clientWidth + 1 && t.getBoundingClientRect().right <= 390), 'tabela da recomposição cabe na largura do celular');
+  await prof.locator('.recomposicao').scrollIntoViewIfNeeded();
+  await foto(prof, 'p2b-recomposicao');
   const guardado = await prof.evaluate(() => localStorage.getItem('clau-painel'));
   conferir(!guardado.includes(PIN) && JSON.parse(guardado).pin.hash.length === 64, 'PIN guardado só como hash');
   await foto(prof, 'p2-relatorio');

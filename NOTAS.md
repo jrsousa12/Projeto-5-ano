@@ -2,13 +2,13 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12**
+**Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código) — modelo **Opus**
-3. Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa — modelo **Opus**
-4. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
+2. Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa — modelo **Opus**
+3. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
+4. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

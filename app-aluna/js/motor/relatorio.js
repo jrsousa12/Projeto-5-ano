@@ -1,6 +1,7 @@
 // Relatório da aluna para o professor (vai por link, #r=...). Formato curto para caber no WhatsApp:
 // { v, n: nome, d: data, a: { assunto: [lido, melhor %, estrelas, rodadas] }, h: { habilidade: [acertos, erros, últimas 10 respostas em 1/0] },
-//   q: { descritor do Saeb: igual a h },
+//   q: { descritor do Saeb: igual a h }, p: ponto de partida { descritor: [pontos no 1º, pontos no último, data] },
+//   l: trilha { descritor: [passo, revendo cartões, vezes sem bater a meta, desde, data de lembrar, data da conclusão] },
 //   c: { assunto: questões no caderno }, m: medalhas, s: dias estudados (14 dias), r: últimas rodadas, t: tarefas recebidas,
 //   k: recordes dos jogos e desafios, f: atividades de casa feitas, e: id dos ajustes do professor recebidos }
 import { somarDias } from '../util/datas.js';
@@ -16,6 +17,10 @@ export function montarRelatorio(estado, hoje) {
   Object.entries(estado.habilidades).forEach(([cod, x]) => { h[cod] = [x.acertos, x.erros, x.recentes || '']; });
   const q = {};
   Object.entries(estado.descritores || {}).forEach(([cod, x]) => { q[cod] = [x.acertos, x.erros, x.recentes || '']; });
+  const p = {};
+  Object.entries(estado.diagnostico?.resultados || {}).forEach(([cod, x]) => { p[cod] = [x.inicio, x.pts, x.data]; });
+  const l = {};
+  Object.entries(estado.trilha || {}).forEach(([cod, x]) => { l[cod] = [x.passo, x.rever ? 1 : 0, x.voltas, x.desde, x.lembrar, x.concluida]; });
   const c = {};
   Object.values(estado.caderno).forEach((x) => { c[x.assunto] = (c[x.assunto] || 0) + 1; });
   const desde = somarDias(hoje, -13);
@@ -23,7 +28,7 @@ export function montarRelatorio(estado, hoje) {
     v: VERSAO_RELATORIO,
     n: estado.nome,
     d: hoje,
-    a, h, q, c,
+    a, h, q, p, l, c,
     m: Object.keys(estado.medalhas).length,
     s: estado.dias.filter((d) => d >= desde),
     r: estado.historico.slice(-15).map((x) => [x.data, x.assunto, x.acertos, x.total]),

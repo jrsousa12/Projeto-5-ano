@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmy9bcazi",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12"
-    },
-    {
       "id": "pmy8ztlfr",
       "tipo": "planejamento",
       "detalhes": [],
@@ -24,6 +18,12 @@
       "tipo": "planejamento",
       "detalhes": [],
       "texto": "Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20)"
+    },
+    {
+      "id": "pmy9dqz9n",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes)"
     }
   ]
 }

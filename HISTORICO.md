@@ -3,7 +3,10 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 097bafc -->
+<!-- ultimo-commit: cd38c19 -->
+
+## 30/12/2026
+- ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
@@ -47,6 +50,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Etapa 10.5, item 4, parte 2: trilha de reforço (até 3 descritores, 4 passos, revisão em 7 dias) — autorizada pelo dono em 29/12 — Trilha de reforço pronta (até 3 descritores, cartões, 3 rodadas com meta de 80%, 3 questões depois de 7 dias)
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Movida para o topo da fila
 - 📦 `097bafc` Meu ponto de partida: diagnóstico por descritor do Saeb (etapa 10.5, item 4, parte 1)
+- 📦 `cd38c19` Minha trilha: reforço por descritor do Saeb (etapa 10.5, item 4, parte 2)
 
 ## 10/12/2026
 - 🔧 Prova de História e Geografia antecipada para 11/12

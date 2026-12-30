@@ -25,12 +25,12 @@ export const NOMES = {
 
 export const nomeDescritor = (cod) => NOMES[cod] || descritor(cod).texto;
 
-// Pontos (0 a 3): errou as duas, só a fácil, só a média, média e difícil.
+// Pontos (0 a 3). "nome" é para a aluna; "prof", para o painel do professor.
 export const PARTIDAS = [
-  { icone: '🌱', nome: 'Vamos começar juntas', fraco: true },
-  { icone: '🌿', nome: 'Vale treinar', fraco: true },
-  { icone: '🌼', nome: 'Quase lá', fraco: false },
-  { icone: '🌳', nome: 'Você já sabe', fraco: false },
+  { icone: '🌱', nome: 'Vamos começar juntas', prof: 'Errou as duas', fraco: true },
+  { icone: '🌿', nome: 'Vale treinar', prof: 'Acertou só a fácil', fraco: true },
+  { icone: '🌼', nome: 'Quase lá', prof: 'Acertou só a média', fraco: false },
+  { icone: '🌳', nome: 'Você já sabe', prof: 'Acertou as duas', fraco: false },
 ];
 
 export const MATERIAS_BLOCO = [

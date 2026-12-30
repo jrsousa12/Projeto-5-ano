@@ -25,6 +25,11 @@
 .tabela { width: 100%; border-collapse: collapse; font-size: .85rem; background: #fff; margin-bottom: .8rem; }
 .tabela th, .tabela td { border: 1px solid var(--linha); padding: .3rem .4rem; text-align: left; }
 .tabela thead th { background: #eef0fa; }
+.recomposicao { table-layout: fixed; }
+.recomposicao th:first-child { width: 29%; }
+.recomposicao th, .recomposicao td { vertical-align: top; overflow-wrap: break-word; }
+.recomposicao small { color: var(--suave); }
+.recomposicao tr { break-inside: avoid; }
 .relatorio h3 { margin: .6rem 0 .3rem; font-size: 1rem; }
 
 .acoes-linha { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .5rem 0 1rem; }
