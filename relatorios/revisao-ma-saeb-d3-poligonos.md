@@ -12,7 +12,7 @@
 - ✅ Nenhuma pista que entregue a resposta.
 
 ## 🎓 Especialista (fatos, gabarito × explicação, escrita)
-- ⚠️ `ma-saeb-d3-poligonos-q20` (risco 35): explicação fala da alternativa errada: a explicação fala de "4 ângulos retos" (errada) e não fala de "6 ângulos retos" (certa)
+- ✅ Nada importante encontrado.
 
 ## O que vou aprender
 - Vou aprender a reconhecer e nomear polígonos contando lados e vértices.
@@ -165,14 +165,13 @@ Somando o número de lados da figura A com o número de lados da figura B, obtem
 >
 > A = triangulo-equilatero · B = triangulo-isosceles · C = triangulo-escaleno
 
-Comparando os 3 lados da figura A, o que podemos afirmar?
-- ✅ Os 3 lados têm medidas diferentes.
-- ◻️ Os 3 lados têm a mesma medida. — _Um triângulo com 3 lados iguais é equilátero, diferente da figura A._
-- ◻️ Dois lados são exatamente iguais. — _Um triângulo com 2 lados iguais é isósceles._
-- ◻️ Existem 2 ângulos retos. — _Nenhum triângulo pode ter 2 ângulos retos._
-- **Gabarito:** Os 3 lados têm medidas diferentes.
-- **Explicação:** Na figura A (triângulo escaleno), cada um dos três lados tem um comprimento diferente.
-- **Dica:** Compare o tamanho de cada um dos três lados observando bem a figura.
+Compare os lados de cada triângulo. Qual deles tem os 3 lados com medidas diferentes?
+- ✅ Figura C
+- ◻️ Figura A — _A figura A tem os 3 lados iguais: é um triângulo equilátero._
+- ◻️ Figura B — _A figura B tem 2 lados iguais, os dois inclinados: é um triângulo isósceles._
+- **Gabarito:** Figura C
+- **Explicação:** A figura C é um triângulo escaleno: cada um dos três lados tem um comprimento diferente.
+- **Dica:** Descarte primeiro os triângulos que têm lados iguais.
 
 ### 10. Múltipla escolha · nível 3 · EF05MA17 · `ma-saeb-d3-poligonos-q10`
 > 🖼️ Formas desenhadas: A, B, C.
@@ -195,9 +194,9 @@ Qual sequência ordena os polígonos do que tem MENOS lados até o que tem MAIS 
 
 No quadrilátero A, quantos pares de lados paralelos existem?
 - ✅ 2 pares
-- ◻️ 1 par — _1 par de lados paralelos caracteriza o trapézio, não o retângulo._
+- ◻️ 1 par — _1 par de lados paralelos é a marca do trapézio, não do retângulo._
 - ◻️ 4 pares — _Como o quadrilátero tem 4 lados no total, só cabem no máximo 2 pares._
-- ◻️ 0 pares — _Os lados de cima e de baixo são paralelos, e os da esquerda e direita também._
+- ◻️ 0 pares — _Os lados de cima e de baixo são paralelos, e os da esquerda e da direita também._
 - **Gabarito:** 2 pares
 - **Explicação:** O retângulo tem 2 pares de lados paralelos: os horizontais entre si e os verticais entre si.
 - **Dica:** Observe os lados que ficam um de frente para o outro.
@@ -230,12 +229,12 @@ No quadrilátero A, os lados vizinhos são perpendiculares porque formam ângulo
 >
 > A = paralelogramo
 
-O quadrilátero A tem lados opostos paralelos, mas seus lados vizinhos NÃO são perpendiculares. Por quê?
-- ✅ Porque nenhum canto forma ângulo reto.
-- ◻️ Porque a figura tem 3 lados. — _A figura tem 4 lados retos, formando um quadrilátero._
-- ◻️ Porque os lados opostos se cruzam. — _Os lados opostos do paralelogramo nunca se cruzam._
-- ◻️ Porque ele é um círculo. — _O contorno é totalmente feito de segmentos de reta._
-- **Gabarito:** Porque nenhum canto forma ângulo reto.
+Por que os lados vizinhos do quadrilátero A NÃO são perpendiculares?
+- ✅ Porque nenhum canto é um ângulo reto.
+- ◻️ Porque os lados opostos são paralelos. — _O retângulo também tem lados opostos paralelos, e os vizinhos dele são perpendiculares._
+- ◻️ Porque os lados não têm a mesma medida. — _O retângulo também tem lados de medidas diferentes, e os vizinhos dele são perpendiculares._
+- ◻️ Porque os 4 cantos são maiores que o reto. — _Só 2 cantos são maiores que o reto; os outros 2 são menores._
+- **Gabarito:** Porque nenhum canto é um ângulo reto.
 - **Explicação:** Nesse paralelogramo inclinado, dois ângulos são menores que o reto e dois são maiores, sem ângulos retos.
 - **Dica:** Verifique se os cantos parecem o canto de um caderno ou se estão inclinados.
 
@@ -245,27 +244,25 @@ O quadrilátero A tem lados opostos paralelos, mas seus lados vizinhos NÃO são
 > A = quadrado · B = losango
 
 O que os dois quadriláteros A e B têm em comum?
-- ✅ Ambos têm 4 lados iguais e paralelos dois a dois.
-- ◻️ Ambos têm 4 ângulos retos obrigatórios. — _O losango (B) não precisa ter ângulos retos; seus cantos podem ser agudos e obtusos._
-- ◻️ Ambos têm só 1 par de lados paralelos. — _Tanto o quadrado quanto o losango têm 2 pares de lados paralelos._
-- ◻️ Ambos têm 5 lados. — _Os dois são quadriláteros, com 4 lados cada._
-- **Gabarito:** Ambos têm 4 lados iguais e paralelos dois a dois.
+- ✅ 4 lados iguais
+- ◻️ 4 ângulos retos — _Só o quadrado (A) tem ângulos retos; os cantos do losango (B) são mais fechados ou mais abertos._
+- ◻️ Exatamente 1 par de lados paralelos — _Quem tem só 1 par é o trapézio; A e B têm 2 pares._
+- **Gabarito:** 4 lados iguais
 - **Explicação:** Quadrado e losango têm 4 lados de mesmo tamanho e 2 pares de lados paralelos.
-- **Dica:** Compare o tamanho dos lados de A e de B.
+- **Dica:** Compare os lados e os cantos de A e de B.
 
 ### 16. Completar · nível 2 · EF05MA17 · `ma-saeb-d3-poligonos-q16`
 > 🖼️ Formas desenhadas: A.
 >
 > A = trapezio-retangulo
 
-No quadrilátero A, o lado vertical encontra as duas bases formando dois lados ___.
+No quadrilátero A, o lado da esquerda e o lado de baixo são ___.
 - ✅ perpendiculares
-- ◻️ curvos — _Todos os lados desse quadrilátero são retos, sem partes curvas._
-- ◻️ cruzados — _Os lados se encontram nos vértices, mas não se atravessam no meio._
-- ◻️ triangulares — _O formato da figura inteira não torna um lado triangular._
+- ◻️ paralelos — _Lados paralelos nunca se encontram, mas esses dois se encontram em um canto._
+- ◻️ iguais — _O lado de baixo é mais comprido que o lado da esquerda._
 - **Gabarito:** perpendiculares
-- **Explicação:** No trapézio retângulo, o lado vertical forma dois ângulos retos com as bases, ou seja, é perpendicular a elas.
-- **Dica:** Lembre o nome dado a lados que se encontram em ângulo reto.
+- **Explicação:** Esses dois lados se encontram e formam um ângulo reto, por isso são perpendiculares.
+- **Dica:** Veja se os dois lados se encontram e como é o canto que eles formam.
 
 ### 17. Verdadeiro ou falso · nível 2 · EF05MA17 · `ma-saeb-d3-poligonos-q17`
 > 🖼️ Formas desenhadas: A.
@@ -291,12 +288,12 @@ Os quadriláteros A e B têm exatamente a mesma quantidade de lados paralelos, m
 > A = quadrado · B = retangulo · C = losango · D = paralelogramo
 
 Qual desses quadriláteros tem 2 pares de lados paralelos, mas NÃO tem 4 lados iguais nem ângulos retos?
-- ✅ Nenhum deles
+- ✅ Figura D
 - ◻️ Figura A — _A figura A (quadrado) tem 4 lados iguais e 4 ângulos retos._
 - ◻️ Figura B — _A figura B (retângulo) tem 4 ângulos retos._
 - ◻️ Figura C — _A figura C (losango) tem 4 lados iguais._
-- **Gabarito:** Nenhum deles
-- **Explicação:** Quem tem 2 pares de lados paralelos sem lados iguais nem ângulos retos é o paralelogramo comum, que não está entre A, B, C e D.
+- **Gabarito:** Figura D
+- **Explicação:** A figura D é um paralelogramo: tem 2 pares de lados paralelos, lados de medidas diferentes e nenhum ângulo reto.
 - **Dica:** Teste as três condições em cada um dos quatro quadriláteros mostrados.
 
 ### 20. Múltipla escolha · nível 3 · EF05MA17 · `ma-saeb-d3-poligonos-q20`
@@ -304,13 +301,13 @@ Qual desses quadriláteros tem 2 pares de lados paralelos, mas NÃO tem 4 lados 
 >
 > A = trapezio-retangulo · B = retangulo
 
-Quantos ângulos retos (lados perpendiculares) há ao juntar os quadriláteros A e B?
+Quantos ângulos retos há, ao todo, nos quadriláteros A e B?
 - ✅ 6 ângulos retos
 - ◻️ 8 ângulos retos — _8 seria o total se as duas figuras fossem retângulos, mas o trapézio tem só 2 ângulos retos._
 - ◻️ 5 ângulos retos — _5 deixa de contar um dos ângulos retos do trapézio ou do retângulo._
 - ◻️ 4 ângulos retos — _4 corresponde apenas ao retângulo (B)._
 - **Gabarito:** 6 ângulos retos
-- **Explicação:** O trapézio retângulo (A) tem 2 ângulos retos e o retângulo (B) tem 4 ângulos retos: 2 + 4 = 6.
+- **Explicação:** O trapézio retângulo (A) tem 2 e o retângulo (B) tem 4: 2 + 4 = 6 ângulos retos.
 - **Dica:** Conte os cantos iguais ao de um caderno em cada figura separadamente.
 
 ---

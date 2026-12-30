@@ -2,11 +2,11 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d3-poligonos, ma-saeb-d5-ampliar → `node ferramentas/aprovar.js <id>`**
-- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+**Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta**
+- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Colar no Gemini o roteiros/lotes/lote-18.md (Matemática com figura: ma-saeb-d3-poligonos, ma-saeb-d5-ampliar) e enviar a resposta; depois os outros assuntos com figura (o ciclo.js gera os lotes) — modelo **Opus**
+2. Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d3-poligonos, ma-saeb-d5-ampliar → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 3. Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d1-mapas, ma-saeb-d2-solidos → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 4. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d5-imagem → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 5. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d14-pontuacao, lp-saeb-d15-comparar → `node ferramentas/aprovar.js <id>` — modelo **Haiku**

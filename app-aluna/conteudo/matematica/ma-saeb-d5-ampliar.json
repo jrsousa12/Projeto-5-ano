@@ -142,7 +142,7 @@
         "4 vezes é quanto a área aumentou (de 4 para 16), não o lado.",
         "Multiplicar por 1 deixaria os quadrados do mesmo tamanho."
       ],
-      "explicacao": "O quadrado A tem lado 2 cm e o B tem lado 4 cm (2 × 2 = 4).",
+      "explicacao": "O lado passou de 2 cm para 4 cm. Como 4 ÷ 2 = 2, ele foi multiplicado por 2.",
       "dica": "Conte quantos quadradinhos mede a largura de A e a de B."
     },
     {
@@ -340,7 +340,7 @@
           }
         ]
       },
-      "enunciado": "No retângulo A, todos os ângulos são retos. Como são os ângulos do retângulo ampliado B?",
+      "enunciado": "O retângulo B é uma ampliação do retângulo A. Como são os ângulos de B?",
       "alternativas": [
         "Continuam todos retos.",
         "Ficam com o dobro da abertura.",
@@ -410,7 +410,7 @@
           }
         ]
       },
-      "enunciado": "Olhando para os retângulos A (3 × 1) e B (4 × 1), a figura B é uma ampliação proporcional de A?",
+      "enunciado": "Observe os retângulos A e B. A figura B é uma ampliação proporcional de A?",
       "alternativas": [
         "Não, pois só a largura aumentou.",
         "Sim, pois os dois lados dobraram.",
@@ -539,7 +539,7 @@
           }
         ]
       },
-      "afirmacao": "Quando o lado de A dobrou para formar B, a área também apenas dobrou (de 1 para 2 quadradinhos).",
+      "afirmacao": "O lado de A dobrou para formar B. Por isso, a área de B é o dobro da área de A.",
       "resposta": false,
       "explicacao": "Falso. A área de A é 1 quadradinho e a área de B é 4 quadradinhos: ao dobrar o lado, a área quadruplica."
     },
@@ -647,7 +647,7 @@
           }
         ]
       },
-      "enunciado": "Quantas vezes a área do retângulo B é maior do que a área do retângulo A?",
+      "enunciado": "A área do retângulo B é quantas vezes a área do retângulo A?",
       "alternativas": [
         "4 vezes",
         "2 vezes",
@@ -659,7 +659,7 @@
         "A área de A é 2 e a de B é 8; 8 ÷ 2 = 4, não 3.",
         "6 vezes seria um erro na contagem dos quadradinhos de B."
       ],
-      "explicacao": "A área de A é 2 × 1 = 2 quadradinhos; a de B é 4 × 2 = 8 quadradinhos (4 vezes maior).",
+      "explicacao": "A área de A é 2 × 1 = 2 quadradinhos, e a de B é 4 × 2 = 8 quadradinhos. Como 8 ÷ 2 = 4, a área de B é 4 vezes a de A.",
       "dica": "Conte quantos quadradinhos cabem dentro de A e dentro de B."
     },
     {
@@ -696,7 +696,7 @@
           }
         ]
       },
-      "enunciado": "Se reduzirmos o retângulo A (6 × 4) pela metade em todos os lados, qual será a nova área?",
+      "enunciado": "Se todos os lados do retângulo A forem reduzidos pela metade, qual será a nova área?",
       "alternativas": [
         "6 cm²",
         "12 cm²",
@@ -766,7 +766,7 @@
           }
         ]
       },
-      "enunciado": "O lado de A (2 cm) triplicou para formar B (6 cm). Quantos quadradinhos cabem em B?",
+      "enunciado": "O lado do quadrado A triplicou para formar o quadrado B. Qual é a área de B?",
       "alternativas": [
         "36 cm²",
         "12 cm²",
@@ -828,7 +828,7 @@
           }
         ]
       },
-      "enunciado": "No triângulo B, que é ampliação de A para o dobro, a base passou de 2 cm para 4 cm. O que aconteceu com os ângulos?",
+      "enunciado": "O triângulo B é a ampliação de A para o dobro. O que aconteceu com os ângulos?",
       "alternativas": [
         "Ficaram exatamente iguais aos de A.",
         "Dobraram junto com os lados.",
@@ -914,7 +914,7 @@
           }
         ]
       },
-      "enunciado": "Comparando o polígono A com o ampliado B, o número de quadradinhos dentro de B ficou ___ vezes maior que o de A.",
+      "enunciado": "O polígono B é uma ampliação de A. A área de B é ___ vezes a área de A.",
       "alternativas": [
         "4",
         "2",
@@ -926,7 +926,7 @@
         "3 vezes não corresponde à multiplicação 2 × 2 da ampliação.",
         "A área de A é 3 e a de B é 12; 12 ÷ 3 = 4."
       ],
-      "explicacao": "A figura A tem 3 quadradinhos e a B tem 12 quadradinhos; como os lados dobraram, a área ficou 4 vezes maior.",
+      "explicacao": "A figura A tem 3 quadradinhos, e a B tem 12. Como 12 ÷ 3 = 4, a área de B é 4 vezes a de A.",
       "dica": "Conte os quadradinhos internos de A e de B e faça a divisão."
     },
     {
@@ -1043,7 +1043,7 @@
           }
         ]
       },
-      "enunciado": "O perímetro de A é 10 cm. Ao dobrar todos os lados para formar B, o perímetro passa a ser ___ cm.",
+      "enunciado": "Todos os lados de A dobraram para formar B. O perímetro de B é ___ cm.",
       "alternativas": [
         "20",
         "40",
@@ -1056,7 +1056,7 @@
         "12 resulta de somar apenas 2 cm ao contorno inteiro."
       ],
       "explicacao": "B mede 6 × 4 cm; seu perímetro é 6 + 4 + 6 + 4 = 20 cm (o dobro de 10 cm).",
-      "dica": "Quando os lados dobram, o perímetro também dobra."
+      "dica": "Ache o perímetro de A e pense no que acontece com ele quando os lados dobram."
     },
     {
       "id": "ma-saeb-d5-ampliar-q16",
@@ -1172,7 +1172,7 @@
           }
         ]
       },
-      "enunciado": "O retângulo A (2 × 1) virou B (6 × 3). Comparando área e perímetro, qual frase está correta?",
+      "enunciado": "O retângulo B é uma ampliação de A. Comparando área e perímetro, qual frase está correta?",
       "alternativas": [
         "O perímetro triplicou e a área ficou 9 vezes maior.",
         "O perímetro e a área triplicaram juntos.",
@@ -1221,7 +1221,7 @@
           }
         ]
       },
-      "enunciado": "O quadrado A tem lado 6 cm e área 36 cm². Se reduzirmos cada lado para 1/3 da medida, qual será a nova área?",
+      "enunciado": "Se cada lado do quadrado A for reduzido para 1/3 da medida, qual será a nova área?",
       "alternativas": [
         "4 cm²",
         "12 cm²",
@@ -1230,8 +1230,8 @@
       ],
       "porque": [
         "12 cm² divide a área por 3 em vez de dividir por 9 (3 × 3).",
-        "9 cm² seria um quadrado de lado 3 cm, não de lado 2 cm.",
-        "6 cm² é o novo lado multiplicado por 3, não a área."
+        "9 cm² seria a área de um quadrado de lado 3 cm, não de lado 2 cm.",
+        "6 cm é o lado do quadrado A, e não a área do quadrado novo."
       ],
       "explicacao": "Um terço de 6 cm é 2 cm; o novo quadrado 2 × 2 tem área de 4 cm² (36 ÷ 9 = 4).",
       "dica": "Primeiro calcule 6 ÷ 3 para descobrir o novo lado."
@@ -1309,18 +1309,18 @@
       },
       "enunciado": "Quantos quadradinhos mede a área do polígono ampliado B?",
       "alternativas": [
-        "16 cm²",
-        "8 cm²",
         "20 cm²",
-        "24 cm²"
+        "10 cm²",
+        "24 cm²",
+        "16 cm²"
       ],
       "porque": [
-        "8 cm² seria só o dobro da área de A (4 cm²), esquecendo que a área quadruplica.",
-        "20 cm² é o perímetro de B, não a área.",
-        "24 cm² seria o retângulo completo 6 × 4 sem descontar o recorte de baixo à esquerda."
+        "10 cm² é só o dobro da área de A (5 cm²); com os lados dobrados, a área fica 4 vezes maior.",
+        "24 cm² é o retângulo completo, 6 × 4, sem descontar o recorte de baixo.",
+        "O recorte tem 2 × 2 = 4 quadradinhos; quem achou 16 descontou 8."
       ],
-      "explicacao": "A figura A tem 4 quadradinhos; como todos os lados dobraram, B tem 4 × 4 = 16 quadradinhos (24 − 8 = 16).",
-      "dica": "Divida B em dois retângulos ou subtraia o canto recortado do retângulo 6 × 4."
+      "explicacao": "O retângulo completo tem 6 × 4 = 24 quadradinhos, e o recorte tem 2 × 2 = 4. Então a área de B é 24 − 4 = 20 cm².",
+      "dica": "Imagine o retângulo completo e tire o canto que foi recortado."
     },
     {
       "id": "ma-saeb-d5-ampliar-q20",

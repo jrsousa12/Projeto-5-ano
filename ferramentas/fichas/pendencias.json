@@ -2,6 +2,12 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmya1m0gy",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta"
+    },
+    {
       "id": "aprovar-ma-saeb-d3-poligonos-ma-saeb-d5-ampliar",
       "tipo": "revisar",
       "detalhes": [],
@@ -11,12 +17,6 @@
         "ma-saeb-d5-ampliar"
       ],
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d3-poligonos, ma-saeb-d5-ampliar → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "pmya18og5",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Colar no Gemini o roteiros/lotes/lote-18.md (Matemática com figura: ma-saeb-d3-poligonos, ma-saeb-d5-ampliar) e enviar a resposta; depois os outros assuntos com figura (o ciclo.js gera os lotes)"
     },
     {
       "id": "aprovar-ma-saeb-d1-mapas-ma-saeb-d2-solidos",

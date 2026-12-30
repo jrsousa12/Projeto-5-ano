@@ -6,9 +6,7 @@
 > Clau: Oi, amiga! Vamos brincar de lupa na malha quadriculada e descobrir o que cresce e o que não muda!
 
 ## 🔢 Conferidor de contas
-- ⚠️ ma-saeb-d5-ampliar q01: a explicação chega em 4, que é a alternativa errada "Por 4" (gabarito: "Por 2")
-- ⚠️ ma-saeb-d5-ampliar q10: 6 × 4 dá 24, mas a alternativa certa diz "6 cm²"
-- ⚠️ ma-saeb-d5-ampliar q10: a alternativa errada "24 cm²" também é resultado de 6 × 4
+- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
 
 ## 🦉 Fácil de chutar? (motor de teoria)
 - ✅ Nenhuma pista que entregue a resposta.
@@ -20,6 +18,8 @@
 - `ma-saeb-d5-ampliar-q09`
   - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
 - `ma-saeb-d5-ampliar-q10`
+  - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
+- `ma-saeb-d5-ampliar-q11`
   - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
 - `ma-saeb-d5-ampliar-q17`
   - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
@@ -80,7 +80,7 @@ Observe os quadrados A e B. Por quanto o lado do quadrado A foi multiplicado par
 - ◻️ Por 4 — _4 vezes é quanto a área aumentou (de 4 para 16), não o lado._
 - ◻️ Por 1 — _Multiplicar por 1 deixaria os quadrados do mesmo tamanho._
 - **Gabarito:** Por 2
-- **Explicação:** O quadrado A tem lado 2 cm e o B tem lado 4 cm (2 × 2 = 4).
+- **Explicação:** O lado passou de 2 cm para 4 cm. Como 4 ÷ 2 = 2, ele foi multiplicado por 2.
 - **Dica:** Conte quantos quadradinhos mede a largura de A e a de B.
 
 ### 2. Múltipla escolha · nível 1 · EF05MA18 · `ma-saeb-d5-ampliar-q02`
@@ -122,7 +122,7 @@ A figura B foi obtida a partir de A. Que transformação aconteceu?
 >
 > figura B: área de 8 quadradinhos; perímetro de 12 lados
 
-No retângulo A, todos os ângulos são retos. Como são os ângulos do retângulo ampliado B?
+O retângulo B é uma ampliação do retângulo A. Como são os ângulos de B?
 - ✅ Continuam todos retos.
 - ◻️ Ficam com o dobro da abertura. — _Na ampliação os lados dobram, mas os ângulos nunca dobram._
 - ◻️ Ficam menores que o reto. — _Se ficassem menores ou maiores que o reto, a figura perderia o formato de retângulo._
@@ -138,7 +138,7 @@ No retângulo A, todos os ângulos são retos. Como são os ângulos do retângu
 >
 > figura B: área de 4 quadradinhos; perímetro de 10 lados
 
-Olhando para os retângulos A (3 × 1) e B (4 × 1), a figura B é uma ampliação proporcional de A?
+Observe os retângulos A e B. A figura B é uma ampliação proporcional de A?
 - ✅ Não, pois só a largura aumentou.
 - ◻️ Sim, pois os dois lados dobraram. — _A altura continuou 1 cm nos dois retângulos._
 - ◻️ Sim, pois a altura aumentou para 2. — _A altura de B também é 1 cm, não 2 cm._
@@ -165,7 +165,7 @@ O perímetro da figura B é 12 cm e o perímetro da figura A é 8 cm.
 >
 > figura B: área de 4 quadradinhos; perímetro de 8 lados
 
-Quando o lado de A dobrou para formar B, a área também apenas dobrou (de 1 para 2 quadradinhos).
+O lado de A dobrou para formar B. Por isso, a área de B é o dobro da área de A.
 - **Gabarito:** Falso
 - **Explicação:** Falso. A área de A é 1 quadradinho e a área de B é 4 quadradinhos: ao dobrar o lado, a área quadruplica.
 
@@ -190,13 +190,13 @@ Se desenharmos um quadrado B com o dobro do lado de A, qual será a medida do la
 >
 > figura B: área de 8 quadradinhos; perímetro de 12 lados
 
-Quantas vezes a área do retângulo B é maior do que a área do retângulo A?
+A área do retângulo B é quantas vezes a área do retângulo A?
 - ✅ 4 vezes
 - ◻️ 2 vezes — _2 vezes é quanto os lados e o perímetro aumentaram, não a área._
 - ◻️ 3 vezes — _A área de A é 2 e a de B é 8; 8 ÷ 2 = 4, não 3._
 - ◻️ 6 vezes — _6 vezes seria um erro na contagem dos quadradinhos de B._
 - **Gabarito:** 4 vezes
-- **Explicação:** A área de A é 2 × 1 = 2 quadradinhos; a de B é 4 × 2 = 8 quadradinhos (4 vezes maior).
+- **Explicação:** A área de A é 2 × 1 = 2 quadradinhos, e a de B é 4 × 2 = 8 quadradinhos. Como 8 ÷ 2 = 4, a área de B é 4 vezes a de A.
 - **Dica:** Conte quantos quadradinhos cabem dentro de A e dentro de B.
 
 ### 10. Múltipla escolha · nível 2 · EF05MA18 · `ma-saeb-d5-ampliar-q10`
@@ -204,7 +204,7 @@ Quantas vezes a área do retângulo B é maior do que a área do retângulo A?
 >
 > figura A: área de 24 quadradinhos; perímetro de 20 lados
 
-Se reduzirmos o retângulo A (6 × 4) pela metade em todos os lados, qual será a nova área?
+Se todos os lados do retângulo A forem reduzidos pela metade, qual será a nova área?
 - ✅ 6 cm²
 - ◻️ 12 cm² — _12 cm² acontece se você dividir a área original (24) só por 2 em vez de dividir por 4._
 - ◻️ 24 cm² — _24 cm² é a área do retângulo original A._
@@ -220,7 +220,7 @@ Se reduzirmos o retângulo A (6 × 4) pela metade em todos os lados, qual será 
 >
 > figura B: área de 36 quadradinhos; perímetro de 24 lados
 
-O lado de A (2 cm) triplicou para formar B (6 cm). Quantos quadradinhos cabem em B?
+O lado do quadrado A triplicou para formar o quadrado B. Qual é a área de B?
 - ✅ 36 cm²
 - ◻️ 12 cm² — _12 cm² é o resultado se você multiplicar a área de A (4) por 3 em vez de por 9._
 - ◻️ 18 cm² — _18 cm² confunde o lado com o cálculo de 6 × 3._
@@ -236,7 +236,7 @@ O lado de A (2 cm) triplicou para formar B (6 cm). Quantos quadradinhos cabem em
 >
 > figura B: área de 8 quadradinhos; perímetro de (há lado inclinado: conferir)
 
-No triângulo B, que é ampliação de A para o dobro, a base passou de 2 cm para 4 cm. O que aconteceu com os ângulos?
+O triângulo B é a ampliação de A para o dobro. O que aconteceu com os ângulos?
 - ✅ Ficaram exatamente iguais aos de A.
 - ◻️ Dobraram junto com os lados. — _Os ângulos nunca dobram na ampliação de uma figura._
 - ◻️ Diminuíram pela metade. — _Os ângulos também não diminuem na ampliação._
@@ -252,13 +252,13 @@ No triângulo B, que é ampliação de A para o dobro, a base passou de 2 cm par
 >
 > figura B: área de 12 quadradinhos; perímetro de 16 lados
 
-Comparando o polígono A com o ampliado B, o número de quadradinhos dentro de B ficou ___ vezes maior que o de A.
+O polígono B é uma ampliação de A. A área de B é ___ vezes a área de A.
 - ✅ 4
 - ◻️ 2 — _2 vezes é o fator dos lados e do perímetro, não da área._
 - ◻️ 3 — _3 vezes não corresponde à multiplicação 2 × 2 da ampliação._
 - ◻️ 6 — _A área de A é 3 e a de B é 12; 12 ÷ 3 = 4._
 - **Gabarito:** 4
-- **Explicação:** A figura A tem 3 quadradinhos e a B tem 12 quadradinhos; como os lados dobraram, a área ficou 4 vezes maior.
+- **Explicação:** A figura A tem 3 quadradinhos, e a B tem 12. Como 12 ÷ 3 = 4, a área de B é 4 vezes a de A.
 - **Dica:** Conte os quadradinhos internos de A e de B e faça a divisão.
 
 ### 14. Verdadeiro ou falso · nível 2 · EF05MA18 · `ma-saeb-d5-ampliar-q14`
@@ -279,14 +279,14 @@ O retângulo B é uma ampliação proporcional do retângulo A porque a largura 
 >
 > figura B: área de 24 quadradinhos; perímetro de 20 lados
 
-O perímetro de A é 10 cm. Ao dobrar todos os lados para formar B, o perímetro passa a ser ___ cm.
+Todos os lados de A dobraram para formar B. O perímetro de B é ___ cm.
 - ✅ 20
 - ◻️ 40 — _40 é 4 vezes 10, regra que vale para a área, não para o perímetro._
 - ◻️ 15 — _15 resulta de somar 5 em vez de multiplicar por 2._
 - ◻️ 12 — _12 resulta de somar apenas 2 cm ao contorno inteiro._
 - **Gabarito:** 20
 - **Explicação:** B mede 6 × 4 cm; seu perímetro é 6 + 4 + 6 + 4 = 20 cm (o dobro de 10 cm).
-- **Dica:** Quando os lados dobram, o perímetro também dobra.
+- **Dica:** Ache o perímetro de A e pense no que acontece com ele quando os lados dobram.
 
 ### 16. Verdadeiro ou falso · nível 2 · EF05MA18 · `ma-saeb-d5-ampliar-q16`
 > 🖼️ Malha quadriculada com 12 colunas e 6 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: A, B.
@@ -306,7 +306,7 @@ Na redução de A para B, tanto a largura quanto a altura foram divididas por 2.
 >
 > figura B: área de 18 quadradinhos; perímetro de 18 lados
 
-O retângulo A (2 × 1) virou B (6 × 3). Comparando área e perímetro, qual frase está correta?
+O retângulo B é uma ampliação de A. Comparando área e perímetro, qual frase está correta?
 - ✅ O perímetro triplicou e a área ficou 9 vezes maior.
 - ◻️ O perímetro e a área triplicaram juntos. — _Quando os lados triplicam (× 3), o perímetro faz × 3, mas a área faz 3 × 3 = 9._
 - ◻️ O perímetro ficou 9 vezes maior e a área triplicou. — _Os fatores de perímetro e área foram trocados._
@@ -320,11 +320,11 @@ O retângulo A (2 × 1) virou B (6 × 3). Comparando área e perímetro, qual fr
 >
 > figura A: área de 36 quadradinhos; perímetro de 24 lados
 
-O quadrado A tem lado 6 cm e área 36 cm². Se reduzirmos cada lado para 1/3 da medida, qual será a nova área?
+Se cada lado do quadrado A for reduzido para 1/3 da medida, qual será a nova área?
 - ✅ 4 cm²
 - ◻️ 12 cm² — _12 cm² divide a área por 3 em vez de dividir por 9 (3 × 3)._
-- ◻️ 9 cm² — _9 cm² seria um quadrado de lado 3 cm, não de lado 2 cm._
-- ◻️ 6 cm² — _6 cm² é o novo lado multiplicado por 3, não a área._
+- ◻️ 9 cm² — _9 cm² seria a área de um quadrado de lado 3 cm, não de lado 2 cm._
+- ◻️ 6 cm² — _6 cm é o lado do quadrado A, e não a área do quadrado novo._
 - **Gabarito:** 4 cm²
 - **Explicação:** Um terço de 6 cm é 2 cm; o novo quadrado 2 × 2 tem área de 4 cm² (36 ÷ 9 = 4).
 - **Dica:** Primeiro calcule 6 ÷ 3 para descobrir o novo lado.
@@ -337,13 +337,13 @@ O quadrado A tem lado 6 cm e área 36 cm². Se reduzirmos cada lado para 1/3 da 
 > figura B: área de 20 quadradinhos; perímetro de 20 lados
 
 Quantos quadradinhos mede a área do polígono ampliado B?
-- ✅ 16 cm²
-- ◻️ 8 cm² — _8 cm² seria só o dobro da área de A (4 cm²), esquecendo que a área quadruplica._
-- ◻️ 20 cm² — _20 cm² é o perímetro de B, não a área._
-- ◻️ 24 cm² — _24 cm² seria o retângulo completo 6 × 4 sem descontar o recorte de baixo à esquerda._
-- **Gabarito:** 16 cm²
-- **Explicação:** A figura A tem 4 quadradinhos; como todos os lados dobraram, B tem 4 × 4 = 16 quadradinhos (24 − 8 = 16).
-- **Dica:** Divida B em dois retângulos ou subtraia o canto recortado do retângulo 6 × 4.
+- ✅ 20 cm²
+- ◻️ 10 cm² — _10 cm² é só o dobro da área de A (5 cm²); com os lados dobrados, a área fica 4 vezes maior._
+- ◻️ 24 cm² — _24 cm² é o retângulo completo, 6 × 4, sem descontar o recorte de baixo._
+- ◻️ 16 cm² — _O recorte tem 2 × 2 = 4 quadradinhos; quem achou 16 descontou 8._
+- **Gabarito:** 20 cm²
+- **Explicação:** O retângulo completo tem 6 × 4 = 24 quadradinhos, e o recorte tem 2 × 2 = 4. Então a área de B é 24 − 4 = 20 cm².
+- **Dica:** Imagine o retângulo completo e tire o canto que foi recortado.
 
 ### 20. Múltipla escolha · nível 3 · EF05MA18 · `ma-saeb-d5-ampliar-q20`
 > 🖼️ Malha quadriculada com 12 colunas e 8 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: A, B.

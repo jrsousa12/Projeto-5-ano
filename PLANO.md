@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 30/12._
 
 ### 👉 Próxima tarefa
-- Colar no Gemini o roteiros/lotes/lote-18.md (Matemática com figura: ma-saeb-d3-poligonos, ma-saeb-d5-ampliar) e enviar a resposta; depois os outros assuntos com figura (o ciclo.js gera os lotes)
+- Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas

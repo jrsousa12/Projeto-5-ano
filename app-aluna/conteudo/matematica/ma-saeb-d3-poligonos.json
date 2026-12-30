@@ -330,20 +330,18 @@
           }
         ]
       },
-      "enunciado": "Comparando os 3 lados da figura A, o que podemos afirmar?",
+      "enunciado": "Compare os lados de cada triângulo. Qual deles tem os 3 lados com medidas diferentes?",
       "alternativas": [
-        "Os 3 lados têm medidas diferentes.",
-        "Os 3 lados têm a mesma medida.",
-        "Dois lados são exatamente iguais.",
-        "Existem 2 ângulos retos."
+        "Figura C",
+        "Figura A",
+        "Figura B"
       ],
       "porque": [
-        "Um triângulo com 3 lados iguais é equilátero, diferente da figura A.",
-        "Um triângulo com 2 lados iguais é isósceles.",
-        "Nenhum triângulo pode ter 2 ângulos retos."
+        "A figura A tem os 3 lados iguais: é um triângulo equilátero.",
+        "A figura B tem 2 lados iguais, os dois inclinados: é um triângulo isósceles."
       ],
-      "explicacao": "Na figura A (triângulo escaleno), cada um dos três lados tem um comprimento diferente.",
-      "dica": "Compare o tamanho de cada um dos três lados observando bem a figura."
+      "explicacao": "A figura C é um triângulo escaleno: cada um dos três lados tem um comprimento diferente.",
+      "dica": "Descarte primeiro os triângulos que têm lados iguais."
     },
     {
       "id": "ma-saeb-d3-poligonos-q10",
@@ -404,9 +402,9 @@
         "0 pares"
       ],
       "porque": [
-        "1 par de lados paralelos caracteriza o trapézio, não o retângulo.",
+        "1 par de lados paralelos é a marca do trapézio, não do retângulo.",
         "Como o quadrilátero tem 4 lados no total, só cabem no máximo 2 pares.",
-        "Os lados de cima e de baixo são paralelos, e os da esquerda e direita também."
+        "Os lados de cima e de baixo são paralelos, e os da esquerda e da direita também."
       ],
       "explicacao": "O retângulo tem 2 pares de lados paralelos: os horizontais entre si e os verticais entre si.",
       "dica": "Observe os lados que ficam um de frente para o outro."
@@ -472,17 +470,17 @@
           }
         ]
       },
-      "enunciado": "O quadrilátero A tem lados opostos paralelos, mas seus lados vizinhos NÃO são perpendiculares. Por quê?",
+      "enunciado": "Por que os lados vizinhos do quadrilátero A NÃO são perpendiculares?",
       "alternativas": [
-        "Porque nenhum canto forma ângulo reto.",
-        "Porque a figura tem 3 lados.",
-        "Porque os lados opostos se cruzam.",
-        "Porque ele é um círculo."
+        "Porque nenhum canto é um ângulo reto.",
+        "Porque os lados opostos são paralelos.",
+        "Porque os lados não têm a mesma medida.",
+        "Porque os 4 cantos são maiores que o reto."
       ],
       "porque": [
-        "A figura tem 4 lados retos, formando um quadrilátero.",
-        "Os lados opostos do paralelogramo nunca se cruzam.",
-        "O contorno é totalmente feito de segmentos de reta."
+        "O retângulo também tem lados opostos paralelos, e os vizinhos dele são perpendiculares.",
+        "O retângulo também tem lados de medidas diferentes, e os vizinhos dele são perpendiculares.",
+        "Só 2 cantos são maiores que o reto; os outros 2 são menores."
       ],
       "explicacao": "Nesse paralelogramo inclinado, dois ângulos são menores que o reto e dois são maiores, sem ângulos retos.",
       "dica": "Verifique se os cantos parecem o canto de um caderno ou se estão inclinados."
@@ -507,18 +505,16 @@
       },
       "enunciado": "O que os dois quadriláteros A e B têm em comum?",
       "alternativas": [
-        "Ambos têm 4 lados iguais e paralelos dois a dois.",
-        "Ambos têm 4 ângulos retos obrigatórios.",
-        "Ambos têm só 1 par de lados paralelos.",
-        "Ambos têm 5 lados."
+        "4 lados iguais",
+        "4 ângulos retos",
+        "Exatamente 1 par de lados paralelos"
       ],
       "porque": [
-        "O losango (B) não precisa ter ângulos retos; seus cantos podem ser agudos e obtusos.",
-        "Tanto o quadrado quanto o losango têm 2 pares de lados paralelos.",
-        "Os dois são quadriláteros, com 4 lados cada."
+        "Só o quadrado (A) tem ângulos retos; os cantos do losango (B) são mais fechados ou mais abertos.",
+        "Quem tem só 1 par é o trapézio; A e B têm 2 pares."
       ],
       "explicacao": "Quadrado e losango têm 4 lados de mesmo tamanho e 2 pares de lados paralelos.",
-      "dica": "Compare o tamanho dos lados de A e de B."
+      "dica": "Compare os lados e os cantos de A e de B."
     },
     {
       "id": "ma-saeb-d3-poligonos-q16",
@@ -534,20 +530,18 @@
           }
         ]
       },
-      "enunciado": "No quadrilátero A, o lado vertical encontra as duas bases formando dois lados ___.",
+      "enunciado": "No quadrilátero A, o lado da esquerda e o lado de baixo são ___.",
       "alternativas": [
         "perpendiculares",
-        "curvos",
-        "cruzados",
-        "triangulares"
+        "paralelos",
+        "iguais"
       ],
       "porque": [
-        "Todos os lados desse quadrilátero são retos, sem partes curvas.",
-        "Os lados se encontram nos vértices, mas não se atravessam no meio.",
-        "O formato da figura inteira não torna um lado triangular."
+        "Lados paralelos nunca se encontram, mas esses dois se encontram em um canto.",
+        "O lado de baixo é mais comprido que o lado da esquerda."
       ],
-      "explicacao": "No trapézio retângulo, o lado vertical forma dois ângulos retos com as bases, ou seja, é perpendicular a elas.",
-      "dica": "Lembre o nome dado a lados que se encontram em ângulo reto."
+      "explicacao": "Esses dois lados se encontram e formam um ângulo reto, por isso são perpendiculares.",
+      "dica": "Veja se os dois lados se encontram e como é o canto que eles formam."
     },
     {
       "id": "ma-saeb-d3-poligonos-q17",
@@ -617,7 +611,7 @@
       },
       "enunciado": "Qual desses quadriláteros tem 2 pares de lados paralelos, mas NÃO tem 4 lados iguais nem ângulos retos?",
       "alternativas": [
-        "Nenhum deles",
+        "Figura D",
         "Figura A",
         "Figura B",
         "Figura C"
@@ -627,7 +621,7 @@
         "A figura B (retângulo) tem 4 ângulos retos.",
         "A figura C (losango) tem 4 lados iguais."
       ],
-      "explicacao": "Quem tem 2 pares de lados paralelos sem lados iguais nem ângulos retos é o paralelogramo comum, que não está entre A, B, C e D.",
+      "explicacao": "A figura D é um paralelogramo: tem 2 pares de lados paralelos, lados de medidas diferentes e nenhum ângulo reto.",
       "dica": "Teste as três condições em cada um dos quatro quadriláteros mostrados."
     },
     {
@@ -648,7 +642,7 @@
           }
         ]
       },
-      "enunciado": "Quantos ângulos retos (lados perpendiculares) há ao juntar os quadriláteros A e B?",
+      "enunciado": "Quantos ângulos retos há, ao todo, nos quadriláteros A e B?",
       "alternativas": [
         "6 ângulos retos",
         "8 ângulos retos",
@@ -660,7 +654,7 @@
         "5 deixa de contar um dos ângulos retos do trapézio ou do retângulo.",
         "4 corresponde apenas ao retângulo (B)."
       ],
-      "explicacao": "O trapézio retângulo (A) tem 2 ângulos retos e o retângulo (B) tem 4 ângulos retos: 2 + 4 = 6.",
+      "explicacao": "O trapézio retângulo (A) tem 2 e o retângulo (B) tem 4: 2 + 4 = 6 ângulos retos.",
       "dica": "Conte os cantos iguais ao de um caderno em cada figura separadamente."
     }
   ]
