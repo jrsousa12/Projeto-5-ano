@@ -1,6 +1,6 @@
 // Questões de tocar numa opção: multipla, lacuna e vf.
 import { md } from '../util/html.js';
-import { embaralhar } from '../util/sorteio.js';
+import { equilibrar } from '../util/equilibrio.js';
 
 export function enunciadoHtml(q) {
   if (q.tipo === 'vf') return `<p class="enunciado"><span class="selo-vf">Verdadeiro ou falso?</span><br>${md(q.afirmacao)}</p>`;
@@ -11,7 +11,7 @@ export function enunciadoHtml(q) {
 export function montarEscolha(q, el, responder) {
   const opcoes = q.tipo === 'vf'
     ? [{ rotulo: '✔️ Verdadeiro', valor: true }, { rotulo: '✖️ Falso', valor: false }]
-    : embaralhar(q.alternativas).map((a) => ({ rotulo: a, valor: a }));
+    : equilibrar(q.alternativas).map((a) => ({ rotulo: a, valor: a }));
   el.innerHTML = `<div class="opcoes ${q.tipo === 'vf' ? 'opcoes-vf' : ''}">${opcoes.map((o, i) =>
     `<button class="opcao" type="button" data-i="${i}">${md(o.rotulo)}</button>`).join('')}</div>`;
   el.querySelectorAll('.opcao').forEach((b) => b.addEventListener('click', () => {

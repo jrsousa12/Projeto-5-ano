@@ -1,0 +1,12 @@
+/* Ícones desenhados no lugar dos emojis (js/icones.js) e as letras guardadas no app. */
+@font-face { font-family: "Nunito"; font-weight: 400; font-display: swap; src: url(../fontes/nunito-400.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 700; font-display: swap; src: url(../fontes/nunito-700.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-display: swap; src: url(../fontes/nunito-800.woff2) format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 700; font-display: swap; src: url(../fontes/baloo-2-700.woff2) format("woff2"); }
+@font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; src: url(../fontes/baloo-2-800.woff2) format("woff2"); }
+h1, h2, h3, .btn, .materia .nome { font-family: var(--fonte-titulo); }
+
+/* Mesma altura da letra em volta: cresce e diminui junto com ela. */
+.ic { width: 1.4em; height: 1.4em; vertical-align: -.35em; object-fit: contain; pointer-events: none; flex: none; font-size: inherit; }
+ic-t { min-width: 0; }
+.btn .ic { width: 1.5em; height: 1.5em; }

@@ -1,0 +1,58 @@
+// Ficha dos ícones (calibrar aqui): emoji → desenho em img/icones/. Vieram do Ler e Brincar (30/12).
+// Sem o emoji aqui, ele aparece como emoji mesmo. Quem troca: js/icones.js. Escrever sem o "seletor" U+FE0F.
+
+// Ícones de tela (img/icones/<nome>.svg).
+export const TELA = {
+  '✅': 'correto', '⚠': 'alerta', '🌈': 'arcoiris', '✨': 'brilho', '🌱': 'broto',
+  '🧭': 'bussola', '🔒': 'cadeado', '📒': 'caderno', '📔': 'album', '📅': 'calendario',
+  '🗓': 'calendario', '📱': 'celular', '📲': 'celular', '📳': 'vibrar', '🌗': 'claro-escuro',
+  '🎨': 'colorir', '➕': 'contas', '👑': 'coroa', '💗': 'cuidar', '💡': 'dica',
+  '💾': 'disquete', '✏': 'ditado', '✍': 'ditado', '🧱': 'dourado', '🪜': 'escada',
+  '⭐': 'estrela', '🎉': 'festa', '🔥': 'fogo', '🚀': 'foguete', '🔺': 'formas',
+  '💬': 'frase', '🗣': 'frase', '📊': 'grafico', '📈': 'grafico', '📚': 'historias',
+  '🖨': 'impressora', '🗺': 'jornada', '🛤': 'jornada', '🔤': 'letrafalta', '🌙': 'lua',
+  '🔍': 'lupa', '🔎': 'lupa', '🔢': 'matematica', '🧮': 'matematica', '🏅': 'medalha',
+  '🃏': 'memoria', '🛒': 'mercado', '🍰': 'metade', '🎯': 'missao', '⚙': 'nav-ajustes',
+  '🎮': 'nav-brincar', '🏠': 'nav-inicio', '🥇': 'nav-premios', '🔀': 'ordem', '🔡': 'ortografia',
+  '📦': 'pacote', '❗': 'pontuacao', '📖': 'portugues', '🏆': 'premios', '🎁': 'presente',
+  '📝': 'questoes', '📋': 'questoes', '🔁': 'recomecar', '🔄': 'recomecar', '📐': 'regua',
+  '⏱': 'relogio', '⏰': 'relogio', '📏': 'reta', '🎵': 'rimas', '🛰': 'satelite',
+  '🧩': 'silabas', '☀': 'sol', '🔊': 'som', '🔈': 'som', '⛶': 'tela-cheia',
+  '🚆': 'trem', '🧹': 'vassoura', '🧘': 'zen',
+};
+
+// Figuras: bichos, comidas, objetos, lugares (img/icones/<nome>.webp).
+export const FIGURAS = {
+  '🍎': 'maca', '🍌': 'banana', '🍇': 'uva', '🍉': 'melancia', '🍓': 'morango',
+  '🍍': 'abacaxi', '🍒': 'cereja', '🥕': 'cenoura', '🍞': 'pao', '🍦': 'sorvete',
+  '🍪': 'biscoito', '🍫': 'chocolate', '🍬': 'bala', '🥛': 'leite', '🧁': 'bolinho',
+  '🧃': 'suco', '🧢': 'bone', '🎀': 'gravatinha', '🕶': 'oculos-escuros', '👒': 'chapeu-palha',
+  '🧣': 'cachecol', '👓': 'oculos-redondos', '🧦': 'meia', '👟': 'tenis', '🧤': 'luva',
+  '⚽': 'bola', '🧸': 'ursinho', '🚗': 'carrinho', '🪁': 'pipa', '🎈': 'balao',
+  '🌸': 'flor-rosa', '🌷': 'tulipa', '🌹': 'rosa', '🌻': 'girassol', '🌼': 'margarida',
+  '🐞': 'joaninha', '🐟': 'peixe', '🐰': 'coelho-bicho', '🐱': 'gato', '🐶': 'cachorro',
+  '☁': 'nuvem', '⛰': 'montanha', '⛱': 'guarda-sol', '❄': 'floco', '🌲': 'pinheiro',
+  '🌳': 'arvore', '🌴': 'palmeira', '🌽': 'milho', '🍄': 'cogumelo', '🏖': 'praia',
+  '🏞': 'rio', '🐄': 'vaca', '🐔': 'galinha', '🐚': 'concha', '🐸': 'sapo',
+  '🦀': 'caranguejo', '🦅': 'aguia', '🦆': 'pato', '🦋': 'borboleta', '🪷': 'lotus',
+  '⚖': 'balanca', '✂': 'tesoura', '➗': 'divisao', '🎩': 'cartola', '🎲': 'dado',
+  '🏃': 'corredor', '🐾': 'patinhas', '👏': 'palmas', '💯': 'cem', '🕵': 'detetive',
+  '🥧': 'torta', '🦊': 'raposa', '🦙': 'lhama', '🪙': 'moeda', '〰': 'onda',
+  '📢': 'megafone', '🌠': 'estrela-cadente', '☕': 'cafe', '♻': 'reciclagem', '⛅': 'nuvem-sol',
+  '🌤': 'sol-nuvem', '🌧': 'chuva', '🌊': 'mar', '🌾': 'trigo', '🌿': 'folha',
+  '🍀': 'trevo', '🪐': 'planeta', '🪴': 'vaso-planta', '🍊': 'laranja', '🍯': 'mel',
+  '🎂': 'bolo', '🥖': 'pao-baguete', '🥬': 'alface', '✉': 'carta', '❤': 'coracao',
+  '🎒': 'mochila', '🎪': 'circo', '🎭': 'teatro', '🎸': 'violao', '🏡': 'casinha-jardim',
+  '🏰': 'castelo', '🕯': 'vela', '🫖': 'bule', '🧺': 'cesta', '🪄': 'varinha',
+  '📓': 'caderno-preto', '💵': 'dinheiro', '🔧': 'chave-inglesa', '🔬': 'microscopio', '⛵': 'barco',
+  '🚂': 'trem-locomotiva', '🚒': 'caminhao-bombeiro', '🚜': 'trator', '🚲': 'bicicleta', '🛴': 'patinete',
+  '🤖': 'robo', '👻': 'fantasma', '☠': 'caveira', '🏴': 'bandeira-pirata', '🚩': 'bandeira-triangulo',
+  '🌟': 'estrela-brilhante', '🐉': 'dragao', '🦕': 'dinossauro', '🦖': 'trex', '🐒': 'macaco',
+  '🐘': 'elefante', '🐙': 'polvo', '🐛': 'lagarta', '🐜': 'formiga', '🐝': 'abelha',
+  '🐠': 'peixe-tropical', '🐢': 'tartaruga-bicho', '🐦': 'passaro', '🐧': 'pinguim', '🐬': 'golfinho',
+  '🐳': 'baleia', '🐷': 'porco', '🐺': 'lobo', '🐻': 'urso', '🐼': 'panda',
+  '🐿': 'esquilo', '🦁': 'leao', '🦒': 'girafa', '🦔': 'ourico', '🦢': 'cisne',
+  '🦥': 'preguica', '🦩': 'flamingo', '🙈': 'macaco-olhos', '🧒': 'crianca', '🐕': 'cachorro',
+  '🐈': 'gato', '🐇': 'coelho-bicho', '🐖': 'porco', '🐋': 'baleia', '🛠': 'chave-inglesa',
+  '🏁': 'bandeira-triangulo', '📬': 'carta', '🏘': 'casa', '❎': 'multiplicacao', '🏹': 'alvo',
+};

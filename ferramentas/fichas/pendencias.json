@@ -82,6 +82,12 @@
         "lp-saeb-d8-causa"
       ],
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>`"
+    },
+    {
+      "id": "pmyanvuqt",
+      "tipo": "decisao",
+      "detalhes": [],
+      "texto": "Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini)"
     }
   ]
 }

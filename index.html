@@ -7,14 +7,15 @@
   <meta name="theme-color" content="#3d4f8a">
   <link rel="icon" href="app-aluna/icons/clau.svg" type="image/svg+xml">
   <style>
+    @font-face { font-family: "Baloo 2"; font-weight: 800; font-display: swap; src: url(app-aluna/fontes/baloo-2-800.woff2) format("woff2"); }
     body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fbf6ec;
-      font-family: "Nunito", ui-rounded, "Segoe UI", system-ui, sans-serif; color: #2a2a3a; }
+      font-family: "Baloo 2", ui-rounded, "Segoe UI", system-ui, sans-serif; color: #2a2a3a; }
     main { width: min(92vw, 460px); text-align: center; padding: 24px 0; }
-    img { width: 140px; height: 140px; }
+    main > img { width: 140px; height: 140px; }
     h1 { color: #2c3b6e; margin: .2rem 0 1.5rem; }
     a { display: flex; align-items: center; gap: 14px; text-decoration: none; color: #fff; font-weight: 800; font-size: 1.2rem;
       padding: 18px 20px; border-radius: 18px; margin: 14px 0; box-shadow: 0 5px 0 rgba(0,0,0,.18); }
-    a span { font-size: 2rem; }
+    a img { width: 48px; height: 48px; }
     .aluna { background: #7a5cc0; }
     .prof { background: #2c3b6e; }
   </style>
@@ -23,8 +24,8 @@
   <main>
     <img src="app-aluna/icons/clau.svg" alt="Clau, a corujinha">
     <h1>Estude com a Clau</h1>
-    <a class="aluna" href="app-aluna/"><span>🎒</span>Sou aluna</a>
-    <a class="prof" href="painel-professor/"><span>👨‍🏫</span>Sou professor</a>
+    <a class="aluna" href="app-aluna/"><img src="app-aluna/img/icones/mochila.webp" alt="">Sou aluna</a>
+    <a class="prof" href="painel-professor/"><img src="app-aluna/img/icones/questoes.svg" alt="">Sou professor</a>
   </main>
 </body>
 </html>

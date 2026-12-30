@@ -10,7 +10,8 @@ import { montarMemoria, formamPar, registrarMemoria } from '../motor/memoria.js'
 import { paresAnimais } from '../motor/jogos.js';
 import { criarSorteio } from '../motor/sorteio.js';
 import { marcarMissao } from '../motor/missao.js';
-import { somAcerto, somErro, somFesta } from '../sons.js';
+import { somAcerto, somErro } from '../sons.js';
+import { festejar } from '../festa.js';
 
 const ANIMAIS = { id: 'animais', titulo: 'Animais e seus grupos', materia: 'ciencias', precisa: ['ci-vertebrados', 'ci-invertebrados'] };
 
@@ -53,7 +54,7 @@ export async function telaMemoria(app, param) {
     marcarMissao(app.estado, hoje(), 'jogo');
     app.salvar();
     app.conferirMedalhas();
-    somFesta();
+    festejar();
     app.tela.querySelector('.memoria').insertAdjacentHTML('beforeend', `<div class="resultado">
       ${clauFala(`<strong>Achou todos os pares em ${jogadas} jogadas!</strong>${bateu ? ' Recorde! 🏆' : ''}`, bateu ? 'surpresa' : 'festa', 90)}
       <div class="acoes-final"><a class="btn grande" href="#memoria/${param}" data-nova>🔄 Jogar de novo</a>

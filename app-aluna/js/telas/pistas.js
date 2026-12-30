@@ -28,7 +28,7 @@ export function telaPistas(app, tipo = '') {
         const certa = item.opcoes[Number(b.dataset.i)] === item.resposta;
         area.querySelectorAll('.pistas-opcoes .opcao').forEach((x) => {
           x.disabled = true;
-          if (x.textContent === item.resposta) x.classList.add('certa');
+          if (item.opcoes[Number(x.dataset.i)] === item.resposta) x.classList.add('certa');
         });
         if (!certa) b.classList.add('errada');
         area.querySelector('.mais-pista')?.remove();

@@ -1,0 +1,49 @@
+/* Jogos que vieram do Ler e Brincar (30/12): material dourado, reta numérica, leia o gráfico, pontuação e escrever certo. */
+.opcoes-jogo { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 1rem 0; }
+.opcoes-jogo .opcao { text-align: center; font-weight: 800; font-size: 1.1rem; margin: 0; }
+.opcoes-jogo.lado-a-lado { grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
+.opcoes-jogo.lado-a-lado .opcao { font-size: 1.4rem; }
+.pergunta-jogo small { display: block; font-size: .9rem; color: var(--suave); }
+
+/* Material dourado */
+.dou-mesa { display: grid; grid-template-columns: repeat(var(--colunas), minmax(0, 1fr)); gap: .4rem; }
+.dou-coluna { display: flex; flex-direction: column; align-items: center; gap: .35rem; min-width: 0; padding: .5rem 1px; border-radius: 14px; background: var(--papel); box-shadow: var(--sombra); }
+.dou-ordem { font-size: .78rem; font-weight: 800; color: var(--suave); }
+.dou-pecas { display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-end; gap: 3px; min-height: 150px; flex: 1; }
+.dou-conta { font-size: 1.2rem; }
+.dou-botoes { display: flex; gap: .25rem; }
+.dou-botoes .btn { min-width: 0; min-height: 40px; width: 38px; padding: 0; font-size: 1.4rem; line-height: 1; }
+.dou-pronto { margin-top: 1rem; }
+.dou-peca { --l: color-mix(in srgb, var(--dourado-linha) 55%, transparent) 1px, transparent 1px; display: block; box-sizing: content-box;
+  background-color: var(--dourado); border: 1.5px solid var(--dourado-linha); border-radius: 3px; }
+/* 10 riscos em cada barra e 10 × 10 quadradinhos em cada placa, como no material de verdade. */
+.dou-u { width: 8px; height: 8px; }
+.dou-d { width: 8px; height: 50px; background-image: linear-gradient(var(--l)); background-size: 100% 5px; }
+.dou-c, .dou-m { width: 30px; height: 30px; background-image: linear-gradient(var(--l)), linear-gradient(90deg, var(--l)); background-size: 3px 3px; }
+.dou-m { margin: 6px 5px 0 0; border-radius: 1px;
+  box-shadow: 1px -1px 0 var(--dourado-lado), 2px -2px 0 var(--dourado-lado), 3px -3px 0 var(--dourado-lado), 4px -4px 0 var(--dourado-lado), 5px -5px 0 var(--dourado-linha); }
+
+/* Reta numérica */
+.reta-area { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: .5rem .8rem .8rem; }
+.reta-ceu { position: relative; height: 54px; }
+.reta-sapo { position: absolute; bottom: 0; font-size: 1.9rem; line-height: 1; transform: translateX(-50%); transition: left .7s cubic-bezier(.34, 1.3, .64, 1); }
+.reta-linha { display: grid; grid-template-columns: repeat(var(--marcas), minmax(0, 1fr)); border-top: 4px solid var(--texto); }
+.reta-ponto { display: flex; flex-direction: column; align-items: center; min-width: 0; min-height: 62px; padding: 0; border: 0; background: none; color: var(--texto); font: inherit; border-radius: 0 0 10px 10px; }
+button.reta-ponto { cursor: pointer; }
+.reta-risco { width: 3px; height: 16px; background: var(--texto); border-radius: 0 0 2px 2px; }
+.reta-numero { margin-top: 4px; font-weight: 800; font-size: .85rem; white-space: nowrap; padding: 1px 4px; border-radius: 8px; }
+.reta-ponto.certa .reta-numero { background: var(--ok); color: var(--papel); }
+.reta-ponto.errada .reta-numero { background: var(--erro); color: var(--papel); }
+.reta-fracao { display: inline-grid; text-align: center; line-height: 1.1; }
+.reta-fracao b + b { border-top: 2px solid currentColor; }
+
+/* Pontuação e escrever certo */
+.opcoes-jogo .sinal { display: block; font-size: 1.9rem; line-height: 1.1; }
+.opcoes-jogo .sinal + small { font-size: .9rem; }
+.frase-lacuna, .palavra-lacuna { text-align: center; background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: 1rem; margin: .8rem 0; font-weight: 700; }
+.frase-lacuna { font-size: 1.25rem; line-height: 1.6; }
+.palavra-lacuna { font-size: 2.1rem; line-height: 1.4; overflow-wrap: anywhere; }
+.palavra-lacuna.frase { font-size: 1.35rem; }
+.lacuna-jogo { display: inline-block; min-width: 1.6em; margin: 0 .1em; border-bottom: 4px solid var(--cor); color: var(--cor); text-align: center; line-height: 1.2; }
+.lacuna-jogo.cheia { min-width: 0; margin: 0; color: var(--ok); border-color: var(--ok); }
+.figura-palavra { text-align: center; font-size: 4rem; line-height: 1; margin: .6rem 0 0; }

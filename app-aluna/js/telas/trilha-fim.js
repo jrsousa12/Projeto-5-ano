@@ -5,14 +5,14 @@ import { clauFala } from '../clau.js';
 import { cabecalho } from '../comum.js';
 import { nomeDescritor } from '../motor/fichas-diagnostico.js';
 import { PASSOS, terminarPasso } from '../motor/trilha.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 
 export function mostrarPasso(app, rodada, item, passos, cor) {
   const total = rodada.itens.length;
   const r = terminarPasso(item, rodada.passo, passos, { acertos: rodada.acertos, total, ids: rodada.itens.map((x) => x.id) }, hoje());
   app.salvar();
   const novas = app.conferirMedalhas(false);
-  if (r.passou) somFesta();
+  if (r.passou) festejar();
   const textos = {
     passo: ['Passo vencido! Bora para o próximo?', `${PASSOS[item.passo].icone} Próximo passo: ${PASSOS[item.passo].nome}`],
     esperar: [`Você completou os passos! Volto em ${dataBonita(item.lembrar)} para ver se você ainda lembra.`, ''],

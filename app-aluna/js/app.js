@@ -41,6 +41,12 @@ import { telaPalavraEscondida } from './telas/palavra-escondida.js';
 import { telaMercadinho } from './telas/mercadinho.js';
 import { telaMedidas } from './telas/medidas.js';
 import { telaPassoAPasso } from './telas/passo-a-passo.js';
+import { telaDourado } from './telas/dourado.js';
+import { telaReta } from './telas/reta.js';
+import { telaLeiaGrafico } from './telas/leia-grafico.js';
+import { telaPontuacao } from './telas/pontuacao.js';
+import { telaEscrita } from './telas/escrita.js';
+import { telaJornada } from './telas/jornada.js';
 import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
 import { receberCalendario } from './motor/calendario.js';
 import { receberTarefa } from './motor/tarefas.js';
@@ -52,6 +58,8 @@ import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
 import { registrarSW, avisarConexao } from './pwa.js';
 import { iniciarFaixaInstalar } from './faixa-instalar.js';
+import { ligarIcones } from './icones.js';
+import { ligarAvisoErro } from './aviso-erro.js';
 
 const ROTAS = {
   inicio: telaInicio,
@@ -91,11 +99,20 @@ const ROTAS = {
   mercadinho: telaMercadinho,
   medidas: telaMedidas,
   passoapasso: telaPassoAPasso,
+  dourado: telaDourado,
+  reta: telaReta,
+  grafico: telaLeiaGrafico,
+  pontuacao: telaPontuacao,
+  escrita: telaEscrita,
+  jornada: telaJornada,
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,
   calendario: telaCalendario,
 };
+
+ligarAvisoErro();
+ligarIcones();
 
 const app = {
   estado: carregar(),

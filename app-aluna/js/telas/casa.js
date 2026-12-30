@@ -6,7 +6,7 @@ import { clauFala } from '../clau.js';
 import { materia, disponivel, listaAtividades } from '../conteudo.js';
 import { cabecalho, construindo, toast } from '../comum.js';
 import { atividadesDaMateria, alternarCasa } from '../motor/casa.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 
 function cartao(x, feita) {
   return `<article class="cartao atividade ${feita ? 'feita' : ''}">
@@ -33,7 +33,7 @@ export function telaCasa(app, mid) {
     app.tela.querySelectorAll('[data-fiz]').forEach((b) => b.addEventListener('click', () => {
       const marcou = alternarCasa(app.estado, b.dataset.fiz, hoje());
       app.salvar();
-      if (marcou) { somFesta(); toast('🏠 Muito bem! O professor vai ver no seu relatório.'); }
+      if (marcou) { festejar(); toast('🏠 Muito bem! O professor vai ver no seu relatório.'); }
       desenhar();
     }));
   };

@@ -44,7 +44,7 @@ function gerarSw(pastaSw, prefixo, fontes, conferir) {
 export function gerarOffline(conferir = false) {
   const aluna = gerarSw(APP, 'clau-aluna-', [APP], conferir);
   // O painel usa js, css, ícones e conteúdo do app da aluna (não a página nem o manifesto dela).
-  const painel = gerarSw(PAINEL, 'clau-painel-', [PAINEL, ...['js', 'css', 'icons', 'conteudo', 'img'].map((p) => join(APP, p))], conferir);
+  const painel = gerarSw(PAINEL, 'clau-painel-', [PAINEL, ...['js', 'css', 'icons', 'conteudo', 'img', 'fontes'].map((p) => join(APP, p))], conferir);
   return { ok: aluna.ok && painel.ok, total: aluna.total, painel: painel.total, versao: aluna.versao };
 }
 

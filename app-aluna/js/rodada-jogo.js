@@ -7,7 +7,9 @@ import { clau, clauFala } from './clau.js';
 import { cabecalho, barra } from './comum.js';
 import { registrarRecorde } from './motor/jogos.js';
 import { marcarMissao } from './motor/missao.js';
+import { elogio } from './motor/clau-falas.js';
 import { somAcerto, somErro, somFesta } from './sons.js';
+import { festejar } from './festa.js';
 
 const num = (n) => String(n).replace('.', ',');
 
@@ -20,7 +22,7 @@ export function jogoPorRodadas(app, { id, titulo, cor, voltar, instrucao, itens,
     marcarMissao(app.estado, hoje(), 'jogo');
     app.salvar();
     app.conferirMedalhas();
-    somFesta();
+    if (pontos >= itens.length * 0.7) festejar(); else somFesta();
     app.tela.innerHTML = `${cabecalho(titulo, voltar, cor)}
       <section class="resultado jogo-rodadas" style="--cor:${cor}">
         ${clauFala(`<strong>Você acertou ${num(pontos)} de ${itens.length}!</strong>${bateu && pontos ? ' Recorde novo! 🏆' : ''}`, pontos >= itens.length * 0.7 ? 'festa' : 'incentivando', 110)}
@@ -47,7 +49,7 @@ export function jogoPorRodadas(app, { id, titulo, cor, voltar, instrucao, itens,
       i++;
       const el = app.tela.querySelector('.retorno');
       el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
-        <div class="retorno-clau">${clau(certa ? 'feliz' : 'pensando', 56)}<strong>${certa ? 'Isso mesmo!' : 'Quase! Olhe a resposta:'}</strong></div>
+        <div class="retorno-clau">${clau(certa ? 'feliz' : 'pensando', 56)}<strong>${certa ? elogio() : 'Quase! Olhe a resposta:'}</strong></div>
         ${explicacao ? `<p class="explica-jogo"><span>${explicacao}</span></p>` : ''}
         <button class="btn grande proxima" type="button">${i >= itens.length ? 'Ver resultado 🏁' : 'Próxima →'}</button></div>`;
       el.querySelector('.proxima').addEventListener('click', () => { rodada(); window.scrollTo({ top: 0 }); });

@@ -15,6 +15,9 @@ import { toast } from '../../app-aluna/js/comum.js';
 import { esc } from '../../app-aluna/js/util/html.js';
 import { registrarSW } from '../../app-aluna/js/pwa.js';
 import { iniciarFaixaInstalar } from '../../app-aluna/js/faixa-instalar.js';
+import { ligarIcones } from '../../app-aluna/js/icones.js';
+
+ligarIcones();
 
 const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calendario: telaCalendario, exercicios: telaExercicios, questoes: telaQuestoes };
 const PENDENTE = 'clau-painel-relatorio';

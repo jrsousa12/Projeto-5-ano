@@ -34,7 +34,7 @@
 .grade-memoria { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin-top: .8rem; }
 .carta { min-height: 96px; border: 0; border-radius: 14px; background: var(--cor); color: transparent; font: inherit; font-size: .78rem; line-height: 1.2;
   padding: .4rem; cursor: pointer; box-shadow: var(--sombra); overflow: hidden; }
-.carta::before { content: '🦉'; font-size: 1.8rem; color: #fff; }
+.carta::before { content: ''; display: block; height: 52px; background: url(../icons/clau.svg) center / contain no-repeat; }
 .carta span { display: none; }
 .carta.aberta, .carta.achada { background: var(--papel); color: var(--texto); border: 3px solid var(--cor); }
 .carta.aberta::before, .carta.achada::before { content: none; }

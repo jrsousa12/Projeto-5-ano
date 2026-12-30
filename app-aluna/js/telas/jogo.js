@@ -12,7 +12,8 @@ import { criarSorteio } from '../motor/sorteio.js';
 import { marcarMissao } from '../motor/missao.js';
 import { montarDesafio, lerModo } from '../motor/desafio.js';
 import { registrarResposta } from '../motor/revisao.js';
-import { somAcerto, somErro, somFesta } from '../sons.js';
+import { somAcerto, somErro } from '../sons.js';
+import { festejar } from '../festa.js';
 import { embaralhar } from '../util/sorteio.js';
 
 export async function telaJogo(app, id = '') {
@@ -84,7 +85,7 @@ export async function telaJogo(app, id = '') {
     marcarMissao(app.estado, hoje(), 'jogo');
     app.salvar();
     app.conferirMedalhas();
-    if (bateu) somFesta();
+    if (bateu) festejar();
     app.tela.innerHTML = `${cabecalho(`${j.icone} ${j.titulo}`, voltar, cor)}
       <section class="resultado" style="--cor:${cor}">
         ${clauFala(bateu ? '<strong>Recorde novo!</strong> 🏆' : '<strong>Tempo esgotado!</strong> Bora tentar bater o recorde?', bateu ? 'surpresa' : 'feliz', 110)}

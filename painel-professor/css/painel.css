@@ -67,3 +67,6 @@
 .lista-questoes li small { color: var(--suave); }
 .lista-questoes li.escondida { opacity: .55; text-decoration: line-through; }
 .lista-questoes .acoes-linha { margin: .3rem 0 0; }
+
+/* Resumo da semana para a família (js/resumo-semana.js) */
+.resumo-semana { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: .8rem 1rem; }

@@ -2,6 +2,8 @@
 
 - **Catálogo de recursos** (jogos, telas e motores de cada lote, com rota, arquivos, fichas "calibrar aqui" e testes): `app-aluna/RECURSOS.md`. Ler **só o item** da tarefa (`grep -n "#rota" app-aluna/RECURSOS.md`).
 - **Recurso novo**: tela no molde `rodada-jogo.js` (jogo por rodadas); a tela escreve em `app.tela.innerHTML` (`app` não é elemento); botão na matéria por `extras-materia.js` (`precisa: []` = sempre); CSS em arquivo próprio ligado no `index.html`; teste `tests/<id>.test.js` + `tests/<id>.mjs` no `mapa-testes.json` e no `preparar.js`; uma linha nova no `RECURSOS.md`.
+- **Ícones** (30/12): escrever o **emoji** no texto; `js/icones.js` troca pelo desenho de `img/icones/` antes de pintar a tela (mapa emoji → arquivo em `js/icones-mapa.js`, **calibrar aqui**; emoji sem desenho continua emoji). Não troca em `svg`, caixas de texto, listas e `[data-emoji]`. Em teste, o emoji está no `alt` (não no `innerText`): procurar pelo nome do botão ou pelo texto sem emoji. Letras Nunito e Baloo 2 em `fontes/`.
+- **Festa**: `festejar()` (`js/festa.js`) = som + confete. Opções de jogo por rodadas: `js/opcoes-jogo.js`.
 - **Dados para calibrar** ficam em fichas (`motor/fichas-*.js` etc.), nunca no motor. Caixa de pergunta: `js/dialogo.js` (nunca `confirm()`). Arrastar: `js/arrastar.js`.
 - **Rotas**: `js/app.js`. Uma tela por arquivo em `js/telas/`.
 - **Questões**: um tipo por arquivo em `js/questoes/`; resposta certa só pela regra única `corrigir.js`.

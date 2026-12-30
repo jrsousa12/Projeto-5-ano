@@ -7,7 +7,7 @@ import { materiaDoAssunto } from '../conteudo.js';
 import { assuntosDaProva } from '../grupos.js';
 import { materiaConcluida } from '../motor/colorir.js';
 import { registrarRodada } from '../motor/estrelas.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 import { marcarVespera } from '../motor/vespera.js';
 
 export function mostrarResultado(app, rodada, cor) {
@@ -26,7 +26,7 @@ export function mostrarResultado(app, rodada, cor) {
   const exp = novas.length ? 'medalha' : fracao >= 0.7 ? 'festa' : fracao >= 0.5 ? 'feliz' : 'pensando';
   const frase = fracao >= 0.9 ? 'Incrível! Você está craque nisso!' : fracao >= 0.7 ? 'Muito bem! Está quase lá!'
     : fracao >= 0.5 ? 'Bom trabalho! Mais um treino e você domina.' : 'Vamos rever a lição e tentar de novo? Eu te ajudo!';
-  if (fracao >= 0.7) somFesta();
+  if (fracao >= 0.7) festejar();
 
   app.tela.innerHTML = `${cabecalho('Resultado', '#inicio', cor)}
     <section class="resultado" style="--cor:${cor}">

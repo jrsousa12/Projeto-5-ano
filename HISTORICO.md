@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: e734943 -->
+<!-- ultimo-commit: 5f222bd -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -62,6 +62,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `c081123` Painel: tabela Assuntos cabe no celular; Matemática: 7 assuntos do Saeb só com texto e pedidos de D8, D9, D11 e D20
 - 🔧 Painel: tabela Assuntos com folga para letras mais largas (falhava na conferência do GitHub)
 - 📦 `e734943` Fila do Gemini no repositório: 7 pacotes prontos (lotes 19 a 23 e mais questões)
+- 🔧 Análise do Ler e Brincar e o que veio de lá (funcionalidades.md): 218 desenhos no lugar dos emojis, letras do app, 5 jogos (Material dourado, Reta numérica, Leia o gráfico, Qual é o sinal?, Escrever certo), Minha jornada, semana com foguinhos, confete, aviso de erro, tela cheia e resumo da semana no painel
+- 📦 `5f222bd` Painel: tabela Assuntos com folga para letras mais largas
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

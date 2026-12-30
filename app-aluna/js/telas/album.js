@@ -21,7 +21,7 @@ export function telaAlbum(app) {
       <span class="frente">${f.img ? `<img src="img/ciencias/${f.img}.webp" alt="" loading="lazy" decoding="async">` : `<span class="emoji">${f.emoji}</span>`}<strong>${esc(f.nome)}</strong></span>
       <span class="verso"><strong>${esc(f.nome)}</strong><small>${esc(f.grupo)} · ${vert}</small><span>${esc(f.fato)}</span></span></button>`;
   }).join('');
-  app.tela.innerHTML = `${cabecalho('📒 Álbum dos animais', '#materia/ciencias', cor)}
+  app.tela.innerHTML = `${cabecalho('📔 Álbum dos animais', '#materia/ciencias', cor)}
     <section class="album" style="--cor:${cor}">
       ${clauFala(fala, tem === FIGURINHAS.length ? 'festa' : 'feliz', 72)}
       ${barra(tem / FIGURINHAS.length)}

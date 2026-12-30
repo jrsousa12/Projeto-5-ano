@@ -9,7 +9,8 @@ import { cabecalho, barra } from '../comum.js';
 import { cartoesDoAssunto, montarBaralho, registrarCartao, contarSabidos } from '../motor/cartoes.js';
 import { marcarMissao } from '../motor/missao.js';
 import { botaoOuvir, calar } from '../voz.js';
-import { somAcerto, somFesta } from '../sons.js';
+import { somAcerto } from '../sons.js';
+import { festejar } from '../festa.js';
 
 // Assuntos do baralho: o próprio assunto ou os assuntos liberados da matéria.
 function alvoDe(param) {
@@ -35,7 +36,7 @@ export async function telaCartoes(app, param) {
     marcarMissao(app.estado, hoje(), 'cartoes');
     app.salvar();
     app.conferirMedalhas();
-    somFesta();
+    festejar();
     const total = contarSabidos(todos, app.estado);
     app.tela.innerHTML = `${cabecalho('🃏 Cartões', alvo.voltar, cor)}
       <section class="resultado" style="--cor:${cor}">

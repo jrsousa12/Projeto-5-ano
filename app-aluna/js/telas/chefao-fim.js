@@ -9,7 +9,7 @@ import { chefaoDe } from '../motor/fichas-chefao.js';
 import { resumoPorAssunto } from '../motor/simulado.js';
 import { marcarVespera, emVespera } from '../motor/vespera.js';
 import { marcarMissao } from '../motor/missao.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 
 const tituloDe = (aid) => materiaDoAssunto(aid)?.assuntos.find((a) => a.id === aid)?.titulo || aid;
 
@@ -24,7 +24,7 @@ export function mostrarFimChefao(app, rodada, cor) {
   marcarMissao(app.estado, hoje(), 'jogo');
   app.salvar();
   const novas = app.conferirMedalhas(false);
-  if (r.venceu) somFesta();
+  if (r.venceu) festejar();
 
   const c = chefaoDe(mid);
   const fala = r.venceu

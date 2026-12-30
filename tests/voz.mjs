@@ -48,7 +48,7 @@ try {
   for (let k = 1; k < total; k++) await p.evaluate(() => window.__proxima());
   const ditas = await p.evaluate(() => window.__ditas);
   conferir(ditas.length === total && new Set(ditas).size === total, 'continua da frase em que parou (sem repetir nem pular)');
-  conferir((await btn.innerText()) === '🔊', 'volta a 🔊 ao terminar');
+  conferir((await btn.locator('img').getAttribute('alt')) === '🔊', 'volta a 🔊 ao terminar');
 
   await btn.click();
   await p.getByRole('button', { name: 'Próximo →' }).click();

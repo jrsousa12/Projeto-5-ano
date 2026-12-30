@@ -7,7 +7,7 @@ import { materia, assunto } from '../conteudo.js';
 import { assuntosMarcados } from '../grupos.js';
 import { cabecalho, barra } from '../comum.js';
 import { PASSOS_VESPERA, situacaoVespera, marcarVespera } from '../motor/vespera.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 
 const ROTA_PASSO = { resumao: 'resumao', relampago: 'relampago', simulado: 'simuladocurto', chefao: 'chefao' };
 
@@ -21,7 +21,7 @@ export function telaVespera(app, mid) {
   const fala = s.pronto
     ? `<strong>Plano completo!</strong> Você está prontíssima para ${esc(m.nome)}. Agora descanse, durma cedo e confie em você! 🌙`
     : `${quando}. Vamos revisar em <strong>${s.total} passos</strong>, um de cada vez. Eu te guio! 🦉`;
-  if (s.pronto) somFesta();
+  if (s.pronto) festejar();
   const passos = PASSOS_VESPERA.map((p, i) => {
     const feito = s.passos[p.id];
     const agora = s.proximo === p.id;

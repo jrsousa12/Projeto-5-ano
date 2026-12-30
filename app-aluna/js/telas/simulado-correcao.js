@@ -6,7 +6,7 @@ import { materiaDoAssunto } from '../conteudo.js';
 import { cabecalho } from '../comum.js';
 import { enunciado, respostaCertaHtml, explicacaoHtml } from '../questoes/montar.js';
 import { resumoPorAssunto } from '../motor/simulado.js';
-import { somFesta } from '../sons.js';
+import { festejar } from '../festa.js';
 import { caixaReveja } from '../reveja-botao.js';
 import { marcarVespera } from '../motor/vespera.js';
 
@@ -31,7 +31,7 @@ export async function mostrarCorrecao(app, rodada, mapa, cor) {
   if (rodada.curto) marcarVespera(app.estado, rodada.mid, hoje(), 'simulado');
   app.salvar();
   const novas = app.conferirMedalhas(false);
-  if (fracao >= 0.7) somFesta();
+  if (fracao >= 0.7) festejar();
 
   const frase = fracao >= 0.9 ? 'Nota de campeã! Você está prontíssima!' : fracao >= 0.7 ? 'Muito bem! Falta só um pouquinho.'
     : fracao >= 0.5 ? 'Bom começo! Veja abaixo o que rever.' : 'Calma, é só um treino! Vamos rever juntas o que errou.';

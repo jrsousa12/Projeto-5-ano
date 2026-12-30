@@ -119,3 +119,10 @@ Projetos: **CC** = Conta Comigo (Sophie) · **9A** = Matemática 9º ano · **8A
 | Varredura do código (segredos, links, espaços) | CC, LB | 1 | |
 | Motor de item único (ver/alterar uma questão) | LB, FIS | quando precisar | |
 | Desenhos vetorizados de imagens do Gemini | LB | Depois | |
+
+## Análise do Ler e Brincar (30/12/2026)
+
+- **Veio** (adaptado ao 5º ano): 218 dos 226 desenhos (ícones e figuras), letras Nunito e Baloo 2, Material dourado, Reta numérica, Leia o gráfico, Qual é o sinal?, Escrever certo, Minha jornada, semana com foguinhos, confete, elogios sem repetir, certa em lugar equilibrado, aviso de erro, tela cheia e resumo da semana para a família.
+- **Já tínhamos igual ou melhor**: memória, mercadinho, monte a palavra, ordem dos fatos, trem, régua e relógio (Laboratório de medidas), colorir, missão do dia, caderno de erros, álbum, backup, voz, tema escuro e visual da mascote.
+- **Não serve para o 5º ano**: som e figura, rimas, letra que falta, par ou ímpar, sílabas, montar frase simples, capivara e a base em Vue/Dexie.
+- **Depende do dono**: as 1901 questões de 2º e 3º ano (49 assuntos) para a trilha de reforço de quem está atrasado. Faltam o "porquê" de cada errada e os textos de estudo (seria trabalho para o Gemini) e a aprovação. Também as histórias para leitura (nível de 2º/3º ano).

@@ -46,6 +46,8 @@ try {
   conferir((await prof.locator('.topo h1').innerText()).includes('Bia'), 'relatório da Bia aberto depois de criar o PIN');
   conferir(await prof.locator('.avisos li', { hasText: 'EF03CI06' }).count() === 1, 'ponto de atenção da habilidade fraca');
   conferir(await prof.locator('.avisos li', { hasText: 'caderno de erros' }).count() === 1, 'ponto de atenção do caderno de erros');
+  const semana = await prof.locator('.resumo-semana').innerText();
+  conferir(semana.includes('semana de Bia') && await prof.locator('#copiar-semana').count() === 1, 'painel mostra o resumo da semana para a família');
   const linha = (t) => prof.locator('.recomposicao tbody tr', { hasText: t }).innerText();
   const [d1, d3, d26] = [await linha('Achar informações'), await linha('sentido das palavras'), await linha('Porcentagem')];
   conferir(d1.includes('Errou as duas') && d1.includes('Avançou') && d1.includes('Concluída em 28/12'), 'recomposição: descritor que avançou e concluiu a trilha');

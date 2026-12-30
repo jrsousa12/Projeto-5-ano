@@ -16,6 +16,7 @@ import { cartaoCalendario } from './calendario.js';
 import { cartaoMissao } from '../missao-cartao.js';
 import { situacaoVespera } from '../motor/vespera.js';
 import { curiosidadeDoDia } from '../motor/curiosidade.js';
+import { cartaoJornada } from '../semana-cartao.js';
 
 // Curiosidade do dia (fato da próxima prova): carrega depois, sem atrasar a tela.
 async function mostrarCuriosidade(el) {
@@ -120,6 +121,7 @@ export function telaInicio(app) {
     ${conviteTrilha(e)}
     ${convitePartida(e)}
     ${cartaoMissao(e)}
+    ${cartaoJornada(e, hoje())}
     <h2 class="titulo-secao">Matérias</h2>
     <div class="grade-materias">${cartoes}</div>
     ${assuntosDaProva('geral').length ? `<a class="cartao simulado-geral" href="#simulado/geral">📝 <strong>Simulado geral</strong><br>
