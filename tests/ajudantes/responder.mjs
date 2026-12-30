@@ -17,7 +17,7 @@ export function questoesDaMateria(mid) {
 export const questaoDaRodada = (mapa, r, id) => mapa.get(id) || questoesSorteadas(id.replace(/-qs-.*$/, ''), { semente: r.semente }).find((q) => q.id === id);
 
 // Texto exato da opção (sem os ** do negrito; escapa parênteses, ponto de interrogação etc.).
-const exato = (t) => new RegExp(`^${semMarcas(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
+export const exato = (t) => new RegExp(`^${semMarcas(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`);
 
 export async function responder(p, q, certo) {
   const area = p.locator('.area-resposta');

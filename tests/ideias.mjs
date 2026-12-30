@@ -11,6 +11,7 @@ import { RODADAS_ESCONDIDA, posicao } from '../app-aluna/js/motor/palavra-escond
 import { RODADAS_QUEM_E } from '../app-aluna/js/motor/quem-e.js';
 import { QUEM_E } from '../app-aluna/js/motor/fichas-quem-e.js';
 import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
+import { exato } from './ajudantes/responder.mjs';
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
@@ -42,7 +43,7 @@ try {
         conferir(await p.locator('.pistas li').count() === 3 && await p.locator('.mais-pista').count() === 0, `${tipo}: 3 pistas no máximo`);
         await foto(p, `pistas-${tipo}`);
       }
-      const alvo = r === 1 ? p.locator('.pistas-opcoes .opcao', { hasNotText: certa }).first() : p.getByRole('button', { name: certa, exact: true });
+      const alvo = r === 1 ? p.locator('.pistas-opcoes .opcao', { hasNotText: exato(certa) }).first() : p.getByRole('button', { name: certa, exact: true });
       await alvo.click();
       if (r === 1) conferir(await p.locator('.pistas-opcoes .opcao.certa').innerText() === certa, `${tipo}: no erro, a certa aparece marcada`);
       await p.locator('.retorno .proxima').click();
@@ -61,7 +62,7 @@ try {
     const soltos = await p.locator('.questao-ordem .opcao').allInnerTexts();
     const certa = tipo === 'fracoes' ? [...soltos].sort((a, b) => valor(a) - valor(b))
       : (tipo === 'fatos' ? FATOS.map((f) => f.itens) : CADEIAS).find((l) => l.length === soltos.length && l.every((x) => soltos.includes(x)));
-    for (const t of certa) await p.locator('.questao-ordem .opcao', { hasText: t }).first().click();
+    for (const t of certa) await p.locator('.questao-ordem .opcao', { hasText: exato(t) }).click();
     await foto(p, `ordem-${tipo}`);
     await p.locator('.questao-ordem .conferir').click();
     conferir(await p.locator('.caixa-retorno.ok').count() === 1 && await p.locator('.pontos').innerText() === '1', `${tipo}: ordem certa conta ponto`);

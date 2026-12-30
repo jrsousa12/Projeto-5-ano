@@ -2,12 +2,6 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmy949rsr",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa"
-    },
-    {
       "id": "pmy97dgib",
       "tipo": "planejamento",
       "detalhes": [],

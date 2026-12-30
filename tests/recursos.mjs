@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { semMarcas } from '../app-aluna/js/util/html.js';
 import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
+import { exato } from './ajudantes/responder.mjs';
 
 const HIST = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/historia/hi-constituicao.json', import.meta.url)));
 const PIN = String(1000 + Math.floor(Math.random() * 9000)); // PIN de teste, sorteado (nunca o PIN real)
@@ -40,7 +41,7 @@ try {
   const q = HIST.questoes.find((x) => limpo(x.afirmacao || x.enunciado) === txt);
   conferir(Boolean(q), 'pergunta do desafio vem do conteúdo de História');
   const certa = q.tipo === 'vf' ? (q.resposta ? 'Verdadeiro' : 'Falso') : semMarcas(q.alternativas[0]);
-  await aluna.locator('.jogo-opcoes .opcao', { hasText: certa }).first().click();
+  await aluna.locator('.jogo-opcoes .opcao', { hasText: exato(certa) }).first().click();
   conferir(await aluna.locator('.pontos').innerText() === '1', 'acerto conta ponto');
   await foto(aluna, 'r1-desafio');
   await aluna.clock.runFor(91000);
