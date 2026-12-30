@@ -2,16 +2,22 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20)**
+**Colar no Gemini o roteiros/lotes/lote-12.md (leitura D7 e D8) e enviar a resposta; depois D9/D11, D12/D13 e D14/D15 (o ciclo.js gera os lotes)**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
+2. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
+3. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
+
+## 30/12/2026 — etapa 10.5, item 5 (leitura que falta)
+- 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15), sem conteúdo ainda. Vão ao Gemini de 2 em 2; o `ciclo.js` gera o lote seguinte sozinho.
+- **Conferir com a BNCC original**: os textos de EF15LP01, EF35LP26, EF35LP29, EF05LP04, EF05LP07, EF05LP10, EF05LP15 e EF05LP16 em `habilidades.json` foram escritos sem acesso ao documento (rede bloqueada).
+- **D5 (texto com imagem) e parte da Matemática (D1 a D5, D14, D22, D27, D28) precisam de figura, tabela ou gráfico na questão**: o app ainda não tem isso; exige código e autorização do dono. O resto da Matemática só precisa de texto.
 
 ## 30/12/2026 — etapa 11 (calendário)
 - Dono aprovou: **um calendário só para as duas alunas**; link com o **calendário inteiro** (não um link por prova: corrigir ou apagar ficaria confuso); prazo opcional nas tarefas; pais veem no aparelho da aluna até a etapa 13.

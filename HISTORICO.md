@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: d564eb3 -->
+<!-- ultimo-commit: 49c1361 -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -11,6 +11,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `5867208` Painel: ponto de partida × situação atual × passo da trilha (etapa 10.5, item 4, parte 3)
 - ✅ Resolvido: Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa — Teste ideias.mjs não falha mais por sorteio: ele achava os botões por pedaço do texto ('1/12' casava com '11/12'; 'Tropical' com 'Subtropical'); agora usa o texto exato (ajudante exato). Mesmo conserto no recursos.mjs. O app não tinha defeito
 - 📦 `d564eb3` Calendário de provas, trabalhos e entregas (etapa 11)
+- 📦 `49c1361` Testes: botões achados pelo texto exato (fim da falha por sorteio no ideias.mjs)
+- 🔧 Etapa 10.5, item 5: 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15) e prompt lote-12 (D7 e D8)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

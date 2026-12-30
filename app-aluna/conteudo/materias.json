@@ -144,6 +144,63 @@
           "habilidades": [
             "EF35LP03"
           ]
+        },
+        {
+          "id": "lp-saeb-d7-enredo",
+          "titulo": "Leitura: o problema que move a história",
+          "habilidades": [
+            "EF35LP26",
+            "EF35LP29"
+          ]
+        },
+        {
+          "id": "lp-saeb-d8-causa",
+          "titulo": "Leitura: causa e consequência",
+          "habilidades": [
+            "EF05LP07"
+          ]
+        },
+        {
+          "id": "lp-saeb-d9-finalidade",
+          "titulo": "Leitura: para que serve o texto",
+          "habilidades": [
+            "EF15LP01"
+          ]
+        },
+        {
+          "id": "lp-saeb-d11-fato-opiniao",
+          "titulo": "Leitura: fato ou opinião?",
+          "habilidades": [
+            "EF05LP15"
+          ]
+        },
+        {
+          "id": "lp-saeb-d12-conectivos",
+          "titulo": "Leitura: palavras que ligam as ideias",
+          "habilidades": [
+            "EF05LP07"
+          ]
+        },
+        {
+          "id": "lp-saeb-d13-humor",
+          "titulo": "Leitura: o que tem graça no texto",
+          "habilidades": [
+            "EF05LP10"
+          ]
+        },
+        {
+          "id": "lp-saeb-d14-pontuacao",
+          "titulo": "Leitura: o que a pontuação quer dizer",
+          "habilidades": [
+            "EF05LP04"
+          ]
+        },
+        {
+          "id": "lp-saeb-d15-comparar",
+          "titulo": "Leitura: comparar dois textos",
+          "habilidades": [
+            "EF05LP16"
+          ]
         }
       ]
     },

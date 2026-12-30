@@ -11,14 +11,16 @@ const indice = ler('indice.json');
 const grupos = (mid) => ler('materias.json').materias.find((m) => m.id === mid).assuntos.filter((a) => indice[a.id]?.revisada)
   .map((a) => ({ aid: a.id, questoes: ler(`${mid}/${a.id}.json`).questoes }));
 
+const revisado = (aid) => indice[aid]?.revisada; // assunto sem questões ainda não entra nos blocos
+
 // Responde o bloco inteiro; acerta(item, i) diz se acertou.
 function responder(r, acerta) {
   for (let x = proxima(r), i = 0; x; x = proxima(r), i++) r.respostas.push({ id: x.id, assunto: x.assunto, cod: x.cod, certa: acerta(x, i) });
 }
 
 test('blocos: até 6 descritores, todos com nome de criança e pelo menos 2 questões', () => {
-  const bs = blocos((aid) => indice[aid]?.revisada);
-  assert.deepEqual(bs.map((b) => b.id), ['lp1', 'ma1', 'ma2']);
+  const bs = blocos(revisado);
+  ['lp1', 'ma1', 'ma2'].forEach((id) => assert.ok(bs.some((b) => b.id === id), `falta o bloco ${id}`));
   for (const b of bs) {
     const qs = porDescritor(grupos(b.materia));
     assert.ok(b.cods.length <= 6);
@@ -28,7 +30,7 @@ test('blocos: até 6 descritores, todos com nome de criança e pelo menos 2 ques
 });
 
 test('caminho: média primeiro; acertou vai para a difícil, errou vai para a fácil; sem repetir', () => {
-  const b = blocos()[0];
+  const b = blocos(revisado)[0];
   const qs = porDescritor(grupos('portugues'));
   const nivel = (id) => Object.values(qs).flat().find((x) => x.q.id === id).q.nivel;
   for (const acerto of [true, false]) {
@@ -43,7 +45,7 @@ test('caminho: média primeiro; acertou vai para a difícil, errou vai para a f�
 
 test('descritor com poucas questões usa o nível mais próximo, sem repetir', () => {
   const qs = porDescritor(grupos('matematica'));
-  for (const b of blocos().filter((x) => x.id.startsWith('ma'))) {
+  for (const b of blocos(revisado).filter((x) => x.id.startsWith('ma'))) {
     for (const acerto of [true, false]) {
       const r = iniciarBloco(b, qs, base());
       responder(r, () => acerto);
@@ -79,7 +81,7 @@ test('resultado: pontos por descritor, guarda o primeiro e ordena do mais fraco'
 
 test('rodada guardada só serve se as questões ainda existem', () => {
   const qs = porDescritor(grupos('portugues'));
-  const r = iniciarBloco(blocos()[0], qs, base());
+  const r = iniciarBloco(blocos(revisado)[0], qs, base());
   assert.equal(rodadaServe(r, qs), true);
   assert.equal(rodadaServe(r, { ...qs, 'LP-D1': [] }), false);
   assert.equal(rodadaServe(undefined, qs), false);

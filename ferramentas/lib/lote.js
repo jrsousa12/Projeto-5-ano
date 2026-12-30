@@ -8,8 +8,10 @@ const LOTES = join(RAIZ, 'roteiros', 'lotes');
 const trecho = (t, de, ate) => t.slice(t.indexOf(de), ate ? t.indexOf(ate) : undefined);
 
 // Os próximos `n` assuntos de materias.json que ainda não têm conteúdo.
+// Leitura do Saeb vai de 2 em 2: cada questão leva um texto, e a resposta do Gemini fica longa.
 export function proximosSemConteudo(n = 3) {
-  return materias().flatMap((m) => m.assuntos.map((a) => a.id)).filter((id) => !acharAssunto(id)).slice(0, n);
+  return materias().flatMap((m) => m.assuntos.map((a) => a.id)).filter((id) => !acharAssunto(id))
+    .slice(0, n).filter((id, i, l) => i < 2 || !l.some((x) => x.startsWith('lp-saeb-')));
 }
 
 function montarLote(ids, montarPrompt) {
