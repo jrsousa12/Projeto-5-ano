@@ -2,16 +2,17 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Colar no Gemini o roteiros/lotes/lote-15.md (leitura D14 e D15) e enviar a resposta; depois os assuntos com figura (o ciclo.js gera os lotes)**
-- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+**Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d14-pontuacao, lp-saeb-d15-comparar → `node ferramentas/aprovar.js <id>`**
+- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-3. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-4. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-5. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
-6. Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5) — modelo **Opus**
-7. Leitura D4 e D6 (já no app): a alternativa certa é a mais curta em 16 de 16 questões; reescrever com o corrigir.js (D3: 10 de 16) — modelo **Opus**
+2. Colar no Gemini o roteiros/lotes/lote-15.md (leitura D14 e D15) e enviar a resposta; depois os assuntos com figura (o ciclo.js gera os lotes) — modelo **Opus**
+3. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
+4. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
+5. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
+6. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
+7. Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5) — modelo **Opus**
+8. Leitura D4 e D6 (já no app): a alternativa certa é a mais curta em 16 de 16 questões; reescrever com o corrigir.js (D3: 10 de 16) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

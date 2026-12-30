@@ -1,0 +1,455 @@
+{
+  "id": "lp-saeb-d14-pontuacao",
+  "materia": "portugues",
+  "titulo": "Leitura: o que a pontuação quer dizer",
+  "habilidades": [
+    "EF05LP04"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos descobrir como cada sinal de pontuação dá voz, emoção e pistas escondidas aos textos!",
+  "objetivos": [
+    "Vou aprender a perceber o que os sinais de pontuação mostram em cada frase.",
+    "Vou aprender a reconhecer quando letras maiúsculas ou repetidas mudam o tom da leitura.",
+    "Vou aprender a usar o contexto do texto para entender por que o autor escolheu cada sinal."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Exclamação e interrogação",
+      "texto": "O ponto de **exclamação** (!) mostra uma emoção forte na frase, como susto, alegria, alívio ou aviso. O ponto de **interrogação** (?) mostra uma pergunta ou uma dúvida. Para acertar o efeito, leia a cena inteira antes do sinal.",
+      "exemplo": "Em 'Que chuva forte!', o sinal mostra espanto. Em 'Você trouxe o guarda-chuva?', ele mostra uma pergunta."
+    },
+    {
+      "titulo": "Reticências e dois-pontos",
+      "texto": "As **reticências** (...) mostram uma pausa na fala, uma ideia que ficou no ar, suspense ou dúvida. Os **dois-pontos** (:) avisam que vai chegar uma explicação, uma lista ou a fala de alguém.",
+      "exemplo": "Em 'A caixa fez um barulho...', as reticências criam suspense. Em 'Na mochila há: caderno, lápis e cola.', os dois-pontos anunciam uma lista."
+    },
+    {
+      "titulo": "Travessão e aspas",
+      "texto": "O **travessão** (—) costuma marcar o começo da fala de um personagem ou destacar um comentário. As **aspas** (\" \") servem para mostrar a fala copiada de alguém, um título, uma expressão de humor ou uma palavra usada em sentido diferente.",
+      "exemplo": "Em '— Vamos ao pátio!', o travessão abre a fala. Em 'O lanche estava \"especial\" hoje', as aspas podem dar um tom de ironia."
+    },
+    {
+      "titulo": "Parênteses, vírgula e ponto e vírgula",
+      "texto": "Os **parênteses** ( ) guardam uma explicação rápida, um detalhe ou uma informação extra dentro da frase. A **vírgula** (,) separa itens, chamados e pausas curtas. O **ponto e vírgula** (;) faz uma pausa maior que a vírgula para organizar partes parecidas de uma lista ou ideia.",
+      "exemplo": "Em 'A gata (toda manchada) dormiu no sofá.', os parênteses explicam como a gata é."
+    },
+    {
+      "titulo": "Letras maiúsculas e letras repetidas",
+      "texto": "Palavras escritas em **LETRAS MAIÚSCULAS** podem indicar grito, raiva, aviso urgente ou destaque. Já as **letras repetidas** alongam o som na leitura, mostrando cansaço, animação, demora ou chamado à distância.",
+      "exemplo": "Em 'ESPERA!', as maiúsculas mostram um grito. Em 'A fila estava looonga.', as letras repetidas reforçam a ideia de demora."
+    }
+  ],
+  "fiqueDeOlho": [
+    "O mesmo sinal pode ter efeitos diferentes conforme a história: reticências podem mostrar suspense, vergonha, tristeza ou pausa para pensar.",
+    "Aspas nem sempre marcam fala: às vezes destacam um apelido, uma gíria, um título de livro ou uma expressão irônica.",
+    "A pergunta da prova pede o sentido daquele sinal naquela frase, e não a regra decorada do caderno."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Reticências",
+      "significado": "Três pontinhos (...) que indicam pausa, dúvida, suspense ou fala interrompida."
+    },
+    {
+      "termo": "Parênteses",
+      "significado": "Sinais ( ) usados para colocar uma explicação ou detalhe extra na frase."
+    },
+    {
+      "termo": "Aspas",
+      "significado": "Sinais (\" \") que destacam uma fala, um título, uma expressão ou um tom diferente."
+    },
+    {
+      "termo": "Dois-pontos",
+      "significado": "Sinal (:) que anuncia uma lista, uma explicação ou o começo de uma fala."
+    },
+    {
+      "termo": "Efeito de sentido",
+      "significado": "É a emoção, intenção ou pausa que o sinal ajuda a mostrar naquela frase."
+    }
+  ],
+  "resumao": [
+    "Leia a frase antes e depois do sinal para descobrir a intenção do autor.",
+    "Exclamação (!) pode mostrar alegria, medo, susto, raiva ou aviso.",
+    "Interrogação (?) marca pergunta direta, dúvida ou surpresa em tom de pergunta.",
+    "Reticências (...) indicam suspense, hesitação, pausa ou continuação no pensamento.",
+    "Dois-pontos (:) anunciam explicação, lista ou fala; travessão (—) inicia a fala do personagem.",
+    "Parênteses ( ) dão informação extra; maiúsculas e letras repetidas mudam o volume ou a duração do som."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d14-pontuacao-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Na hora do recreio, Sofia abriu a lancheira e encontrou um bolo de cenoura que a avó tinha feito escondido.\n— Nossa, que surpresa boa!\nCamila sorriu e pediu um pedacinho.\nSofia partiu o bolo ao meio e as duas comeram conversando perto da quadra.",
+      "enunciado": "No trecho \"Nossa, que surpresa boa!\", o ponto de exclamação mostra",
+      "alternativas": [
+        "alegria com o presente da avó.",
+        "medo do que havia dentro.",
+        "ordem para Camila sentar perto.",
+        "dúvida sobre o sabor."
+      ],
+      "porque": [
+        "O texto diz que Sofia sorriu e dividiu o bolo feito com carinho, sem sinal de medo.",
+        "A exclamação pode marcar ordem em outros textos, mas aqui expressa sentimento bom.",
+        "Não há dúvida sobre o sabor; o ponto de exclamação não faz pergunta nessa cena."
+      ],
+      "explicacao": "A palavra 'surpresa boa' e o sorriso da cena mostram que a exclamação expressa alegria.",
+      "dica": "Observe o sentimento descrito logo antes e logo depois da fala de Sofia."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Aviso da biblioteca escolar\nAtenção, turmas do 5º ano: devolvam os livros de aventura até sexta-feira. Na próxima semana faremos a troca dos títulos das estantes. Quem ainda não terminou a leitura pode renovar o prazo diretamente com a professora Helena.",
+      "enunciado": "No trecho \"Atenção, turmas do 5º ano: devolvam os livros\", os dois-pontos servem para",
+      "alternativas": [
+        "anunciar a instrução que vem depois.",
+        "indicar a fala de um personagem.",
+        "separar os nomes de livros diferentes.",
+        "marcar dúvida sobre a data."
+      ],
+      "porque": [
+        "Dois-pontos podem abrir falas em narrativas, mas neste aviso não há diálogo de personagem.",
+        "Não há lista de títulos de livros logo após o sinal neste trecho do aviso.",
+        "O prazo de sexta-feira é afirmado com clareza; os dois-pontos não indicam dúvida."
+      ],
+      "explicacao": "No aviso, os dois-pontos preparam a leitora para o pedido que vem logo em seguida.",
+      "dica": "Veja que tipo de frase aparece imediatamente depois dos dois-pontos."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Bianca chegou atrasada à aula de natação e procurou o touquinho dentro da mochila.\n— Onde será que eu coloquei a minha touca?\nA professora Júlia apontou para o banco ao lado da porta, e Bianca deu um suspiro aliviado ao encontrá-la.",
+      "enunciado": "No trecho \"Onde será que eu coloquei a minha touca?\", o ponto de interrogação indica",
+      "alternativas": [
+        "uma dúvida de Bianca na busca.",
+        "um aviso para a professora.",
+        "uma ordem dada às colegas de aula.",
+        "alívio ao achar o objeto."
+      ],
+      "porque": [
+        "Ela não está avisando a professora, e sim tentando descobrir onde guardou o acessório.",
+        "O sinal de interrogação nesse diálogo não serve para dar ordem às colegas.",
+        "O alívio acontece só no final, depois que Júlia aponta o banco ao lado da porta."
+      ],
+      "explicacao": "A interrogação mostra que Bianca está fazendo uma pergunta por não saber onde deixou a touca.",
+      "dica": "Repare na expressão 'Onde será' no começo da fala."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Era noite de ventania e a luz do corredor piscou duas vezes.\nPedro segurou a lanterna, chegou perto da porta do quintal e escutou um barulho estranho...\nDo lado de fora, alguma coisa mexeu nas folhas secas. Quando ele abriu a fresta, viu apenas o gato do vizinho.",
+      "enunciado": "No trecho \"escutou um barulho estranho...\", as reticências foram usadas para",
+      "alternativas": [
+        "criar suspense antes da descoberta.",
+        "mostrar que Pedro esqueceu o nome.",
+        "indicar uma lista de barulhos longos.",
+        "marcar risada do menino."
+      ],
+      "porque": [
+        "Pedro não está tentando lembrar um nome; o foco está no som desconhecido no quintal.",
+        "Não há enumeração de vários sons depois dos três pontinhos nessa frase.",
+        "O clima da noite escura mostra tensão, e não uma situação engraçada de risada."
+      ],
+      "explicacao": "As reticências seguram o fôlego da leitura para aumentar o suspense antes de revelar o gato.",
+      "dica": "Pense no sentimento criado quando a leitura para logo antes de abrir a porta."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Bilhete na porta da geladeira:\nClara, fui levar o seu irmão ao dentista.\nDeixei o almoço no forno e a salada na prateleira de cima. Quando terminar a tarefa de matemática, lave as mãos e coma com calma.\nVolto antes das duas horas.\nBeijos, mamãe.",
+      "enunciado": "No trecho \"Quando terminar a tarefa de matemática, lave as mãos\", a vírgula indica",
+      "alternativas": [
+        "uma pausa entre duas ações.",
+        "a entrada de uma fala direta.",
+        "um susto de quem leu o bilhete.",
+        "uma lista de vários doces."
+      ],
+      "porque": [
+        "O travessão e os dois-pontos abrem falas diretas; a vírgula não cumpre esse papel aqui.",
+        "Não há emoção de susto no recado calmo deixado pela mãe de Clara.",
+        "O bilhete menciona almoço e salada antes, mas nessa frase não há lista de doces."
+      ],
+      "explicacao": "A vírgula faz uma pausa curta separando o momento de terminar a tarefa do aviso de lavar as mãos.",
+      "dica": "Leia a frase em voz alta e perceba onde você respira rapidamente."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q06",
+      "tipo": "vf",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Dona Marta abriu a janela da sala logo cedo e olhou para o jardim florido.\n— Que bagunça vocês fizeram aqui!\nAs duas cachorras abanaram o rabo perto do vaso tombado e fingiram que nada de errado tinha acontecido na manhã ensolarada.",
+      "afirmacao": "No trecho \"— Que bagunça vocês fizeram aqui!\", o travessão marca o começo da fala de Dona Marta.",
+      "resposta": true,
+      "explicacao": "Correto. O travessão colocado no início da linha indica que a personagem começou a falar."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q07",
+      "tipo": "vf",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "O tamanduá-bandeira (um animal que vive no cerrado) tem uma língua comprida e pegajosa para capturar formigas e cupins. Ele usa as garras fortes das patas dianteiras para abrir os formigueiros e ajuda a manter o equilíbrio da natureza local.",
+      "afirmacao": "No texto, os parênteses servem para avisar que o tamanduá está fazendo uma pergunta.",
+      "resposta": false,
+      "explicacao": "Falso. Os parênteses trazem uma explicação extra sobre onde o animal vive, e não uma pergunta."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 1,
+      "texto": "Convite de aniversário\nVenha comemorar os 10 anos da Laura!\nVamos ter pula-pula, música animada e brigadeiro de colher. A festa vai acontecer no sábado, no salão do prédio, a partir das quatro horas da tarde. NÃO ESQUEÇA de trazer o seu tênis para brincar bastante.",
+      "enunciado": "No trecho \"NÃO ESQUEÇA de trazer o seu tênis\", as letras maiúsculas foram usadas para",
+      "alternativas": [
+        "destacar um aviso importante.",
+        "mostrar que Laura estava chorando.",
+        "imitar o som de uma música bem baixa.",
+        "tristeza na despedida."
+      ],
+      "porque": [
+        "O convite está em clima animado de festa, sem nenhuma indicação de choro.",
+        "Letras maiúsculas aumentam o destaque da leitura, o oposto de um som baixinho.",
+        "A frase fala em brincar bastante, e não em sentir tristeza ao se despedir."
+      ],
+      "explicacao": "As letras maiúsculas chamam a atenção da convidada para um detalhe que ela precisa lembrar.",
+      "dica": "Pense por que uma palavra aparece bem maior que as outras em um convite."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "A professora pediu que a turma trouxesse frutas para a salada coletiva.\nNo bilhete do quadro, ela escreveu:\n\"Cada dupla deve trazer: uma banana, duas maçãs e cinco morangos.\"\nNa sexta-feira de manhã, a mesa da sala ficou colorida e perfumada.",
+      "enunciado": "No trecho \"Cada dupla deve trazer: uma banana, duas maçãs\", os dois-pontos indicam que vai começar",
+      "alternativas": [
+        "uma lista de itens pedidos.",
+        "a fala de uma aluna da dupla.",
+        "um comentário de humor sobre a salada.",
+        "uma pausa de dúvida."
+      ],
+      "porque": [
+        "Os itens que vêm depois não são a fala de uma aluna, mas as frutas necessárias.",
+        "Não há piada ou ironia nesse trecho, apenas a organização da atividade coletiva.",
+        "A professora sabe exatamente quais frutas pedir, sem demonstrar hesitação."
+      ],
+      "explicacao": "Logo após os dois-pontos aparecem os nomes e quantidades das frutas que formam a lista.",
+      "dica": "Observe os três elementos separados por vírgula e 'e' após o sinal."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "Mateus caminhou a tarde inteira subindo a trilha do parque com o pai.\nQuando finalmente chegaram ao mirante, ele se jogou no banco de madeira e disse:\n— O caminho foi looongo demais!\nOs dois beberam água fresca e admiraram a cidade inteira lá de cima.",
+      "enunciado": "No trecho \"O caminho foi looongo demais!\", as letras repetidas em \"looongo\" reforçam a ideia de",
+      "alternativas": [
+        "cansaço pela grande demora.",
+        "susto ao ver um animal na trilha.",
+        "alegria por correr bem rápido.",
+        "frio intenso no mirante."
+      ],
+      "porque": [
+        "O texto não cita animais assustando Mateus; o alongamento combina com o esforço da caminhada.",
+        "Eles caminharam a tarde inteira e o menino se jogou no banco, o que mostra esforço e não rapidez.",
+        "A temperatura fria não é citada; os dois tomam água fresca depois de subir a trilha."
+      ],
+      "explicacao": "Repetir a vogal 'o' prolonga a fala na leitura, dando a sensação de que o caminho durou muito tempo.",
+      "dica": "Fale a palavra 'looongo' bem devagar e note o que esse som lembra."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "No quintal, a pequena Júlia tentava explicar por que o caderno de desenho estava todo sujo de terra.\n— Eu ia guardar na mochila, mas... o vento soprou... e o cachorrinho correu atrás...\nA mãe olhou para a carinha sem graça da filha e segurou o riso.",
+      "enunciado": "No trecho \"mas... o vento soprou... e o cachorrinho correu\", as reticências mostram",
+      "alternativas": [
+        "hesitação ao dar a desculpa.",
+        "pressa para contar a novidade boa.",
+        "raiva de Júlia contra o irmão.",
+        "alegria pela brincadeira."
+      ],
+      "porque": [
+        "Quem tem pressa fala direto e sem pausas; aqui a menina para várias vezes no meio da frase.",
+        "Nenhum irmão aparece nessa história e o sentimento descrito é de quem está sem graça.",
+        "Ela estava tentando se justificar pela sujeira no caderno, sem mostrar alegria."
+      ],
+      "explicacao": "As várias pausas mostram que Júlia está hesitando e inventando a explicação aos poucos.",
+      "dica": "Repare na expressão 'carinha sem graça' no último período."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "A família resolveu fazer um piquenique no domingo. Beatriz levou suco de maracujá e pães de queijo; Caio cuidou da toalha xadrez e dos copos recicláveis; tia Helena ficou com as frutas cortadas. Assim, ninguém precisou carregar sacolas pesadas sozinho.",
+      "enunciado": "No texto, o uso do ponto e vírgula serve para",
+      "alternativas": [
+        "organizar o que cada pessoa levou.",
+        "fazer uma pergunta sobre o suco gelado.",
+        "separar o começo de um diálogo.",
+        "criar um clima de suspense."
+      ],
+      "porque": [
+        "O ponto e vírgula não faz perguntas; essa função cabe ao ponto de interrogação.",
+        "As falas dos personagens não aparecem nesse parágrafo narrativo sobre o piquenique.",
+        "Não existe mistério nem tensão no preparo tranquilo da refeição em família."
+      ],
+      "explicacao": "O ponto e vírgula cria uma pausa maior que a vírgula para dividir claramente a parte de Beatriz, Caio e tia Helena.",
+      "dica": "Compare o que aparece antes e depois de cada ponto e vírgula."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "Para montar a maquete da feira de ciências, o grupo escolheu materiais bem simples e baratos: caixa de papelão (reaproveitada de um mercado do bairro), tinta guache azul e palitos de picolé. Tudo ficou pronto e colorido antes da sexta-feira.",
+      "enunciado": "No trecho \"(reaproveitada de um mercado do bairro)\", os parênteses acrescentam uma ___ sobre a caixa de papelão.",
+      "alternativas": [
+        "explicação extra",
+        "dúvida escondida",
+        "ordem direta",
+        "fala de muita surpresa"
+      ],
+      "porque": [
+        "O texto diz com certeza de onde veio a caixa, sem levantar nenhuma dúvida.",
+        "Nenhuma ordem está sendo dada aos alunos dentro dos parênteses.",
+        "Os parênteses apenas explicam a origem da caixa, sem tom de espanto ou surpresa."
+      ],
+      "explicacao": "Os parênteses trazem um detalhe adicional para informar de onde o grupo conseguiu a caixa.",
+      "dica": "Leia a frase tirando o trecho entre parênteses e veja o que continua fazendo sentido."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q14",
+      "tipo": "vf",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "No jornal da escola, a repórter mirim entrevistou o goleiro do time campeão.\nEle contou: \"O treino mais difícil foi aprender a confiar nos meus colegas durante a disputa de pênaltis.\" A entrevista foi publicada na sexta-feira no mural do pátio.",
+      "afirmacao": "No texto, as aspas indicam que o trecho foi usado para fazer uma piada com o goleiro.",
+      "resposta": false,
+      "explicacao": "Falso. As aspas reproduzem exatamente a fala séria do goleiro durante a entrevista."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q15",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "Na peça da escola, quando o dragão entrou devagar no palco, uma menina da primeira fila gritou bem alto:\n— CUIDADO!\nTodo mundo deu risada porque o dragão era feito de pano colorido e balançava um rabo muito fofo e macio.",
+      "enunciado": "Na fala \"— CUIDADO!\", as letras maiúsculas junto com a exclamação sugerem que a menina falou com ___.",
+      "alternativas": [
+        "um grito forte",
+        "um tom calmo",
+        "um sussurro baixo",
+        "uma voz cansada"
+      ],
+      "porque": [
+        "O verbo 'gritou' antes da fala mostra exatamente o contrário de um tom calmo.",
+        "Letras maiúsculas representam volume alto, e não um sussurro baixinho.",
+        "Não há sinal de sono ou cansaço no aviso empolgado durante a peça."
+      ],
+      "explicacao": "A combinação de letras maiúsculas e ponto de exclamação mostra a força do grito da menina.",
+      "dica": "Observe o verbo usado logo antes do travessão."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP04",
+      "nivel": 2,
+      "texto": "— Você realmente estudou para o ditado de hoje?\n— Estudei um pouco ontem à noite...\nA mãe fechou o caderno, respirou fundo e combinou com a filha querida de revisar todas as palavras mais difíceis depois do almoço de hoje.",
+      "afirmacao": "Na resposta \"Estudei um pouco ontem à noite...\", as reticências mostram uma pausa de quem ficou sem graça.",
+      "resposta": true,
+      "explicacao": "Correto. A pausa das reticências sugere que a filha não estudou o suficiente e ficou um pouco constrangida."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 3,
+      "texto": "Rafael passou duas horas tentando montar o quebra-cabeça sem olhar a tampa da caixa. Quando finalmente encaixou a última peça no lugar certo, percebeu que tinha deixado o desenho de cabeça para baixo.\nO irmão olhou a cena e riu:\n— Que belo trabalho de \"profissional\" você fez, hein!",
+      "enunciado": "No trecho \"trabalho de \"profissional\"\", as aspas foram usadas pelo irmão para",
+      "alternativas": [
+        "mostrar ironia e brincadeira.",
+        "copiar uma frase de um manual.",
+        "citar o nome de uma loja famosa.",
+        "indicar dúvida sobre a hora."
+      ],
+      "porque": [
+        "Não existe nenhum manual sendo copiado nessa brincadeira entre os dois irmãos.",
+        "A palavra 'profissional' não é o nome de uma loja citada no parágrafo.",
+        "O diálogo fala do erro no quebra-cabeça, sem mencionar dúvidas sobre o horário."
+      ],
+      "explicacao": "Como Rafael montou o desenho de cabeça para baixo, as aspas dão o sentido contrário e bem-humorado à palavra 'profissional'.",
+      "dica": "Compare o que o irmão chamou de 'profissional' com o resultado real do quebra-cabeça."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 3,
+      "texto": "Diário de Helena:\nHoje tentei fazer biscoitos de aveia sozinha — seguindo direitinho a receita da minha tia — e acabei trocando o açúcar pelo sal. Quando meu pai mordeu o primeiro biscoito, fez uma careta engraçada e correu para beber água.",
+      "enunciado": "No trecho \"— seguindo direitinho a receita da minha tia —\", os travessões servem para",
+      "alternativas": [
+        "destacar uma explicação no meio da frase.",
+        "marcar a troca de fala entre duas pessoas.",
+        "encerrar o texto com uma surpresa forte.",
+        "indicar que Helena não acabou de escrever."
+      ],
+      "porque": [
+        "Esse texto é um diário narrado por Helena, sem diálogo entre duas pessoas diferentes.",
+        "Os travessões aparecem no meio do primeiro período, não no final da história.",
+        "A frase continua e termina normalmente com ponto final; não há ideia interrompida."
+      ],
+      "explicacao": "Aqui o par de travessões funciona como parênteses, separando uma informação extra dentro da frase.",
+      "dica": "Perceba que existe um travessão antes e outro depois do trecho destacado."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 3,
+      "texto": "A tartaruga olhou para a lebre, que já roncava debaixo da árvore, e seguiu firme pelo caminho de terra.\n— Ela vai mesmo dormir no meio da corrida?!\nSem perder tempo, a tartaruga passou devagar e alcançou a faixa de chegada muito antes da rival acordar.",
+      "enunciado": "No trecho \"dormir no meio da corrida?!\", a interrogação junto com a exclamação mostra",
+      "alternativas": [
+        "espanto diante da atitude da lebre.",
+        "tristeza por ter perdido a corrida na mata.",
+        "indiferença total ao que acontecia.",
+        "calma para descansar sob a árvore."
+      ],
+      "porque": [
+        "A tartaruga na verdade vence a corrida, sem motivo para tristeza pela derrota.",
+        "Quem é indiferente não reage com dois sinais fortes de pontuação ao mesmo tempo.",
+        "Quem dorme debaixo da árvore é a lebre, enquanto a tartaruga segue firme."
+      ],
+      "explicacao": "Juntar os dois sinais mostra que a tartaruga ficou chocada e incrédula com a lebre dormindo.",
+      "dica": "Imagine como a voz sobe quando uma pergunta vem cheia de surpresa."
+    },
+    {
+      "id": "lp-saeb-d14-pontuacao-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05LP04",
+      "nivel": 3,
+      "texto": "Na livraria do bairro, Marina parou em frente à vitrine e apontou para um volume de capa verde.\n— Mãe, posso levar \"O Mistério da Ilha Cinzenta\"?\nA mãe conferiu o valor da etiqueta e combinou que comprariam o livro como presente de final de ano.",
+      "enunciado": "No trecho \"\"O Mistério da Ilha Cinzenta\"\", as aspas têm a função de",
+      "alternativas": [
+        "destacar o título de uma obra.",
+        "marcar um tom de ironia na fala.",
+        "mostrar uma fala copiada de um adulto.",
+        "sinalizar um erro de escrita."
+      ],
+      "porque": [
+        "Marina gosta do livro e quer comprá-lo, sem fazer piada nem usar ironia.",
+        "A frase inteira já é a fala de Marina; as aspas cercam apenas o nome do livro.",
+        "Não há palavra escrita errada nem crítica ao texto da capa verde."
+      ],
+      "explicacao": "As aspas separam o título do livro do restante da pergunta de Marina para ficar claro qual é o nome da obra.",
+      "dica": "Veja o que existe exatamente entre a primeira e a segunda aspa."
+    }
+  ]
+}

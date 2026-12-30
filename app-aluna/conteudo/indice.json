@@ -39,6 +39,14 @@
     "revisada": false,
     "questoes": 20
   },
+  "lp-saeb-d14-pontuacao": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "lp-saeb-d15-comparar": {
+    "revisada": false,
+    "questoes": 20
+  },
   "lp-saeb-d3-sentido": {
     "revisada": true,
     "questoes": 20

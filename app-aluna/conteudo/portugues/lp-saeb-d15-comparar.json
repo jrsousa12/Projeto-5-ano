@@ -1,0 +1,455 @@
+{
+  "id": "lp-saeb-d15-comparar",
+  "materia": "portugues",
+  "titulo": "Leitura: comparar dois textos",
+  "habilidades": [
+    "EF05LP16"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Agora vamos virar detetives de leitura: colocar dois textos lado a lado para ver o que muda e em qual confiar!",
+  "objetivos": [
+    "Vou aprender a descobrir o que dois textos sobre o mesmo assunto têm em comum e de diferente.",
+    "Vou aprender a perceber para que serve e para quem foi escrito cada texto.",
+    "Vou aprender a avaliar qual informação é mais confiável usando pistas do próprio texto."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Mesmo tema, olhares diferentes",
+      "texto": "Dois textos podem falar do **mesmo assunto**, mas dar detalhes diferentes. Um pode trazer números e regras, enquanto o outro conta uma história ou uma opinião pessoal. Leia sempre os dois até o fim antes de responder.",
+      "exemplo": "Um texto avisa o horário da feira; o outro conta como uma menina se divertiu lá."
+    },
+    {
+      "titulo": "O que os dois dizem vs. o que só um diz",
+      "texto": "Para comparar bem, separe duas ideias: o que aparece **nos dois textos** (semelhança) e o que aparece **em apenas um deles** (diferença). Cuidado com alternativas que misturam um dado do Texto 1 no lugar do Texto 2.",
+      "exemplo": "Se os dois falam de beber água, isso é comum. Se só o Texto 2 fala em levar garrafa térmica, isso é exclusivo dele."
+    },
+    {
+      "titulo": "Finalidade e público de cada texto",
+      "texto": "Cada texto é feito para um **objetivo** (informar, convencer, divertir, ensinar) e para um **público** (crianças, pais, motoristas, moradores). Comparar o jeito de falar ajuda a descobrir quem vai ler cada texto.",
+      "exemplo": "Um aviso na escola fala com alunos e famílias; uma bula ou receita fala com quem vai preparar algo."
+    },
+    {
+      "titulo": "Qual texto é mais confiável?",
+      "texto": "Um texto é mais **confiável** quando traz fonte identificada (como órgão oficial, universidade ou jornal conhecido), data e dados claros. Textos sem autor, com boatos, exageros ou frases como 'ouvi dizer' exigem muito cuidado.",
+      "exemplo": "Um boletim da Defesa Civil é mais confiável que uma mensagem sem assinatura dizendo que vai nevar no bairro."
+    },
+    {
+      "titulo": "Quando os dois textos se contradizem",
+      "texto": "Às vezes, o Texto 1 diz uma coisa e o Texto 2 diz outra diferente sobre o **mesmo fato**. Nessa hora, verifique quem assina, se existe uma fonte oficial e qual texto explica melhor os dados sem tentar assustar ou vender algo.",
+      "exemplo": "Se um post sem fonte muda o dia da vacinação e o site da prefeitura confirma a data, confie na prefeitura."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Antes de marcar a resposta, confira se a frase fala do Texto 1, do Texto 2 ou dos dois juntos.",
+    "Um texto mais curto ou sem foto também pode ser mais confiável se citar fonte oficial e data.",
+    "Exageros como 'milagroso', 'segredo escondido' ou 'repasse urgente' são sinais de alerta contra baixa confiabilidade."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Comparar",
+      "significado": "Observar semelhanças e diferenças entre dois textos sobre o mesmo assunto."
+    },
+    {
+      "termo": "Fonte confiável",
+      "significado": "Quem publicou a informação e pode comprová-la, como órgão oficial ou instituição de pesquisa."
+    },
+    {
+      "termo": "Boato",
+      "significado": "Informação espalhada sem prova, sem autor e sem fonte confirmada."
+    },
+    {
+      "termo": "Público-alvo",
+      "significado": "Grupo de pessoas para quem o texto foi escrito."
+    },
+    {
+      "termo": "Contradição",
+      "significado": "Quando dois textos trazem informações que não combinam sobre o mesmo fato."
+    }
+  ],
+  "resumao": [
+    "Leia o Texto 1 e o Texto 2 inteiros antes de escolher a alternativa.",
+    "Separe mentalmente o que se repete nos dois e o que existe em só um.",
+    "Observe quem escreveu, se há data e se existe fonte oficial.",
+    "Desconfie de mensagens anônimas, exageros e pedidos de compartilhamento urgente.",
+    "Compare também para quem cada texto fala e qual objetivo cada um tem.",
+    "Confira com atenção para não trocar o Texto 1 pelo Texto 2."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d15-comparar-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nSegundo a Secretaria Municipal de Saúde, a campanha de vacinação contra a gripe acontece de 10 a 25 de abril em todos os postos da cidade. O atendimento funciona das 8h às 17h. Crianças e idosos têm prioridade na fila e devem levar a carteirinha de vacinação.\n\nTexto 2\nGente, me mandaram no grupo que a vacinação mudou para a próxima sexta e que só vai ter dose até meio-dia! Não sei quem falou, mas é bom repassar para todo mundo não perder a viagem.",
+      "enunciado": "Comparando os dois textos, qual é mais confiável sobre as datas da vacinação?",
+      "alternativas": [
+        "O Texto 1, pois cita um órgão oficial.",
+        "O Texto 2, pois pede ajuda urgente.",
+        "O Texto 2, pois circula em grupo de mensagens.",
+        "Os dois são iguais em confiança."
+      ],
+      "porque": [
+        "Pedir para repassar com urgência sem confirmar não torna uma informação verdadeira.",
+        "Circular em grupo sem autoria conhecida costuma espalhar boatos em vez de fatos.",
+        "O Texto 1 traz fonte oficial e horários; o Texto 2 admite não saber quem falou."
+      ],
+      "explicacao": "O Texto 1 é mais confiável porque informa a Secretaria Municipal de Saúde como fonte e traz datas e horários definidos.",
+      "dica": "Veja em qual dos textos existe uma instituição responsável pela informação."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nO Parque das Águas abre de terça a domingo, das 7h às 18h. A entrada é gratuita para visitantes de todas as idades. Não é permitido entrar com bolas ou patins nas trilhas de terra.\n\nTexto 2\nNo sábado fui ao Parque das Águas com meus primos! Levamos lanche, andamos perto do lago e vimos várias capivaras descansando na sombra. O único problema é que esquecemos o boné e o sol esquentou bastante.",
+      "enunciado": "Qual informação aparece nos dois textos ao mesmo tempo?",
+      "alternativas": [
+        "O funcionamento no fim de semana.",
+        "O horário exato de fechamento às 18h.",
+        "A presença de capivaras perto do lago.",
+        "A proibição de patins."
+      ],
+      "porque": [
+        "O horário de fechamento aparece apenas no Texto 1, sem ser citado no relato pessoal.",
+        "As capivaras descansando aparecem só no relato do Texto 2.",
+        "A regra sobre patins consta exclusivamente no aviso do Texto 1."
+      ],
+      "explicacao": "O Texto 1 diz que o parque abre de terça a domingo e o Texto 2 conta uma visita feita no sábado.",
+      "dica": "Procure um detalhe que seja mencionado no aviso e confirmado no passeio."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nReceita de suco de melancia com hortelã\nBata no liquidificador quatro fatias de melancia sem semente, um copo de água gelada e cinco folhas de hortelã. Coe se preferir e sirva imediatamente.\n\nTexto 2\nA melancia é uma fruta composta principalmente por água, o que ajuda a hidratar o corpo em dias quentes. Ela também fornece vitaminas importantes para o bom funcionamento do organismo.",
+      "enunciado": "Comparando a finalidade dos dois textos, é correto afirmar que",
+      "alternativas": [
+        "o Texto 1 ensina a fazer e o Texto 2 informa.",
+        "os dois ensinam a fazer o suco.",
+        "o Texto 1 informa nutrientes e o Texto 2 ensina.",
+        "os dois são relatos."
+      ],
+      "porque": [
+        "Somente o Texto 1 traz passos de preparo; o Texto 2 explica benefícios da fruta.",
+        "Os objetivos estão trocados nessa opção: quem traz os nutrientes é o Texto 2.",
+        "Nenhum dos dois textos conta uma história ou relato pessoal de alguém."
+      ],
+      "explicacao": "O Texto 1 apresenta o passo a passo da bebida, enquanto o Texto 2 explica as propriedades da melancia.",
+      "dica": "Repare que um dos textos usa verbos no comando como 'bata', 'coe' e 'sirva'."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nO Instituto Nacional de Meteorologia prevê chuva fraca para a região sul da cidade no período da tarde de hoje. A temperatura deve ficar entre 20 e 26 graus ao longo do dia.\n\nTexto 2\nOi, gente! Hoje vi duas nuvens bem escuras perto da esquina da escola. Acho que vai cair uma tempestade gigante daqui a pouco e derrubar tudo. Melhor ninguém sair de casa hoje!",
+      "enunciado": "Sobre a previsão do tempo, o Texto 1 difere do Texto 2 porque",
+      "alternativas": [
+        "usa dados de um instituto especializado.",
+        "avisa para ninguém sair da esquina.",
+        "baseia-se só no que alguém viu rapidamente.",
+        "traz mais medo."
+      ],
+      "porque": [
+        "O conselho de não sair aparece no Texto 2, e não no boletim meteorológico.",
+        "Quem tirou conclusões só olhando nuvens na esquina foi o autor do Texto 2.",
+        "O Texto 1 descreve chuva fraca de modo calmo, enquanto o Texto 2 exagera com 'tempestade gigante'."
+      ],
+      "explicacao": "O Texto 1 se apoia em previsão de órgão especializado e traz números de temperatura; o Texto 2 traz uma opinião assustada.",
+      "dica": "Compare de onde cada autor tirou a informação sobre a chuva."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nFeira de adoção de cães e gatos\nNeste domingo, na praça central, das 9h às 13h. Todos os animais são vacinados. Traga documento com foto e comprovante de residência para adotar.\n\nTexto 2\nAdotar um cachorro exige tempo, paciência e cuidado diário. O animal precisa de água limpa, alimentação adequada, passeios e visitas ao veterinário ao longo de toda a vida na nova família.",
+      "enunciado": "O que aparece exclusivamente no Texto 1?",
+      "alternativas": [
+        "Local, dia e horário da feira.",
+        "Necessidade de passeios diários com o cão.",
+        "Orientação sobre visitas ao veterinário.",
+        "Cuidados com água."
+      ],
+      "porque": [
+        "A necessidade de passeios aparece somente no Texto 2, sobre cuidados diários.",
+        "As visitas ao veterinário são citadas apenas no Texto 2.",
+        "Água limpa faz parte dos conselhos do Texto 2, não do aviso da feira."
+      ],
+      "explicacao": "Apenas o Texto 1 informa onde, quando e o que levar para participar da feira de adoção.",
+      "dica": "Leia as opções e veja qual detalhe serve para encontrar o evento."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q06",
+      "tipo": "vf",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nA leitura diária melhora o vocabulário e ajuda bastante na interpretação de textos escolares. Por isso, reserve pelo menos quinze minutos por dia para ler um livro ou uma revista infantil.\n\nTexto 2\nNa minha opinião, ler histórias interessantes antes de dormir é o melhor jeito de relaxar a mente depois de um dia cansativo de aula. Eu prefiro livros de aventura bem emocionantes.",
+      "afirmacao": "Os dois textos concordam que o hábito de ler traz benefícios para quem lê.",
+      "resposta": true,
+      "explicacao": "Correto. O Texto 1 destaca a melhora no vocabulário e na leitura escolar; o Texto 2 diz que ler ajuda a relaxar."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q07",
+      "tipo": "vf",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nAtenção, comunidade escolar: a biblioteca da escola estará fechada na quinta-feira para organização geral do acervo. A devolução e o empréstimo de livros voltam ao normal na sexta-feira pela manhã, às oito horas.\n\nTexto 2\nQueridas alunas do 5º ano, venham conhecer as novas histórias em quadrinhos que chegaram à biblioteca nesta semana! Elas já estão disponíveis nas prateleiras coloridas perto da entrada principal da sala de leitura.",
+      "afirmacao": "O Texto 1 e o Texto 2 têm exatamente a mesma função de convidar para ler quadrinhos novos.",
+      "resposta": false,
+      "explicacao": "Falso. O Texto 1 avisa sobre o fechamento na quinta-feira; apenas o Texto 2 convida para conhecer os quadrinhos."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 1,
+      "texto": "Texto 1\nMunicípio inaugura nova ciclovia\nA prefeitura entregou ontem 3 quilômetros de pista exclusiva para bicicletas ligando dois bairros vizinhos. O objetivo é oferecer mais segurança aos ciclistas no trânsito diário.\n\nTexto 2\nA pista nova de bicicleta ficou ótima! Agora consigo ir para a escola pedalando com meu pai sem ficar tão perto dos carros. Achei a pintura vermelha e branca bem bonita.",
+      "enunciado": "Sobre a nova ciclovia, o Texto 2 apresenta algo que não está no Texto 1. Que detalhe é esse?",
+      "alternativas": [
+        "A impressão pessoal de quem usou a pista.",
+        "O tamanho exato de 3 quilômetros.",
+        "O fato de a prefeitura ter feito a entrega.",
+        "A segurança maior."
+      ],
+      "porque": [
+        "A medida de 3 quilômetros aparece somente na notícia do Texto 1.",
+        "O texto que cita a prefeitura como responsável pela entrega é o Texto 1.",
+        "A ideia de segurança aparece nos dois: no Texto 1 como objetivo e no Texto 2 longe dos carros."
+      ],
+      "explicacao": "Somente o Texto 2 expressa a opinião de quem pedalou ali e achou a pintura bonita.",
+      "dica": "Procure frases que mostrem o sentimento ou gosto de quem escreveu."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nDe acordo com um estudo da Universidade Estadual publicado em junho, escovar os dentes após as refeições reduz bastante o risco de cáries. Os dentistas recomendam usar creme dental com flúor e fio dental uma vez ao dia.\n\nTexto 2\nDescubra o chá milagroso que substitui a escovação dos dentes em dois dias! Você não precisa mais de escova nem de pasta de dente. Compartilhe esse segredo antes que apaguem do grupo!",
+      "enunciado": "Por que o Texto 2 é menos confiável que o Texto 1?",
+      "alternativas": [
+        "Porque promete milagre sem apresentar fonte.",
+        "Porque ensina a usar fio dental todo dia.",
+        "Porque cita estudo feito por uma universidade.",
+        "Porque fala de dentes."
+      ],
+      "porque": [
+        "A recomendação de fio dental está no Texto 1, e não no Texto 2.",
+        "Quem apresenta estudo universitário publicado em junho é o Texto 1.",
+        "Os dois textos falam sobre dentes; esse não é o motivo da falta de confiança."
+      ],
+      "explicacao": "O Texto 2 usa promessa exagerada ('chá milagroso'), dispensa escovação sem prova e pede compartilhamento urgente.",
+      "dica": "Procure sinais de exagero e falta de fonte no segundo texto."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nComunicado aos responsáveis\nNa próxima quarta-feira haverá reunião de pais às 18h30 na sala de vídeo da escola. Entregaremos as avaliações do bimestre e apresentaremos o calendário das atividades do segundo semestre.\n\nTexto 2\nAtenção, turma!\nNa quarta-feira à tarde teremos ensaio do teatro na sala de vídeo antes de sairmos da escola. Tragam o figurino na mochila e não se atrasem para o horário combinado.",
+      "enunciado": "Em relação ao público-alvo, é possível concluir que",
+      "alternativas": [
+        "o Texto 1 fala com pais e o Texto 2 com alunos.",
+        "os dois textos falam com os responsáveis.",
+        "o Texto 1 fala com os alunos e o Texto 2 com os pais.",
+        "os dois falam de ensaio."
+      ],
+      "porque": [
+        "O Texto 2 começa com 'Atenção, turma!' e pede figurino na mochila, dirigindo-se às crianças.",
+        "Os públicos estão invertidos: o comunicado aos responsáveis é o Texto 1.",
+        "Somente o Texto 2 menciona o ensaio de teatro."
+      ],
+      "explicacao": "As saudações e os assuntos mostram que o Texto 1 é para os pais e o Texto 2 é para os estudantes.",
+      "dica": "Leia a primeira linha de cada um dos dois textos."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nSegundo a Associação de Pediatria, crianças em fase escolar devem dormir entre 9 e 11 horas por noite. O sono adequado ajuda na memória, no humor e na atenção durante as aulas.\n\nTexto 2\nEu acho bobagem dormir cedo! Ontem fiquei assistindo desenho na televisão até meia-noite e hoje até cheguei atrasado na primeira aula da escola, mas o desenho estava muito legal para perder.",
+      "enunciado": "Comparando os dois textos sobre o sono infantil, nota-se que",
+      "alternativas": [
+        "o Texto 1 traz orientação e o Texto 2 opinião.",
+        "os dois recomendam dormir até meia-noite.",
+        "o Texto 2 mostra que dormir tarde melhora a aula.",
+        "o Texto 1 é uma piada."
+      ],
+      "porque": [
+        "A recomendação do Texto 1 é de 9 a 11 horas de sono, e não dormir até meia-noite.",
+        "No Texto 2 o autor admite ter chegado atrasado na escola por assistir desenho tarde.",
+        "O Texto 1 é informativo e baseado em associação médica, sem humor ou piada."
+      ],
+      "explicacao": "Enquanto o Texto 1 traz orientação profissional sobre sono, o Texto 2 apresenta apenas uma opinião e experiência pessoal.",
+      "dica": "Note quem usa 'Segundo a Associação' e quem usa 'Eu acho'."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nNota da Companhia de Energia\nNeste sábado haverá desligamento programado da rede na Rua das Flores, das 9h às 12h, para troca de postes antigos. A previsão é que a luz volte normalmente após o meio-dia.\n\nTexto 2\nUm perfil anônimo publicou na rede social que toda a cidade ficará três dias sem energia elétrica no fim de semana, mas não apresentou nenhum comunicado oficial nem explicou o motivo.",
+      "enunciado": "Sobre o corte de energia elétrica, qual afirmação compara corretamente os dois textos?",
+      "alternativas": [
+        "Eles divergem sobre a duração e o alcance.",
+        "Os dois afirmam que a cidade inteira ficará sem luz.",
+        "O Texto 1 fala em três dias de desligamento.",
+        "Ambos vêm de nota oficial."
+      ],
+      "porque": [
+        "O Texto 1 limita o desligamento à Rua das Flores, não à cidade inteira.",
+        "Quem fala em três dias sem energia é o perfil anônimo do Texto 2.",
+        "Somente o Texto 1 traz uma nota da Companhia de Energia; o Texto 2 é anônimo."
+      ],
+      "explicacao": "O Texto 1 diz que o corte dura 3 horas numa rua; o Texto 2 fala em 3 dias em toda a cidade.",
+      "dica": "Compare os lugares e o tempo sem luz citados em cada texto."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nPara evitar o mosquito da dengue, a orientação do posto de saúde do bairro é tampar bem as caixas-d'água, limpar calhas e não deixar água parada em pratos de plantas.\n\nTexto 2\nNa aula de ciências da manhã, a professora levou uma lupa para mostrar como a larva do mosquito se desenvolve na água parada. A turma desenhou o cartaz educativo da escola.",
+      "enunciado": "Ao ler os dois textos, percebe-se que ambos tratam da relação entre o mosquito e a ___.",
+      "alternativas": [
+        "água parada",
+        "tampa",
+        "lupa usada em sala",
+        "calha da casa"
+      ],
+      "porque": [
+        "A caixa-d'água é citada apenas nas orientações do Texto 1.",
+        "A lupa aparece somente na atividade escolar do Texto 2.",
+        "Limpar calhas é um cuidado mencionado exclusivamente no Texto 1."
+      ],
+      "explicacao": "Tanto o aviso do posto de saúde quanto a aula de ciências destacam o papel da água parada.",
+      "dica": "Encontre a expressão que se repete nos dois textos."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q14",
+      "tipo": "vf",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nA reciclagem reduz o volume de lixo nos aterros da cidade e economiza recursos naturais importantes. Papel, vidro, plástico e metal podem ser separados em casa para facilitar a coleta seletiva.\n\nTexto 2\nNo meu prédio, separamos garrafas plásticas na lixeira vermelha e papelão na azul. Uma vez por semana, a cooperativa do bairro recolhe tudo e transforma em renda para as famílias.",
+      "afirmacao": "O Texto 2 mostra, na prática do dia a dia, um exemplo do que o Texto 1 explica de forma geral.",
+      "resposta": true,
+      "explicacao": "Correto. O Texto 1 explica os benefícios da reciclagem e o Texto 2 mostra como ela funciona no prédio e na cooperativa."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q15",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nO Museu de História Natural informa aos moradores que a visitação é gratuita aos domingos, das 10h às 16h. Grupos escolares devem fazer agendamento prévio pelo telefone oficial da instituição.\n\nTexto 2\nQue lugar incrível! As réplicas de dinossauros são enormes e minha parte favorita foi a sala das pedras brilhantes. Quero voltar com a minha turma do colégio no mês que vem!",
+      "enunciado": "Sobre o museu, o Texto 1 apresenta regras de visitação, enquanto o Texto 2 traz ___ de uma visitante.",
+      "alternativas": [
+        "as impressões pessoais",
+        "os números de telefone",
+        "as regras de agendamento",
+        "os horários"
+      ],
+      "porque": [
+        "O agendamento por telefone aparece somente no comunicado do Texto 1.",
+        "As regras de agendamento estão no Texto 1, e não no relato da visitante.",
+        "O horário das 10h às 16h consta exclusivamente no texto informativo."
+      ],
+      "explicacao": "O Texto 2 conta o que a visitante mais gostou no museu, mostrando suas impressões pessoais.",
+      "dica": "Pense na diferença entre um aviso oficial e um comentário animado."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q16",
+      "tipo": "vf",
+      "habilidade": "EF05LP16",
+      "nivel": 2,
+      "texto": "Texto 1\nUm blog de games anunciou ontem um concurso de desenho para estudantes. Porém, o texto não informa o nome da escola organizadora, nem data de entrega, nem contato de responsáveis.\n\nTexto 2\nO jornal oficial do município publicou hoje o edital completo do concurso de desenho, com regulamento claro, prazo de inscrição até 30 de maio e endereço da secretaria para entrega.",
+      "afirmacao": "O Texto 1 é mais confiável que o Texto 2 porque traz informações mais vagas e curtas.",
+      "resposta": false,
+      "explicacao": "Falso. Informações vagas, sem data nem organizador, tornam o Texto 1 menos confiável que o edital oficial do Texto 2."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 3,
+      "texto": "Texto 1\nSegundo dados divulgados pela Secretaria de Transportes em março, o uso do transporte coletivo aumentou 12% após a criação de uma nova linha entre o centro e os bairros mais afastados.\n\nTexto 2\nUm vendedor da padaria disse que quase ninguém pega ônibus hoje em dia e que a nova linha está totalmente vazia. Ele comentou isso depois de ver dois ônibus passando cedo num domingo.",
+      "enunciado": "Qual argumento explica corretamente por que os dois textos discordam e em qual confiar mais?",
+      "alternativas": [
+        "O Texto 1 mede dados; o Texto 2 observa um momento.",
+        "O Texto 2 é melhor por citar dois ônibus no domingo.",
+        "Os dois têm a mesma precisão sobre o movimento.",
+        "O Texto 1 ignora os bairros."
+      ],
+      "porque": [
+        "Observar dois ônibus cedo no domingo não representa o movimento real de todos os dias.",
+        "Dados oficiais da secretaria de março têm muito mais precisão do que um relato isolado.",
+        "O Texto 1 fala justamente da linha que liga o centro aos bairros mais afastados."
+      ],
+      "explicacao": "O Texto 1 analisa dados oficiais de todo o período; o Texto 2 tira uma conclusão geral a partir de uma única manhã de domingo.",
+      "dica": "Compare a abrangência das informações: um mês inteiro de dados ou só um domingo cedo?"
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 3,
+      "texto": "Texto 1\nA Organização Mundial de Saúde lembra que lavar as mãos com água e sabão é uma das medidas mais eficazes para prevenir várias doenças comuns no dia a dia escolar.\n\nTexto 2\nCompre agora o sabonete perfumado Brilho Limpo! Só ele protege de verdade a sua família inteira com cheiro de frutas tropicais. Quem não usa corre perigo! Estoque limitado nesta semana.",
+      "enunciado": "Que diferença principal existe entre a intenção do Texto 1 e a intenção do Texto 2?",
+      "alternativas": [
+        "O Texto 1 orienta sobre saúde e o Texto 2 vende.",
+        "Os dois buscam vender o sabonete perfumado.",
+        "O Texto 1 cria medo e o Texto 2 educa sem pressa.",
+        "O Texto 2 traz estudo."
+      ],
+      "porque": [
+        "O Texto 1 não vende nenhuma marca específica; fala de água e sabão em geral.",
+        "A frase 'corre perigo' com pressão de venda está no Texto 2, não no Texto 1.",
+        "Nenhum estudo científico é citado no anúncio comercial do Texto 2."
+      ],
+      "explicacao": "O Texto 1 busca orientar a prevenção de doenças, enquanto o Texto 2 é uma propaganda que tenta convencer a comprar um produto.",
+      "dica": "Observe qual dos textos usa frases para pressionar uma compra imediata."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 3,
+      "texto": "Texto 1\nCartilha da Biblioteca Pública (ed. 2025): o empréstimo de livros dura 14 dias. Caso o leitor precise de mais tempo, pode solicitar renovação presencial ou pelo portal oficial antes do vencimento.\n\nTexto 2\nUm aluno escreveu no caderno um aviso antigo de 2019: o prazo de empréstimo de livros é de 7 dias e a renovação acontece somente indo até o balcão da biblioteca.",
+      "enunciado": "Se uma leitora quiser saber o prazo atual para devolver livros, qual texto deve seguir e por quê?",
+      "alternativas": [
+        "O Texto 1, por ser mais recente e oficial.",
+        "O Texto 2, por estar anotado no caderno escolar.",
+        "O Texto 2, por dar metade do tempo.",
+        "Qualquer um dos dois."
+      ],
+      "porque": [
+        "Anotação antiga de 2019 no caderno pode estar desatualizada diante da cartilha de 2025.",
+        "Ter prazo menor não significa que a regra esteja mais atual ou correta.",
+        "Como as regras de prazo e renovação mudaram, não dá para seguir qualquer um."
+      ],
+      "explicacao": "O Texto 1 é uma cartilha oficial mais recente (2025), enquanto o Texto 2 traz uma anotação antiga de 2019.",
+      "dica": "Preste atenção nos anos indicados em cada texto."
+    },
+    {
+      "id": "lp-saeb-d15-comparar-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05LP16",
+      "nivel": 3,
+      "texto": "Texto 1\nReportagem de ciência explica que o eclipse lunar acontece quando a Terra fica entre o Sol e a Lua, projetando uma sombra sobre ela. O fenômeno pode ser visto a olho nu em segurança.\n\nTexto 2\nMensagem encaminhada: \"Cuidado! Olhar para a Lua na noite do eclipse queima os olhos na hora. Feche todas as janelas e desligue o celular!\" O texto não cita cientistas nem fonte.",
+      "enunciado": "Comparando os dois textos sobre o eclipse lunar, qual conclusão está correta?",
+      "alternativas": [
+        "Eles se contradizem, mas o Texto 1 explica o fato.",
+        "Os dois avisam para desligar o celular durante a noite.",
+        "O Texto 2 explica o papel da sombra da Terra.",
+        "O Texto 1 gera pânico."
+      ],
+      "porque": [
+        "O aviso para desligar o celular aparece apenas na mensagem sem fonte do Texto 2.",
+        "A explicação sobre a sombra da Terra está na reportagem científica do Texto 1.",
+        "Quem tenta causar medo com 'queima os olhos na hora' é o Texto 2."
+      ],
+      "explicacao": "O Texto 1 é confiável por explicar o fenômeno com base científica e tranquilizar a leitora; o Texto 2 espalha medo sem nenhuma fonte.",
+      "dica": "Veja qual texto explica por que o eclipse acontece e qual só tenta assustar."
+    }
+  ]
+}
