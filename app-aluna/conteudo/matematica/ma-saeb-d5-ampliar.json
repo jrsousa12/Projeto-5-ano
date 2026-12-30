@@ -1,0 +1,1396 @@
+{
+  "id": "ma-saeb-d5-ampliar",
+  "materia": "matematica",
+  "titulo": "Ampliar e reduzir figuras na malha",
+  "habilidades": [
+    "EF05MA18"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos brincar de lupa na malha quadriculada e descobrir o que cresce e o que não muda!",
+  "objetivos": [
+    "Vou aprender a perceber quando uma figura foi ampliada ou reduzida na mesma proporção.",
+    "Vou aprender a comparar lados, perímetro e área entre a figura original e a nova.",
+    "Vou aprender que os ângulos da figura continuam iguais mesmo quando ela cresce ou diminui."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Ampliar e reduzir na malha",
+      "texto": "**Ampliar** é deixar a figura maior, mantendo o mesmo formato. **Reduzir** é deixar a figura menor, mantendo o mesmo formato. Todos os lados devem ser multiplicados ou divididos pelo mesmo número.",
+      "exemplo": "Se um quadrado de lado 2 vira lado 4, ele foi ampliado para o dobro."
+    },
+    {
+      "titulo": "O que acontece com os ângulos?",
+      "texto": "Na ampliação e na redução correta, os **ângulos não mudam**! Um canto reto continua sendo reto, mesmo que os lados fiquem duas ou três vezes maiores.",
+      "exemplo": "Um retângulo dobrado continua com 4 ângulos retos."
+    },
+    {
+      "titulo": "O que acontece com o perímetro?",
+      "texto": "O **perímetro** (contorno da figura) acompanha os lados. Se todos os lados dobram, o perímetro também dobra. Se os lados caem pela metade, o perímetro também cai pela metade.",
+      "exemplo": "Quadrado lado 2 (perímetro 8) → quadrado lado 4 (perímetro 16)."
+    },
+    {
+      "titulo": "Atenção à área!",
+      "texto": "A **área** (quadradinhos lá dentro) cresce muito mais rápido! Se os lados **dobram** (× 2), a área fica **4 vezes maior** (2 × 2 = 4). Se os lados triplicam (× 3), a área fica **9 vezes maior**.",
+      "exemplo": "Quadrado lado 2 tem área 4. Dobrando o lado para 4, a área vira 16 (4 × 4)."
+    },
+    {
+      "titulo": "Como saber se a ampliação foi proporcional?",
+      "texto": "Compare a largura e a altura da figura original com a nova. Se a largura dobrou, a altura também precisa dobrar. Se só a largura aumentou, a figura ficou **esticada**, não ampliada.",
+      "exemplo": "Retângulo 2 × 3 virar 4 × 6 é ampliação; virar 4 × 3 é apenas esticar."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Cuidado com o erro mais famoso: quando os lados dobram, o perímetro dobra, mas a área é multiplicada por 4!",
+    "Os ângulos nunca dobram nem diminuem na ampliação ou redução: eles permanecem congruentes (iguais).",
+    "Para o perímetro, conte os ladinhos dos quadradinhos em volta da figura. Para a área, conte os quadradinhos de dentro."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Ampliação",
+      "significado": "Aumentar todos os lados da figura na mesma proporção."
+    },
+    {
+      "termo": "Redução",
+      "significado": "Diminuir todos os lados da figura na mesma proporção."
+    },
+    {
+      "termo": "Proporcionalidade",
+      "significado": "Multiplicar ou dividir todos os lados pelo mesmo número."
+    },
+    {
+      "termo": "Perímetro",
+      "significado": "Medida total do contorno da figura."
+    },
+    {
+      "termo": "Área",
+      "significado": "Quantidade de quadradinhos que cobrem o interior da figura."
+    }
+  ],
+  "resumao": [
+    "Lados × 2 → Perímetro × 2 → Área × 4 (2 × 2).",
+    "Lados × 3 → Perímetro × 3 → Área × 9 (3 × 3).",
+    "Lados ÷ 2 → Perímetro ÷ 2 → Área ÷ 4.",
+    "Ângulos nunca mudam na ampliação ou na redução.",
+    "Se só a largura ou só a altura mudar, a figura não foi ampliada de forma proporcional.",
+    "Conte os quadradinhos com calma diretamente na malha."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d5-ampliar-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Observe os quadrados A e B. Por quanto o lado do quadrado A foi multiplicado para formar o quadrado B?",
+      "alternativas": [
+        "Por 2",
+        "Por 3",
+        "Por 4",
+        "Por 1"
+      ],
+      "porque": [
+        "Se fosse por 3, o lado de B teria 6 cm, mas tem 4 cm.",
+        "4 vezes é quanto a área aumentou (de 4 para 16), não o lado.",
+        "Multiplicar por 1 deixaria os quadrados do mesmo tamanho."
+      ],
+      "explicacao": "O quadrado A tem lado 2 cm e o B tem lado 4 cm (2 × 2 = 4).",
+      "dica": "Conte quantos quadradinhos mede a largura de A e a de B."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Comparando o perímetro de A com o perímetro de B na malha, o que aconteceu?",
+      "alternativas": [
+        "O perímetro de B é o dobro do de A.",
+        "O perímetro de B é 4 vezes o de A.",
+        "O perímetro de B é igual ao de A.",
+        "O perímetro de B é 2 cm maior."
+      ],
+      "porque": [
+        "Quem ficou 4 vezes maior foi a área, não o perímetro.",
+        "Como os lados cresceram, o contorno também aumentou.",
+        "O lado aumentou 2 cm, então o contorno inteiro aumentou 8 cm."
+      ],
+      "explicacao": "A tem perímetro 8 cm e B tem perímetro 16 cm; quando o lado dobra, o perímetro também dobra.",
+      "dica": "Some os 4 lados de cada quadrado e compare os dois resultados."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                7,
+                2
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                7,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "A figura B foi obtida a partir de A. Que transformação aconteceu?",
+      "alternativas": [
+        "Redução pela metade nos lados.",
+        "Ampliação para o dobro nos lados.",
+        "Giro sem mudar o tamanho.",
+        "Aumento só na largura."
+      ],
+      "porque": [
+        "A figura B é menor que A, logo houve redução e não ampliação.",
+        "As medidas dos lados diminuíram de 4 cm para 2 cm.",
+        "Tanto a largura quanto a altura caíram pela metade."
+      ],
+      "explicacao": "Cada lado de A (4 cm) foi dividido por 2 para formar B (2 cm), caracterizando redução pela metade.",
+      "dica": "Compare as medidas da figura da esquerda com a da direita."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "No retângulo A, todos os ângulos são retos. Como são os ângulos do retângulo ampliado B?",
+      "alternativas": [
+        "Continuam todos retos.",
+        "Ficam com o dobro da abertura.",
+        "Ficam menores que o reto.",
+        "Viram ângulos obtusos."
+      ],
+      "porque": [
+        "Na ampliação os lados dobram, mas os ângulos nunca dobram.",
+        "Se ficassem menores ou maiores que o reto, a figura perderia o formato de retângulo.",
+        "Um ângulo obtuso é maior que o reto e não existe em retângulos."
+      ],
+      "explicacao": "Na ampliação e redução proporcional, os ângulos permanecem sempre iguais (congruentes).",
+      "dica": "Olhe para cada cantinho dos dois retângulos na malha."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 5,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                5,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Olhando para os retângulos A (3 × 1) e B (4 × 1), a figura B é uma ampliação proporcional de A?",
+      "alternativas": [
+        "Não, pois só a largura aumentou.",
+        "Sim, pois os dois lados dobraram.",
+        "Sim, pois a altura aumentou para 2.",
+        "Não, pois a figura diminuiu."
+      ],
+      "porque": [
+        "A altura continuou 1 cm nos dois retângulos.",
+        "A altura de B também é 1 cm, não 2 cm.",
+        "A figura B ficou maior na largura, não menor."
+      ],
+      "explicacao": "Para ser ampliação proporcional, largura e altura precisavam aumentar pelo mesmo fator.",
+      "dica": "Compare a largura e também a altura das duas figuras."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 8,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                4,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                4
+              ],
+              [
+                4,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "afirmacao": "O perímetro da figura B é 12 cm e o perímetro da figura A é 8 cm.",
+      "resposta": true,
+      "explicacao": "Correto. O lado de B é 3 cm (perímetro 3 × 4 = 12 cm) e o lado de A é 2 cm (perímetro 2 × 4 = 8 cm)."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q07",
+      "tipo": "vf",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                1
+              ],
+              [
+                6,
+                3
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "afirmacao": "Quando o lado de A dobrou para formar B, a área também apenas dobrou (de 1 para 2 quadradinhos).",
+      "resposta": false,
+      "explicacao": "Falso. A área de A é 1 quadradinho e a área de B é 4 quadradinhos: ao dobrar o lado, a área quadruplica."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 1,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 6,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Se desenharmos um quadrado B com o dobro do lado de A, qual será a medida do lado de B?",
+      "alternativas": [
+        "4 cm",
+        "2 cm",
+        "6 cm",
+        "8 cm"
+      ],
+      "porque": [
+        "2 cm é o lado original do quadrado A.",
+        "6 cm seria o triplo do lado de A.",
+        "8 cm é o perímetro de A (4 × 2), não o lado dobrado."
+      ],
+      "explicacao": "O lado de A mede 2 cm; dobrando essa medida, temos 2 × 2 = 4 cm.",
+      "dica": "Conte os quadradinhos do lado de A e multiplique por 2."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                4,
+                1
+              ],
+              [
+                8,
+                1
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                4,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Quantas vezes a área do retângulo B é maior do que a área do retângulo A?",
+      "alternativas": [
+        "4 vezes",
+        "2 vezes",
+        "3 vezes",
+        "6 vezes"
+      ],
+      "porque": [
+        "2 vezes é quanto os lados e o perímetro aumentaram, não a área.",
+        "A área de A é 2 e a de B é 8; 8 ÷ 2 = 4, não 3.",
+        "6 vezes seria um erro na contagem dos quadradinhos de B."
+      ],
+      "explicacao": "A área de A é 2 × 1 = 2 quadradinhos; a de B é 4 × 2 = 8 quadradinhos (4 vezes maior).",
+      "dica": "Conte quantos quadradinhos cabem dentro de A e dentro de B."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Se reduzirmos o retângulo A (6 × 4) pela metade em todos os lados, qual será a nova área?",
+      "alternativas": [
+        "6 cm²",
+        "12 cm²",
+        "24 cm²",
+        "10 cm²"
+      ],
+      "porque": [
+        "12 cm² acontece se você dividir a área original (24) só por 2 em vez de dividir por 4.",
+        "24 cm² é a área do retângulo original A.",
+        "10 cm² é o novo perímetro (3 + 2 + 3 + 2), não a área."
+      ],
+      "explicacao": "Com metade dos lados, o novo retângulo mede 3 × 2, cuja área é 6 cm² (24 ÷ 4 = 6).",
+      "dica": "Primeiro ache a nova largura e a nova altura, depois multiplique."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 8,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                11,
+                7
+              ],
+              [
+                5,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "O lado de A (2 cm) triplicou para formar B (6 cm). Quantos quadradinhos cabem em B?",
+      "alternativas": [
+        "36 cm²",
+        "12 cm²",
+        "18 cm²",
+        "24 cm²"
+      ],
+      "porque": [
+        "12 cm² é o resultado se você multiplicar a área de A (4) por 3 em vez de por 9.",
+        "18 cm² confunde o lado com o cálculo de 6 × 3.",
+        "24 cm² é o perímetro de B (6 × 4), não a área."
+      ],
+      "explicacao": "A área de B é 6 × 6 = 36 cm²; quando o lado triplica, a área fica 9 vezes maior (4 × 9 = 36).",
+      "dica": "Multiplique a largura de B pela altura de B."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 7,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                2
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                2,
+                4
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                6,
+                1
+              ],
+              [
+                10,
+                1
+              ],
+              [
+                8,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "No triângulo B, que é ampliação de A para o dobro, a base passou de 2 cm para 4 cm. O que aconteceu com os ângulos?",
+      "alternativas": [
+        "Ficaram exatamente iguais aos de A.",
+        "Dobraram junto com os lados.",
+        "Diminuíram pela metade.",
+        "Viraram ângulos retos."
+      ],
+      "porque": [
+        "Os ângulos nunca dobram na ampliação de uma figura.",
+        "Os ângulos também não diminuem na ampliação.",
+        "A forma do triângulo se mantém; ele não vira triângulo retângulo."
+      ],
+      "explicacao": "Na ampliação proporcional, as medidas dos lados mudam, mas todos os ângulos se mantêm iguais.",
+      "dica": "Pense na regra principal sobre ângulos ao ampliar uma figura."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                7,
+                5
+              ],
+              [
+                7,
+                3
+              ],
+              [
+                5,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Comparando o polígono A com o ampliado B, o número de quadradinhos dentro de B ficou ___ vezes maior que o de A.",
+      "alternativas": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ],
+      "porque": [
+        "2 vezes é o fator dos lados e do perímetro, não da área.",
+        "3 vezes não corresponde à multiplicação 2 × 2 da ampliação.",
+        "A área de A é 3 e a de B é 12; 12 ÷ 3 = 4."
+      ],
+      "explicacao": "A figura A tem 3 quadradinhos e a B tem 12 quadradinhos; como os lados dobraram, a área ficou 4 vezes maior.",
+      "dica": "Conte os quadradinhos internos de A e de B e faça a divisão."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q14",
+      "tipo": "vf",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 10,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                4
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                4
+              ],
+              [
+                5,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "afirmacao": "O retângulo B é uma ampliação proporcional do retângulo A porque a largura dobrou.",
+      "resposta": false,
+      "explicacao": "Falso. A largura dobrou (2 para 4), mas a altura continuou 3 cm; não houve ampliação proporcional."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q15",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                6,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                6,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "O perímetro de A é 10 cm. Ao dobrar todos os lados para formar B, o perímetro passa a ser ___ cm.",
+      "alternativas": [
+        "20",
+        "40",
+        "15",
+        "12"
+      ],
+      "porque": [
+        "40 é 4 vezes 10, regra que vale para a área, não para o perímetro.",
+        "15 resulta de somar 5 em vez de multiplicar por 2.",
+        "12 resulta de somar apenas 2 cm ao contorno inteiro."
+      ],
+      "explicacao": "B mede 6 × 4 cm; seu perímetro é 6 + 4 + 6 + 4 = 20 cm (o dobro de 10 cm).",
+      "dica": "Quando os lados dobram, o perímetro também dobra."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA18",
+      "nivel": 2,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 6,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                5
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                7,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                3
+              ],
+              [
+                7,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "afirmacao": "Na redução de A para B, tanto a largura quanto a altura foram divididas por 2.",
+      "resposta": true,
+      "explicacao": "Correto. A figura A tem 4 × 4 cm e a figura B tem 2 × 2 cm (4 ÷ 2 = 2)."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 3,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 14,
+        "linhas": 8,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                3,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                5,
+                1
+              ],
+              [
+                11,
+                1
+              ],
+              [
+                11,
+                4
+              ],
+              [
+                5,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "O retângulo A (2 × 1) virou B (6 × 3). Comparando área e perímetro, qual frase está correta?",
+      "alternativas": [
+        "O perímetro triplicou e a área ficou 9 vezes maior.",
+        "O perímetro e a área triplicaram juntos.",
+        "O perímetro ficou 9 vezes maior e a área triplicou.",
+        "Só a área mudou."
+      ],
+      "porque": [
+        "Quando os lados triplicam (× 3), o perímetro faz × 3, mas a área faz 3 × 3 = 9.",
+        "Os fatores de perímetro e área foram trocados.",
+        "Tanto o perímetro (6 para 18) quanto a área (2 para 18) aumentaram."
+      ],
+      "explicacao": "Perímetro de A = 6 e de B = 18 (× 3). Área de A = 2 e de B = 18 (× 9).",
+      "dica": "Calcule o perímetro e a área de cada retângulo separadamente."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 3,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 8,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                7,
+                1
+              ],
+              [
+                7,
+                7
+              ],
+              [
+                1,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "O quadrado A tem lado 6 cm e área 36 cm². Se reduzirmos cada lado para 1/3 da medida, qual será a nova área?",
+      "alternativas": [
+        "4 cm²",
+        "12 cm²",
+        "9 cm²",
+        "6 cm²"
+      ],
+      "porque": [
+        "12 cm² divide a área por 3 em vez de dividir por 9 (3 × 3).",
+        "9 cm² seria um quadrado de lado 3 cm, não de lado 2 cm.",
+        "6 cm² é o novo lado multiplicado por 3, não a área."
+      ],
+      "explicacao": "Um terço de 6 cm é 2 cm; o novo quadrado 2 × 2 tem área de 4 cm² (36 ÷ 9 = 4).",
+      "dica": "Primeiro calcule 6 ÷ 3 para descobrir o novo lado."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 3,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 14,
+        "linhas": 8,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                6,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                12,
+                5
+              ],
+              [
+                8,
+                5
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                6,
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Quantos quadradinhos mede a área do polígono ampliado B?",
+      "alternativas": [
+        "16 cm²",
+        "8 cm²",
+        "20 cm²",
+        "24 cm²"
+      ],
+      "porque": [
+        "8 cm² seria só o dobro da área de A (4 cm²), esquecendo que a área quadruplica.",
+        "20 cm² é o perímetro de B, não a área.",
+        "24 cm² seria o retângulo completo 6 × 4 sem descontar o recorte de baixo à esquerda."
+      ],
+      "explicacao": "A figura A tem 4 quadradinhos; como todos os lados dobraram, B tem 4 × 4 = 16 quadradinhos (24 − 8 = 16).",
+      "dica": "Divida B em dois retângulos ou subtraia o canto recortado do retângulo 6 × 4."
+    },
+    {
+      "id": "ma-saeb-d5-ampliar-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA18",
+      "nivel": 3,
+      "figura": {
+        "tipo": "malha",
+        "colunas": 12,
+        "linhas": 8,
+        "lado": "1 cm",
+        "figuras": [
+          {
+            "nome": "A",
+            "pontos": [
+              [
+                1,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                5,
+                3
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "nome": "B",
+            "pontos": [
+              [
+                7,
+                1
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                9,
+                2
+              ],
+              [
+                7,
+                2
+              ]
+            ]
+          }
+        ]
+      },
+      "enunciado": "Reduzindo o retângulo A para obter B, qual foi a mudança verdadeira na área e nos ângulos?",
+      "alternativas": [
+        "A área caiu para 1/4 e os ângulos seguiram retos.",
+        "A área caiu pela metade e os ângulos seguiram retos.",
+        "A área caiu para 1/4 e os ângulos diminuíram.",
+        "A área e o perímetro caíram pela metade."
+      ],
+      "porque": [
+        "A área de A é 8 e a de B é 2 (2/8 = 1/4), não metade.",
+        "Na redução proporcional, os ângulos nunca diminuem.",
+        "Quem caiu pela metade foi o perímetro (12 para 6); a área caiu para 1/4."
+      ],
+      "explicacao": "A área de A (4 × 2 = 8) caiu para 2 (2 × 1 = 2), ou seja, 1/4 da original; os ângulos continuam retos.",
+      "dica": "Compare a área de A e a de B e lembre que os ângulos não mudam."
+    }
+  ]
+}
