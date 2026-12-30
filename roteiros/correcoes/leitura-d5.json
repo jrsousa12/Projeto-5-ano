@@ -1,0 +1,31 @@
+[
+ {
+  "id": "lp-saeb-d5-imagem-q05",
+  "porque": [
+   "O cartaz fala em trocar livros, e não em comprar livros novos.",
+   "O desenho mostra livros e setas de troca, sem nenhuma referência a roupas.",
+   "Não existe cobrança de ingresso em nenhuma linha do cartaz da biblioteca."
+  ]
+ },
+ {
+  "id": "lp-saeb-d5-imagem-q06",
+  "afirmacao": "No segundo quadro, a imagem e a fala de Rafa mostram que Pipoca saiu correndo."
+ },
+ {
+  "id": "lp-saeb-d5-imagem-q13",
+  "alternativas": ["mais segurança", "mais rapidez", "mais silêncio", "mais companhia"],
+  "porque": [
+   "Quem olhou só o emoji da pessoa andando pensou em pressa; o sinal de pare e as frases pedem calma.",
+   "Nenhuma palavra ou imagem do cartaz pede silêncio; o aviso é sobre olhar antes de atravessar.",
+   "O cartaz mostra uma pessoa sozinha e não fala em atravessar com outras pessoas."
+  ]
+ },
+ {
+  "id": "lp-saeb-d5-imagem-q15",
+  "enunciado": "A graça da tirinha está no fato de que Gael não quer entrar na banheira, mas fica feliz tomando ___."
+ },
+ {
+  "id": "lp-saeb-d5-imagem-q17",
+  "dica": "Compare o pedido da professora no quadro 1 com o que acontece no quadro 2."
+ }
+]

@@ -225,7 +225,7 @@
       "nivel": 1,
       "figura": {
         "tipo": "quadrinhos",
-        "titulo": "Lanche surpresa",
+        "titulo": "Jantar surpresa",
         "quadros": [
           {
             "cena": "🥦🍽️",
@@ -283,7 +283,7 @@
         "Pagar ingresso no sábado."
       ],
       "porque": [
-        "O cartaz fala em troca gratuita de livros, e não em compra de três volumes.",
+        "O cartaz fala em trocar livros, e não em comprar livros novos.",
         "O desenho mostra livros e setas de troca, sem nenhuma referência a roupas.",
         "Não existe cobrança de ingresso em nenhuma linha do cartaz da biblioteca."
       ],
@@ -326,7 +326,7 @@
           }
         ]
       },
-      "afirmacao": "No segundo quadro, o emoji de vento ao lado do esquilo e a fala 'ESPERA!' mostram que Pipoca saiu correndo.",
+      "afirmacao": "No segundo quadro, a imagem e a fala de Rafa mostram que Pipoca saiu correndo.",
       "resposta": true,
       "explicacao": "Correto. A combinação do esquilo correndo, do latido e do grito em maiúsculas mostra que o cão disparou atrás do esquilo."
     },
@@ -596,14 +596,14 @@
       "enunciado": "Juntando o semáforo, a placa de parada e o título, o cartaz ensina a atravessar a rua com ___.",
       "alternativas": [
         "mais segurança",
-        "muita pressa",
-        "pouca atenção",
-        "bastante corrida"
+        "mais rapidez",
+        "mais silêncio",
+        "mais companhia"
       ],
       "porque": [
-        "A placa de pare e o conselho de olhar os dois lados pedem calma, e não pressa.",
-        "O cartaz orienta exatamente o oposto: observar com cuidado antes de atravessar.",
-        "Correr na rua aumenta o risco; o aviso pede caminhar na faixa com atenção."
+        "Quem olhou só o emoji da pessoa andando pensou em pressa; o sinal de pare e as frases pedem calma.",
+        "Nenhuma palavra ou imagem do cartaz pede silêncio; o aviso é sobre olhar antes de atravessar.",
+        "O cartaz mostra uma pessoa sozinha e não fala em atravessar com outras pessoas."
       ],
       "explicacao": "Os símbolos de trânsito e as duas frases curtas reforçam que é preciso atravessar com segurança.",
       "dica": "Observe os três emojis de trânsito no centro do cartaz."
@@ -674,7 +674,7 @@
           }
         ]
       },
-      "enunciado": "A graça da tirinha está no fato de que Gael foge do chuveiro, mas fica feliz tomando ___.",
+      "enunciado": "A graça da tirinha está no fato de que Gael não quer entrar na banheira, mas fica feliz tomando ___.",
       "alternativas": [
         "banho de chuva",
         "suco gelado",
@@ -762,7 +762,7 @@
         "O rosto assustado de Caio no quadro 3 mostra susto pelo barulho, não sono."
       ],
       "explicacao": "O contraste entre o pedido de silêncio e o estrondo da caixa caindo explica o susto e a desculpa de Caio.",
-      "dica": "Compare o emoji do quadro 1 com o som e o rosto do quadro 3."
+      "dica": "Compare o pedido da professora no quadro 1 com o que acontece no quadro 2."
     },
     {
       "id": "lp-saeb-d5-imagem-q18",

@@ -99,7 +99,7 @@ No primeiro quadro, a expressão "TRIM! TRIM! TRIM!" serve para mostrar
 - **Dica:** Observe quem aparece falando no primeiro quadro.
 
 ### 4. Múltipla escolha · nível 1 · EF15LP14 · `lp-saeb-d5-imagem-q04`
-> 🖼️ Tirinha: Lanche surpresa. Quadro 1. Mãe diz: Fiz um jantar muito gostoso! Nina diz: Que beleza…
+> 🖼️ Tirinha: Jantar surpresa. Quadro 1. Mãe diz: Fiz um jantar muito gostoso! Nina diz: Que beleza…
 >
 > cena do quadro 1: 🥦🍽️
 
@@ -119,7 +119,7 @@ Observando a fala de Nina junto com o rosto dela e o prato na mesa, percebe-se q
 
 Segundo as palavras e as imagens do cartaz, o que a leitora precisa fazer para participar?
 - ✅ Levar um livro conservado para trocar.
-- ◻️ Comprar três livros novos na festa. — _O cartaz fala em troca gratuita de livros, e não em compra de três volumes._
+- ◻️ Comprar três livros novos na festa. — _O cartaz fala em trocar livros, e não em comprar livros novos._
 - ◻️ Doar roupas usadas na entrada da biblioteca. — _O desenho mostra livros e setas de troca, sem nenhuma referência a roupas._
 - ◻️ Pagar ingresso no sábado. — _Não existe cobrança de ingresso em nenhuma linha do cartaz da biblioteca._
 - **Gabarito:** Levar um livro conservado para trocar.
@@ -133,7 +133,7 @@ Segundo as palavras e as imagens do cartaz, o que a leitora precisa fazer para p
 >
 > cena do quadro 2: 🐿️💨
 
-No segundo quadro, o emoji de vento ao lado do esquilo e a fala 'ESPERA!' mostram que Pipoca saiu correndo.
+No segundo quadro, a imagem e a fala de Rafa mostram que Pipoca saiu correndo.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Correto. A combinação do esquilo correndo, do latido e do grito em maiúsculas mostra que o cão disparou atrás do esquilo.
 
@@ -233,9 +233,9 @@ Qual mensagem a tirinha transmite ao comparar as legendas e as imagens dos dois 
 
 Juntando o semáforo, a placa de parada e o título, o cartaz ensina a atravessar a rua com ___.
 - ✅ mais segurança
-- ◻️ muita pressa — _A placa de pare e o conselho de olhar os dois lados pedem calma, e não pressa._
-- ◻️ pouca atenção — _O cartaz orienta exatamente o oposto: observar com cuidado antes de atravessar._
-- ◻️ bastante corrida — _Correr na rua aumenta o risco; o aviso pede caminhar na faixa com atenção._
+- ◻️ mais rapidez — _Quem olhou só o emoji da pessoa andando pensou em pressa; o sinal de pare e as frases pedem calma._
+- ◻️ mais silêncio — _Nenhuma palavra ou imagem do cartaz pede silêncio; o aviso é sobre olhar antes de atravessar._
+- ◻️ mais companhia — _O cartaz mostra uma pessoa sozinha e não fala em atravessar com outras pessoas._
 - **Gabarito:** mais segurança
 - **Explicação:** Os símbolos de trânsito e as duas frases curtas reforçam que é preciso atravessar com segurança.
 - **Dica:** Observe os três emojis de trânsito no centro do cartaz.
@@ -258,7 +258,7 @@ Entre o primeiro e o segundo quadro, o sentimento de Pedro muda de medo para al�
 >
 > cena do quadro 2: 🌧️⚽
 
-A graça da tirinha está no fato de que Gael foge do chuveiro, mas fica feliz tomando ___.
+A graça da tirinha está no fato de que Gael não quer entrar na banheira, mas fica feliz tomando ___.
 - ✅ banho de chuva
 - ◻️ suco gelado — _Nenhuma bebida aparece nas cenas dos dois quadros da tirinha._
 - ◻️ lanche na sala — _Os quadros não mostram lanche nem sala de casa, e sim banheiro e chuva._
@@ -292,7 +292,7 @@ A onomatopeia "CABRUM!" em letras maiúsculas quebra a cena do primeiro quadro p
 - ◻️ a turma dormindo. — _O rosto assustado de Caio no quadro 3 mostra susto pelo barulho, não sono._
 - **Gabarito:** um estrondo alto no meio do silêncio.
 - **Explicação:** O contraste entre o pedido de silêncio e o estrondo da caixa caindo explica o susto e a desculpa de Caio.
-- **Dica:** Compare o emoji do quadro 1 com o som e o rosto do quadro 3.
+- **Dica:** Compare o pedido da professora no quadro 1 com o que acontece no quadro 2.
 
 ### 18. Múltipla escolha · nível 3 · EF15LP14 · `lp-saeb-d5-imagem-q18`
 > 🖼️ Tirinha: O ajudante. Quadro 1. Mãe diz: Quem quer ajudar a varrer a sala? Quadro 2. Lucas diz: Vou procurar meu caderno! Quadro 3. Lucas diz: Que difícil achar esse caderno…
