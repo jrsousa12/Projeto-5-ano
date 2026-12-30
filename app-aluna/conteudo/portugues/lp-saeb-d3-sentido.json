@@ -80,9 +80,9 @@
       "enunciado": "No bilhete, a expressão \"tirar de letra\" significa que Clara vai",
       "alternativas": [
         "conseguir fazer com facilidade.",
-        "escrever toda a letra da música.",
+        "escrever a letra da música.",
         "esquecer alguns passos de dança.",
-        "retirar um bilhete de dentro do bolso."
+        "tirar um papel de dentro do bolso."
       ],
       "porque": [
         "A tia não fala em escrever nenhuma letra musical, e sim em dançar bem.",
@@ -101,7 +101,7 @@
       "enunciado": "Nesse convite, a palavra \"pontual\" significa que a festa vai",
       "alternativas": [
         "começar na hora marcada.",
-        "terminar muito rapidamente.",
+        "terminar bem depressa.",
         "acontecer em um só ponto.",
         "ter jogos com pontuação."
       ],
@@ -143,8 +143,8 @@
       "enunciado": "Na receita, a palavra \"incorporar\" tem o sentido de",
       "alternativas": [
         "misturar completamente.",
-        "assar em um forno bem alto.",
-        "guardar dentro da geladeira.",
+        "assar em forno alto.",
+        "guardar na geladeira.",
         "dividir em vários pedaços."
       ],
       "porque": [
@@ -207,8 +207,8 @@
       "enunciado": "No texto, a palavra \"suspender\" tem o sentido de ___ a aula ao ar livre.",
       "alternativas": [
         "interromper por um tempo",
-        "pendurar em um lugar alto",
-        "começar um pouco mais cedo",
+        "pendurar em lugar alto",
+        "começar um pouco antes",
         "repetir de novo no sábado"
       ],
       "porque": [
@@ -228,9 +228,9 @@
       "enunciado": "Na notícia, a palavra \"abrigar\" significa",
       "alternativas": [
         "dar lar e proteção.",
-        "deixar de lado na rua.",
+        "deixar na rua.",
         "construir uma praça.",
-        "treinar para corridas."
+        "treinar para correr."
       ],
       "porque": [
         "O texto conta o oposto: os animais saíram da rua e foram adotados por famílias.",
@@ -249,8 +249,8 @@
       "enunciado": "De acordo com a fábula, dizer que a raposa era \"astuta\" significa que ela era",
       "alternativas": [
         "esperta e atenta.",
-        "alta e muito forte.",
-        "rápida para pular.",
+        "alta e forte.",
+        "rápida no pulo.",
         "tímida e assustada."
       ],
       "porque": [
@@ -270,9 +270,9 @@
       "enunciado": "No conto, a palavra \"devorou\" significa que Alice",
       "alternativas": [
         "leu com muita rapidez.",
-        "rasgou as folhas do livro.",
+        "rasgou o livro todo.",
         "comeu um lanche gostoso.",
-        "emprestou o livro à irmã."
+        "emprestou o livro."
       ],
       "porque": [
         "Ela ficou tão interessada na história que contou o final à irmã, sem destruir o livro.",
@@ -292,8 +292,8 @@
       "alternativas": [
         "envolve e cobre a rua.",
         "aperta com dois braços.",
-        "sacode os portões de ferro.",
-        "ilumina como uma lanterna."
+        "sacode os portões.",
+        "ilumina a rua toda."
       ],
       "porque": [
         "A noite não tem braços de verdade; aqui a palavra está em sentido figurado.",
@@ -333,8 +333,8 @@
       "enunciado": "Na fala de Mateus, a expressão \"dar uma força\" significa",
       "alternativas": [
         "ajudar na tarefa.",
-        "empurrar uma porta.",
-        "ganhar uma competição.",
+        "empurrar a porta.",
+        "ganhar um jogo.",
         "descansar um pouco."
       ],
       "porque": [
@@ -376,8 +376,8 @@
       "enunciado": "No conto, a palavra \"peso\" indica",
       "alternativas": [
         "grande responsabilidade.",
-        "o tamanho da mochila dela.",
-        "o cansaço depois de correr.",
+        "o tamanho da mochila.",
+        "o cansaço da corrida.",
         "a falta de equilíbrio dela."
       ],
       "porque": [
@@ -397,9 +397,9 @@
       "enunciado": "Na notícia, a expressão \"abrir as portas\" significa",
       "alternativas": [
         "receber os visitantes.",
-        "consertar as fechaduras.",
+        "trocar as fechaduras.",
         "ventilar os corredores.",
-        "esvaziar todas as salas."
+        "esvaziar as salas."
       ],
       "porque": [
         "A notícia trata de visitas gratuitas para famílias, e não de reparo em fechaduras.",
@@ -419,7 +419,7 @@
       "alternativas": [
         "movimento da água do rio.",
         "pedaço de metal com elos.",
-        "energia que liga lâmpadas.",
+        "energia das lâmpadas.",
         "fila de pessoas de mãos dadas."
       ],
       "porque": [

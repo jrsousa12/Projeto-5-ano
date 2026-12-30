@@ -84,9 +84,9 @@
       "enunciado": "Pelas pistas do bilhete, o que dá para concluir sobre o lugar do passeio?",
       "alternativas": [
         "O passeio será em um lugar frio.",
-        "O passeio será dentro da escola de Helena.",
-        "Helena vai ficar fora por uma semana inteira.",
-        "A turma vai sair de viagem depois do almoço."
+        "O passeio será na escola.",
+        "O passeio vai durar uma semana.",
+        "A turma vai sair depois do almoço."
       ],
       "porque": [
         "O bilhete fala em serra e viagem cedinho, sem indicar que o passeio acontecerá dentro da escola.",
@@ -105,9 +105,9 @@
       "enunciado": "Com base no convite, o que se pode concluir sobre o tipo de festa do Bento?",
       "alternativas": [
         "Será um piquenique no parque.",
-        "Será uma festa noturna em um salão fechado.",
-        "Será um encontro dentro de uma cozinha grande.",
-        "Será uma corrida de bicicletas perto do lago."
+        "Será uma festa à noite, em um salão.",
+        "Será um encontro na cozinha.",
+        "Será uma corrida de bicicletas."
       ],
       "porque": [
         "O convite marca às 14h, com protetor solar e ao ar livre, não à noite em lugar fechado.",
@@ -126,9 +126,9 @@
       "enunciado": "Por que o aviso pede que crianças fiquem longe da calçada lateral?",
       "alternativas": [
         "Para evitar acidentes com galhos.",
-        "Porque a praça será fechada para uma festa.",
-        "Porque os carros vão correr pela calçada lateral.",
-        "Para que o caminhão possa lavar toda a praça."
+        "Para a praça receber uma festa.",
+        "Para os carros usarem a calçada.",
+        "Para o caminhão lavar a praça."
       ],
       "porque": [
         "O texto não fala em festa nenhuma, apenas em poda de galhos secos na praça.",
@@ -146,10 +146,10 @@
       "texto": "Receita de Picolé de Manga\n\nBata duas mangas maduras com meio copo de água filtrada no liquidificador. Despeje a mistura em forminhas próprias, encaixe os palitos e leve ao congelador por quatro horas. Na hora de servir, passe água morna rapidinho do lado de fora da forminha para soltar.",
       "enunciado": "Por que a receita manda passar água morna do lado de fora da forminha?",
       "alternativas": [
-        "Para desenformar o picolé fácil.",
-        "Para deixar o picolé bem quente na hora de comer.",
-        "Para derreter toda a manga antes de misturar.",
-        "Para cozinhar a água filtrada com a fruta."
+        "Para desenformar o picolé com facilidade.",
+        "Para o picolé ficar quente na hora de comer.",
+        "Para derreter a manga antes de misturar.",
+        "Para cozinhar a água junto com a fruta."
       ],
       "porque": [
         "A água morna vai só rapidinho por fora da forma para soltar, não para esquentar o picolé.",
@@ -168,9 +168,9 @@
       "enunciado": "Qual situação esse cartaz procura evitar durante o verão?",
       "alternativas": [
         "A falta de água no bairro.",
-        "O atraso na hora de escovar os dentes cedo.",
-        "O excesso de banhos frios em dias quentes.",
-        "A sujeira acumulada nos baldes das casas."
+        "O atraso para escovar os dentes.",
+        "O excesso de banhos frios.",
+        "A sujeira dentro dos baldes."
       ],
       "porque": [
         "Fechar a torneira ao escovar os dentes não causa atraso; é um hábito de economia.",
@@ -211,14 +211,14 @@
       "enunciado": "Pelas pistas do aviso, é possível concluir que a aula será ___.",
       "alternativas": [
         "ao ar livre",
-        "no laboratório fechado da escola",
-        "dentro da sala de vídeo da escola",
-        "com todos sentados nas carteiras"
+        "no laboratório",
+        "na sala de vídeo",
+        "na sala de aula"
       ],
       "porque": [
         "O aviso fala em jardim com chão úmido da chuva, não em laboratório fechado.",
         "A turma vai observar folhas e formigas com lupas no jardim, e não ver um vídeo.",
-        "Para observar o chão do jardim, a turma precisará sair das carteiras."
+        "Para observar as folhas e as formigas do jardim, a turma precisará sair da sala."
       ],
       "explicacao": "Observar folhas e formigas no jardim e precisar de sapato fechado por causa do chão úmido indicam que a aula acontecerá ao ar livre.",
       "dica": "Repare onde a turma vai usar as lupas segundo o aviso."
@@ -232,9 +232,9 @@
       "enunciado": "O que o texto permite concluir sobre o trabalho feito no fim de semana?",
       "alternativas": [
         "A comunidade se uniu no mutirão.",
-        "O espaço continuou proibido para as crianças.",
-        "As tabelas de basquete foram retiradas da quadra.",
-        "A pintura das linhas brancas não ficou visível."
+        "As crianças não puderam usar a quadra.",
+        "As tabelas foram retiradas.",
+        "As linhas brancas se apagaram."
       ],
       "porque": [
         "Na segunda-feira de manhã a quadra já estava cheia de crianças jogando normalmente.",
@@ -253,9 +253,9 @@
       "enunciado": "Por que o rato sorriu tranquilo ao ouvir o sino do gato?",
       "alternativas": [
         "Porque saberia quando o gato chegava.",
-        "Porque o sino fez o gato ir embora da casa.",
-        "Porque o rato também ganhou um sino brilhante.",
-        "Porque o queijo passou a ficar dentro da toca."
+        "Porque o gato foi embora da casa.",
+        "Porque ele também ganhou um sino.",
+        "Porque o queijo passou a ficar na toca."
       ],
       "porque": [
         "O gato continuou na casa; apenas passou a usar uma coleira com sino.",
@@ -274,9 +274,9 @@
       "enunciado": "O que o gesto final de Caio mostra sobre como ele se sentiu?",
       "alternativas": [
         "Orgulhoso da conquista.",
-        "Chateado por ter caído duas vezes na grama.",
-        "Com medo de usar a bicicleta da prima outra vez.",
-        "Com raiva por ter treinado o sábado inteiro."
+        "Chateado por causa das quedas.",
+        "Com medo da bicicleta.",
+        "Com raiva do treino."
       ],
       "porque": [
         "Ele já havia sacudido a poeira e voltado a tentar até conseguir a volta completa.",
@@ -295,9 +295,9 @@
       "enunciado": "Pelas pistas do poema, o que a criança construiu com a folha de papel?",
       "alternativas": [
         "Um avião de papel.",
-        "Um barquinho para navegar no rio.",
-        "Um caderno para fazer o dever.",
-        "Uma flor para deixar no vaso."
+        "Um barquinho de papel.",
+        "Um caderno de papel.",
+        "Uma flor de papel."
       ],
       "porque": [
         "O poema fala em voar por cima do muro alto com o vento, não em navegar na água.",
@@ -316,9 +316,9 @@
       "enunciado": "Por que pequenas algas conseguem crescer nos pelos do bicho-preguiça?",
       "alternativas": [
         "Porque ele se move devagar.",
-        "Porque ele vive mergulhado no fundo do mar.",
-        "Porque as garras dele espalham tinta verde.",
-        "Porque o animal não tem pelos nas costas."
+        "Porque ele vive no fundo do mar.",
+        "Porque as garras soltam tinta.",
+        "Porque ele não tem pelos."
       ],
       "porque": [
         "O verbete diz que ele vive em árvores altas das florestas, e não no mar.",
@@ -337,9 +337,9 @@
       "enunciado": "Pelas pistas do diálogo, o que Bruno acha que vai acontecer logo?",
       "alternativas": [
         "Vai começar a chover.",
-        "O sol vai ficar muito forte em minutos.",
-        "O ônibus vai passar mais cedo que o normal.",
-        "A escola vai reabrir para uma nova aula."
+        "O sol vai esquentar.",
+        "O ônibus vai passar mais cedo.",
+        "A escola vai reabrir."
       ],
       "porque": [
         "Nuvens pretas e vento forte indicam tempo ruim, e não sol forte.",
@@ -379,10 +379,10 @@
       "texto": "Conto\n\nO presente na mesa\n\nQuando entrou em casa depois do trabalho, tia Sônia viu a pia limpa, os pratos secos e um desenho colorido apoiado na mesa da cozinha. No desenho, havia duas pessoas de mãos dadas com muitos corações. Ao lado, um copo de suco e um bilhete diziam: \"Obrigado por cuidar sempre de mim!\". Tia Sônia secou uma lágrima no rosto e sorriu devagar.",
       "enunciado": "Por que tia Sônia secou uma lágrima e sorriu ao ver a cozinha?",
       "alternativas": [
-        "Ela ficou emocionada.",
-        "Ela ficou irritada porque o desenho estava na mesa.",
-        "Ela achou o suco azedo demais para beber.",
-        "Ela lembrou que precisava limpar toda a pia."
+        "Ela ficou emocionada com o carinho.",
+        "Ela ficou irritada com o desenho.",
+        "Ela achou o suco azedo demais.",
+        "Ela lembrou de limpar a pia."
       ],
       "porque": [
         "A lágrima acompanhada de um sorriso e do bilhete carinhoso mostra afeto, não irritação.",
@@ -401,9 +401,9 @@
       "enunciado": "O que o aumento das doações indica sobre a reação dos moradores ao projeto?",
       "alternativas": [
         "A população aprovou a ideia.",
-        "Os moradores pararam de usar os pontos de ônibus.",
-        "Os livros ficaram trancados dentro dos ônibus.",
-        "A prefeitura proibiu a leitura durante a viagem."
+        "As pessoas deixaram de usar os pontos.",
+        "Os livros ficaram trancados.",
+        "A leitura foi proibida."
       ],
       "porque": [
         "Se os pontos continuam movimentados e ninguém reclama da espera, as pessoas seguem usando-os.",
@@ -422,9 +422,9 @@
       "enunciado": "De que maneira mover cada olho para um lado ajuda o camaleão na caça?",
       "alternativas": [
         "Ele observa sem ser notado.",
-        "Ele enxerga melhor na escuridão da noite.",
-        "Ele muda o formato da cauda para correr.",
-        "Ele assusta o inseto mexendo a cabeça toda."
+        "Ele enxerga melhor no escuro.",
+        "Ele corre usando a cauda.",
+        "Ele assusta o inseto antes."
       ],
       "porque": [
         "O verbete não menciona caça noturna nem escuridão.",
@@ -443,9 +443,9 @@
       "enunciado": "Pelo desfecho da fábula, dá para concluir que a atitude do primeiro viajante ___.",
       "alternativas": [
         "fez o amigo ajudá-lo depois",
-        "fez os dois voltarem sem água pela estrada",
-        "impediu que o amigo chegasse até a vila",
-        "acabou com a amizade entre os viajantes"
+        "deixou os dois sem água",
+        "impediu o amigo de ir à vila",
+        "acabou com a amizade deles"
       ],
       "porque": [
         "O texto mostra que ambos dividiram a água fresca e depois chegaram até a vila.",

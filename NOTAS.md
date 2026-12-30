@@ -15,7 +15,6 @@
 8. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 9. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
 10. Cadastrar os assuntos de Matemática só com texto (D6, D10, D13, D15, D16, D23, D25) e pedir mais questões de D8, D9, D11 e D20 (etapa 10.5, item 5) — modelo **Opus**
-11. Leitura D4 e D6 (já no app): a alternativa certa é a mais curta em 16 de 16 questões; reescrever com o corrigir.js (D3: 10 de 16) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

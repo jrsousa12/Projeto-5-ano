@@ -84,9 +84,9 @@
       "enunciado": "Qual é o assunto principal desse bilhete?",
       "alternativas": [
         "A preparação para um jogo.",
-        "A compra de uma garrafa nova para a escola.",
-        "As regras do jantar em família durante a semana.",
-        "O tamanho do uniforme azul usado pelo time."
+        "A compra de uma garrafa.",
+        "As regras do jantar em família.",
+        "O tamanho do uniforme azul."
       ],
       "porque": [
         "A garrafa já existia e foi posta na geladeira; o bilhete trata de todos os preparos para o jogo.",
@@ -105,9 +105,9 @@
       "enunciado": "Esse convite trata principalmente de",
       "alternativas": [
         "um encontro para jogar em grupo.",
-        "a história antiga dos jogos de tabuleiro no Brasil.",
-        "o preparo de sucos naturais na varanda da escola.",
-        "as regras completas do jogo de dama e dominó."
+        "a história dos jogos de tabuleiro.",
+        "o preparo de sucos naturais.",
+        "as regras da dama e do dominó."
       ],
       "porque": [
         "O texto não conta a história antiga dos jogos, apenas convida para uma tarde divertida.",
@@ -125,10 +125,10 @@
       "texto": "Aviso\n\nCuidando dos livros da biblioteca\n\nAntes de abrir um livro, verifique se suas mãos estão limpas e secas. Não dobre o canto das páginas para marcar onde parou; peça um marcador colorido no balcão. Ao terminar a leitura, guarde o exemplar no lugar combinado para que o próximo leitor também aproveite.",
       "enunciado": "Qual é o tema central desse aviso?",
       "alternativas": [
-        "Conservação dos livros da biblioteca.",
-        "A entrega de marcadores coloridos na escola inteira.",
-        "Os melhores horários para ler livros em casa.",
-        "A criação de uma história sobre limpeza das mãos."
+        "A conservação dos livros da biblioteca.",
+        "A entrega de marcadores coloridos.",
+        "Os melhores horários para ler em casa.",
+        "Uma história sobre lavar as mãos."
       ],
       "porque": [
         "Pedir um marcador é apenas uma das dicas para cuidar das páginas, e não o assunto todo.",
@@ -147,14 +147,14 @@
       "enunciado": "Qual é o assunto principal desse texto?",
       "alternativas": [
         "Como fazer brigadeiro de colher.",
-        "Como cultivar cacau para produzir chocolate em pó.",
-        "A importância de usar potinhos decorados em festas.",
-        "Os cuidados gerais com o fogão da cozinha inteira."
+        "Como plantar cacau para o chocolate.",
+        "Como decorar potinhos para festas.",
+        "Como usar o fogão com cuidado."
       ],
       "porque": [
         "O texto não explica como se planta cacau, apenas usa chocolate em pó na receita.",
         "Os potinhos aparecem só na última frase, como forma de servir o doce pronto.",
-        "Falar de fogão inteiro é amplo demais; o foco é apenas o preparo do doce."
+        "O fogo baixo é só um passo da receita; o foco é o preparo do doce."
       ],
       "explicacao": "Ingredientes e modo de fazer explicam passo a passo como preparar um brigadeiro de colher.",
       "dica": "Olhe o título e veja que ação todo o texto ensina."
@@ -168,13 +168,13 @@
       "enunciado": "Sobre o que esse cartaz informa principalmente?",
       "alternativas": [
         "Vacinação gratuita de cães e gatos.",
-        "A venda de coleiras novas na praça do bairro.",
-        "A história das doenças de animais no planeta inteiro.",
-        "A adoção de filhotes encontrados perto da praça."
+        "Venda de coleiras na praça.",
+        "História das doenças dos animais.",
+        "Adoção de filhotes achados na praça."
       ],
       "porque": [
         "A coleira é citada apenas como regra de segurança para levar os cães ao local.",
-        "Falar de doenças no planeta inteiro é amplo demais para esse cartaz local.",
+        "O cartaz cita só a raiva, para explicar a vacina; ele não conta a história das doenças.",
         "O cartaz trata de vacinar animais que já têm dono, e não de adoção."
       ],
       "explicacao": "O cartaz traz dia, horário, local e regras para a campanha de vacinação gratuita de cães e gatos.",
@@ -211,13 +211,13 @@
       "enunciado": "O texto tem como assunto principal ___ na praça interna.",
       "alternativas": [
         "a regra de horário para bicicletas e patins",
-        "o preço de patins novos vendidos perto da escola",
-        "a reforma completa de várias praças da cidade",
-        "o treino diário dos corredores menores da escola"
+        "a venda de bicicletas e patins novos",
+        "a reforma do piso e dos portões",
+        "o treino de corrida dos alunos menores"
       ],
       "porque": [
         "O aviso não fala em vender patins nem menciona preços em nenhum momento.",
-        "Não se trata de reforma da cidade inteira, e sim de um horário em uma praça.",
+        "O aviso não fala em reforma; ele explica um horário de uso da praça.",
         "As crianças correndo são citadas apenas para explicar por que existe o horário."
       ],
       "explicacao": "Tanto o título quanto o corpo do aviso tratam do horário certo para andar de bicicleta e patins com segurança.",
@@ -232,9 +232,9 @@
       "enunciado": "Qual frase resume melhor a ideia central dessa notícia?",
       "alternativas": [
         "Alunos fizeram brinquedos com sucata.",
-        "Visitantes aprenderam a fabricar caixas de papelão.",
-        "A escola explicou como surgem os ventos fortes no país.",
-        "Os grupos juntaram tampinhas para guardar na sala."
+        "Visitantes fabricaram caixas de papelão.",
+        "A escola explicou os ventos do país.",
+        "Os grupos guardaram tampinhas na sala."
       ],
       "porque": [
         "As caixas foram reaproveitadas pelos alunos, e não fabricadas pelos visitantes.",
@@ -253,9 +253,9 @@
       "enunciado": "Qual é a ideia central dessa fábula?",
       "alternativas": [
         "A troca de ajuda entre amigos.",
-        "A vida dos animais que moram perto do rio.",
-        "A força das teias grossas encontradas na floresta.",
-        "O tamanho do bico usado para carregar água fresca."
+        "A vida dos animais do rio.",
+        "A força das teias da floresta.",
+        "O tamanho do bico do passarinho."
       ],
       "porque": [
         "Falar de todos os animais perto do rio é amplo demais para a história dos dois.",
@@ -274,9 +274,9 @@
       "enunciado": "Do que trata principalmente essa história?",
       "alternativas": [
         "O começo de uma amizade nova.",
-        "A diferença entre dois tipos de maçãs doces.",
-        "Como arrumar o banco do pátio antes do recreio.",
-        "Os motivos que levam famílias a mudar de bairro."
+        "A diferença entre as maçãs.",
+        "A arrumação do banco do pátio.",
+        "Os motivos da mudança de escola."
       ],
       "porque": [
         "As maçãs servem só como gesto de carinho no encontro das duas meninas.",
@@ -295,9 +295,9 @@
       "enunciado": "Qual é o tema principal do poema?",
       "alternativas": [
         "Os sons do dia a dia na rua.",
-        "O barulho irritante das bicicletas na cidade inteira.",
-        "As brincadeiras que acontecem dentro da escola.",
-        "Como cuidar de galos que acordam cedo no quintal."
+        "O barulho chato das bicicletas.",
+        "As brincadeiras na escola.",
+        "O cuidado com os galos."
       ],
       "porque": [
         "O poema fala da bicicleta com carinho, como um sino divertido, não como algo irritante.",
@@ -316,9 +316,9 @@
       "enunciado": "Qual é o assunto principal desse verbete?",
       "alternativas": [
         "Características e hábitos do beija-flor.",
-        "O tamanho das diferentes flores encontradas nas matas.",
-        "A receita do néctar doce produzido pelas plantas.",
-        "A diferença entre asas curtas e penas escuras."
+        "Tamanhos e cores das flores das matas.",
+        "Receita do néctar feito pelas plantas.",
+        "Diferenças entre as asas de várias aves."
       ],
       "porque": [
         "As flores aparecem apenas para explicar do que a ave se alimenta.",
@@ -337,9 +337,9 @@
       "enunciado": "Sobre o que Nina e Pedro conversam principalmente?",
       "alternativas": [
         "O crescimento dos girassóis.",
-        "A melhor cor de tinta para pintar o pátio.",
-        "A quantidade de chuva que cai durante o ano.",
-        "O tamanho dos vasos usados dentro da sala."
+        "A cor da tinta do pátio.",
+        "A quantidade de chuva do ano.",
+        "O tamanho dos vasos da sala."
       ],
       "porque": [
         "O amarelo citado no fim vem das flores dos girassóis, não de tinta.",
@@ -380,9 +380,9 @@
       "enunciado": "Qual alternativa expressa melhor o tema central desse conto?",
       "alternativas": [
         "Preservar memórias de família.",
-        "A lista completa de ingredientes da festa junina.",
-        "O modo certo de limpar gavetas antigas da cozinha.",
-        "Como evitar manchas de açúcar em folhas de caderno."
+        "Listar comidas da festa junina.",
+        "Limpar as gavetas da cozinha.",
+        "Evitar manchas nos cadernos."
       ],
       "porque": [
         "A festa junina aparece como apenas um dos exemplos dentro do caderno antigo.",
@@ -401,9 +401,9 @@
       "enunciado": "Qual é a ideia central dessa notícia?",
       "alternativas": [
         "Um jornal feito pelos alunos.",
-        "A invenção da imprensa no mundo inteiro.",
-        "O horário certo para desenhar tirinhas no recreio.",
-        "Como construir uma caixa para guardar sugestões."
+        "A invenção da imprensa no mundo.",
+        "O horário de desenhar tirinhas.",
+        "A caixa de sugestões."
       ],
       "porque": [
         "Falar da imprensa no mundo inteiro é amplo demais para uma notícia escolar.",
@@ -422,9 +422,9 @@
       "enunciado": "Qual é o assunto principal explicado pelo verbete?",
       "alternativas": [
         "A importância da polinização.",
-        "Como as abelhas constroem colmeias em árvores.",
-        "Os alimentos consumidos pelo mundo inteiro.",
-        "A velocidade do vento em dias quentes de verão."
+        "A construção das colmeias.",
+        "Os alimentos do mundo inteiro.",
+        "A velocidade do vento."
       ],
       "porque": [
         "As abelhas aparecem apenas como um exemplo de quem leva o pólen, sem citar colmeias.",
@@ -443,9 +443,9 @@
       "enunciado": "O poema tem como tema central ___.",
       "alternativas": [
         "a paciência ao cultivar uma planta",
-        "a compra de sementes raras em uma feira grande",
+        "a compra de sementes na feira",
         "o sabor das frutas colhidas no país",
-        "as ferramentas usadas para cavar buracos fundos"
+        "as ferramentas para cavar o chão"
       ],
       "porque": [
         "O poema fala em escolher a semente com calma, sem citar compra nem feira.",
