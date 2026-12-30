@@ -23,6 +23,7 @@ _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira d
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
 
 ## 30/12/2026 — etapa 10.5, item 5 (leitura que falta)
+- **Lote-19 em espera (30/12)**: o Gemini atingiu o limite. O prompt está pronto em `roteiros/lotes/lote-19.md` (reta numérica e gráficos). Quando o dono pedir ("me envia o prompt"), colar o texto completo desse arquivo na resposta; não gerar outro lote.
 - 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15), sem conteúdo ainda. Vão ao Gemini de 2 em 2; o `ciclo.js` gera o lote seguinte sozinho.
 - **Conferir com a BNCC original**: os textos de EF15LP01, EF35LP26, EF35LP29, EF05LP04, EF05LP07, EF05LP10, EF05LP15 e EF05LP16 em `habilidades.json` foram escritos sem acesso ao documento (rede bloqueada).
 - **Figuras nas questões: autorizadas pelo dono e prontas (30/12)**. A questão guarda só os dados (`figura`); o app desenha: tabela, gráfico de colunas, reta numérica, malha, mapa, formas, tirinha e cartaz (as duas últimas com emojis). 7 assuntos cadastrados: LP D5 e Matemática D1, D2, D3+D4, D5, D14+D22, D27+D28.

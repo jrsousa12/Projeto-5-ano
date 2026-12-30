@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: bf9c93f -->
+<!-- ultimo-commit: c089d6c -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -51,6 +51,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ma-saeb-d5-ampliar (20 questões)
 - ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-18.md (Matemática com figura: ma-saeb-d3-poligonos, ma-saeb-d5-ampliar) e enviar a resposta; depois os outros assuntos com figura (o ciclo.js gera os lotes) — Polígonos (D3+D4) e ampliação (D5) importados de .zip; gabarito errado da q19 de ampliação corrigido e 20 questões ajustadas
 - 📦 `bf9c93f` Importa ma-saeb-d3-poligonos, ma-saeb-d5-ampliar (aguarda aprovação)
+- 📦 `c089d6c` Matemática D3 e D5 (polígonos e ampliação): gabarito e questões corrigidos e prompt lote-19 (reta e gráficos)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática
