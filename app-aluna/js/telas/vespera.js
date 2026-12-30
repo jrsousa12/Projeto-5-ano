@@ -4,7 +4,7 @@ import { esc, md } from '../util/html.js';
 import { hoje, diasEntre, dataBonita } from '../util/datas.js';
 import { clauFala } from '../clau.js';
 import { materia, assunto } from '../conteudo.js';
-import { assuntosDaProva } from '../grupos.js';
+import { assuntosMarcados } from '../grupos.js';
 import { cabecalho, barra } from '../comum.js';
 import { PASSOS_VESPERA, situacaoVespera, marcarVespera } from '../motor/vespera.js';
 import { somFesta } from '../sons.js';
@@ -13,7 +13,7 @@ const ROTA_PASSO = { resumao: 'resumao', relampago: 'relampago', simulado: 'simu
 
 export function telaVespera(app, mid) {
   const m = materia(mid);
-  if (!m || !assuntosDaProva(mid).length) { location.hash = '#inicio'; return; }
+  if (!m || !assuntosMarcados(mid).length) { location.hash = '#inicio'; return; }
   const cor = `var(--${m.id})`;
   const s = situacaoVespera(app.estado, mid, hoje());
   const n = m.prova ? diasEntre(hoje(), m.prova) : null;
@@ -38,7 +38,7 @@ export function telaVespera(app, mid) {
 
 export async function telaResumaoMateria(app, mid) {
   const m = materia(mid);
-  const aids = m ? assuntosDaProva(mid) : [];
+  const aids = m ? assuntosMarcados(mid) : [];
   if (!aids.length) { location.hash = '#inicio'; return; }
   const cor = `var(--${m.id})`;
   const lista = await Promise.all(aids.map(assunto));

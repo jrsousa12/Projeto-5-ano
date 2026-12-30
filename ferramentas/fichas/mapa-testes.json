@@ -19,7 +19,8 @@
     "chefao": "node tests/chefao.mjs",
     "ciclo": "node tests/ciclo.mjs",
     "diagnostico": "node tests/diagnostico.mjs",
-    "trilha": "node tests/trilha.mjs"
+    "trilha": "node tests/trilha.mjs",
+    "calendario": "node tests/calendario.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -47,11 +48,12 @@
     { "padrao": "tests/ciclo.mjs", "testes": ["ciclo"] },
     { "padrao": "tests/diagnostico.mjs", "testes": ["diagnostico"] },
     { "padrao": "tests/trilha.mjs", "testes": ["trilha"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha"] },
-    { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos", "diagnostico", "trilha"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha"] },
-    { "padrao": "painel-professor/**", "testes": ["painel", "recursos"] },
+    { "padrao": "tests/calendario.mjs", "testes": ["calendario"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario"] },
+    { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos", "diagnostico", "trilha", "calendario"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario"] },
+    { "padrao": "painel-professor/**", "testes": ["painel", "recursos", "calendario"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]
 }

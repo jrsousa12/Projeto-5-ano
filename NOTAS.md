@@ -2,18 +2,20 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)**
+**Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa**
 - Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa — modelo **Opus**
-3. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
-4. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
+2. Etapa 10.5, item 5: conteúdo que falta (LP: D5, D7, D8, D9, D11 a D15; Matemática: 16 descritores e mais questões de D8, D9, D11 e D20) — modelo **Opus**
+3. Painel: tabela 'Assuntos' do relatório passa da largura do celular (já era assim antes) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
 
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
+
+## 30/12/2026 — etapa 11 (calendário)
+- Dono aprovou: **um calendário só para as duas alunas**; link com o **calendário inteiro** (não um link por prova: corrigir ou apagar ficaria confuso); prazo opcional nas tarefas; pais veem no aparelho da aluna até a etapa 13.
 
 ## 05/12/2026 — motor especialista (revisor automático)
 - Dono pediu um revisor automático de questões de todas as matérias (fatos, gabarito × explicação, linguagem do 5º ano, ortografia, quase iguais, habilidade × matéria, nota de risco). Versão **sem internet**: só regras e fichas em `ferramentas/fichas/especialista/`; só avisa.

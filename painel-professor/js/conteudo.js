@@ -1,12 +1,15 @@
 // Conteúdo lido da pasta do app da aluna: matérias, índice (o que está aprovado), habilidades, assuntos e atividades de casa.
 // assunto() já aplica os ajustes do professor (questões escondidas/criadas); assuntoOriginal() é o arquivo puro.
 import { aplicarAjustes } from '../../app-aluna/js/motor/ajustes-professor.js';
+import { comCalendario } from '../../app-aluna/js/motor/calendario.js';
+import { hoje } from '../../app-aluna/js/util/datas.js';
 const BASE = '../app-aluna/conteudo/';
 let materias = [];
 let indice = {};
 let habilidades = {};
 let atividades = [];
 let ajustes = null;
+let calendario = null;
 const cache = new Map();
 
 const json = async (f) => { const r = await fetch(BASE + f); if (!r.ok) throw new Error(f); return r.json(); };
@@ -17,8 +20,9 @@ export async function iniciarConteudo() {
   materias = m.materias; indice = i; habilidades = h; atividades = at;
 }
 
-// Matérias com "ativa": false ficam no projeto, mas fora do app.
-export const listaMaterias = () => materias.filter((m) => m.ativa !== false);
+export function definirCalendario(c) { calendario = c || null; }
+// Datas das provas: as do calendário do professor, quando há um. Matérias com "ativa": false ficam no projeto, mas fora do app.
+export const listaMaterias = () => materias.filter((m) => m.ativa !== false).map((m) => comCalendario(m, calendario, hoje()));
 // Atividades de casa só das matérias ativas.
 export const listaAtividades = () => atividades.filter((x) => {
   const i = infoAssunto(x.assunto);

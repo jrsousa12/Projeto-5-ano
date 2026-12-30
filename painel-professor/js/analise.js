@@ -43,7 +43,7 @@ export function pontosDeAtencao(r, hoje) {
   Object.entries(r.c || {}).filter(([, n]) => n >= 3)
     .forEach(([aid, n]) => lista.push(`📒 ${tituloAssunto(aid)}: ${n} questões no caderno de erros.`));
   listaMaterias().filter((m) => m.prova && m.prova >= hoje && diasEntre(hoje, m.prova) <= 7).forEach((m) => {
-    const falta = m.assuntos.filter((a) => pronto(a.id) && !(r.a[a.id]?.[2] > 0)).map((a) => a.titulo);
+    const falta = m.assuntos.filter((a) => pronto(a.id) && (!m.assuntosProva?.length || m.assuntosProva.includes(a.id)) && !(r.a[a.id]?.[2] > 0)).map((a) => a.titulo);
     if (falta.length) lista.push(`📅 Prova de ${m.nome} em ${dataBonita(m.prova)}: ${falta.length} assunto(s) ainda sem estrelas (${falta.slice(0, 3).join(', ')}${falta.length > 3 ? '…' : ''}).`);
   });
   const recente = r.s.some((d) => d >= somarDias(r.d, -2));

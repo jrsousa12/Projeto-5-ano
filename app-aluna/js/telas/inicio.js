@@ -5,20 +5,21 @@ import { clauFala } from '../clau.js';
 import { saudacao } from '../motor/clau-falas.js';
 import { ordemPorProva } from '../util/ordem-provas.js';
 import { listaMaterias, proximaProva, disponivel, assunto } from '../conteudo.js';
-import { assuntosDaProva, assuntosDaProximaProva } from '../grupos.js';
+import { assuntosDaProva, assuntosMarcados, assuntosDaProximaProva } from '../grupos.js';
 import { paraRevisarHoje } from '../motor/revisao.js';
 import { lerRodada } from '../estado.js';
 import { tarefasAbertas, situacaoTarefa, estrelasDoEstado } from '../motor/tarefas.js';
 import { blocosDoApp, descritoresDoApp } from '../questoes-descritor.js';
 import { paraTreinar } from '../motor/trilha.js';
 import { blocoFeito } from '../motor/diagnostico.js';
+import { cartaoCalendario } from './calendario.js';
 import { cartaoMissao } from '../missao-cartao.js';
 import { situacaoVespera } from '../motor/vespera.js';
 import { curiosidadeDoDia } from '../motor/curiosidade.js';
 
 // Curiosidade do dia (fato da próxima prova): carrega depois, sem atrasar a tela.
 async function mostrarCuriosidade(el) {
-  const c = await curiosidadeDoDia(proximaProva(hoje()), hoje(), assuntosDaProva, assunto).catch(() => null);
+  const c = await curiosidadeDoDia(proximaProva(hoje()), hoje(), assuntosMarcados, assunto).catch(() => null);
   if (!c || !el.isConnected) return;
   el.innerHTML = `<div class="cartao curiosidade" style="border-left-color:var(--${c.materia.id})">💡 <strong>Você sabia?</strong>
     <p>${md(c.texto)}</p>${c.extra ? `<small>${md(c.extra)}</small>` : ''}
@@ -113,6 +114,7 @@ export function telaInicio(app) {
     ${clauFala(app.momento ? `${saud.texto}<br><small class="fala-momento">${app.momento.fala}</small>` : saud.texto, saud.exp)}
     ${tarefa}
     ${contagem(e)}
+    ${cartaoCalendario(e)}
     ${rodada ? `<a class="cartao continuar" href="${rodada.volta}">▶️ <strong>Continuar de onde parou</strong><br><span>${esc(rodada.titulo)}</span></a>` : ''}
     ${revisar ? `<a class="cartao revisar" href="#revisar">🔁 <strong>Revisar hoje</strong><br><span>${revisar} ${revisar === 1 ? 'questão separada' : 'questões separadas'} pela Clau</span></a>` : ''}
     ${conviteTrilha(e)}

@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 30/12._
 
 ### 👉 Próxima tarefa
-- Etapa 11: calendário de provas e tarefas (aguarda autorização do dono para o código)
+- Teste tests/ideias.mjs falha às vezes (clique que trava por 30 s); achar a causa
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Provas
@@ -43,7 +43,7 @@ _Atualizado em 30/12._
 | 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
 | 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ✅ feito (29/12) | Opus |
 | 10.5 | Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens | 🔄 andamento | Opus |
-| 11 | Acompanhamento: calendário de provas e tarefas | ⏳ pendente | Opus |
+| 11 | Acompanhamento: calendário de provas e tarefas | ✅ feito | Opus |
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
 
@@ -107,7 +107,7 @@ Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini
 |---|---|---|
 | 10 | **Metas e alertas por habilidade.** Cada habilidade BNCC ganha estado: 🟢 dominada (≥ 80% nas últimas 10 questões), 🟡 em progresso, 🔴 precisa de atenção. Painel mostra "o que está fraco" e sugere assuntos para reforçar; a aluna vê versão leve com a Clau. | Usa os dados que o app já coleta; sem servidor. **Começa aqui.** |
 | 10.5 | **Matriz Saeb 2027 (5º ano).** (1) Gravar os descritores como ficha fixa: **LP D1 a D15** (leitura: localizar informação, inferir, tema, fato × opinião, gêneros, coesão, ironia, pontuação…) e **Matemática D1 a D28** (espaço e forma, grandezas e medidas, números e operações, tratamento da informação), copiados das matrizes oficiais do Saeb. (2) Ligar cada assunto e questão a um descritor, ao lado do código BNCC. (3) Refazer as metas da etapa 10 **por descritor** (mesmos 80% nas últimas 10). (4) **Recomposição das aprendizagens:** diagnóstico inicial por descritor e trilha de reforço que volta a habilidades de anos anteriores quando o descritor está fraco. (5) **Conteúdo novo** (Gemini, `prompt-gemini.js`): LP em leitura e interpretação (textos curtos + questões por descritor) e Matemática nas lacunas. | **Itens 1 a 4 feitos (30/12)**; falta o 5. Cobertura atual: LP 2/15, Matemática 12/28 (`relatorios/saeb.md`). Vem **antes** do calendário (etapa 11). O conteúdo novo começa **depois** do mapeamento (itens 1 a 3), para saber o que falta de verdade. |
-| 11 | **Calendário de provas e tarefas.** O professor cadastra provas, trabalhos e entregas (hoje as datas ficam no `materias.json`); aluna e pais veem, com a contagem regressiva que já existe. | Datas viajam por link (`#t=`), como as tarefas. |
+| 11 | **Calendário de provas e tarefas.** O professor cadastra provas, trabalhos e entregas (hoje as datas ficam no `materias.json`); aluna e pais veem, com a contagem regressiva que já existe. | **Feita (30/12).** Link próprio (`#c=`) com o calendário inteiro. |
 | 12 | **Diário e observações do professor**, por aluna, com data e habilidade opcional. Só o marcado como "compartilhar" chega aos pais. | Só o primeiro nome da aluna; nada no Git. |
 | 13 | **Visão dos pais**: tela simples, sem PIN de professor, com progresso, alertas, calendário e observações compartilhadas. | Por link/arquivo; servidor só se for realmente preciso (ver abaixo). |
 

@@ -5,7 +5,7 @@
 .entrar { padding-top: 2rem; max-width: 600px; margin-inline: auto; }
 .form-pin, .form-tarefa { display: grid; gap: .8rem; margin: 1rem 0; }
 .form-pin label, .form-tarefa > label { display: grid; gap: .3rem; font-weight: 700; }
-.form-pin input, .form-tarefa select, .form-tarefa textarea, .link-pronto input, .acoes-linha select {
+.form-pin input, .form-tarefa select, .form-tarefa textarea, .form-tarefa input[type="date"], .link-pronto input, .acoes-linha select {
   font: inherit; padding: .6rem .8rem; border: 2px solid var(--linha); border-radius: 12px; background: #fff; }
 .form-pin input { font-size: 1.4rem; letter-spacing: .3em; text-align: center; }
 .aviso { color: var(--erro); font-weight: 700; min-height: 1.2em; margin: 0; }
@@ -38,6 +38,7 @@
 .escolha-materia .chave { font-weight: 400; }
 .link-pronto { display: grid; gap: .6rem; background: var(--ok-fundo); border-radius: var(--raio); padding: 1rem; margin: 1rem 0; }
 .tarefa-enviada { background: var(--papel); border-radius: 14px; padding: .7rem .9rem; margin: .6rem 0; box-shadow: var(--sombra); }
+.escolha-materia[hidden] { display: none; }
 .tarefa-enviada p { margin: .1rem 0; }
 .btn.mini-sec { min-height: 36px; padding: .3rem .8rem; font-size: .85rem; }
 .lista-links .cartao { margin: .4rem 0; padding: .7rem 1rem; }

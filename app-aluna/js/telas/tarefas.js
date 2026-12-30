@@ -20,6 +20,7 @@ function cartaoTarefa(t, estado) {
   return `<article class="tarefa ${s.completa ? 'completa' : ''}">
     <h2>📌 Tarefa de ${dataBonita(t.d)} ${s.completa ? '✅' : ''}</h2>
     ${t.m ? `<p class="recado">“${esc(t.m)}”</p>` : ''}
+    ${t.p ? `<p class="nota">🗓️ Entregar até <strong>${dataBonita(t.p)}</strong></p>` : ''}
     <p class="nota">Meta: ${'★'.repeat(t.e)} em cada assunto · ${s.feitos} de ${s.total} feitos</p>
     ${barra(s.feitos / s.total)}
     <ul class="lista-tarefa">${s.itens.map((i) => `<li class="${i.feito ? 'feito' : ''}">

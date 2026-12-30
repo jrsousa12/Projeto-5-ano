@@ -13,7 +13,7 @@ import { registrarResposta, paraRevisarHoje } from '../motor/revisao.js';
 import { montarPratica, montarPraticaMista } from '../motor/sessao.js';
 import { questoesSorteadas, assuntosSorteados, TREINOS } from '../motor/sorteio.js';
 import { montarRelampago } from '../motor/simulado.js';
-import { assuntosDaProva, assuntosDaProximaProva, gruposDe } from '../grupos.js';
+import { assuntosMarcados, assuntosDaProximaProva, gruposDe } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { somAcerto, somErro } from '../sons.js';
@@ -46,7 +46,7 @@ function rodadaTreino(app, semente, mid) {
 }
 
 async function rodadaRelampago(app, mid, semente) {
-  const grupos = await gruposDe(assuntosDaProva(mid), semente);
+  const grupos = await gruposDe(assuntosMarcados(mid), semente);
   const itens = montarRelampago(app.estado, grupos);
   return { volta: `#relampago/${mid}`, titulo: `⚡ Relâmpago: ${materia(mid).nome}`, alvo: null, relampago: mid, itens, i: 0, acertos: 0, semente };
 }
@@ -71,7 +71,7 @@ async function prepararRodada(app, alvo, treino, mid) {
 // mid: matéria da revisão-relâmpago (rota #relampago/mid).
 export async function telaPratica(app, alvo = null, treino = false, mid = null) {
   const m = mid ? materia(mid) : treino ? materia(treino) : alvo ? materiaDoAssunto(alvo) : null;
-  if ((alvo && (!m || !disponivel(alvo))) || (mid && (!m || !assuntosDaProva(mid).length))) { location.hash = '#inicio'; return; }
+  if ((alvo && (!m || !disponivel(alvo))) || (mid && (!m || !assuntosMarcados(mid).length))) { location.hash = '#inicio'; return; }
   const cor = m ? `var(--${m.id})` : 'var(--revisar)';
   const voltar = mid ? `#materia/${mid}` : treino ? `#materia/${treino}` : alvo ? `#assunto/${alvo}` : '#inicio';
   const rodada = await prepararRodada(app, alvo, treino, mid);

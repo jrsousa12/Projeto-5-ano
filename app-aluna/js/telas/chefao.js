@@ -11,7 +11,7 @@ import { correta } from '../questoes/corrigir.js';
 import { registrarResposta } from '../motor/revisao.js';
 import { montarChefao, vidaDoChefao, aindaDa, metaPara } from '../motor/chefao.js';
 import { chefaoDe } from '../motor/fichas-chefao.js';
-import { assuntosDaProva, gruposDe } from '../grupos.js';
+import { assuntosMarcados, gruposDe } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { ligarSaida } from '../sair-rodada.js';
 import { calar } from '../voz.js';
@@ -23,7 +23,7 @@ async function prepararRodada(mid) {
   const salva = lerRodada();
   if (salva && salva.volta === volta && salva.chefao) return salva;
   const semente = Date.now();
-  const itens = montarChefao(await gruposDe(assuntosDaProva(mid), semente));
+  const itens = montarChefao(await gruposDe(assuntosMarcados(mid), semente));
   return { volta, titulo: `⚔️ Desafio da Clau: ${materia(mid).nome}`, chefao: true, mid, itens, i: 0, acertos: 0, respostas: [], semente };
 }
 
@@ -39,7 +39,7 @@ function cartaoChefao(mid, acertos, meta, golpe = '') {
 
 export async function telaChefao(app, mid) {
   const m = materia(mid);
-  if (!m || !assuntosDaProva(mid).length) { location.hash = '#inicio'; return; }
+  if (!m || !assuntosMarcados(mid).length) { location.hash = '#inicio'; return; }
   const cor = `var(--${m.id})`;
   const voltar = `#materia/${mid}`;
   const rodada = await prepararRodada(mid);

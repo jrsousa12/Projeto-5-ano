@@ -1,5 +1,5 @@
 // Dados em link: objeto → JSON → base64url (sem "/", "+" nem "="), e o caminho de volta.
-// Usado no relatório (aluna → professor, #r=) e na tarefa (professor → aluna, #t=).
+// Usado no relatório (aluna → professor, #r=) e na tarefa e no calendário (professor → aluna, #t= e #c=).
 export function codificar(obj) {
   const bytes = new TextEncoder().encode(JSON.stringify(obj));
   let bin = '';

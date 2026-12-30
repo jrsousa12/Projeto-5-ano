@@ -1,0 +1,17 @@
+/* Meu calendário (telas/calendario.js) */
+.cartao.calendario-cartao { border-left: 8px solid var(--geografia); }
+.eventos { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; }
+.evento { background: var(--papel); border-radius: var(--raio); box-shadow: var(--sombra); padding: .9rem 1rem; border-left: 8px solid var(--cor, var(--amarelo)); display: grid; gap: .4rem; justify-items: start; overflow-wrap: anywhere; }
+.evento p, .evento h3 { margin: 0; }
+.evento h3 { font-size: 1.1rem; }
+.evento .quando { display: flex; justify-content: space-between; gap: .6rem; width: 100%; color: var(--suave); }
+.evento .quando strong { color: var(--destaque); }
+.evento.atrasado .quando strong { color: var(--erro); }
+.evento.feito { border-left-color: var(--ok); }
+.evento .recado { font-style: italic; }
+.evento .chave { min-height: 44px; font-weight: 700; }
+.cai-na-prova { width: 100%; }
+.cai-na-prova summary { cursor: pointer; font-weight: 700; padding: .4rem 0; }
+.cai-na-prova ul { margin: .2rem 0 .4rem; padding-left: 1.2rem; }
+.cai-na-prova li { padding: .3rem 0; }
+.cai-na-prova a { color: var(--texto); font-weight: 700; }

@@ -1,4 +1,4 @@
-// Tarefas do professor (chegam por link #t=...). Tarefa: { id, d: data, m: recado, a: [assuntos], e: estrelas pedidas }.
+// Tarefas do professor (chegam por link #t=...). Tarefa: { id, d: data, m: recado, a: [assuntos], e: estrelas pedidas, p: entregar até (opcional) }.
 // Um assunto da tarefa fica feito quando a aluna tem pelo menos `e` estrelas nele.
 // Também usado pelo painel do professor, com os assuntos vindos do relatório.
 
@@ -12,6 +12,7 @@ export function receberTarefa(estado, t, hoje) {
   estado.tarefas ||= {};
   if (!estado.tarefas[t.id]) {
     estado.tarefas[t.id] = { id: t.id, d: t.d || hoje, m: String(t.m || '').slice(0, 200), a: t.a.slice(0, 30), e: Math.min(3, Math.max(1, Number(t.e) || 2)), recebida: hoje };
+    if (/^\d{4}-\d{2}-\d{2}$/.test(t.p)) estado.tarefas[t.id].p = t.p;
   }
   return estado.tarefas[t.id];
 }

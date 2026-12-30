@@ -1,12 +1,14 @@
 // Carrega o índice das matérias e os assuntos (arquivos JSON em conteudo/).
 import { previaLigada } from './estado.js';
 import { aplicarAjustes } from './motor/ajustes-professor.js';
-import { diaDeReferencia } from './util/datas.js';
+import { comCalendario } from './motor/calendario.js';
+import { hoje as diaDeHoje, diaDeReferencia } from './util/datas.js';
 
 let materias = null;
 let indice = null;
 let atividades = [];
 let ajustes = null; // questões escondidas/criadas pelo professor (estado.professor)
+let calendario = null; // datas do professor (estado.calendario.atual)
 const cache = new Map();
 
 async function json(caminho) {
@@ -22,11 +24,17 @@ export async function iniciarConteudo() {
 }
 
 // Matérias com "ativa": false ficam no projeto, mas fora do app (foco em LP e Matemática).
-const ativas = () => materias.materias.filter((m) => m.ativa !== false);
-export const listaMaterias = ativas;
+// As datas das provas vêm do calendário do professor, quando há um.
+const refHoje = () => diaDeReferencia(diaDeHoje());
+const ativas = (ref) => materias.materias.filter((m) => m.ativa !== false).map((m) => comCalendario(m, calendario, ref));
+export const listaMaterias = () => ativas(refHoje());
 export const listaAtividades = () => atividades;
 export function definirAjustes(a) { ajustes = a || null; }
-export const materia = (id) => materias.materias.find((m) => m.id === id);
+export function definirCalendario(c) { calendario = c || null; }
+export function materia(id) {
+  const m = materias.materias.find((x) => x.id === id);
+  return m && comCalendario(m, calendario, refHoje());
+}
 export const materiaDoAssunto = (aid) => materias.materias.find((m) => m.assuntos.some((a) => a.id === aid));
 
 // Pronto para a aluna: existe e foi revisado (ou o modo prévia está ligado).
@@ -52,7 +60,7 @@ export async function assunto(aid) {
 // Depois das 12h, as provas de hoje não contam mais (ver diaDeReferencia).
 export function proximaProva(hoje, agora = new Date()) {
   const ref = diaDeReferencia(hoje, agora);
-  const futuras = ativas().filter((m) => m.prova && m.prova >= ref).sort((a, b) => a.prova.localeCompare(b.prova));
+  const futuras = ativas(ref).filter((m) => m.prova && m.prova >= ref).sort((a, b) => a.prova.localeCompare(b.prova));
   if (!futuras.length) return null;
   const data = futuras[0].prova;
   return { data, materias: futuras.filter((m) => m.prova === data) };

@@ -3,7 +3,7 @@ import { aplicarTema } from './tema.js';
 import { definirAcessorio } from './clau.js';
 import { acessorioEscolhido } from './motor/clau-visual.js';
 import { carregar, salvar } from './estado.js';
-import { iniciarConteudo, definirAjustes, proximaProva } from './conteudo.js';
+import { iniciarConteudo, definirAjustes, definirCalendario, proximaProva } from './conteudo.js';
 import { momentoClau, momentoLigado } from './motor/clau-momento.js';
 import { telaInicio, telaBoasVindas } from './telas/inicio.js';
 import { telaMateria } from './telas/materia.js';
@@ -13,6 +13,7 @@ import { TREINOS } from './motor/sorteio.js';
 import { telaPerfil } from './telas/perfil.js';
 import { telaImprimir } from './telas/imprimir.js';
 import { telaTarefas } from './telas/tarefas.js';
+import { telaCalendario } from './telas/calendario.js';
 import { telaSimulado } from './telas/simulado.js';
 import { telaDiagnostico } from './telas/diagnostico.js';
 import { telaTrilha } from './telas/trilha.js';
@@ -41,6 +42,7 @@ import { telaMercadinho } from './telas/mercadinho.js';
 import { telaMedidas } from './telas/medidas.js';
 import { telaPassoAPasso } from './telas/passo-a-passo.js';
 import { ajustesValidos, limparAjustes } from './motor/ajustes-professor.js';
+import { receberCalendario } from './motor/calendario.js';
 import { receberTarefa } from './motor/tarefas.js';
 import { decodificar } from './util/link.js';
 import { novasMedalhas } from './motor/medalhas.js';
@@ -92,6 +94,7 @@ const ROTAS = {
   perfil: telaPerfil,
   imprimir: telaImprimir,
   tarefas: telaTarefas,
+  calendario: telaCalendario,
 };
 
 const app = {
@@ -138,6 +141,13 @@ const app = {
       } else toast('Este link do professor não abriu. Peça outro ao professor.');
       history.replaceState(null, '', '#inicio');
     }
+    // Calendário do professor (#c=...): o mais novo substitui o anterior.
+    if (location.hash.startsWith('#c=')) {
+      const r = receberCalendario(this.estado, decodificar(location.hash.slice(3)));
+      if (r === 'novo') { this.salvar(); definirCalendario(this.estado.calendario.atual); }
+      toast({ novo: '📅 Calendário do professor atualizado!', antigo: 'Você já tem um calendário mais novo. 👍' }[r] || 'Este link de calendário não abriu. Peça outro ao professor.');
+      history.replaceState(null, '', this.estado.nome ? '#calendario' : '#inicio');
+    }
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
     document.body.dataset.rota = this.estado.nome ? nome : 'boasvindas'; // telas grandes: largura por tela
     if (!this.estado.nome) { telaBoasVindas(this); return; }
@@ -167,6 +177,7 @@ document.addEventListener('click', (ev) => {
 (async () => {
   app.aplicarAjustes();
   definirAjustes(app.estado.professor);
+  definirCalendario(app.estado.calendario?.atual);
   try {
     await iniciarConteudo();
   } catch {

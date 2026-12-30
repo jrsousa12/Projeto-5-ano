@@ -26,6 +26,7 @@ export function telaLista(painel) {
       ${clauFala(alunas.length ? `Oi, professor! Tenho relatório de <strong>${alunas.length}</strong> aluna(s).` : 'Oi, professor! Ainda não chegou nenhum relatório.', 'feliz')}
       <div class="atalhos">
         <a class="btn grande" href="#tarefa">📌 Mandar tarefa</a>
+        <a class="btn grande sec" href="#calendario">📅 Calendário de provas</a>
         <a class="btn grande sec" href="#exercicios">🖨️ Exercícios para imprimir</a>
         <a class="btn grande sec" href="#questoes">🛠️ Editar questões</a>
       </div>

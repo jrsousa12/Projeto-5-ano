@@ -3,7 +3,7 @@ import { esc } from './util/html.js';
 import { clau } from './clau.js';
 import { hoje } from './util/datas.js';
 import { listaMaterias, proximaProva, disponivel } from './conteudo.js';
-import { assuntosDaProva, assuntosDaProximaProva } from './grupos.js';
+import { assuntosMarcados, assuntosDaProximaProva } from './grupos.js';
 import { barra } from './comum.js';
 import { situacaoMissao, QUESTOES_MISSAO } from './motor/missao.js';
 import { paraRevisarHoje } from './motor/revisao.js';
@@ -12,7 +12,7 @@ import { jogosDaMateria } from './motor/jogos.js';
 // Matéria da missão: a da próxima prova (com assuntos liberados); senão, a primeira com assuntos.
 function materiaDaMissao(d) {
   const p = proximaProva(d);
-  const daProva = p?.materias.find((m) => assuntosDaProva(m.id).length);
+  const daProva = p?.materias.find((m) => assuntosMarcados(m.id).length);
   return daProva || listaMaterias().find((m) => m.assuntos.some((a) => disponivel(a.id)));
 }
 

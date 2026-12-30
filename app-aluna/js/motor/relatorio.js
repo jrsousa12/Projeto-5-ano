@@ -3,7 +3,8 @@
 //   q: { descritor do Saeb: igual a h }, p: ponto de partida { descritor: [pontos no 1º, pontos no último, data] },
 //   l: trilha { descritor: [passo, revendo cartões, vezes sem bater a meta, desde, data de lembrar, data da conclusão] },
 //   c: { assunto: questões no caderno }, m: medalhas, s: dias estudados (14 dias), r: últimas rodadas, t: tarefas recebidas,
-//   k: recordes dos jogos e desafios, f: atividades de casa feitas, e: id dos ajustes do professor recebidos }
+//   k: recordes dos jogos e desafios, f: atividades de casa feitas, e: id dos ajustes do professor recebidos,
+//   g: calendário { i: id do calendário recebido, f: itens marcados como feitos } }
 import { somarDias } from '../util/datas.js';
 
 const VERSAO_RELATORIO = 1;
@@ -36,6 +37,7 @@ export function montarRelatorio(estado, hoje) {
     k: estado.recordes || {},
     f: Object.keys(estado.casa || {}),
     e: estado.professor?.id || '',
+    g: { i: estado.calendario?.atual?.id || '', f: Object.keys(estado.calendario?.feitos || {}) },
   };
 }
 

@@ -10,7 +10,7 @@ import { correta } from '../questoes/corrigir.js';
 import { registrarResposta } from '../motor/revisao.js';
 import { montarSimulado } from '../motor/simulado.js';
 import { TAMANHO_CURTO } from '../motor/vespera.js';
-import { assuntosDaProva, gruposDe, nomeDoAlvo } from '../grupos.js';
+import { assuntosMarcados, gruposDe, nomeDoAlvo } from '../grupos.js';
 import { lerRodada, gravarRodada } from '../estado.js';
 import { ligarSaida } from '../sair-rodada.js';
 import { calar } from '../voz.js';
@@ -40,13 +40,13 @@ function escolherTamanho(app, mid, cor, voltar) {
 async function prepararSimulado(app, mid, curto, tamanho) {
   const volta = `#${curto ? 'simuladocurto' : 'simulado'}/${mid}`;
   const semente = Date.now();
-  const itens = montarSimulado(await gruposDe(assuntosDaProva(mid), semente), curto ? TAMANHO_CURTO : tamanho);
+  const itens = montarSimulado(await gruposDe(assuntosMarcados(mid), semente), curto ? TAMANHO_CURTO : tamanho);
   return { volta, titulo: `📝 Simulado${curto ? ' curto' : ''}: ${nomeDoAlvo(mid)}`, simulado: true, curto, mid, itens, i: 0, respostas: [], inicio: Date.now(), semente };
 }
 
 // curto: simulado do plano da véspera (#simuladocurto/materia), com TAMANHO_CURTO questões.
 export async function telaSimulado(app, mid = 'geral', curto = false) {
-  if (!assuntosDaProva(mid).length || (curto && mid === 'geral')) { location.hash = '#inicio'; return; }
+  if (!assuntosMarcados(mid).length || (curto && mid === 'geral')) { location.hash = '#inicio'; return; }
   const cor = mid === 'geral' ? 'var(--revisar)' : `var(--${materia(mid).id})`;
   const voltar = mid === 'geral' ? '#inicio' : curto ? `#vespera/${mid}` : `#materia/${mid}`;
   const rodada = rodadaSalva(mid, curto)
