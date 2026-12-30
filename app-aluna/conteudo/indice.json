@@ -127,6 +127,14 @@
     "revisada": true,
     "questoes": 40
   },
+  "ma-saeb-d1-mapas": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ma-saeb-d2-solidos": {
+    "revisada": false,
+    "questoes": 20
+  },
   "hi-constituicao": {
     "revisada": true,
     "questoes": 40

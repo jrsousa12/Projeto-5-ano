@@ -1,0 +1,663 @@
+{
+  "id": "ma-saeb-d2-solidos",
+  "materia": "matematica",
+  "titulo": "Sólidos geométricos e planificações",
+  "habilidades": [
+    "EF05MA16"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos desmontar caixinhas e cones na nossa imaginação para descobrir cada sólido e seus segredos!",
+  "objetivos": [
+    "Vou aprender a separar sólidos que rolam (corpos redondos) dos que têm apenas faces planas (poliedros).",
+    "Vou aprender a contar faces, vértices e arestas de cubos, blocos, prismas e pirâmides.",
+    "Vou aprender a descobrir qual sólido se forma quando dobramos uma planificação."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Poliedros e corpos redondos",
+      "texto": "Os **poliedros** têm todas as faces planas (como o cubo e a pirâmide) e não rolam. Os **corpos redondos** têm alguma parte arredondada (como cilindro, cone e esfera) e conseguem rolar.",
+      "exemplo": "Uma bola de futebol é uma esfera; uma caixa de sapatos é um bloco retangular."
+    },
+    {
+      "titulo": "Faces, arestas e vértices",
+      "texto": "**Face** é cada lado plano do sólido. **Aresta** é cada linha onde duas faces se encontram. **Vértice** é cada cantinho ou ponta onde as arestas se juntam.",
+      "exemplo": "O cubo tem 6 faces quadradas, 12 arestas e 8 vértices."
+    },
+    {
+      "titulo": "Diferença entre prisma e pirâmide",
+      "texto": "O **prisma** tem duas bases iguais e paralelas ligadas por faces retangulares. A **pirâmide** tem uma única base e todas as faces laterais são triângulos que se encontram em um bico (ápice).",
+      "exemplo": "A pirâmide de base quadrada tem 1 quadrado e 4 triângulos."
+    },
+    {
+      "titulo": "O que é uma planificação?",
+      "texto": "A **planificação** é o molde do sólido aberto e esticado no papel, como se desmontássemos uma caixa sem cortar fora suas faces. Olhar a forma e a quantidade das peças ajuda a acertar o sólido.",
+      "exemplo": "Dois círculos e um retângulo formam a planificação do cilindro."
+    },
+    {
+      "titulo": "Dicas rápidas para reconhecer moldes",
+      "texto": "Um círculo mais um setor em forma de leque forma o **cone**. Três retângulos e dois triângulos formam o **prisma triangular**. Seis quadrados iguais formam o **cubo**.",
+      "exemplo": "Se o molde tiver 4 triângulos juntos em volta de 1 quadrado, é uma pirâmide quadrada."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Cuidado para não trocar prisma por pirâmide: olhe se há duas bases iguais ou uma ponta com triângulos.",
+    "Na contagem de faces do bloco retangular e do cubo, os números são iguais: 6 faces, 12 arestas e 8 vértices.",
+    "A esfera não tem nenhuma face plana. Por isso, não dá para fazer um molde dela aberto no papel."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Poliedro",
+      "significado": "Sólido formado por faces planas, como cubo, prisma e pirâmide."
+    },
+    {
+      "termo": "Corpo redondo",
+      "significado": "Sólido com superfície arredondada que pode rolar, como cone, cilindro e esfera."
+    },
+    {
+      "termo": "Face",
+      "significado": "Superfície plana que forma o lado do sólido."
+    },
+    {
+      "termo": "Aresta",
+      "significado": "Linha reta onde duas faces se encontram."
+    },
+    {
+      "termo": "Vértice",
+      "significado": "Ponto ou canto onde as arestas se juntam."
+    },
+    {
+      "termo": "Planificação",
+      "significado": "Desenho do sólido aberto e esticado no papel plano."
+    }
+  ],
+  "resumao": [
+    "Cubo e bloco retangular: 6 faces, 12 arestas e 8 vértices.",
+    "Pirâmide quadrada: 5 faces (1 quadrado e 4 triângulos), 8 arestas e 5 vértices.",
+    "Pirâmide triangular: 4 faces triangulares, 6 arestas e 4 vértices.",
+    "Prisma triangular: 5 faces (2 triângulos e 3 retângulos), 9 arestas e 6 vértices.",
+    "Cilindro (2 círculos + 1 retângulo), cone (1 círculo + parte curva) e esfera rolam.",
+    "Para identificar uma planificação, conte e observe a forma de cada face."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d2-solidos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "cubo"
+          }
+        ]
+      },
+      "enunciado": "Observe a figura A. Quantas faces quadradas ela possui?",
+      "alternativas": [
+        "6 faces",
+        "4 faces",
+        "8 faces",
+        "12 faces"
+      ],
+      "porque": [
+        "4 faces contam só os lados em volta, esquecendo a base e a tampa.",
+        "8 é o número de vértices (cantinhos) do cubo, e não de faces.",
+        "12 é o número de arestas (linhas) do cubo, e não de faces."
+      ],
+      "explicacao": "O cubo é como um dado comum: tem 6 faces quadradas iguais (frente, trás, esquerda, direita, cima e baixo).",
+      "dica": "Pense em um dado de jogo e conte até que número ele vai."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "cubo"
+          },
+          {
+            "nome": "B",
+            "forma": "esfera"
+          },
+          {
+            "nome": "C",
+            "forma": "piramide-quadrada"
+          }
+        ]
+      },
+      "enunciado": "Entre os sólidos mostrados na figura, qual deles rola facilmente em qualquer direção?",
+      "alternativas": [
+        "Esfera (B)",
+        "Cubo (A)",
+        "Pirâmide (C)",
+        "Nenhum deles"
+      ],
+      "porque": [
+        "O cubo tem todas as faces planas e não rola facilmente.",
+        "A pirâmide tem base plana e lados triangulares que não rolam.",
+        "O sólido B é completamente arredondado e rola em qualquer direção."
+      ],
+      "explicacao": "A esfera (B) é um corpo redondo sem nenhuma face plana, por isso rola para qualquer lado.",
+      "dica": "Procure o sólido que lembra o formato de uma bola."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-cubo"
+          }
+        ]
+      },
+      "enunciado": "Dobrar corretamente o molde A forma qual sólido geométrico?",
+      "alternativas": [
+        "Cubo",
+        "Cilindro",
+        "Cone",
+        "Pirâmide quadrada"
+      ],
+      "porque": [
+        "O cilindro precisa de dois círculos e um retângulo no molde.",
+        "O cone precisa de um círculo e uma parte arredondada em forma de leque.",
+        "A pirâmide quadrada precisa de 1 quadrado e 4 triângulos."
+      ],
+      "explicacao": "O molde mostra 6 quadrados iguais, que ao serem dobrados fecham um cubo.",
+      "dica": "Conte quantos quadrados formam a figura planificada."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-cilindro"
+          }
+        ]
+      },
+      "enunciado": "Qual sólido é montado ao fechar a planificação mostrada?",
+      "alternativas": [
+        "Cilindro",
+        "Bloco retangular",
+        "Cone",
+        "Prisma triangular"
+      ],
+      "porque": [
+        "O bloco retangular é formado por 6 faces retangulares, sem círculos.",
+        "O cone tem apenas um círculo na base, não dois.",
+        "O prisma triangular tem dois triângulos nas bases, em vez de círculos."
+      ],
+      "explicacao": "Dois círculos iguais ligados a um retângulo formam a planificação do cilindro.",
+      "dica": "Observe as duas peças redondas iguais no molde."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "piramide-quadrada"
+          }
+        ]
+      },
+      "enunciado": "Observando o sólido A, quantos vértices (pontas) ele tem ao todo?",
+      "alternativas": [
+        "5 vértices",
+        "4 vértices",
+        "8 vértices",
+        "6 vértices"
+      ],
+      "porque": [
+        "4 são apenas os cantos da base quadrada, faltando contar o bico de cima.",
+        "8 vértices pertencem ao cubo ou ao bloco retangular.",
+        "6 vértices pertencem ao prisma triangular."
+      ],
+      "explicacao": "A pirâmide de base quadrada tem 4 vértices na base e 1 vértice no topo, somando 5.",
+      "dica": "Conte os cantinhos da base e não esqueça a ponta do topo."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "cilindro"
+          },
+          {
+            "nome": "B",
+            "forma": "cone"
+          }
+        ]
+      },
+      "afirmacao": "Os dois sólidos mostrados na figura (A e B) são classificados como corpos redondos.",
+      "resposta": true,
+      "explicacao": "Correto. Tanto o cilindro quanto o cone têm superfície arredondada e conseguem rolar."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q07",
+      "tipo": "vf",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "bloco"
+          }
+        ]
+      },
+      "afirmacao": "O sólido A possui todas as 6 faces com forma de triângulo.",
+      "resposta": false,
+      "explicacao": "Falso. O bloco retangular tem 6 faces com forma de retângulo (ou quadrado), e nenhuma face triangular."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 1,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-cone"
+          }
+        ]
+      },
+      "enunciado": "A planificação A tem um círculo e uma parte arredondada em forma de leque. Qual sólido ela forma?",
+      "alternativas": [
+        "Cone",
+        "Cilindro",
+        "Esfera",
+        "Pirâmide triangular"
+      ],
+      "porque": [
+        "O cilindro tem dois círculos e um retângulo.",
+        "A esfera não pode ser planificada com um círculo e um leque.",
+        "A pirâmide triangular é formada somente por triângulos retos."
+      ],
+      "explicacao": "A base circular com o lado em forma de leque fecha um cone, parecido com um chapéu de festa.",
+      "dica": "Pense em um chapéu de aniversário aberto sobre a mesa."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-piramide-quadrada"
+          }
+        ]
+      },
+      "enunciado": "Qual sólido corresponde à planificação desenhada na figura?",
+      "alternativas": [
+        "Pirâmide quadrada",
+        "Pirâmide triangular",
+        "Prisma triangular",
+        "Cubo"
+      ],
+      "porque": [
+        "A pirâmide triangular tem base triangular, e no centro há um quadrado.",
+        "O prisma triangular tem 2 triângulos e 3 retângulos.",
+        "O cubo é formado por 6 quadrados, sem nenhum triângulo."
+      ],
+      "explicacao": "Um quadrado no centro cercado por 4 triângulos forma a pirâmide de base quadrada.",
+      "dica": "Olhe a forma da peça central e conte os triângulos ao redor."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "bloco"
+          }
+        ]
+      },
+      "enunciado": "Observe o sólido A. Quantas arestas (linhas de encontro entre faces) ele possui?",
+      "alternativas": [
+        "12 arestas",
+        "8 arestas",
+        "6 arestas",
+        "10 arestas"
+      ],
+      "porque": [
+        "8 é o número de vértices (cantinhos) do bloco.",
+        "6 é o número de faces planas do bloco.",
+        "Contar 10 arestas deixa de fora dois lados da base ou do topo."
+      ],
+      "explicacao": "O bloco retangular tem 4 arestas em cima, 4 arestas embaixo e 4 arestas em pé: 4 + 4 + 4 = 12.",
+      "dica": "Conte as linhas do teto, do chão e as paredes verticais."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-prisma-triangular"
+          }
+        ]
+      },
+      "enunciado": "Ao dobrar a planificação A, que tipo de sólido será montado?",
+      "alternativas": [
+        "Prisma triangular",
+        "Pirâmide triangular",
+        "Pirâmide quadrada",
+        "Bloco retangular"
+      ],
+      "porque": [
+        "A pirâmide triangular tem apenas 4 triângulos, sem retângulos.",
+        "A pirâmide quadrada tem 1 quadrado e 4 triângulos.",
+        "O bloco retangular tem 6 retângulos, sem triângulos."
+      ],
+      "explicacao": "Três faces retangulares com duas bases triangulares formam um prisma triangular.",
+      "dica": "Veja que o molde tem duas bases iguais e lados retangulares."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "prisma-triangular"
+          },
+          {
+            "nome": "B",
+            "forma": "piramide-triangular"
+          }
+        ]
+      },
+      "enunciado": "Comparando os sólidos A e B, qual característica aparece somente no sólido A?",
+      "alternativas": [
+        "Tem 3 faces retangulares e 2 bases triangulares.",
+        "Tem 4 faces em forma de triângulo.",
+        "Tem uma única ponta no alto.",
+        "Consegue rolar."
+      ],
+      "porque": [
+        "Ter todas as faces triangulares é característica da pirâmide triangular (B).",
+        "A única ponta no topo (ápice) caracteriza a pirâmide (B).",
+        "Tanto A quanto B são poliedros; nenhum deles rola."
+      ],
+      "explicacao": "O prisma triangular (A) tem duas bases triangulares e três lados retangulares; a pirâmide (B) tem 4 triângulos.",
+      "dica": "Compare o formato das faces laterais dos dois sólidos."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "piramide-triangular"
+          }
+        ]
+      },
+      "enunciado": "O sólido A é formado por 4 faces em forma de ___.",
+      "alternativas": [
+        "triângulo",
+        "quadrado",
+        "retângulo",
+        "círculo"
+      ],
+      "porque": [
+        "Não há nenhum quadrado na base nem nos lados dessa pirâmide.",
+        "Retângulos aparecem no bloco ou no prisma, não nessa pirâmide.",
+        "Círculos pertencem a corpos redondos como cone e cilindro."
+      ],
+      "explicacao": "A pirâmide de base triangular tem 1 base e 3 faces laterais, todas triangulares.",
+      "dica": "Observe quantos lados cada face da figura A tem."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q14",
+      "tipo": "vf",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "cubo"
+          },
+          {
+            "nome": "B",
+            "forma": "bloco"
+          }
+        ]
+      },
+      "afirmacao": "Os sólidos A e B têm exatamente a mesma quantidade de faces, vértices e arestas.",
+      "resposta": true,
+      "explicacao": "Correto. Tanto o cubo quanto o bloco retangular têm 6 faces, 8 vértices e 12 arestas."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q15",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-bloco"
+          }
+        ]
+      },
+      "enunciado": "Ao montar a planificação A, as faces se fecham formando um ___.",
+      "alternativas": [
+        "bloco retangular",
+        "cilindro",
+        "prisma triangular",
+        "cone"
+      ],
+      "porque": [
+        "O cilindro precisa de dois círculos em vez de faces retangulares.",
+        "O prisma triangular exige duas bases em forma de triângulo.",
+        "O cone precisa de um círculo e uma parte arredondada."
+      ],
+      "explicacao": "Seis faces retangulares unidas formam a planificação de um bloco retangular.",
+      "dica": "Olhe o formato de cada uma das 6 peças do molde."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA16",
+      "nivel": 2,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-piramide-triangular"
+          }
+        ]
+      },
+      "afirmacao": "A planificação A tem 4 triângulos e serve para montar um cubo.",
+      "resposta": false,
+      "explicacao": "Falso. Quatro triângulos fecham uma pirâmide triangular; para montar um cubo são necessários 6 quadrados."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 3,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "prisma-triangular"
+          }
+        ]
+      },
+      "enunciado": "Quantas arestas e quantos vértices tem o sólido A ao todo?",
+      "alternativas": [
+        "9 arestas e 6 vértices",
+        "6 arestas e 9 vértices",
+        "8 arestas e 5 vértices",
+        "12 arestas e 8 vértices"
+      ],
+      "porque": [
+        "Os números estão trocados: o prisma triangular tem mais arestas (linhas) do que vértices (cantos).",
+        "8 arestas e 5 vértices pertencem à pirâmide de base quadrada.",
+        "12 arestas e 8 vértices pertencem ao cubo e ao bloco retangular."
+      ],
+      "explicacao": "São 3 arestas na base, 3 no topo e 3 ligando as bases (9 arestas), além de 3 vértices em cada base (6 vértices).",
+      "dica": "Conte as linhas e pontas das duas bases triangulares e as 3 linhas laterais."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 3,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "plan-cubo"
+          },
+          {
+            "nome": "B",
+            "forma": "plan-bloco"
+          },
+          {
+            "nome": "C",
+            "forma": "plan-piramide-quadrada"
+          },
+          {
+            "nome": "D",
+            "forma": "plan-cilindro"
+          }
+        ]
+      },
+      "enunciado": "Qual dessas planificações monta um sólido com 5 faces, sendo 4 triângulos e 1 quadrado?",
+      "alternativas": [
+        "Planificação C",
+        "Planificação A",
+        "Planificação B",
+        "Planificação D"
+      ],
+      "porque": [
+        "A planificação A tem 6 quadrados e monta um cubo.",
+        "A planificação B tem 6 retângulos e monta um bloco retangular.",
+        "A planificação D tem 2 círculos e 1 retângulo, montando um cilindro."
+      ],
+      "explicacao": "A planificação C mostra exatamente 1 base quadrada e 4 faces triangulares (pirâmide quadrada).",
+      "dica": "Procure o molde que mistura apenas quadrados e triângulos."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 3,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "piramide-quadrada"
+          },
+          {
+            "nome": "B",
+            "forma": "prisma-triangular"
+          }
+        ]
+      },
+      "enunciado": "Somando as faces do sólido A com as faces do sólido B, qual total obtemos?",
+      "alternativas": [
+        "10 faces",
+        "9 faces",
+        "11 faces",
+        "12 faces"
+      ],
+      "porque": [
+        "9 é o total se você esquecer uma das bases ou um dos lados.",
+        "11 ocorre ao contar uma face duas vezes em um dos sólidos.",
+        "12 é o total de faces de dois cubos ou dois blocos, não destes dois sólidos."
+      ],
+      "explicacao": "A pirâmide quadrada (A) tem 5 faces e o prisma triangular (B) tem 5 faces: 5 + 5 = 10 faces.",
+      "dica": "Conte as faces de cada sólido separadamente e depois some os dois números."
+    },
+    {
+      "id": "ma-saeb-d2-solidos-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA16",
+      "nivel": 3,
+      "figura": {
+        "tipo": "formas",
+        "itens": [
+          {
+            "nome": "A",
+            "forma": "cone"
+          },
+          {
+            "nome": "B",
+            "forma": "cilindro"
+          },
+          {
+            "nome": "C",
+            "forma": "esfera"
+          }
+        ]
+      },
+      "enunciado": "Qual diferença separa o sólido B dos sólidos A e C ao apoiar cada um em uma mesa plana?",
+      "alternativas": [
+        "O sólido B tem duas bases planas circulares.",
+        "O sólido B tem uma ponta no alto.",
+        "O sólido B não possui nenhuma parte plana.",
+        "O sólido B é um poliedro."
+      ],
+      "porque": [
+        "Quem tem uma ponta no alto é o cone (A), não o cilindro (B).",
+        "Quem não possui nenhuma parte plana é a esfera (C).",
+        "Todos os três são corpos redondos porque têm superfícies arredondadas."
+      ],
+      "explicacao": "O cilindro (B) tem duas bases planas circulares; o cone (A) tem uma, e a esfera (C) não tem nenhuma.",
+      "dica": "Conte quantas faces circulares planas cada sólido consegue apoiar na mesa."
+    }
+  ]
+}
