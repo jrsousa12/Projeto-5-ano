@@ -1,4 +1,5 @@
 // Descritores do Saeb: ficha, ligação das questões e metas por descritor.
+import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { base } from '../app-aluna/js/estado.js';
@@ -7,6 +8,7 @@ import { montarRelatorio } from '../app-aluna/js/motor/relatorio.js';
 import { DESCRITORES, REGRAS } from '../app-aluna/js/motor/fichas-saeb.js';
 import { montarPromptMais } from '../ferramentas/lib/prompt-mais.js';
 import { montarPrompt } from '../ferramentas/prompt-gemini.js';
+import { gravarLote, idsDoLote } from '../ferramentas/lib/lote.js';
 import { validarAssunto } from '../ferramentas/lib/regras.js';
 import { materias, acharAssunto } from '../ferramentas/lib/arquivos.js';
 import { descritorDe, assuntosDoDescritor } from '../app-aluna/js/motor/saeb.js';
@@ -68,4 +70,11 @@ test('mais questões por descritor: o prompt pede o campo e o validador confere 
   assert.deepEqual(validarAssunto(a, materias()), []);
   a.questoes[0].descritor = 'D8';
   assert.match(validarAssunto(a, materias()).join(), /descritor "D8" não existe/);
+});
+
+test('lote com os mesmos assuntos reaproveita o arquivo que já está na fila', () => {
+  const ids = ['ma-saeb-d6-estimar', 'ma-saeb-d13-ordens'];
+  const arq = gravarLote(ids, montarPrompt);
+  assert.equal(gravarLote(ids, montarPrompt), arq);
+  assert.deepEqual(idsDoLote(readFileSync(new URL(`../${arq}`, import.meta.url), 'utf8')), ids);
 });

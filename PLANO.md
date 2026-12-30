@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 30/12._
 
 ### 👉 Próxima tarefa
-- Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar)
+- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Provas
 | Data | Matéria | Faltam | Assuntos no app |

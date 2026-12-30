@@ -2,8 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta**
-- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+**Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar)**
+- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Depois, nesta ordem
 2. Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d3-poligonos, ma-saeb-d5-ampliar → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
@@ -13,7 +13,6 @@
 6. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 7. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
 8. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-9. Colar no Gemini, um de cada vez, roteiros/prompts/ma-medidas-mais.md (D8, D9, D11) e roteiros/prompts/ma-quatro-operacoes-mais.md (D20); a resposta entra com ciclo.js --acrescentar — modelo **Sonnet**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
@@ -21,7 +20,7 @@ _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira d
 Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `HISTORICO.md`.
 
 ## 30/12/2026 — etapa 10.5, item 5 (leitura que falta)
-- **Lote-19 em espera (30/12)**: o Gemini atingiu o limite. O prompt está pronto em `roteiros/lotes/lote-19.md` (reta numérica e gráficos). Quando o dono pedir ("me envia o prompt"), colar o texto completo desse arquivo na resposta; não gerar outro lote.
+- **Fila do Gemini no repositório (30/12, dono)**: o Gemini do dono lê o repositório. A entrada é `roteiros/fila-gemini.md` (7 pacotes: lotes 19 a 23 e dois `-mais`). O dono só manda a mensagem curta "leia roteiros/fila-gemini.md e faça o pacote N". Pacote novo → pôr na tabela. O `ciclo.js` reaproveita o lote que já existe com os mesmos assuntos.
 - 8 assuntos de leitura cadastrados (D7, D8, D9, D11 a D15), sem conteúdo ainda. Vão ao Gemini de 2 em 2; o `ciclo.js` gera o lote seguinte sozinho.
 - **Conferir com a BNCC original**: os textos de EF15LP01, EF35LP26, EF35LP29, EF05LP04, EF05LP07, EF05LP10, EF05LP15 e EF05LP16 em `habilidades.json` foram escritos sem acesso ao documento (rede bloqueada).
 - **Figuras nas questões: autorizadas pelo dono e prontas (30/12)**. A questão guarda só os dados (`figura`); o app desenha: tabela, gráfico de colunas, reta numérica, malha, mapa, formas, tirinha e cartaz (as duas últimas com emojis). 7 assuntos cadastrados: LP D5 e Matemática D1, D2, D3+D4, D5, D14+D22, D27+D28.

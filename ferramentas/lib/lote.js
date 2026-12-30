@@ -1,6 +1,6 @@
 // Prompt do Gemini com vários assuntos de uma vez (lote), montado a partir do prompt de cada
 // assunto (roteiros/conteudo-gemini.md). Resposta esperada: um bloco JSON por assunto.
-import { readdirSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { RAIZ, materias, acharAssunto } from './arquivos.js';
 
@@ -46,11 +46,16 @@ function montarLote(ids, montarPrompt) {
   ].join('\n\n') + '\n';
 }
 
-// Grava roteiros/lotes/lote-N.md (N = próximo número) e devolve o caminho relativo.
+// Ids dos assuntos pedidos em um lote, na ordem.
+export const idsDoLote = (t) => [...t.matchAll(/^\*\*id\*\*: (.+)$/gm)].map((x) => x[1].trim());
+
+// Grava roteiros/lotes/lote-N.md e devolve o caminho relativo. N = próximo número, ou o do lote que já
+// pede os mesmos assuntos (preparado antes, na fila do Gemini). Um assunto só = o prompt normal dele.
 export function gravarLote(ids, montarPrompt) {
   mkdirSync(LOTES, { recursive: true });
   const numeros = readdirSync(LOTES).map((f) => Number(f.match(/^lote-(\d+)\.md$/)?.[1])).filter(Boolean);
-  const arq = `lote-${(numeros.length ? Math.max(...numeros) : 0) + 1}.md`;
-  writeFileSync(join(LOTES, arq), montarLote(ids, montarPrompt));
+  const igual = numeros.find((n) => idsDoLote(readFileSync(join(LOTES, `lote-${n}.md`), 'utf8')).join() === ids.join());
+  const arq = `lote-${igual || (numeros.length ? Math.max(...numeros) : 0) + 1}.md`;
+  writeFileSync(join(LOTES, arq), ids.length === 1 ? montarPrompt(ids[0]) : montarLote(ids, montarPrompt));
   return `roteiros/lotes/${arq}`;
 }

@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmya1m0gy",
-      "tipo": "planejamento",
+      "id": "pmyama2s3",
+      "tipo": "conteudo",
       "detalhes": [],
-      "texto": "Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta"
+      "texto": "Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar)"
     },
     {
       "id": "aprovar-ma-saeb-d3-poligonos-ma-saeb-d5-ampliar",
@@ -82,12 +82,6 @@
         "lp-saeb-d8-causa"
       ],
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>`"
-    },
-    {
-      "id": "pmyae8fo2",
-      "tipo": "conteudo",
-      "detalhes": [],
-      "texto": "Colar no Gemini, um de cada vez, roteiros/prompts/ma-medidas-mais.md (D8, D9, D11) e roteiros/prompts/ma-quatro-operacoes-mais.md (D20); a resposta entra com ciclo.js --acrescentar"
     }
   ]
 }
