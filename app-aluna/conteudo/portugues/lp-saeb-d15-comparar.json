@@ -314,14 +314,14 @@
       "enunciado": "Ao ler os dois textos, percebe-se que ambos tratam da relação entre o mosquito e a ___.",
       "alternativas": [
         "água parada",
-        "tampa",
+        "calha",
         "lupa usada em sala",
-        "calha da casa"
+        "caixa-d'água"
       ],
       "porque": [
-        "A caixa-d'água é citada apenas nas orientações do Texto 1.",
+        "Limpar calhas é um cuidado que aparece somente no Texto 1.",
         "A lupa aparece somente na atividade escolar do Texto 2.",
-        "Limpar calhas é um cuidado mencionado exclusivamente no Texto 1."
+        "Tampar a caixa-d'água é uma orientação que aparece somente no Texto 1."
       ],
       "explicacao": "Tanto o aviso do posto de saúde quanto a aula de ciências destacam o papel da água parada.",
       "dica": "Encontre a expressão que se repete nos dois textos."
@@ -393,7 +393,7 @@
       "tipo": "multipla",
       "habilidade": "EF05LP16",
       "nivel": 3,
-      "texto": "Texto 1\nA Organização Mundial de Saúde lembra que lavar as mãos com água e sabão é uma das medidas mais eficazes para prevenir várias doenças comuns no dia a dia escolar.\n\nTexto 2\nCompre agora o sabonete perfumado Brilho Limpo! Só ele protege de verdade a sua família inteira com cheiro de frutas tropicais. Quem não usa corre perigo! Estoque limitado nesta semana.",
+      "texto": "Texto 1\nA Organização Mundial da Saúde lembra que lavar as mãos com água e sabão é uma das medidas mais eficazes para prevenir várias doenças comuns no dia a dia escolar.\n\nTexto 2\nCompre agora o nosso sabonete perfumado! Só ele protege de verdade a sua família inteira com cheiro de frutas tropicais. Quem não usa corre perigo! Estoque limitado nesta semana.",
       "enunciado": "Que diferença principal existe entre a intenção do Texto 1 e a intenção do Texto 2?",
       "alternativas": [
         "O Texto 1 orienta sobre saúde e o Texto 2 vende.",

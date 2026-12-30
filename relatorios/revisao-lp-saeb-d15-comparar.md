@@ -247,9 +247,9 @@ Sobre o corte de energia elétrica, qual afirmação compara corretamente os doi
 
 Ao ler os dois textos, percebe-se que ambos tratam da relação entre o mosquito e a ___.
 - ✅ água parada
-- ◻️ tampa — _A caixa-d'água é citada apenas nas orientações do Texto 1._
+- ◻️ calha — _Limpar calhas é um cuidado que aparece somente no Texto 1._
 - ◻️ lupa usada em sala — _A lupa aparece somente na atividade escolar do Texto 2._
-- ◻️ calha da casa — _Limpar calhas é um cuidado mencionado exclusivamente no Texto 1._
+- ◻️ caixa-d'água — _Tampar a caixa-d'água é uma orientação que aparece somente no Texto 1._
 - **Gabarito:** água parada
 - **Explicação:** Tanto o aviso do posto de saúde quanto a aula de ciências destacam o papel da água parada.
 - **Dica:** Encontre a expressão que se repete nos dois textos.
@@ -310,10 +310,10 @@ Qual argumento explica corretamente por que os dois textos discordam e em qual c
 
 ### 18. Múltipla escolha · nível 3 · EF05LP16 · `lp-saeb-d15-comparar-q18`
 > Texto 1
-> A Organização Mundial de Saúde lembra que lavar as mãos com água e sabão é uma das medidas mais eficazes para prevenir várias doenças comuns no dia a dia escolar.
+> A Organização Mundial da Saúde lembra que lavar as mãos com água e sabão é uma das medidas mais eficazes para prevenir várias doenças comuns no dia a dia escolar.
 > 
 > Texto 2
-> Compre agora o sabonete perfumado Brilho Limpo! Só ele protege de verdade a sua família inteira com cheiro de frutas tropicais. Quem não usa corre perigo! Estoque limitado nesta semana.
+> Compre agora o nosso sabonete perfumado! Só ele protege de verdade a sua família inteira com cheiro de frutas tropicais. Quem não usa corre perigo! Estoque limitado nesta semana.
 
 Que diferença principal existe entre a intenção do Texto 1 e a intenção do Texto 2?
 - ✅ O Texto 1 orienta sobre saúde e o Texto 2 vende.

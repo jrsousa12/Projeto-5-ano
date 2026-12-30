@@ -58,11 +58,11 @@
 
 No trecho "Nossa, que surpresa boa!", o ponto de exclamação mostra
 - ✅ alegria com o presente da avó.
-- ◻️ medo do que havia dentro. — _O texto diz que Sofia sorriu e dividiu o bolo feito com carinho, sem sinal de medo._
+- ◻️ medo do que havia dentro. — _Sofia chama o bolo de surpresa boa e o divide com a amiga, sem sinal de medo._
 - ◻️ ordem para Camila sentar perto. — _A exclamação pode marcar ordem em outros textos, mas aqui expressa sentimento bom._
 - ◻️ dúvida sobre o sabor. — _Não há dúvida sobre o sabor; o ponto de exclamação não faz pergunta nessa cena._
 - **Gabarito:** alegria com o presente da avó.
-- **Explicação:** A palavra 'surpresa boa' e o sorriso da cena mostram que a exclamação expressa alegria.
+- **Explicação:** A expressão "surpresa boa" e o clima alegre da cena mostram que a exclamação expressa alegria.
 - **Dica:** Observe o sentimento descrito logo antes e logo depois da fala de Sofia.
 
 ### 2. Múltipla escolha · nível 1 · EF05LP04 · `lp-saeb-d14-pontuacao-q02`
@@ -117,7 +117,7 @@ No trecho "Quando terminar a tarefa de matemática, lave as mãos", a vírgula i
 - ✅ uma pausa entre duas ações.
 - ◻️ a entrada de uma fala direta. — _O travessão e os dois-pontos abrem falas diretas; a vírgula não cumpre esse papel aqui._
 - ◻️ um susto de quem leu o bilhete. — _Não há emoção de susto no recado calmo deixado pela mãe de Clara._
-- ◻️ uma lista de vários doces. — _O bilhete menciona almoço e salada antes, mas nessa frase não há lista de doces._
+- ◻️ uma lista de comidas. — _Almoço e salada aparecem na frase anterior; neste trecho não há lista de comidas._
 - **Gabarito:** uma pausa entre duas ações.
 - **Explicação:** A vírgula faz uma pausa curta separando o momento de terminar a tarefa do aviso de lavar as mãos.
 - **Dica:** Leia a frase em voz alta e perceba onde você respira rapidamente.
@@ -147,7 +147,7 @@ No trecho "NÃO ESQUEÇA de trazer o seu tênis", as letras maiúsculas foram us
 - ✅ destacar um aviso importante.
 - ◻️ mostrar que Laura estava chorando. — _O convite está em clima animado de festa, sem nenhuma indicação de choro._
 - ◻️ imitar o som de uma música bem baixa. — _Letras maiúsculas aumentam o destaque da leitura, o oposto de um som baixinho._
-- ◻️ tristeza na despedida. — _A frase fala em brincar bastante, e não em sentir tristeza ao se despedir._
+- ◻️ mostrar tristeza. — _A frase fala em brincar bastante; nada no convite mostra tristeza._
 - **Gabarito:** destacar um aviso importante.
 - **Explicação:** As letras maiúsculas chamam a atenção da convidada para um detalhe que ela precisa lembrar.
 - **Dica:** Pense por que uma palavra aparece bem maior que as outras em um convite.
@@ -190,7 +190,7 @@ No trecho "O caminho foi looongo demais!", as letras repetidas em "looongo" refo
 No trecho "mas... o vento soprou... e o cachorrinho correu", as reticências mostram
 - ✅ hesitação ao dar a desculpa.
 - ◻️ pressa para contar a novidade boa. — _Quem tem pressa fala direto e sem pausas; aqui a menina para várias vezes no meio da frase._
-- ◻️ raiva de Júlia contra o irmão. — _Nenhum irmão aparece nessa história e o sentimento descrito é de quem está sem graça._
+- ◻️ raiva de Júlia do cachorrinho. — _Ela só conta o que o cachorrinho fez; o texto mostra a menina sem graça, não brava._
 - ◻️ alegria pela brincadeira. — _Ela estava tentando se justificar pela sujeira no caderno, sem mostrar alegria._
 - **Gabarito:** hesitação ao dar a desculpa.
 - **Explicação:** As várias pausas mostram que Júlia está hesitando e inventando a explicação aos poucos.
@@ -256,7 +256,7 @@ Na resposta "Estudei um pouco ontem à noite...", as reticências mostram uma pa
 > O irmão olhou a cena e riu:
 > — Que belo trabalho de "profissional" você fez, hein!
 
-No trecho "trabalho de "profissional"", as aspas foram usadas pelo irmão para
+Na fala do irmão, as aspas na palavra "profissional" foram usadas para
 - ✅ mostrar ironia e brincadeira.
 - ◻️ copiar uma frase de um manual. — _Não existe nenhum manual sendo copiado nessa brincadeira entre os dois irmãos._
 - ◻️ citar o nome de uma loja famosa. — _A palavra 'profissional' não é o nome de uma loja citada no parágrafo._
@@ -297,7 +297,7 @@ No trecho "dormir no meio da corrida?!", a interrogação junto com a exclamaç�
 > — Mãe, posso levar "O Mistério da Ilha Cinzenta"?
 > A mãe conferiu o valor da etiqueta e combinou que comprariam o livro como presente de final de ano.
 
-No trecho ""O Mistério da Ilha Cinzenta"", as aspas têm a função de
+Na fala de Marina, as aspas em "O Mistério da Ilha Cinzenta" têm a função de
 - ✅ destacar o título de uma obra.
 - ◻️ marcar um tom de ironia na fala. — _Marina gosta do livro e quer comprá-lo, sem fazer piada nem usar ironia._
 - ◻️ mostrar uma fala copiada de um adulto. — _A frase inteira já é a fala de Marina; as aspas cercam apenas o nome do livro._

@@ -1,0 +1,67 @@
+[
+ {
+  "id": "lp-saeb-d14-pontuacao-q01",
+  "explicacao": "A expressão \"surpresa boa\" e o clima alegre da cena mostram que a exclamação expressa alegria.",
+  "alternativas": [
+   "alegria com o presente da avó.",
+   "medo do que havia dentro.",
+   "ordem para Camila sentar perto.",
+   "dúvida sobre o sabor."
+  ],
+  "porque": [
+   "Sofia chama o bolo de surpresa boa e o divide com a amiga, sem sinal de medo.",
+   "A exclamação pode marcar ordem em outros textos, mas aqui expressa sentimento bom.",
+   "Não há dúvida sobre o sabor; o ponto de exclamação não faz pergunta nessa cena."
+  ]
+ },
+ {
+  "id": "lp-saeb-d14-pontuacao-q05",
+  "alternativas": [
+   "uma pausa entre duas ações.",
+   "a entrada de uma fala direta.",
+   "um susto de quem leu o bilhete.",
+   "uma lista de comidas."
+  ],
+  "porque": [
+   "O travessão e os dois-pontos abrem falas diretas; a vírgula não cumpre esse papel aqui.",
+   "Não há emoção de susto no recado calmo deixado pela mãe de Clara.",
+   "Almoço e salada aparecem na frase anterior; neste trecho não há lista de comidas."
+  ]
+ },
+ {
+  "id": "lp-saeb-d14-pontuacao-q08",
+  "alternativas": [
+   "destacar um aviso importante.",
+   "mostrar que Laura estava chorando.",
+   "imitar o som de uma música bem baixa.",
+   "mostrar tristeza."
+  ],
+  "porque": [
+   "O convite está em clima animado de festa, sem nenhuma indicação de choro.",
+   "Letras maiúsculas aumentam o destaque da leitura, o oposto de um som baixinho.",
+   "A frase fala em brincar bastante; nada no convite mostra tristeza."
+  ]
+ },
+ {
+  "id": "lp-saeb-d14-pontuacao-q11",
+  "alternativas": [
+   "hesitação ao dar a desculpa.",
+   "pressa para contar a novidade boa.",
+   "raiva de Júlia do cachorrinho.",
+   "alegria pela brincadeira."
+  ],
+  "porque": [
+   "Quem tem pressa fala direto e sem pausas; aqui a menina para várias vezes no meio da frase.",
+   "Ela só conta o que o cachorrinho fez; o texto mostra a menina sem graça, não brava.",
+   "Ela estava tentando se justificar pela sujeira no caderno, sem mostrar alegria."
+  ]
+ },
+ {
+  "id": "lp-saeb-d14-pontuacao-q17",
+  "enunciado": "Na fala do irmão, as aspas na palavra \"profissional\" foram usadas para"
+ },
+ {
+  "id": "lp-saeb-d14-pontuacao-q20",
+  "enunciado": "Na fala de Marina, as aspas em \"O Mistério da Ilha Cinzenta\" têm a função de"
+ }
+]

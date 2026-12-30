@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 2d3caeb -->
+<!-- ultimo-commit: 30fe20e -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -35,6 +35,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `2d3caeb` Leitura D12 e D13: textos e alternativas corrigidos e prompt lote-15
 - 📥 Importado do Gemini: lp-saeb-d14-pontuacao (20 questões)
 - 📥 Importado do Gemini: lp-saeb-d15-comparar (20 questões)
+- ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-15.md (leitura D14 e D15) e enviar a resposta; depois os assuntos com figura (o ciclo.js gera os lotes) — D14 e D15 importados (vieram em .zip); poucos ajustes
+- 📦 `30fe20e` Importa lp-saeb-d14-pontuacao, lp-saeb-d15-comparar (aguarda aprovação)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

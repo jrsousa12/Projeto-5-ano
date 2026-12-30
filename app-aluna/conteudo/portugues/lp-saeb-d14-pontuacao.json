@@ -89,11 +89,11 @@
         "dúvida sobre o sabor."
       ],
       "porque": [
-        "O texto diz que Sofia sorriu e dividiu o bolo feito com carinho, sem sinal de medo.",
+        "Sofia chama o bolo de surpresa boa e o divide com a amiga, sem sinal de medo.",
         "A exclamação pode marcar ordem em outros textos, mas aqui expressa sentimento bom.",
         "Não há dúvida sobre o sabor; o ponto de exclamação não faz pergunta nessa cena."
       ],
-      "explicacao": "A palavra 'surpresa boa' e o sorriso da cena mostram que a exclamação expressa alegria.",
+      "explicacao": "A expressão \"surpresa boa\" e o clima alegre da cena mostram que a exclamação expressa alegria.",
       "dica": "Observe o sentimento descrito logo antes e logo depois da fala de Sofia."
     },
     {
@@ -170,12 +170,12 @@
         "uma pausa entre duas ações.",
         "a entrada de uma fala direta.",
         "um susto de quem leu o bilhete.",
-        "uma lista de vários doces."
+        "uma lista de comidas."
       ],
       "porque": [
         "O travessão e os dois-pontos abrem falas diretas; a vírgula não cumpre esse papel aqui.",
         "Não há emoção de susto no recado calmo deixado pela mãe de Clara.",
-        "O bilhete menciona almoço e salada antes, mas nessa frase não há lista de doces."
+        "Almoço e salada aparecem na frase anterior; neste trecho não há lista de comidas."
       ],
       "explicacao": "A vírgula faz uma pausa curta separando o momento de terminar a tarefa do aviso de lavar as mãos.",
       "dica": "Leia a frase em voz alta e perceba onde você respira rapidamente."
@@ -211,12 +211,12 @@
         "destacar um aviso importante.",
         "mostrar que Laura estava chorando.",
         "imitar o som de uma música bem baixa.",
-        "tristeza na despedida."
+        "mostrar tristeza."
       ],
       "porque": [
         "O convite está em clima animado de festa, sem nenhuma indicação de choro.",
         "Letras maiúsculas aumentam o destaque da leitura, o oposto de um som baixinho.",
-        "A frase fala em brincar bastante, e não em sentir tristeza ao se despedir."
+        "A frase fala em brincar bastante; nada no convite mostra tristeza."
       ],
       "explicacao": "As letras maiúsculas chamam a atenção da convidada para um detalhe que ela precisa lembrar.",
       "dica": "Pense por que uma palavra aparece bem maior que as outras em um convite."
@@ -273,12 +273,12 @@
       "alternativas": [
         "hesitação ao dar a desculpa.",
         "pressa para contar a novidade boa.",
-        "raiva de Júlia contra o irmão.",
+        "raiva de Júlia do cachorrinho.",
         "alegria pela brincadeira."
       ],
       "porque": [
         "Quem tem pressa fala direto e sem pausas; aqui a menina para várias vezes no meio da frase.",
-        "Nenhum irmão aparece nessa história e o sentimento descrito é de quem está sem graça.",
+        "Ela só conta o que o cachorrinho fez; o texto mostra a menina sem graça, não brava.",
         "Ela estava tentando se justificar pela sujeira no caderno, sem mostrar alegria."
       ],
       "explicacao": "As várias pausas mostram que Júlia está hesitando e inventando a explicação aos poucos.",
@@ -373,7 +373,7 @@
       "habilidade": "EF05LP04",
       "nivel": 3,
       "texto": "Rafael passou duas horas tentando montar o quebra-cabeça sem olhar a tampa da caixa. Quando finalmente encaixou a última peça no lugar certo, percebeu que tinha deixado o desenho de cabeça para baixo.\nO irmão olhou a cena e riu:\n— Que belo trabalho de \"profissional\" você fez, hein!",
-      "enunciado": "No trecho \"trabalho de \"profissional\"\", as aspas foram usadas pelo irmão para",
+      "enunciado": "Na fala do irmão, as aspas na palavra \"profissional\" foram usadas para",
       "alternativas": [
         "mostrar ironia e brincadeira.",
         "copiar uma frase de um manual.",
@@ -436,7 +436,7 @@
       "habilidade": "EF05LP04",
       "nivel": 3,
       "texto": "Na livraria do bairro, Marina parou em frente à vitrine e apontou para um volume de capa verde.\n— Mãe, posso levar \"O Mistério da Ilha Cinzenta\"?\nA mãe conferiu o valor da etiqueta e combinou que comprariam o livro como presente de final de ano.",
-      "enunciado": "No trecho \"\"O Mistério da Ilha Cinzenta\"\", as aspas têm a função de",
+      "enunciado": "Na fala de Marina, as aspas em \"O Mistério da Ilha Cinzenta\" têm a função de",
       "alternativas": [
         "destacar o título de uma obra.",
         "marcar um tom de ironia na fala.",
