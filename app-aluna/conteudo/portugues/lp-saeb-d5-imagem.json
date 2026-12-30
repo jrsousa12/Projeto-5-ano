@@ -1,0 +1,928 @@
+{
+  "id": "lp-saeb-d5-imagem",
+  "materia": "portugues",
+  "titulo": "Leitura: tirinhas e cartazes",
+  "habilidades": [
+    "EF15LP04",
+    "EF15LP14"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos aprender a ler tirinhas e cartazes juntando cada palavra com as imagens, as cores e os sons!",
+  "objetivos": [
+    "Vou aprender a juntar as palavras com as imagens e as expressões para entender tirinhas e cartazes.",
+    "Vou aprender a reconhecer pistas visuais como letras maiúsculas, onomatopeias e a ordem dos quadros.",
+    "Vou aprender a descobrir o recado completo sem olhar só para a fala ou só para a figura."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Leia a imagem e as palavras juntas",
+      "texto": "Em tirinhas e cartazes, o **texto verbal** (palavras) e o **texto visual** (desenhos, emojis e expressões) trabalham juntos. Se você ler só a fala ou só a figura, pode perder a piada ou o aviso principal.",
+      "exemplo": "Se uma menina diz 'Que delícia!' mas aparece fazendo careta perto de um brócolis, a imagem mostra ironia."
+    },
+    {
+      "titulo": "A ordem dos quadros conta a história",
+      "texto": "Nas **tirinhas**, os quadros seguem uma ordem da esquerda para a direita. Comparar o que mudou do primeiro para o último quadro ajuda a entender o problema, o tempo que passou e a surpresa final.",
+      "exemplo": "No quadro 1 há sol e a menina sorri; no quadro 2 chove e ela fica molhada. A ordem mostra que o tempo virou."
+    },
+    {
+      "titulo": "Rostos, gestos e cenas dão pistas",
+      "texto": "As **expressões faciais** e os símbolos na cena mostram sentimentos que a personagem não disse em voz alta, como susto, cansaço, raiva, vergonha ou alívio. Compare sempre a fala com o rosto de quem fala.",
+      "exemplo": "Um personagem que diz 'Estou ótimo' com cara de sono e olhos fechados está na verdade exausto."
+    },
+    {
+      "titulo": "Letras maiúsculas e onomatopeias",
+      "texto": "Palavras em **LETRAS MAIÚSCULAS** costumam indicar grito, susto ou aviso muito importante. Já as **onomatopeias** são palavras que imitam sons do dia a dia, como o barulho da porta, da chuva ou do telefone.",
+      "exemplo": "'BUUM!' imita um estrondo; 'TRIM!' imita a campainha; 'FECHE A PORTA!' em maiúsculas destaca a urgência."
+    },
+    {
+      "titulo": "Como ler um cartaz ou propaganda",
+      "texto": "O **cartaz** usa título grande, imagem central e frases curtas para chamar a atenção rápido. Observe o rodapé para saber quem fez a campanha e ligue a figura ao título para descobrir o objetivo do aviso.",
+      "exemplo": "Um cartaz com torneira e planeta dizendo 'Cada gota conta' quer convencer a economizar água."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Cuidado com alternativas que olham só para a fala escrita e ignoram a carinha ou a cena do quadro.",
+    "Também evite escolher uma resposta que olha só para a imagem sem ler o título ou a legenda.",
+    "Em tirinhas de humor, o contraste entre o que alguém diz e o que acontece no último quadro costuma ser a graça da história."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Tirinha",
+      "significado": "História curta em poucos quadros que mistura palavras e imagens."
+    },
+    {
+      "termo": "Onomatopeia",
+      "significado": "Palavra que imita um som, como 'SPLASH', 'TRIM' ou 'TOC-TOC'."
+    },
+    {
+      "termo": "Cartaz",
+      "significado": "Texto curto com imagem grande usado para avisar, convencer ou divulgar algo."
+    },
+    {
+      "termo": "Legenda",
+      "significado": "Frase do narrador no alto do quadro que mostra o tempo ou o lugar da cena."
+    },
+    {
+      "termo": "Texto multissemiótico",
+      "significado": "Texto que junta palavras, imagens, símbolos e formatos de letra para dar sentido."
+    }
+  ],
+  "resumao": [
+    "Junte sempre as palavras com a imagem antes de escolher a resposta.",
+    "Siga a ordem dos quadros da esquerda para a direita para notar o que mudou.",
+    "Observe os rostos e gestos das personagens para descobrir ironia, susto ou alívio.",
+    "LETRAS MAIÚSCULAS destacam grito, susto ou aviso urgente.",
+    "Onomatopeias mostram sons da cena, como chuva, batida, latido ou alarme.",
+    "No cartaz, ligue o título, a figura e o rodapé para entender o recado e quem assina."
+  ],
+  "questoes": [
+    {
+      "id": "lp-saeb-d5-imagem-q01",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 1,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O sol da manhã",
+        "quadros": [
+          {
+            "legenda": "De manhã…",
+            "cena": "☀️🏠",
+            "falas": [
+              {
+                "quem": "Vó",
+                "icone": "👵",
+                "fala": "Leve o guarda-chuva!"
+              },
+              {
+                "quem": "Bia",
+                "icone": "👧",
+                "fala": "Com esse sol?"
+              }
+            ]
+          },
+          {
+            "legenda": "Na saída da escola…",
+            "cena": "🌧️🏫",
+            "falas": [
+              {
+                "quem": "Bia",
+                "icone": "😅",
+                "fala": "Oi, vó… Pode me buscar?"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Juntando as falas e a mudança nas cenas, por que Bia liga para a avó no segundo quadro?",
+      "alternativas": [
+        "Porque começou a chover e ela foi sem guarda-chuva.",
+        "Porque a escola resolveu ficar aberta até mais tarde hoje.",
+        "Porque o sol continuou muito forte na saída.",
+        "Porque a avó esqueceu o lanche."
+      ],
+      "porque": [
+        "A legenda fala na saída da escola, mas não menciona atraso nem porta aberta até tarde.",
+        "Quem olhou só a cena do primeiro quadro esqueceu a chuva do segundo quadro.",
+        "O diálogo trata do guarda-chuva e do tempo, sem citar nenhum lanche."
+      ],
+      "explicacao": "No primeiro quadro Bia duvidou do aviso porque fazia sol; no segundo quadro a chuva mostra que ela se arrependeu.",
+      "dica": "Compare os emojis do tempo no primeiro e no segundo quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q02",
+      "tipo": "multipla",
+      "habilidade": "EF15LP04",
+      "nivel": 1,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "FECHE A TORNEIRA!",
+        "imagem": "🚰💧🌍",
+        "linhas": [
+          "Escove os dentes com a torneira fechada.",
+          "Cada gota economizada faz diferença."
+        ],
+        "rodape": "Campanha da turma do 5º ano"
+      },
+      "enunciado": "Ao juntar o título em letras maiúsculas com a imagem do cartaz, qual é o objetivo principal?",
+      "alternativas": [
+        "Incentivar as pessoas a economizar água.",
+        "Ensinar como trocar uma torneira quebrada.",
+        "Mostrar o tamanho do planeta em mapas.",
+        "Divulgar uma loja de escovas."
+      ],
+      "porque": [
+        "O cartaz não dá passo a passo de conserto; ele pede para fechar a torneira durante a escovação.",
+        "Quem olhou só o emoji do planeta ignorou a torneira e a frase sobre gotas economizadas.",
+        "Não existe propaganda de loja nem venda de escovas de dente na campanha."
+      ],
+      "explicacao": "A torneira, a gota, o planeta e o título formam juntos um pedido para cuidar da água do planeta.",
+      "dica": "Leia as duas frases pequenas junto com o desenho da gota."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q03",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 1,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O despertador",
+        "quadros": [
+          {
+            "legenda": "Sete horas…",
+            "cena": "⏰🛏️",
+            "falas": [
+              {
+                "quem": "Alarme",
+                "icone": "🔔",
+                "fala": "TRIM! TRIM! TRIM!"
+              }
+            ]
+          },
+          {
+            "legenda": "Cinco minutos depois…",
+            "cena": "😴💤",
+            "falas": [
+              {
+                "quem": "Léo",
+                "icone": "👦",
+                "fala": "Só mais um pouquinho…"
+              }
+            ]
+          },
+          {
+            "legenda": "Sete e meia!",
+            "cena": "🚌🏃",
+            "falas": [
+              {
+                "quem": "Léo",
+                "icone": "😱",
+                "fala": "PERDI O ÔNIBUS!"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "No primeiro quadro, a expressão \"TRIM! TRIM! TRIM!\" serve para mostrar",
+      "alternativas": [
+        "o som alto do despertador tocando.",
+        "o grito de Léo chamando o ônibus escolar.",
+        "o ronco do menino dormindo fundo.",
+        "a buzina do carro da rua."
+      ],
+      "porque": [
+        "O grito sobre o ônibus aparece só no último quadro, quando Léo já está atrasado.",
+        "No segundo quadro Léo dorme, mas o primeiro quadro mostra o relógio e o sino tocando.",
+        "A figura do primeiro quadro é um despertador na cama, sem nenhum carro na cena."
+      ],
+      "explicacao": "A onomatopeia 'TRIM!' junto com o desenho do sino e do relógio representa o barulho do despertador.",
+      "dica": "Observe quem aparece falando no primeiro quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q04",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 1,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Lanche surpresa",
+        "quadros": [
+          {
+            "cena": "🥦🍽️",
+            "falas": [
+              {
+                "quem": "Mãe",
+                "icone": "👩",
+                "fala": "Fiz um jantar muito gostoso!"
+              },
+              {
+                "quem": "Nina",
+                "icone": "😬",
+                "fala": "Que beleza…"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Observando a fala de Nina junto com o rosto dela e o prato na mesa, percebe-se que ela ficou",
+      "alternativas": [
+        "pouco animada com o brócolis.",
+        "muito feliz com o prato favorito.",
+        "com medo de quebrar o prato fundo.",
+        "irritada porque queria sair."
+      ],
+      "porque": [
+        "Quem leu só 'Que beleza…' sem olhar a carinha sem graça achou que Nina estava feliz.",
+        "O rosto mostra desconforto com a comida, e não medo de derrubar a louça.",
+        "Não há nenhuma pista na imagem ou na fala de que Nina quisesse sair de casa."
+      ],
+      "explicacao": "As reticências e a expressão sem graça mostram que Nina não gostou tanto quanto a mãe esperava.",
+      "dica": "Compare a frase 'Que beleza…' com o emoji usado no rosto de Nina."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q05",
+      "tipo": "multipla",
+      "habilidade": "EF15LP04",
+      "nivel": 1,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "Feira de Troca de Livros",
+        "imagem": "📚🔄🎉",
+        "linhas": [
+          "Traga um livro em bom estado.",
+          "Troque por uma história nova na biblioteca.",
+          "Sábado, das 9h às 12h."
+        ],
+        "rodape": "Biblioteca Escola Feliz"
+      },
+      "enunciado": "Segundo as palavras e as imagens do cartaz, o que a leitora precisa fazer para participar?",
+      "alternativas": [
+        "Levar um livro conservado para trocar.",
+        "Comprar três livros novos na festa.",
+        "Doar roupas usadas na entrada da biblioteca.",
+        "Pagar ingresso no sábado."
+      ],
+      "porque": [
+        "O cartaz fala em troca gratuita de livros, e não em compra de três volumes.",
+        "O desenho mostra livros e setas de troca, sem nenhuma referência a roupas.",
+        "Não existe cobrança de ingresso em nenhuma linha do cartaz da biblioteca."
+      ],
+      "explicacao": "As setas de troca junto com a frase 'Traga um livro em bom estado' mostram que a participação é por troca.",
+      "dica": "Leia a primeira linha do cartaz olhando o símbolo de duas setas."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q06",
+      "tipo": "vf",
+      "habilidade": "EF15LP14",
+      "nivel": 1,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Passeio com o cão",
+        "quadros": [
+          {
+            "cena": "🐕‍🦺🌳",
+            "falas": [
+              {
+                "quem": "Rafa",
+                "icone": "😊",
+                "fala": "Vamos andar bem devagar, Pipoca!"
+              }
+            ]
+          },
+          {
+            "cena": "🐿️💨",
+            "falas": [
+              {
+                "quem": "Pipoca",
+                "icone": "🐶",
+                "fala": "AU! AU!"
+              },
+              {
+                "quem": "Rafa",
+                "icone": "😲",
+                "fala": "ESPERA!"
+              }
+            ]
+          }
+        ]
+      },
+      "afirmacao": "No segundo quadro, o emoji de vento ao lado do esquilo e a fala 'ESPERA!' mostram que Pipoca saiu correndo.",
+      "resposta": true,
+      "explicacao": "Correto. A combinação do esquilo correndo, do latido e do grito em maiúsculas mostra que o cão disparou atrás do esquilo."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q07",
+      "tipo": "vf",
+      "habilidade": "EF15LP04",
+      "nivel": 1,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "Silêncio na Prova",
+        "imagem": "🤫📝⏰",
+        "linhas": [
+          "Mantenha o silêncio durante a avaliação.",
+          "Revise as respostas com calma antes de entregar."
+        ],
+        "rodape": "Coordenação do 5º ano"
+      },
+      "afirmacao": "A imagem e o texto do cartaz convidam a turma a conversar em grupo durante a prova.",
+      "resposta": false,
+      "explicacao": "Falso. Tanto o emoji pedindo silêncio quanto a frase principal orientam a turma a ficar quieta e concentrada."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q08",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 1,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O presente",
+        "quadros": [
+          {
+            "cena": "🎁✨",
+            "falas": [
+              {
+                "quem": "Tio",
+                "icone": "👨",
+                "fala": "Comprei uma coisa bem útil para você!"
+              }
+            ]
+          },
+          {
+            "cena": "🧦📦",
+            "falas": [
+              {
+                "quem": "Téo",
+                "icone": "😐",
+                "fala": "Obrigado, tio… adorei as meias."
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "A combinação do segundo quadro com a fala de Téo indica que ele",
+      "alternativas": [
+        "não ficou tão empolgado com as meias.",
+        "gritou de alegria ao abrir a caixa.",
+        "achou que o presente da caixa estava quebrado.",
+        "perdeu o pacote na sala."
+      ],
+      "porque": [
+        "Quem leu só a palavra 'adorei' sem ver o rosto neutro achou que o menino ficou muito feliz.",
+        "A imagem mostra meias inteiras dentro da caixa, sem nada quebrado.",
+        "O menino está com o presente aberto à frente dele, sem ter perdido o pacote."
+      ],
+      "explicacao": "O rosto sério e as reticências contrastam com a palavra 'adorei', mostrando falta de entusiasmo educada.",
+      "dica": "Repare na expressão do rosto de Téo no segundo quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q09",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 2,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O campeonato",
+        "quadros": [
+          {
+            "legenda": "Antes do jogo…",
+            "cena": "⚽💪",
+            "falas": [
+              {
+                "quem": "Davi",
+                "icone": "😎",
+                "fala": "Hoje eu faço cinco gols fácil!"
+              }
+            ]
+          },
+          {
+            "legenda": "No final do jogo…",
+            "cena": "🥵🥅",
+            "falas": [
+              {
+                "quem": "Davi",
+                "icone": "😅",
+                "fala": "Pelo menos a trave me deu oi…"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Comparando os dois quadros, o humor da tirinha vem do fato de que Davi",
+      "alternativas": [
+        "prometeu muito e acertou só a trave.",
+        "venceu a partida fazendo os cinco gols.",
+        "foi embora antes do começo do jogo.",
+        "cansou sem correr nada."
+      ],
+      "porque": [
+        "Quem olhou só o primeiro quadro achou que Davi cumpriria a promessa de cinco gols.",
+        "A legenda do segundo quadro mostra que ele ficou até o final da partida.",
+        "O emoji suado indica que ele correu bastante durante o jogo."
+      ],
+      "explicacao": "No primeiro quadro Davi se gaba com confiança; no segundo, exausto, admite em tom de brincadeira que acertou apenas a trave.",
+      "dica": "Compare a promessa do primeiro quadro com o que aconteceu no segundo."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q10",
+      "tipo": "multipla",
+      "habilidade": "EF15LP04",
+      "nivel": 2,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "ADOÇÃO RESPONSÁVEL",
+        "imagem": "🐶🐱❤️",
+        "linhas": [
+          "Um bichinho não é brinquedo.",
+          "Ele precisa de água, comida e carinho.",
+          "Domingo, na praça central, às 9h."
+        ],
+        "rodape": "Amigos dos Animais"
+      },
+      "enunciado": "Por que o cartaz usa o coração ao lado dos animais e diz que eles não são brinquedos?",
+      "alternativas": [
+        "Para lembrar que cuidar exige afeto e compromisso.",
+        "Para avisar que o evento vende bichinhos de pelúcia.",
+        "Para proibir que crianças visitem a praça central.",
+        "Para ensinar a montar brinquedos."
+      ],
+      "porque": [
+        "O cartaz trata de adoção de cães e gatos de verdade, não de venda de pelúcias.",
+        "Não há nenhuma proibição de crianças no domingo na praça central.",
+        "A frase compara animais a brinquedos para alertar sobre cuidado, não para fabricar brinquedos."
+      ],
+      "explicacao": "O coração e as frases curtas reforçam que adotar um animal real traz responsabilidade e afeto.",
+      "dica": "Ligue a palavra 'responsável' do título com a segunda linha do cartaz."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q11",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 2,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "A receita secreta",
+        "quadros": [
+          {
+            "cena": "🥣🥄",
+            "falas": [
+              {
+                "quem": "Clara",
+                "icone": "👧",
+                "fala": "Só falta uma pitadinha de sal!"
+              }
+            ]
+          },
+          {
+            "cena": "🧂💥",
+            "falas": [
+              {
+                "quem": "Clara",
+                "icone": "😳",
+                "fala": "OPS! A tampa caiu inteira!"
+              }
+            ]
+          },
+          {
+            "cena": "💧🥤",
+            "falas": [
+              {
+                "quem": "Pai",
+                "icone": "😖",
+                "fala": "Preciso de um balde de água!"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Juntando os três quadros, por que o pai pede \"um balde de água\" no final?",
+      "alternativas": [
+        "Porque a comida ficou salgada demais.",
+        "Porque ele quis lavar a tigela vazia.",
+        "Porque acabou de correr na rua quente.",
+        "Porque queria molhar a planta."
+      ],
+      "porque": [
+        "Quem ignorou o saleiro virado no quadro 2 achou que a água era só para limpeza.",
+        "A cena não mostra corrida; mostra Clara cozinhando e deixando o sal cair.",
+        "Nenhuma planta aparece na tirinha; o foco é o excesso de sal na comida."
+      ],
+      "explicacao": "No quadro 2 a tampa do sal cai na tigela, e no quadro 3 a careta do pai exagerando a sede mostra o efeito do acidente.",
+      "dica": "Veja o que aconteceu com o saleiro no segundo quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q12",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 2,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Hora da leitura",
+        "quadros": [
+          {
+            "legenda": "No quarto…",
+            "cena": "📱🎮",
+            "falas": [
+              {
+                "quem": "Ana",
+                "icone": "👧",
+                "fala": "Vou jogar só mais cinco minutos!"
+              }
+            ]
+          },
+          {
+            "legenda": "À meia-noite…",
+            "cena": "🌙😵",
+            "falas": [
+              {
+                "quem": "Ana",
+                "icone": "👧",
+                "fala": "Cadê o meu sono?"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Qual mensagem a tirinha transmite ao comparar as legendas e as imagens dos dois quadros?",
+      "alternativas": [
+        "Usar telas tarde atrapalha a hora de dormir.",
+        "Jogar celular deixa o sono mais tranquilo.",
+        "Meia-noite é o melhor horário para estudar em casa.",
+        "A noite chega antes de brincar."
+      ],
+      "porque": [
+        "A careta cansada e a pergunta sobre o sono mostram o contrário de um descanso tranquilo.",
+        "Os quadros falam de jogo no celular e de sono perdido, sem mencionar estudo.",
+        "O segundo quadro mostra a consequência de jogar demais, não uma troca de horário natural."
+      ],
+      "explicacao": "A legenda 'À meia-noite…' junto com o rosto zonzo revela que os 'cinco minutos' viraram horas sem dormir.",
+      "dica": "Compare a promessa de Ana no quadro 1 com o horário do quadro 2."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP04",
+      "nivel": 2,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "CUIDADO NO TRÂNSITO",
+        "imagem": "🚦🚶‍♂️🛑",
+        "linhas": [
+          "Atravesse sempre na faixa de pedestres.",
+          "Olhe para os dois lados antes de andar."
+        ],
+        "rodape": "Semana da Mobilidade"
+      },
+      "enunciado": "Juntando o semáforo, a placa de parada e o título, o cartaz ensina a atravessar a rua com ___.",
+      "alternativas": [
+        "mais segurança",
+        "muita pressa",
+        "pouca atenção",
+        "bastante corrida"
+      ],
+      "porque": [
+        "A placa de pare e o conselho de olhar os dois lados pedem calma, e não pressa.",
+        "O cartaz orienta exatamente o oposto: observar com cuidado antes de atravessar.",
+        "Correr na rua aumenta o risco; o aviso pede caminhar na faixa com atenção."
+      ],
+      "explicacao": "Os símbolos de trânsito e as duas frases curtas reforçam que é preciso atravessar com segurança.",
+      "dica": "Observe os três emojis de trânsito no centro do cartaz."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q14",
+      "tipo": "vf",
+      "habilidade": "EF15LP14",
+      "nivel": 2,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O mistério da sala",
+        "quadros": [
+          {
+            "cena": "💡❌",
+            "falas": [
+              {
+                "quem": "Pedro",
+                "icone": "😨",
+                "fala": "Que barulho foi esse? TOC! TOC!"
+              }
+            ]
+          },
+          {
+            "cena": "🔦🐈",
+            "falas": [
+              {
+                "quem": "Pedro",
+                "icone": "😂",
+                "fala": "Era só o gato na janela!"
+              }
+            ]
+          }
+        ]
+      },
+      "afirmacao": "Entre o primeiro e o segundo quadro, o sentimento de Pedro muda de medo para alívio e riso.",
+      "resposta": true,
+      "explicacao": "Correto. No primeiro quadro a luz apagada e a carinha assustada mostram medo; no segundo, ao ver o gato com a lanterna, ele ri aliviado."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q15",
+      "tipo": "lacuna",
+      "habilidade": "EF15LP14",
+      "nivel": 2,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Banho de chuva",
+        "quadros": [
+          {
+            "cena": "🛁🧼",
+            "falas": [
+              {
+                "quem": "Gael",
+                "icone": "👦",
+                "fala": "Não quero tomar banho hoje!"
+              }
+            ]
+          },
+          {
+            "cena": "🌧️⚽",
+            "falas": [
+              {
+                "quem": "Gael",
+                "icone": "😁",
+                "fala": "Que legal jogar na chuva!"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "A graça da tirinha está no fato de que Gael foge do chuveiro, mas fica feliz tomando ___.",
+      "alternativas": [
+        "banho de chuva",
+        "suco gelado",
+        "lanche na sala",
+        "aula de natação"
+      ],
+      "porque": [
+        "Nenhuma bebida aparece nas cenas dos dois quadros da tirinha.",
+        "Os quadros não mostram lanche nem sala de casa, e sim banheiro e chuva.",
+        "A figura do segundo quadro é uma bola na chuva, não uma piscina de aula."
+      ],
+      "explicacao": "O contraste entre reclamar da banheira e sorrir embaixo da chuva cria o humor da tirinha.",
+      "dica": "Compare os emojis de água no primeiro e no segundo quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q16",
+      "tipo": "vf",
+      "habilidade": "EF15LP04",
+      "nivel": 2,
+      "figura": {
+        "tipo": "cartaz",
+        "titulo": "SEPARE O LIXO",
+        "imagem": "♻️🗑️🌱",
+        "linhas": [
+          "Papel, plástico e vidro vão para a reciclagem.",
+          "A natureza agradece o seu cuidado."
+        ],
+        "rodape": "Projeto Escola Verde"
+      },
+      "afirmacao": "O símbolo da reciclagem e a planta mostram que o cartaz trata apenas de limpeza da sala de aula.",
+      "resposta": false,
+      "explicacao": "Falso. A imagem da reciclagem com a muda de planta mostra que o objetivo é cuidar da natureza como um todo."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q17",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 3,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Silêncio absoluto",
+        "quadros": [
+          {
+            "cena": "🤫📚",
+            "falas": [
+              {
+                "quem": "Helena",
+                "icone": "👩‍🏫",
+                "fala": "Turma, silêncio para a leitura!"
+              }
+            ]
+          },
+          {
+            "cena": "💥📦",
+            "falas": [
+              {
+                "quem": "Caixa",
+                "icone": "📦",
+                "fala": "CABRUM!"
+              }
+            ]
+          },
+          {
+            "cena": "😳📚",
+            "falas": [
+              {
+                "quem": "Caio",
+                "icone": "👦",
+                "fala": "Foi sem querer…"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "A onomatopeia \"CABRUM!\" em letras maiúsculas quebra a cena do primeiro quadro porque mostra",
+      "alternativas": [
+        "um estrondo alto no meio do silêncio.",
+        "a professora contando uma piada bem engraçada.",
+        "o som baixinho das páginas virando.",
+        "a turma dormindo."
+      ],
+      "porque": [
+        "A professora pede silêncio no quadro 1; o segundo quadro mostra uma caixa caindo, sem piada.",
+        "Letras maiúsculas com exclamação indicam som forte e repentino, não um ruído suave.",
+        "O rosto assustado de Caio no quadro 3 mostra susto pelo barulho, não sono."
+      ],
+      "explicacao": "O contraste entre o pedido de silêncio e o estrondo da caixa caindo explica o susto e a desculpa de Caio.",
+      "dica": "Compare o emoji do quadro 1 com o som e o rosto do quadro 3."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q18",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 3,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "O ajudante",
+        "quadros": [
+          {
+            "cena": "🧹🪣",
+            "falas": [
+              {
+                "quem": "Mãe",
+                "icone": "👩",
+                "fala": "Quem quer ajudar a varrer a sala?"
+              }
+            ]
+          },
+          {
+            "cena": "🏃💨",
+            "falas": [
+              {
+                "quem": "Lucas",
+                "icone": "👦",
+                "fala": "Vou procurar meu caderno!"
+              }
+            ]
+          },
+          {
+            "cena": "🎮🛋️",
+            "falas": [
+              {
+                "quem": "Lucas",
+                "icone": "😏",
+                "fala": "Que difícil achar esse caderno…"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Observando a fala de Lucas junto com o sofá e o controle no último quadro, conclui-se que ele",
+      "alternativas": [
+        "usou uma desculpa para evitar a faxina.",
+        "encontrou o caderno embaixo da vassoura.",
+        "limpou a sala antes de ir jogar.",
+        "perdeu o controle na escola."
+      ],
+      "porque": [
+        "Nenhuma vassoura aparece perto de Lucas no terceiro quadro; ele só está jogando.",
+        "A imagem mostra que ele saiu correndo no quadro 2 em vez de ajudar a varrer.",
+        "O controle está com ele no sofá de casa, sem nenhuma menção à escola."
+      ],
+      "explicacao": "A fala sobre 'procurar o caderno' contradiz o videogame no sofá, mostrando a desculpa de Lucas para fugir da tarefa.",
+      "dica": "Compare o que Lucas disse que ia fazer com o que ele faz no quadro 3."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q19",
+      "tipo": "multipla",
+      "habilidade": "EF15LP04",
+      "nivel": 3,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Trabalho em dupla",
+        "quadros": [
+          {
+            "cena": "🎨📝",
+            "falas": [
+              {
+                "quem": "Mia",
+                "icone": "😰",
+                "fala": "Sozinha não consigo terminar a tempo…"
+              }
+            ]
+          },
+          {
+            "cena": "🤝🎨",
+            "falas": [
+              {
+                "quem": "Ju",
+                "icone": "😄",
+                "fala": "Eu pinto e você escreve o título!"
+              }
+            ]
+          },
+          {
+            "cena": "🏆✨",
+            "falas": [
+              {
+                "quem": "Mia e Ju",
+                "icone": "🥳",
+                "fala": "CONSEGUIMOS!"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "A sequência dos três quadros usa emojis e maiúsculas no final para mostrar que",
+      "alternativas": [
+        "a cooperação transformou o aperto em vitória.",
+        "Mia fez o trabalho inteiro sem ajuda.",
+        "as duas brigaram bastante antes da apresentação.",
+        "o cartaz ficou sem pintura."
+      ],
+      "porque": [
+        "O segundo quadro mostra justamente o aperto de mão e a divisão de tarefas entre Mia e Ju.",
+        "Os rostos felizes e o grito 'CONSEGUIMOS!' mostram união, sem nenhum sinal de briga.",
+        "Ju diz 'Eu pinto' no segundo quadro, e o troféu mostra o sucesso final."
+      ],
+      "explicacao": "Da ansiedade no quadro 1 à cooperação no quadro 2, a tirinha chega à comemoração em maiúsculas no quadro 3.",
+      "dica": "Acompanhe a mudança nas expressões das meninas do primeiro ao último quadro."
+    },
+    {
+      "id": "lp-saeb-d5-imagem-q20",
+      "tipo": "multipla",
+      "habilidade": "EF15LP14",
+      "nivel": 3,
+      "figura": {
+        "tipo": "quadrinhos",
+        "titulo": "Dia de piquenique",
+        "quadros": [
+          {
+            "legenda": "No parque…",
+            "cena": "🧺🍉",
+            "falas": [
+              {
+                "quem": "Bia",
+                "icone": "👧",
+                "fala": "Que bom que nenhuma formiga achou a gente!"
+              }
+            ]
+          },
+          {
+            "legenda": "Um segundo depois…",
+            "cena": "🐜🐜🐜",
+            "falas": [
+              {
+                "quem": "Bia",
+                "icone": "😵",
+                "fala": "Falei cedo demais…"
+              }
+            ]
+          }
+        ]
+      },
+      "enunciado": "Na tirinha, a frase \"Falei cedo demais…\" faz sentido porque no segundo quadro",
+      "alternativas": [
+        "várias formigas apareceram logo após o comentário.",
+        "começou a chover bem forte em cima da toalha no parque.",
+        "as meninas resolveram voltar para a escola.",
+        "a melancia caiu dentro do lago."
+      ],
+      "porque": [
+        "Não existe nuvem nem chuva no segundo quadro; apenas o desenho das três formigas.",
+        "Nenhuma escola aparece na cena nem é mencionada na fala das personagens.",
+        "O lago não está desenhado nos quadros; a graça vem da chegada rápida das formigas."
+      ],
+      "explicacao": "As três formigas e a legenda 'Um segundo depois…' mostram que a comemoração de Bia durou pouquíssimo tempo.",
+      "dica": "Repare nos emojis que aparecem no segundo quadro logo abaixo da legenda."
+    }
+  ]
+}
