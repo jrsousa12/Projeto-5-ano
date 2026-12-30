@@ -27,13 +27,15 @@
 .tabela thead th { background: #eef0fa; }
 @media screen and (max-width: 520px) {
   .por-assunto { table-layout: fixed; }
-  .por-assunto th { width: 14.5%; }
-  .por-assunto th:first-child { width: 28%; }
-  .por-assunto th:nth-child(2) { width: 12%; }
-  .por-assunto th:nth-child(5) { width: 16.5%; }
+  .por-assunto th { width: 16.5%; }
+  .por-assunto th:first-child { width: 26%; }
+  .por-assunto th:nth-child(2) { width: 11%; }
+  .por-assunto th:nth-child(4) { width: 14%; }
+  .por-assunto th:nth-child(5) { width: 16%; }
+  .por-assunto td:first-child { font-size: .8rem; hyphens: auto; }
   .por-assunto .estrelas { font-size: .85rem; letter-spacing: 0; white-space: nowrap; }
   .por-assunto th, .por-assunto td { padding: .3rem .12rem; overflow-wrap: break-word; }
-  .por-assunto th { font-size: .64rem; }
+  .por-assunto th { font-size: .58rem; }
   .por-assunto td:not(:first-child), .por-assunto th:not(:first-child) { text-align: center; }
 }
 .recomposicao { table-layout: fixed; }

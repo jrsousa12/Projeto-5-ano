@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: c081123 -->
+<!-- ultimo-commit: e734943 -->
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -60,6 +60,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Colar no Gemini o roteiros/lotes/lote-19.md (Matemática com figura: ma-saeb-d14-reta, ma-saeb-d28-graficos) e enviar a resposta — Pacotes do Gemini preparados no repositório (roteiros/fila-gemini.md, lotes 19 a 23)
 - ✅ Resolvido: Colar no Gemini, um de cada vez, roteiros/prompts/ma-medidas-mais.md (D8, D9, D11) e roteiros/prompts/ma-quatro-operacoes-mais.md (D20); a resposta entra com ciclo.js --acrescentar — Pedidos de mais questões entraram na fila do Gemini (pacotes 6 e 7)
 - 📦 `c081123` Painel: tabela Assuntos cabe no celular; Matemática: 7 assuntos do Saeb só com texto e pedidos de D8, D9, D11 e D20
+- 🔧 Painel: tabela Assuntos com folga para letras mais largas (falhava na conferência do GitHub)
+- 📦 `e734943` Fila do Gemini no repositório: 7 pacotes prontos (lotes 19 a 23 e mais questões)
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

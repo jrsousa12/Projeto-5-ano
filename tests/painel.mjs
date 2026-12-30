@@ -54,11 +54,18 @@ try {
   conferir(await prof.locator('.recomposicao').evaluate((t) => t.scrollWidth <= t.clientWidth + 1 && t.getBoundingClientRect().right <= 390), 'tabela da recomposição cabe na largura do celular');
   const largas = await prof.locator('.tabela').evaluateAll((ts) => ts.filter((t) => t.getBoundingClientRect().right > 390 || t.scrollWidth > t.clientWidth + 1).map((t) => `${t.className} (${Math.round(t.getBoundingClientRect().right)}px)`));
   conferir(!largas.length, `todas as tabelas do relatório cabem na largura do celular ${largas.join(', ')}`);
-  const apertadas = await prof.locator('.por-assunto').evaluateAll((ts) => ts.flatMap((t) => {
-    const umaLinha = [...t.querySelectorAll('th')].filter((c) => { const r = document.createRange(); r.selectNodeContents(c); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1; });
-    return [...umaLinha, ...[...t.querySelectorAll('td')].filter((c) => c.scrollWidth > c.clientWidth + 1)].map((c) => c.innerText);
-  }));
-  conferir(!apertadas.length, `tabela Assuntos: títulos em uma linha e nada invade a coluna vizinha ${[...new Set(apertadas)].join(', ')}`);
+  // A letra muda de um aparelho para outro: confere com a letra normal e com uma bem mais larga.
+  const apertadas = (larga) => prof.locator('.por-assunto').evaluateAll((ts, fonte) => ts.flatMap((t) => {
+    t.style.fontFamily = fonte;
+    const quebrados = [...t.querySelectorAll('th')].filter((c) => { const r = document.createRange(); r.selectNodeContents(c); return new Set([...r.getClientRects()].map((x) => Math.round(x.top))).size > 1; });
+    const ruins = [...quebrados, ...[...t.querySelectorAll('td')].filter((c) => c.scrollWidth > c.clientWidth + 1)].map((c) => c.innerText);
+    t.style.fontFamily = '';
+    return ruins;
+  }), larga ? '"DejaVu Sans", Verdana, sans-serif' : '');
+  for (const larga of [false, true]) {
+    const ruins = [...new Set(await apertadas(larga))];
+    conferir(!ruins.length, `tabela Assuntos (letra ${larga ? 'larga' : 'normal'}): títulos em uma linha e nada invade a coluna vizinha ${ruins.join(', ')}`);
+  }
   conferir(await prof.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'relatório não rola para o lado no celular');
   await prof.locator('.recomposicao').scrollIntoViewIfNeeded();
   await foto(prof, 'p2b-recomposicao');
