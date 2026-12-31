@@ -768,8 +768,7 @@
         "120 minutos é o tempo de 2 horas, esquecendo a meia hora (30 min)."
       ],
       "explicacao": "Como 1 hora tem 60 minutos, 2 horas têm 120 minutos. Com mais meia hora (30 min), o total é 150 minutos.",
-      "dica": "Lembre: 1 hora = 60 minutos e meia hora = 30 minutos.",
-      "nova": true
+      "dica": "Lembre: 1 hora = 60 minutos e meia hora = 30 minutos."
     },
     {
       "id": "ma-medidas-q42",
@@ -790,8 +789,7 @@
         "3 minutos equivalem a 180 segundos (3 × 60)."
       ],
       "explicacao": "Cada minuto tem 60 segundos. Em 150 segundos cabem 2 minutos (120 s) e ainda sobram 30 segundos.",
-      "dica": "Tire grupos de 60 segundos de 150 segundos.",
-      "nova": true
+      "dica": "Tire grupos de 60 segundos de 150 segundos."
     },
     {
       "id": "ma-medidas-q43",
@@ -801,8 +799,7 @@
       "nivel": 1,
       "afirmacao": "Uma hora e 20 minutos equivalem a 120 minutos.",
       "resposta": false,
-      "explicacao": "Falso! Esse erro acontece ao pensar que a hora tem 100 minutos. Como 1 hora = 60 minutos, 1h20 = 60 + 20 = 80 minutos.",
-      "nova": true
+      "explicacao": "Falso! Esse erro acontece ao pensar que a hora tem 100 minutos. Como 1 hora = 60 minutos, 1h20 = 60 + 20 = 80 minutos."
     },
     {
       "id": "ma-medidas-q44",
@@ -823,8 +820,7 @@
         "120 minutos equivalem a 2 horas completas."
       ],
       "explicacao": "Multiplicando 3 × 60 minutos, encontramos 180 minutos.",
-      "dica": "Some 60 + 60 + 60 minutos.",
-      "nova": true
+      "dica": "Some 60 + 60 + 60 minutos."
     },
     {
       "id": "ma-medidas-q45",
@@ -845,8 +841,7 @@
         "75 minutos já passam de 1 hora, então devem ser trocados por 1h15."
       ],
       "explicacao": "120 minutos são 2 horas. Como 135 − 120 = 15, temos 2 horas e 15 minutos.",
-      "dica": "Subtraia 120 minutos (2 horas) de 135 minutos.",
-      "nova": true
+      "dica": "Subtraia 120 minutos (2 horas) de 135 minutos."
     },
     {
       "id": "ma-medidas-q46",
@@ -873,8 +868,7 @@
           "105 minutos"
         ]
       ],
-      "explicacao": "Cada minuto tem 60 segundos e cada hora tem 60 minutos. Conferindo: 60+15=75 e 60+45=105.",
-      "nova": true
+      "explicacao": "Cada minuto tem 60 segundos e cada hora tem 60 minutos. Conferindo: 60+15=75 e 60+45=105."
     },
     {
       "id": "ma-medidas-q47",
@@ -889,8 +883,7 @@
         "180 segundos (3 min)",
         "4 minutos (240 s)"
       ],
-      "explicacao": "Convertendo tudo para segundos: 100 s < 130 s < 180 s < 240 s.",
-      "nova": true
+      "explicacao": "Convertendo tudo para segundos: 100 s < 130 s < 180 s < 240 s."
     },
     {
       "id": "ma-medidas-q48",
@@ -911,8 +904,7 @@
         "1 hora e 15 minutos somaria 16h00 em vez de 15h30."
       ],
       "explicacao": "De 14h45 até 15h00 são 15 minutos. De 15h00 até 15h30 são mais 30 minutos. Total: 45 minutos.",
-      "dica": "Complete primeiro até a hora cheia (15h00).",
-      "nova": true
+      "dica": "Complete primeiro até a hora cheia (15h00)."
     },
     {
       "id": "ma-medidas-q49",
@@ -933,8 +925,7 @@
         "10h35 seria se o bolo tivesse assado por 55 minutos."
       ],
       "explicacao": "De 9h40 até 10h00 passam 20 minutos. Sobram 25 minutos (45 − 20), chegando a 10h25 da manhã.",
-      "dica": "Use 20 minutos para chegar às 10h00 e veja quantos minutos ainda sobram.",
-      "nova": true
+      "dica": "Use 20 minutos para chegar às 10h00 e veja quantos minutos ainda sobram."
     },
     {
       "id": "ma-medidas-q50",
@@ -944,8 +935,7 @@
       "nivel": 1,
       "afirmacao": "Uma consulta marcada para terminar às 16h15 e que durou 35 minutos começou às 15h40.",
       "resposta": true,
-      "explicacao": "Verdadeiro! De 15h40 até 16h00 são 20 minutos; de 16h00 até 16h15 são mais 15 minutos. Total: 35 minutos.",
-      "nova": true
+      "explicacao": "Verdadeiro! De 15h40 até 16h00 são 20 minutos; de 16h00 até 16h15 são mais 15 minutos. Total: 35 minutos."
     },
     {
       "id": "ma-medidas-q51",
@@ -966,8 +956,7 @@
         "1 hora e 15 minutos levaria o término até 11h00, faltando 10 minutos."
       ],
       "explicacao": "De 9h45 às 10h00 = 15 min; de 10h00 às 11h00 = 1 h; de 11h00 às 11h10 = 10 min. Total: 1h25.",
-      "dica": "Divida o tempo em três trechos: até 10h, até 11h e até 11h10.",
-      "nova": true
+      "dica": "Divida o tempo em três trechos: até 10h, até 11h e até 11h10."
     },
     {
       "id": "ma-medidas-q52",
@@ -988,8 +977,7 @@
         "15h40 daria 1 hora e 40 minutos até 17h20."
       ],
       "explicacao": "Voltando 1 hora de 17h20 vamos para 16h20. Voltando mais 50 minutos (20 + 30), chegamos a 15h30.",
-      "dica": "Volte primeiro 1 hora cheia e depois volte os 50 minutos.",
-      "nova": true
+      "dica": "Volte primeiro 1 hora cheia e depois volte os 50 minutos."
     },
     {
       "id": "ma-medidas-q53",
@@ -999,8 +987,7 @@
       "nivel": 2,
       "afirmacao": "Uma tarefa que começa às 18h50 e dura 25 minutos termina às 19h25.",
       "resposta": false,
-      "explicacao": "Falso! De 18h50 até 19h00 já se passam 10 minutos. Sobram 15 minutos, então a tarefa termina às 19h15.",
-      "nova": true
+      "explicacao": "Falso! De 18h50 até 19h00 já se passam 10 minutos. Sobram 15 minutos, então a tarefa termina às 19h15."
     },
     {
       "id": "ma-medidas-q54",
@@ -1021,8 +1008,7 @@
         "1 hora e 25 minutos descontou 25 minutos em vez de 15."
       ],
       "explicacao": "De 13h50 a 15h40 são 1h50. Tirando 15 minutos de intervalo, sobram 1 hora e 35 minutos de desenho.",
-      "dica": "Ache primeiro o tempo total e depois subtraia os 15 minutos do intervalo.",
-      "nova": true
+      "dica": "Ache primeiro o tempo total e depois subtraia os 15 minutos do intervalo."
     },
     {
       "id": "ma-medidas-q55",
@@ -1072,8 +1058,7 @@
         "16 cm contou lados a mais na volta do retângulo."
       ],
       "explicacao": "O perímetro é o contorno: 4 + 3 + 4 + 3 = 14 cm.",
-      "dica": "Conte os ladinhos de 1 cm dando a volta completa por fora da figura.",
-      "nova": true
+      "dica": "Conte os ladinhos de 1 cm dando a volta completa por fora da figura."
     },
     {
       "id": "ma-medidas-q56",
@@ -1123,8 +1108,7 @@
         "15 cm contou um lado extra ao dar a volta."
       ],
       "explicacao": "Cada lado do quadrado tem 3 cm. Somando os 4 lados: 3 + 3 + 3 + 3 = 12 cm.",
-      "dica": "Some os quatro lados iguais do contorno.",
-      "nova": true
+      "dica": "Some os quatro lados iguais do contorno."
     },
     {
       "id": "ma-medidas-q57",
@@ -1182,8 +1166,7 @@
         "18 cm contou 2 cm a mais no contorno."
       ],
       "explicacao": "Somando todos os 6 lados dando a volta: 2 + 2 + 2 + 2 + 4 + 4 = 16 cm.",
-      "dica": "Marque cada lado ao contar para não esquecer nenhum degrau do L.",
-      "nova": true
+      "dica": "Marque cada lado ao contar para não esquecer nenhum degrau do L."
     },
     {
       "id": "ma-medidas-q58",
@@ -1233,8 +1216,7 @@
         "40 cm é a área em cm² (10 × 4), e não o perímetro."
       ],
       "explicacao": "O contorno tem 5 + 2 + 5 + 2 = 14 ladinhos. Como cada ladinho vale 2 cm: 14 × 2 = 28 cm.",
-      "dica": "Conte os ladinhos do contorno e multiplique por 2 cm.",
-      "nova": true
+      "dica": "Conte os ladinhos do contorno e multiplique por 2 cm."
     },
     {
       "id": "ma-medidas-q59",
@@ -1292,8 +1274,7 @@
         "12 m é o número de quadradinhos internos, e não o contorno."
       ],
       "explicacao": "Contornando os 6 lados: 4 + 2 + 2 + 2 + 2 + 4 = 16 ladinhos. Multiplicando por 5 m: 16 × 5 = 80 m.",
-      "dica": "Primeiro conte todos os ladinhos em volta; depois multiplique por 5 m.",
-      "nova": true
+      "dica": "Primeiro conte todos os ladinhos em volta; depois multiplique por 5 m."
     },
     {
       "id": "ma-medidas-q60",
@@ -1364,8 +1345,7 @@
         "8 cm é a área da figura A (4 × 2), e não o perímetro das figuras."
       ],
       "explicacao": "Perímetro de A: 4 + 2 + 4 + 2 = 12 cm. Perímetro de B: 3 + 3 + 3 + 3 = 12 cm. Figuras diferentes podem ter o mesmo perímetro.",
-      "dica": "Calcule o contorno de A e o contorno de B separadamente.",
-      "nova": true
+      "dica": "Calcule o contorno de A e o contorno de B separadamente."
     }
   ]
 }

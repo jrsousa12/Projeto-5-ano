@@ -5,7 +5,7 @@
   "habilidades": [
     "EF05MA01"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, amiga! No nosso sistema decimal, o lugar onde cada algarismo mora muda todo o seu valor. Bora descobrir os segredos das ordens e classes?",
   "objetivos": [
     "Vou aprender a organizar números até 999.999 em ordens e classes.",

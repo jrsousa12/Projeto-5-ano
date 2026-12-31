@@ -788,8 +788,7 @@
         "128 alunas multiplicou 6 × 20 = 120 e somou só 8 em vez de 48."
       ],
       "explicacao": "São 6 grupos iguais de 28 alunas: 6 × 28 = 168 alunas.",
-      "dica": "Multiplique 6 × 20 e depois 6 × 8; junte os resultados.",
-      "nova": true
+      "dica": "Multiplique 6 × 20 e depois 6 × 8; junte os resultados."
     },
     {
       "id": "ma-quatro-operacoes-q42",
@@ -810,8 +809,7 @@
         "115 carros somou errado 80 + 40."
       ],
       "explicacao": "8 × 15 = 8 × 10 + 8 × 5 = 80 + 40 = 120 carros.",
-      "dica": "Multiplique o número de fileiras pela quantidade em cada uma.",
-      "nova": true
+      "dica": "Multiplique o número de fileiras pela quantidade em cada uma."
     },
     {
       "id": "ma-quatro-operacoes-q43",
@@ -821,8 +819,7 @@
       "nivel": 1,
       "afirmacao": "Se uma padaria organiza 9 bandejas com 12 pães em cada uma, o total é de 21 pães.",
       "resposta": false,
-      "explicacao": "Falso! 21 pães resulta de somar 9 + 12. Como são 9 grupos de 12, devemos multiplicar: 9 × 12 = 108 pães.",
-      "nova": true
+      "explicacao": "Falso! 21 pães resulta de somar 9 + 12. Como são 9 grupos de 12, devemos multiplicar: 9 × 12 = 108 pães."
     },
     {
       "id": "ma-quatro-operacoes-q44",
@@ -843,8 +840,7 @@
         "140 somou 20 a mais no total."
       ],
       "explicacao": "5 × 24 = 120 bolas ao todo.",
-      "dica": "Faça 5 × 20 e some com 5 × 4.",
-      "nova": true
+      "dica": "Faça 5 × 20 e some com 5 × 4."
     },
     {
       "id": "ma-quatro-operacoes-q45",
@@ -865,8 +861,7 @@
         "350 pessoas esqueceu 100 ao somar as partes da multiplicação."
       ],
       "explicacao": "18 × 25 = 10 × 25 + 8 × 25 = 250 + 200 = 450 pessoas.",
-      "dica": "Quebre 18 em 10 + 8 e multiplique cada parte por 25.",
-      "nova": true
+      "dica": "Quebre 18 em 10 + 8 e multiplique cada parte por 25."
     },
     {
       "id": "ma-quatro-operacoes-q46",
@@ -887,8 +882,7 @@
         "404 docinhos esqueceu de somar a centena do 'vai 1'."
       ],
       "explicacao": "4 × 36 = 144; 10 × 36 = 360. Somando: 144 + 360 = 504 docinhos.",
-      "dica": "Multiplique 36 por 4, depois por 10, e some os dois resultados.",
-      "nova": true
+      "dica": "Multiplique 36 por 4, depois por 10, e some os dois resultados."
     },
     {
       "id": "ma-quatro-operacoes-q47",
@@ -909,8 +903,7 @@
         "2.515 árvores somou 100 a mais no total."
       ],
       "explicacao": "3 × 105 = 315; 20 × 105 = 2.100. Somando: 315 + 2.100 = 2.415 árvores.",
-      "dica": "Separe 23 em 20 + 3 e multiplique cada parte por 105.",
-      "nova": true
+      "dica": "Separe 23 em 20 + 3 e multiplique cada parte por 105."
     },
     {
       "id": "ma-quatro-operacoes-q48",
@@ -931,8 +924,7 @@
         "80 figurinhas esqueceu de dobrar as 5 unidades."
       ],
       "explicacao": "O dobro significa 2 vezes: 2 × 45 = 90 figurinhas.",
-      "dica": "Dobro é multiplicar por 2.",
-      "nova": true
+      "dica": "Dobro é multiplicar por 2."
     },
     {
       "id": "ma-quatro-operacoes-q49",
@@ -942,8 +934,7 @@
       "nivel": 1,
       "afirmacao": "Se Lucas colheu 32 mangas e seu avô colheu o triplo, então o avô colheu 96 mangas.",
       "resposta": true,
-      "explicacao": "Verdadeiro! O triplo significa multiplicar por 3: 3 × 32 = 96 mangas.",
-      "nova": true
+      "explicacao": "Verdadeiro! O triplo significa multiplicar por 3: 3 × 32 = 96 mangas."
     },
     {
       "id": "ma-quatro-operacoes-q50",
@@ -964,8 +955,7 @@
         "44 páginas dividiu 4 unidades errado (4 ÷ 2 = 2, não 4)."
       ],
       "explicacao": "Metade significa dividir por 2: 84 ÷ 2 = 42 páginas.",
-      "dica": "Divida 84 em duas partes iguais.",
-      "nova": true
+      "dica": "Divida 84 em duas partes iguais."
     },
     {
       "id": "ma-quatro-operacoes-q51",
@@ -986,8 +976,7 @@
         "360 picolés calculou o triplo (3 × 120), e não 4 vezes."
       ],
       "explicacao": "4 vezes a quantidade: 4 × 120 = 480 picolés.",
-      "dica": "Multiplique 120 por 4.",
-      "nova": true
+      "dica": "Multiplique 120 por 4."
     },
     {
       "id": "ma-quatro-operacoes-q52",
@@ -1008,8 +997,7 @@
         "71 tampinhas somou 68 + 3 em vez de multiplicar por 3."
       ],
       "explicacao": "Irmã: 3 × 68 = 204 tampinhas. Juntas: 68 + 204 = 272 tampinhas.",
-      "dica": "Primeiro calcule o triplo para a irmã; depois some com as tampinhas de Sofia.",
-      "nova": true
+      "dica": "Primeiro calcule o triplo para a irmã; depois some com as tampinhas de Sofia."
     },
     {
       "id": "ma-quatro-operacoes-q53",
@@ -1030,8 +1018,7 @@
         "22 lápis dividiu errado as 16 unidades que sobraram."
       ],
       "explicacao": "96 ÷ 4 = 24 lápis para cada grupo.",
-      "dica": "Reparta 96 em 4 partes iguais.",
-      "nova": true
+      "dica": "Reparta 96 em 4 partes iguais."
     },
     {
       "id": "ma-quatro-operacoes-q54",
@@ -1052,8 +1039,7 @@
         "10 daria 10 × 12 = 120 adesivos."
       ],
       "explicacao": "144 ÷ 12 = 12 páginas completas.",
-      "dica": "Quantos grupos de 12 cabem em 144?",
-      "nova": true
+      "dica": "Quantos grupos de 12 cabem em 144?"
     },
     {
       "id": "ma-quatro-operacoes-q55",
@@ -1063,8 +1049,7 @@
       "nivel": 2,
       "afirmacao": "Dividindo 245 livros igualmente entre 7 prateleiras, cada prateleira recebe exatamente 35 livros e não sobra nenhum.",
       "resposta": true,
-      "explicacao": "Verdadeiro! 7 × 35 = 245, portanto a divisão é exata.",
-      "nova": true
+      "explicacao": "Verdadeiro! 7 × 35 = 245, portanto a divisão é exata."
     },
     {
       "id": "ma-quatro-operacoes-q56",
@@ -1085,8 +1070,7 @@
         "1.116 caixas multiplicou 186 × 6 em vez de dividir."
       ],
       "explicacao": "186 ÷ 6 = 31 caixas completas.",
-      "dica": "Divida 180 por 6 e depois 6 por 6.",
-      "nova": true
+      "dica": "Divida 180 por 6 e depois 6 por 6."
     },
     {
       "id": "ma-quatro-operacoes-q57",
@@ -1107,8 +1091,7 @@
         "50 carros subtraiu 4 de 54 em vez de dividir."
       ],
       "explicacao": "54 ÷ 4 = 13 carros cheios e sobram 2 crianças. Como elas também precisam ir, são necessários 14 carros.",
-      "dica": "Atenção ao resto da divisão: nenhuma criança pode ficar para trás!",
-      "nova": true
+      "dica": "Atenção ao resto da divisão: nenhuma criança pode ficar para trás!"
     },
     {
       "id": "ma-quatro-operacoes-q58",
@@ -1118,8 +1101,7 @@
       "nivel": 2,
       "afirmacao": "Para guardar 95 garrafas em caixas que cabem 8 garrafas cada, 11 caixas bastam para guardar todas as garrafas.",
       "resposta": false,
-      "explicacao": "Falso! 11 × 8 = 88 garrafas, então ainda sobram 7 garrafas fora da caixa. São precisas 12 caixas para guardar todas.",
-      "nova": true
+      "explicacao": "Falso! 11 × 8 = 88 garrafas, então ainda sobram 7 garrafas fora da caixa. São precisas 12 caixas para guardar todas."
     },
     {
       "id": "ma-quatro-operacoes-q59",
@@ -1140,8 +1122,7 @@
         "130 ônibus subtraiu 40 de 170 em vez de dividir."
       ],
       "explicacao": "170 ÷ 40 = 4 ônibus lotados e sobram 10 pessoas. Precisamos de mais 1 ônibus, totalizando 5 ônibus.",
-      "dica": "Veja quantas pessoas cabem em 4 ônibus e confira se sobra alguém.",
-      "nova": true
+      "dica": "Veja quantas pessoas cabem em 4 ônibus e confira se sobra alguém."
     },
     {
       "id": "ma-quatro-operacoes-q60",
@@ -1162,8 +1143,7 @@
         "19 sacos usam só 285 laranjas."
       ],
       "explicacao": "315 ÷ 15 = 21 sacos cheios (conferindo: 21 × 15 = 315).",
-      "dica": "Pense: 20 × 15 = 300. Quantos sacos a mais fazem as 15 laranjas restantes?",
-      "nova": true
+      "dica": "Pense: 20 × 15 = 300. Quantos sacos a mais fazem as 15 laranjas restantes?"
     }
   ]
 }

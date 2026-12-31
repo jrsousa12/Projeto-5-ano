@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 51adc60 -->
+<!-- ultimo-commit: 91e1aaf -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -27,6 +27,25 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ma-quatro-operacoes (+20 novas, total 60 questões; 1 conserto(s) automático(s))
 - ✅ Resolvido: Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar) — Os 7 pacotes do Gemini foram importados: 9 assuntos novos de Matemática do Saeb (20 questões cada) e +20 questões em Medidas e nas 4 operações; esperam a aprovação do dono
 - 📦 `51adc60` Importa ma-quatro-operacoes (aguarda aprovação)
+- 👍 Aprovado pelo dono: ma-saeb-d14-reta
+- 👍 Aprovado pelo dono: ma-saeb-d28-graficos
+- ✅ Resolvido: aprovação de ma-saeb-d14-reta, ma-saeb-d28-graficos (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d6-estimar
+- 👍 Aprovado pelo dono: ma-saeb-d13-ordens
+- ✅ Resolvido: aprovação de ma-saeb-d6-estimar, ma-saeb-d13-ordens (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d15-decompor
+- 👍 Aprovado pelo dono: ma-saeb-d16-multiplicar
+- ✅ Resolvido: aprovação de ma-saeb-d15-decompor, ma-saeb-d16-multiplicar (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d10-trocas
+- 👍 Aprovado pelo dono: ma-saeb-d23-precos
+- ✅ Resolvido: aprovação de ma-saeb-d10-trocas, ma-saeb-d23-precos (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d25-decimais
+- ✅ Resolvido: aprovação de ma-saeb-d25-decimais (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-medidas
+- ✅ Resolvido: aprovação de ma-medidas (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-quatro-operacoes
+- ✅ Resolvido: aprovação de ma-quatro-operacoes (assuntos aprovados)
+- 📦 `91e1aaf` Fila do Gemini concluída: registro e pendências de aprovação
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

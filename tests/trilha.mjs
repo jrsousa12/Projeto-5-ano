@@ -37,7 +37,7 @@ try {
   await p.evaluate(() => {
     const e = JSON.parse(localStorage.getItem('clau-v1'));
     const r = (pts) => ({ inicio: pts, pts, data: '2027-01-30' });
-    e.diagnostico.resultados = { 'LP-D1': r(0), 'LP-D3': r(3), 'MA-D9': r(1) };
+    e.diagnostico.resultados = { 'LP-D1': r(0), 'LP-D3': r(3), 'MA-D12': r(1) };
     localStorage.setItem('clau-v1', JSON.stringify(e));
   });
   await p.goto(url('inicio'));
@@ -88,11 +88,11 @@ try {
   await foto(p, 'tr4-esperar');
 
   // Matemática com poucas questões (inclui as sorteadas): um treino só.
-  await p.goto(url('trilha/MA-D9'));
+  await p.goto(url('trilha/MA-D12'));
   await p.locator('.entendi').click();
   await jogar(0, 5, () => true);
   await p.waitForSelector('.trilha-fim');
-  conferir(Boolean((await estado()).trilha['MA-D9'].lembrar), 'trilha curta termina em um treino');
+  conferir(Boolean((await estado()).trilha['MA-D12'].lembrar), 'trilha curta termina em um treino');
 
   // 7 dias depois: 3 questões para lembrar.
   await p.clock.setFixedTime(new Date('2027-02-08T10:00:00'));

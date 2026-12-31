@@ -113,8 +113,7 @@
   },
   "ma-medidas": {
     "revisada": true,
-    "questoes": 40,
-    "novas": 20
+    "questoes": 60
   },
   "ma-operacoes-fracoes": {
     "revisada": true,
@@ -126,31 +125,30 @@
   },
   "ma-quatro-operacoes": {
     "revisada": true,
-    "questoes": 40,
-    "novas": 20
+    "questoes": 60
   },
   "ma-saeb-d1-mapas": {
     "revisada": false,
     "questoes": 20
   },
   "ma-saeb-d10-trocas": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d13-ordens": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d14-reta": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d15-decompor": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d16-multiplicar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d2-solidos": {
@@ -158,15 +156,15 @@
     "questoes": 20
   },
   "ma-saeb-d23-precos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d25-decimais": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d28-graficos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d3-poligonos": {
@@ -178,7 +176,7 @@
     "questoes": 20
   },
   "ma-saeb-d6-estimar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "hi-constituicao": {

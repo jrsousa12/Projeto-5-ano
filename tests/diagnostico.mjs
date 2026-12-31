@@ -3,8 +3,13 @@
 // Uso: node tests/diagnostico.mjs (FOTOS=pasta salva capturas)
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { responder, questoesDaMateria } from './ajudantes/responder.mjs';
-import { proxima } from '../app-aluna/js/motor/diagnostico.js';
+import { readFileSync } from 'node:fs';
+import { blocos, proxima } from '../app-aluna/js/motor/diagnostico.js';
 import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
+
+// Quantas partes o diagnóstico tem depende dos assuntos aprovados.
+const indice = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/indice.json', import.meta.url)));
+const PARTES = blocos((aid) => indice[aid]?.revisada).length;
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
@@ -31,11 +36,11 @@ try {
   await p.locator('#nome').fill('Ana');
   await p.getByRole('button', { name: 'Começar!' }).click();
   await p.waitForSelector('.grade-materias');
-  conferir((await p.locator('.cartao.partida').innerText()).includes('0 de 3'), 'início convida para o ponto de partida');
+  conferir((await p.locator('.cartao.partida').innerText()).includes(`0 de ${PARTES}`), 'início convida para o ponto de partida');
   await foto(p, 'dg1-inicio');
   await p.locator('.cartao.partida').click();
   await p.waitForSelector('.diag-bloco');
-  conferir(await p.locator('.diag-bloco').count() === 3, 'três partes: Português e Matemática (1 e 2)');
+  conferir(await p.locator('.diag-bloco').count() === PARTES, 'uma parte para cada até 6 descritores');
   await foto(p, 'dg2-partes');
 
   // Português: responde 5, sai, volta e continua na 6ª. Erra as médias pares e as fáceis delas.
@@ -75,7 +80,7 @@ try {
   await p.waitForSelector('.diagnostico-fim');
   conferir(await p.locator('.por-assunto li.fraco').count() === 0 && await p.locator('.correcao-item').count() === 0, 'tudo certo: nada para treinar');
   await p.goto(url('inicio'));
-  conferir((await p.locator('.cartao.partida').innerText()).includes('2 de 3'), 'início mostra as partes feitas');
+  conferir((await p.locator('.cartao.partida').innerText()).includes(`2 de ${PARTES}`), 'início mostra as partes feitas');
 } catch (e) {
   parou(e);
 }
