@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 23211e1 -->
+<!-- ultimo-commit: c9e43ce -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -70,6 +70,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: aprovação de ma-saeb-d3-poligonos, ma-saeb-d5-ampliar (assuntos aprovados)
 - 📦 `23211e1` Remove as datas de prova: preparação para o próximo ano letivo
 - 🔧 Revisados e aprovados os 13 assuntos do Saeb (9 de LP, 4 de MA); 2 perguntas melhoradas (LP D15 q02, LP D7 q11) e ícone do 'Fim' trocado no mapa MA D1 q14
+- 📦 `c9e43ce` Aprova os 13 assuntos do Saeb que faltavam, com 3 ajustes da revisão
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

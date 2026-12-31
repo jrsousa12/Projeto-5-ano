@@ -1,6 +1,6 @@
 # Fila do Gemini — comece por aqui
 
-> ✅ **Os 7 pacotes abaixo já foram feitos e importados (31/12/2026).** Não há pacote pendente. Se o professor disser "próximo", avise que a fila acabou.
+> 👉 **5 pacotes novos: 20 questões a mais de Português em 9 assuntos.** Se o professor disser "próximo", faça o primeiro que ele ainda não recebeu; na dúvida, pergunte o número.
 
 Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Estude com a Clau** (5º ano). Este arquivo diz o que fazer e em que ordem. O pedido completo de cada pacote está no arquivo indicado na tabela.
 
@@ -8,13 +8,11 @@ Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Estude 
 
 | Pacote | Pedido (leia o arquivo inteiro) | O que escrever | Nome do arquivo de resposta |
 |---|---|---|---|
-| 1 | `roteiros/lotes/lote-19.md` | Reta numérica · Tabelas e gráficos | `resposta-lote-19.txt` |
-| 2 | `roteiros/lotes/lote-20.md` | Estimar medidas · Ordens e valor dos algarismos | `resposta-lote-20.txt` |
-| 3 | `roteiros/lotes/lote-21.md` | Decompor números · Números escritos com multiplicações | `resposta-lote-21.txt` |
-| 4 | `roteiros/lotes/lote-22.md` | Trocas de cédulas e moedas · Preços, compras e troco | `resposta-lote-22.txt` |
-| 5 | `roteiros/lotes/lote-23.md` | Problemas com números decimais | `resposta-lote-23.txt` |
-| 6 | `roteiros/prompts/ma-medidas-mais.md` | 20 questões a mais de Medidas | `resposta-medidas-mais.txt` |
-| 7 | `roteiros/prompts/ma-quatro-operacoes-mais.md` | 20 questões a mais das 4 operações | `resposta-operacoes-mais.txt` |
+| 1 | `roteiros/prompts/lp-pronomes-retos-mais.md` e `roteiros/prompts/lp-pronomes-obliquos-mais.md` | 20 questões a mais de Pronomes retos · Pronomes oblíquos (20 de cada) | `resposta-portugues-1.txt` |
+| 2 | `roteiros/prompts/lp-pronomes-tratamento-mais.md` e `roteiros/prompts/lp-adjetivos-patrios-mais.md` | 20 questões a mais de Pronomes de tratamento · Adjetivos pátrios (20 de cada) | `resposta-portugues-2.txt` |
+| 3 | `roteiros/prompts/lp-locucao-adjetiva-mais.md` e `roteiros/prompts/lp-silaba-tonica-mais.md` | 20 questões a mais de Locução adjetiva · Sílaba tônica (20 de cada) | `resposta-portugues-3.txt` |
+| 4 | `roteiros/prompts/lp-am-ao-mais.md` e `roteiros/prompts/lp-verbo-por-mais.md` | 20 questões a mais de AM ou ÃO · Verbo pôr (20 de cada) | `resposta-portugues-4.txt` |
+| 5 | `roteiros/prompts/lp-verbos-auxiliares-mais.md` | 20 questões a mais de Verbos auxiliares | `resposta-portugues-5.txt` |
 
 ## Como trabalhar
 1. Faça **um pacote por vez**, o que o professor pedir. Se ele disser só "próximo", faça o seguinte da tabela.

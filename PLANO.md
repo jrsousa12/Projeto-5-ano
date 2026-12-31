@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 31/12._
 
 ### 👉 Próxima tarefa
-- Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini)
-- **Modelo indicado: undefined** (undefined). Trocar com `/model`.
+- Dono: pedir ao Gemini os 5 pacotes de +20 questões de Português (roteiros/fila-gemini.md) e enviar as respostas aqui
+- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

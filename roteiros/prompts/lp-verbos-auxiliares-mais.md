@@ -56,26 +56,26 @@ Você é professor do 5º ano do Ensino Fundamental e autor de material didátic
 - Formas nominais: infinitivo (impessoal e pessoal), gerúndio, particípio.
 
 ### Questões que JÁ EXISTEM (não repita nenhuma, nem com outras palavras)
-1. Quais quatro verbos são apresentados como verbos auxiliares no material?
-2. Na frase 'Elas estão jogando vôlei', 'estão' é o verbo principal e 'jogando' é o verbo auxiliar.
-3. Ele ___ trabalhado até tarde na organização da feira.
-4. Na frase 'Daniel foi dormir', qual verbo auxilia o outro?
-5. Na frase 'Não tenha medo de ler em voz alta', 'tenha' indica uma ação já terminada no passado.
-6. Os amigos ___ correndo para o jogo no pátio.
-7. Qual forma verbal está no presente do indicativo para o verbo 'estar' na 1ª pessoa do singular ('eu')?
-8. Em 'Afonso foi bailar no clube', 'foi' auxilia o verbo 'bailar'.
-9. Amanhã nós ___ prontos para a apresentação na escola.
-10. Qual frase apresenta um verbo no modo subjuntivo, indicando hipótese ou condição?
-11. Ligue cada forma verbal ao tempo do indicativo correspondente:
-12. Na frase 'Seja gentil com os colegas novos', 'Seja' está no modo indicativo.
-13. Qual forma corresponde ao pretérito perfeito do indicativo para 'nós' no verbo 'ser'?
-14. Quando você ___ tempo livre, termine o desenho da tartaruga.
-15. Ligue cada frase ao modo verbal destacado:
-16. Na frase 'Ela havia guardado os cadernos antes da chuva', 'havia' funciona como verbo auxiliar.
-17. Coloque as frases na ordem do tempo verbal para 'eu' com o verbo estar: presente, pretérito perfeito e futuro do presente:
-18. Em qual alternativa o verbo aparece no modo subjuntivo com sentido de hipótese?
-19. Ontem ___ muitas nuvens escuras antes de começar a garoa.
-20. Coloque as formas do verbo 'ter' para 'ela' na ordem do tempo no indicativo: presente, pretérito perfeito e futuro do presente:
+1. Na frase 'As meninas **estão** correndo no recreio', qual palavra funciona como **verbo auxiliar**?
+2. Na frase 'Sofia **tem** estudado para a prova de ciências', **tem** é o verbo auxiliar e **estudado** ajuda a indicar a ação principal.
+3. Para a 1ª pessoa do singular (**eu**) no **presente do indicativo**, a forma do verbo **ter** é ___.
+4. Na frase 'Ontem **houve** lanche especial na cantina da escola', em que tempo do modo indicativo está **houve**?
+5. Na frase 'Hoje nós **somos** colegas da mesma turma', a forma **somos** está no pretérito perfeito do indicativo.
+6. No **imperativo afirmativo** (para dar conselho ou ordem direta): 'Turma, ___ atentas durante a leitura!'
+7. Na frase 'Helena **estava** lendo o livro no sofá', **estava** está no pretérito perfeito do indicativo.
+8. Na frase 'A gatinha **foi** brincar com o novelo', qual verbo é auxiliado pela forma **foi**?
+9. Ligue cada forma verbal ao tempo do **indicativo** do verbo **ser**:
+10. Qual frase traz um verbo no **imperativo negativo** (usando **não** para proibir ou orientar)?
+11. Na frase 'Nós **teríamos** terminado o mural se houvesse mais cartolina', **teríamos** está no futuro do pretérito do indicativo.
+12. No **presente do subjuntivo** (que expressa desejo ou possibilidade com 'que'): 'Quero que você ___ muita saúde na viagem.'
+13. Qual frase apresenta um verbo no **pretérito imperfeito do subjuntivo** (com ideia de hipótese introduzida por **se**)?
+14. Ligue cada forma do verbo **haver** ao tempo do **indicativo** correspondente:
+15. Na frase 'Quando ele **for** à biblioteca, levará os livros novos', **for** está no presente do indicativo.
+16. No **futuro do subjuntivo** (com 'quando'): 'Quando nós ___ prontas, chamamos a professora.'
+17. Na frase 'Quando a chuva passara, o sol apareceu', **passara** está no pretérito mais-que-perfeito; qual forma do verbo **ter** também está no **pretérito mais-que-perfeito** do indicativo?
+18. No **imperativo negativo**, **não estejas** corresponde ao verbo **estar** e **não tenhas** corresponde ao verbo **ter**.
+19. Coloque as frases com o verbo **ser** para **ela** na ordem dos tempos do indicativo: primeiro presente, depois pretérito perfeito e por último futuro do presente:
+20. Ligue cada frase ao **modo verbal** que ela apresenta:
 
 Cubra principalmente o que as questões acima ainda não cobrem do material de sala, com outros exemplos e outros ângulos.
 
