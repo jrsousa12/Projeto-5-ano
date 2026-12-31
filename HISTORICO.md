@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 94db172 -->
+<!-- ultimo-commit: 5630920 -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -21,6 +21,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ma-saeb-d23-precos (20 questões)
 - 📦 `94db172` Importa ma-saeb-d10-trocas, ma-saeb-d23-precos (aguarda aprovação)
 - 📥 Importado do Gemini: ma-saeb-d25-decimais (20 questões)
+- 📦 `5630920` Importa ma-saeb-d25-decimais (aguarda aprovação)
+- 📥 Importado do Gemini: ma-medidas (+20 novas, total 60 questões; 1 conserto(s) automático(s))
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

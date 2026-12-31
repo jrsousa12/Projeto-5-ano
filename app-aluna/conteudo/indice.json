@@ -113,7 +113,8 @@
   },
   "ma-medidas": {
     "revisada": true,
-    "questoes": 40
+    "questoes": 40,
+    "novas": 20
   },
   "ma-operacoes-fracoes": {
     "revisada": true,

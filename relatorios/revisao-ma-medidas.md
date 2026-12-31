@@ -1,18 +1,23 @@
 # Revisão: Medidas de tempo, massa, capacidade, temperatura e área
 
 - id: `ma-medidas` · matéria: matematica · habilidades: EF05MA19, EF05MA20, EF04MA22, EF04MA23
-- Situação: ✅ aprovado · 40 questões
+- Situação: ✅ aprovado · 60 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, exploradora! Eu sou a Clau e hoje vamos desvendar as medidas de tempo, massa, capacidade, temperatura e área para você brilhar na prova!
 
 ## 🔢 Conferidor de contas
-- ✅ Todas as contas e gabaritos que o motor sabe conferir estão certos.
+- ⚠️ ma-medidas q43 explicação: 1h20 dá 1h20, não 60 + 20
+- ⚠️ ma-medidas q48: a explicação chega em 30 minutos, que é a alternativa errada "30 minutos" (gabarito: "45 minutos")
+- ⚠️ ma-medidas q51 explicação: 10h00 dá 10h00, não 15 min
+- ⚠️ ma-medidas q51 explicação: 11h00 dá 11h00, não 1 h
+- ⚠️ ma-medidas q51 explicação: 11h10 dá 11h10, não 10 min
 
 ## 🦉 Fácil de chutar? (motor de teoria)
 - ✅ Nenhuma pista que entregue a resposta.
 
 ## 🎓 Especialista (fatos, gabarito × explicação, escrita)
-- ⚠️ `ma-medidas-q26` (risco 25): dica entrega a resposta: a dica já traz a resposta "1 000"
+- ⚠️ `ma-medidas-q43` (risco 30): texto com fato errado (pela ficha): "100 minutos" junto de "hora" (explicacao) — 1 hora = 60 minutos.
 
 ## 💡 Ideias erradas da ficha (sugestões de distratores)
 - `ma-medidas-q01`
@@ -34,7 +39,24 @@
 - `ma-medidas-q21`
   - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
 - `ma-medidas-q37`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
   - Confundir litro com massa (1 litro = 1 kg em qualquer líquido) ou achar que 1 L = 100 mL. — _Capacidade não é massa; e 1 L = 1000 mL._
+- `ma-medidas-q41`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q44`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q45`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q49`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q52`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q54`
+  - Contar 1 hora como 100 minutos (1h30 = 130 min). — _1 hora tem 60 minutos: 1h30 = 60 + 30 = 90 minutos._
+- `ma-medidas-q56`
+  - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
+- `ma-medidas-q58`
+  - Calcular o perímetro (soma dos lados) quando a pergunta é a área. — _Área é o espaço de dentro (base × altura); perímetro é o contorno._
 
 ## O que vou aprender
 - Vou aprender a calcular intervalos de tempo usando horas, meia hora, um quarto de hora, minutos e segundos.
@@ -43,7 +65,7 @@
 
 ## Cartões
 1. **Medidas de tempo: hora, meia hora e um quarto de hora**: Medimos o tempo em **horas**, **minutos** e **segundos**, sabendo que 1 minuto tem 60 segundos. Cada intervalo de 30 minutos corresponde a **meia hora** (1/2 hora), e 15 minutos correspondem a um quarto de hora (1/4 de hora). Com essas relações, calculamos horários de início, duração e término de tarefas.
-   - Exemplo: Um jogo de futebol com dois tempos de 45 minutos e intervalo de 15 minutos que começa às 19h30 termina o 1º tempo às 20h15 e inicia o 2º tempo às 20h30.
+   - Exemplo: Um jogo de futebol tem dois tempos de 45 minutos e intervalo de 15 minutos. Se começa às 19h30, o 1º tempo termina às 20h15 e o 2º tempo começa às 20h30.
 2. **Medidas de massa: tonelada, quilograma e grama**: As principais unidades de **massa** são o **miligrama** (mg), o **grama** (g), o **quilograma** (kg) e a **tonelada** (t). Sabemos que **1 g = 1 000 mg**, **1 kg = 1 000 g** e **1 t = 1 000 kg**. Assim, meio quilograma (1/2 kg) vale 500 g e meia tonelada (1/2 t) vale 500 kg.
    - Exemplo: Duas refeições de 400 g e 600 g juntas medem 1 000 g (1 kg); se um restaurante vendeu 900 kg, faltam 100 kg para completar 1 tonelada.
 3. **Medidas de capacidade: litro e mililitro**: Usamos o **litro** (L) e o **mililitro** (mL) para medir a **capacidade** de líquidos em copos, garrafas e jarras. A relação principal é **1 L = 1 000 mL**, logo **1/2 L = 500 mL** e **1/4 L = 250 mL**.
@@ -51,7 +73,7 @@
 4. **Medidas de temperatura e grau Celsius**: O aparelho usado para medir a **temperatura** é o **termômetro**, e a unidade de medida é o **grau Celsius** (°C). Comparamos temperaturas do dia a dia, como a temperatura da rua, as previsões de máxima e mínima e a temperatura do corpo humano.
    - Exemplo: Se o termômetro da rua marca 31 °C e o termômetro de uma pessoa de cama marca 38,0 °C, ela está com febre.
 5. **Medidas de área: centímetro quadrado**: O **centímetro quadrado** (1 cm²) é a unidade de medida de superfície correspondente à **área** de um quadrado cujos lados medem 1 centímetro. No papel quadriculado de 1 cm de lado, contamos os quadradinhos inteiros e juntamos meios quadradinhos para achar a área. Figuras diferentes podem ter a mesma área e **perímetros** diferentes.
-   - Exemplo: Um retângulo de 2 cm por 6 cm e outro de 3 cm por 4 cm têm a mesma área de 12 cm², mas o primeiro tem perímetro de 16 cm e o segundo de 14 cm.
+   - Exemplo: Um retângulo de 2 cm por 6 cm e outro de 3 cm por 4 cm têm a mesma área de 12 cm². Mas o primeiro tem perímetro de 16 cm e o segundo, de 14 cm.
 
 ## Fique de olho
 - Lembre que 1 minuto tem 60 segundos e 1 hora tem 60 minutos, nunca 100.
@@ -77,11 +99,11 @@
 
 ### 1. Múltipla escolha · nível 1 · EF04MA22 · `ma-medidas-q01`
 Um intervalo de 30 minutos corresponde a que fração de uma hora?
-- ✅ 1/2 hora (meia hora)
+- ✅ 1/2 hora
 - ◻️ 1/4 de hora — _1/4 de hora corresponde a 15 minutos._
 - ◻️ 1/3 de hora — _1/3 de hora corresponde a 20 minutos._
 - ◻️ 2 horas — _2 horas correspondem a 120 minutos._
-- **Gabarito:** 1/2 hora (meia hora)
+- **Gabarito:** 1/2 hora
 - **Explicação:** Como 1 hora tem 60 minutos, a metade (30 minutos) corresponde a 1/2 hora, ou meia hora.
 
 ### 2. Verdadeiro ou falso · nível 1 · EF04MA23 · `ma-medidas-q02`
@@ -269,7 +291,7 @@ Para transformar 1 grama em miligramas, lembramos que 1 g equivale a ___ mg.
 - ◻️ 10 — _O valor 10 mg é cem vezes menor que 1 g; a relação correta do quadro é 1 g = 1 000 mg._
 - **Gabarito:** 1 000
 - **Explicação:** De acordo com o quadro de medidas de massa do livro, **1 g = 1 000 mg**, **1 kg = 1 000 g** e **1 t = 1 000 kg**.
-- **Dica:** Observe o padrão de 1 000 no quadro de medidas de massa.
+- **Dica:** No quadro de massa, cada passo grande (t → kg → g → mg) multiplica sempre pelo mesmo número. Qual é ele?
 
 ### 27. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q27`
 Um curativo quadrado cujos lados medem 1 centímetro tem área igual a 1 cm².
@@ -350,17 +372,17 @@ Na previsão do tempo para amanhã, os jornais informam a data, o local, a tempe
 - **Dica:** Pense no par contrário de 'temperatura máxima'.
 
 ### 37. Múltipla escolha · nível 3 · EF05MA19 · `ma-medidas-q37`
-Um filtro enche um copo de 200 mL em 8 segundos. Se a torneira ficar aberta por 1 minuto e 20 segundos, quantos litros de água sairão?
-- ✅ 2 L
-- ◻️ 1 L — _Em 40 segundos sai 1 L; como 1 minuto e 20 segundos correspondem a 80 segundos (o dobro de 40 s), saem 2 L, e não 1 L._
-- ◻️ 4 L — _Para sair 4 L seriam necessários 160 segundos (4 × 40 s), enquanto 80 segundos dão 2 L._
-- ◻️ 10 L — _Em 80 segundos enchem-se 10 copos de 200 mL (80 ÷ 8 = 10), e 10 × 200 mL = 2 000 mL = 2 L, não 10 L._
-- **Gabarito:** 2 L
-- **Explicação:** Como **1 minuto e 20 segundos correspondem a 80 segundos** e 1 L leva **40 segundos** (5 × 8 s), em 80 segundos saem **2 L** de água.
-- **Dica:** Transforme 1 minuto e 20 segundos em segundos (60 + 20) e compare com os 40 segundos de 1 L.
+Uma torneira pingando enche uma garrafa de 500 mL em 10 minutos. Em 1 hora, quantos litros de água ela desperdiça?
+- ✅ 3 L
+- ◻️ 6 L — _6 é o número de garrafas cheias, não de litros: 6 × 500 mL = 3 000 mL = 3 L._
+- ◻️ 1,5 L — _1,5 L (3 garrafas) é o que sai em apenas 30 minutos, não em 1 hora._
+- ◻️ 0,5 L — _0,5 L é só uma garrafa, que enche em 10 minutos._
+- **Gabarito:** 3 L
+- **Explicação:** Em **1 hora = 60 minutos** cabem **6** períodos de 10 minutos. São **6 garrafas** de 500 mL: 6 × 500 mL = **3 000 mL = 3 L**.
+- **Dica:** Descubra quantas vezes 10 minutos cabem em 1 hora (60 minutos).
 
 ### 38. Verdadeiro ou falso · nível 3 · EF05MA20 · `ma-medidas-q38`
-No papel quadriculado com quadradinhos de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e um retângulo de 2 por 4 quadradinhos têm a mesma área (8 cm²), mas perímetros diferentes.
+Em papel quadriculado de 1 cm de lado, um retângulo de 1 por 8 quadradinhos e outro de 2 por 4 têm a mesma área (8 cm²), mas perímetros diferentes.
 - **Gabarito:** Verdadeiro
 - **Explicação:** Ambos têm **8 quadradinhos** de área (**8 cm²**), mas o retângulo 1 × 8 tem perímetro de **18 cm** e o 2 × 4 tem perímetro de **12 cm**.
 - **Dica:** Conte os quadradinhos de dentro (área) e os lados de fora (perímetro) das duas figuras.
@@ -376,6 +398,207 @@ Ligue cada figura desenhada no papel quadriculado (quadradinho de 1 cm de lado) 
 - **Gabarito:** 5 quadradinhos inteiros e 2 meios quadradinhos → 6 cm² · 4 quadradinhos inteiros e 6 meios quadradinhos → 7 cm² · 7 quadradinhos inteiros e 4 meios quadradinhos → 9 cm²
 - **Explicação:** Juntando cada par de **meios quadradinhos** em 1 quadradinho inteiro, somamos: 5 + 1 = **6 cm²**, 4 + 3 = **7 cm²** e 7 + 2 = **9 cm²**.
 - **Dica:** Divida a quantidade de meios quadradinhos por 2 e some aos quadradinhos inteiros.
+
+### 🆕 41. Múltipla escolha · nível 1 · EF05MA19 · `ma-medidas-q41`
+Um filme infantil dura exatamente 2 horas e meia. Quantos minutos dura esse filme?
+- ✅ 150 minutos
+- ◻️ 250 minutos — _250 minutos trata cada hora como se tivesse 100 minutos (200 + 50)._
+- ◻️ 230 minutos — _230 minutos soma 200 com 30 em vez de transformar 2 horas em 120 minutos._
+- ◻️ 120 minutos — _120 minutos é o tempo de 2 horas, esquecendo a meia hora (30 min)._
+- **Gabarito:** 150 minutos
+- **Explicação:** Como 1 hora tem 60 minutos, 2 horas têm 120 minutos. Com mais meia hora (30 min), o total é 150 minutos.
+- **Dica:** Lembre: 1 hora = 60 minutos e meia hora = 30 minutos.
+
+### 🆕 42. Múltipla escolha · nível 1 · EF05MA19 · `ma-medidas-q42`
+Um desafio de corda durou 150 segundos. Esse tempo equivale a:
+- ✅ 2 minutos e 30 segundos
+- ◻️ 1 minuto e 50 segundos — _1 minuto e 50 segundos trata o minuto como se tivesse 100 segundos._
+- ◻️ 2 minutos e 50 segundos — _2 minutos e 50 segundos equivale a 170 segundos (120 + 50)._
+- ◻️ 3 minutos — _3 minutos equivalem a 180 segundos (3 × 60)._
+- **Gabarito:** 2 minutos e 30 segundos
+- **Explicação:** Cada minuto tem 60 segundos. Em 150 segundos cabem 2 minutos (120 s) e ainda sobram 30 segundos.
+- **Dica:** Tire grupos de 60 segundos de 150 segundos.
+
+### 🆕 43. Verdadeiro ou falso · nível 1 · EF05MA19 · `ma-medidas-q43`
+Uma hora e 20 minutos equivalem a 120 minutos.
+- **Gabarito:** Falso
+- **Explicação:** Falso! Esse erro acontece ao pensar que a hora tem 100 minutos. Como 1 hora = 60 minutos, 1h20 = 60 + 20 = 80 minutos.
+
+### 🆕 44. Completar · nível 2 · EF05MA19 · `ma-medidas-q44`
+Uma aula de música durou 3 horas completas, o que corresponde a ___ minutos.
+- ✅ 180
+- ◻️ 300 — _300 minutos considera 100 minutos em cada hora em vez de 60._
+- ◻️ 150 — _150 minutos equivalem a 2 horas e 30 minutos._
+- ◻️ 120 — _120 minutos equivalem a 2 horas completas._
+- **Gabarito:** 180
+- **Explicação:** Multiplicando 3 × 60 minutos, encontramos 180 minutos.
+- **Dica:** Some 60 + 60 + 60 minutos.
+
+### 🆕 45. Múltipla escolha · nível 2 · EF05MA19 · `ma-medidas-q45`
+A apresentação de teatro da escola durou 135 minutos. Qual é essa duração em horas e minutos?
+- ✅ 2 horas e 15 minutos
+- ◻️ 1 hora e 35 minutos — _1 hora e 35 minutos é igual a 95 minutos (60 + 35), e não 135._
+- ◻️ 2 horas e 35 minutos — _2 horas e 35 minutos equivalem a 155 minutos (120 + 35)._
+- ◻️ 1 hora e 75 minutos — _75 minutos já passam de 1 hora, então devem ser trocados por 1h15._
+- **Gabarito:** 2 horas e 15 minutos
+- **Explicação:** 120 minutos são 2 horas. Como 135 − 120 = 15, temos 2 horas e 15 minutos.
+- **Dica:** Subtraia 120 minutos (2 horas) de 135 minutos.
+
+### 🆕 46. Ligar · nível 2 · EF05MA19 · `ma-medidas-q46`
+Ligue cada medida de tempo ao seu valor equivalente.
+- **Gabarito:** 2 minutos → 120 segundos · 1 hora e 15 minutos → 75 minutos · 3 minutos e meio → 210 segundos · 1 hora e 45 minutos → 105 minutos
+- **Explicação:** Cada minuto tem 60 segundos e cada hora tem 60 minutos. Conferindo: 60+15=75 e 60+45=105.
+
+### 🆕 47. Ordenar · nível 3 · EF05MA19 · `ma-medidas-q47`
+Coloque as durações de tempo em ordem, da MAIS CURTA para a MAIS LONGA.
+- **Gabarito:** 1 minuto e 40 segundos (100 s) → 2 minutos e 10 segundos (130 s) → 180 segundos (3 min) → 4 minutos (240 s)
+- **Explicação:** Convertendo tudo para segundos: 100 s < 130 s < 180 s < 240 s.
+
+### 🆕 48. Múltipla escolha · nível 1 · EF04MA22 · `ma-medidas-q48`
+A aula de natação de Lara começou às 14h45 e terminou às 15h30. Quanto tempo durou a aula?
+- ✅ 45 minutos
+- ◻️ 85 minutos — _85 minutos subtraiu 1530 − 1445 como se a hora tivesse 100 minutos._
+- ◻️ 30 minutos — _30 minutos contou só depois das 15h, esquecendo os 15 minutos antes._
+- ◻️ 1 hora e 15 minutos — _1 hora e 15 minutos somaria 16h00 em vez de 15h30._
+- **Gabarito:** 45 minutos
+- **Explicação:** De 14h45 até 15h00 são 15 minutos. De 15h00 até 15h30 são mais 30 minutos. Total: 45 minutos.
+- **Dica:** Complete primeiro até a hora cheia (15h00).
+
+### 🆕 49. Múltipla escolha · nível 1 · EF04MA22 · `ma-medidas-q49`
+Um bolo entrou no forno às 9h40 da manhã e precisou assar por 45 minutos. A que horas o bolo ficou pronto?
+- ✅ 10h25
+- ◻️ 9h85 — _9h85 não existe no relógio: 60 minutos viram 1 hora._
+- ◻️ 10h15 — _10h15 seria se o bolo tivesse assado por apenas 35 minutos._
+- ◻️ 10h35 — _10h35 seria se o bolo tivesse assado por 55 minutos._
+- **Gabarito:** 10h25
+- **Explicação:** De 9h40 até 10h00 passam 20 minutos. Sobram 25 minutos (45 − 20), chegando a 10h25 da manhã.
+- **Dica:** Use 20 minutos para chegar às 10h00 e veja quantos minutos ainda sobram.
+
+### 🆕 50. Verdadeiro ou falso · nível 1 · EF04MA22 · `ma-medidas-q50`
+Uma consulta marcada para terminar às 16h15 e que durou 35 minutos começou às 15h40.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Verdadeiro! De 15h40 até 16h00 são 20 minutos; de 16h00 até 16h15 são mais 15 minutos. Total: 35 minutos.
+
+### 🆕 51. Completar · nível 2 · EF04MA22 · `ma-medidas-q51`
+O treino de vôlei começou às 9h45 da manhã e terminou às 11h10 da manhã. A duração total do treino foi de ___.
+- ✅ 1 hora e 25 minutos
+- ◻️ 1 hora e 65 minutos — _65 minutos passam de 1 hora e não podem ficar soltos; virou erro de contagem._
+- ◻️ 2 horas e 25 minutos — _2 horas e 25 minutos levaria o término até 12h10._
+- ◻️ 1 hora e 15 minutos — _1 hora e 15 minutos levaria o término até 11h00, faltando 10 minutos._
+- **Gabarito:** 1 hora e 25 minutos
+- **Explicação:** De 9h45 às 10h00 = 15 min; de 10h00 às 11h00 = 1 h; de 11h00 às 11h10 = 10 min. Total: 1h25.
+- **Dica:** Divida o tempo em três trechos: até 10h, até 11h e até 11h10.
+
+### 🆕 52. Múltipla escolha · nível 2 · EF04MA22 · `ma-medidas-q52`
+Um passeio de ônibus terminou às 17h20 e durou 1 hora e 50 minutos. A que horas o passeio começou?
+- ✅ 15h30
+- ◻️ 16h30 — _16h30 daria apenas 50 minutos de passeio até 17h20._
+- ◻️ 15h70 — _15h70 não existe no relógio._
+- ◻️ 15h40 — _15h40 daria 1 hora e 40 minutos até 17h20._
+- **Gabarito:** 15h30
+- **Explicação:** Voltando 1 hora de 17h20 vamos para 16h20. Voltando mais 50 minutos (20 + 30), chegamos a 15h30.
+- **Dica:** Volte primeiro 1 hora cheia e depois volte os 50 minutos.
+
+### 🆕 53. Verdadeiro ou falso · nível 2 · EF04MA22 · `ma-medidas-q53`
+Uma tarefa que começa às 18h50 e dura 25 minutos termina às 19h25.
+- **Gabarito:** Falso
+- **Explicação:** Falso! De 18h50 até 19h00 já se passam 10 minutos. Sobram 15 minutos, então a tarefa termina às 19h15.
+
+### 🆕 54. Múltipla escolha · nível 3 · EF04MA22 · `ma-medidas-q54`
+A oficina de desenho começou às 13h50, teve um intervalo de 15 minutos no meio e terminou às 15h40. Quanto tempo efetivo de desenho houve, sem contar o intervalo?
+- ✅ 1 hora e 35 minutos
+- ◻️ 1 hora e 50 minutos — _1 hora e 50 minutos é o tempo total de 13h50 às 15h40, sem descontar o intervalo._
+- ◻️ 2 horas e 5 minutos — _2 horas e 5 minutos somou o intervalo em vez de descontar._
+- ◻️ 1 hora e 25 minutos — _1 hora e 25 minutos descontou 25 minutos em vez de 15._
+- **Gabarito:** 1 hora e 35 minutos
+- **Explicação:** De 13h50 a 15h40 são 1h50. Tirando 15 minutos de intervalo, sobram 1 hora e 35 minutos de desenho.
+- **Dica:** Ache primeiro o tempo total e depois subtraia os 15 minutos do intervalo.
+
+### 🆕 55. Múltipla escolha · nível 1 · EF05MA20 · `ma-medidas-q55`
+> 🖼️ Malha quadriculada com 7 colunas e 6 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: A.
+>
+> figura A: área de 12 quadradinhos; perímetro de 14 lados
+
+Observe a figura desenhada na malha quadriculada. Qual é o perímetro dessa figura?
+- ✅ 14 cm
+- ◻️ 12 cm — _12 cm é a área (número de quadradinhos dentro da figura), e não o perímetro._
+- ◻️ 7 cm — _7 cm somou apenas dois lados (4 + 3) e esqueceu os outros dois._
+- ◻️ 16 cm — _16 cm contou lados a mais na volta do retângulo._
+- **Gabarito:** 14 cm
+- **Explicação:** O perímetro é o contorno: 4 + 3 + 4 + 3 = 14 cm.
+- **Dica:** Conte os ladinhos de 1 cm dando a volta completa por fora da figura.
+
+### 🆕 56. Múltipla escolha · nível 1 · EF05MA20 · `ma-medidas-q56`
+> 🖼️ Malha quadriculada com 6 colunas e 6 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: B.
+>
+> figura B: área de 9 quadradinhos; perímetro de 12 lados
+
+Observe a figura desenhada na malha quadriculada. Qual é o perímetro desse quadrado?
+- ✅ 12 cm
+- ◻️ 9 cm — _9 cm é a área (3 × 3 quadradinhos dentro), e não o perímetro._
+- ◻️ 6 cm — _6 cm somou só dois lados do quadrado._
+- ◻️ 15 cm — _15 cm contou um lado extra ao dar a volta._
+- **Gabarito:** 12 cm
+- **Explicação:** Cada lado do quadrado tem 3 cm. Somando os 4 lados: 3 + 3 + 3 + 3 = 12 cm.
+- **Dica:** Some os quatro lados iguais do contorno.
+
+### 🆕 57. Múltipla escolha · nível 2 · EF05MA20 · `ma-medidas-q57`
+> 🖼️ Malha quadriculada com 7 colunas e 6 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: C.
+>
+> figura C: área de 12 quadradinhos; perímetro de 16 lados
+
+Observe a figura em formato de L desenhada na malha quadriculada. Qual é o seu perímetro?
+- ✅ 16 cm
+- ◻️ 12 cm — _12 cm é a área (quadradinhos de dentro da figura em L)._
+- ◻️ 14 cm — _14 cm esqueceu um dos lados internos de 2 cm ao contornar._
+- ◻️ 18 cm — _18 cm contou 2 cm a mais no contorno._
+- **Gabarito:** 16 cm
+- **Explicação:** Somando todos os 6 lados dando a volta: 2 + 2 + 2 + 2 + 4 + 4 = 16 cm.
+- **Dica:** Marque cada lado ao contar para não esquecer nenhum degrau do L.
+
+### 🆕 58. Múltipla escolha · nível 2 · EF05MA20 · `ma-medidas-q58`
+> 🖼️ Malha quadriculada com 8 colunas e 6 linhas. Lado de cada quadradinho: 2 cm. Figuras desenhadas: D.
+>
+> figura D: área de 10 quadradinhos; perímetro de 14 lados
+
+Observe a figura desenhada na malha quadriculada, onde cada ladinho do quadrado tem 2 cm. Qual é o perímetro da figura?
+- ✅ 28 cm
+- ◻️ 14 cm — _14 cm contou os lados como se cada quadradinho valesse 1 cm em vez de 2 cm._
+- ◻️ 10 cm — _10 cm é a quantidade de quadradinhos dentro da figura (área em quadradinhos)._
+- ◻️ 40 cm — _40 cm é a área em cm² (10 × 4), e não o perímetro._
+- **Gabarito:** 28 cm
+- **Explicação:** O contorno tem 5 + 2 + 5 + 2 = 14 ladinhos. Como cada ladinho vale 2 cm: 14 × 2 = 28 cm.
+- **Dica:** Conte os ladinhos do contorno e multiplique por 2 cm.
+
+### 🆕 59. Múltipla escolha · nível 3 · EF05MA20 · `ma-medidas-q59`
+> 🖼️ Malha quadriculada com 8 colunas e 7 linhas. Lado de cada quadradinho: 5 m. Figuras desenhadas: E.
+>
+> figura E: área de 12 quadradinhos; perímetro de 16 lados
+
+Observe a figura que representa um jardim na malha quadriculada, onde cada ladinho vale 5 m. Qual é o perímetro total desse jardim?
+- ✅ 80 m
+- ◻️ 16 m — _16 m contou apenas a quantidade de ladinhos, sem multiplicar por 5 m._
+- ◻️ 60 m — _60 m esqueceu os lados que formam o recorte do jardim._
+- ◻️ 12 m — _12 m é o número de quadradinhos internos, e não o contorno._
+- **Gabarito:** 80 m
+- **Explicação:** Contornando os 6 lados: 4 + 2 + 2 + 2 + 2 + 4 = 16 ladinhos. Multiplicando por 5 m: 16 × 5 = 80 m.
+- **Dica:** Primeiro conte todos os ladinhos em volta; depois multiplique por 5 m.
+
+### 🆕 60. Múltipla escolha · nível 3 · EF05MA20 · `ma-medidas-q60`
+> 🖼️ Malha quadriculada com 11 colunas e 6 linhas. Lado de cada quadradinho: 1 cm. Figuras desenhadas: A, B.
+>
+> figura A: área de 8 quadradinhos; perímetro de 12 lados
+>
+> figura B: área de 9 quadradinhos; perímetro de 12 lados
+
+Observe as figuras A e B desenhadas na malha quadriculada. Comparando o perímetro das duas, o que é correto afirmar?
+- ✅ As duas têm exatamente o mesmo perímetro de 12 cm
+- ◻️ A figura B tem perímetro maior porque tem mais quadradinhos dentro — _A figura B tem área maior (9 cm²), mas os perímetros são iguais (12 cm)._
+- ◻️ A figura A tem perímetro maior por ser mais comprida — _A figura A é mais comprida, porém mais estreita; ambas somam 12 cm de contorno._
+- ◻️ As duas têm o mesmo perímetro de 8 cm — _8 cm é a área da figura A (4 × 2), e não o perímetro das figuras._
+- **Gabarito:** As duas têm exatamente o mesmo perímetro de 12 cm
+- **Explicação:** Perímetro de A: 4 + 2 + 4 + 2 = 12 cm. Perímetro de B: 3 + 3 + 3 + 3 = 12 cm. Figuras diferentes podem ter o mesmo perímetro.
+- **Dica:** Calcule o contorno de A e o contorno de B separadamente.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js ma-medidas`
