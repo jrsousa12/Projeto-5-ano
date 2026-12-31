@@ -79,7 +79,7 @@ export function telaPerfil(app) {
           <select id="tema">${TEMAS.map(([v, n]) => `<option value="${v}">${n}</option>`).join('')}</select></label>
         <label class="chave"><input type="checkbox" id="sons" ${a.sons ? 'checked' : ''}> Sons e vibração</label>
         <label class="chave"><input type="checkbox" id="vozAuto" ${a.vozAuto ? 'checked' : ''}> Ler os textos sozinha (voz)</label>
-        <label class="chave"><input type="checkbox" id="telaCheia" ${document.fullscreenElement ? 'checked' : ''} ${document.fullscreenEnabled ? '' : 'disabled'}> Tela cheia (até fechar o app)</label>
+        <label class="chave"><input type="checkbox" id="telaCheia" ${document.fullscreenElement ? 'checked' : ''} ${document.fullscreenEnabled ? '' : 'disabled'}> Tela cheia ${document.fullscreenEnabled ? '(até fechar o app)' : '(este aparelho não permite)'}</label>
         <label class="chave"><input type="checkbox" id="clauMomento" ${a.clauMomento !== false ? 'checked' : ''}> A Clau muda com o horário e a prova</label>
       </div>
       ${podeInstalar() ? '<button class="btn grande" id="instalar" type="button">📲 Instalar o app</button>' : ''}
@@ -106,6 +106,8 @@ export function telaPerfil(app) {
     const pedido = ev.target.checked ? document.documentElement.requestFullscreen() : document.exitFullscreen();
     pedido.catch(() => { ev.target.checked = Boolean(document.fullscreenElement); });
   });
+  // Saiu pelo aparelho (botão voltar, Esc): a opção acompanha.
+  document.onfullscreenchange = () => { const c = document.querySelector('#telaCheia'); if (c) c.checked = Boolean(document.fullscreenElement); };
   t.querySelector('#clauMomento').addEventListener('change', (ev) => { a.clauMomento = ev.target.checked; app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#instalar')?.addEventListener('click', async () => {
     if (await instalar()) toast('App instalado! Procure a Clau na sua tela inicial. 🦉');

@@ -3,7 +3,10 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 5f222bd -->
+<!-- ultimo-commit: 8ff2730 -->
+
+## 31/12/2026
+- 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)
@@ -64,6 +67,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `e734943` Fila do Gemini no repositório: 7 pacotes prontos (lotes 19 a 23 e mais questões)
 - 🔧 Análise do Ler e Brincar e o que veio de lá (funcionalidades.md): 218 desenhos no lugar dos emojis, letras do app, 5 jogos (Material dourado, Reta numérica, Leia o gráfico, Qual é o sinal?, Escrever certo), Minha jornada, semana com foguinhos, confete, aviso de erro, tela cheia e resumo da semana no painel
 - 📦 `5f222bd` Painel: tabela Assuntos com folga para letras mais largas
+- 📦 `8ff2730` Traz do Ler e Brincar: ícones, letras, 5 jogos, jornada e resumo da semana
 
 ## 29/12/2026
 - 🔧 Matérias História, Geografia, Ciências e Ed. Física desativadas no app ("ativa": false em materias.json); app focado em LP e Matemática

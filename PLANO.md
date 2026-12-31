@@ -8,7 +8,7 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 30/12._
+_Atualizado em 31/12._
 
 ### 👉 Próxima tarefa
 - Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar)

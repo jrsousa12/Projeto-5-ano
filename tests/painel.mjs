@@ -48,6 +48,15 @@ try {
   conferir(await prof.locator('.avisos li', { hasText: 'caderno de erros' }).count() === 1, 'ponto de atenção do caderno de erros');
   const semana = await prof.locator('.resumo-semana').innerText();
   conferir(semana.includes('semana de Bia') && await prof.locator('#copiar-semana').count() === 1, 'painel mostra o resumo da semana para a família');
+  await prof.locator('#copiar-semana').click();
+  await prof.locator('.toast', { hasText: 'Resumo copiado!' }).waitFor();
+  conferir((await prof.evaluate(() => navigator.clipboard.readText())).trim() === semana.trim(), '"Copiar resumo" copia o mesmo texto da tela, com as linhas');
+  // Aparelho que não deixa copiar: abre a caixa com o texto para copiar à mão.
+  await prof.evaluate(() => { navigator.clipboard.writeText = () => Promise.reject(new Error('bloqueado')); });
+  const caixa = prof.waitForEvent('dialog').then(async (d) => { const t = d.defaultValue(); await d.dismiss(); return t; });
+  await prof.locator('#copiar-semana').click();
+  conferir((await caixa).includes('semana de Bia'), '"Copiar resumo" sem permissão mostra o texto numa caixa');
+  await prof.evaluate(() => { delete navigator.clipboard.writeText; });
   const linha = (t) => prof.locator('.recomposicao tbody tr', { hasText: t }).innerText();
   const [d1, d3, d26] = [await linha('Achar informações'), await linha('sentido das palavras'), await linha('Porcentagem')];
   conferir(d1.includes('Errou as duas') && d1.includes('Avançou') && d1.includes('Concluída em 28/12'), 'recomposição: descritor que avançou e concluiu a trilha');

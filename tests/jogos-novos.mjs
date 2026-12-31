@@ -81,6 +81,28 @@ try {
   await p.evaluate(() => { document.documentElement.dataset.tema = 'escuro'; });
   await foto(p, 'novos-jornada-escuro');
 
+  // Tela cheia (Perfil → Ajustes): liga, continua ao trocar de tela, desliga e acompanha a saída pelo próprio aparelho.
+  const cheia = (sim) => p.waitForFunction((s) => Boolean(document.fullscreenElement) === s, sim, { timeout: 5000 }).then(() => true, () => false);
+  await p.goto(url('perfil'));
+  await p.locator('#telaCheia').check();
+  conferir(await cheia(true), 'tela cheia: liga pelo Perfil');
+  await p.locator('.menu a[href="#jogos"]').click();
+  await p.waitForSelector('.jogos-materia');
+  conferir(await cheia(true), 'tela cheia: continua ao trocar de tela');
+  await p.locator('.menu a[href="#perfil"]').click();
+  await p.waitForSelector('#telaCheia');
+  conferir(await p.locator('#telaCheia').isChecked(), 'tela cheia: Perfil mostra que está ligada');
+  await p.locator('#telaCheia').uncheck();
+  conferir(await cheia(false), 'tela cheia: desliga pelo Perfil');
+  await p.locator('#telaCheia').check();
+  await cheia(true);
+  await p.evaluate(() => document.exitFullscreen()); // como o botão voltar do celular ou a tecla Esc
+  await cheia(false);
+  await p.waitForTimeout(200);
+  conferir(!(await p.locator('#telaCheia').isChecked()), 'tela cheia: sair pelo aparelho desmarca a opção');
+  await p.goto(url('jornada'));
+  await p.waitForSelector('.jor-mapa');
+
   // Aviso de erro: aparece, e "Recomeçar" recarrega.
   conferir(await p.evaluate(async () => (await import('./js/aviso-erro.js')).avisarErro(new Error('teste'))), 'erro sem tratamento mostra o aviso amigo');
   await p.getByRole('button', { name: 'Recomeçar' }).click();
