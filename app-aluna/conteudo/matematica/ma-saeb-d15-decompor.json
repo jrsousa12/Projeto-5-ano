@@ -1,0 +1,435 @@
+{
+  "id": "ma-saeb-d15-decompor",
+  "materia": "matematica",
+  "titulo": "Decompor números",
+  "habilidades": [
+    "EF05MA01"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Desmontar um número em pedaços de unidades, dezenas, centenas e milhares deixa qualquer conta muito mais fácil!",
+  "objetivos": [
+    "Vou aprender a decompor e compor números até 999.999 usando os nomes das ordens.",
+    "Vou aprender a decompor e compor números usando adições com o valor de cada algarismo.",
+    "Vou aprender a não esquecer o zero quando houver ordens vazias ou parcelas fora de ordem."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é decompor",
+      "texto": "**Decompor** é separar um número mostrando quanto vale cada parte dele. Já **compor** é juntar as partes para formar o número inteiro de volta.",
+      "exemplo": "Decompondo 345, temos 300 + 40 + 5."
+    },
+    {
+      "titulo": "Usando o nome das ordens",
+      "texto": "Podemos escrever o número dizendo quantas unidades existem em cada ordem: **unidades**, **dezenas**, **centenas**, **unidades de milhar**, **dezenas de milhar** e **centenas de milhar**.",
+      "exemplo": "2.648 = 2 unidades de milhar, 6 centenas, 4 dezenas e 8 unidades."
+    },
+    {
+      "titulo": "Usando adição de valores",
+      "texto": "Outro jeito é somar o valor de cada algarismo de acordo com a posição dele no número. Basta colocar os zeros que mostram a ordem de cada parte.",
+      "exemplo": "14.520 = 10.000 + 4.000 + 500 + 20."
+    },
+    {
+      "titulo": "Cuidado com o zero no meio",
+      "texto": "Quando uma ordem estiver vazia, na adição ela não precisa aparecer, mas ao **compor** o número você deve colocar o **zero** naquele lugar para segurar a posição.",
+      "exemplo": "4.000 + 70 + 5 forma 4.075 (com zero nas centenas), e não 475."
+    },
+    {
+      "titulo": "Parcelas fora de ordem",
+      "texto": "Às vezes as ordens aparecem **misturadas**, fora da sequência. Leia com atenção o nome ou a quantidade de zeros de cada parte antes de montar o número.",
+      "exemplo": "5 unidades + 2 milhares + 3 dezenas = 2.000 + 30 + 5 = 2.035."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Quando compuser um número, confira cada ordem da maior para a menor para não esquecer o zero de uma ordem vazia.",
+    "Se as parcelas estiverem fora de ordem, organize-as antes de juntar tudo.",
+    "Lembre: 12 dezenas valem 120, e 3 centenas valem 300; sempre transforme em unidades antes de somar."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Decompor",
+      "significado": "Separar um número nas partes que mostram o valor de cada ordem."
+    },
+    {
+      "termo": "Compor",
+      "significado": "Juntar as partes separadas para formar novamente o número inteiro."
+    },
+    {
+      "termo": "Ordem vazia",
+      "significado": "Posição do número que não tem quantidade e é marcada pelo algarismo zero."
+    },
+    {
+      "termo": "Adição de valores",
+      "significado": "Escrita do número como soma dos valores de cada algarismo, como 500 + 20 + 3."
+    },
+    {
+      "termo": "Parcelas fora de ordem",
+      "significado": "Partes de um número escritas sem seguir a sequência da maior para a menor ordem."
+    }
+  ],
+  "resumao": [
+    "Podemos decompor um número pelo nome das ordens ou por adição de valores.",
+    "Exemplo com ordens: 539 = 5 centenas, 3 dezenas e 9 unidades.",
+    "Exemplo com adição: 539 = 500 + 30 + 9.",
+    "Em 4.075, o zero segura a ordem das centenas vazias.",
+    "Com partes fora de ordem, olhe os zeros ou o nome de cada ordem antes de montar.",
+    "Se uma ordem tiver mais de 9 (ex.: 15 dezenas), some o valor dela: 150."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d15-decompor-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual é a decomposição correta do número 4.382 em adição de valores?",
+      "alternativas": [
+        "4.000 + 300 + 80 + 2",
+        "400 + 30 + 8 + 2",
+        "4.000 + 30 + 80 + 2",
+        "40.000 + 300 + 80 + 2"
+      ],
+      "porque": [
+        "Falta um zero em cada uma das três primeiras ordens, formando 440.",
+        "O algarismo 3 está nas centenas e vale 300, não 30.",
+        "O algarismo 4 está nas unidades de milhar e vale 4.000, não 40.000."
+      ],
+      "explicacao": "Em 4.382 temos 4 milhares (4.000), 3 centenas (300), 8 dezenas (80) e 2 unidades (2).",
+      "dica": "Separe cada algarismo com a quantidade certa de zeros."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual número é formado por 2 centenas, 7 dezenas e 9 unidades?",
+      "alternativas": [
+        "279",
+        "2.079",
+        "297",
+        "729"
+      ],
+      "porque": [
+        "2.079 tem 2 milhares em vez de 2 centenas.",
+        "297 trocou a ordem das dezenas com a das unidades.",
+        "729 colocou o 7 nas centenas em vez do 2."
+      ],
+      "explicacao": "Juntando 200 + 70 + 9, formamos o número 279.",
+      "dica": "Coloque cada algarismo na sua ordem: centena, dezena e unidade."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q03",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "A adição 5.000 + 400 + 60 + 3 corresponde ao número 5.463.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Somando 5.000 + 400 + 60 + 3, obtemos exatamente 5.463."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "O número 6.240 pode ser decomposto como 6.000 + ___ + 40.",
+      "alternativas": [
+        "200",
+        "20",
+        "2.000",
+        "2"
+      ],
+      "porque": [
+        "20 seria se o 2 estivesse na ordem das dezenas.",
+        "2.000 seria se o 2 estivesse na unidade de milhar.",
+        "2 seria se o 2 estivesse na ordem das unidades."
+      ],
+      "explicacao": "Em 6.240, o algarismo 2 está na ordem das centenas, portanto vale 200.",
+      "dica": "Observe a posição do algarismo 2 em 6.240."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Como fica a decomposição do número 7.054 usando o nome das ordens?",
+      "alternativas": [
+        "7 unidades de milhar, 5 dezenas e 4 unidades",
+        "7 centenas, 5 dezenas e 4 unidades",
+        "7 unidades de milhar, 5 centenas e 4 unidades",
+        "7 dezenas de milhar, 5 dezenas e 4 unidades"
+      ],
+      "porque": [
+        "O 7 está nos milhares, e não nas centenas.",
+        "O 5 está nas dezenas, pois as centenas estão vazias (0).",
+        "O 7 está na 4ª ordem (unidades de milhar), não na 5ª."
+      ],
+      "explicacao": "Em 7.054 há 7 milhares, 0 centenas, 5 dezenas e 4 unidades.",
+      "dica": "Atenção ao zero: ele mostra que a ordem das centenas está vazia."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "O número formado por 3.000 + 80 + 5 é 385.",
+      "resposta": false,
+      "explicacao": "Falso! Faltou colocar o zero das centenas vazias. 3.000 + 80 + 5 forma 3.085, e não 385."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual número é igual a 10.000 + 5.000 + 200 + 30 + 6?",
+      "alternativas": [
+        "15.236",
+        "1.526",
+        "15.206",
+        "105.236"
+      ],
+      "porque": [
+        "1.526 esqueceu a ordem das dezenas de milhar e trocou as demais.",
+        "15.206 esqueceu as 3 dezenas (30).",
+        "105.236 colocou o 1 na centena de milhar em vez da dezena de milhar."
+      ],
+      "explicacao": "Juntando as partes: 15.000 + 200 + 30 + 6 = 15.236.",
+      "dica": "Some primeiro 10.000 + 5.000 e depois junte 236."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Em um jogo de pontos, Helena fez 4 unidades de milhar, 1 centena e 9 unidades. Quantos pontos Helena fez?",
+      "alternativas": [
+        "4.109",
+        "419",
+        "4.190",
+        "4.019"
+      ],
+      "porque": [
+        "419 esqueceu que o 4 representa milhares, não centenas.",
+        "4.190 colocou o 9 nas dezenas em vez das unidades.",
+        "4.019 trocou o 1 da centena para a dezena."
+      ],
+      "explicacao": "As dezenas estão vazias (0), então o número é 4.000 + 100 + 0 + 9 = 4.109.",
+      "dica": "Não esqueça o zero na ordem das dezenas."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q09",
+      "tipo": "ligar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Ligue cada decomposição ao número correto.",
+      "pares": [
+        [
+          "4.000 + 70 + 5",
+          "4.075"
+        ],
+        [
+          "4.000 + 700 + 5",
+          "4.705"
+        ],
+        [
+          "4.000 + 700 + 50",
+          "4.750"
+        ],
+        [
+          "400 + 70 + 5",
+          "475"
+        ]
+      ],
+      "explicacao": "Cada zero que muda de posição altera o valor final do número."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Que número corresponde à soma fora de ordem: 8 + 300 + 5.000 + 40?",
+      "alternativas": [
+        "5.348",
+        "8.354",
+        "5.438",
+        "538"
+      ],
+      "porque": [
+        "8.354 montou o número na ordem em que as parcelas apareceram.",
+        "5.438 inverteu as centenas (300) com as dezenas (40).",
+        "538 perdeu a ordem dos milhares."
+      ],
+      "explicacao": "Organizando da maior ordem para a menor: 5.000 + 300 + 40 + 8 = 5.348.",
+      "dica": "Coloque as parcelas do maior valor para o menor antes de juntar."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Qual número é formado por 5 unidades + 2 unidades de milhar + 6 dezenas?",
+      "alternativas": [
+        "2.065",
+        "5.260",
+        "265",
+        "2.605"
+      ],
+      "porque": [
+        "5.260 usou a ordem em que os termos apareceram no enunciado.",
+        "265 esqueceu o zero da ordem das centenas vazias e os milhares.",
+        "2.605 colocou o 6 nas centenas em vez das dezenas."
+      ],
+      "explicacao": "Organizando: 2.000 + 60 + 5. Como não há centenas, colocamos zero: 2.065.",
+      "dica": "Veja quais ordens aparecem e coloque zero na ordem que faltar."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "afirmacao": "A soma 20.000 + 400 + 90 forma o número 2.490.",
+      "resposta": false,
+      "explicacao": "Falso! Faltou a ordem vazia das unidades de milhar. 20.000 + 400 + 90 = 20.490."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "O número 80.302 é igual a 80.000 + ___ + 2.",
+      "alternativas": [
+        "300",
+        "30",
+        "3.000",
+        "3"
+      ],
+      "porque": [
+        "30 colocaria o 3 na ordem das dezenas (80.032).",
+        "3.000 colocaria o 3 na unidade de milhar (83.002).",
+        "3 colocaria o 3 na ordem das unidades."
+      ],
+      "explicacao": "No número 80.302, o 3 ocupa a ordem das centenas, portanto vale 300.",
+      "dica": "Confira a 3ª ordem da direita para a esquerda em 80.302."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Na biblioteca há 30.000 + 500 + 9 livros. Escrevendo com o nome das ordens, temos:",
+      "alternativas": [
+        "3 dezenas de milhar, 5 centenas e 9 unidades",
+        "3 unidades de milhar, 5 centenas e 9 unidades",
+        "3 centenas de milhar, 5 centenas e 9 unidades",
+        "3 dezenas de milhar, 5 dezenas e 9 unidades"
+      ],
+      "porque": [
+        "3 unidades de milhar valem 3.000, e não 30.000.",
+        "3 centenas de milhar valem 300.000, e não 30.000.",
+        "5 dezenas valem 50, e não 500."
+      ],
+      "explicacao": "30.000 são 3 dezenas de milhar, 500 são 5 centenas e 9 são 9 unidades (30.509).",
+      "dica": "Conte quantos zeros tem cada parcela."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q15",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Coloque os números formados por cada decomposição em ordem, do MENOR para o MAIOR.",
+      "itens": [
+        "4 centenas + 9 unidades (409)",
+        "4 unidades de milhar + 9 unidades (4.009)",
+        "4 unidades de milhar + 9 dezenas (4.090)",
+        "4 unidades de milhar + 9 centenas (4.900)"
+      ],
+      "explicacao": "Em ordem crescente: 409 < 4.009 < 4.090 < 4.900."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "afirmacao": "O número 120.056 é igual a 100.000 + 20.000 + 50 + 6.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! As ordens da unidade de milhar e da centena simples são zero, ficando 120.056."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Qual número corresponde a 300.000 + 40 + 7.000 + 2?",
+      "alternativas": [
+        "307.042",
+        "37.042",
+        "307.420",
+        "370.042"
+      ],
+      "porque": [
+        "37.042 tem 30.000 em vez de 300.000.",
+        "307.420 trocou o 40 por 400 e o 2 por 20.",
+        "370.042 colocou o 7 na dezena de milhar em vez da unidade de milhar."
+      ],
+      "explicacao": "Organizando da maior ordem para a menor: 300.000 + 7.000 + 40 + 2 = 307.042.",
+      "dica": "Monte um quadro de 6 ordens e preencha os espaços vazios com zero."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Clara juntou 2 unidades de milhar, 14 centenas e 5 unidades. Qual número ela formou?",
+      "alternativas": [
+        "3.405",
+        "2.145",
+        "3.450",
+        "2.045"
+      ],
+      "porque": [
+        "2.145 esqueceu que 14 centenas valem 1.400, e não 140.",
+        "3.450 colocou o 5 nas dezenas em vez das unidades.",
+        "2.045 ignorou o 1.000 que veio das 14 centenas."
+      ],
+      "explicacao": "14 centenas valem 1.400. Somando 2.000 + 1.400 + 5, temos 3.405.",
+      "dica": "Transforme 14 centenas em 1 milhar e 4 centenas antes de somar."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Qual número é igual a 12 dezenas + 400.000 + 5 centenas + 3 unidades?",
+      "alternativas": [
+        "400.623",
+        "400.523",
+        "40.623",
+        "400.125"
+      ],
+      "porque": [
+        "400.523 esqueceu de somar 100 (das 12 dezenas = 120) com 500.",
+        "40.623 perdeu um zero em 400.000.",
+        "400.125 colocou 12 dezenas e 5 centenas nas ordens erradas."
+      ],
+      "explicacao": "400.000 + 500 + 120 + 3 = 400.623.",
+      "dica": "Transforme 12 dezenas em 120 e 5 centenas em 500; depois some tudo."
+    },
+    {
+      "id": "ma-saeb-d15-decompor-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Para escrever 508.090 como adição de valores, quais parcelas aparecem corretamente?",
+      "alternativas": [
+        "500.000 + 8.000 + 90",
+        "50.000 + 8.000 + 90",
+        "500.000 + 80.000 + 90",
+        "500.000 + 8.000 + 900"
+      ],
+      "porque": [
+        "50.000 tem um zero a menos; o 5 está na centena de milhar.",
+        "80.000 coloca o 8 na dezena de milhar, mas ali está o zero.",
+        "900 coloca o 9 na centena simples, mas ali está o zero."
+      ],
+      "explicacao": "Em 508.090, só há algarismos diferentes de zero na centena de milhar (500.000), unidade de milhar (8.000) e dezena simples (90).",
+      "dica": "Conte quantos algarismos ficam à direita do 5, do 8 e do 9."
+    }
+  ]
+}

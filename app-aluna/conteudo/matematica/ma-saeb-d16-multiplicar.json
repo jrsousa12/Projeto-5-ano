@@ -1,0 +1,430 @@
+{
+  "id": "ma-saeb-d16-multiplicar",
+  "materia": "matematica",
+  "titulo": "Números escritos com multiplicações",
+  "habilidades": [
+    "EF05MA01"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Agora vamos escrever números grandes usando multiplicações por 1, 10, 100, 1.000, 10.000 e 100.000. É como montar blocos de peças iguais!",
+  "objetivos": [
+    "Vou aprender a decompor números até 999.999 usando multiplicações por 1, 10, 100, 1.000, 10.000 e 100.000.",
+    "Vou aprender a compor um número a partir de parcelas com multiplicações, mesmo quando estão fora de ordem.",
+    "Vou aprender a conferir o valor de cada multiplicação para não esquecer ordens vazias marcadas com zero."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Cada ordem tem seu multiplicador",
+      "texto": "Para mostrar quanto vale cada algarismo com uma multiplicação, multiplicamos o algarismo pelo valor da sua ordem: **1** (unidade), **10** (dezena), **100** (centena), **1.000** (unidade de milhar), **10.000** (dezena de milhar) e **100.000** (centena de milhar).",
+      "exemplo": "3.482 = 3 × 1.000 + 4 × 100 + 8 × 10 + 2 × 1."
+    },
+    {
+      "titulo": "Contando os zeros do multiplicador",
+      "texto": "Uma dica prática: conte quantos algarismos existem à **direita** do número. Essa é a mesma quantidade de **zeros** que o multiplicador vai ter.",
+      "exemplo": "Em 45.200, o 4 tem 4 algarismos à direita, então escrevemos 4 × 10.000."
+    },
+    {
+      "titulo": "Quando aparece o zero no número",
+      "texto": "Se uma ordem for **zero**, você pode pular essa multiplicação. Mas atenção na hora de montar o número de volta: coloque o **zero** no lugar da ordem que não apareceu.",
+      "exemplo": "5 × 1.000 + 3 × 10 + 7 × 1 = 5.037 (zero nas centenas)."
+    },
+    {
+      "titulo": "Parcelas com multiplicações fora de ordem",
+      "texto": "Às vezes as multiplicações vêm **embaralhadas**. Descubra o valor de cada multiplicação primeiro e depois junte tudo com atenção.",
+      "exemplo": "6 × 10 + 2 × 1.000 + 4 × 1 = 60 + 2.000 + 4 = 2.064."
+    },
+    {
+      "titulo": "Cuidado para não trocar o multiplicador",
+      "texto": "O erro mais comum é trocar **100** por **10** ou **10.000** por **1.000**. Sempre confira a posição antes de escolher o número que multiplica.",
+      "exemplo": "Em 7.400, o 4 vale 4 × 100 (400), e não 4 × 10 (40)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Antes de marcar a resposta, faça cada multiplicação de cabeça (ex.: 4 × 100 = 400) e some os valores.",
+    "Se faltar alguma potência de 10 (como 100 ou 10), coloque zero naquela ordem ao montar o número.",
+    "Parcelas fora de ordem são muito comuns em provas: nunca copie os algarismos na sequência em que aparecem."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Multiplicador da ordem",
+      "significado": "Número como 1, 10, 100, 1.000, 10.000 ou 100.000 que mostra a posição do algarismo."
+    },
+    {
+      "termo": "Decomposição com multiplicações",
+      "significado": "Jeito de escrever um número somando cada algarismo vezes o valor da sua ordem."
+    },
+    {
+      "termo": "Ordem vazia",
+      "significado": "Posição sem valor diferente de zero, que precisa do algarismo 0 na escrita final."
+    },
+    {
+      "termo": "Composição",
+      "significado": "Juntar os resultados das multiplicações para descobrir o número completo."
+    }
+  ],
+  "resumao": [
+    "Unidade: × 1. Dezena: × 10. Centena: × 100.",
+    "Milhar: × 1.000. Dezena de milhar: × 10.000. Centena de milhar: × 100.000.",
+    "Conte os algarismos à direita para acertar o número de zeros do multiplicador.",
+    "Pule as ordens com zero na soma, mas coloque o 0 ao montar o número.",
+    "Se as parcelas estiverem embaralhadas, calcule cada uma e depois some."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d16-multiplicar-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual número é igual a 3 × 1.000 + 4 × 100 + 8 × 10 + 2 × 1?",
+      "alternativas": [
+        "3.482",
+        "348",
+        "34.820",
+        "3.842"
+      ],
+      "porque": [
+        "348 ignorou a multiplicação do 3 por 1.000.",
+        "34.820 aumentou um zero em cada multiplicação.",
+        "3.842 trocou o lugar do 4 com o 8."
+      ],
+      "explicacao": "3.000 + 400 + 80 + 2 forma exatamente o número 3.482.",
+      "dica": "Resolva cada multiplicação primeiro e depois some os resultados."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Como podemos escrever o número 5.269 usando multiplicações?",
+      "alternativas": [
+        "5 × 1.000 + 2 × 100 + 6 × 10 + 9 × 1",
+        "5 × 100 + 2 × 1.000 + 6 × 10 + 9 × 1",
+        "5 × 1.000 + 2 × 10 + 6 × 100 + 9 × 1",
+        "5 × 10.000 + 2 × 100 + 6 × 10 + 9 × 1"
+      ],
+      "porque": [
+        "Trocou os multiplicadores do 5 e do 2, formando 2.569.",
+        "Trocou os multiplicadores do 2 e do 6, formando 5.629.",
+        "Multiplicou 5 por 10.000, formando 50.269."
+      ],
+      "explicacao": "Em 5.269: 5 está no milhar (× 1.000), 2 na centena (× 100), 6 na dezena (× 10) e 9 na unidade (× 1).",
+      "dica": "Ligue cada algarismo ao valor da sua posição."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q03",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "A escrita 7 × 100 + 5 × 10 + 4 × 1 representa o número 754.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 700 + 50 + 4 é exatamente igual a 754."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Para escrever 8.341 com multiplicações, fazemos 8 × 1.000 + 3 × ___ + 4 × 10 + 1 × 1.",
+      "alternativas": [
+        "100",
+        "10",
+        "1.000",
+        "1"
+      ],
+      "porque": [
+        "10 daria 30, e o 3 está nas centenas.",
+        "1.000 daria 3.000, que é valor de unidade de milhar.",
+        "1 daria 3 unidades."
+      ],
+      "explicacao": "Em 8.341, o algarismo 3 está na ordem das centenas, então multiplicamos por 100.",
+      "dica": "Veja quantos algarismos ficam à direita do 3."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual número é representado por 4 × 1.000 + 6 × 10 + 3 × 1?",
+      "alternativas": [
+        "4.063",
+        "463",
+        "4.603",
+        "4.630"
+      ],
+      "porque": [
+        "463 esqueceu a ordem vazia das centenas e diminuiu o 4.",
+        "4.603 colocou o 6 na centena (× 100) em vez da dezena (× 10).",
+        "4.630 multiplicou o 6 por 100 e o 3 por 10."
+      ],
+      "explicacao": "Como não aparece × 100, a ordem das centenas é zero: 4.000 + 60 + 3 = 4.063.",
+      "dica": "Atenção à ordem das centenas que não apareceu."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "No número 6.205, a forma com multiplicações é 6 × 1.000 + 2 × 100 + 5 × 10.",
+      "resposta": false,
+      "explicacao": "Falso! O 5 está na ordem das unidades, então deve ser 5 × 1, e não 5 × 10."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "A escola comprou 2 × 10.000 + 5 × 1.000 + 3 × 100 folhas de papel. Quantas folhas foram compradas?",
+      "alternativas": [
+        "25.300",
+        "2.530",
+        "25.030",
+        "205.300"
+      ],
+      "porque": [
+        "2.530 tirou um zero de cada parcela.",
+        "25.030 colocou 3 nas dezenas em vez das centenas.",
+        "205.300 multiplicou 2 por 100.000 em vez de 10.000."
+      ],
+      "explicacao": "20.000 + 5.000 + 300 = 25.300 folhas.",
+      "dica": "As ordens das dezenas e unidades estão vazias (zero)."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Qual é a escrita com multiplicações para o número 9.072?",
+      "alternativas": [
+        "9 × 1.000 + 7 × 10 + 2 × 1",
+        "9 × 1.000 + 7 × 100 + 2 × 1",
+        "9 × 100 + 7 × 10 + 2 × 1",
+        "9 × 1.000 + 7 × 10 + 2 × 10"
+      ],
+      "porque": [
+        "7 × 100 daria 700, formando 9.702.",
+        "9 × 100 daria 900, formando 972.",
+        "2 × 10 daria 20, formando 9.090."
+      ],
+      "explicacao": "As centenas são zero em 9.072, então ficam 9 × 1.000 + 7 × 10 + 2 × 1.",
+      "dica": "Não use parcela para a ordem do zero."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q09",
+      "tipo": "ligar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Ligue cada escrita com multiplicações ao número correspondente.",
+      "pares": [
+        [
+          "3 × 1.000 + 5 × 100 + 2 × 1",
+          "3.502"
+        ],
+        [
+          "3 × 1.000 + 5 × 10 + 2 × 1",
+          "3.052"
+        ],
+        [
+          "3 × 1.000 + 5 × 100 + 2 × 10",
+          "3.520"
+        ],
+        [
+          "3 × 10.000 + 5 × 100 + 2 × 1",
+          "30.502"
+        ]
+      ],
+      "explicacao": "Conferir os zeros do multiplicador ajuda a achar o lugar exato de cada algarismo."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "As parcelas estão fora de ordem: 4 × 1 + 6 × 1.000 + 2 × 10. Que número elas formam?",
+      "alternativas": [
+        "6.024",
+        "4.620",
+        "624",
+        "6.204"
+      ],
+      "porque": [
+        "4.620 usou os algarismos na ordem escrita no enunciado.",
+        "624 esqueceu o zero da ordem das centenas e reduziu 6.000.",
+        "6.204 trocou 2 × 10 por 2 × 100."
+      ],
+      "explicacao": "Organizando da maior ordem para a menor: 6 × 1.000 + 2 × 10 + 4 × 1 = 6.024.",
+      "dica": "Calcule 6.000, 20 e 4 separadamente e depois some."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Qual número é igual a 8 × 100 + 3 × 10.000 + 5 × 1?",
+      "alternativas": [
+        "30.805",
+        "8.305",
+        "3.805",
+        "30.085"
+      ],
+      "porque": [
+        "8.305 inverteu o 8 com o 3 e perdeu uma ordem.",
+        "3.805 multiplicou 3 por 1.000 em vez de 10.000.",
+        "30.085 multiplicou 8 por 10 em vez de 100."
+      ],
+      "explicacao": "30.000 + 800 + 5 = 30.805, com zero nas unidades de milhar e nas dezenas.",
+      "dica": "Comece sempre pela maior multiplicação: 3 × 10.000."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "afirmacao": "A escrita 5 × 10.000 + 4 × 100 + 9 × 10 forma o número 5.490.",
+      "resposta": false,
+      "explicacao": "Falso! Faltou o zero das unidades de milhar. 50.000 + 400 + 90 = 50.490."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "O número 42.070 pode ser escrito como 4 × ___ + 2 × 1.000 + 7 × 10.",
+      "alternativas": [
+        "10.000",
+        "1.000",
+        "100.000",
+        "100"
+      ],
+      "porque": [
+        "1.000 daria 4.000, somando 6.070.",
+        "100.000 daria 400.000, formando 402.070.",
+        "100 daria 400, formando 2.470."
+      ],
+      "explicacao": "Em 42.070, o algarismo 4 está na dezena de milhar (5ª ordem), portanto multiplica por 10.000.",
+      "dica": "Conte quantos algarismos existem à direita do 4 em 42.070."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Um município tem 70.608 moradores. Qual escrita representa esse número corretamente?",
+      "alternativas": [
+        "7 × 10.000 + 6 × 100 + 8 × 1",
+        "7 × 1.000 + 6 × 100 + 8 × 1",
+        "7 × 10.000 + 6 × 10 + 8 × 1",
+        "7 × 100.000 + 6 × 100 + 8 × 1"
+      ],
+      "porque": [
+        "7 × 1.000 forma 7.608, não 70.608.",
+        "6 × 10 forma 70.068, não 70.608.",
+        "7 × 100.000 forma 700.608, não 70.608."
+      ],
+      "explicacao": "Em 70.608: 7 × 10.000 (70.000) + 6 × 100 (600) + 8 × 1 (8).",
+      "dica": "Confira quantos zeros vêm depois do 7 e depois do 6."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q15",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Coloque as expressões em ordem, do MENOR para o MAIOR número formado.",
+      "itens": [
+        "2 × 100 + 5 × 1 (205)",
+        "2 × 1.000 + 5 × 1 (2.005)",
+        "2 × 1.000 + 5 × 10 (2.050)",
+        "2 × 10.000 + 5 × 100 (20.500)"
+      ],
+      "explicacao": "Calculando cada uma: 205 < 2.005 < 2.050 < 20.500."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "afirmacao": "A expressão 1 × 100.000 + 5 × 1.000 + 4 × 10 é igual a 105.040.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 100.000 + 5.000 + 40 = 105.040."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Qual número é igual a 9 × 10 + 3 × 100.000 + 4 × 1.000 + 2 × 1?",
+      "alternativas": [
+        "304.092",
+        "34.092",
+        "304.902",
+        "934.002"
+      ],
+      "porque": [
+        "34.092 usou 3 × 10.000 em vez de 3 × 100.000.",
+        "304.902 trocou 9 × 10 por 9 × 100.",
+        "934.002 juntou os algarismos na ordem em que apareceram."
+      ],
+      "explicacao": "Organizando da maior para a menor ordem: 300.000 + 4.000 + 90 + 2 = 304.092.",
+      "dica": "Monte um quadro de 6 ordens e coloque zero onde não houver multiplicação."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Sofia escreveu 4.506 como 4 × 1.000 + 5 × 10 + 6 × 1. Qual foi o erro dela?",
+      "alternativas": [
+        "Multiplicou 5 por 10 em vez de multiplicar 5 por 100",
+        "Multiplicou 4 por 1.000 em vez de multiplicar 4 por 10.000",
+        "Multiplicou 6 por 1 em vez de multiplicar 6 por 10",
+        "Esqueceu de multiplicar o zero por 100"
+      ],
+      "porque": [
+        "Em 4.506, o 4 está na unidade de milhar, então 4 × 1.000 está correto.",
+        "O 6 está nas unidades simples, então 6 × 1 está correto.",
+        "Zero vezes 100 é zero, portanto não precisa aparecer na soma."
+      ],
+      "explicacao": "O algarismo 5 está nas centenas em 4.506, então vale 5 × 100 (500), e não 5 × 10 (50).",
+      "dica": "Compare 4 × 1.000 + 5 × 10 + 6 × 1 (= 4.056) com 4.506."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Na compra de brinquedos para doação, foram arrecadados 12 × 100 + 3 × 1.000 + 5 × 10 reais. Qual é o valor total?",
+      "alternativas": [
+        "4.250",
+        "3.125",
+        "4.205",
+        "3.250"
+      ],
+      "porque": [
+        "3.125 não somou corretamente 1.200 + 3.000.",
+        "4.205 trocou 5 × 10 por 5 × 1.",
+        "3.250 esqueceu 1.000 vindo de 12 × 100 (1.200)."
+      ],
+      "explicacao": "12 × 100 = 1.200; 3 × 1.000 = 3.000; 5 × 10 = 50. Somando tudo: 3.000 + 1.200 + 50 = 4.250.",
+      "dica": "Resolva 12 × 100 primeiro: dá 1.200."
+    },
+    {
+      "id": "ma-saeb-d16-multiplicar-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Qual expressão com multiplicações representa o número 604.081?",
+      "alternativas": [
+        "6 × 100.000 + 4 × 1.000 + 8 × 10 + 1 × 1",
+        "6 × 10.000 + 4 × 1.000 + 8 × 10 + 1 × 1",
+        "6 × 100.000 + 4 × 10.000 + 8 × 10 + 1 × 1",
+        "6 × 100.000 + 4 × 1.000 + 8 × 100 + 1 × 1"
+      ],
+      "porque": [
+        "6 × 10.000 dá 60.000, formando 64.081.",
+        "4 × 10.000 dá 40.000, formando 640.081.",
+        "8 × 100 dá 800, formando 604.801."
+      ],
+      "explicacao": "Em 604.081: 6 está na centena de milhar (× 100.000), 4 na unidade de milhar (× 1.000), 8 na dezena (× 10) e 1 na unidade (× 1).",
+      "dica": "Conte os algarismos à direita de cada dígito diferente de zero."
+    }
+  ]
+}
