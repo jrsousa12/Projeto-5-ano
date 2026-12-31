@@ -150,12 +150,12 @@ try {
   await p.waitForSelector('.missao');
   conferir(await p.locator('.passos-missao .feito').count() >= 2, 'missão marca cartões e jogo como feitos');
   await foto(p, '6-missao');
-  // 💡 Curiosidade do dia: aparece enquanto houver prova pela frente.
+  // 💡 Curiosidade do dia: com ou sem data de prova marcada.
   const hojeIso = new Date().toISOString().slice(0, 10);
-  const temProva = MATERIAS.materias.some((m) => m.prova && m.prova >= hojeIso);
+  const temProva = MATERIAS.materias.some((m) => m.temProva);
   if (temProva) {
     await p.waitForSelector('.curiosidade', { timeout: 5000 }).catch(() => null);
-    conferir(await p.locator('.curiosidade').getByText('Você sabia?').isVisible(), 'curiosidade do dia da próxima prova na tela inicial');
+    conferir(await p.locator('.curiosidade').getByText('Você sabia?').isVisible(), 'curiosidade do dia na tela inicial');
   }
   conferir(erros.length === 0, `sem erros no console${erros.length ? `: ${erros.slice(0, 3).join(' | ')}` : ''}`);
 } catch (err) {

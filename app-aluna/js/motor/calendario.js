@@ -45,7 +45,7 @@ export function comCalendario(m, cal, ref) {
   if (!cal) return m;
   const provas = cal.itens.filter((x) => x.t === 'prova' && x.m === m.id).sort(porData);
   const data = (provas.find((x) => x.d >= ref) || provas[provas.length - 1])?.d;
-  if (!data) return m.prova && m.prova < ref ? m : { ...m, prova: null, provaAdiada: Boolean(m.prova || m.provaAdiada) };
+  if (!data) return m.prova && m.prova < ref ? m : { ...m, prova: null, temProva: Boolean(m.prova || m.temProva) };
   const doDia = provas.filter((x) => x.d === data);
   const todos = data < ref || doDia.some((x) => !x.a?.length);
   return { ...m, prova: data, assuntosProva: todos ? [] : [...new Set(doDia.flatMap((x) => x.a))] };

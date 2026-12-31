@@ -45,7 +45,7 @@ test('chefão: registra tentativa, vitória, recorde, troféu e medalha', () => 
 
 test('ficha: um chefão para cada matéria com prova', () => {
   const materias = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/materias.json', import.meta.url))).materias;
-  for (const m of materias.filter((x) => x.prova && x.assuntos.length)) {
+  for (const m of materias.filter((x) => x.temProva && x.assuntos.length)) {
     assert.ok(CHEFOES[m.id], `falta chefão para ${m.id}`);
   }
   for (const c of Object.values(CHEFOES)) assert.ok(c.nome && c.emoji && c.grito);

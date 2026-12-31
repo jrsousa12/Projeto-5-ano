@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 91e1aaf -->
+<!-- ultimo-commit: 0bd5296 -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -46,6 +46,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 👍 Aprovado pelo dono: ma-quatro-operacoes
 - ✅ Resolvido: aprovação de ma-quatro-operacoes (assuntos aprovados)
 - 📦 `91e1aaf` Fila do Gemini concluída: registro e pendências de aprovação
+- 🔧 Datas de prova removidas (ano letivo encerrado); matérias marcadas com temProva
+- 📦 `0bd5296` Aprova 9 assuntos de Matemática e 40 questões novas
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

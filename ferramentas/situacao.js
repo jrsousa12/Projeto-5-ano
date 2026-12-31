@@ -60,8 +60,7 @@ export function montarSituacao(hoje = hojeDe()) {
     const par = proximaTarefa(semRevisar, etapas, modelos, hoje);
     l.push(`- **Em paralelo**: ${par.texto} — modelo indicado: **${par.modelo}**.`);
   }
-  l.push('',
-    '### Provas', '| Data | Matéria | Faltam | Assuntos no app |', '|---|---|---|---|');
+  if (ms.some((m) => m.prova)) l.push('', '### Provas', '| Data | Matéria | Faltam | Assuntos no app |', '|---|---|---|---|');
   ms.filter((m) => m.prova).sort((a, b) => a.prova.localeCompare(b.prova)).forEach((m) => {
     const n = diasEntre(hoje, m.prova);
     const ok = m.assuntos.filter((a) => a.estado === 'aprovado').length;

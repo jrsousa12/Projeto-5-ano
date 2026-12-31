@@ -30,7 +30,7 @@ test('atividades de casa: ids únicos, assunto e habilidade existem, 3 a 5 passo
     assert.ok(x.titulo && x.material && x.passos.length >= 3 && x.passos.length <= 5, `${x.id}: campos`);
   }
   // Toda matéria com prova tem pelo menos uma atividade.
-  MATERIAS.filter((m) => m.prova).forEach((m) => assert.ok(ATIV.some((x) => x.materia === m.id), m.id));
+  MATERIAS.filter((m) => m.temProva).forEach((m) => assert.ok(ATIV.some((x) => x.materia === m.id), m.id));
 });
 
 test('casa: filtra por matéria e assunto liberado, marca e desmarca', () => {

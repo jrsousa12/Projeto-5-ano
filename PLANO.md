@@ -15,15 +15,6 @@ _Atualizado em 31/12._
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 - **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
 
-### Provas
-| Data | Matéria | Faltam | Assuntos no app |
-|---|---|---|---|
-| 09/12 | Matemática | já foi | 14 de 18 |
-| 10/12 | Língua Portuguesa | já foi | 18 de 27 |
-| 11/12 | História | já foi | 1 de 1 |
-| 11/12 | Geografia | já foi | 1 de 1 |
-| 14/12 | Ciências | já foi | 4 de 4 |
-
 ### Etapas
 | # | Etapa | Situação | Modelo |
 |---|---|---|---|

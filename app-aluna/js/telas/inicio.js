@@ -20,7 +20,7 @@ import { cartaoJornada } from '../semana-cartao.js';
 
 // Curiosidade do dia (fato da próxima prova): carrega depois, sem atrasar a tela.
 async function mostrarCuriosidade(el) {
-  const c = await curiosidadeDoDia(proximaProva(hoje()), hoje(), assuntosMarcados, assunto).catch(() => null);
+  const c = await curiosidadeDoDia(proximaProva(hoje()) || { materias: listaMaterias().filter((m) => m.temProva) }, hoje(), assuntosMarcados, assunto).catch(() => null);
   if (!c || !el.isConnected) return;
   el.innerHTML = `<div class="cartao curiosidade" style="border-left-color:var(--${c.materia.id})">💡 <strong>Você sabia?</strong>
     <p>${md(c.texto)}</p>${c.extra ? `<small>${md(c.extra)}</small>` : ''}

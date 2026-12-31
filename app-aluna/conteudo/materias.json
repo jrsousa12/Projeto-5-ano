@@ -4,7 +4,7 @@
       "id": "portugues",
       "nome": "Língua Portuguesa",
       "icone": "📖",
-      "prova": "2026-12-10",
+      "temProva": true,
       "assuntos": [
         {
           "id": "lp-pronomes-retos",
@@ -217,7 +217,7 @@
       "id": "matematica",
       "nome": "Matemática",
       "icone": "🔢",
-      "prova": "2026-12-09",
+      "temProva": true,
       "assuntos": [
         {
           "id": "ma-quatro-operacoes",
@@ -368,7 +368,7 @@
       "nome": "História",
       "icone": "🏰",
       "ativa": false,
-      "prova": "2026-12-11",
+      "temProva": true,
       "assuntos": [
         {
           "id": "hi-constituicao",
@@ -386,7 +386,7 @@
       "nome": "Geografia",
       "icone": "🗺️",
       "ativa": false,
-      "prova": "2026-12-11",
+      "temProva": true,
       "assuntos": [
         {
           "id": "ge-climas-brasil",
@@ -404,7 +404,7 @@
       "nome": "Ciências",
       "icone": "🔬",
       "ativa": false,
-      "prova": "2026-12-14",
+      "temProva": true,
       "assuntos": [
         {
           "id": "ci-animais-grupos",
@@ -446,7 +446,6 @@
       "nome": "Educação Física",
       "icone": "⚽",
       "ativa": false,
-      "prova": null,
       "assuntos": [
         {
           "id": "ef-campo-taco",

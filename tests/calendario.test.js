@@ -55,7 +55,7 @@ test('calendário: sem prova cadastrada, a data futura do app não vale', () => 
   const cal = { id: 'z', itens: [] };
   assert.equal(comCalendario({ id: 'm', prova: '2026-12-09' }, cal, HOJE).prova, '2026-12-09');
   const f = comCalendario({ id: 'm', prova: '2027-05-01' }, cal, HOJE);
-  assert.deepEqual([f.prova, f.provaAdiada], [null, true]);
+  assert.deepEqual([f.prova, f.temProva], [null, true]);
 });
 
 test('calendário: agenda junta tarefas com prazo; prova passada some, trabalho por fazer fica', () => {

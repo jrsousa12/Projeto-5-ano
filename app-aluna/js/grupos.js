@@ -4,14 +4,14 @@ import { questoesSorteadas } from './motor/sorteio.js';
 
 // Assuntos da prova liberados de uma matéria, ou de todas ('geral').
 export function assuntosDaProva(mid) {
-  const ms = mid === 'geral' ? listaMaterias().filter((m) => m.prova || m.provaAdiada) : [materia(mid)].filter(Boolean);
+  const ms = mid === 'geral' ? listaMaterias().filter((m) => m.prova || m.temProva) : [materia(mid)].filter(Boolean);
   return ms.flatMap((m) => m.assuntos).filter((a) => a.prova !== false && disponivel(a.id)).map((a) => a.id);
 }
 
 // Os que o professor marcou no calendário para a próxima prova; sem marcação, todos os da prova.
 // (Troféus e desenhos usam assuntosDaProva: a matéria inteira.)
 export function assuntosMarcados(mid) {
-  if (mid === 'geral') return listaMaterias().filter((m) => m.prova || m.provaAdiada).flatMap((m) => assuntosMarcados(m.id));
+  if (mid === 'geral') return listaMaterias().filter((m) => m.prova || m.temProva).flatMap((m) => assuntosMarcados(m.id));
   const marcados = (materia(mid)?.assuntosProva || []).filter(disponivel);
   return marcados.length ? marcados : assuntosDaProva(mid);
 }
