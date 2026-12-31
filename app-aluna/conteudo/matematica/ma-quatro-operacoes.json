@@ -768,6 +768,402 @@
       ],
       "explicacao": "Cada conta segue o procedimento do livro: **13 416 + 15 962 = 29 378**, **49 468 − 46 734 = 2 734**, **142 × 14 = 1 988** e **49 468 − 4 362 = 45 106**.",
       "dica": "Confira cada conta na folha ou nas páginas indicadas do livro."
+    },
+    {
+      "id": "ma-quatro-operacoes-q41",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Na escola de Marina há 6 turmas do 5º ano, e cada turma tem 28 alunas. Quantas alunas do 5º ano estudam nessa escola?",
+      "alternativas": [
+        "168 alunas",
+        "34 alunas",
+        "148 alunas",
+        "128 alunas"
+      ],
+      "porque": [
+        "34 alunas somou 28 + 6 em vez de multiplicar 6 grupos de 28.",
+        "148 alunas esqueceu de subir 2 dezenas ao calcular 6 × 8 (= 48).",
+        "128 alunas multiplicou 6 × 20 = 120 e somou só 8 em vez de 48."
+      ],
+      "explicacao": "São 6 grupos iguais de 28 alunas: 6 × 28 = 168 alunas.",
+      "dica": "Multiplique 6 × 20 e depois 6 × 8; junte os resultados.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q42",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Um estacionamento tem 8 fileiras com 15 carros em cada fileira. Quantos carros estão estacionados ao todo?",
+      "alternativas": [
+        "120 carros",
+        "23 carros",
+        "100 carros",
+        "115 carros"
+      ],
+      "porque": [
+        "23 carros somou 15 + 8 em vez de multiplicar as fileiras.",
+        "100 carros errou a tabuada de 8 × 5 (= 40).",
+        "115 carros somou errado 80 + 40."
+      ],
+      "explicacao": "8 × 15 = 8 × 10 + 8 × 5 = 80 + 40 = 120 carros.",
+      "dica": "Multiplique o número de fileiras pela quantidade em cada uma.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q43",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "afirmacao": "Se uma padaria organiza 9 bandejas com 12 pães em cada uma, o total é de 21 pães.",
+      "resposta": false,
+      "explicacao": "Falso! 21 pães resulta de somar 9 + 12. Como são 9 grupos de 12, devemos multiplicar: 9 × 12 = 108 pães.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q44",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Para a gincana escolar foram montadas 5 caixas com 24 bolas coloridas em cada caixa. Ao todo há ___ bolas.",
+      "alternativas": [
+        "120",
+        "29",
+        "100",
+        "140"
+      ],
+      "porque": [
+        "29 somou 24 + 5 em vez de multiplicar.",
+        "100 multiplicou 5 × 20 e esqueceu 5 × 4 (= 20).",
+        "140 somou 20 a mais no total."
+      ],
+      "explicacao": "5 × 24 = 120 bolas ao todo.",
+      "dica": "Faça 5 × 20 e some com 5 × 4.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q45",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Um auditório tem 18 fileiras com 25 cadeiras em cada fileira. Quantas pessoas podem assistir à peça sentadas?",
+      "alternativas": [
+        "450 pessoas",
+        "43 pessoas",
+        "400 pessoas",
+        "350 pessoas"
+      ],
+      "porque": [
+        "43 pessoas somou 18 + 25 em vez de multiplicar.",
+        "400 pessoas errou a multiplicação de 8 × 25 (= 200).",
+        "350 pessoas esqueceu 100 ao somar as partes da multiplicação."
+      ],
+      "explicacao": "18 × 25 = 10 × 25 + 8 × 25 = 250 + 200 = 450 pessoas.",
+      "dica": "Quebre 18 em 10 + 8 e multiplique cada parte por 25.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q46",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Uma confeitaria prepara 14 caixas de docinhos por dia, e cada caixa vem com 36 docinhos. Quantos docinhos ela prepara por dia?",
+      "alternativas": [
+        "504 docinhos",
+        "50 docinhos",
+        "484 docinhos",
+        "404 docinhos"
+      ],
+      "porque": [
+        "50 docinhos somou 36 + 14 em vez de multiplicar.",
+        "484 docinhos errou o cálculo de 4 × 36 (= 144).",
+        "404 docinhos esqueceu de somar a centena do 'vai 1'."
+      ],
+      "explicacao": "4 × 36 = 144; 10 × 36 = 360. Somando: 144 + 360 = 504 docinhos.",
+      "dica": "Multiplique 36 por 4, depois por 10, e some os dois resultados.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q47",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Uma fazenda plantou 23 fileiras de pés de laranja, com 105 árvores em cada fileira. Quantas laranjeiras foram plantadas?",
+      "alternativas": [
+        "2.415 árvores",
+        "128 árvores",
+        "2.315 árvores",
+        "2.515 árvores"
+      ],
+      "porque": [
+        "128 árvores somou 105 + 23 em vez de multiplicar.",
+        "2.315 árvores esqueceu o 'vai 1' ao somar 315 + 2.100.",
+        "2.515 árvores somou 100 a mais no total."
+      ],
+      "explicacao": "3 × 105 = 315; 20 × 105 = 2.100. Somando: 315 + 2.100 = 2.415 árvores.",
+      "dica": "Separe 23 em 20 + 3 e multiplique cada parte por 105.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q48",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Júlia tem 45 figurinhas repetidas e sua prima Camila tem o dobro dessa quantidade. Quantas figurinhas repetidas Camila tem?",
+      "alternativas": [
+        "90 figurinhas",
+        "47 figurinhas",
+        "135 figurinhas",
+        "80 figurinhas"
+      ],
+      "porque": [
+        "47 figurinhas somou 45 + 2 em vez de multiplicar por 2.",
+        "135 figurinhas calculou o triplo (3 × 45), e não o dobro.",
+        "80 figurinhas esqueceu de dobrar as 5 unidades."
+      ],
+      "explicacao": "O dobro significa 2 vezes: 2 × 45 = 90 figurinhas.",
+      "dica": "Dobro é multiplicar por 2.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q49",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "afirmacao": "Se Lucas colheu 32 mangas e seu avô colheu o triplo, então o avô colheu 96 mangas.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! O triplo significa multiplicar por 3: 3 × 32 = 96 mangas.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q50",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Uma equipe de leitura leu 84 páginas na primeira semana e a metade disso na segunda semana. Quantas páginas a equipe leu na segunda semana?",
+      "alternativas": [
+        "42 páginas",
+        "168 páginas",
+        "82 páginas",
+        "44 páginas"
+      ],
+      "porque": [
+        "168 páginas multiplicou por 2 (dobro) em vez de dividir por 2 (metade).",
+        "82 páginas subtraiu 2 em vez de dividir por 2.",
+        "44 páginas dividiu 4 unidades errado (4 ÷ 2 = 2, não 4)."
+      ],
+      "explicacao": "Metade significa dividir por 2: 84 ÷ 2 = 42 páginas.",
+      "dica": "Divida 84 em duas partes iguais.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q51",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "No sábado, uma barraca vendeu 120 picolés. No domingo, vendeu 4 vezes essa quantidade. Quantos picolés foram vendidos no domingo?",
+      "alternativas": [
+        "480 picolés",
+        "124 picolés",
+        "30 picolés",
+        "360 picolés"
+      ],
+      "porque": [
+        "124 picolés somou 120 + 4 em vez de multiplicar por 4.",
+        "30 picolés dividiu 120 ÷ 4 em vez de multiplicar.",
+        "360 picolés calculou o triplo (3 × 120), e não 4 vezes."
+      ],
+      "explicacao": "4 vezes a quantidade: 4 × 120 = 480 picolés.",
+      "dica": "Multiplique 120 por 4.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q52",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Sofia guardou 68 tampinhas. Sua irmã guardou o triplo dessa quantidade. Quantas tampinhas as duas guardaram JUNTAS?",
+      "alternativas": [
+        "272 tampinhas",
+        "204 tampinhas",
+        "136 tampinhas",
+        "71 tampinhas"
+      ],
+      "porque": [
+        "204 tampinhas é só a parte da irmã, faltou somar as 68 de Sofia.",
+        "136 tampinhas é o dobro de 68, e não a soma das duas.",
+        "71 tampinhas somou 68 + 3 em vez de multiplicar por 3."
+      ],
+      "explicacao": "Irmã: 3 × 68 = 204 tampinhas. Juntas: 68 + 204 = 272 tampinhas.",
+      "dica": "Primeiro calcule o triplo para a irmã; depois some com as tampinhas de Sofia.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q53",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "A professora vai distribuir 96 lápis igualmente entre 4 grupos de alunas. Quantos lápis cada grupo vai receber?",
+      "alternativas": [
+        "24 lápis",
+        "384 lápis",
+        "92 lápis",
+        "22 lápis"
+      ],
+      "porque": [
+        "384 lápis multiplicou 96 × 4 em vez de dividir.",
+        "92 lápis subtraiu 4 de 96 em vez de repartir igualmente.",
+        "22 lápis dividiu errado as 16 unidades que sobraram."
+      ],
+      "explicacao": "96 ÷ 4 = 24 lápis para cada grupo.",
+      "dica": "Reparta 96 em 4 partes iguais.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q54",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Beatriz tem 144 adesivos e quer colar 12 em cada página do álbum. Ela vai preencher ___ páginas completas.",
+      "alternativas": [
+        "12",
+        "132",
+        "14",
+        "10"
+      ],
+      "porque": [
+        "132 subtraiu 12 de 144 em vez de dividir.",
+        "14 daria 14 × 12 = 168 adesivos.",
+        "10 daria 10 × 12 = 120 adesivos."
+      ],
+      "explicacao": "144 ÷ 12 = 12 páginas completas.",
+      "dica": "Quantos grupos de 12 cabem em 144?",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q55",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "afirmacao": "Dividindo 245 livros igualmente entre 7 prateleiras, cada prateleira recebe exatamente 35 livros e não sobra nenhum.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 7 × 35 = 245, portanto a divisão é exata.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q56",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Uma fábrica embala 6 sabonetes em cada caixa. Quantas caixas completas podem ser montadas com 186 sabonetes?",
+      "alternativas": [
+        "31 caixas",
+        "30 caixas",
+        "180 caixas",
+        "1.116 caixas"
+      ],
+      "porque": [
+        "30 caixas embala só 180 sabonetes, deixando 6 fora.",
+        "180 caixas subtraiu 6 de 186 em vez de dividir.",
+        "1.116 caixas multiplicou 186 × 6 em vez de dividir."
+      ],
+      "explicacao": "186 ÷ 6 = 31 caixas completas.",
+      "dica": "Divida 180 por 6 e depois 6 por 6.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q57",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Um grupo de 54 crianças vai ao zoológico. Se cada carro leva no máximo 4 crianças, quantos carros são necessários para levar todas?",
+      "alternativas": [
+        "14 carros",
+        "13 carros",
+        "12 carros",
+        "50 carros"
+      ],
+      "porque": [
+        "13 carros levam só 52 crianças (13 × 4 = 52), deixando 2 sem ir.",
+        "12 carros levam só 48 crianças, faltando lugar para 6.",
+        "50 carros subtraiu 4 de 54 em vez de dividir."
+      ],
+      "explicacao": "54 ÷ 4 = 13 carros cheios e sobram 2 crianças. Como elas também precisam ir, são necessários 14 carros.",
+      "dica": "Atenção ao resto da divisão: nenhuma criança pode ficar para trás!",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q58",
+      "tipo": "vf",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "afirmacao": "Para guardar 95 garrafas em caixas que cabem 8 garrafas cada, 11 caixas bastam para guardar todas as garrafas.",
+      "resposta": false,
+      "explicacao": "Falso! 11 × 8 = 88 garrafas, então ainda sobram 7 garrafas fora da caixa. São precisas 12 caixas para guardar todas.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q59",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Em uma excursão da escola vão 170 pessoas entre alunas e professoras. Cada ônibus transporta no máximo 40 pessoas. Quantos ônibus precisam ser alugados para levar todo mundo?",
+      "alternativas": [
+        "5 ônibus",
+        "4 ônibus",
+        "6 ônibus",
+        "130 ônibus"
+      ],
+      "porque": [
+        "4 ônibus levam só 160 pessoas (4 × 40 = 160), deixando 10 de fora.",
+        "6 ônibus alugaria um ônibus extra sem necessidade.",
+        "130 ônibus subtraiu 40 de 170 em vez de dividir."
+      ],
+      "explicacao": "170 ÷ 40 = 4 ônibus lotados e sobram 10 pessoas. Precisamos de mais 1 ônibus, totalizando 5 ônibus.",
+      "dica": "Veja quantas pessoas cabem em 4 ônibus e confira se sobra alguém.",
+      "nova": true
+    },
+    {
+      "id": "ma-quatro-operacoes-q60",
+      "tipo": "multipla",
+      "habilidade": "EF05MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Um pomar colheu 315 laranjas e vai colocá-las em sacos com 15 laranjas cada. Quantos sacos ficarão cheios?",
+      "alternativas": [
+        "21 sacos",
+        "20 sacos",
+        "300 sacos",
+        "19 sacos"
+      ],
+      "porque": [
+        "20 sacos usam só 300 laranjas, deixando 15 laranjas soltas.",
+        "300 sacos subtraiu 15 de 315 em vez de dividir.",
+        "19 sacos usam só 285 laranjas."
+      ],
+      "explicacao": "315 ÷ 15 = 21 sacos cheios (conferindo: 21 × 15 = 315).",
+      "dica": "Pense: 20 × 15 = 300. Quantos sacos a mais fazem as 15 laranjas restantes?",
+      "nova": true
     }
   ]
 }
