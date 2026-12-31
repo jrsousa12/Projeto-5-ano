@@ -2,6 +2,16 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "aprovar-ma-saeb-d25-decimais",
+      "tipo": "revisar",
+      "detalhes": [],
+      "titulo": "aprovação de ma-saeb-d25-decimais",
+      "aprovar": [
+        "ma-saeb-d25-decimais"
+      ],
+      "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d25-decimais → `node ferramentas/aprovar.js <id>`"
+    },
+    {
       "id": "aprovar-ma-saeb-d10-trocas-ma-saeb-d23-precos",
       "tipo": "revisar",
       "detalhes": [],
