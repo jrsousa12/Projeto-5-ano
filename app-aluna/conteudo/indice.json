@@ -131,6 +131,10 @@
     "revisada": false,
     "questoes": 20
   },
+  "ma-saeb-d13-ordens": {
+    "revisada": false,
+    "questoes": 20
+  },
   "ma-saeb-d14-reta": {
     "revisada": false,
     "questoes": 20
@@ -148,6 +152,10 @@
     "questoes": 20
   },
   "ma-saeb-d5-ampliar": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ma-saeb-d6-estimar": {
     "revisada": false,
     "questoes": 20
   },

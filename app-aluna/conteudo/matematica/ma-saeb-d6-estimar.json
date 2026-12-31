@@ -1,0 +1,440 @@
+{
+  "id": "ma-saeb-d6-estimar",
+  "materia": "matematica",
+  "titulo": "Estimar medidas",
+  "habilidades": [
+    "EF05MA19"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos treinar nosso olhar de detetive para estimar tamanhos, massas, líquidos e tempo sem precisar de régua nem balança!",
+  "objetivos": [
+    "Vou aprender a estimar medidas de comprimento, massa, capacidade e tempo no dia a dia.",
+    "Vou aprender a escolher a unidade de medida mais adequada para cada objeto ou situação.",
+    "Vou aprender a fazer estimativas usando palmos, passos e copos quando sei quanto vale cada um."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é estimar",
+      "texto": "**Estimar** é dar um valor aproximado, bem perto do real, usando comparações com coisas que você já conhece. Não precisamos de conta exata, mas sim de bom senso e da **unidade de medida** certa.",
+      "exemplo": "A altura de uma porta de casa fica perto de 2 metros, e não de 2 centímetros."
+    },
+    {
+      "titulo": "Unidades de comprimento",
+      "texto": "Usamos **milímetro (mm)** para coisas bem finas, **centímetro (cm)** para objetos pequenos, **metro (m)** para paredes e salas, e **quilômetro (km)** para distâncias entre bairros ou cidades.",
+      "exemplo": "Um lápis novo mede cerca de 18 cm; a distância até outra cidade se mede em km."
+    },
+    {
+      "titulo": "Unidades de massa",
+      "texto": "Para medir quanto algo pesa na balança, usamos **grama (g)** em objetos leves e **quilograma (kg)** em coisas mais pesadas, como pessoas, mochilas cheias ou sacos de arroz.",
+      "exemplo": "Uma maçã pesa cerca de 150 g, enquanto um gato adulto pesa cerca de 4 kg."
+    },
+    {
+      "titulo": "Unidades de capacidade",
+      "texto": "Para líquidos em recipientes pequenos usamos **mililitro (mL)**, como em uma colher ou copo. Para garrafas grandes, baldes e caixas d'água usamos **litro (L)**. Lembre: **1 L = 1.000 mL**.",
+      "exemplo": "Um copo comum cheio tem cerca de 200 mL; um galão de água pode ter 20 L."
+    },
+    {
+      "titulo": "Unidades de tempo",
+      "texto": "Usamos **minutos** para tarefas curtas, como escovar os dentes ou lanchar, e **horas** para períodos longos, como uma noite de sono ou um turno inteiro na escola.",
+      "exemplo": "Escovar os dentes leva cerca de 3 minutos; dormir bem à noite leva cerca de 8 horas."
+    },
+    {
+      "titulo": "Medidas não convencionais",
+      "texto": "Quando não temos régua ou jarra medidora, podemos estimar usando **palmos**, **passos** ou **copos**. Basta saber quanto vale cada unidade aproximada e repetir esse valor.",
+      "exemplo": "Se cada passo de Bia vale cerca de 50 cm, 6 passos dão perto de 300 cm (3 m)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Leia o número junto com a unidade: 2 cm é bem menor que 2 m, e 5 g é muito mais leve que 5 kg.",
+    "Lembre das referências básicas: 1 L equivale a 1.000 mL, 1 kg equivale a 1.000 g e 1 m equivale a 100 cm.",
+    "Em problemas com palmos, passos ou copos, confira quanto vale cada um antes de estimar o total."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Estimar",
+      "significado": "Achar um valor aproximado, perto do real, usando comparações conhecidas."
+    },
+    {
+      "termo": "Comprimento",
+      "significado": "Medida de tamanho ou distância, como mm, cm, m e km."
+    },
+    {
+      "termo": "Massa",
+      "significado": "Quantidade de matéria de um corpo, medida em g ou kg."
+    },
+    {
+      "termo": "Capacidade",
+      "significado": "Quantidade de líquido que cabe em um recipiente, medida em mL ou L."
+    },
+    {
+      "termo": "Unidade não convencional",
+      "significado": "Medida prática do dia a dia, como palmo, passo ou copo."
+    }
+  ],
+  "resumao": [
+    "Coisa bem fina: mm. Objeto de estojo: cm. Sala ou pessoa: m. Viagem longa: km.",
+    "Objeto leve (fruta, biscoito): g. Pessoa, animal maior ou pacote grande: kg.",
+    "Copo e colher: mL. Garrafa grande, balde e piscina: L.",
+    "Tarefa rápida: minutos. Turno de aula ou noite de sono: horas.",
+    "1 m = 100 cm; 1 km = 1.000 m; 1 kg = 1.000 g; 1 L = 1.000 mL.",
+    "Com palmos, passos ou copos, multiplique a quantidade pelo valor aproximado de cada um."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d6-estimar-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Qual é a altura mais provável da porta da sala de aula de Mariana?",
+      "alternativas": [
+        "2 metros",
+        "2 centímetros",
+        "20 metros",
+        "200 metros"
+      ],
+      "porque": [
+        "2 centímetros é perto da largura de um dedo, muito menor que uma porta.",
+        "20 metros equivale a um prédio de uns 6 andares.",
+        "200 metros é mais alto que muitos prédios gigantes."
+      ],
+      "explicacao": "Uma porta comum tem cerca de 2 metros de altura, um pouco acima da cabeça de um adulto.",
+      "dica": "Compare a altura da porta com a altura de uma pessoa adulta."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Qual unidade de medida é mais adequada para medir o comprimento de um apontador no estojo?",
+      "alternativas": [
+        "Centímetro (cm)",
+        "Quilômetro (km)",
+        "Litro (L)",
+        "Quilograma (kg)"
+      ],
+      "porque": [
+        "Quilômetro serve para distâncias longas entre bairros ou cidades.",
+        "Litro mede líquidos (capacidade), e não comprimento.",
+        "Quilograma mede massa, e não o tamanho do apontador."
+      ],
+      "explicacao": "Objetos pequenos de escola, como apontadores e borrachas, são medidos em centímetros.",
+      "dica": "Pense no instrumento que você usa no estojo para medir objetos pequenos."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Qual é a massa mais provável de um gato adulto saudável?",
+      "alternativas": [
+        "4 quilogramas",
+        "4 gramas",
+        "400 quilogramas",
+        "40 gramas"
+      ],
+      "porque": [
+        "4 gramas é muito leve, perto de uma moeda pequena ou folha de papel.",
+        "400 quilogramas é a massa de um cavalo ou de uma moto pesada.",
+        "40 gramas é mais leve que uma maçã pequena."
+      ],
+      "explicacao": "Um gato doméstico adulto costuma pesar entre 3 kg e 5 kg, então 4 kg é a melhor estimativa.",
+      "dica": "Compare com o peso de pacotes de arroz de 1 kg."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q04",
+      "tipo": "vf",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "afirmacao": "A unidade mais adequada para medir a distância entre duas cidades vizinhas é o quilômetro (km).",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Distâncias grandes entre cidades ou bairros são medidas em quilômetros (1 km = 1.000 m)."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Júlia encheu um copo comum com água para beber no lanche. Qual é o volume mais provável de água nesse copo?",
+      "alternativas": [
+        "200 mL",
+        "200 L",
+        "2 mL",
+        "20 L"
+      ],
+      "porque": [
+        "200 L daria para encher um tambor ou várias caixas de água pequenas.",
+        "2 mL são poucas gotas, não enche um copo.",
+        "20 L é o tamanho de um galão grande de água."
+      ],
+      "explicacao": "Um copo comum cheio comporta cerca de 200 mL, o que equivale a um quinto de um litro.",
+      "dica": "Lembre que uma garrafa grande de refrigerante tem 2 L (2.000 mL)."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q06",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "A massa de uma maçã média fica bem próxima de 150 ___.",
+      "alternativas": [
+        "gramas",
+        "quilogramas",
+        "litros",
+        "centímetros"
+      ],
+      "porque": [
+        "150 quilogramas é muito pesado, perto da massa de dois adultos juntos.",
+        "Litros medem capacidade de líquidos, não a massa de uma fruta.",
+        "Centímetros medem comprimento, não massa."
+      ],
+      "explicacao": "Frutas pequenas e médias têm massa em gramas; uma maçã pesa cerca de 150 g.",
+      "dica": "Pense se uma maçã pesa mais ou menos do que 1 kg."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q07",
+      "tipo": "vf",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "afirmacao": "Para medir a quantidade de água que cabe em um balde de limpeza, a melhor unidade é o milímetro (mm).",
+      "resposta": false,
+      "explicacao": "Falso! Milímetro (mm) mede comprimentos muito pequenos. Para líquidos em um balde usamos o litro (L)."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 1,
+      "enunciado": "Quanto tempo dura, aproximadamente, o ato de escovar bem os dentes depois do almoço?",
+      "alternativas": [
+        "3 minutos",
+        "3 horas",
+        "30 horas",
+        "3 dias"
+      ],
+      "porque": [
+        "3 horas é quase um turno inteiro de escola.",
+        "30 horas é mais de um dia completo.",
+        "3 dias é tempo demais para uma escovação."
+      ],
+      "explicacao": "Escovar os dentes é uma tarefa rápida do dia a dia, que leva cerca de 2 a 3 minutos.",
+      "dica": "Pense se você escova os dentes em minutos ou em horas."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q09",
+      "tipo": "ligar",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Ligue cada objeto ou situação à unidade de medida mais adequada.",
+      "pares": [
+        [
+          "Espessura de uma moeda",
+          "Milímetro (mm)"
+        ],
+        [
+          "Água de um garrafão grande",
+          "Litro (L)"
+        ],
+        [
+          "Duração de uma noite de sono",
+          "Hora (h)"
+        ],
+        [
+          "Massa de um clipe de papel",
+          "Grama (g)"
+        ]
+      ],
+      "explicacao": "Coisas finas usam mm, garrafões usam L, o sono dura horas e objetos leves como um clipe usam g."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Um palmo de Carla mede cerca de 15 cm. Se o tampo da carteira dela tem aproximadamente 4 palmos de largura, qual é a largura estimada da carteira?",
+      "alternativas": [
+        "60 cm",
+        "60 m",
+        "19 cm",
+        "40 cm"
+      ],
+      "porque": [
+        "60 m é maior que o comprimento de uma rua pequena; o erro está na unidade.",
+        "19 cm resulta de somar 15 + 4 em vez de multiplicar 4 vezes 15 cm.",
+        "40 cm seria se cada palmo medisse apenas 10 cm."
+      ],
+      "explicacao": "Multiplicando 4 palmos por 15 cm, encontramos uma estimativa de 60 cm para a largura da carteira.",
+      "dica": "Cada palmo vale 15 cm; junte 4 palmos iguais."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Para preparar um suco, Camila usa um copo que comporta cerca de 250 mL. Ela despejou 4 copos cheios dentro de uma jarra. Qual é o volume estimado de suco na jarra?",
+      "alternativas": [
+        "1 litro",
+        "10 litros",
+        "100 mL",
+        "25 litros"
+      ],
+      "porque": [
+        "10 litros precisaria de 40 copos de 250 mL, e não de 4.",
+        "100 mL é menos que meio copo.",
+        "25 litros daria para encher mais de um galão inteiro."
+      ],
+      "explicacao": "4 copos de 250 mL somam 1.000 mL, que é exatamente 1 litro.",
+      "dica": "Some 250 + 250 + 250 + 250 e converta mL para L."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "afirmacao": "Um pacote grande de farinha que pesa 5 kg tem a mesma massa de 500 g.",
+      "resposta": false,
+      "explicacao": "Falso! Como 1 kg = 1.000 g, 5 kg equivalem a 5.000 g, e não 500 g."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Pedro mediu o corredor da escola com passos. Cada passo dele mede aproximadamente 50 cm e ele deu 10 passos. Qual é o comprimento estimado do corredor?",
+      "alternativas": [
+        "5 metros",
+        "5 centímetros",
+        "50 metros",
+        "5 quilômetros"
+      ],
+      "porque": [
+        "5 centímetros é o tamanho de um apontador; o erro foi na unidade.",
+        "50 metros exigiria 100 passos de 50 cm.",
+        "5 quilômetros é distância entre bairros, muito maior que um corredor."
+      ],
+      "explicacao": "10 passos de 50 cm dão 500 cm. Como 100 cm = 1 m, 500 cm equivalem a 5 metros.",
+      "dica": "Calcule 10 × 50 cm e depois transforme centímetros em metros."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Um frasco pequeno de remédio líquido em gotas costuma ter cerca de 30 ___.",
+      "alternativas": [
+        "mL",
+        "L",
+        "kg",
+        "m"
+      ],
+      "porque": [
+        "30 L é o volume de um balde enorme, impossível para um frasco de gotas.",
+        "kg mede massa, e não capacidade de líquido.",
+        "m mede comprimento, e não volume."
+      ],
+      "explicacao": "Frascos pequenos de remédio são medidos em mililitros (mL), pois guardam pouco líquido.",
+      "dica": "Um vidro de gotas cabe na palma da mão."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q15",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "enunciado": "Coloque as capacidades estimadas em ordem, da MENOR para a MAIOR.",
+      "itens": [
+        "Uma colher de sopa de xarope (15 mL)",
+        "Um copo de água (200 mL)",
+        "Uma garrafa pet grande (2 L)",
+        "Um balde cheio de limpeza (10 L)"
+      ],
+      "explicacao": "Da menor para a maior: 15 mL < 200 mL < 2.000 mL (2 L) < 10.000 mL (10 L)."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA19",
+      "nivel": 2,
+      "afirmacao": "Uma mochila escolar com cadernos, livros e estojo costuma pesar perto de 3 kg.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Com alguns livros e cadernos, a mochila de uma aluna do 5º ano fica perto de 3 kg (e não 3 g ou 30 kg)."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Sofia foi a pé de casa até a praça. Cada passo dela mede cerca de 40 cm e o trajeto levou 1.000 passos. Qual é a distância estimada entre a casa e a praça?",
+      "alternativas": [
+        "400 metros",
+        "40 metros",
+        "4 quilômetros",
+        "40 quilômetros"
+      ],
+      "porque": [
+        "40 metros seria apenas 100 passos de 40 cm.",
+        "4 quilômetros (4.000 m) exigiria 10.000 passos de 40 cm.",
+        "40 quilômetros é uma viagem longa de carro entre cidades."
+      ],
+      "explicacao": "1.000 × 40 cm = 40.000 cm. Dividindo por 100 para transformar em metros, temos 400 metros.",
+      "dica": "Primeiro ache em centímetros (1.000 × 40), depois divida por 100."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Em um acampamento escolar, uma jarra de 2 L será usada para servir suco em copinhos de cerca de 100 mL. Quantos copinhos cheios a jarra consegue servir?",
+      "alternativas": [
+        "20 copinhos",
+        "2 copinhos",
+        "200 copinhos",
+        "10 copinhos"
+      ],
+      "porque": [
+        "2 copinhos teriam 200 mL, muito menos que 2 litros.",
+        "200 copinhos precisariam de 20 litros de suco.",
+        "10 copinhos enchem apenas 1 litro, metade da jarra."
+      ],
+      "explicacao": "2 L equivalem a 2.000 mL. Dividindo 2.000 mL por 100 mL, encontramos 20 copinhos cheios.",
+      "dica": "Transforme 2 L em mililitros antes de dividir por 100 mL."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Luana quer medir o tempo de uma viagem de ônibus que sai às 8h e chega às 10h30, além do lanche de 15 minutos na rodoviária. Qual estimativa representa melhor a duração total da saída?",
+      "alternativas": [
+        "Quase 3 horas",
+        "Cerca de 30 minutos",
+        "Quase 10 horas",
+        "Cerca de 15 minutos"
+      ],
+      "porque": [
+        "30 minutos não cobre nem uma hora da viagem de ônibus.",
+        "10 horas é confundir o horário de chegada com o tempo gasto.",
+        "15 minutos foi o tempo do lanche, esquecendo a viagem de ônibus."
+      ],
+      "explicacao": "De 8h às 10h30 são 2 horas e 30 minutos. Com mais 15 minutos de lanche, dá 2h45, ou seja, quase 3 horas.",
+      "dica": "Some a duração da viagem com o tempo do lanche."
+    },
+    {
+      "id": "ma-saeb-d6-estimar-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA19",
+      "nivel": 3,
+      "enunciado": "Um aluno disse que o pátio da escola tem 50 centímetros de largura e que a merendeira fez 2 mililitros de sopa para a turma inteira. Qual foi o erro nas duas estimativas?",
+      "alternativas": [
+        "Acertou os números possíveis, mas errou as unidades de medida",
+        "Errou os números porque pátio e sopa se medem em quilogramas",
+        "Deveria ter usado horas para medir o tamanho do pátio",
+        "O pátio deveria ser medido em gramas e a sopa em metros"
+      ],
+      "porque": [
+        "Quilograma mede massa; largura do pátio usa comprimento e sopa usa capacidade.",
+        "Horas medem tempo, e não largura de espaço.",
+        "Grama mede massa e metro mede comprimento, exatamente trocados e errados."
+      ],
+      "explicacao": "50 metros faria sentido para um pátio grande e 2 litros (ou mais) para uma panela de sopa. Trocar m por cm e L por mL muda tudo.",
+      "dica": "Compare 50 cm com 50 m, e 2 mL com 2 L."
+    }
+  ]
+}

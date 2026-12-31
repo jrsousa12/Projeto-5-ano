@@ -1,0 +1,441 @@
+{
+  "id": "ma-saeb-d13-ordens",
+  "materia": "matematica",
+  "titulo": "Ordens, classes e valor dos algarismos",
+  "habilidades": [
+    "EF05MA01"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! No nosso sistema decimal, o lugar onde cada algarismo mora muda todo o seu valor. Bora descobrir os segredos das ordens e classes?",
+  "objetivos": [
+    "Vou aprender a organizar números até 999.999 em ordens e classes.",
+    "Vou aprender a saber quanto vale um algarismo dependendo da posição que ocupa.",
+    "Vou aprender a diferenciar o algarismo de uma ordem da quantidade total de dezenas ou centenas inteiras de um número."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Trocas de 10 em 10",
+      "texto": "No sistema decimal, juntamos sempre de **10 em 10** para passar à próxima ordem: **10 unidades** viram **1 dezena**, **10 dezenas** viram **1 centena**, e **10 centenas** viram **1 unidade de milhar**.",
+      "exemplo": "Com 14 dezenas, formamos 1 centena e sobram 4 dezenas (140)."
+    },
+    {
+      "titulo": "Ordens e classes",
+      "texto": "Cada posição de um algarismo é uma **ordem**, contada da direita para a esquerda. A cada **3 ordens**, formamos uma **classe**: unidades simples (1ª, 2ª e 3ª) e milhares (4ª, 5ª e 6ª).",
+      "exemplo": "Em 452.819, a classe dos milhares tem 452 e a classe das unidades simples tem 819."
+    },
+    {
+      "titulo": "Valor posicional",
+      "texto": "O mesmo algarismo muda de valor conforme a ordem onde está. Um **7** na unidade vale 7; na dezena vale **70**; na centena vale **700**; na unidade de milhar vale **7.000**.",
+      "exemplo": "No número 37.412, o algarismo 7 ocupa a unidade de milhar e vale 7.000."
+    },
+    {
+      "titulo": "O papel do zero",
+      "texto": "O **zero** guarda a posição de uma ordem vazia. Sem ele, os outros algarismos mudam de lugar e o número fica completamente diferente.",
+      "exemplo": "Em 5.042, o zero mostra que há 0 centenas; sem ele, viraria 542."
+    },
+    {
+      "titulo": "Algarismo ou quantidade inteira?",
+      "texto": "O **algarismo das dezenas** é só o dígito que está na 2ª ordem. Já **quantas dezenas inteiras** há no número significa formar grupos de 10 com o número inteiro.",
+      "exemplo": "Em 245, o algarismo das dezenas é 4, mas há 24 dezenas inteiras (pois 24 × 10 = 240)."
+    },
+    {
+      "titulo": "Trocando dois algarismos de lugar",
+      "texto": "Quando trocamos dois algarismos de posição, o número **aumenta** se o maior for para a esquerda, e **diminui** se o maior for para a direita.",
+      "exemplo": "Trocando 2 e 5 em 2.350, viram 5.320, um número bem maior."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Não confunda 'o algarismo das centenas' com 'quantas centenas inteiras existem no número'.",
+    "Conte as ordens sempre da direita para a esquerda: unidade, dezena, centena, unidade de milhar, dezena de milhar, centena de milhar.",
+    "Lembre: 1 unidade de milhar vale 10 centenas, 100 dezenas ou 1.000 unidades."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Ordem",
+      "significado": "Cada posição ocupada por um algarismo em um número, da direita para a esquerda."
+    },
+    {
+      "termo": "Classe",
+      "significado": "Grupo de 3 ordens seguidas, como a classe das unidades simples e a dos milhares."
+    },
+    {
+      "termo": "Valor posicional",
+      "significado": "Quanto um algarismo realmente vale por causa do lugar onde ele está."
+    },
+    {
+      "termo": "Algarismo",
+      "significado": "Cada um dos símbolos de 0 a 9 usados para escrever os números."
+    },
+    {
+      "termo": "Dezena inteira",
+      "significado": "Cada grupo completo de 10 unidades dentro de um número."
+    }
+  ],
+  "resumao": [
+    "O sistema decimal troca de 10 em 10 para a ordem da esquerda.",
+    "A 1ª classe é das unidades simples; a 2ª classe é dos milhares.",
+    "O valor de cada algarismo depende da ordem em que ele aparece.",
+    "O zero indica ordem vazia e segura o lugar dos outros algarismos.",
+    "Em 3.428: algarismo das dezenas é 2; dezenas inteiras no número são 342.",
+    "Colocar o maior algarismo mais à esquerda deixa o número maior."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d13-ordens-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "No número 4.725, quanto vale o algarismo 7?",
+      "alternativas": [
+        "700",
+        "7",
+        "70",
+        "7.000"
+      ],
+      "porque": [
+        "7 seria o valor se o algarismo estivesse na ordem das unidades.",
+        "70 seria o valor se ele estivesse na ordem das dezenas.",
+        "7.000 seria o valor se ele estivesse na unidade de milhar."
+      ],
+      "explicacao": "No número 4.725, o 7 ocupa a 3ª ordem (centenas), então seu valor é 700.",
+      "dica": "Conte as ordens da direita para a esquerda: 5 (unidade), 2 (dezena), 7 (centena)."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Em qual ordem está o algarismo 8 no número 38.419?",
+      "alternativas": [
+        "Unidade de milhar",
+        "Dezena de milhar",
+        "Centena simples",
+        "Dezena simples"
+      ],
+      "porque": [
+        "Na dezena de milhar está o algarismo 3, e não o 8.",
+        "Na centena simples está o algarismo 4.",
+        "Na dezena simples está o algarismo 1."
+      ],
+      "explicacao": "Contando da direita para a esquerda, o 8 ocupa a 4ª ordem, que é a unidade de milhar.",
+      "dica": "A 4ª ordem fica logo à esquerda da centena simples."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q03",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "No sistema decimal, 10 dezenas podem ser trocadas por 1 centena.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 10 grupos de 10 formam 100, que equivale a 1 centena."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "O número 652.940 possui ___ ordens e duas classes.",
+      "alternativas": [
+        "6",
+        "5",
+        "3",
+        "2"
+      ],
+      "porque": [
+        "5 ordens têm números de 10.000 a 99.999; 652.940 tem mais um algarismo.",
+        "3 ordens formam uma única classe (unidades simples).",
+        "2 é o número de classes, e não de ordens."
+      ],
+      "explicacao": "Cada algarismo ocupa uma ordem. Como 652.940 tem 6 algarismos, ele possui 6 ordens (2 classes completas).",
+      "dica": "Conte quantos algarismos formam o número 652.940."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "No número 50.308, qual é o papel do zero entre o 3 e o 8?",
+      "alternativas": [
+        "Indicar que a ordem das dezenas simples está vazia",
+        "Aumentar o valor do algarismo 8 para 80",
+        "Mostrar que a classe dos milhares está vazia",
+        "Transformar o 3 em 30 unidades"
+      ],
+      "porque": [
+        "O 8 continua na ordem das unidades e vale 8.",
+        "Na classe dos milhares há 50, portanto ela não está vazia.",
+        "O 3 está na ordem das centenas e vale 300."
+      ],
+      "explicacao": "O zero entre o 3 e o 8 ocupa a ordem das dezenas simples, mostrando que há zero dezenas ali.",
+      "dica": "Veja em qual posição está esse zero da direita para a esquerda."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "afirmacao": "No número 2.460, o algarismo das dezenas é 246.",
+      "resposta": false,
+      "explicacao": "Falso! O algarismo das dezenas é o 6 (apenas um dígito). Já 246 é o total de dezenas inteiras no número."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "Beatriz trocou 15 dezenas de tampinhas por centenas e dezenas. O que ela conseguiu formar?",
+      "alternativas": [
+        "1 centena e 5 dezenas",
+        "15 centenas",
+        "5 centenas e 1 dezena",
+        "1 unidade e 5 dezenas"
+      ],
+      "porque": [
+        "15 centenas equivalem a 1.500 unidades, bem mais que 15 dezenas (150).",
+        "5 centenas e 1 dezena formam 510, invertendo as ordens.",
+        "1 unidade e 5 dezenas formam 51, bem menos que 150."
+      ],
+      "explicacao": "Cada grupo de 10 dezenas vira 1 centena. Em 15 dezenas, formamos 1 centena e sobram 5 dezenas (150).",
+      "dica": "Lembre: 10 dezenas = 1 centena."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "enunciado": "No número 94.312, quais algarismos pertencem à classe dos milhares?",
+      "alternativas": [
+        "9 e 4",
+        "3, 1 e 2",
+        "4 e 3",
+        "9, 4 e 3"
+      ],
+      "porque": [
+        "Os algarismos 3, 1 e 2 pertencem à classe das unidades simples.",
+        "O 3 está na classe das unidades simples, e não nos milhares.",
+        "Na classe dos milhares ficam os algarismos à esquerda do ponto."
+      ],
+      "explicacao": "As três ordens mais à direita (312) formam as unidades simples. À esquerda do ponto, 94 forma a classe dos milhares.",
+      "dica": "Separe o número em grupos de 3 ordens a partir da direita."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Em uma campanha escolar foram arrecadados 3.450 livros. Quantas dezenas inteiras há nesse número?",
+      "alternativas": [
+        "345",
+        "5",
+        "34",
+        "3.450"
+      ],
+      "porque": [
+        "5 é o algarismo das dezenas, e não o total de dezenas inteiras.",
+        "34 é o total de centenas inteiras em 3.450.",
+        "3.450 é o total de unidades, e não de grupos de 10."
+      ],
+      "explicacao": "Para saber quantas dezenas inteiras há, agrupamos de 10 em 10: 3.450 ÷ 10 = 345 dezenas inteiras.",
+      "dica": "Não confunda o algarismo da 2ª ordem com a quantidade total de grupos de 10."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q10",
+      "tipo": "ligar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Ligue cada quantidade ao seu valor equivalente em unidades.",
+      "pares": [
+        [
+          "7 dezenas",
+          "70"
+        ],
+        [
+          "7 centenas",
+          "700"
+        ],
+        [
+          "7 unidades de milhar",
+          "7.000"
+        ],
+        [
+          "7 dezenas de milhar",
+          "70.000"
+        ]
+      ],
+      "explicacao": "A cada ordem que andamos para a esquerda, o valor do 7 fica 10 vezes maior."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Qual número tem 42 centenas inteiras e mais 8 unidades?",
+      "alternativas": [
+        "4.208",
+        "428",
+        "42.008",
+        "4.280"
+      ],
+      "porque": [
+        "428 tem 4 centenas, e não 42 centenas.",
+        "42.008 tem 420 centenas inteiras.",
+        "4.280 tem 8 dezenas, e não 8 unidades."
+      ],
+      "explicacao": "42 centenas equivalem a 42 × 100 = 4.200. Juntando 8 unidades, formamos 4.208.",
+      "dica": "Multiplique 42 por 100 e depois some 8."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "afirmacao": "No número 12.684, há 12 centenas inteiras.",
+      "resposta": false,
+      "explicacao": "Falso! 12 centenas valem 1.200. Em 12.684 há 126 centenas inteiras (126 × 100 = 12.600), e não 12."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "No número 2.538, se trocarmos o algarismo 2 e o algarismo 8 de lugar, o que acontece?",
+      "alternativas": [
+        "O número aumenta e passa a ser 8.532",
+        "O número diminui e passa a ser 2.538",
+        "O valor do número não muda nada",
+        "O número aumenta em 6 unidades"
+      ],
+      "porque": [
+        "O novo número 8.532 é bem maior que 2.538.",
+        "Trocar algarismos diferentes de ordem sempre altera o valor do número.",
+        "Na verdade, o número aumenta em 5.994 unidades (8.532 - 2.538)."
+      ],
+      "explicacao": "O 8 foi para a unidade de milhar e o 2 foi para as unidades simples, formando 8.532 (muito maior).",
+      "dica": "Escreva o novo número colocando o 8 no lugar do 2 e o 2 no lugar do 8."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q14",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Para formar 1 unidade de milhar, precisamos juntar exatamente ___ centenas.",
+      "alternativas": [
+        "10",
+        "100",
+        "1.000",
+        "1"
+      ],
+      "porque": [
+        "100 centenas formam 10.000 (1 dezena de milhar).",
+        "1.000 centenas formam 100.000 (1 centena de milhar).",
+        "1 centena vale 100, e não 1.000."
+      ],
+      "explicacao": "No sistema decimal, 10 centenas (10 × 100) formam 1.000, ou seja, 1 unidade de milhar.",
+      "dica": "Conte de 100 em 100 até chegar em 1.000."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q15",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Em qual dos números abaixo o algarismo 5 vale 50.000?",
+      "alternativas": [
+        "154.230",
+        "145.230",
+        "514.230",
+        "14.520"
+      ],
+      "porque": [
+        "Em 145.230, o 5 está na unidade de milhar e vale 5.000.",
+        "Em 514.230, o 5 está na centena de milhar e vale 500.000.",
+        "Em 14.520, o 5 está na centena simples e vale 500."
+      ],
+      "explicacao": "Para valer 50.000, o algarismo 5 precisa ocupar a 5ª ordem (dezena de milhar), como em 154.230.",
+      "dica": "Procure o número em que o 5 está na 5ª ordem da direita para a esquerda."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q16",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "enunciado": "Coloque as ordens em sequência, da MENOR (à direita) para a MAIOR (à esquerda).",
+      "itens": [
+        "Unidade simples",
+        "Dezena simples",
+        "Centena simples",
+        "Unidade de milhar",
+        "Dezena de milhar"
+      ],
+      "explicacao": "Da direita para a esquerda: unidade (1ª), dezena (2ª), centena (3ª), unidade de milhar (4ª) e dezena de milhar (5ª)."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Compare o número 7.420 com o número obtido ao trocar o 7 e o 2 de lugar (2.470). De quanto o valor diminuiu?",
+      "alternativas": [
+        "4.950",
+        "5.000",
+        "5",
+        "4.050"
+      ],
+      "porque": [
+        "5.000 ignora a troca do 2 na ordem das dezenas.",
+        "5 é apenas a diferença entre os dígitos 7 e 2, sem olhar as ordens.",
+        "4.050 tem erro no cálculo da subtração das centenas."
+      ],
+      "explicacao": "Fazendo a conta 7.420 − 2.470 = 4.950. O número diminuiu em 4.950 unidades.",
+      "dica": "Subtraia o número menor (2.470) do número maior (7.420)."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Quantas vezes o valor do algarismo 6 em 60.000 é maior do que o valor do algarismo 6 em 600?",
+      "alternativas": [
+        "100 vezes",
+        "10 vezes",
+        "1.000 vezes",
+        "2 vezes"
+      ],
+      "porque": [
+        "10 vezes levaria o 6 de 600 apenas para 6.000.",
+        "1.000 vezes levaria o 6 de 600 para 600.000.",
+        "2 vezes significa duas ordens, mas cada ordem multiplica por 10, dando 10 × 10 = 100."
+      ],
+      "explicacao": "Da centena (600) para a dezena de milhar (60.000) há duas ordens à esquerda: 10 × 10 = 100 vezes maior.",
+      "dica": "Multiplique 600 por 10 e depois por 10 novamente."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q19",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "afirmacao": "O número 205.040 possui o algarismo das centenas igual a 0, mas tem 2.050 centenas inteiras.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Na ordem das centenas está o 0, mas agrupando o número todo de 100 em 100 temos 2.050 centenas inteiras (2.050 × 100 = 205.000)."
+    },
+    {
+      "id": "ma-saeb-d13-ordens-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "enunciado": "Com os algarismos 3, 0, 8, 5 e 1, qual é o MAIOR número de 5 ordens que podemos formar sem repetir algarismos?",
+      "alternativas": [
+        "85.310",
+        "85.130",
+        "58.310",
+        "85.301"
+      ],
+      "porque": [
+        "Em 85.130, o 1 ficou na centena antes do 3, deixando o número menor.",
+        "Em 58.310, o 5 está na dezena de milhar em vez do 8.",
+        "Em 85.301, o 0 está nas dezenas antes do 1."
+      ],
+      "explicacao": "Para formar o maior número possível, colocamos os algarismos maiores nas ordens mais à esquerda: 85.310.",
+      "dica": "Organize os algarismos do maior para o menor, da esquerda para a direita."
+    }
+  ]
+}
