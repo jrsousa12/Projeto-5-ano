@@ -4,18 +4,19 @@ Leia com olho de professora: o gabarito está certo? O texto serve para o 5º an
 
 ## lp-verbos-1conj (20 questões; amostra de 3)
 
-**lp-verbos-1conj-q22** (vf, EF05LP05, nível 1) 
-- Todos os verbos regulares terminados em **-ar** no infinitivo, como cantar, falar e andar, pertencem à 1ª conjugação. → **VERDADEIRO**
-- **Explicação:** A **1ª conjugação** reúne os verbos cujo infinitivo termina em **-ar**, como **cantar**, **falar**, **andar**, **cortar** e **desenhar**.
+**lp-verbos-1conj-q36** (lacuna, EF06LP04, nível 2) Para transformar 'Corta o papel com cuidado!' em **imperativo negativo** para 'tu', dizemos: 'Não ___ o papel com pressa!'
+- ✅ cortes
+- ◻️ corta — _No imperativo negativo com 'tu', não usamos 'corta' (que é do afirmativo); usamos 'não cortes'._
+- ◻️ cortou — _A forma 'cortou' está no passado do indicativo, não servindo para dar uma proibição no imperativo._
+- **Explicação:** No **imperativo negativo**, o verbo da 1ª conjugação troca o -a por **-e**: com 'tu', fica **não cortes**; com 'você', fica **não corte**.
 
-**lp-verbos-1conj-q32** (lacuna, EF05LP05, nível 2) Passando a frase 'Nós cortamos as frutas do lanche' para o **futuro do presente**, ela fica: 'Nós ___ as frutas do lanche.'
-- ✅ cortaremos
-- ◻️ cortávamos — _A forma 'cortávamos' está no pretérito imperfeito (passado), enquanto a frase pede o futuro do presente (cortaremos)._
-- ◻️ cortaríamos — _A forma 'cortaríamos' está no futuro do pretérito (terminação -íamos), e não no futuro do presente (-emos)._
-- **Explicação:** Com **nós**, o **futuro do presente** dos verbos em -ar recebe a terminação **-aremos**: **cortaremos**.
+**lp-verbos-1conj-q25** (vf, EF05LP05, nível 1) 
+- Na frase 'Ontem nós **desenhamos** uma árvore no caderno', a terminação -amos indica que o verbo está no futuro. → **FALSO**
+- **Explicação:** A palavra 'ontem' mostra que a ação já aconteceu; portanto, **desenhamos** está no **pretérito perfeito** (passado).
 
-**lp-verbos-1conj-q26** (lacuna, EF06LP04, nível 1) Para dar um pedido ou ordem no modo imperativo afirmativo: 'Clara, ___ bem alto na apresentação!'
-- ✅ cante
-- ◻️ cantou — _A forma 'cantou' está no pretérito perfeito do indicativo (conta um fato passado), e não no modo imperativo._
-- ◻️ cantava — _A forma 'cantava' está no pretérito imperfeito do indicativo, não expressando um pedido ou ordem._
-- **Explicação:** O **modo imperativo afirmativo** expressa um pedido, conselho ou ordem: 'Clara, **cante** bem alto!'.
+**lp-verbos-1conj-q30** (multipla, EF06LP04, nível 2) Na frase 'Meninos, **não andem** correndo no corredor da escola!', o verbo destacado está no:
+- ✅ imperativo negativo, expressando proibição ou pedido.
+- ◻️ imperativo afirmativo, expressando uma permissão dada. — _A palavra 'não' antes do verbo indica proibição, mostrando o imperativo negativo, e não o afirmativo._
+- ◻️ presente do indicativo, expressando uma certeza do fato. — _No presente do indicativo seria 'vocês andam', enquanto 'não andem' dá uma orientação direta._
+- ◻️ futuro do subjuntivo, expressando uma condição possível. — _No futuro do subjuntivo seria 'quando andarem', diferente da proibição 'não andem'._
+- **Explicação:** Quando usamos **não** junto do verbo para orientar ou proibir algo a alguém, temos o **modo imperativo negativo** ('não andem').

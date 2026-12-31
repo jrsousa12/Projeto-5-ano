@@ -131,6 +131,10 @@
     "revisada": false,
     "questoes": 20
   },
+  "ma-saeb-d10-trocas": {
+    "revisada": false,
+    "questoes": 20
+  },
   "ma-saeb-d13-ordens": {
     "revisada": false,
     "questoes": 20
@@ -148,6 +152,10 @@
     "questoes": 20
   },
   "ma-saeb-d2-solidos": {
+    "revisada": false,
+    "questoes": 20
+  },
+  "ma-saeb-d23-precos": {
     "revisada": false,
     "questoes": 20
   },

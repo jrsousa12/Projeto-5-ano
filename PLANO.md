@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 31/12._
 
 ### 👉 Próxima tarefa
-- Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d6-estimar, ma-saeb-d13-ordens → `node ferramentas/aprovar.js <id>`
+- Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d15-decompor, ma-saeb-d16-multiplicar → `node ferramentas/aprovar.js <id>`
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 - **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
 
@@ -48,10 +48,10 @@ _Atualizado em 31/12._
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
 
-### Conteúdo (30 no app · 19 aguardando o dono · 3 com prompt pronto)
+### Conteúdo (30 no app · 21 aguardando o dono · 1 com prompt pronto)
 Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 falta o Gemini (prompt pronto em `roteiros/prompts/`)
 - **Língua Portuguesa**: ✅ Pronomes pessoais do caso reto (20 q.) · ✅ Pronomes oblíquos (20 q.) · ✅ Pronomes de tratamento (20 q.) · ✅ Verbos: tempo, pessoa e número (40 q.) · ✅ Verbos da 1ª conjugação (-AR) (40 q.) · ✅ Verbos da 2ª conjugação (-ER) (40 q.) · ✅ Verbos da 3ª conjugação (-IR) (40 q.) · ✅ O verbo pôr e seus derivados (20 q.) · ✅ Verbos auxiliares: ter, ser, haver e estar (20 q.) · ✅ Sujeito e predicado (40 q.) · ✅ Uso de AM e ÃO (20 q.) · ✅ Sílaba tônica: oxítonas, paroxítonas e proparoxítonas (20 q.) · ✅ Adjetivos pátrios (20 q.) · ✅ Locução adjetiva (20 q.) · ✅ Leitura: achar informações no texto (20 q.) · ✅ Leitura: o sentido das palavras no texto (20 q.) · ✅ Leitura: o que o texto não diz direto (20 q.) · ✅ Leitura: qual é o tema do texto (20 q.) · 🔎 Leitura: o problema que move a história (20 q.) · 🔎 Leitura: causa e consequência (20 q.) · 🔎 Leitura: para que serve o texto (20 q.) · 🔎 Leitura: fato ou opinião? (20 q.) · 🔎 Leitura: palavras que ligam as ideias (20 q.) · 🔎 Leitura: o que tem graça no texto (20 q.) · 🔎 Leitura: o que a pontuação quer dizer (20 q.) · 🔎 Leitura: comparar dois textos (20 q.) · 🔎 Leitura: tirinhas e cartazes (20 q.)
-- **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.) · 🔎 Mapas: localização e caminhos (20 q.) · 🔎 Sólidos geométricos e planificações (20 q.) · 🔎 Polígonos: lados, ângulos e quadriláteros (20 q.) · 🔎 Ampliar e reduzir figuras na malha (20 q.) · 🔎 Números na reta numérica (20 q.) · 🔎 Tabelas e gráficos (20 q.) · 🔎 Estimar medidas (20 q.) · 🔎 Ordens, classes e valor dos algarismos (20 q.) · 🔎 Decompor números (20 q.) · 🔎 Números escritos com multiplicações (20 q.) · 📝 Dinheiro: trocas de cédulas e moedas · 📝 Dinheiro: preços, compras e troco · 📝 Problemas com números decimais
+- **Matemática**: ✅ As 4 operações (40 q.) · ✅ Comparação de frações (40 q.) · ✅ Adição, subtração e multiplicação de frações (40 q.) · ✅ Porcentagem (40 q.) · ✅ Medidas de tempo, massa, capacidade, temperatura e área (40 q.) · 🔎 Mapas: localização e caminhos (20 q.) · 🔎 Sólidos geométricos e planificações (20 q.) · 🔎 Polígonos: lados, ângulos e quadriláteros (20 q.) · 🔎 Ampliar e reduzir figuras na malha (20 q.) · 🔎 Números na reta numérica (20 q.) · 🔎 Tabelas e gráficos (20 q.) · 🔎 Estimar medidas (20 q.) · 🔎 Ordens, classes e valor dos algarismos (20 q.) · 🔎 Decompor números (20 q.) · 🔎 Números escritos com multiplicações (20 q.) · 🔎 Dinheiro: trocas de cédulas e moedas (20 q.) · 🔎 Dinheiro: preços, compras e troco (20 q.) · 📝 Problemas com números decimais
 - **História**: ✅ A Constituição Federal (40 q.)
 - **Geografia**: ✅ Climas do Brasil (40 q.)
 - **Ciências**: ✅ Os animais e seus grupos (20 q.) · ✅ Animais invertebrados (20 q.) · ✅ Animais vertebrados (20 q.) · ✅ Alimentação dos animais e cadeia alimentar (20 q.)

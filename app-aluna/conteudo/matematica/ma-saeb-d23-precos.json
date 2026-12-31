@@ -1,0 +1,430 @@
+{
+  "id": "ma-saeb-d23-precos",
+  "materia": "matematica",
+  "titulo": "Dinheiro: preços, compras e troco",
+  "habilidades": [
+    "EF05MA07"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Na cantina, na papelaria ou na feira, saber somar preços e conferir o troco deixa tudo mais fácil. Vamos treinar?",
+  "objetivos": [
+    "Vou aprender a somar preços escritos com R$ e duas casas depois da vírgula.",
+    "Vou aprender a calcular troco, quanto falta para comprar algo e a diferença entre dois preços.",
+    "Vou aprender a reconhecer quais cédulas e moedas formam um preço exato."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Lendo preços com vírgula",
+      "texto": "Os preços usam **R$** e **duas casas** depois da vírgula. Antes da vírgula ficam os **reais**; depois da vírgula ficam os **centavos**.",
+      "exemplo": "R$ 3,05 significa 3 reais e 5 centavos (e não 50 centavos)."
+    },
+    {
+      "titulo": "Somando compras (vírgula embaixo de vírgula)",
+      "texto": "Para somar preços, alinhe sempre **vírgula embaixo de vírgula**. Quando os centavos chegam a **100**, eles viram **1 real** e sobem para a coluna dos reais.",
+      "exemplo": "R$ 4,75 + R$ 2,50: 75 + 50 = 125 centavos (1 real e 25 centavos). Total: R$ 7,25."
+    },
+    {
+      "titulo": "Calculando o troco",
+      "texto": "O **troco** é o dinheiro que volta quando você paga mais do que o preço da compra. Basta fazer **valor pago − preço total**.",
+      "exemplo": "Se o lanche custou R$ 6,50 e você pagou com R$ 10,00, o troco é R$ 3,50."
+    },
+    {
+      "titulo": "Quanto falta ou diferença de preços",
+      "texto": "Para saber **quanto falta** para comprar um item ou a **diferença** entre dois preços, subtraia o valor menor do valor maior.",
+      "exemplo": "Um caderno de R$ 18,90 menos um de R$ 14,50 dá uma diferença de R$ 4,40."
+    },
+    {
+      "titulo": "Cuidado com o zero nos centavos",
+      "texto": "Não confunda **R$ 3,05** com **R$ 3,50**. O zero logo depois da vírgula mostra que não há dezenas de centavos.",
+      "exemplo": "R$ 3,50 − R$ 3,05 = R$ 0,45 de diferença."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Escreva sempre duas casas decimais depois da vírgula: R$ 5,50 (e não R$ 5,5).",
+    "Na soma de centavos, não esqueça do 'vai 1' para os reais quando passar de 99 centavos.",
+    "Leia com atenção se o problema pede o total da compra, o troco ou quanto ainda falta."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Troco",
+      "significado": "Quantia devolvida quando o valor pago é maior que o preço da compra."
+    },
+    {
+      "termo": "Diferença de preços",
+      "significado": "Resultado de subtrair o preço menor do preço maior."
+    },
+    {
+      "termo": "Centavos",
+      "significado": "As duas casas depois da vírgula em um preço em reais."
+    },
+    {
+      "termo": "Total da compra",
+      "significado": "Soma de todos os preços dos itens escolhidos."
+    }
+  ],
+  "resumao": [
+    "Vírgula embaixo de vírgula para somar ou subtrair preços.",
+    "R$ 3,05 = 3 reais e 5 centavos; R$ 3,50 = 3 reais e 50 centavos.",
+    "Quando os centavos passam de 100, troque 100 centavos por 1 real.",
+    "Troco = valor pago − total da compra.",
+    "Quanto falta = preço do produto − dinheiro que você já tem."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d23-precos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Na cantina, Ana comprou um salgado por R$ 4,50 e um suco por R$ 3,00. Quanto ela gastou no total?",
+      "alternativas": [
+        "R$ 7,50",
+        "R$ 7,05",
+        "R$ 6,50",
+        "R$ 8,50"
+      ],
+      "porque": [
+        "R$ 7,05 leu 50 centavos como 5 centavos.",
+        "R$ 6,50 somou os reais errados (4 + 3 = 7, e não 6).",
+        "R$ 8,50 somou 1 real a mais."
+      ],
+      "explicacao": "R$ 4,50 + R$ 3,00 = R$ 7,50.",
+      "dica": "Some os reais (4 + 3) e mantenha os 50 centavos."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Bruno pagou um caderno de R$ 7,00 com uma cédula de R$ 10,00. Quanto ele recebeu de troco?",
+      "alternativas": [
+        "R$ 3,00",
+        "R$ 17,00",
+        "R$ 4,00",
+        "R$ 2,00"
+      ],
+      "porque": [
+        "R$ 17,00 somou os valores em vez de subtrair para achar o troco.",
+        "R$ 4,00 dá 7 + 4 = 11, passando de R$ 10,00.",
+        "R$ 2,00 dá 7 + 2 = 9, faltando R$ 1,00."
+      ],
+      "explicacao": "Troco = R$ 10,00 − R$ 7,00 = R$ 3,00.",
+      "dica": "Quanto falta de R$ 7,00 para chegar em R$ 10,00?"
+    },
+    {
+      "id": "ma-saeb-d23-precos-q03",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "O preço R$ 3,05 representa 3 reais e 50 centavos.",
+      "resposta": false,
+      "explicacao": "Falso! R$ 3,05 significa 3 reais e 5 centavos. Três reais e cinquenta centavos se escreve R$ 3,50."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Camila tem R$ 6,00 e quer comprar um estojo que custa R$ 10,00. Ainda faltam ___.",
+      "alternativas": [
+        "R$ 4,00",
+        "R$ 16,00",
+        "R$ 3,00",
+        "R$ 5,00"
+      ],
+      "porque": [
+        "R$ 16,00 somou os valores em vez de calcular quanto falta.",
+        "R$ 3,00 somado com R$ 6,00 dá R$ 9,00.",
+        "R$ 5,00 somado com R$ 6,00 dá R$ 11,00."
+      ],
+      "explicacao": "R$ 10,00 − R$ 6,00 = R$ 4,00.",
+      "dica": "Subtraia o que Camila já tem do preço do estojo."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Um lápis custa R$ 1,25 e uma borracha custa R$ 0,50. Qual é o preço dos dois juntos?",
+      "alternativas": [
+        "R$ 1,75",
+        "R$ 1,30",
+        "R$ 2,75",
+        "R$ 1,55"
+      ],
+      "porque": [
+        "R$ 1,30 somou 5 centavos em vez de 50 centavos.",
+        "R$ 2,75 colocou 1 real a mais.",
+        "R$ 1,55 não somou corretamente 25 + 50 centavos."
+      ],
+      "explicacao": "1 real + (25 + 50 centavos) = R$ 1,75.",
+      "dica": "Some 25 centavos com 50 centavos."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "Uma cédula de R$ 5,00 e uma moeda de 25 centavos formam exatamente R$ 5,25.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 5 reais com mais 25 centavos se escreve R$ 5,25."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Uma boneca custa R$ 25,00 e um carrinho custa R$ 18,00. Qual é a diferença de preço entre eles?",
+      "alternativas": [
+        "R$ 7,00",
+        "R$ 43,00",
+        "R$ 8,00",
+        "R$ 17,00"
+      ],
+      "porque": [
+        "R$ 43,00 somou os dois preços em vez de comparar a diferença.",
+        "R$ 8,00 dá 18 + 8 = 26, e não 25.",
+        "R$ 17,00 deu erro no empréstimo da dezena."
+      ],
+      "explicacao": "R$ 25,00 − R$ 18,00 = R$ 7,00 de diferença.",
+      "dica": "Quanto falta de 18 para chegar em 25?"
+    },
+    {
+      "id": "ma-saeb-d23-precos-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Qual conjunto de cédulas e moedas forma exatamente o preço R$ 12,50?",
+      "alternativas": [
+        "1 cédula de R$ 10,00, 1 de R$ 2,00 e 1 moeda de 50 centavos",
+        "1 cédula de R$ 10,00, 1 de R$ 2,00 e 1 moeda de 5 centavos",
+        "1 cédula de R$ 10,00 e 1 cédula de R$ 2,00",
+        "2 cédulas de R$ 5,00, 1 de R$ 2,00 e 1 moeda de 25 centavos"
+      ],
+      "porque": [
+        "Forma R$ 12,05, e não R$ 12,50.",
+        "Forma R$ 12,00, faltando os 50 centavos.",
+        "Forma R$ 12,25, faltando 25 centavos."
+      ],
+      "explicacao": "10 + 2 + 0,50 = R$ 12,50.",
+      "dica": "Confira a parte dos reais (12) e a dos centavos (50)."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q09",
+      "tipo": "ligar",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Ligue cada compra ao valor total correto.",
+      "pares": [
+        [
+          "R$ 2,75 + R$ 1,50",
+          "R$ 4,25"
+        ],
+        [
+          "R$ 3,60 + R$ 2,40",
+          "R$ 6,00"
+        ],
+        [
+          "R$ 4,80 + R$ 1,35",
+          "R$ 6,15"
+        ],
+        [
+          "R$ 5,50 + R$ 2,05",
+          "R$ 7,55"
+        ]
+      ],
+      "explicacao": "Quando os centavos chegam ou passam de 100, sobe 1 real para a coluna dos reais."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Na papelaria, Larissa comprou um apontador por R$ 2,75 e uma caneta por R$ 3,50. Quanto ela gastou?",
+      "alternativas": [
+        "R$ 6,25",
+        "R$ 5,25",
+        "R$ 5,12",
+        "R$ 6,75"
+      ],
+      "porque": [
+        "R$ 5,25 esqueceu o 'vai 1' dos centavos (75 + 50 = 125 centavos).",
+        "R$ 5,12 juntou os algarismos sem transformar 100 centavos em 1 real.",
+        "R$ 6,75 somou 50 centavos a mais."
+      ],
+      "explicacao": "75 + 50 = 125 centavos (R$ 1,25). Somando aos 5 reais (2 + 3), temos R$ 6,25.",
+      "dica": "Lembre de passar 1 real quando os centavos chegarem a 100."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Daniel comprou um lanche de R$ 6,35 e pagou com uma cédula de R$ 10,00. Qual foi o troco?",
+      "alternativas": [
+        "R$ 3,65",
+        "R$ 4,65",
+        "R$ 4,35",
+        "R$ 3,75"
+      ],
+      "porque": [
+        "R$ 4,65 esqueceu que 1 real virou 100 centavos (6,35 + 4,65 = 11,00).",
+        "R$ 4,35 subtraiu errado os centavos e os reais.",
+        "R$ 3,75 deu 6,35 + 3,75 = 10,10."
+      ],
+      "explicacao": "De R$ 6,35 para R$ 7,00 faltam R$ 0,65. De R$ 7,00 para R$ 10,00 faltam R$ 3,00. Total: R$ 3,65.",
+      "dica": "Complete primeiro até R$ 7,00, depois até R$ 10,00."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "afirmacao": "Somando R$ 4,70 + R$ 2,60, o resultado é R$ 6,30.",
+      "resposta": false,
+      "explicacao": "Falso! Faltou o 'vai 1' dos centavos. 70 + 60 = 130 centavos (R$ 1,30), então 4 + 2 + 1,30 = R$ 7,30."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Um livro custa R$ 24,50 e um gibi custa R$ 8,75. O livro custa ___ a mais do que o gibi.",
+      "alternativas": [
+        "R$ 15,75",
+        "R$ 16,25",
+        "R$ 16,75",
+        "R$ 33,25"
+      ],
+      "porque": [
+        "R$ 16,25 somou errado 75 com 50 na hora de completar o real.",
+        "R$ 16,75 esqueceu de tirar 1 real emprestado para os centavos.",
+        "R$ 33,25 somou os preços em vez de calcular a diferença."
+      ],
+      "explicacao": "R$ 24,50 − R$ 8,75 = R$ 15,75 (conferindo: 15,75 + 8,75 = 24,50).",
+      "dica": "Complete de R$ 8,75 até R$ 9,00, depois até R$ 24,50."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Fernanda tem R$ 15,40 na carteira. Ela quer comprar uma bola que custa R$ 22,00. Quanto ainda falta?",
+      "alternativas": [
+        "R$ 6,60",
+        "R$ 7,60",
+        "R$ 7,40",
+        "R$ 6,40"
+      ],
+      "porque": [
+        "R$ 7,60 dá 15,40 + 7,60 = 23,00.",
+        "R$ 7,40 dá 15,40 + 7,40 = 22,80.",
+        "R$ 6,40 dá 15,40 + 6,40 = 21,80."
+      ],
+      "explicacao": "De R$ 15,40 para R$ 16,00 faltam R$ 0,60. De R$ 16,00 para R$ 22,00 faltam R$ 6,00. Total: R$ 6,60.",
+      "dica": "Use a estratégia de completar o próximo real inteiro."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q15",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Coloque os preços em ordem, do MAIS BARATO para o MAIS CARO.",
+      "itens": [
+        "R$ 3,05",
+        "R$ 3,25",
+        "R$ 3,50",
+        "R$ 3,75"
+      ],
+      "explicacao": "Todos têm 3 reais; comparando os centavos: 05 < 25 < 50 < 75."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "afirmacao": "Quem paga R$ 13,20 com uma cédula de R$ 20,00 recebe R$ 6,80 de troco.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! R$ 13,20 + R$ 6,80 = R$ 20,00."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Sofia comprou um suco (R$ 4,75), um pão de queijo (R$ 3,50) e uma maçã (R$ 1,80). Ela pagou com uma cédula de R$ 20,00. Quanto recebeu de troco?",
+      "alternativas": [
+        "R$ 9,95",
+        "R$ 10,05",
+        "R$ 11,95",
+        "R$ 8,95"
+      ],
+      "porque": [
+        "R$ 10,05 errou o total da compra ou a subtração dos centavos.",
+        "R$ 11,95 somou os reais da compra como R$ 8,05 em vez de R$ 10,05.",
+        "R$ 8,95 tirou 1 real a mais no troco."
+      ],
+      "explicacao": "Total: 4,75 + 3,50 = 8,25; 8,25 + 1,80 = R$ 10,05. Troco: 20,00 − 10,05 = R$ 9,95.",
+      "dica": "Some os dois primeiros preços, junte o terceiro e depois subtraia de R$ 20,00."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Um caderno custa R$ 14,90 e uma mochila custa R$ 48,50. Clara tem R$ 50,00 e quer comprar os dois. Quanto ainda falta?",
+      "alternativas": [
+        "R$ 13,40",
+        "R$ 12,40",
+        "R$ 14,40",
+        "R$ 13,60"
+      ],
+      "porque": [
+        "R$ 12,40 esqueceu o 'vai 1' ao somar 90 + 50 centavos.",
+        "R$ 14,40 deu 1 real a mais na soma.",
+        "R$ 13,60 somou 14,90 + 48,50 incorretamente nos centavos."
+      ],
+      "explicacao": "Total: 14,90 + 48,50 = R$ 63,40. Quanto falta: 63,40 − 50,00 = R$ 13,40.",
+      "dica": "Some os dois preços com cuidado no 'vai 1' e depois tire R$ 50,00."
+    },
+    {
+      "id": "ma-saeb-d23-precos-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Qual é a diferença entre R$ 10,00 e a soma de R$ 4,05 + R$ 2,95?",
+      "alternativas": [
+        "R$ 3,00",
+        "R$ 2,55",
+        "R$ 3,55",
+        "R$ 2,00"
+      ],
+      "porque": [
+        "R$ 2,55 leu R$ 4,05 como R$ 4,50.",
+        "R$ 3,55 esqueceu os centavos na soma.",
+        "R$ 2,00 somou 4,05 + 2,95 como R$ 8,00 em vez de R$ 7,00."
+      ],
+      "explicacao": "R$ 4,05 + R$ 2,95 = R$ 7,00 (5 + 95 = 100 centavos = R$ 1,00). Diferença: 10,00 − 7,00 = R$ 3,00.",
+      "dica": "Some 0,05 + 0,95 primeiro!"
+    },
+    {
+      "id": "ma-saeb-d23-precos-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "No mercado, Mateus pagou uma conta com 1 cédula de R$ 20,00, 1 de R$ 10,00 e recebeu R$ 4,65 de troco. Qual foi o valor da compra?",
+      "alternativas": [
+        "R$ 25,35",
+        "R$ 26,35",
+        "R$ 34,65",
+        "R$ 25,45"
+      ],
+      "porque": [
+        "R$ 26,35 dá 26,35 + 4,65 = R$ 31,00.",
+        "R$ 34,65 somou o troco ao valor pago em vez de subtrair.",
+        "R$ 25,45 dá 25,45 + 4,65 = R$ 30,10."
+      ],
+      "explicacao": "Ele pagou R$ 30,00 (20 + 10). Subtraindo o troco: 30,00 − 4,65 = R$ 25,35.",
+      "dica": "Se ele pagou R$ 30,00 e sobraram R$ 4,65, a compra foi 30,00 − 4,65."
+    }
+  ]
+}

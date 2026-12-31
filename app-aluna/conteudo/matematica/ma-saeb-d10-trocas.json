@@ -1,0 +1,430 @@
+{
+  "id": "ma-saeb-d10-trocas",
+  "materia": "matematica",
+  "titulo": "Dinheiro: trocas de cédulas e moedas",
+  "habilidades": [
+    "EF05MA07"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos praticar trocas de cédulas e moedas do real para descobrir grupos que têm exatamente o mesmo valor!",
+  "objetivos": [
+    "Vou aprender a trocar cédulas e moedas por outras de mesmo valor usando o dinheiro que circula no Brasil.",
+    "Vou aprender a descobrir qual grupo de dinheiro vale o mesmo que outro.",
+    "Vou aprender a formar um valor usando o menor número possível de cédulas."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Cédulas e moedas do real",
+      "texto": "As **cédulas** que circulam hoje são de **R$ 2**, **R$ 5**, **R$ 10**, **R$ 20**, **R$ 50**, **R$ 100** e **R$ 200**. As **moedas** são de **5**, **10**, **25** e **50 centavos** e de **1 real**.",
+      "exemplo": "Duas moedas de 50 centavos valem o mesmo que uma moeda de 1 real."
+    },
+    {
+      "titulo": "Somando centavos até formar 1 real",
+      "texto": "**100 centavos** equivalem a **1 real**. Para trocar moedas por 1 real, some os valores em centavos até completar 100.",
+      "exemplo": "4 moedas de 25 centavos = 100 centavos = R$ 1,00."
+    },
+    {
+      "titulo": "Trocando uma cédula maior por menores",
+      "texto": "Para saber quantas notas menores trocam uma nota maior, conte de quanto em quanto até chegar ao valor total. **Some os valores**, em vez de apenas contar a quantidade de papéis.",
+      "exemplo": "Uma cédula de R$ 50,00 pode ser trocada por 5 cédulas de R$ 10,00."
+    },
+    {
+      "titulo": "Menor número de cédulas",
+      "texto": "Para pagar ou trocar um valor com o **menor número de cédulas**, comece escolhendo as cédulas de **maior valor** que caibam dentro do total.",
+      "exemplo": "R$ 70,00 com o menor número de cédulas = 1 de R$ 50,00 + 1 de R$ 20,00 (2 cédulas)."
+    },
+    {
+      "titulo": "Grupos com o mesmo valor",
+      "texto": "Dois grupos podem ter quantidades diferentes de notas e moedas e ainda assim **valer o mesmo**. Some tudo em cada grupo para comparar com calma.",
+      "exemplo": "1 cédula de R$ 20,00 vale o mesmo que 2 de R$ 5,00 + 1 de R$ 10,00."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Ter mais cédulas na mão não significa ter mais dinheiro: some o valor de cada uma.",
+    "Lembre: 100 centavos = 1 real. Portanto, 10 moedas de 10 centavos = R$ 1,00 e 20 moedas de 5 centavos = R$ 1,00.",
+    "Na pergunta sobre o menor número de cédulas, use sempre a maior cédula que couber primeiro."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Cédula",
+      "significado": "Nota de dinheiro em papel, como R$ 2, R$ 5, R$ 10, R$ 20, R$ 50, R$ 100 e R$ 200."
+    },
+    {
+      "termo": "Moeda",
+      "significado": "Dinheiro em metal de pequeno valor: 5, 10, 25 e 50 centavos e 1 real."
+    },
+    {
+      "termo": "Troca equivalente",
+      "significado": "Trocar cédulas e moedas por outras diferentes que somam o mesmo valor."
+    },
+    {
+      "termo": "Centavo",
+      "significado": "Cada uma das 100 partes iguais que formam 1 real."
+    }
+  ],
+  "resumao": [
+    "Cédulas atuais: 2, 5, 10, 20, 50, 100 e 200 reais.",
+    "Moedas atuais: 5, 10, 25 e 50 centavos e 1 real.",
+    "100 centavos = R$ 1,00 (2 de 50 centavos, 4 de 25 centavos ou 10 de 10 centavos).",
+    "Some os valores das notas para comparar grupos diferentes.",
+    "Para usar menos cédulas, comece pela cédula de maior valor possível."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d10-trocas-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Luana quer trocar uma cédula de R$ 20,00 usando exclusivamente cédulas de R$ 5,00. Quantas cédulas de R$ 5,00 ela vai receber?",
+      "alternativas": [
+        "4 cédulas",
+        "2 cédulas",
+        "5 cédulas",
+        "10 cédulas"
+      ],
+      "porque": [
+        "2 cédulas de R$ 5,00 somam R$ 10,00, metade do valor.",
+        "5 cédulas de R$ 5,00 somam R$ 25,00, passando de R$ 20,00.",
+        "10 cédulas de R$ 5,00 somam R$ 50,00."
+      ],
+      "explicacao": "Contando de 5 em 5: 5 + 5 + 5 + 5 = 20. São precisas 4 cédulas de R$ 5,00.",
+      "dica": "Some 5 em 5 até chegar em 20."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Quantas moedas de 25 centavos são necessárias para trocar por uma moeda de 1 real?",
+      "alternativas": [
+        "4 moedas",
+        "2 moedas",
+        "5 moedas",
+        "10 moedas"
+      ],
+      "porque": [
+        "2 moedas de 25 centavos somam 50 centavos (meio real).",
+        "5 moedas de 25 centavos somam R$ 1,25.",
+        "10 moedas de 25 centavos somam R$ 2,50."
+      ],
+      "explicacao": "Como 1 real vale 100 centavos, 25 + 25 + 25 + 25 = 100 centavos. São 4 moedas.",
+      "dica": "Lembre que R$ 1,00 equivale a 100 centavos."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q03",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "Uma cédula de R$ 50,00 tem o mesmo valor que duas cédulas de R$ 20,00 e uma de R$ 10,00.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 20 + 20 + 10 = 50 reais."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q04",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Para trocar uma cédula de R$ 10,00 só por moedas de R$ 1,00, precisamos de ___ moedas.",
+      "alternativas": [
+        "10",
+        "5",
+        "20",
+        "100"
+      ],
+      "porque": [
+        "5 moedas de R$ 1,00 somam R$ 5,00.",
+        "20 moedas de R$ 1,00 somam R$ 20,00.",
+        "100 moedas de R$ 1,00 somam R$ 100,00."
+      ],
+      "explicacao": "Cada moeda vale R$ 1,00, então são necessárias 10 moedas para completar R$ 10,00.",
+      "dica": "Conte de 1 em 1 real até chegar a 10 reais."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q05",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Qual grupo de moedas vale exatamente o mesmo que uma cédula de R$ 2,00?",
+      "alternativas": [
+        "4 moedas de 50 centavos",
+        "2 moedas de 50 centavos",
+        "4 moedas de 25 centavos",
+        "10 moedas de 10 centavos"
+      ],
+      "porque": [
+        "2 moedas de 50 centavos somam R$ 1,00.",
+        "4 moedas de 25 centavos somam R$ 1,00.",
+        "10 moedas de 10 centavos somam R$ 1,00."
+      ],
+      "explicacao": "Cada par de moedas de 50 centavos forma R$ 1,00. Assim, 4 moedas formam R$ 2,00.",
+      "dica": "Calcule o valor de cada grupo em centavos e lembre que R$ 2,00 = 200 centavos."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q06",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "afirmacao": "Cinco cédulas de R$ 2,00 valem mais dinheiro do que uma cédula de R$ 20,00.",
+      "resposta": false,
+      "explicacao": "Falso! Cinco cédulas de R$ 2,00 somam R$ 10,00 (2 + 2 + 2 + 2 + 2), que é menos que R$ 20,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q07",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Rafael juntou 2 cédulas de R$ 100,00. Por qual única cédula ele pode trocar esse valor?",
+      "alternativas": [
+        "R$ 200,00",
+        "R$ 50,00",
+        "R$ 100,00",
+        "R$ 20,00"
+      ],
+      "porque": [
+        "R$ 50,00 é quatro vezes menor que R$ 200,00.",
+        "R$ 100,00 é o valor de uma cédula, não de duas.",
+        "R$ 20,00 é dez vezes menor que R$ 200,00."
+      ],
+      "explicacao": "100 + 100 = 200 reais, que equivale a uma cédula de R$ 200,00.",
+      "dica": "Some as duas cédulas de R$ 100,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q08",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 1,
+      "enunciado": "Quantas moedas de 50 centavos são necessárias para juntar R$ 5,00?",
+      "alternativas": [
+        "10 moedas",
+        "5 moedas",
+        "20 moedas",
+        "8 moedas"
+      ],
+      "porque": [
+        "5 moedas de 50 centavos somam R$ 2,50.",
+        "20 moedas de 50 centavos somam R$ 10,00.",
+        "8 moedas de 50 centavos somam R$ 4,00."
+      ],
+      "explicacao": "Como 2 moedas de 50 centavos valem R$ 1,00, para R$ 5,00 precisamos de 10 moedas.",
+      "dica": "Cada real precisa de 2 moedas de 50 centavos."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q09",
+      "tipo": "ligar",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Ligue cada valor à troca equivalente usando o tipo de cédula ou moeda indicado.",
+      "pares": [
+        [
+          "R$ 100,00 em cédulas de R$ 20,00",
+          "5 cédulas"
+        ],
+        [
+          "R$ 100,00 em cédulas de R$ 50,00",
+          "2 cédulas"
+        ],
+        [
+          "R$ 1,00 em moedas de 10 centavos",
+          "10 moedas"
+        ],
+        [
+          "R$ 1,00 em moedas de 5 centavos",
+          "20 moedas"
+        ]
+      ],
+      "explicacao": "Conferindo: 5 × 20 = 100; 2 × 50 = 100; 10 × 10 = 100 centavos; 20 × 5 = 100 centavos."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Qual é o MENOR número de cédulas necessário para formar R$ 135,00 usando as cédulas que circulam no Brasil?",
+      "alternativas": [
+        "4 cédulas",
+        "3 cédulas",
+        "5 cédulas",
+        "6 cédulas"
+      ],
+      "porque": [
+        "Com 3 cédulas não é possível formar R$ 135,00 (100 + 20 + 10 = 130).",
+        "5 cédulas usaria notas menores sem necessidade (ex.: 100 + 10 + 10 + 10 + 5).",
+        "6 cédulas não é o menor número possível."
+      ],
+      "explicacao": "Começando pelas maiores: R$ 100,00 + R$ 20,00 + R$ 10,00 + R$ 5,00 = R$ 135,00 (4 cédulas).",
+      "dica": "Escolha primeiro a maior cédula que caiba em R$ 135,00 e repita com o que faltar."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Júlia tem 1 cédula de R$ 50,00 e 2 cédulas de R$ 10,00. Marina tem 3 cédulas de R$ 20,00 e 1 de R$ 5,00. Qual afirmação está certa?",
+      "alternativas": [
+        "Júlia tem R$ 5,00 a mais do que Marina",
+        "Marina tem mais dinheiro porque tem mais cédulas",
+        "As duas têm exatamente a mesma quantia",
+        "Marina tem R$ 10,00 a mais do que Júlia"
+      ],
+      "porque": [
+        "Contar a quantidade de cédulas engana: 4 cédulas menores valem menos que 3 maiores.",
+        "Júlia tem R$ 70,00 e Marina tem R$ 65,00.",
+        "Marina tem R$ 65,00, que é menor que os R$ 70,00 de Júlia."
+      ],
+      "explicacao": "Júlia: 50 + 10 + 10 = R$ 70,00. Marina: 20 + 20 + 20 + 5 = R$ 65,00. Júlia tem R$ 5,00 a mais.",
+      "dica": "Some os valores reais de cada menina antes de comparar."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q12",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "afirmacao": "Para formar R$ 2,00 com o mesmo valor em moedas, 6 moedas de 25 centavos e 1 moeda de 50 centavos servem.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 6 moedas de 25 centavos valem R$ 1,50. Com mais 50 centavos, somam R$ 2,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q13",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Uma cédula de R$ 200,00 pode ser trocada por 2 cédulas de R$ 50,00 e mais ___ cédulas de R$ 20,00.",
+      "alternativas": [
+        "5",
+        "4",
+        "10",
+        "2"
+      ],
+      "porque": [
+        "4 cédulas de R$ 20,00 somam R$ 80,00, faltando R$ 20,00.",
+        "10 cédulas de R$ 20,00 já somam R$ 200,00 sozinhas.",
+        "2 cédulas de R$ 20,00 somam R$ 40,00, totalizando R$ 140,00."
+      ],
+      "explicacao": "As 2 cédulas de R$ 50,00 valem R$ 100,00. Faltam R$ 100,00, que são 5 cédulas de R$ 20,00.",
+      "dica": "Tire R$ 100,00 de R$ 200,00 e veja quantas notas de R$ 20,00 fazem o restante."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Qual grupo de moedas soma R$ 1,50?",
+      "alternativas": [
+        "2 moedas de 50 centavos + 5 moedas de 10 centavos",
+        "1 moeda de 50 centavos + 3 moedas de 25 centavos",
+        "4 moedas de 25 centavos + 4 moedas de 10 centavos",
+        "1 moeda de 1 real + 3 moedas de 25 centavos"
+      ],
+      "porque": [
+        "50 + 75 = 125 centavos (R$ 1,25).",
+        "100 + 40 = 140 centavos (R$ 1,40).",
+        "100 + 75 = 175 centavos (R$ 1,75)."
+      ],
+      "explicacao": "2 moedas de 50 centavos (R$ 1,00) + 5 moedas de 10 centavos (R$ 0,50) = R$ 1,50.",
+      "dica": "Some cada grupo em centavos e procure 150 centavos."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q15",
+      "tipo": "ordenar",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "enunciado": "Coloque os grupos de dinheiro em ordem, do MENOR para o MAIOR valor total.",
+      "itens": [
+        "6 moedas de 50 centavos (R$ 3,00)",
+        "3 cédulas de R$ 2,00 (R$ 6,00)",
+        "2 cédulas de R$ 5,00 (R$ 10,00)",
+        "1 cédula de R$ 10,00 + 1 de R$ 5,00 (R$ 15,00)"
+      ],
+      "explicacao": "Em ordem crescente: R$ 3,00 < R$ 6,00 < R$ 10,00 < R$ 15,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q16",
+      "tipo": "vf",
+      "habilidade": "EF05MA07",
+      "nivel": 2,
+      "afirmacao": "Se trocarmos 1 cédula de R$ 50,00 por cédulas de R$ 2,00, receberemos 20 cédulas.",
+      "resposta": false,
+      "explicacao": "Falso! 20 cédulas de R$ 2,00 somam R$ 40,00. Para completar R$ 50,00 são necessárias 25 cédulas de R$ 2,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q17",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Bia quer trocar R$ 20,00 usando 1 cédula de R$ 10,00, 1 cédula de R$ 5,00, 2 cédulas de R$ 2,00 e o restante em moedas de 25 centavos. Quantas moedas de 25 centavos ela precisa?",
+      "alternativas": [
+        "4 moedas",
+        "2 moedas",
+        "8 moedas",
+        "10 moedas"
+      ],
+      "porque": [
+        "2 moedas de 25 centavos valem R$ 0,50, faltando R$ 0,50.",
+        "8 moedas de 25 centavos valem R$ 2,00, passando para R$ 21,00.",
+        "10 moedas de 25 centavos valem R$ 2,50."
+      ],
+      "explicacao": "As cédulas somam 10 + 5 + 2 + 2 = R$ 19,00. Falta R$ 1,00, que equivale a 4 moedas de 25 centavos.",
+      "dica": "Some as cédulas primeiro e veja quanto falta para R$ 20,00."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q18",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "Qual é o MENOR número de cédulas necessário para formar R$ 185,00 usando as cédulas que circulam no Brasil?",
+      "alternativas": [
+        "5 cédulas",
+        "4 cédulas",
+        "6 cédulas",
+        "7 cédulas"
+      ],
+      "porque": [
+        "Com 4 cédulas não é possível fechar R$ 185,00 (100 + 50 + 20 + 10 = 180).",
+        "6 cédulas usaria notas menores do que o necessário.",
+        "7 cédulas também não é o menor número possível."
+      ],
+      "explicacao": "Usando as maiores cédulas: R$ 100,00 + R$ 50,00 + R$ 20,00 + R$ 10,00 + R$ 5,00 = R$ 185,00 (5 cédulas).",
+      "dica": "Comece com R$ 100,00 e vá escolhendo sempre a maior cédula que couber."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "No cofrinho de Pedro há 12 moedas de 50 centavos, 8 moedas de 25 centavos e 10 moedas de 10 centavos. Qual única cédula vale mais perto e abaixo desse total?",
+      "alternativas": [
+        "1 cédula de R$ 5,00 (sobram R$ 4,00)",
+        "1 cédula de R$ 10,00 (sobra R$ 1,00)",
+        "1 cédula de R$ 2,00 (sobram R$ 7,00)",
+        "1 cédula de R$ 20,00 (faltam R$ 11,00)"
+      ],
+      "porque": [
+        "O total é R$ 9,00, então R$ 10,00 está acima do valor do cofrinho.",
+        "R$ 2,00 está abaixo, mas R$ 5,00 é a cédula que fica mais perto abaixo de R$ 9,00.",
+        "R$ 20,00 está muito acima do total do cofrinho."
+      ],
+      "explicacao": "12 × 0,50 = R$ 6,00; 8 × 0,25 = R$ 2,00; 10 × 0,10 = R$ 1,00. Total: R$ 9,00. A cédula mais perto abaixo é R$ 5,00.",
+      "dica": "Calcule o valor de cada tipo de moeda em reais e some tudo."
+    },
+    {
+      "id": "ma-saeb-d10-trocas-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA07",
+      "nivel": 3,
+      "enunciado": "A professora trocou 1 cédula de R$ 100,00 por cédulas de R$ 20,00 e R$ 10,00, recebendo 7 cédulas no total. Quantas cédulas de R$ 20,00 e de R$ 10,00 ela recebeu?",
+      "alternativas": [
+        "3 de R$ 20,00 e 4 de R$ 10,00",
+        "4 de R$ 20,00 e 3 de R$ 10,00",
+        "2 de R$ 20,00 e 5 de R$ 10,00",
+        "5 de R$ 20,00 e 2 de R$ 10,00"
+      ],
+      "porque": [
+        "4 × 20 + 3 × 10 = 80 + 30 = R$ 110,00, passando de R$ 100,00.",
+        "2 × 20 + 5 × 10 = 40 + 50 = R$ 90,00, faltando R$ 10,00.",
+        "5 × 20 + 2 × 10 = 100 + 20 = R$ 120,00."
+      ],
+      "explicacao": "Conferindo: 3 + 4 = 7 cédulas, e 3 × 20 + 4 × 10 = 60 + 40 = R$ 100,00.",
+      "dica": "Teste cada alternativa somando o valor total das 7 cédulas."
+    }
+  ]
+}
