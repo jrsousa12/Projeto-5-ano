@@ -76,12 +76,6 @@
       "texto": "Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d14-reta, ma-saeb-d28-graficos → `node ferramentas/aprovar.js <id>`"
     },
     {
-      "id": "pmyama2s3",
-      "tipo": "conteudo",
-      "detalhes": [],
-      "texto": "Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar)"
-    },
-    {
       "id": "aprovar-ma-saeb-d3-poligonos-ma-saeb-d5-ampliar",
       "tipo": "revisar",
       "detalhes": [],

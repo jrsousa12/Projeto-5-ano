@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 74b8509 -->
+<!-- ultimo-commit: 51adc60 -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -25,6 +25,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📥 Importado do Gemini: ma-medidas (+20 novas, total 60 questões; 1 conserto(s) automático(s))
 - 📦 `74b8509` Importa ma-medidas (aguarda aprovação)
 - 📥 Importado do Gemini: ma-quatro-operacoes (+20 novas, total 60 questões; 1 conserto(s) automático(s))
+- ✅ Resolvido: Gemini: fazer os 7 pacotes de roteiros/fila-gemini.md, começando pelo pacote 1 (lote-19), e enviar cada resposta aqui (pacotes 6 e 7 entram com ciclo.js --acrescentar) — Os 7 pacotes do Gemini foram importados: 9 assuntos novos de Matemática do Saeb (20 questões cada) e +20 questões em Medidas e nas 4 operações; esperam a aprovação do dono
+- 📦 `51adc60` Importa ma-quatro-operacoes (aguarda aprovação)
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

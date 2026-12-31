@@ -1,5 +1,7 @@
 # Fila do Gemini — comece por aqui
 
+> ✅ **Os 7 pacotes abaixo já foram feitos e importados (31/12/2026).** Não há pacote pendente. Se o professor disser "próximo", avise que a fila acabou.
+
 Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Estude com a Clau** (5º ano). Este arquivo diz o que fazer e em que ordem. O pedido completo de cada pacote está no arquivo indicado na tabela.
 
 ## Pacotes, na ordem
