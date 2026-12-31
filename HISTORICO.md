@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 0bd5296 -->
+<!-- ultimo-commit: 23211e1 -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -48,6 +48,28 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `91e1aaf` Fila do Gemini concluída: registro e pendências de aprovação
 - 🔧 Datas de prova removidas (ano letivo encerrado); matérias marcadas com temProva
 - 📦 `0bd5296` Aprova 9 assuntos de Matemática e 40 questões novas
+- 👍 Aprovado pelo dono: lp-saeb-d5-imagem
+- ✅ Resolvido: aprovação de lp-saeb-d5-imagem (assuntos aprovados)
+- 👍 Aprovado pelo dono: lp-saeb-d7-enredo
+- 👍 Aprovado pelo dono: lp-saeb-d8-causa
+- ✅ Resolvido: aprovação de lp-saeb-d7-enredo, lp-saeb-d8-causa (assuntos aprovados)
+- 👍 Aprovado pelo dono: lp-saeb-d9-finalidade
+- 👍 Aprovado pelo dono: lp-saeb-d11-fato-opiniao
+- ✅ Resolvido: aprovação de lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao (assuntos aprovados)
+- 👍 Aprovado pelo dono: lp-saeb-d12-conectivos
+- 👍 Aprovado pelo dono: lp-saeb-d13-humor
+- ✅ Resolvido: aprovação de lp-saeb-d12-conectivos, lp-saeb-d13-humor (assuntos aprovados)
+- 👍 Aprovado pelo dono: lp-saeb-d14-pontuacao
+- 👍 Aprovado pelo dono: lp-saeb-d15-comparar
+- ✅ Resolvido: aprovação de lp-saeb-d14-pontuacao, lp-saeb-d15-comparar (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d1-mapas
+- 👍 Aprovado pelo dono: ma-saeb-d2-solidos
+- ✅ Resolvido: aprovação de ma-saeb-d1-mapas, ma-saeb-d2-solidos (assuntos aprovados)
+- 👍 Aprovado pelo dono: ma-saeb-d3-poligonos
+- 👍 Aprovado pelo dono: ma-saeb-d5-ampliar
+- ✅ Resolvido: aprovação de ma-saeb-d3-poligonos, ma-saeb-d5-ampliar (assuntos aprovados)
+- 📦 `23211e1` Remove as datas de prova: preparação para o próximo ano letivo
+- 🔧 Revisados e aprovados os 13 assuntos do Saeb (9 de LP, 4 de MA); 2 perguntas melhoradas (LP D15 q02, LP D7 q11) e ícone do 'Fim' trocado no mapa MA D1 q14
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

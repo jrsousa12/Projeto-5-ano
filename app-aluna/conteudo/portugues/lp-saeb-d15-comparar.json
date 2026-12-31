@@ -5,7 +5,7 @@
   "habilidades": [
     "EF05LP16"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, amiga! Agora vamos virar detetives de leitura: colocar dois textos lado a lado para ver o que muda e em qual confiar!",
   "objetivos": [
     "Vou aprender a descobrir o que dois textos sobre o mesmo assunto têm em comum e de diferente.",
@@ -104,7 +104,7 @@
       "texto": "Texto 1\nO Parque das Águas abre de terça a domingo, das 7h às 18h. A entrada é gratuita para visitantes de todas as idades. Não é permitido entrar com bolas ou patins nas trilhas de terra.\n\nTexto 2\nNo sábado fui ao Parque das Águas com meus primos! Levamos lanche, andamos perto do lago e vimos várias capivaras descansando na sombra. O único problema é que esquecemos o boné e o sol esquentou bastante.",
       "enunciado": "Qual informação aparece nos dois textos ao mesmo tempo?",
       "alternativas": [
-        "O funcionamento no fim de semana.",
+        "Que dá para visitar o parque no sábado.",
         "O horário exato de fechamento às 18h.",
         "A presença de capivaras perto do lago.",
         "A proibição de patins."

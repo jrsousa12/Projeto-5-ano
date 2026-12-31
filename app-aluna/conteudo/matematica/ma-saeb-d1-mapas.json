@@ -6,7 +6,7 @@
     "EF05MA14",
     "EF05MA15"
   ],
-  "revisada": false,
+  "revisada": true,
   "clau": "Oi, amiga! Vamos abrir o mapa e treinar como achar lugares e seguir caminhos sem se perder!",
   "objetivos": [
     "Vou aprender a encontrar a coluna e a linha de qualquer lugar em um mapa quadriculado.",
@@ -615,7 +615,7 @@
           },
           {
             "nome": "Fim",
-            "icone": "🏁",
+            "icone": "⭐",
             "em": "D3"
           }
         ],

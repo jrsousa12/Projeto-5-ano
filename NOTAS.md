@@ -2,17 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d3-poligonos, ma-saeb-d5-ampliar → `node ferramentas/aprovar.js <id>`**
-- Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-
-### Depois, nesta ordem
-2. Dono: ler os relatórios em `relatorios/` e aprovar ma-saeb-d1-mapas, ma-saeb-d2-solidos → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-3. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d5-imagem → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-4. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d14-pontuacao, lp-saeb-d15-comparar → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-5. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d12-conectivos, lp-saeb-d13-humor → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-6. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d9-finalidade, lp-saeb-d11-fato-opiniao → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-7. Dono: ler os relatórios em `relatorios/` e aprovar lp-saeb-d7-enredo, lp-saeb-d8-causa → `node ferramentas/aprovar.js <id>` — modelo **Haiku**
-8. Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini) — modelo **—**
+**Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini)**
+- Modelo indicado: **—** (). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->

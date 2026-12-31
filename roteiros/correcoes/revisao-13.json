@@ -1,0 +1,32 @@
+[
+ {
+  "id": "lp-saeb-d15-comparar-q02",
+  "alternativas": [
+   "Que dá para visitar o parque no sábado.",
+   "O horário exato de fechamento às 18h.",
+   "A presença de capivaras perto do lago.",
+   "A proibição de patins."
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "O horário de fechamento aparece apenas no Texto 1, sem ser citado no relato pessoal.",
+   "As capivaras descansando aparecem só no relato do Texto 2.",
+   "A regra sobre patins consta exclusivamente no aviso do Texto 1."
+  ]
+ },
+ {
+  "id": "lp-saeb-d7-enredo-q11",
+  "alternativas": [
+   "Ele fala de Renato de fora, sem dizer eu.",
+   "Ele diz que ouviu o apito às quatro e dez.",
+   "Ele explica a história usando eu e meu avô.",
+   "Ele coloca travessão antes de cada fala."
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "O texto diz que Renato não ouviu apito às quatro e dez; além disso, isso não marca pessoa verbal.",
+   "A crônica não usa \"eu\" nem \"meu avô\" em nenhum momento.",
+   "Não há nenhum travessão nesse texto."
+  ]
+ }
+]

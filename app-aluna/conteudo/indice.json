@@ -28,23 +28,23 @@
     "questoes": 20
   },
   "lp-saeb-d11-fato-opiniao": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d12-conectivos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d13-humor": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d14-pontuacao": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d15-comparar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d3-sentido": {
@@ -56,7 +56,7 @@
     "questoes": 20
   },
   "lp-saeb-d5-imagem": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d6-tema": {
@@ -64,15 +64,15 @@
     "questoes": 20
   },
   "lp-saeb-d7-enredo": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d8-causa": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-saeb-d9-finalidade": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "lp-silaba-tonica": {
@@ -128,7 +128,7 @@
     "questoes": 60
   },
   "ma-saeb-d1-mapas": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d10-trocas": {
@@ -152,7 +152,7 @@
     "questoes": 20
   },
   "ma-saeb-d2-solidos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d23-precos": {
@@ -168,11 +168,11 @@
     "questoes": 20
   },
   "ma-saeb-d3-poligonos": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d5-ampliar": {
-    "revisada": false,
+    "revisada": true,
     "questoes": 20
   },
   "ma-saeb-d6-estimar": {
