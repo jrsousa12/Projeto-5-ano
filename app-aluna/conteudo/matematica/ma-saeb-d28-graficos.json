@@ -1,0 +1,941 @@
+{
+  "id": "ma-saeb-d28-graficos",
+  "materia": "matematica",
+  "titulo": "Tabelas e gráficos",
+  "habilidades": [
+    "EF05MA24"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos aprender a ler tabelas e gráficos como detetives para descobrir os dados escondidos!",
+  "objetivos": [
+    "Vou aprender a encontrar o maior e o menor valor em tabelas e gráficos de colunas.",
+    "Vou aprender a calcular totais e diferenças usando apenas os dados mostrados.",
+    "Vou aprender a tirar conclusões corretas sobre escola, saúde, trânsito e natureza."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Como ler uma tabela",
+      "texto": "A **tabela** organiza dados em **linhas** (deitadas) e **colunas** (em pé). Para achar uma informação, cruze o nome da linha com o título da coluna.",
+      "exemplo": "Na linha '5º A' e na coluna 'Março', lemos quantos livros aquela turma leu em março."
+    },
+    {
+      "titulo": "Como ler um gráfico de colunas",
+      "texto": "No **gráfico de colunas**, cada barra mostra uma quantidade. Olhe sempre o **título** e a **escala** do lado esquerdo para saber de quanto em quanto os números sobem.",
+      "exemplo": "Se a escala sobe de 2 em 2, uma barra no meio entre 4 e 6 vale 5."
+    },
+    {
+      "titulo": "Encontrando o maior e o menor",
+      "texto": "Para achar o **maior** valor, procure o maior número na tabela ou a coluna mais alta no gráfico. Para o **menor**, procure o menor número ou a coluna mais baixa.",
+      "exemplo": "Uma coluna com altura 18 é maior que uma coluna com altura 14."
+    },
+    {
+      "titulo": "Total e diferença",
+      "texto": "Quando a pergunta pede **total** ou **juntos**, fazemos uma **soma** (+). Quando pede **diferença**, **quantos a mais** ou **quantos a menos**, fazemos uma **subtração** (−).",
+      "exemplo": "Entre 25 e 17, o total é 25 + 17 = 42 e a diferença é 25 − 17 = 8."
+    },
+    {
+      "titulo": "Tirando conclusões com os dados",
+      "texto": "Uma **conclusão** resume o que os números mostram. Leia só o que está na tabela ou no gráfico, sem inventar causas que não aparecem lá.",
+      "exemplo": "Se as visitas em abril superaram as de março, concluímos que houve aumento no período."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Sempre confira o passo da escala do gráfico: nem sempre cada linha vale 1.",
+    "Não confunda 'quantos a mais' (subtração) com 'qual é o maior' (só olhar a barra mais alta).",
+    "Em tabelas com várias colunas, confira se você está lendo a coluna certa antes de somar."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Tabela",
+      "significado": "Quadro organizado em linhas e colunas para comparar informações."
+    },
+    {
+      "termo": "Gráfico de colunas",
+      "significado": "Desenho com barras verticais onde a altura mostra a quantidade."
+    },
+    {
+      "termo": "Escala",
+      "significado": "Sequência de números ao lado do gráfico que mostra o valor de cada linha."
+    },
+    {
+      "termo": "Diferença",
+      "significado": "Resultado de uma subtração que mostra quanto um valor passa do outro."
+    },
+    {
+      "termo": "Total",
+      "significado": "Soma de todos os valores de um grupo."
+    }
+  ],
+  "resumao": [
+    "Leia o título da tabela ou do gráfico antes de olhar os números.",
+    "Confira o valor de cada linha na escala lateral do gráfico.",
+    "Total ou juntos = soma (+); diferença ou a mais/a menos = subtração (−).",
+    "Cruze corretamente o nome da linha com a coluna certa na tabela.",
+    "A barra mais alta é o maior valor; a barra mais baixa é o menor valor.",
+    "Só marque conclusões que realmente saem dos números mostrados."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d28-graficos-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Livros lidos no mês",
+        "colunas": [
+          "Turma",
+          "Março",
+          "Abril"
+        ],
+        "linhas": [
+          [
+            "5º A",
+            24,
+            31
+          ],
+          [
+            "5º B",
+            28,
+            19
+          ],
+          [
+            "5º C",
+            17,
+            26
+          ]
+        ]
+      },
+      "enunciado": "Qual turma leu mais livros no mês de março?",
+      "alternativas": [
+        "5º B",
+        "5º A",
+        "5º C",
+        "Todas iguais"
+      ],
+      "porque": [
+        "O 5º A leu 24 em março; o maior valor em abril foi dele (31), não em março.",
+        "O 5º C teve o menor número em março, com 17 livros.",
+        "Os valores de março são diferentes: 24, 28 e 17."
+      ],
+      "explicacao": "Na coluna de março, o maior número é 28, que pertence ao 5º B.",
+      "dica": "Olhe apenas os números da coluna Março."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Livros lidos no mês",
+        "colunas": [
+          "Turma",
+          "Março",
+          "Abril"
+        ],
+        "linhas": [
+          [
+            "5º A",
+            24,
+            31
+          ],
+          [
+            "5º B",
+            28,
+            19
+          ],
+          [
+            "5º C",
+            17,
+            26
+          ]
+        ]
+      },
+      "enunciado": "Quantos livros o 5º A leu ao juntar março e abril?",
+      "alternativas": [
+        "55 livros",
+        "52 livros",
+        "47 livros",
+        "43 livros"
+      ],
+      "porque": [
+        "52 é o resultado se você somar 28 + 24 ou errar a soma das unidades.",
+        "47 é o total do 5º B (28 + 19), não do 5º A.",
+        "43 é o total do 5º C (17 + 26)."
+      ],
+      "explicacao": "Na linha do 5º A: 24 + 31 = 55 livros.",
+      "dica": "Some os dois números da primeira linha da tabela."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Vacinação no posto de saúde",
+        "colunas": [
+          "Dia",
+          "Manhã",
+          "Tarde"
+        ],
+        "linhas": [
+          [
+            "Segunda",
+            32,
+            25
+          ],
+          [
+            "Terça",
+            40,
+            38
+          ],
+          [
+            "Quarta",
+            29,
+            44
+          ]
+        ]
+      },
+      "enunciado": "Em qual dia houve o menor número de pessoas vacinadas pela manhã?",
+      "alternativas": [
+        "Quarta",
+        "Segunda",
+        "Terça",
+        "Todos iguais"
+      ],
+      "porque": [
+        "Na segunda-feira foram 32 pessoas de manhã, mais que na quarta.",
+        "A terça-feira teve o maior número da manhã (40).",
+        "Os valores da manhã são diferentes entre os três dias."
+      ],
+      "explicacao": "Na coluna Manhã, os valores são 32, 40 e 29; o menor é 29 (quarta-feira).",
+      "dica": "Compare somente os números da coluna Manhã."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Vacinação no posto de saúde",
+        "colunas": [
+          "Dia",
+          "Manhã",
+          "Tarde"
+        ],
+        "linhas": [
+          [
+            "Segunda",
+            32,
+            25
+          ],
+          [
+            "Terça",
+            40,
+            38
+          ],
+          [
+            "Quarta",
+            29,
+            44
+          ]
+        ]
+      },
+      "enunciado": "Qual é a diferença entre o turno da tarde e o da manhã na quarta-feira?",
+      "alternativas": [
+        "15 pessoas",
+        "13 pessoas",
+        "11 pessoas",
+        "73 pessoas"
+      ],
+      "porque": [
+        "13 resulta de um erro no empréstimo da subtração 44 − 29.",
+        "11 não corresponde à diferença entre 44 e 29.",
+        "73 é a soma dos dois turnos, mas a pergunta pediu a diferença."
+      ],
+      "explicacao": "Na quarta-feira: 44 − 29 = 15 pessoas a mais no turno da tarde.",
+      "dica": "Subtraia o menor número do maior na linha de Quarta."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Mudas plantadas no parque",
+        "colunas": [
+          "Mês",
+          "Ipê",
+          "Oiti"
+        ],
+        "linhas": [
+          [
+            "Maio",
+            14,
+            18
+          ],
+          [
+            "Junho",
+            22,
+            16
+          ]
+        ]
+      },
+      "afirmacao": "No mês de junho foram plantadas mais mudas de Ipê do que de Oiti.",
+      "resposta": true,
+      "explicacao": "Correto. Em junho foram plantadas 22 mudas de Ipê contra 16 de Oiti."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q06",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Mudas plantadas no parque",
+        "colunas": [
+          "Mês",
+          "Ipê",
+          "Oiti"
+        ],
+        "linhas": [
+          [
+            "Maio",
+            14,
+            18
+          ],
+          [
+            "Junho",
+            22,
+            16
+          ]
+        ]
+      },
+      "enunciado": "Quantas mudas ao todo foram plantadas nos dois meses juntos?",
+      "alternativas": [
+        "70 mudas",
+        "68 mudas",
+        "38 mudas",
+        "32 mudas"
+      ],
+      "porque": [
+        "68 apresenta erro de soma nas unidades.",
+        "38 é o total somente de junho (22 + 16).",
+        "32 é o total somente do mês de maio (14 + 18)."
+      ],
+      "explicacao": "Somando todas as células: 14 + 18 + 22 + 16 = 70 mudas.",
+      "dica": "Some primeiro as linhas (maio e junho) e depois junte os dois totais."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q07",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Trânsito em frente à escola",
+        "colunas": [
+          "Veículo",
+          "7h",
+          "12h"
+        ],
+        "linhas": [
+          [
+            "Carro",
+            45,
+            30
+          ],
+          [
+            "Ônibus",
+            8,
+            12
+          ],
+          [
+            "Bicicleta",
+            16,
+            20
+          ]
+        ]
+      },
+      "enunciado": "Somando os dois horários, passaram ___ bicicletas em frente à escola.",
+      "alternativas": [
+        "36",
+        "34",
+        "20",
+        "16"
+      ],
+      "porque": [
+        "34 é resultado de erro simples na soma de 16 + 20.",
+        "20 é apenas o número das 12h.",
+        "16 é apenas o número das 7h."
+      ],
+      "explicacao": "Na linha de Bicicleta: 16 + 20 = 36 bicicletas.",
+      "dica": "Some os dois valores da última linha da tabela."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Trânsito em frente à escola",
+        "colunas": [
+          "Veículo",
+          "7h",
+          "12h"
+        ],
+        "linhas": [
+          [
+            "Carro",
+            45,
+            30
+          ],
+          [
+            "Ônibus",
+            8,
+            12
+          ],
+          [
+            "Bicicleta",
+            16,
+            20
+          ]
+        ]
+      },
+      "afirmacao": "De 7h para 12h, todos os tipos de veículo aumentaram na tabela.",
+      "resposta": false,
+      "explicacao": "Falso. Ônibus (8→12) e Bicicleta (16→20) aumentaram, mas Carro diminuiu (45→30)."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 3,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Coleta seletiva (em kg)",
+        "colunas": [
+          "Material",
+          "Abril",
+          "Maio",
+          "Junho"
+        ],
+        "linhas": [
+          [
+            "Papel",
+            30,
+            42,
+            38
+          ],
+          [
+            "Plástico",
+            20,
+            25,
+            35
+          ],
+          [
+            "Vidro",
+            15,
+            18,
+            22
+          ]
+        ]
+      },
+      "enunciado": "Qual material teve o maior aumento de peso entre abril e junho?",
+      "alternativas": [
+        "Plástico",
+        "Papel",
+        "Vidro",
+        "Todos iguais"
+      ],
+      "porque": [
+        "O papel aumentou 8 kg (38 − 30), menos que o plástico.",
+        "O vidro aumentou 7 kg (22 − 15), o menor aumento.",
+        "Os aumentos foram 8 kg, 15 kg e 7 kg."
+      ],
+      "explicacao": "Papel: +8 kg; Plástico: +15 kg (35 − 20); Vidro: +7 kg. O plástico teve o maior aumento.",
+      "dica": "Subtraia o valor de abril do valor de junho em cada linha."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 3,
+      "figura": {
+        "tipo": "tabela",
+        "titulo": "Coleta seletiva (em kg)",
+        "colunas": [
+          "Material",
+          "Abril",
+          "Maio",
+          "Junho"
+        ],
+        "linhas": [
+          [
+            "Papel",
+            30,
+            42,
+            38
+          ],
+          [
+            "Plástico",
+            20,
+            25,
+            35
+          ],
+          [
+            "Vidro",
+            15,
+            18,
+            22
+          ]
+        ]
+      },
+      "enunciado": "Qual conclusão pode ser tirada corretamente sobre o mês de junho?",
+      "alternativas": [
+        "Foi o mês com o maior total coletado.",
+        "O papel atingiu o seu maior valor.",
+        "O vidro teve menos peso que em abril.",
+        "A coleta caiu muito."
+      ],
+      "porque": [
+        "O maior valor do papel foi em maio (42 kg), não em junho (38 kg).",
+        "O vidro subiu de 15 kg em abril para 22 kg em junho.",
+        "O total subiu: abril (65 kg), maio (85 kg) e junho (95 kg)."
+      ],
+      "explicacao": "Totais: abril = 65 kg, maio = 85 kg e junho = 95 kg; junho foi o mês com maior coleta.",
+      "dica": "Some os três materiais de cada mês para comparar os totais."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Fruta preferida",
+        "eixo": "Votos",
+        "passo": 2,
+        "barras": [
+          [
+            "Uva",
+            8
+          ],
+          [
+            "Manga",
+            11
+          ],
+          [
+            "Banana",
+            6
+          ],
+          [
+            "Maçã",
+            3
+          ]
+        ]
+      },
+      "enunciado": "Observe o gráfico. Qual fruta recebeu mais votos?",
+      "alternativas": [
+        "Manga",
+        "Uva",
+        "Banana",
+        "Maçã"
+      ],
+      "porque": [
+        "A barra da Uva para no 8, abaixo da barra da Manga.",
+        "A barra da Banana chega só até o 6.",
+        "A Maçã teve a menor coluna do gráfico, com 3 votos."
+      ],
+      "explicacao": "A coluna mais alta é a da Manga, entre 10 e 12, marcando 11 votos.",
+      "dica": "Procure a barra mais alta do gráfico."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Fruta preferida",
+        "eixo": "Votos",
+        "passo": 2,
+        "barras": [
+          [
+            "Uva",
+            8
+          ],
+          [
+            "Manga",
+            11
+          ],
+          [
+            "Banana",
+            6
+          ],
+          [
+            "Maçã",
+            3
+          ]
+        ]
+      },
+      "enunciado": "Quantos votos a mais a Uva recebeu em relação à Maçã?",
+      "alternativas": [
+        "5 votos",
+        "4 votos",
+        "6 votos",
+        "11 votos"
+      ],
+      "porque": [
+        "4 resulta de ler a Maçã como 4 em vez de 3.",
+        "6 é apenas o número de votos da Banana.",
+        "11 é a soma de 8 + 3, não a diferença."
+      ],
+      "explicacao": "A Uva teve 8 votos e a Maçã teve 3 (metade entre 2 e 4): 8 − 3 = 5 votos.",
+      "dica": "Atenção à escala de 2 em 2: a Maçã está entre 2 e 4."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Copos de água",
+        "eixo": "Copos",
+        "passo": 1,
+        "barras": [
+          [
+            "Bia",
+            6
+          ],
+          [
+            "Léo",
+            4
+          ],
+          [
+            "Ana",
+            7
+          ],
+          [
+            "Caio",
+            5
+          ]
+        ]
+      },
+      "enunciado": "Quem bebeu a menor quantidade de copos de água nesse dia?",
+      "alternativas": [
+        "Léo",
+        "Caio",
+        "Bia",
+        "Ana"
+      ],
+      "porque": [
+        "Caio bebeu 5 copos, um a mais que Léo.",
+        "Bia bebeu 6 copos.",
+        "Ana foi quem bebeu mais copos (7)."
+      ],
+      "explicacao": "A barra mais baixa é a de Léo, com apenas 4 copos.",
+      "dica": "Olhe a altura da menor barra do gráfico."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Copos de água",
+        "eixo": "Copos",
+        "passo": 1,
+        "barras": [
+          [
+            "Bia",
+            6
+          ],
+          [
+            "Léo",
+            4
+          ],
+          [
+            "Ana",
+            7
+          ],
+          [
+            "Caio",
+            5
+          ]
+        ]
+      },
+      "enunciado": "Qual foi o total de copos de água bebidos pelas quatro crianças?",
+      "alternativas": [
+        "22 copos",
+        "20 copos",
+        "21 copos",
+        "24 copos"
+      ],
+      "porque": [
+        "20 seria o resultado se alguém esquecesse 2 copos na soma.",
+        "21 erra a adição de 6 + 4 + 7 + 5 por uma unidade.",
+        "24 soma 2 copos a mais que os dados reais."
+      ],
+      "explicacao": "6 + 4 + 7 + 5 = 22 copos de água ao todo.",
+      "dica": "Junte 6 + 4 primeiro (10) e depois some 7 e 5."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q15",
+      "tipo": "vf",
+      "habilidade": "EF05MA24",
+      "nivel": 1,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Aves no parque",
+        "eixo": "Aves",
+        "passo": 5,
+        "barras": [
+          [
+            "Sabiá",
+            15
+          ],
+          [
+            "Garça",
+            10
+          ],
+          [
+            "Pato",
+            25
+          ],
+          [
+            "Coruja",
+            5
+          ]
+        ]
+      },
+      "afirmacao": "Foram observados 20 patos a mais do que corujas no parque.",
+      "resposta": true,
+      "explicacao": "Correto. Pato = 25 e Coruja = 5; a diferença é 25 − 5 = 20 aves."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q16",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Aves no parque",
+        "eixo": "Aves",
+        "passo": 5,
+        "barras": [
+          [
+            "Sabiá",
+            15
+          ],
+          [
+            "Garça",
+            10
+          ],
+          [
+            "Pato",
+            25
+          ],
+          [
+            "Coruja",
+            5
+          ]
+        ]
+      },
+      "enunciado": "Quantas aves no total aparecem no gráfico?",
+      "alternativas": [
+        "55 aves",
+        "50 aves",
+        "60 aves",
+        "45 aves"
+      ],
+      "porque": [
+        "50 esquece de somar as 5 corujas.",
+        "60 soma uma barra de 5 a mais do que existe.",
+        "45 não inclui os 10 registros da garça."
+      ],
+      "explicacao": "15 + 10 + 25 + 5 = 55 aves observadas no parque.",
+      "dica": "Leia cada barra multiplicando ou conferindo o passo de 5 em 5."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q17",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Esportes do 5º",
+        "eixo": "Alunas",
+        "passo": 4,
+        "barras": [
+          [
+            "Vôlei",
+            16
+          ],
+          [
+            "Futsal",
+            12
+          ],
+          [
+            "Dança",
+            20
+          ],
+          [
+            "Natação",
+            8
+          ]
+        ]
+      },
+      "enunciado": "No gráfico, a diferença entre Dança e Natação é de ___ alunas.",
+      "alternativas": [
+        "12",
+        "8",
+        "14",
+        "28"
+      ],
+      "porque": [
+        "8 é apenas o número de alunas de Natação.",
+        "14 resulta de erro na subtração 20 − 8.",
+        "28 é a soma (20 + 8), mas a frase pede a diferença."
+      ],
+      "explicacao": "Dança tem 20 alunas e Natação tem 8; 20 − 8 = 12 alunas.",
+      "dica": "Atenção à escala de 4 em 4 antes de subtrair."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q18",
+      "tipo": "vf",
+      "habilidade": "EF05MA24",
+      "nivel": 2,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Esportes do 5º",
+        "eixo": "Alunas",
+        "passo": 4,
+        "barras": [
+          [
+            "Vôlei",
+            16
+          ],
+          [
+            "Futsal",
+            12
+          ],
+          [
+            "Dança",
+            20
+          ],
+          [
+            "Natação",
+            8
+          ]
+        ]
+      },
+      "afirmacao": "Futsal e Natação juntos somam mais alunas do que a Dança sozinha.",
+      "resposta": false,
+      "explicacao": "Falso. Futsal (12) + Natação (8) = 20, que é exatamente igual à Dança (20), e não maior."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 3,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Uso de bikes",
+        "eixo": "Bikes",
+        "passo": 10,
+        "barras": [
+          [
+            "Seg",
+            20
+          ],
+          [
+            "Ter",
+            35
+          ],
+          [
+            "Qua",
+            30
+          ],
+          [
+            "Qui",
+            50
+          ],
+          [
+            "Sex",
+            45
+          ]
+        ]
+      },
+      "enunciado": "Qual foi a diferença de bicicletas entre o dia mais movimentado e o menos movimentado?",
+      "alternativas": [
+        "30 bikes",
+        "25 bikes",
+        "20 bikes",
+        "35 bikes"
+      ],
+      "porque": [
+        "25 é a diferença entre sexta (45) e segunda (20), esquecendo quinta (50).",
+        "20 é apenas o valor de segunda-feira.",
+        "35 é o valor da terça-feira."
+      ],
+      "explicacao": "Maior valor: quinta (50). Menor valor: segunda (20). Diferença: 50 − 20 = 30.",
+      "dica": "Ache a coluna mais alta e a mais baixa e faça a subtração."
+    },
+    {
+      "id": "ma-saeb-d28-graficos-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA24",
+      "nivel": 3,
+      "figura": {
+        "tipo": "grafico",
+        "titulo": "Uso de bikes",
+        "eixo": "Bikes",
+        "passo": 10,
+        "barras": [
+          [
+            "Seg",
+            20
+          ],
+          [
+            "Ter",
+            35
+          ],
+          [
+            "Qua",
+            30
+          ],
+          [
+            "Qui",
+            50
+          ],
+          [
+            "Sex",
+            45
+          ]
+        ]
+      },
+      "enunciado": "Somando as duas últimas barras (quinta e sexta), o valor passa de 90 bikes?",
+      "alternativas": [
+        "Sim, pois soma exatamente 95 bikes.",
+        "Não, pois soma apenas 85 bikes.",
+        "Não, pois soma apenas 90 bikes.",
+        "Sim, pois soma 100 bikes."
+      ],
+      "porque": [
+        "85 esquece 10 bikes na soma de 50 + 45.",
+        "45 está na metade entre 40 e 50; 50 + 45 dá 95, não 90.",
+        "100 seria se sexta tivesse 50 bikes também."
+      ],
+      "explicacao": "Quinta = 50 e sexta = 45 (entre 40 e 50); 50 + 45 = 95, que é maior que 90.",
+      "dica": "Confira se a barra de sexta está no 40, no 45 ou no 50."
+    }
+  ]
+}

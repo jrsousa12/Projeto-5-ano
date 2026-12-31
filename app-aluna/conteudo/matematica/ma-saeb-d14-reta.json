@@ -1,0 +1,792 @@
+{
+  "id": "ma-saeb-d14-reta",
+  "materia": "matematica",
+  "titulo": "Números na reta numérica",
+  "habilidades": [
+    "EF05MA01",
+    "EF05MA02"
+  ],
+  "revisada": false,
+  "clau": "Oi, amiga! Vamos caminhar pelos risquinhos da reta numérica para achar números inteiros e decimais!",
+  "objetivos": [
+    "Vou aprender a descobrir de quanto em quanto a reta numérica aumenta.",
+    "Vou aprender a localizar números naturais grandes e pequenos em uma reta.",
+    "Vou aprender a ler e marcar números decimais com vírgula entre dois inteiros."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Descobrindo o passo da reta",
+      "texto": "O primeiro passo é olhar dois números vizinhos que aparecem escritos na reta e contar quantos **espaços** existem entre eles. Divida a diferença pelo número de espaços para descobrir o valor de cada risquinho.",
+      "exemplo": "Entre 0 e 10 com 2 espaços, cada risquinho vale 5."
+    },
+    {
+      "titulo": "Reta com números naturais",
+      "texto": "Na reta dos **números naturais**, quanto mais para a direita, maior é o número. Os passos podem ser de 1 em 1, 2 em 2, 5 em 5, 10 em 10, 50 em 50, 100 em 100 ou 1000 em 1000.",
+      "exemplo": "Se o passo é 100 e partimos de 200, os próximos pontos são 300, 400 e 500."
+    },
+    {
+      "titulo": "Reta com números decimais",
+      "texto": "Os **números decimais** ficam entre dois números inteiros e usam vírgula no dia a dia. Quando dividimos o espaço de 1 unidade em 10 partes iguais, cada risquinho vale **0,1** (um décimo).",
+      "exemplo": "Entre 2 e 3 com 10 partes iguais, o 3º risquinho depois do 2 é 2,3."
+    },
+    {
+      "titulo": "Décimos, quartos e centésimos",
+      "texto": "Quando o intervalo de 1 unidade é dividido em 4 partes, cada risquinho vale **0,25** (0,25; 0,5; 0,75). Se o intervalo for de 0,1 em 10 partes, cada risquinho vale **0,01** (um centésimo).",
+      "exemplo": "Entre 1,2 e 1,3 com 10 partes, o 4º risquinho é 1,24."
+    },
+    {
+      "titulo": "Cuidado com os zeros à direita",
+      "texto": "Em decimais, **0,5** é o mesmo que **0,50** e **2,0** é igual a **2**. Conte sempre a partir do número conhecido mais próximo para não errar o ponto.",
+      "exemplo": "Se você está em 3,5 e recua um passo de 0,1, chega em 3,4."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Conte os espaços (intervalos) entre os dois números conhecidos, e não apenas os tracinhos desenhados.",
+    "Na reta, o número cresce sempre da esquerda para a direita: nunca leia de trás para frente sem conferir.",
+    "Cuidado com o valor do passo: entre 0 e 100 com 10 espaços, cada risquinho vale 10, e não 1."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Reta numérica",
+      "significado": "Linha onde os números ficam em ordem, sempre com a mesma distância entre passos iguais."
+    },
+    {
+      "termo": "Passo",
+      "significado": "Valor que aumenta de um risquinho para o próximo risquinho vizinho."
+    },
+    {
+      "termo": "Número natural",
+      "significado": "Número inteiro usado para contar, como 0, 10, 250 ou 5000."
+    },
+    {
+      "termo": "Número decimal",
+      "significado": "Número com vírgula que representa partes de um inteiro, como 0,5 ou 2,3."
+    },
+    {
+      "termo": "Centésimo",
+      "significado": "Uma das 100 partes iguais de um inteiro, escrita como 0,01."
+    }
+  ],
+  "resumao": [
+    "Descubra o valor de cada espaço antes de responder onde fica a letra.",
+    "Para a direita o número aumenta; para a esquerda o número diminui.",
+    "Passos naturais comuns: 1, 2, 5, 10, 50, 100 e 1000.",
+    "Em 10 partes entre inteiros, cada passo vale 0,1; em 5 partes, vale 0,2.",
+    "Em 4 partes entre inteiros, cada passo vale 0,25 (0,25; 0,5; 0,75).",
+    "Sempre confira o ponto contando a partir do número escrito mais perto."
+  ],
+  "questoes": [
+    {
+      "id": "ma-saeb-d14-reta-q01",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 10,
+        "passo": 1,
+        "mostrar": [
+          0,
+          5,
+          10
+        ],
+        "pontos": [
+          {
+            "em": 3,
+            "nome": "P"
+          }
+        ]
+      },
+      "enunciado": "Observe a reta numérica. Qual número está marcado pelo ponto P?",
+      "alternativas": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "porque": [
+        "4 fica um risquinho à direita do ponto P, antes do 5.",
+        "2 fica um risquinho à esquerda do ponto P.",
+        "6 fica depois do 5, do outro lado da metade."
+      ],
+      "explicacao": "A reta sobe de 1 em 1; contando a partir do 0, o ponto P está no terceiro risquinho: 3.",
+      "dica": "Conte quantos espaços existem do 0 até a letra P."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q02",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 20,
+        "passo": 2,
+        "mostrar": [
+          0,
+          10,
+          20
+        ],
+        "pontos": [
+          {
+            "em": 14,
+            "nome": "A"
+          }
+        ]
+      },
+      "enunciado": "Na reta numérica, qual valor corresponde ao ponto A?",
+      "alternativas": [
+        "14",
+        "12",
+        "16",
+        "11"
+      ],
+      "porque": [
+        "12 fica apenas um espaço depois do 10; o ponto A está dois espaços depois.",
+        "16 fica três espaços depois do 10.",
+        "11 seria um passo de 1 em 1, mas cada espaço aqui vale 2."
+      ],
+      "explicacao": "Cada espaço vale 2 unidades; partindo do 10: 12 (1º) e 14 (2º).",
+      "dica": "Descubra quanto vale cada espaço entre 0 e 10."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q03",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 50,
+        "passo": 5,
+        "mostrar": [
+          0,
+          25,
+          50
+        ],
+        "pontos": [
+          {
+            "em": 35,
+            "nome": "M"
+          }
+        ]
+      },
+      "enunciado": "Qual número natural está representado pela letra M na reta?",
+      "alternativas": [
+        "35",
+        "30",
+        "40",
+        "27"
+      ],
+      "porque": [
+        "30 fica um espaço depois do 25, não dois.",
+        "40 fica três espaços depois do 25.",
+        "27 considera passo de 1 em 1, mas aqui cada espaço vale 5."
+      ],
+      "explicacao": "De 5 em 5 a partir do 25: 30 (1º espaço) e 35 (2º espaço).",
+      "dica": "Veja quantos espaços separam 0 de 25 para achar o valor do passo."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q04",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 100,
+        "passo": 10,
+        "mostrar": [
+          0,
+          50,
+          100
+        ],
+        "pontos": [
+          {
+            "em": 80,
+            "nome": "K"
+          }
+        ]
+      },
+      "enunciado": "Observe a reta numérica. Qual número corresponde ao ponto K?",
+      "alternativas": [
+        "80",
+        "70",
+        "90",
+        "60"
+      ],
+      "porque": [
+        "70 fica dois espaços depois do 50, e K está três espaços depois.",
+        "90 fica apenas um espaço antes do 100.",
+        "60 fica logo ao lado do 50, à direita."
+      ],
+      "explicacao": "A reta sobe de 10 em 10; voltando dois espaços a partir do 100, chegamos em 80.",
+      "dica": "Conte de 10 em 10 a partir do 50 até chegar em K."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q05",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 100,
+        "fim": 600,
+        "passo": 50,
+        "mostrar": [
+          100,
+          350,
+          600
+        ],
+        "pontos": [
+          {
+            "em": 250,
+            "nome": "R"
+          }
+        ]
+      },
+      "afirmacao": "Na reta acima, o ponto R representa o número 250.",
+      "resposta": true,
+      "explicacao": "Correto. O passo é 50: saindo de 100, temos 150, 200 e 250 no terceiro espaço."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q06",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 1000,
+        "fim": 2000,
+        "passo": 100,
+        "mostrar": [
+          1000,
+          1500,
+          2000
+        ],
+        "pontos": [
+          {
+            "em": 1700,
+            "nome": "B"
+          }
+        ]
+      },
+      "enunciado": "Qual número está indicado pelo ponto B na reta numérica?",
+      "alternativas": [
+        "1700",
+        "1600",
+        "1800",
+        "1502"
+      ],
+      "porque": [
+        "1600 fica um espaço depois do 1500, não dois.",
+        "1800 fica três espaços depois do 1500.",
+        "1502 supõe que cada risquinho vale 1, mas cada espaço vale 100."
+      ],
+      "explicacao": "Entre 1000 e 1500 há 5 espaços, logo cada passo vale 100; dois passos após 1500 dão 1700.",
+      "dica": "Divida 500 pelos 5 espaços entre 1000 e 1500."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q07",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 2000,
+        "fim": 12000,
+        "passo": 1000,
+        "mostrar": [
+          2000,
+          7000,
+          12000
+        ],
+        "pontos": [
+          {
+            "em": 5000,
+            "nome": "X"
+          }
+        ]
+      },
+      "enunciado": "Na reta acima, cada espaço vale 1000 e o ponto X marca o número ___.",
+      "alternativas": [
+        "5000",
+        "4000",
+        "6000",
+        "3000"
+      ],
+      "porque": [
+        "4000 fica dois espaços depois do 2000.",
+        "6000 fica quatro espaços depois do 2000 (um antes do 7000).",
+        "3000 fica logo no primeiro espaço após o 2000."
+      ],
+      "explicacao": "Contando de 1000 em 1000 a partir de 2000: 3000, 4000 e 5000 no terceiro espaço.",
+      "dica": "Avance três espaços de 1000 a partir do número 2000."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q08",
+      "tipo": "vf",
+      "habilidade": "EF05MA01",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 200,
+        "fim": 700,
+        "passo": 50,
+        "mostrar": [
+          200,
+          450,
+          700
+        ],
+        "pontos": [
+          {
+            "em": 550,
+            "nome": "N"
+          }
+        ]
+      },
+      "afirmacao": "O ponto N está localizado no número 600.",
+      "resposta": false,
+      "explicacao": "Falso. Saindo de 450 com passo 50: 500 (1º espaço) e 550 (2º espaço), portanto N vale 550."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q09",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 4000,
+        "fim": 14000,
+        "passo": 1000,
+        "mostrar": [
+          4000,
+          9000,
+          14000
+        ],
+        "pontos": [
+          {
+            "em": 6000,
+            "nome": "P"
+          },
+          {
+            "em": 12000,
+            "nome": "Q"
+          }
+        ]
+      },
+      "enunciado": "Qual é a diferença entre os números representados pelos pontos Q e P?",
+      "alternativas": [
+        "6000",
+        "5000",
+        "7000",
+        "4000"
+      ],
+      "porque": [
+        "5000 é a diferença entre dois pontos que estão a 5 espaços de distância; aqui há 6 espaços.",
+        "7000 conta um espaço a mais na distância entre P e Q.",
+        "4000 é menor que a distância real entre 6000 e 12000."
+      ],
+      "explicacao": "P está em 6000 e Q está em 12000; a diferença é 12000 − 6000 = 6000.",
+      "dica": "Ache primeiro o valor de P e o de Q, depois faça a subtração."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q10",
+      "tipo": "multipla",
+      "habilidade": "EF05MA01",
+      "nivel": 3,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 100,
+        "fim": 1100,
+        "passo": 100,
+        "mostrar": [
+          100,
+          600,
+          1100
+        ],
+        "pontos": [
+          {
+            "em": 300,
+            "nome": "A"
+          },
+          {
+            "em": 900,
+            "nome": "B"
+          }
+        ]
+      },
+      "enunciado": "Somando os valores de A e B na reta numérica, qual resultado encontramos?",
+      "alternativas": [
+        "1200",
+        "1100",
+        "1000",
+        "1300"
+      ],
+      "porque": [
+        "1100 é o valor final da reta, não a soma de A com B.",
+        "1000 seria se um dos pontos estivesse 100 unidades menor.",
+        "1300 seria se um dos pontos estivesse 100 unidades maior."
+      ],
+      "explicacao": "A = 300 e B = 900; somando os dois valores: 300 + 900 = 1200.",
+      "dica": "Conte de 100 em 100 para achar A e B e some os dois."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q11",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 1,
+        "passo": 0.1,
+        "mostrar": [
+          0,
+          0.5,
+          1
+        ],
+        "pontos": [
+          {
+            "em": 0.3,
+            "nome": "P"
+          }
+        ]
+      },
+      "enunciado": "Observe a reta numérica. Qual número decimal o ponto P representa?",
+      "alternativas": [
+        "0,3",
+        "0,4",
+        "0,2",
+        "3,0"
+      ],
+      "porque": [
+        "0,4 fica quatro espaços depois do 0, um antes do 0,5.",
+        "0,2 fica dois espaços depois do 0.",
+        "3,0 seria um número inteiro bem maior que 1."
+      ],
+      "explicacao": "O intervalo de 0 a 1 tem 10 espaços de 0,1; no terceiro espaço fica 0,3.",
+      "dica": "Conte quantos passos de 0,1 existem entre 0 e P."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q12",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 2,
+        "fim": 3,
+        "passo": 0.1,
+        "mostrar": [
+          2,
+          2.5,
+          3
+        ],
+        "pontos": [
+          {
+            "em": 2.7,
+            "nome": "A"
+          }
+        ]
+      },
+      "enunciado": "Qual número decimal está marcado pelo ponto A?",
+      "alternativas": [
+        "2,7",
+        "2,6",
+        "2,8",
+        "2,2"
+      ],
+      "porque": [
+        "2,6 fica logo no primeiro espaço após 2,5.",
+        "2,8 fica três espaços após 2,5.",
+        "2,2 fica antes do 2,5, mais perto do 2."
+      ],
+      "explicacao": "Partindo de 2,5 com passo 0,1: 2,6 (1º espaço) e 2,7 (2º espaço).",
+      "dica": "Avance de 0,1 em 0,1 a partir de 2,5."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q13",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 1,
+        "fim": 3,
+        "passo": 0.5,
+        "mostrar": [
+          1,
+          2,
+          3
+        ],
+        "pontos": [
+          {
+            "em": 2.5,
+            "nome": "M"
+          }
+        ]
+      },
+      "enunciado": "Na reta numérica, qual valor está exatamente no ponto M?",
+      "alternativas": [
+        "2,5",
+        "2,1",
+        "2,2",
+        "2,9"
+      ],
+      "porque": [
+        "2,1 ficaria bem pertinho do 2, não no meio entre 2 e 3.",
+        "2,2 fica mais próximo do 2 que do 3.",
+        "2,9 fica quase encostado no 3."
+      ],
+      "explicacao": "M está exatamente na metade entre 2 e 3, onde fica o número 2,5.",
+      "dica": "Note que entre 2 e 3 existe apenas um risquinho bem no meio."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q14",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 2,
+        "passo": 0.2,
+        "mostrar": [
+          0,
+          1,
+          2
+        ],
+        "pontos": [
+          {
+            "em": 0.6,
+            "nome": "K"
+          }
+        ]
+      },
+      "enunciado": "Entre 0 e 1 há 5 espaços iguais. Qual número decimal está na letra K?",
+      "alternativas": [
+        "0,6",
+        "0,3",
+        "0,5",
+        "0,8"
+      ],
+      "porque": [
+        "0,3 seria se cada espaço valesse 0,1, mas 1 dividido por 5 dá 0,2.",
+        "0,5 fica exatamente na metade entre 0 e 1.",
+        "0,8 fica no quarto espaço após o 0."
+      ],
+      "explicacao": "Cada espaço vale 0,2; contando a partir do 0: 0,2 (1º), 0,4 (2º) e 0,6 (3º).",
+      "dica": "Conte de 0,2 em 0,2 saindo do 0."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q15",
+      "tipo": "vf",
+      "habilidade": "EF05MA02",
+      "nivel": 1,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 1,
+        "passo": 0.25,
+        "mostrar": [
+          0,
+          0.5,
+          1
+        ],
+        "pontos": [
+          {
+            "em": 0.75,
+            "nome": "T"
+          }
+        ]
+      },
+      "afirmacao": "Na reta acima, o ponto T representa o número 0,75.",
+      "resposta": true,
+      "explicacao": "Correto. O passo é 0,25: 0; 0,25; 0,5; 0,75 e 1."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q16",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 1,
+        "fim": 2,
+        "passo": 0.25,
+        "mostrar": [
+          1,
+          1.5,
+          2
+        ],
+        "pontos": [
+          {
+            "em": 1.25,
+            "nome": "B"
+          }
+        ]
+      },
+      "enunciado": "Qual número decimal corresponde ao ponto B, bem na metade entre 1 e 1,5?",
+      "alternativas": [
+        "1,25",
+        "1,1",
+        "1,35",
+        "1,2"
+      ],
+      "porque": [
+        "1,1 fica bem mais perto de 1 do que de 1,5.",
+        "1,35 fica mais perto de 1,5 do que de 1.",
+        "1,2 não fica exatamente na metade entre 1 e 1,5."
+      ],
+      "explicacao": "A metade entre 1,00 e 1,50 é 1,25.",
+      "dica": "Pense em moedas: metade de cinquenta centavos é vinte e cinco centavos."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q17",
+      "tipo": "lacuna",
+      "habilidade": "EF05MA02",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 1.2,
+        "fim": 1.3,
+        "passo": 0.01,
+        "mostrar": [
+          1.2,
+          1.25,
+          1.3
+        ],
+        "pontos": [
+          {
+            "em": 1.23,
+            "nome": "S"
+          }
+        ]
+      },
+      "enunciado": "Com o passo valendo 0,01, o ponto S marca o número ___.",
+      "alternativas": [
+        "1,23",
+        "1,5",
+        "1,22",
+        "1,28"
+      ],
+      "porque": [
+        "1,5 é maior que o número final 1,3 da reta.",
+        "1,22 fica dois espaços após 1,2, e S está três espaços após.",
+        "1,28 fica depois de 1,25."
+      ],
+      "explicacao": "De 1,20 em passos de 0,01: 1,21 (1º), 1,22 (2º) e 1,23 (3º).",
+      "dica": "Escreva 1,2 como 1,20 e conte três centésimos."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q18",
+      "tipo": "vf",
+      "habilidade": "EF05MA02",
+      "nivel": 2,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 3,
+        "fim": 4,
+        "passo": 0.1,
+        "mostrar": [
+          3,
+          3.5,
+          4
+        ],
+        "pontos": [
+          {
+            "em": 3.9,
+            "nome": "Z"
+          }
+        ]
+      },
+      "afirmacao": "O ponto Z na reta acima representa o número 3,8.",
+      "resposta": false,
+      "explicacao": "Falso. O ponto Z está apenas um espaço de 0,1 antes do 4, portanto representa 3,9."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q19",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 3,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 2.4,
+        "fim": 2.5,
+        "passo": 0.01,
+        "mostrar": [
+          2.4,
+          2.45,
+          2.5
+        ],
+        "pontos": [
+          {
+            "em": 2.42,
+            "nome": "P"
+          },
+          {
+            "em": 2.48,
+            "nome": "Q"
+          }
+        ]
+      },
+      "enunciado": "Qual é a diferença entre o ponto Q e o ponto P na reta numérica?",
+      "alternativas": [
+        "0,06",
+        "0,6",
+        "0,05",
+        "0,07"
+      ],
+      "porque": [
+        "0,6 é dez vezes maior que o correto; o passo aqui vale 0,01.",
+        "0,05 seria um espaço a menos entre P e Q.",
+        "0,07 conta um espaço a mais."
+      ],
+      "explicacao": "P = 2,42 e Q = 2,48; a diferença é 2,48 − 2,42 = 0,06.",
+      "dica": "Conte quantos espaços de 0,01 separam P de Q."
+    },
+    {
+      "id": "ma-saeb-d14-reta-q20",
+      "tipo": "multipla",
+      "habilidade": "EF05MA02",
+      "nivel": 3,
+      "figura": {
+        "tipo": "reta",
+        "inicio": 0,
+        "fim": 2,
+        "passo": 0.25,
+        "mostrar": [
+          0,
+          1,
+          2
+        ],
+        "pontos": [
+          {
+            "em": 0.5,
+            "nome": "A"
+          },
+          {
+            "em": 1.75,
+            "nome": "B"
+          }
+        ]
+      },
+      "enunciado": "Somando os valores de A e B na reta numérica, qual resultado encontramos?",
+      "alternativas": [
+        "2,25",
+        "2,5",
+        "2,0",
+        "1,75"
+      ],
+      "porque": [
+        "2,5 seria se A valesse 0,75 em vez de 0,5.",
+        "2,0 é o valor final da reta, não a soma de A e B.",
+        "1,75 é apenas o valor do ponto B, sem somar A."
+      ],
+      "explicacao": "A = 0,5 e B = 1,75; somando os dois: 0,5 + 1,75 = 2,25.",
+      "dica": "Descubra o valor de A e o de B antes de fazer a adição."
+    }
+  ]
+}
