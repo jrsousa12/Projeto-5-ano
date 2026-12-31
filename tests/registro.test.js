@@ -36,11 +36,11 @@ test('pendências: acha por número ou id; a 1ª é a próxima tarefa nos dois b
 });
 
 test('pendência de aprovação some sozinha quando os assuntos já estão aprovados', () => {
-  const lista = [{ id: 'ap', tipo: 'revisar', aprovar: ['lp-pronomes-retos', 'id-que-nao-existe'] }, ...fila];
+  const lista = [{ id: 'ap', tipo: 'revisar', aprovar: ['lp-saeb-d6-tema', 'id-que-nao-existe'] }, ...fila];
   const { lista: fica, resolvidas } = limparAprovadas(lista);
   assert.deepEqual(fica[0].aprovar, ['id-que-nao-existe']);
   assert.equal(resolvidas.length, 0);
-  const r2 = limparAprovadas([{ id: 'ap2', tipo: 'revisar', aprovar: ['lp-pronomes-retos'] }]);
+  const r2 = limparAprovadas([{ id: 'ap2', tipo: 'revisar', aprovar: ['lp-saeb-d6-tema'] }]);
   assert.equal(r2.lista.length, 0);
   assert.equal(r2.resolvidas.length, 1);
 });

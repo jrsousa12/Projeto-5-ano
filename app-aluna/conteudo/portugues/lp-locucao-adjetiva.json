@@ -391,6 +391,383 @@
         "Descubra qual adjetivo expressa a mesma ideia."
       ],
       "explicacao": "Achar o substantivo, identificar a expressão com preposição e buscar o adjetivo correspondente facilita a análise."
+    },
+    {
+      "id": "lp-locucao-adjetiva-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual expressão destacada entre aspas é uma locução adjetiva?",
+      "alternativas": [
+        "O produto 'de cabelo' ficou na estante.",
+        "A menina 'penteou' o cabelo cedo.",
+        "O cabelo 'comprido' voou no vento.",
+        "Ele saiu 'correndo' para o recreio."
+      ],
+      "porque": [
+        "'penteou' é um verbo (indica uma ação), não uma locução adjetiva.",
+        "'comprido' é um adjetivo simples (uma única palavra).",
+        "'correndo' é um verbo no gerúndio, indicando modo de sair."
+      ],
+      "explicacao": "A locução adjetiva é formada por preposição + substantivo ('de cabelo') e tem valor de adjetivo ('capilar').",
+      "dica": "Procure duas palavras (preposição + substantivo) que dão qualidade ao nome.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "A expressão 'batimentos de coração' pode ser substituída por 'batimentos ___'.",
+      "alternativas": [
+        "cardíacos",
+        "renais",
+        "hepáticos",
+        "nasais"
+      ],
+      "porque": [
+        "'renais' refere-se aos rins (de rim).",
+        "'hepáticos' refere-se ao fígado (de fígado).",
+        "'nasais' refere-se ao nariz (de nariz)."
+      ],
+      "explicacao": "O adjetivo ligado a 'de coração' é 'cardíaco', no plural 'cardíacos' para concordar com 'batimentos'.",
+      "dica": "Qual palavra vem de coração?",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q23",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "Os adjetivos 'bucal' e 'oral' correspondem ambos à locução adjetiva 'de boca'.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Tanto 'bucal' quanto 'oral' significam 'de boca' (ex.: higiene bucal, saúde oral).",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q24",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Na fazenda, a criação de abelhas é chamada de atividade ___.",
+      "alternativas": [
+        "apícola",
+        "equina",
+        "galinácea",
+        "bovina"
+      ],
+      "porque": [
+        "'equina' está ligada a cavalo.",
+        "'galinácea' está ligada a galinha.",
+        "'bovina' está ligada a boi."
+      ],
+      "explicacao": "O adjetivo correspondente a 'abelha' é 'apícola' (como em produtos apícolas).",
+      "dica": "Lembre do nome dado à criação de abelhas.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Qual adjetivo corresponde corretamente ao animal 'cavalo'?",
+      "alternativas": [
+        "equino",
+        "leonino",
+        "columbino",
+        "písceo"
+      ],
+      "porque": [
+        "'leonino' refere-se a leão.",
+        "'columbino' refere-se a pombo.",
+        "'písceo' refere-se a peixe."
+      ],
+      "explicacao": "Equino é o adjetivo ligado a 'cavalo' (ex.: ração equina, esporte equino).",
+      "dica": "Pense na palavra 'equitação', o esporte com cavalos.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q26",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "afirmacao": "O adjetivo 'umbilical' corresponde à locução adjetiva 'de garganta'.",
+      "resposta": false,
+      "explicacao": "Falso! 'umbilical' corresponde a 'de umbigo'. O adjetivo para 'de garganta' é 'gutural'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "Um rugido parecido com o 'de leão' é um rugido:",
+      "alternativas": [
+        "leonino",
+        "felino",
+        "canino",
+        "suíno"
+      ],
+      "porque": [
+        "'felino' refere-se a gato.",
+        "'canino' refere-se a cão.",
+        "'suíno' refere-se a porco."
+      ],
+      "explicacao": "O adjetivo próprio para 'de leão' trabalhado na folha é 'leonino'.",
+      "dica": "Repare na raiz 'leo-' da palavra 'leão'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q28",
+      "tipo": "lacuna",
+      "habilidade": "EF03LP09",
+      "nivel": 1,
+      "enunciado": "A ração feita especialmente para gatos é uma ração ___.",
+      "alternativas": [
+        "felina",
+        "canina",
+        "bovina",
+        "suína"
+      ],
+      "porque": [
+        "'canina' refere-se a cão.",
+        "'bovina' refere-se a boi.",
+        "'suína' refere-se a porco."
+      ],
+      "explicacao": "O adjetivo correspondente a 'de gato' é 'felino', no feminino 'felina' para concordar com 'ração'.",
+      "dica": "Qual adjetivo da folha corresponde a gato?",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q29",
+      "tipo": "ligar",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Ligue cada locução adjetiva ao seu adjetivo correspondente.",
+      "pares": [
+        [
+          "de fígado",
+          "hepático"
+        ],
+        [
+          "de rim",
+          "renal"
+        ],
+        [
+          "de umbigo",
+          "umbilical"
+        ],
+        [
+          "de garganta",
+          "gutural"
+        ]
+      ],
+      "explicacao": "Essas duplas aparecem em exames e textos de ciências e saúde.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q30",
+      "tipo": "multipla",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "enunciado": "Ao trocar 'vacinas de cão' por um adjetivo, qual forma mantém a concordância correta?",
+      "alternativas": [
+        "vacinas caninas",
+        "vacinas canino",
+        "vacina caninas",
+        "vacinas felinas"
+      ],
+      "porque": [
+        "'canino' está no masculino singular, e 'vacinas' é feminino plural.",
+        "'vacina caninas' mistura singular com plural.",
+        "'felinas' refere-se a gatos, e não a cães."
+      ],
+      "explicacao": "'vacinas' é feminino plural, então pede 'caninas'.",
+      "dica": "Combine gênero (feminino) e número (plural) entre as duas palavras.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q31",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Na expressão 'criação galinácea', o adjetivo 'galinácea' substitui qual locução adjetiva?",
+      "alternativas": [
+        "de galinha",
+        "de pombo",
+        "de abelha",
+        "de peixe"
+      ],
+      "porque": [
+        "Para pombo usamos 'columbino'.",
+        "Para abelha usamos 'apícola'.",
+        "Para peixe usamos 'písceo'."
+      ],
+      "explicacao": "'galináceo' e 'galinácea' significam 'de galinha'.",
+      "dica": "Veja o começo da palavra 'galinácea'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q32",
+      "tipo": "vf",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "afirmacao": "Na frase 'O médico pediu exames hepáticos', o adjetivo 'hepáticos' concorda com 'exames' no plural.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 'exames' é masculino plural e concorda perfeitamente com 'hepáticos'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q33",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Qual alternativa troca corretamente a locução adjetiva em 'Os problemas de boca diminuíram'?",
+      "alternativas": [
+        "Os problemas bucais diminuíram.",
+        "Os problemas capilares diminuíram.",
+        "Os problemas renais diminuíram.",
+        "Os problemas guturais diminuíram."
+      ],
+      "porque": [
+        "'capilares' significa 'de cabelo'.",
+        "'renais' significa 'de rim'.",
+        "'guturais' significa 'de garganta'."
+      ],
+      "explicacao": "'de boca' corresponde a 'bucal' (no plural, 'bucais') ou 'oral' (no plural, 'orais').",
+      "dica": "Procure o plural de 'bucal'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q34",
+      "tipo": "lacuna",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "enunciado": "O veterinário analisou as carnes ___ (de porco) e as carnes bovinas na fazenda.",
+      "alternativas": [
+        "suínas",
+        "suíno",
+        "equinas",
+        "caninas"
+      ],
+      "porque": [
+        "'suíno' está no masculino singular, e 'as carnes' é feminino plural.",
+        "'equinas' refere-se a cavalo, não a porco.",
+        "'caninas' refere-se a cão, não a porco."
+      ],
+      "explicacao": "'de porco' é 'suíno', que no feminino plural fica 'suínas' para concordar com 'as carnes'.",
+      "dica": "Combine com 'as carnes' (feminino plural).",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q35",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 2,
+      "enunciado": "Qual par relaciona corretamente uma parte do corpo ao seu adjetivo?",
+      "alternativas": [
+        "nariz → nasal",
+        "fígado → cardíaco",
+        "cabelo → renal",
+        "garganta → umbilical"
+      ],
+      "porque": [
+        "'cardíaco' é de coração, não de fígado.",
+        "'renal' é de rim, não de cabelo.",
+        "'umbilical' é de umbigo, não de garganta."
+      ],
+      "explicacao": "De nariz → nasal; de fígado → hepático; de cabelo → capilar; de garganta → gutural.",
+      "dica": "Confira cada par um por um com cuidado.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q36",
+      "tipo": "ordenar",
+      "habilidade": "EF04LP07",
+      "nivel": 2,
+      "enunciado": "Coloque as palavras em ordem para formar uma frase correta com adjetivo vindo de locução adjetiva.",
+      "itens": [
+        "A",
+        "higiene",
+        "oral",
+        "protege",
+        "os dentes."
+      ],
+      "explicacao": "Artigo + substantivo + adjetivo ('A higiene oral') formam um grupo nominal coerente.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q37",
+      "tipo": "multipla",
+      "habilidade": "EF03LP09",
+      "nivel": 3,
+      "enunciado": "Por que 'de boca' em 'doença de boca' é chamada de locução adjetiva?",
+      "alternativas": [
+        "Porque usa duas palavras (preposição + substantivo) com o mesmo sentido de um adjetivo",
+        "Porque indica uma ação praticada pela boca",
+        "Porque é formada por dois adjetivos iguais",
+        "Porque serve para substituir um pronome do caso reto"
+      ],
+      "porque": [
+        "Quem indica ação é o verbo ou a locução verbal.",
+        "Ela é formada por uma preposição ('de') e um substantivo ('boca').",
+        "Ela caracteriza um substantivo, não substitui um pronome."
+      ],
+      "explicacao": "Locução adjetiva é uma expressão com preposição + substantivo que funciona como um adjetivo.",
+      "dica": "Repare nas duas classes de palavras: 'de' + 'boca'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q38",
+      "tipo": "multipla",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "Qual alternativa reescreve corretamente 'os cuidados de cabelo e os sons de garganta' usando adjetivos no plural?",
+      "alternativas": [
+        "os cuidados capilares e os sons guturais",
+        "os cuidados capilar e os sons gutural",
+        "os cuidados cardíacos e os sons nasais",
+        "as cuidados capilares e as sons guturais"
+      ],
+      "porque": [
+        "Os adjetivos ficaram no singular, sem concordar com 'cuidados' e 'sons'.",
+        "'cardíacos' é de coração e 'nasais' é de nariz.",
+        "Os artigos ficaram no feminino ('as'), errando o gênero de 'cuidados' e 'sons'."
+      ],
+      "explicacao": "Plural de 'capilar' é 'capilares'; plural de 'gutural' é 'guturais'.",
+      "dica": "Adjetivos terminados em -r e -l formam plural em -res e -is.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q39",
+      "tipo": "vf",
+      "habilidade": "EF03LP09",
+      "nivel": 3,
+      "afirmacao": "A expressão 'espécies písceas' refere-se a espécies de pombos.",
+      "resposta": false,
+      "explicacao": "Falso! 'písceo/píscea' refere-se a peixes. Para pombos, o adjetivo correto é 'columbino/columbina'.",
+      "nova": true
+    },
+    {
+      "id": "lp-locucao-adjetiva-q40",
+      "tipo": "multipla",
+      "habilidade": "EF04LP07",
+      "nivel": 3,
+      "enunciado": "Qual frase está com todas as substituições e concordâncias corretas?",
+      "alternativas": [
+        "Os rebanhos bovinos e as criações equinas ficaram no campo.",
+        "Os rebanhos bovino e as criações equino ficaram no campo.",
+        "Os rebanhos felinos e as criações caninas produzem leite.",
+        "O rebanho bovinos e a criação equinas ficaram no campo."
+      ],
+      "porque": [
+        "Faltou passar os adjetivos para o plural.",
+        "'felinos' (gatos) e 'caninas' (cães) não formam rebanhos produtores de leite no sentido usual.",
+        "Misturou substantivos no singular com adjetivos no plural."
+      ],
+      "explicacao": "'Os rebanhos bovinos' (masculino plural) e 'as criações equinas' (feminino plural) estão corretos em sentido e concordância.",
+      "dica": "Confira o significado dos animais e o plural de cada grupo nominal.",
+      "nova": true
     }
   ]
 }

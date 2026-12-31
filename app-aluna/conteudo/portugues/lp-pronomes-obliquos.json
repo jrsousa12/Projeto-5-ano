@@ -400,6 +400,382 @@
         "Em seguida, entregou-a à coordenação da escola."
       ],
       "explicacao": "A história começa apresentando a chave, mostra a ação de pegar e termina com 'entregou-a' retomando a chave. Assim, a sequência fica clara."
+    },
+    {
+      "id": "lp-pronomes-obliquos-q21",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual palavra destacada entre aspas é um pronome oblíquo?",
+      "alternativas": [
+        "O cachorro 'me' esperou no portão.",
+        "'Eu' esperei o cachorro no portão.",
+        "'Ele' latiu bem alto ontem.",
+        "'Nós' passeamos no parque."
+      ],
+      "porque": [
+        "'Eu' é pronome pessoal do caso reto (faz a ação).",
+        "'Ele' é pronome pessoal do caso reto.",
+        "'Nós' é pronome pessoal do caso reto."
+      ],
+      "explicacao": "'me' é um pronome oblíquo átono que indica quem recebe a ação de esperar.",
+      "dica": "Lembre que os oblíquos incluem: me, te, se, o, a, os, as, lhe, nos, vos.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q22",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Complete a frase com o pronome oblíquo adequado: 'Pedro ganhou um livro novo e leu-___ no fim de semana.'",
+      "alternativas": [
+        "o",
+        "a",
+        "os",
+        "as"
+      ],
+      "porque": [
+        "'a' é feminino, mas 'livro' é masculino.",
+        "'os' está no plural, mas é só um livro.",
+        "'as' é feminino plural."
+      ],
+      "explicacao": "Como 'um livro' é masculino singular, o pronome oblíquo correto é 'o' ('leu-o').",
+      "dica": "Veja o gênero e o número da palavra 'livro'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q23",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'A avó nos contou uma história antiga', a palavra 'nos' se refere a 'nós' (quem ouve a história).",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 'nos' é o pronome oblíquo correspondente à 1ª pessoa do plural (a nós).",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q24",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Minha tia trouxe flores do jardim e colocou-___ dentro do vaso.",
+      "alternativas": [
+        "as",
+        "os",
+        "a",
+        "o"
+      ],
+      "porque": [
+        "'os' é masculino, mas 'flores' é feminino.",
+        "'a' está no singular, e 'flores' está no plural.",
+        "'o' é masculino singular."
+      ],
+      "explicacao": "'flores' é feminino plural, então retomamos com 'as' ('colocou-as').",
+      "dica": "Confira se 'flores' é masculino ou feminino e se está no plural.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q25",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
+      "enunciado": "Leia: 'Clara escreveu uma carta e entregou-a à diretora.' O pronome 'a' substitui:",
+      "alternativas": [
+        "uma carta",
+        "Clara",
+        "a diretora",
+        "a escola"
+      ],
+      "porque": [
+        "Clara é quem realizou a ação de escrever e entregar.",
+        "A diretora foi quem recebeu a carta.",
+        "A escola não aparece na frase."
+      ],
+      "explicacao": "Clara entregou o quê? Uma carta. O pronome 'a' retoma 'uma carta'.",
+      "dica": "Pergunte ao verbo: entregou o quê?",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q26",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Meu primo convidou eu para a festa', o uso de 'eu' está correto na escrita formal.",
+      "resposta": false,
+      "explicacao": "Falso! Depois de verbo recebendo a ação, devemos usar o pronome oblíquo 'me': 'Meu primo me convidou para a festa'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q27",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual pronome oblíquo combina com 'tu' (2ª pessoa do singular) na frase 'Eu ___ vi ontem na praça!'?",
+      "alternativas": [
+        "te",
+        "me",
+        "lhe",
+        "nos"
+      ],
+      "porque": [
+        "'me' se refere a quem fala (eu).",
+        "'lhe' se refere à 3ª pessoa (ele/ela) ou a 'você' em alguns usos.",
+        "'nos' se refere à 1ª pessoa do plural (nós)."
+      ],
+      "explicacao": "'te' é o pronome oblíquo da 2ª pessoa do singular ('tu').",
+      "dica": "Pense no par da 2ª pessoa: tu / te.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q28",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Os alunos compraram os ingressos e guardaram-___ na bolsa.",
+      "alternativas": [
+        "os",
+        "o",
+        "as",
+        "nos"
+      ],
+      "porque": [
+        "'o' está no singular, e 'ingressos' está no plural.",
+        "'as' é feminino, e 'ingressos' é masculino.",
+        "'nos' significa 'a nós', e não 'os ingressos'."
+      ],
+      "explicacao": "'os ingressos' é masculino plural, retomado pelo pronome oblíquo 'os'.",
+      "dica": "Observe 'os ingressos': masculino plural.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q29",
+      "tipo": "ligar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Ligue cada pronome do caso reto ao pronome oblíquo correspondente.",
+      "pares": [
+        [
+          "eu",
+          "me"
+        ],
+        [
+          "tu",
+          "te"
+        ],
+        [
+          "nós",
+          "nos"
+        ],
+        [
+          "vós",
+          "vos"
+        ]
+      ],
+      "explicacao": "Cada pessoa gramatical tem pronomes retos e oblíquos correspondentes.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q30",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Em 'A professora disse a verdade aos alunos e explicou-lhes o motivo', o pronome 'lhes' significa:",
+      "alternativas": [
+        "aos alunos",
+        "a verdade",
+        "a professora",
+        "o motivo"
+      ],
+      "porque": [
+        "'a verdade' é o que foi dito, não para quem foi explicado.",
+        "'a professora' é quem explicou.",
+        "'o motivo' já aparece logo depois do pronome."
+      ],
+      "explicacao": "'lhes' indica 'a eles / para eles', ou seja, aos alunos.",
+      "dica": "Pergunte: explicou o motivo para quem?",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q31",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Como fica a frase 'Vou comprar a mochila' trocando 'a mochila' por pronome oblíquo junto ao verbo 'comprar'?",
+      "alternativas": [
+        "Vou comprá-la.",
+        "Vou comprar-a.",
+        "Vou comprá-lo.",
+        "Vou comprá-na."
+      ],
+      "porque": [
+        "Quando o verbo termina em R, S ou Z, cortamos essa letra e usamos -lo/-la.",
+        "'-lo' é masculino, mas 'mochila' é feminino.",
+        "'-na' é usado quando o verbo termina em som nasal (ex.: compram-na)."
+      ],
+      "explicacao": "Cortando o 'r' de 'comprar' e colocando acento agudo no 'a', temos 'comprá-la'.",
+      "dica": "Verbo terminado em R perde o R antes de o/a e ganha L.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q32",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Os amigos trouxeram o bolo e comeram-no depressa', a forma 'no' é usada porque o verbo 'comeram' termina em som nasal.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Após verbos terminados em -m, -ão ou -õe (som nasal), os pronomes o/a/os/as viram no/na/nos/nas.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q33",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Qual alternativa reescreve 'Eu encontrei as chaves e levei as chaves para casa' evitando repetição?",
+      "alternativas": [
+        "Eu encontrei as chaves e levei-as para casa.",
+        "Eu encontrei as chaves e levei-os para casa.",
+        "Eu encontrei as chaves e levei-a para casa.",
+        "Eu encontrei as chaves e levei-lhe para casa."
+      ],
+      "porque": [
+        "'-os' é masculino, e 'chaves' é feminino.",
+        "'-a' está no singular, e 'chaves' está no plural.",
+        "'-lhe' significa 'a ela/ele', não serve para retomar 'as chaves' como objeto direto."
+      ],
+      "explicacao": "Para retomar 'as chaves' (feminino plural), usamos 'levei-as'.",
+      "dica": "Confira gênero e plural de 'as chaves'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q34",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Você precisa entregar este recado para ___ antes de ir embora.",
+      "alternativas": [
+        "mim",
+        "eu",
+        "me",
+        "se"
+      ],
+      "porque": [
+        "'eu' é pronome reto e não se usa logo depois de 'para' sem verbo (como 'para eu fazer').",
+        "'me' não é usado depois de preposição como 'para'.",
+        "'se' indica 3ª pessoa, e não a 1ª pessoa ('mim')."
+      ],
+      "explicacao": "Depois da preposição 'para' sem verbo seguinte, usamos o pronome oblíquo tônico 'mim'.",
+      "dica": "Há um verbo logo depois da lacuna? Não! Então use o pronome oblíquo tônico.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q35",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Qual frase está escrita de acordo com o uso padrão de 'para eu' e 'para mim'?",
+      "alternativas": [
+        "A tia trouxe um livro para eu ler.",
+        "A tia trouxe um livro para mim ler.",
+        "Esse presente aqui é para eu.",
+        "Entregue a carta para eu logo."
+      ],
+      "porque": [
+        "Antes de um verbo no infinitivo ('ler'), usamos 'para eu', pois 'eu' faz a ação.",
+        "Sem verbo depois, o correto é 'para mim'.",
+        "Sem verbo de ação depois, o correto é 'para mim'."
+      ],
+      "explicacao": "Usamos 'para eu' quando existe um verbo de ação logo depois ('para eu ler'); sem verbo, usamos 'para mim'.",
+      "dica": "Pergunte: quem vai ler? Eu!",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q36",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Coloque as ações em ordem para formar um pequeno texto coeso com pronome oblíquo.",
+      "itens": [
+        "Laura encontrou um caderno esquecido no banco do pátio.",
+        "Ela abriu-o devagar para procurar o nome da dona.",
+        "Ao ver o nome de Beatriz, guardou-o na mochila com cuidado.",
+        "No dia seguinte, devolveu-o à colega com um sorriso."
+      ],
+      "explicacao": "Primeiro apresentamos 'um caderno'; depois o pronome 'o' retoma o caderno nas ações seguintes.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q37",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Leia: 'As crianças colheram as maçãs maduras e puseram-nas na cesta.' Por que aparece 'nas' e não 'as'?",
+      "alternativas": [
+        "Porque o verbo 'puseram' termina em som nasal ('-m')",
+        "Porque 'cesta' está no singular",
+        "Porque 'maçãs' é um substantivo masculino",
+        "Porque 'nas' substitui 'as crianças'"
+      ],
+      "porque": [
+        "O pronome retoma 'as maçãs', e não 'cesta'.",
+        "'maçãs' é feminino plural.",
+        "'nas' retoma o que foi colocado na cesta (as maçãs)."
+      ],
+      "explicacao": "Verbos terminados em som nasal (como 'puseram') transformam o/a/os/as em no/na/nos/nas.",
+      "dica": "Observe a última letra do verbo 'puseram'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q38",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Em 'Ele vai defender os amigos', ao substituir 'os amigos' por pronome oblíquo junto a 'defender', obtemos:",
+      "alternativas": [
+        "Ele vai defendê-los.",
+        "Ele vai defender-os.",
+        "Ele vai defendê-nos.",
+        "Ele vai defender-lhes."
+      ],
+      "porque": [
+        "Depois de verbo terminado em R, cortamos o R e usamos -los.",
+        "'-nos' significa 'a nós' ou vem após verbo com som nasal, não após 'defender'.",
+        "'defender' pede objeto direto (-los), não '-lhes'."
+      ],
+      "explicacao": "Cortando o 'r' de 'defender' e colocando acento circunflexo no 'e', forma-se 'defendê-los'.",
+      "dica": "Atenção à terminação em R do verbo 'defender'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q39",
+      "tipo": "vf",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "afirmacao": "Na frase 'Bia achou a borracha perdida e devolveu-a para o dono', o pronome 'a' retoma 'Bia'.",
+      "resposta": false,
+      "explicacao": "Falso! Bia é quem devolveu. O pronome 'a' retoma 'a borracha perdida', que foi o objeto devolvido.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-obliquos-q40",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Leia: 'Mateus e Carla prepararam os cartazes. Na hora da feira, penduraram-nos no corredor.' O pronome 'nos' nessa frase significa:",
+      "alternativas": [
+        "os cartazes",
+        "a nós mesmos",
+        "Mateus e Carla",
+        "no corredor"
+      ],
+      "porque": [
+        "Embora 'nos' também possa significar 'a nós', aqui ele vem depois de verbo terminado em -m ('penduraram') retomando 'os cartazes'.",
+        "Mateus e Carla são quem pendurou os cartazes.",
+        "'no corredor' já está escrito logo após o pronome."
+      ],
+      "explicacao": "Após verbo terminado em -m ('penduraram'), o pronome 'os' vira 'nos' e retoma 'os cartazes'.",
+      "dica": "Pergunte: penduraram o quê no corredor?",
+      "nova": true
     }
   ]
 }

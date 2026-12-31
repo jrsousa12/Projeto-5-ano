@@ -415,6 +415,382 @@
         "Vós é com quem se fala, não quem fala."
       ],
       "explicacao": "Quando o grupo inclui quem fala (eu), o pronome é nós."
+    },
+    {
+      "id": "lp-pronomes-retos-q21",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Qual pronome pessoal do caso reto substitui corretamente 'Lucas e Gabriel' na frase 'Lucas e Gabriel jogam xadrez no recreio'?",
+      "alternativas": [
+        "Eles",
+        "Elas",
+        "Nós",
+        "Ele"
+      ],
+      "porque": [
+        "Elas é usado para o feminino plural, e Lucas e Gabriel são dois meninos.",
+        "Nós só seria usado se quem fala estivesse incluído no grupo.",
+        "Ele está no singular, mas o grupo tem duas pessoas."
+      ],
+      "explicacao": "Para substituir dois meninos no plural (3ª pessoa), usamos o pronome 'Eles'.",
+      "dica": "Veja quantas pessoas são e se quem fala faz parte do grupo.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q22",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Na frase 'Tu estudas com muita atenção para a prova', o pronome 'Tu' indica:",
+      "alternativas": [
+        "A pessoa com quem se fala (2ª do singular)",
+        "A pessoa que está falando (1ª do singular)",
+        "A pessoa de quem se fala (3ª do singular)",
+        "Várias pessoas juntas (2ª do plural)"
+      ],
+      "porque": [
+        "A 1ª pessoa do singular (quem fala) é representada por 'eu'.",
+        "A 3ª pessoa do singular (de quem se fala) é 'ele' ou 'ela'.",
+        "A 2ª pessoa do plural é 'vós', e 'tu' está no singular."
+      ],
+      "explicacao": "O pronome 'tu' representa a 2ª pessoa do singular, ou seja, quem ouve a fala.",
+      "dica": "Lembre a ordem: 1ª (eu), 2ª (tu), 3ª (ele/ela).",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q23",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Minha mãe e minhas tias prepararam um bolo; elas cozinharam juntas', o pronome 'elas' está na 3ª pessoa do plural.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 'Elas' indica mais de uma pessoa do feminino de quem se fala (3ª pessoa do plural).",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q24",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "A professora avisou a turma: '___ vou corrigir os cadernos amanhã cedo.'",
+      "alternativas": [
+        "Eu",
+        "Tu",
+        "Ele",
+        "Nós"
+      ],
+      "porque": [
+        "Tu não combina com a forma verbal 'vou'.",
+        "Ele pede o verbo 'vai', e não 'vou'.",
+        "Nós pede o verbo 'vamos', e não 'vou'."
+      ],
+      "explicacao": "O verbo 'vou' concorda com a 1ª pessoa do singular: 'Eu'.",
+      "dica": "Observe quem está falando e qual pronome combina com 'vou'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q25",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 1,
+      "enunciado": "Leia: 'As borboletas voaram pelo jardim. Elas pousaram nas flores amarelas.' Qual palavra 'Elas' substitui?",
+      "alternativas": [
+        "As borboletas",
+        "As flores amarelas",
+        "O jardim",
+        "A menina"
+      ],
+      "porque": [
+        "As flores amarelas recebem a ação depois, não são quem pousou.",
+        "O jardim é masculino singular e não combina com 'Elas'.",
+        "A menina nem aparece na frase lida."
+      ],
+      "explicacao": "O pronome 'Elas' retoma 'As borboletas', evitando repetir esse nome na segunda frase.",
+      "dica": "Pergunte: quem pousou nas flores amarelas?",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q26",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Eu e você combinamos de estudar', podemos trocar 'Eu e você' por 'eles'.",
+      "resposta": false,
+      "explicacao": "Falso! Quando 'eu' faço parte do grupo, o pronome correto é 'nós' (1ª pessoa do plural), e não 'eles'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q27",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Em qual alternativa a palavra destacada entre aspas é um pronome pessoal do caso reto?",
+      "alternativas": [
+        "'Nós' ensaiamos a música para a festa.",
+        "O caderno 'meu' ficou na mochila.",
+        "A professora chamou 'me' perto da mesa.",
+        "Comprei 'esta' borracha ontem."
+      ],
+      "porque": [
+        "'Meu' é um pronome possessivo, que indica posse.",
+        "'Me' é um pronome oblíquo, que não faz o papel de sujeito.",
+        "'Esta' é um pronome demonstrativo, que aponta a posição."
+      ],
+      "explicacao": "'Nós' é pronome pessoal do caso reto e pratica a ação de ensaiar.",
+      "dica": "Procure o pronome que faz a ação da frase.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q28",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP14",
+      "nivel": 1,
+      "enunciado": "Os cachorrinhos dormiram o dia inteiro. Agora ___ estão cheios de energia!",
+      "alternativas": [
+        "eles",
+        "ele",
+        "nós",
+        "elas"
+      ],
+      "porque": [
+        "ele está no singular e não combina com 'cachorrinhos' e 'estão'.",
+        "nós incluiria quem está falando na frase.",
+        "elas é feminino, e 'cachorrinhos' está no masculino."
+      ],
+      "explicacao": "'eles' concorda em gênero (masculino) e número (plural) com 'cachorrinhos'.",
+      "dica": "Veja se 'cachorrinhos' é masculino ou feminino e se está no plural.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q29",
+      "tipo": "ligar",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Ligue cada expressão ao pronome do caso reto que pode substituí-la.",
+      "pares": [
+        [
+          "Eu e meu irmão",
+          "nós"
+        ],
+        [
+          "O médico do posto",
+          "ele"
+        ],
+        [
+          "As alunas da sala",
+          "elas"
+        ],
+        [
+          "Você e sua prima (em uso formal)",
+          "vós"
+        ]
+      ],
+      "explicacao": "O pronome deve concordar com quem faz parte da fala, com o gênero e com o plural.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q30",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Leia: 'Daniel ganhou uma bicicleta nova. Ele pedalou até a praça, onde encontrou Ana e Paula. Elas também levaram patins.' Os pronomes 'Ele' e 'Elas' retomam, nessa ordem:",
+      "alternativas": [
+        "Daniel / Ana e Paula",
+        "Uma bicicleta / Ana e Paula",
+        "Daniel / a praça",
+        "Ana e Paula / Daniel"
+      ],
+      "porque": [
+        "'Uma bicicleta' é feminino e não combina com 'Ele'.",
+        "'A praça' está no singular e não combina com 'Elas'.",
+        "A ordem está invertida em relação ao texto."
+      ],
+      "explicacao": "'Ele' retoma Daniel (masculino singular) e 'Elas' retoma Ana e Paula (feminino plural).",
+      "dica": "Leia cada frase e confira quem realiza cada ação.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q31",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Qual opção reescreve a frase 'A diretora e as professoras organizaram a biblioteca' trocando o sujeito pelo pronome correto?",
+      "alternativas": [
+        "Elas organizaram a biblioteca.",
+        "Eles organizaram a biblioteca.",
+        "Ela organizaram a biblioteca.",
+        "Nós organizaram a biblioteca."
+      ],
+      "porque": [
+        "'Eles' é masculino, mas 'a diretora e as professoras' são todas mulheres.",
+        "'Ela' está no singular e não combina com 'organizaram'.",
+        "'Nós' exigiria o verbo 'organizamos', e não 'organizaram'."
+      ],
+      "explicacao": "Como o grupo é todo feminino no plural, substituímos por 'Elas'.",
+      "dica": "Confira gênero, número e concordância com 'organizaram'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q32",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Os livros de ciências sumiram; eles estavam na estante de baixo', o pronome 'eles' pode ser usado mesmo para objetos (coisas).",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Os pronomes 'ele', 'ela', 'eles' e 'elas' também substituem nomes de objetos, animais e lugares.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q33",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Em qual frase o pronome está em desacordo com o verbo?",
+      "alternativas": [
+        "Nós vai ao cinema sábado à tarde.",
+        "Eu vou ler o livro antes de dormir.",
+        "Eles foram brincar no campo.",
+        "Ela cantou na apresentação da escola."
+      ],
+      "porque": [
+        "'Eu vou' está em concordância perfeita na 1ª pessoa do singular.",
+        "'Eles foram' concorda na 3ª pessoa do plural.",
+        "'Ela cantou' concorda na 3ª pessoa do singular."
+      ],
+      "explicacao": "Com 'nós', o verbo correto é 'vamos' ('Nós vamos ao cinema'), e não 'vai'.",
+      "dica": "Leia cada frase em voz alta e repare na combinação pronome + verbo.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q34",
+      "tipo": "lacuna",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "O menino abriu a gaiola para o passarinho, mas ___ ficou com medo de voar.",
+      "alternativas": [
+        "ele",
+        "eles",
+        "eu",
+        "nós"
+      ],
+      "porque": [
+        "eles está no plural, mas o texto fala de um único passarinho.",
+        "eu seria a 1ª pessoa, mudando quem conta a história.",
+        "nós está no plural e inclui o narrador."
+      ],
+      "explicacao": "'ele' (3ª pessoa do singular) retoma um ser masculino singular citado antes.",
+      "dica": "Procure o pronome no singular que combina com 'ficou'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q35",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 2,
+      "enunciado": "Qual opção evita melhor a repetição em: 'A coruja voou alto. A coruja enxergou o rato. A coruja desceu devagar.'?",
+      "alternativas": [
+        "A coruja voou alto. Ela enxergou o rato e desceu devagar.",
+        "A coruja voou alto. Ele enxergou o rato e desceu devagar.",
+        "A coruja voou alto. Elas enxergaram o rato e desceram devagar.",
+        "A coruja voou alto. Nós enxergamos o rato e descemos devagar."
+      ],
+      "porque": [
+        "'Ele' não combina com 'coruja', que é um substantivo feminino.",
+        "'Elas' está no plural, mas só há uma coruja.",
+        "'Nós' muda a história para a 1ª pessoa do plural."
+      ],
+      "explicacao": "Usar 'Ela' retoma 'a coruja' e evita repetir o mesmo nome três vezes.",
+      "dica": "Escolha o pronome feminino singular para substituir 'a coruja'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q36",
+      "tipo": "ordenar",
+      "habilidade": "EF35LP14",
+      "nivel": 2,
+      "enunciado": "Coloque as frases em ordem para formar um parágrafo claro em que o pronome retoma o nome citado antes.",
+      "itens": [
+        "Helena e Sofia decidiram montar uma horta na escola.",
+        "Primeiro, elas prepararam a terra com bastante cuidado.",
+        "Depois, elas plantaram sementes de alface e cenoura.",
+        "Por fim, regaram tudo e combinaram de cuidar todos os dias."
+      ],
+      "explicacao": "O nome completo ('Helena e Sofia') vem primeiro; depois o pronome 'elas' mantém o texto fluido.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q37",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Leia: 'O avô contou histórias para Camila e Tiago. Eles adoraram ouvir.' Nesse trecho, a palavra 'Eles' retoma 'Camila e Tiago' porque:",
+      "alternativas": [
+        "Na língua portuguesa, um grupo com feminino e masculino usa 'eles'",
+        "Tiago é o nome escrito mais longe do verbo",
+        "Camila não gostou das histórias do avô",
+        "O pronome 'elas' não existe no plural"
+      ],
+      "porque": [
+        "A regra não depende de qual nome está mais longe.",
+        "O texto diz que ambos adoraram ouvir as histórias.",
+        "O pronome 'elas' existe normalmente para grupos femininos."
+      ],
+      "explicacao": "Quando um grupo mistura pessoas do masculino e do feminino, o pronome de 3ª pessoa do plural é 'eles'.",
+      "dica": "Lembre como nos referimos a um casal ou grupo misto no plural.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q38",
+      "tipo": "multipla",
+      "habilidade": "EF35LP06",
+      "nivel": 3,
+      "enunciado": "Leia: 'A chuva chegou forte. Os meninos correram para dentro da varanda. Ela molhou o quintal inteiro.' O texto ficou confuso porque:",
+      "alternativas": [
+        "O pronome 'Ela' ficou muito longe de 'A chuva', dificultando a leitura",
+        "O pronome 'Ela' não pode retomar 'A chuva'",
+        "Faltou trocar 'Os meninos' por 'tu'",
+        "Deveria ser usado 'Eles' para se referir à chuva"
+      ],
+      "porque": [
+        "'Ela' pode sim retomar 'A chuva', que é feminino singular.",
+        "'Tu' é singular e não combina com 'Os meninos'.",
+        "'Eles' é masculino plural e não combina com 'A chuva'."
+      ],
+      "explicacao": "Para garantir clareza, o pronome deve ficar próximo do nome que ele substitui ou a frase deve ser reorganizada.",
+      "dica": "Veja se 'A chuva' está perto ou longe da palavra 'Ela'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q39",
+      "tipo": "vf",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "afirmacao": "Na frase 'Eu, Ana e Pedro vamos à biblioteca', o pronome que substitui o grupo inteiro está na 3ª pessoa do plural ('eles').",
+      "resposta": false,
+      "explicacao": "Falso! Como 'eu' faço parte do grupo, o pronome correto é 'nós' (1ª pessoa do plural), e não 'eles'.",
+      "nova": true
+    },
+    {
+      "id": "lp-pronomes-retos-q40",
+      "tipo": "multipla",
+      "habilidade": "EF35LP14",
+      "nivel": 3,
+      "enunciado": "Em qual alternativa o pronome do caso reto foi usado como sujeito da segunda oração?",
+      "alternativas": [
+        "Carla acordou cedo e ela mesma fez o café.",
+        "Vi Carla na esquina e chamei-a para conversar.",
+        "A professora entregou o prêmio para mim ontem.",
+        "O cachorro abanou o rabo ao vê-lo chegar."
+      ],
+      "porque": [
+        "'chamei-a' usa o pronome oblíquo 'a', que recebe a ação.",
+        "'para mim' usa o pronome oblíquo 'mim', e não um pronome do caso reto.",
+        "'vê-lo' usa o pronome oblíquo 'lo'."
+      ],
+      "explicacao": "'ela' é pronome pessoal do caso reto e pratica a ação de fazer o café.",
+      "dica": "Os pronomes do caso reto são: eu, tu, ele/ela, nós, vós, eles/elas.",
+      "nova": true
     }
   ]
 }

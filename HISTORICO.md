@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: a9e6206 -->
+<!-- ultimo-commit: 64333cd -->
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -73,6 +73,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `c9e43ce` Aprova os 13 assuntos do Saeb que faltavam, com 3 ajustes da revisão
 - 🔧 Regra do dono: todo script ou roteiro novo vira orientação ao Gemini (criado GEMINI.md)
 - 📦 `a9e6206` Prepara o pedido ao Gemini de mais questões de Português (9 assuntos, 5 pacotes)
+- 📦 `64333cd` Cria o GEMINI.md e a regra de orientar o Gemini sobre cada script ou roteiro novo
+- ✅ Resolvido: Dono: pedir ao Gemini os 5 pacotes de +20 questões de Português (roteiros/fila-gemini.md) e enviar as respostas aqui — 5 pacotes do Gemini importados: 180 questões novas de Português em 9 assuntos (escondidas até aprovar); 5 ajustes feitos
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

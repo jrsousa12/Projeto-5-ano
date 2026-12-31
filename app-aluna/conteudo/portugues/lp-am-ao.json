@@ -390,6 +390,381 @@
         "As meninas pintarão o painel amanhã."
       ],
       "explicacao": "Primeiro vem 'pintaram' (-am, passado), depois 'pintam' (presente) e por fim 'pintarão' (-ão, futuro), seguindo a linha do tempo."
+    },
+    {
+      "id": "lp-am-ao-q21",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Qual forma completa corretamente a frase: 'Ontem à noite, as estrelas ___ forte no céu.'?",
+      "alternativas": [
+        "brilharam",
+        "brilharão",
+        "brilham",
+        "brilhavam muito ontem"
+      ],
+      "porque": [
+        "'brilharão' termina em -ão e indica futuro, não combina com 'Ontem à noite'.",
+        "'brilham' indica presente, mas 'Ontem à noite' aponta para o passado.",
+        "A frase ficaria repetindo a palavra 'ontem'."
+      ],
+      "explicacao": "Com a pista de passado 'Ontem à noite', o verbo termina em -am: 'brilharam'.",
+      "dica": "Olhe a expressão 'Ontem à noite': passado ou futuro?",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q22",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "enunciado": "Na frase 'Na próxima sexta-feira, as turmas visitarão o museu.', o verbo 'visitarão' indica:",
+      "alternativas": [
+        "Futuro",
+        "Passado",
+        "Presente",
+        "Uma ordem"
+      ],
+      "porque": [
+        "O passado usa a terminação -am ('visitaram').",
+        "O presente seria 'visitam'.",
+        "Não é uma ordem; é um fato que vai acontecer."
+      ],
+      "explicacao": "A terminação -ão e a expressão 'Na próxima sexta-feira' indicam tempo futuro.",
+      "dica": "Repare na terminação -ão do verbo.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q23",
+      "tipo": "vf",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Semana passada, meus primos viajaram para a praia', o verbo 'viajaram' está escrito corretamente com -am.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! 'Semana passada' indica passado, por isso o verbo termina em -am.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q24",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "No mês que vem, os atletas da escola ___ na final do campeonato.",
+      "alternativas": [
+        "jogarão",
+        "jogaram",
+        "jogam",
+        "joga"
+      ],
+      "porque": [
+        "'jogaram' indica passado, mas 'No mês que vem' aponta para o futuro.",
+        "'jogam' indica presente.",
+        "'joga' está no singular e não concorda com 'os atletas'."
+      ],
+      "explicacao": "'No mês que vem' indica futuro, então usamos -ão: 'jogarão'.",
+      "dica": "Essa ação já aconteceu ou ainda vai acontecer?",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q25",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Qual destas frases apresenta um verbo no PASSADO?",
+      "alternativas": [
+        "As meninas colheram mangas no quintal.",
+        "As meninas colherão mangas no domingo.",
+        "As meninas estão colhendo mangas agora.",
+        "As meninas vão colher mangas mais tarde."
+      ],
+      "porque": [
+        "'colherão' (com -ão) indica futuro.",
+        "'estão colhendo agora' indica presente.",
+        "'vão colher mais tarde' indica futuro."
+      ],
+      "explicacao": "'colheram' termina em -am, marcando uma ação já realizada no passado.",
+      "dica": "Procure o verbo terminado em -am.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q26",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 1,
+      "afirmacao": "Na frase 'Ano passado, as alunas lerão cinco livros na biblioteca', o verbo está no tempo certo.",
+      "resposta": false,
+      "explicacao": "Falso! 'Ano passado' indica passado, então o verbo deveria terminar em -am: 'leram'.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q27",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Qual alternativa completa a frase 'Elas ___ a porta sem fazer barulho.' indicando que a ação já aconteceu?",
+      "alternativas": [
+        "fecharam",
+        "fecharão",
+        "fecham",
+        "fecha"
+      ],
+      "porque": [
+        "'fecharão' indica futuro (ainda vão fechar).",
+        "'fecham' indica presente.",
+        "'fecha' está no singular, não combina com 'Elas'."
+      ],
+      "explicacao": "Para indicar que já aconteceu (passado), usamos -am: 'fecharam'.",
+      "dica": "Pergunte-se: isso já aconteceu ou ainda vai acontecer?",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q28",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP01",
+      "nivel": 1,
+      "enunciado": "Amanhã cedo, os professores ___ os cartazes novos na parede.",
+      "alternativas": [
+        "colarão",
+        "colaram",
+        "colam",
+        "colou"
+      ],
+      "porque": [
+        "'colaram' indica passado, não combina com 'Amanhã cedo'.",
+        "'colam' indica presente.",
+        "'colou' está no singular e no passado."
+      ],
+      "explicacao": "Com 'Amanhã cedo' (futuro), o verbo termina em -ão: 'colarão'.",
+      "dica": "Atenção à pista de tempo 'Amanhã cedo'.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q29",
+      "tipo": "ligar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Ligue cada verbo à expressão de tempo que combina corretamente com ele.",
+      "pares": [
+        [
+          "estudaram",
+          "na sexta-feira passada"
+        ],
+        [
+          "apresentarão",
+          "na próxima semana"
+        ],
+        [
+          "voam",
+          "todas as noites"
+        ],
+        [
+          "chegou",
+          "há poucos minutos"
+        ]
+      ],
+      "explicacao": "Verbos terminados em -am indicam passado; verbos terminados em -ão indicam futuro.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q30",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "Qual par de palavras preenche corretamente: 'Há dois dias os gatos ___ o muro; amanhã eles ___ novamente.'?",
+      "alternativas": [
+        "pularam / pularão",
+        "pularão / pularam",
+        "pularam / pularam",
+        "pularão / pularão"
+      ],
+      "porque": [
+        "Inverteu passado e futuro.",
+        "Usou passado nos dois espaços, ignorando 'amanhã'.",
+        "Usou futuro nos dois espaços, ignorando 'Há dois dias'."
+      ],
+      "explicacao": "'Há dois dias' pede passado ('pularam'); 'amanhã' pede futuro ('pularão').",
+      "dica": "Confira a pista de tempo antes de cada lacuna.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q31",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "Leia: 'Quando vocês saíram, elas ainda ___ arrumando a sala.' Qual opção completa corretamente no passado?",
+      "alternativas": [
+        "estavam",
+        "estarão",
+        "estão",
+        "estava"
+      ],
+      "porque": [
+        "'estarão' indica futuro e não combina com 'saíram'.",
+        "'estão' indica presente.",
+        "'estava' está no singular, não concorda com 'elas'."
+      ],
+      "explicacao": "Como 'saíram' está no passado e 'elas' está no plural, usamos 'estavam' (-am).",
+      "dica": "Observe o tempo do verbo 'saíram'.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q32",
+      "tipo": "vf",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "afirmacao": "Na frase 'Os alunos que concluírem a leitura ganharão um adesivo', o verbo 'ganharão' está certo porque indica algo que vai acontecer depois.",
+      "resposta": true,
+      "explicacao": "Verdadeiro! Primeiro eles concluem a leitura; depois, no futuro, ganharão um adesivo (-ão).",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q33",
+      "tipo": "multipla",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Em qual alternativa a palavra terminada em -am está no PRESENTE (e não no passado)?",
+      "alternativas": [
+        "As corujas voam em silêncio toda noite.",
+        "As corujas voaram sobre a árvore ontem.",
+        "As corujas voarão até o lago amanhã.",
+        "As corujas voltaram para o ninho cedo."
+      ],
+      "porque": [
+        "'voaram' está no passado.",
+        "'voarão' está no futuro.",
+        "'voltaram' está no passado."
+      ],
+      "explicacao": "No presente, alguns verbos também terminam em -am (como 'voam', 'falam', 'cantam').",
+      "dica": "Procure a frase que fala de um hábito que acontece 'toda noite'.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q34",
+      "tipo": "lacuna",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "No sábado passado, Júlia e Marina ___ um bolo de chocolate delicioso.",
+      "alternativas": [
+        "fizeram",
+        "farão",
+        "fazem",
+        "fizerão"
+      ],
+      "porque": [
+        "'farão' indica futuro, não combina com 'No sábado passado'.",
+        "'fazem' indica presente.",
+        "'fizerão' não existe na língua portuguesa."
+      ],
+      "explicacao": "No passado, o verbo 'fazer' com 'Júlia e Marina' fica 'fizeram' (com -am).",
+      "dica": "A frase fala do sábado passado. Qual forma mostra o que já aconteceu?",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q35",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 2,
+      "enunciado": "Qual palavra de tempo abaixo combina com verbos escritos no futuro (-ão)?",
+      "alternativas": [
+        "Na próxima semana",
+        "Anteontem",
+        "No ano passado",
+        "Há três dias"
+      ],
+      "porque": [
+        "'Anteontem' indica passado.",
+        "'No ano passado' indica passado.",
+        "'Há três dias' indica passado."
+      ],
+      "explicacao": "'Na próxima semana' aponta para algo que ainda vai acontecer (futuro → -ão).",
+      "dica": "Qual expressão indica algo que ainda não aconteceu?",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q36",
+      "tipo": "ordenar",
+      "habilidade": "EF05LP05",
+      "nivel": 2,
+      "enunciado": "Coloque as frases na ordem do tempo: primeiro o passado, depois o presente e por fim o futuro.",
+      "itens": [
+        "No mês passado, as alunas plantaram girassóis.",
+        "Hoje, as alunas regam os girassóis com carinho.",
+        "No próximo mês, as alunas colherão as sementes."
+      ],
+      "explicacao": "plantaram (passado, -am) → regam (presente) → colherão (futuro, -ão).",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q37",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 3,
+      "enunciado": "Por que escrevemos 'comeram' com -am na frase 'As crianças não comeram a salada' e 'comerão' com -ão em 'Logo mais elas comerão a fruta'?",
+      "alternativas": [
+        "Porque 'comeram' tem som mais fraco no final e indica passado; 'comerão' tem som mais forte e indica futuro",
+        "Porque 'comeram' é singular e 'comerão' é plural",
+        "Porque 'salada' pede -am e 'fruta' pede -ão",
+        "Porque ambas indicam futuro, mas uma tem til"
+      ],
+      "porque": [
+        "As duas formas estão no plural (3ª pessoa do plural).",
+        "Quem define -am ou -ão é o tempo verbal, não o alimento.",
+        "'comeram' indica passado, não futuro."
+      ],
+      "explicacao": "A sílaba tônica muda tudo: co-ME-ram (passado, sem til) × co-me-RÃO (futuro, com til).",
+      "dica": "Fale as duas palavras em voz alta e repare em qual sílaba é mais forte.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q38",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 3,
+      "enunciado": "Em qual alternativa TODAS as palavras destacadas entre aspas estão grafadas corretamente?",
+      "alternativas": [
+        "Ontem eles 'chegaram' cedo e amanhã 'voltarão' tarde.",
+        "Ontem eles 'chegarão' cedo e amanhã 'voltaram' tarde.",
+        "Eles 'disserão' a verdade ontem e 'prometeram' repetir amanhã.",
+        "Na semana passada elas 'escreverão' uma carta e logo 'enviaram'."
+      ],
+      "porque": [
+        "Inverteu passado ('chegaram') e futuro ('voltarão').",
+        "'disserão' não existe; o passado é 'disseram', e o futuro de prometer é 'prometerão'.",
+        "'Na semana passada' pede 'escreveram', e 'logo' pede 'enviarão'."
+      ],
+      "explicacao": "Passado usa -am ('chegaram' com 'ontem'); futuro usa -ão ('voltarão' com 'amanhã').",
+      "dica": "Confira cada verbo ao lado da sua pista de tempo.",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q39",
+      "tipo": "vf",
+      "habilidade": "EF05LP05",
+      "nivel": 3,
+      "afirmacao": "Na frase 'Os pais que comparecerem à reunião receberam o boletim amanhã', o verbo 'receberam' está correto.",
+      "resposta": false,
+      "explicacao": "Falso! A palavra 'amanhã' indica futuro, então o verbo correto é 'receberão' (com -ão).",
+      "nova": true
+    },
+    {
+      "id": "lp-am-ao-q40",
+      "tipo": "multipla",
+      "habilidade": "EF05LP01",
+      "nivel": 3,
+      "enunciado": "Qual forma completa corretamente: 'Se as chuvas diminuírem, os rios não ___ mais.'?",
+      "alternativas": [
+        "transbordarão",
+        "transbordaram",
+        "transbordam",
+        "transbordaria"
+      ],
+      "porque": [
+        "'transbordaram' indica passado, mas a condição 'Se... diminuírem' projeta um efeito futuro.",
+        "'transbordam' é presente.",
+        "'transbordaria' está no singular, e 'os rios' está no plural."
+      ],
+      "explicacao": "A condição 'Se as chuvas diminuírem' aponta para uma consequência futura no plural: 'transbordarão'.",
+      "dica": "Observe o plural 'os rios' e a ideia de futuro.",
+      "nova": true
     }
   ]
 }

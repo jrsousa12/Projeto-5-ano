@@ -1,9 +1,29 @@
 # Revisão: Uso de AM e ÃO
 
 - id: `lp-am-ao` · matéria: portugues · habilidades: EF05LP01, EF05LP05
-- Situação: ✅ aprovado · 20 questões
+- Situação: ✅ aprovado · 40 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir quando escrever AM para o passado e ÃO para o futuro!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ⚠️ `lp-am-ao-q37`: certa bem mais longa que as erradas (certa 107 letras × erradas 45)
+
+## 🎓 Especialista (fatos, gabarito × explicação, escrita)
+- ⚠️ `lp-am-ao-q27` (risco 25): dica entrega a resposta: a dica já traz a resposta "fecharam"
+- ⚠️ `lp-am-ao-q34` (risco 25): dica entrega a resposta: a dica já traz a resposta "fizeram"
+
+## 💡 Ideias erradas da ficha (sugestões de distratores)
+- `lp-am-ao-q07`
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- `lp-am-ao-q18`
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- `lp-am-ao-q25`
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- `lp-am-ao-q33`
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
+- `lp-am-ao-q35`
+  - Achar que "cantaram" (passado) e "cantarão" (futuro) são o mesmo tempo. — _-AM é passado (ou presente); -ÃO é futuro: cantaram ontem, cantarão amanhã._
 
 ## O que vou aprender
 - Vou aprender a escrever verbos terminados em -am para indicar o passado.
@@ -69,9 +89,9 @@ Paulo e Cláudio pescar___ poucos peixes ontem.
 ### 4. Múltipla escolha · nível 1 · EF05LP05 · `lp-am-ao-q04`
 Qual frase indica uma ação no futuro?
 - ✅ Os monitores nos acompanharão amanhã.
-- ◻️ Elas bateram a porta ontem. — _Bateram termina em -am e indica o passado._
-- ◻️ Vocês andaram muito no parque. — _Andaram termina em -am e indica o passado._
-- ◻️ Eles chegaram depois da aula. — _Chegaram termina em -am e indica o passado._
+- ◻️ Elas bateram a porta com força ontem. — _Bateram termina em -am e indica o passado._
+- ◻️ Vocês andaram muito no parque da cidade. — _Andaram termina em -am e indica o passado._
+- ◻️ Eles chegaram bem depois da aula de arte. — _Chegaram termina em -am e indica o passado._
 - **Gabarito:** Os monitores nos acompanharão amanhã.
 - **Explicação:** A forma 'acompanharão' termina em -ão e vem com 'amanhã', indicando o futuro.
 
@@ -181,6 +201,176 @@ Ontem os alunos brincaram no pátio e amanhã eles brinc___ na quadra.
 Coloque as frases na ordem do tempo: primeiro o passado, depois o presente e por fim o futuro:
 - **Gabarito:** As meninas pintaram o mural ontem. → As meninas pintam a parede hoje. → As meninas pintarão o painel amanhã.
 - **Explicação:** Primeiro vem 'pintaram' (-am, passado), depois 'pintam' (presente) e por fim 'pintarão' (-ão, futuro), seguindo a linha do tempo.
+
+### 🆕 21. Múltipla escolha · nível 1 · EF05LP01 · `lp-am-ao-q21`
+Qual forma completa corretamente a frase: 'Ontem à noite, as estrelas ___ forte no céu.'?
+- ✅ brilharam
+- ◻️ brilharão — _'brilharão' termina em -ão e indica futuro, não combina com 'Ontem à noite'._
+- ◻️ brilham — _'brilham' indica presente, mas 'Ontem à noite' aponta para o passado._
+- ◻️ brilhavam muito ontem — _A frase ficaria repetindo a palavra 'ontem'._
+- **Gabarito:** brilharam
+- **Explicação:** Com a pista de passado 'Ontem à noite', o verbo termina em -am: 'brilharam'.
+- **Dica:** Olhe a expressão 'Ontem à noite': passado ou futuro?
+
+### 🆕 22. Múltipla escolha · nível 1 · EF05LP05 · `lp-am-ao-q22`
+Na frase 'Na próxima sexta-feira, as turmas visitarão o museu.', o verbo 'visitarão' indica:
+- ✅ Futuro
+- ◻️ Passado — _O passado usa a terminação -am ('visitaram')._
+- ◻️ Presente — _O presente seria 'visitam'._
+- ◻️ Uma ordem — _Não é uma ordem; é um fato que vai acontecer._
+- **Gabarito:** Futuro
+- **Explicação:** A terminação -ão e a expressão 'Na próxima sexta-feira' indicam tempo futuro.
+- **Dica:** Repare na terminação -ão do verbo.
+
+### 🆕 23. Verdadeiro ou falso · nível 1 · EF05LP01 · `lp-am-ao-q23`
+Na frase 'Semana passada, meus primos viajaram para a praia', o verbo 'viajaram' está escrito corretamente com -am.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Verdadeiro! 'Semana passada' indica passado, por isso o verbo termina em -am.
+
+### 🆕 24. Completar · nível 1 · EF05LP01 · `lp-am-ao-q24`
+No mês que vem, os atletas da escola ___ na final do campeonato.
+- ✅ jogarão
+- ◻️ jogaram — _'jogaram' indica passado, mas 'No mês que vem' aponta para o futuro._
+- ◻️ jogam — _'jogam' indica presente._
+- ◻️ joga — _'joga' está no singular e não concorda com 'os atletas'._
+- **Gabarito:** jogarão
+- **Explicação:** 'No mês que vem' indica futuro, então usamos -ão: 'jogarão'.
+- **Dica:** Essa ação já aconteceu ou ainda vai acontecer?
+
+### 🆕 25. Múltipla escolha · nível 1 · EF05LP01 · `lp-am-ao-q25`
+Qual destas frases apresenta um verbo no PASSADO?
+- ✅ As meninas colheram mangas no quintal.
+- ◻️ As meninas colherão mangas no domingo. — _'colherão' (com -ão) indica futuro._
+- ◻️ As meninas estão colhendo mangas agora. — _'estão colhendo agora' indica presente._
+- ◻️ As meninas vão colher mangas mais tarde. — _'vão colher mais tarde' indica futuro._
+- **Gabarito:** As meninas colheram mangas no quintal.
+- **Explicação:** 'colheram' termina em -am, marcando uma ação já realizada no passado.
+- **Dica:** Procure o verbo terminado em -am.
+
+### 🆕 26. Verdadeiro ou falso · nível 1 · EF05LP05 · `lp-am-ao-q26`
+Na frase 'Ano passado, as alunas lerão cinco livros na biblioteca', o verbo está no tempo certo.
+- **Gabarito:** Falso
+- **Explicação:** Falso! 'Ano passado' indica passado, então o verbo deveria terminar em -am: 'leram'.
+
+### 🆕 27. Múltipla escolha · nível 1 · EF05LP01 · `lp-am-ao-q27`
+Qual alternativa completa a frase 'Elas ___ a porta sem fazer barulho.' indicando que a ação já aconteceu?
+- ✅ fecharam
+- ◻️ fecharão — _'fecharão' indica futuro (ainda vão fechar)._
+- ◻️ fecham — _'fecham' indica presente._
+- ◻️ fecha — _'fecha' está no singular, não combina com 'Elas'._
+- **Gabarito:** fecharam
+- **Explicação:** Para indicar que já aconteceu (passado), usamos -am: 'fecharam'.
+- **Dica:** Pense na diferença entre 'fecharam' (ontem) e 'fecharão' (amanhã).
+
+### 🆕 28. Completar · nível 1 · EF05LP01 · `lp-am-ao-q28`
+Amanhã cedo, os professores ___ os cartazes novos na parede.
+- ✅ colarão
+- ◻️ colaram — _'colaram' indica passado, não combina com 'Amanhã cedo'._
+- ◻️ colam — _'colam' indica presente._
+- ◻️ colou — _'colou' está no singular e no passado._
+- **Gabarito:** colarão
+- **Explicação:** Com 'Amanhã cedo' (futuro), o verbo termina em -ão: 'colarão'.
+- **Dica:** Atenção à pista de tempo 'Amanhã cedo'.
+
+### 🆕 29. Ligar · nível 2 · EF05LP05 · `lp-am-ao-q29`
+Ligue cada verbo à expressão de tempo que combina corretamente com ele.
+- **Gabarito:** estudaram → na sexta-feira passada · apresentarão → na próxima semana · voam → todas as noites · chegou → há poucos minutos
+- **Explicação:** Verbos terminados em -am indicam passado; verbos terminados em -ão indicam futuro.
+
+### 🆕 30. Múltipla escolha · nível 2 · EF05LP01 · `lp-am-ao-q30`
+Qual par de palavras preenche corretamente: 'Há dois dias os gatos ___ o muro; amanhã eles ___ novamente.'?
+- ✅ pularam / pularão
+- ◻️ pularão / pularam — _Inverteu passado e futuro._
+- ◻️ pularam / pularam — _Usou passado nos dois espaços, ignorando 'amanhã'._
+- ◻️ pularão / pularão — _Usou futuro nos dois espaços, ignorando 'Há dois dias'._
+- **Gabarito:** pularam / pularão
+- **Explicação:** 'Há dois dias' pede passado ('pularam'); 'amanhã' pede futuro ('pularão').
+- **Dica:** Confira a pista de tempo antes de cada lacuna.
+
+### 🆕 31. Múltipla escolha · nível 2 · EF05LP01 · `lp-am-ao-q31`
+Leia: 'Quando vocês saíram, elas ainda ___ arrumando a sala.' Qual opção completa corretamente no passado?
+- ✅ estavam
+- ◻️ estarão — _'estarão' indica futuro e não combina com 'saíram'._
+- ◻️ estão — _'estão' indica presente._
+- ◻️ estava — _'estava' está no singular, não concorda com 'elas'._
+- **Gabarito:** estavam
+- **Explicação:** Como 'saíram' está no passado e 'elas' está no plural, usamos 'estavam' (-am).
+- **Dica:** Observe o tempo do verbo 'saíram'.
+
+### 🆕 32. Verdadeiro ou falso · nível 2 · EF05LP01 · `lp-am-ao-q32`
+Na frase 'Os alunos que concluírem a leitura ganharão um adesivo', o verbo 'ganharão' está certo porque indica algo que vai acontecer depois.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Verdadeiro! Primeiro eles concluem a leitura; depois, no futuro, ganharão um adesivo (-ão).
+
+### 🆕 33. Múltipla escolha · nível 2 · EF05LP05 · `lp-am-ao-q33`
+Em qual alternativa a palavra terminada em -am está no PRESENTE (e não no passado)?
+- ✅ As corujas voam em silêncio toda noite.
+- ◻️ As corujas voaram sobre a árvore ontem. — _'voaram' está no passado._
+- ◻️ As corujas voarão até o lago amanhã. — _'voarão' está no futuro._
+- ◻️ As corujas voltaram para o ninho cedo. — _'voltaram' está no passado._
+- **Gabarito:** As corujas voam em silêncio toda noite.
+- **Explicação:** No presente, alguns verbos também terminam em -am (como 'voam', 'falam', 'cantam').
+- **Dica:** Procure a frase que fala de um hábito que acontece 'toda noite'.
+
+### 🆕 34. Completar · nível 2 · EF05LP01 · `lp-am-ao-q34`
+No sábado passado, Júlia e Marina ___ um bolo de chocolate delicioso.
+- ✅ fizeram
+- ◻️ farão — _'farão' indica futuro, não combina com 'No sábado passado'._
+- ◻️ fazem — _'fazem' indica presente._
+- ◻️ fizerão — _'fizerão' não existe na língua portuguesa._
+- **Gabarito:** fizeram
+- **Explicação:** No passado, o verbo 'fazer' com 'Júlia e Marina' fica 'fizeram' (com -am).
+- **Dica:** Lembre: passado de 'fazer' é 'fizeram'; futuro é 'farão'.
+
+### 🆕 35. Múltipla escolha · nível 2 · EF05LP01 · `lp-am-ao-q35`
+Qual palavra de tempo abaixo combina com verbos escritos no futuro (-ão)?
+- ✅ Na próxima semana
+- ◻️ Anteontem — _'Anteontem' indica passado._
+- ◻️ No ano passado — _'No ano passado' indica passado._
+- ◻️ Há três dias — _'Há três dias' indica passado._
+- **Gabarito:** Na próxima semana
+- **Explicação:** 'Na próxima semana' aponta para algo que ainda vai acontecer (futuro → -ão).
+- **Dica:** Qual expressão indica algo que ainda não aconteceu?
+
+### 🆕 36. Ordenar · nível 2 · EF05LP05 · `lp-am-ao-q36`
+Coloque as frases na ordem do tempo: primeiro o passado, depois o presente e por fim o futuro.
+- **Gabarito:** No mês passado, as alunas plantaram girassóis. → Hoje, as alunas regam os girassóis com carinho. → No próximo mês, as alunas colherão as sementes.
+- **Explicação:** plantaram (passado, -am) → regam (presente) → colherão (futuro, -ão).
+
+### 🆕 37. Múltipla escolha · nível 3 · EF05LP01 · `lp-am-ao-q37`
+Por que escrevemos 'comeram' com -am na frase 'As crianças não comeram a salada' e 'comerão' com -ão em 'Logo mais elas comerão a fruta'?
+- ✅ Porque 'comeram' tem som mais fraco no final e indica passado; 'comerão' tem som mais forte e indica futuro
+- ◻️ Porque 'comeram' é singular e 'comerão' é plural — _As duas formas estão no plural (3ª pessoa do plural)._
+- ◻️ Porque 'salada' pede -am e 'fruta' pede -ão — _Quem define -am ou -ão é o tempo verbal, não o alimento._
+- ◻️ Porque ambas indicam futuro, mas uma tem til — _'comeram' indica passado, não futuro._
+- **Gabarito:** Porque 'comeram' tem som mais fraco no final e indica passado; 'comerão' tem som mais forte e indica futuro
+- **Explicação:** A sílaba tônica muda tudo: co-ME-ram (passado, sem til) × co-me-RÃO (futuro, com til).
+- **Dica:** Fale as duas palavras em voz alta e repare em qual sílaba é mais forte.
+
+### 🆕 38. Múltipla escolha · nível 3 · EF05LP01 · `lp-am-ao-q38`
+Em qual alternativa TODAS as palavras destacadas entre aspas estão grafadas corretamente?
+- ✅ Ontem eles 'chegaram' cedo e amanhã 'voltarão' tarde.
+- ◻️ Ontem eles 'chegarão' cedo e amanhã 'voltaram' tarde. — _Inverteu passado ('chegaram') e futuro ('voltarão')._
+- ◻️ Eles 'disserão' a verdade ontem e 'prometeram' repetir amanhã. — _'disserão' não existe; o passado é 'disseram', e o futuro de prometer é 'prometerão'._
+- ◻️ Na semana passada elas 'escreverão' uma carta e logo 'enviaram'. — _'Na semana passada' pede 'escreveram', e 'logo' pede 'enviarão'._
+- **Gabarito:** Ontem eles 'chegaram' cedo e amanhã 'voltarão' tarde.
+- **Explicação:** Passado usa -am ('chegaram' com 'ontem'); futuro usa -ão ('voltarão' com 'amanhã').
+- **Dica:** Confira cada verbo ao lado da sua pista de tempo.
+
+### 🆕 39. Verdadeiro ou falso · nível 3 · EF05LP05 · `lp-am-ao-q39`
+Na frase 'Os pais que comparecerem à reunião receberam o boletim amanhã', o verbo 'receberam' está correto.
+- **Gabarito:** Falso
+- **Explicação:** Falso! A palavra 'amanhã' indica futuro, então o verbo correto é 'receberão' (com -ão).
+
+### 🆕 40. Múltipla escolha · nível 3 · EF05LP01 · `lp-am-ao-q40`
+Qual forma completa corretamente: 'Se as chuvas diminuírem, os rios não ___ mais.'?
+- ✅ transbordarão
+- ◻️ transbordaram — _'transbordaram' indica passado, mas a condição 'Se... diminuírem' projeta um efeito futuro._
+- ◻️ transbordam — _'transbordam' é presente._
+- ◻️ transbordaria — _'transbordaria' está no singular, e 'os rios' está no plural._
+- **Gabarito:** transbordarão
+- **Explicação:** A condição 'Se as chuvas diminuírem' aponta para uma consequência futura no plural: 'transbordarão'.
+- **Dica:** Observe o plural 'os rios' e a ideia de futuro.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js lp-am-ao`

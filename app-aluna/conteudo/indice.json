@@ -1,27 +1,33 @@
 {
   "lp-adjetivos-patrios": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-am-ao": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-locucao-adjetiva": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-pronomes-obliquos": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-pronomes-retos": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-pronomes-tratamento": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-saeb-d1-localizar": {
     "revisada": true,
@@ -77,7 +83,8 @@
   },
   "lp-silaba-tonica": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-sujeito-predicado": {
     "revisada": true,
@@ -85,7 +92,8 @@
   },
   "lp-verbo-por": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-verbos-1conj": {
     "revisada": true,
@@ -101,7 +109,8 @@
   },
   "lp-verbos-auxiliares": {
     "revisada": true,
-    "questoes": 20
+    "questoes": 20,
+    "novas": 20
   },
   "lp-verbos": {
     "revisada": true,

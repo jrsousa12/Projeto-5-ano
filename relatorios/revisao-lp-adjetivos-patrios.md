@@ -1,9 +1,44 @@
 # Revisão: Adjetivos pátrios
 
 - id: `lp-adjetivos-patrios` · matéria: portugues · habilidades: EF03LP09, EF04LP07
-- Situação: 🔎 aguardando revisão · 20 questões
+- Situação: ✅ aprovado · 40 questões
+- 🆕 **20 questões novas aguardando aprovação** (marcadas com 🆕 abaixo; as outras já estão no app)
 
 > Clau: Oi, turma! Eu sou a Clau e hoje vamos descobrir como indicar a origem e o lugar de pessoas e coisas com os adjetivos pátrios!
+
+## 🦉 Fácil de chutar? (motor de teoria)
+- ✅ Nenhuma pista que entregue a resposta.
+
+## 🎓 Especialista (fatos, gabarito × explicação, escrita)
+- ⚠️ `lp-adjetivos-patrios-q34` (risco 25): dica entrega a resposta: a dica já traz a resposta "baiano"
+
+## 💡 Ideias erradas da ficha (sugestões de distratores)
+- `lp-adjetivos-patrios-q01`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q04`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q09`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q14`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q21`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q22`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q24`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q25`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q30`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q33`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q35`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q37`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
+- `lp-adjetivos-patrios-q40`
+  - Confundir o adjetivo pátrio de quem nasce no estado com o da capital (ex.: carioca para todo o estado do Rio). — _Quem nasce no estado do Rio é fluminense; carioca é só da cidade do Rio._
 
 ## O que vou aprender
 - Vou aprender o que são adjetivos pátrios ou gentílicos e como eles indicam lugar e origem.
@@ -61,8 +96,8 @@ Na expressão 'bandeira brasileira', o adjetivo 'brasileira' indica a origem ou 
 ### 3. Completar · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q03`
 O carro que veio da Alemanha é um carro ___.
 - ✅ alemão
-- ◻️ chileno
-- ◻️ baiano
+- ◻️ chileno — _Chileno é quem nasce no Chile, e não na Alemanha. O adjetivo do país do carro é alemão._
+- ◻️ baiano — _Baiano é quem nasce na Bahia, um estado do Brasil. A Alemanha é outro país._
 - **Gabarito:** alemão
 - **Explicação:** Quem ou o que vem da Alemanha recebe o adjetivo pátrio 'alemão'.
 
@@ -83,8 +118,8 @@ O adjetivo pátrio de quem nasce em Salvador é soteropolitano.
 ### 6. Completar · nível 1 · EF04LP07 · `lp-adjetivos-patrios-q06`
 O acarajé típico da Bahia é o acarajé ___.
 - ✅ baiano
-- ◻️ paulistano
-- ◻️ gaúcho
+- ◻️ paulistano — _Paulistano é quem nasce na cidade de São Paulo, não na Bahia._
+- ◻️ gaúcho — _Gaúcho é quem nasce no Rio Grande do Sul. Quem nasce na Bahia é baiano._
 - **Gabarito:** baiano
 - **Explicação:** A procedência da Bahia dá o adjetivo pátrio 'baiano', concordando no masculino singular com 'acarajé'.
 
@@ -105,8 +140,8 @@ Na frase 'As meninas brasileiras cantaram', o adjetivo 'brasileiras' concorda no
 ### 9. Completar · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q09`
 Quem nasce no estado do Espírito Santo é chamado de ___.
 - ✅ capixaba
-- ◻️ santista
-- ◻️ carioca
+- ◻️ santista — _Santista é quem nasce em Santos, uma cidade de São Paulo. O estado do Espírito Santo tem outro adjetivo._
+- ◻️ carioca — _Carioca é quem nasce na cidade do Rio de Janeiro, e não no Espírito Santo._
 - **Gabarito:** capixaba
 - **Explicação:** Quem nasce no Espírito Santo é capixaba (ou espírito-santense). 'Santista' é de Santos, em São Paulo.
 
@@ -141,8 +176,8 @@ Qual grupo nominal está com a concordância correta?
 ### 14. Completar · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q14`
 Quem nasce na cidade do Rio de Janeiro é ___.
 - ✅ carioca
-- ◻️ fluminense
-- ◻️ paulistano
+- ◻️ fluminense — _Fluminense é quem nasce no ESTADO do Rio de Janeiro. Para a CIDADE, o adjetivo é carioca._
+- ◻️ paulistano — _Paulistano é quem nasce na cidade de São Paulo, e não no Rio de Janeiro._
 - **Gabarito:** carioca
 - **Explicação:** Carioca é quem nasce na cidade do Rio de Janeiro; fluminense é quem nasce no estado.
 
@@ -164,17 +199,17 @@ Coloque as palavras em ordem para formar um grupo nominal com concordância no f
 ### 18. Múltipla escolha · nível 3 · EF03LP09 · `lp-adjetivos-patrios-q18`
 Por que não devemos dizer 'salvadorenho' para quem nasce em Salvador?
 - ✅ Porque o adjetivo pátrio de Salvador é soteropolitano.
-- ◻️ Porque Salvador não fica na Bahia. — _Salvador é a capital da Bahia._
-- ◻️ Porque o adjetivo de Salvador é goianiense. — _Goianiense refere-se a Goiânia, não a Salvador._
-- ◻️ Porque cidades não têm adjetivo pátrio. — _Municípios e cidades têm adjetivos pátrios próprios._
+- ◻️ Porque Salvador não é uma cidade do estado da Bahia. — _Salvador é a capital da Bahia._
+- ◻️ Porque o adjetivo pátrio de Salvador é goianiense. — _Goianiense refere-se a Goiânia, não a Salvador._
+- ◻️ Porque cidades e capitais não têm adjetivo pátrio. — _Municípios e cidades têm adjetivos pátrios próprios._
 - **Gabarito:** Porque o adjetivo pátrio de Salvador é soteropolitano.
 - **Explicação:** Quem nasce em Salvador é soteropolitano; usar 'salvadorenho' é um erro comum evitado na prova.
 
 ### 19. Completar · nível 3 · EF04LP07 · `lp-adjetivos-patrios-q19`
 As festas ___ reuniram famílias no Rio Grande do Sul.
 - ✅ gaúchas
-- ◻️ gaúcho
-- ◻️ capixabas
+- ◻️ gaúcho — _A palavra festas está no plural, então o adjetivo também precisa ir para o plural: gaúchas._
+- ◻️ capixabas — _Capixaba é quem nasce no Espírito Santo. O Rio Grande do Sul é a terra dos gaúchos._
 - **Gabarito:** gaúchas
 - **Explicação:** Como 'As festas' está no feminino plural, o adjetivo pátrio concorda como 'gaúchas'.
 
@@ -182,6 +217,176 @@ As festas ___ reuniram famílias no Rio Grande do Sul.
 Coloque as palavras em ordem para formar um grupo nominal com concordância no masculino singular:
 - **Gabarito:** o → acarajé → baiano
 - **Explicação:** O artigo 'o', o substantivo 'acarajé' e o adjetivo pátrio 'baiano' concordam no masculino singular.
+
+### 🆕 21. Múltipla escolha · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q21`
+Qual é o adjetivo pátrio correspondente à expressão 'ritmo da África'?
+- ✅ ritmo africano
+- ◻️ ritmo afriquense — _'afriquense' não é a forma correta na língua portuguesa._
+- ◻️ ritmo afriano — _'afriano' é uma grafia inventada._
+- ◻️ ritmo alemão — _'alemão' refere-se à Alemanha, e não à África._
+- **Gabarito:** ritmo africano
+- **Explicação:** Tudo que vem ou tem origem na África é 'africano' ou 'africana'.
+- **Dica:** Lembre como dizemos: cultura africana, continente africano.
+
+### 🆕 22. Múltipla escolha · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q22`
+Como é chamado quem nasce no estado de Goiás?
+- ✅ goiano
+- ◻️ goianiense — _'goianiense' é quem nasce na cidade de Goiânia (capital), não no estado todo._
+- ◻️ gaúcho — _'gaúcho' é quem nasce no Rio Grande do Sul._
+- ◻️ fluminense — _'fluminense' é quem nasce no estado do Rio de Janeiro._
+- **Gabarito:** goiano
+- **Explicação:** Estado de Goiás → goiano. Cidade de Goiânia → goianiense.
+- **Dica:** Diferencie o estado (Goiás) da capital (Goiânia).
+
+### 🆕 23. Verdadeiro ou falso · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q23`
+Quem nasce no estado do Rio de Janeiro é chamado de fluminense.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Verdadeiro! Fluminense refere-se ao estado do Rio de Janeiro; carioca refere-se ao município (cidade) do Rio de Janeiro.
+
+### 🆕 24. Completar · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q24`
+Quem nasce na cidade de São Paulo recebe o adjetivo pátrio ___.
+- ✅ paulistano
+- ◻️ paulista — _'paulista' é quem nasce no estado de São Paulo._
+- ◻️ carioca — _'carioca' é quem nasce na cidade do Rio de Janeiro._
+- ◻️ santista — _'santista' é quem nasce na cidade de Santos (SP)._
+- **Gabarito:** paulistano
+- **Explicação:** Cidade de São Paulo → paulistano. Estado de São Paulo → paulista.
+- **Dica:** Atenção à terminação '-ano' para quem nasce na capital paulista.
+
+### 🆕 25. Múltipla escolha · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q25`
+A palavra 'gaúcho' (ou sul-rio-grandense) indica quem nasce em qual estado brasileiro?
+- ✅ Rio Grande do Sul
+- ◻️ Bahia — _Quem nasce na Bahia é baiano._
+- ◻️ Goiás — _Quem nasce em Goiás é goiano._
+- ◻️ Espírito Santo — _Quem nasce no Espírito Santo é capixaba._
+- **Gabarito:** Rio Grande do Sul
+- **Explicação:** 'Gaúcho' e 'sul-rio-grandense' são os adjetivos pátrios do Rio Grande do Sul.
+- **Dica:** Pense na região Sul do Brasil.
+
+### 🆕 26. Verdadeiro ou falso · nível 1 · EF03LP09 · `lp-adjetivos-patrios-q26`
+O adjetivo pátrio de quem nasce em Salvador (BA) é 'salvadorês'.
+- **Gabarito:** Falso
+- **Explicação:** Falso! O adjetivo pátrio correto de Salvador é 'soteropolitano', e não 'salvadorês' nem 'salvadorenho'.
+
+### 🆕 27. Múltipla escolha · nível 1 · EF04LP07 · `lp-adjetivos-patrios-q27`
+Qual opção completa corretamente o grupo nominal: 'As danças ___ animaram a festa'?
+- ✅ africanas
+- ◻️ africano — _'africano' está no masculino singular._
+- ◻️ africana — _'africana' está no singular, mas 'As danças' está no plural._
+- ◻️ africanos — _'africanos' está no masculino plural, mas 'danças' é feminino._
+- **Gabarito:** africanas
+- **Explicação:** 'As danças' é feminino plural, então o adjetivo concorda: 'africanas'.
+- **Dica:** Olhe o gênero e o número de 'As danças'.
+
+### 🆕 28. Completar · nível 1 · EF04LP07 · `lp-adjetivos-patrios-q28`
+Comprei uma receita de comida ___ no livro da escola (origem: Portugal).
+- ✅ portuguesa
+- ◻️ português — _'português' é masculino, mas 'comida' é feminino._
+- ◻️ portugueses — _'portugueses' é masculino plural._
+- ◻️ portuguesas — _'portuguesas' está no plural, e 'comida' está no singular._
+- **Gabarito:** portuguesa
+- **Explicação:** 'comida' é feminino singular, pedindo o adjetivo 'portuguesa'.
+- **Dica:** Combine o adjetivo com 'comida'.
+
+### 🆕 29. Ligar · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q29`
+Ligue cada cidade ou estado ao seu adjetivo pátrio correto.
+- **Gabarito:** Salvador (BA) → soteropolitano · Espírito Santo → capixaba · Rio de Janeiro (estado) → fluminense · Santos (SP) → santista
+- **Explicação:** Cada localidade tem seu adjetivo pátrio próprio, e alguns não parecem diretamente com o nome do lugar.
+
+### 🆕 30. Múltipla escolha · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q30`
+Qual dupla apresenta corretamente o adjetivo pátrio da cidade e do estado do Rio de Janeiro, nessa ordem?
+- ✅ carioca e fluminense
+- ◻️ fluminense e carioca — _A ordem está trocada: fluminense é do estado, carioca é da cidade._
+- ◻️ paulistano e paulista — _Essa dupla é de São Paulo (cidade e estado)._
+- ◻️ goianiense e goiano — _Essa dupla é de Goiás (cidade e estado)._
+- **Gabarito:** carioca e fluminense
+- **Explicação:** Cidade do Rio de Janeiro → carioca; estado do Rio de Janeiro → fluminense.
+- **Dica:** Confira qual vem primeiro: a cidade ou o estado.
+
+### 🆕 31. Múltipla escolha · nível 2 · EF04LP07 · `lp-adjetivos-patrios-q31`
+Na frase 'Os carros ___ fizeram sucesso na exposição (origem: Alemanha)', qual forma está correta?
+- ✅ alemães
+- ◻️ alemão — _'alemão' está no singular, e 'Os carros' está no plural._
+- ◻️ alemãs — _'alemãs' é feminino plural._
+- ◻️ alemões — _'alemões' é um erro comum de plural: o correto de 'alemão' é 'alemães'._
+- **Gabarito:** alemães
+- **Explicação:** O plural masculino de 'alemão' é 'alemães', concordando com 'Os carros'.
+- **Dica:** Lembre o plural correto de 'alemão'.
+
+### 🆕 32. Verdadeiro ou falso · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q32`
+O adjetivo pátrio 'capixaba' e o adjetivo pátrio 'espírito-santense' indicam a mesma origem: o estado do Espírito Santo.
+- **Gabarito:** Verdadeiro
+- **Explicação:** Verdadeiro! Ambos os adjetivos podem ser usados para quem nasce no Espírito Santo.
+
+### 🆕 33. Múltipla escolha · nível 2 · EF04LP07 · `lp-adjetivos-patrios-q33`
+Qual grupo nominal apresenta erro de concordância entre artigo, substantivo e adjetivo pátrio?
+- ✅ As músicas chileno
+- ◻️ Os acarajés baianos — _'Os acarajés baianos' concorda no masculino plural._
+- ◻️ A bandeira brasileira — _'A bandeira brasileira' concorda no feminino singular._
+- ◻️ Os livros portugueses — _'Os livros portugueses' concorda no masculino plural._
+- **Gabarito:** As músicas chileno
+- **Explicação:** O correto é 'As músicas chilenas', no feminino plural.
+- **Dica:** Procure o grupo onde o adjetivo não combinou com o substantivo.
+
+### 🆕 34. Completar · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q34`
+O prato típico da Bahia é o acarajé ___.
+- ✅ baiano
+- ◻️ bahiano — _Não se escreve 'baiano' com H (mesmo que 'Bahia' tenha H)._
+- ◻️ baiana — _'baiana' é feminino, mas 'acarajé' é masculino._
+- ◻️ soteropolitana — _'soteropolitana' é feminino e refere-se à cidade de Salvador._
+- **Gabarito:** baiano
+- **Explicação:** 'acarajé' é masculino singular; e 'baiano' se escreve sem a letra H.
+- **Dica:** Cuidado com a ortografia de 'baiano' e o gênero de 'acarajé'.
+
+### 🆕 35. Múltipla escolha · nível 2 · EF03LP09 · `lp-adjetivos-patrios-q35`
+Um turista disse que nasceu na cidade de Santos (SP). Qual adjetivo pátrio devemos usar?
+- ✅ santista
+- ◻️ capixaba — _'capixaba' é do Espírito Santo._
+- ◻️ espírito-santense — _'espírito-santense' é do Espírito Santo._
+- ◻️ carioca — _'carioca' é da cidade do Rio de Janeiro._
+- **Gabarito:** santista
+- **Explicação:** Quem nasce em Santos (SP) é chamado de 'santista'.
+- **Dica:** Não confunda o nome da cidade de Santos com o estado do Espírito Santo.
+
+### 🆕 36. Ordenar · nível 2 · EF04LP07 · `lp-adjetivos-patrios-q36`
+Coloque as palavras em ordem para formar uma frase clara com adjetivo pátrio no feminino plural.
+- **Gabarito:** As → atletas → chilenas → venceram → a corrida.
+- **Explicação:** Artigo + substantivo + adjetivo pátrio ('As atletas chilenas') formam o sujeito em concordância.
+
+### 🆕 37. Múltipla escolha · nível 3 · EF03LP09 · `lp-adjetivos-patrios-q37`
+Leia: 'Meu primo nasceu em Campinas, no interior de São Paulo.' Qual adjetivo pátrio refere-se ao ESTADO onde ele nasceu?
+- ✅ paulista
+- ◻️ paulistano — _'paulistano' é só para quem nasce na capital (cidade de São Paulo)._
+- ◻️ fluminense — _'fluminense' é do estado do Rio de Janeiro._
+- ◻️ santista — _'santista' é de quem nasce na cidade de Santos._
+- **Gabarito:** paulista
+- **Explicação:** Todos os moradores nascidos no estado de São Paulo (inclusive no interior) são 'paulistas'.
+- **Dica:** Ele nasceu na capital ou no estado de São Paulo?
+
+### 🆕 38. Múltipla escolha · nível 3 · EF04LP07 · `lp-adjetivos-patrios-q38`
+Qual opção mostra corretamente o feminino plural de 'um amigo alemão'?
+- ✅ umas amigas alemãs
+- ◻️ umas amigas alemães — _'alemães' é masculino plural, não feminino plural._
+- ◻️ uma amiga alemã — _'uma amiga alemã' está no singular._
+- ◻️ umas amigas alemoas — _'alemoas' não é a forma padrão usada no 5º ano._
+- **Gabarito:** umas amigas alemãs
+- **Explicação:** No feminino plural: um → umas; amigo → amigas; alemão → alemãs.
+- **Dica:** Transforme cada uma das três palavras para feminino plural.
+
+### 🆕 39. Verdadeiro ou falso · nível 3 · EF04LP07 · `lp-adjetivos-patrios-q39`
+Na expressão 'as meninas cariocas e fluminenses', 'cariocas' refere-se ao estado do Rio de Janeiro e 'fluminenses' à capital.
+- **Gabarito:** Falso
+- **Explicação:** Falso! É o contrário: 'carioca' refere-se à cidade (capital) e 'fluminense' refere-se ao estado do Rio de Janeiro.
+
+### 🆕 40. Múltipla escolha · nível 3 · EF03LP09 · `lp-adjetivos-patrios-q40`
+Uma aluna nasceu na cidade de Goiânia e outra nasceu na cidade de Salvador. Elas são, respectivamente:
+- ✅ goianiense e soteropolitana
+- ◻️ goiana e salvadorenha — _'goiana' é do estado de Goiás, e 'salvadorenha' não é o adjetivo de Salvador._
+- ◻️ goianiense e salvadorense — _'salvadorense' não é a forma correta de Salvador (que é soteropolitana)._
+- ◻️ goiana e capixaba — _'capixaba' é do Espírito Santo, e não de Salvador._
+- **Gabarito:** goianiense e soteropolitana
+- **Explicação:** Goiânia → goianiense; Salvador → soteropolitano/soteropolitana.
+- **Dica:** Use os gentílicos das duas capitais, no feminino.
 
 ---
 Para aprovar: `node ferramentas/aprovar.js lp-adjetivos-patrios`
