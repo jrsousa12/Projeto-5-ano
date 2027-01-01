@@ -1,11 +1,12 @@
 // Testes do motor do reforço de 2º e 3º ano (ferramentas/reforco.js) e do que ele gravou em roteiros/reforco/.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { converter, motivoFora, escolher, molde, posicaoCerta, montar } from '../ferramentas/lib/reforco.js';
-import { PASTA, lerFicha } from '../ferramentas/reforco.js';
-import { CONTEUDO, lerJson, materias } from '../ferramentas/lib/arquivos.js';
+import { pacotes, montarPedido, lerPacote, arquivoResposta } from '../ferramentas/lib/reforco-gemini.js';
+import { PASTA, lerFicha, gravados } from '../ferramentas/reforco.js';
+import { CONTEUDO, RAIZ, lerJson, materias } from '../ferramentas/lib/arquivos.js';
 import { descritor } from '../app-aluna/js/motor/saeb.js';
 
 const tema = { hab: 'EF02MA05', materia: 'matematica', titulo: 'Somas', descritor: 'MA-D17', regras: [{ re: 'ganhou', descritor: 'MA-D19' }] };
@@ -71,4 +72,50 @@ test('ficha e arquivos gravados: 22 temas × 30, descritores válidos, nada no a
       origens.add(x.origem);
     }
   }
+});
+
+// Resposta de faz de conta do Gemini, completa, para qualquer assunto.
+const resposta = (a) => ({
+  id: a.id, clau: 'Vamos!', objetivos: ['Vou aprender a ler.', 'Vou aprender a contar.'],
+  cartoes: [1, 2, 3, 4].map((i) => ({ titulo: `T${i}`, texto: 'x', exemplo: 'y' })), fiqueDeOlho: ['a', 'b'],
+  palavrasChave: ['a', 'b', 'c'].map((termo) => ({ termo, significado: 's' })), resumao: ['1', '2', '3', '4'],
+  porques: Object.fromEntries(a.questoes.map((x) => [x.id.split('-').at(-1), Object.fromEntries(x.alternativas.slice(1).reverse().map((e) => [e, `porquê de ${e}`]))])),
+});
+
+test('ida e volta: a resposta completa encaixa nos 22 temas, mesmo com a ordem trocada', () => {
+  for (const a of gravados()) {
+    const { prontos, erros } = lerPacote(`Aqui está:\n${JSON.stringify(resposta(a))}`, (id) => (id === a.id ? a : null));
+    assert.deepEqual(erros, [], a.id);
+    for (const x of prontos[0].questoes) assert.deepEqual(x.porque, x.alternativas.slice(1).map((e) => `porquê de ${e}`), x.id);
+    assert.equal(prontos[0].cartoes.length, 4);
+    assert.equal(prontos[0].revisada, false);
+  }
+});
+
+test('resposta com problema não encaixa e diz o que faltou', () => {
+  const a = gravados()[0];
+  const tentar = (mexer) => { const r = resposta(a); mexer(r); return lerPacote(JSON.stringify(r), (id) => (id === a.id ? a : null)); };
+  const falha = (mexer, msg) => { const r = tentar(mexer); assert.equal(r.prontos.length, 0); assert.match(r.erros.join('\n'), msg); };
+  falha((r) => { delete r.porques.q07; }, /q07: faltou o porquê/);
+  falha((r) => { r.porques.q01 = { 'Outra coisa': 'x', 'Mais uma': 'y' }; }, /q01: sem porquê para/);
+  falha((r) => { r.porques.q99 = {}; }, /"q99" não existe/);
+  falha((r) => { r.cartoes = r.cartoes.slice(0, 2); }, /cartoes/);
+  falha((r) => { r.id = 'rf-nada'; }, /não é do reforço/);
+  assert.match(lerPacote(JSON.stringify(resposta(a)).slice(0, -40), () => a).erros.join(), /cortada/);
+  assert.match(lerPacote('oi', () => a).erros.join(), /não achei/);
+});
+
+test('pedidos: 11 pacotes em dia com as questões, todos na fila do Gemini', () => {
+  const ficha = lerFicha();
+  const lotes = pacotes(gravados(), ficha.porPacote);
+  const fila = readFileSync(join(RAIZ, 'roteiros', 'fila-gemini.md'), 'utf8');
+  assert.equal(lotes.length, 11);
+  lotes.forEach((l, i) => {
+    const arq = `roteiros/prompts/reforco-${i + 1}.md`;
+    const txt = readFileSync(join(RAIZ, arq), 'utf8');
+    assert.equal(txt, montarPedido(l, ficha, i + 1, lotes.length), `${arq}: rode node ferramentas/reforco.js --prompts`);
+    assert.ok(!txt.includes('undefined'), arq);
+    assert.ok(fila.includes(arq) && fila.includes(arquivoResposta(i + 1)), arq);
+    l.forEach((a) => assert.ok(txt.includes(a.id)));
+  });
 });

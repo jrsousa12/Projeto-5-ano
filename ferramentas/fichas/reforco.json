@@ -1,24 +1,33 @@
 {
-  "_leia": "Reforço de 2º e 3º ano (motor: ferramentas/reforco.js). Um tema por habilidade do Ler e Brincar. descritor: ligação com o Saeb (fichas-saeb.js); regras: a 1ª que casar com o enunciado (minúsculas) vence o descritor do tema. excluir: enunciados fora do tema (expressão regular). fora: questões barradas na leitura, pelo id de lá, com o motivo. Calibrar = editar esta ficha e rodar o motor.",
+  "_leia": "Reforço de 2º e 3º ano (motor: ferramentas/reforco.js). Um tema por habilidade do Ler e Brincar. descritor: ligação com o Saeb (fichas-saeb.js); regras: a 1ª que casar com o enunciado (minúsculas) vence o descritor do tema. excluir: enunciados fora do tema (expressão regular). fora: questões barradas na leitura, pelo id de lá, com o motivo. Calibrar = editar esta ficha e rodar o motor. bncc, ensinar e erros: vão para o pedido do Gemini (node ferramentas/reforco.js --prompts). porPacote: temas em cada pedido.",
   "porNivel": 10,
   "temas": [
     {
       "hab": "EF15LP03",
       "materia": "portugues",
       "titulo": "Achar a informação no texto",
-      "descritor": "LP-D1"
+      "descritor": "LP-D1",
+      "bncc": "Localizar informações explícitas em textos.",
+      "ensinar": "voltar ao texto e procurar a parte que responde; palavras que guiam a busca (quem, onde, quando, o quê); responder duas perguntas de uma vez; conferir se a resposta está mesmo escrita no texto",
+      "erros": "responder pelo que acha, sem voltar ao texto; trocar uma informação por outra que também aparece; acertar só metade de uma pergunta dupla"
     },
     {
       "hab": "EF35LP03",
       "materia": "portugues",
       "titulo": "Ideia principal do texto",
-      "descritor": "LP-D6"
+      "descritor": "LP-D6",
+      "bncc": "Identificar a ideia central do texto, demonstrando compreensão global.",
+      "ensinar": "assunto é aquilo de que o texto fala do começo ao fim; diferença entre ideia principal e detalhe; juntar as frases e resumir em poucas palavras; conferir se a resposta serve para o texto inteiro",
+      "erros": "escolher um detalhe (um objeto, uma cor, um lugar); escolher algo que não aparece no texto; olhar só a primeira ou a última frase"
     },
     {
       "hab": "EF35LP04",
       "materia": "portugues",
       "titulo": "Descobrir o que o texto não diz",
-      "descritor": "LP-D4"
+      "descritor": "LP-D4",
+      "bncc": "Inferir informações implícitas nos textos lidos.",
+      "ensinar": "pistas do texto + o que já sabemos = o que o texto não diz; pistas de sentimento, de tempo e de lugar; descobrir o que vai acontecer; conferir se a ideia combina com todas as pistas",
+      "erros": "inventar sem olhar as pistas; usar só uma pista e ignorar a outra; escolher o contrário do que as pistas mostram"
     },
     {
       "hab": "EF02LP26",
@@ -34,33 +43,48 @@
           "re": "pista|sentia|qualidade|papel d|serve|valoriza|preparando|arrumando|reage",
           "descritor": "LP-D4"
         }
-      ]
+      ],
+      "bncc": "Ler e compreender, com certa autonomia, textos literários, de gêneros variados, desenvolvendo o gosto pela leitura.",
+      "ensinar": "personagem, lugar e o que aconteceu; como o personagem se sente; por que uma coisa aconteceu (causa); ler um poema curto e uma fábula e achar a mensagem",
+      "erros": "trocar personagem ou lugar; confundir a causa com o que veio depois; responder com algo que não está na história"
     },
     {
       "hab": "EF02LP09",
       "materia": "portugues",
       "titulo": "Pontuação",
-      "descritor": "LP-D14"
+      "descritor": "LP-D14",
+      "bncc": "Usar adequadamente ponto final, ponto de interrogação e ponto de exclamação.",
+      "ensinar": "ponto final para contar ou afirmar; interrogação para perguntar; exclamação para surpresa, alegria, susto ou aviso; vírgula para separar itens de uma lista; dois-pontos e travessão para anunciar e marcar a fala",
+      "erros": "usar ponto final em pergunta; confundir exclamação com interrogação; separar o último item com vírgula no lugar do \"e\"; não conhecer o nome dos sinais"
     },
     {
       "hab": "EF02LP10",
       "materia": "portugues",
       "titulo": "Sinônimos e antônimos",
-      "descritor": "LP-D3"
+      "descritor": "LP-D3",
+      "bncc": "Identificar sinônimos de palavras de texto lido, determinando a diferença de sentido entre eles, e formar antônimos de palavras encontradas em texto lido pelo acréscimo do prefixo de negação in-/im-.",
+      "ensinar": "sinônimo é sentido parecido; antônimo é sentido contrário; trocar a palavra na frase para testar o sentido; ler bem se a pergunta pede o mesmo sentido ou o contrário",
+      "erros": "marcar o contrário quando a pergunta pede o mesmo sentido; marcar o mesmo sentido quando pede o contrário; escolher palavra do mesmo assunto que não tem o mesmo sentido"
     },
     {
       "hab": "EF02MA01",
       "materia": "matematica",
       "titulo": "Comparar números",
       "descritor": "MA-D13",
-      "excluir": "par[:?]|é par|ímpar"
+      "excluir": "par[:?]|é par|ímpar",
+      "bncc": "Comparar e ordenar números naturais (até a ordem de centenas) pela compreensão de características do sistema de numeração decimal (valor posicional e função do zero).",
+      "ensinar": "comparar primeiro as dezenas e depois as unidades; vem antes (antecessor) e vem depois (sucessor); colocar em ordem; números que mostram posição (1º, 2º, 8º)",
+      "erros": "olhar só o algarismo das unidades; trocar antes por depois; confundir maior com menor; inverter os algarismos"
     },
     {
       "hab": "EF02MA04",
       "materia": "matematica",
       "titulo": "Montar e desmontar números",
       "descritor": "MA-D15",
-      "excluir": "^quanto é 1 dezenas"
+      "excluir": "^quanto é 1 dezenas",
+      "bncc": "Compor e decompor números naturais de até três ordens, com suporte de material manipulável, por meio de diferentes adições.",
+      "ensinar": "dezena vale 10 e unidade vale 1; montar e desmontar (36 = 30 + 6); quanto vale cada algarismo conforme o lugar; juntar ou tirar dezenas inteiras; grupos de 10 e o que fica solto",
+      "erros": "trocar dezenas por unidades; somar os algarismos (3 + 6) em vez de 30 + 6; esquecer os que ficaram soltos"
     },
     {
       "hab": "EF02MA05",
@@ -72,13 +96,19 @@
           "re": "tinha|ganhou|comprou|havia|sobraram|ao todo|quantos|quantas",
           "descritor": "MA-D19"
         }
-      ]
+      ],
+      "bncc": "Construir fatos básicos da adição e subtração e utilizá-los no cálculo mental ou escrito.",
+      "ensinar": "completar 10 para somar mais rápido; completar até 20; quanto falta é uma subtração; conferir a subtração com a adição",
+      "erros": "errar por 1 na contagem (contar o número de partida); somar quando é para tirar; inverter os algarismos do resultado"
     },
     {
       "hab": "EF02MA06",
       "materia": "matematica",
       "titulo": "Problemas de somar e tirar",
-      "descritor": "MA-D19"
+      "descritor": "MA-D19",
+      "bncc": "Resolver e elaborar problemas de adição e de subtração, envolvendo números de até três ordens, com os significados de juntar, acrescentar, separar, retirar, utilizando estratégias pessoais.",
+      "ensinar": "descobrir se a história junta, tira, compara ou completa; problemas com duas contas, um passo por vez; voltar à pergunta no fim; conferir se o resultado faz sentido",
+      "erros": "parar na primeira conta; somar quando é para tirar; esquecer de trocar 1 dezena por 10 unidades"
     },
     {
       "hab": "EF02MA07",
@@ -90,7 +120,10 @@
           "re": "^(quanto é|qual é o resultado)",
           "descritor": "MA-D18"
         }
-      ]
+      ],
+      "bncc": "Resolver e elaborar problemas de multiplicação (por 2, 3, 4 e 5) com a ideia de adição de parcelas iguais por meio de estratégias e formas de registro pessoais, utilizando ou não suporte de imagens e/ou material manipulável.",
+      "ensinar": "multiplicar é juntar grupos iguais (3 grupos de 4 = 4 + 4 + 4 = 3 × 4); fileiras e colunas; escrever a conta; multiplicar e depois juntar ou tirar",
+      "erros": "somar os dois números (3 + 4) em vez de juntar os grupos; contar um grupo a mais ou a menos; esquecer a segunda parte do problema"
     },
     {
       "hab": "EF02MA08",
@@ -102,7 +135,10 @@
           "re": "^(quanto é|qual é (o dobro|a metade|o triplo|a terça parte) de \\d)",
           "descritor": "MA-D18"
         }
-      ]
+      ],
+      "bncc": "Resolver e elaborar problemas envolvendo dobro, metade, triplo e terça parte, com o suporte de imagens ou material manipulável, utilizando estratégias pessoais.",
+      "ensinar": "dobro é duas vezes (somar o número com ele mesmo); metade é repartir em 2 partes iguais; dobro e metade desfazem um ao outro; problemas em que se compara ou se junta depois",
+      "erros": "somar 2 em vez de dobrar; trocar dobro por metade; parar no dobro quando a pergunta pede o total ou a diferença"
     },
     {
       "hab": "EF02MA14",
@@ -114,7 +150,10 @@
           "re": "lados|retangular\\?|figura lembra",
           "descritor": "MA-D3"
         }
-      ]
+      ],
+      "bncc": "Reconhecer, nomear e comparar figuras geométricas espaciais (cubo, bloco retangular, pirâmide, cone, cilindro e esfera), relacionando-as com objetos do mundo físico.",
+      "ensinar": "cubo, bloco retangular, esfera, cilindro, cone e pirâmide em objetos do dia a dia; faces planas e partes curvas; vértices (pontas) e arestas (linhas onde as faces se encontram); figuras que aparecem nas faces",
+      "erros": "confundir cone com pirâmide e cilindro com esfera; confundir figura plana com sólido; trocar faces, vértices e arestas; esquecer a face de baixo"
     },
     {
       "hab": "EF02MA17",
@@ -127,13 +166,19 @@
           "descritor": "MA-D6"
         }
       ],
-      "excluir": " cabe menos| cabe mais"
+      "excluir": " cabe menos| cabe mais",
+      "bncc": "Estimar, medir e comparar capacidade e massa, utilizando estratégias pessoais e unidades de medida não padronizadas ou padronizadas (litro, mililitro, grama e quilograma).",
+      "ensinar": "quilo e grama medem quanto pesa; litro e mililitro medem quanto cabe; 1 quilo = 1000 gramas; 1 litro = 1000 mililitros; qual instrumento usar; problemas com quilos e litros",
+      "erros": "trocar a unidade (litro por quilo); pensar que 1 quilo = 100 gramas; somar quando é para tirar; achar que o maior objeto é sempre o mais pesado"
     },
     {
       "hab": "EF02MA18",
       "materia": "matematica",
       "titulo": "Calendário e semana",
-      "descritor": "MA-D8"
+      "descritor": "MA-D8",
+      "bncc": "Indicar a duração de intervalos de tempo entre duas datas, como dias da semana e meses do ano, utilizando calendário, para planejamentos e organização de agenda.",
+      "ensinar": "7 dias da semana e 12 meses em ordem; antes, depois e entre; contar quantos dias faltam; 1 semana = 7 dias; 1 ano = 12 meses; hora em ponto no relógio",
+      "erros": "contar o dia de hoje como se fosse um dia que passou; pular um dia ou um mês; trocar antes por depois; usar 5 ou 10 dias para a semana"
     },
     {
       "hab": "EF02MA20",
@@ -146,7 +191,10 @@
           "descritor": "MA-D23"
         }
       ],
-      "excluir": "saquinho|repart|dividi|moedas: \\d|peso de|moedas e (achou|gastou)"
+      "excluir": "saquinho|repart|dividi|moedas: \\d|peso de|moedas e (achou|gastou)",
+      "bncc": "Estabelecer a equivalência de valores entre moedas e cédulas do sistema monetário brasileiro para resolver situações cotidianas.",
+      "ensinar": "cédulas e moedas do real; somar os valores e não contar as notas; 2 moedas de 50 centavos = 1 real; trocar uma nota por outras de mesmo valor; quanto gastou e quanto sobrou",
+      "erros": "contar quantas notas há em vez de somar os valores; somar só um item quando comprou dois; parar no total gasto quando a pergunta é quanto sobrou"
     },
     {
       "hab": "EF03MA01",
@@ -158,7 +206,10 @@
           "re": "decompos|decompomos|é igual a \\d+ \\+|formado por",
           "descritor": "MA-D15"
         }
-      ]
+      ],
+      "bncc": "Ler, escrever e comparar números naturais de até a ordem de unidade de milhar, estabelecendo relações entre os registros numéricos e em língua materna.",
+      "ensinar": "centena, dezena e unidade; ler e escrever números até 1000; o zero que guarda lugar (104 e 140); comparar começando pelas centenas; antes e depois quando vira a dezena (249 → 250)",
+      "erros": "esquecer o zero; trocar dezenas por unidades; comparar pelo último algarismo; errar ao virar a dezena ou a centena"
     },
     {
       "hab": "EF03MA03",
@@ -174,19 +225,28 @@
           "re": "^(quanto é|qual (multiplicação|é o resultado|conta))",
           "descritor": "MA-D18"
         }
-      ]
+      ],
+      "bncc": "Construir e utilizar fatos básicos da adição e da multiplicação para o cálculo mental ou escrito.",
+      "ensinar": "tabuada como grupos iguais; trocar a ordem não muda o resultado (4 × 5 = 5 × 4); usar uma conta conhecida para achar outra; ler uma tabela de preços e somar os itens",
+      "erros": "somar os dois números em vez de multiplicar; pular para o resultado vizinho da tabuada; esquecer de multiplicar o preço pela quantidade"
     },
     {
       "hab": "EF03MA06",
       "materia": "matematica",
       "titulo": "Problemas de contas",
-      "descritor": "MA-D19"
+      "descritor": "MA-D19",
+      "bncc": "Resolver e elaborar problemas de adição e subtração com os significados de juntar, acrescentar, separar, retirar, comparar e completar quantidades, utilizando diferentes estratégias de cálculo exato ou aproximado, incluindo cálculo mental.",
+      "ensinar": "juntar, tirar, comparar e completar com números de três algarismos; armar a conta com unidade embaixo de unidade; trocar 1 dezena por 10 unidades; problemas com duas contas",
+      "erros": "esquecer o \"vai 1\" ou a troca; errar por 10; fazer só a primeira conta; somar quando a pergunta é quanto falta"
     },
     {
       "hab": "EF03MA07",
       "materia": "matematica",
       "titulo": "Problemas de multiplicar",
-      "descritor": "MA-D20"
+      "descritor": "MA-D20",
+      "bncc": "Resolver e elaborar problemas de multiplicação (por 2, 3, 4, 5 e 10) com os significados de adição de parcelas iguais e elementos apresentados em disposição retangular, utilizando diferentes estratégias de cálculo e registros.",
+      "ensinar": "grupos iguais com mais alguns soltos; fileiras e colunas; combinações (cada blusa com cada saia); dúzia = 12; escolher a conta que combina com a história",
+      "erros": "somar em vez de multiplicar nas combinações; esquecer os soltos; ir para o resultado vizinho da tabuada"
     },
     {
       "hab": "EF03MA08",
@@ -199,7 +259,10 @@
           "descritor": "MA-D18"
         }
       ],
-      "excluir": "é par|ímpar"
+      "excluir": "é par|ímpar",
+      "bncc": "Resolver e elaborar problemas de divisão de um número natural por outro (até 10), com resto zero e com resto diferente de zero, com os significados de repartição equitativa e de medida, por meio de estratégias e registros pessoais.",
+      "ensinar": "dividir é repartir em partes iguais ou ver quantos grupos cabem; usar a tabuada ao contrário; o que sobra é o resto, sempre menor que o número pelo qual se divide; problemas com duas contas",
+      "erros": "subtrair em vez de dividir (40 − 8 em vez de 40 ÷ 8); errar por 1 na tabuada; esquecer o resto ou deixar resto grande demais"
     },
     {
       "hab": "EF03MA24",
@@ -211,7 +274,10 @@
           "re": "quantas moedas|quais notas|quantas notas",
           "descritor": "MA-D10"
         }
-      ]
+      ],
+      "bncc": "Resolver e elaborar problemas que envolvam a comparação e a equivalência de valores monetários do sistema brasileiro em situações de compra, venda e troca.",
+      "ensinar": "somar o que foi comprado, multiplicando quando há mais de um igual; troco = dinheiro dado − total da compra; conferir o troco somando de volta; ler uma tabela de preços",
+      "erros": "responder o total da compra em vez do troco; somar o dinheiro dado com o preço; esquecer o segundo item igual; escolher na tabela um produto que não foi comprado"
     }
   ],
   "fora": {
@@ -240,5 +306,6 @@
     "mat-1842": "não é compra",
     "lp-2584": "\"avistar\" não é bem sinônimo de \"observar\""
   },
-  "porMolde": 3
+  "porMolde": 3,
+  "porPacote": 2
 }

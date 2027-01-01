@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 112a2ef -->
+<!-- ultimo-commit: dd255ee -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -20,6 +20,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `be68372` Revisa e aprova as 180 questões novas de Português
 - ✅ Resolvido: Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027 — Dono aprovou o plano. Etapa 1 feita: motor ferramentas/reforco.js escolheu e converteu 660 questões (22 temas × 30), lidas uma a uma, em roteiros/reforco/, fora do app
 - 📦 `112a2ef` Registra a decisão e o plano do reforço de 2º e 3º ano
+- ✅ Resolvido: Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/ — Etapa 2, pedidos prontos: 11 pacotes (2 temas cada) em roteiros/prompts/reforco-N.md, fila do Gemini atualizada e motor reforco.js --aplicar para encaixar as respostas
+- 📦 `dd255ee` Reforço de 2º e 3º ano, etapa 1: motor escolhe e converte 660 questões do Ler e Brincar
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho

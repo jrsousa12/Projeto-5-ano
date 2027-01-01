@@ -38,8 +38,9 @@ function ler(trecho, correcoes) {
   return dados;
 }
 
+// `serve` diz que objeto é um assunto (o reforço usa "porques" no lugar de "questoes").
 // Resultado: { assuntos: [objeto...], falhas: [texto...], cortado, correcoes }
-export function lerResposta(txt) {
+export function lerResposta(txt, serve = (a) => Array.isArray(a.questoes)) {
   const correcoes = [];
   const { objetos, cortado } = recortarObjetos(consertarTexto(txt, correcoes));
   const assuntos = [];
@@ -47,10 +48,10 @@ export function lerResposta(txt) {
   objetos.forEach((o, i) => {
     try {
       const dados = ler(o, correcoes);
-      if (Array.isArray(dados.questoes)) assuntos.push(dados);
+      if (serve(dados)) assuntos.push(dados);
       // "Envelope" do Gemini: { "assuntos": [ {assunto}, {assunto} ] } → abre e lê cada um.
       else if (Array.isArray(dados.assuntos)) {
-        const dentro = dados.assuntos.filter((a) => a && Array.isArray(a.questoes));
+        const dentro = dados.assuntos.filter((a) => a && serve(a));
         if (dentro.length) correcoes.push(`envelope "assuntos" aberto (${dentro.length} assunto(s))`);
         assuntos.push(...dentro);
       }

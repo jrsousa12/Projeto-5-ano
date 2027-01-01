@@ -30,6 +30,8 @@
     { "padrao": ".github/**", "testes": [] },
     { "padrao": "roteiros/**", "testes": [] },
     { "padrao": "roteiros/reforco/**", "testes": ["motores"] },
+    { "padrao": "roteiros/prompts/reforco-*.md", "testes": ["motores"] },
+    { "padrao": "roteiros/fila-gemini.md", "testes": ["motores"] },
     { "padrao": "relatorios/**", "testes": [] },
     { "padrao": ".gitignore", "testes": [] },
     { "padrao": "ferramentas/**", "testes": ["motores"] },

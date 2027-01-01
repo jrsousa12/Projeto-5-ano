@@ -1,12 +1,18 @@
-// Reforço de 2º e 3º ano, etapa 1: escolhe e converte as questões do Ler e Brincar (30 por tema).
+// Reforço de 2º e 3º ano: escolhe e converte as questões do Ler e Brincar (30 por tema) e faz a ponte com o Gemini.
 // Uso: node ferramentas/reforco.js --fonte <pasta do Ler-e-Brincar> [--gravar] [--refazer]
+//      node ferramentas/reforco.js --prompts                         → roteiros/prompts/reforco-N.md (2 temas por pacote)
+//      node ferramentas/reforco.js --aplicar <resposta> [--testar] [--substituir]  → encaixa a resposta do Gemini
 // Grava em roteiros/reforco/<id>.json: fora do app, sem "porque" nem textos de estudo (etapa 2, Gemini).
 // Arquivo que já recebeu "porque" não é trocado, a não ser com --refazer.
-import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { RAIZ, lerJson, gravarJson } from './lib/arquivos.js';
-import { lerFonte, montar } from './lib/reforco.js';
+import { idTema, lerFonte, montar } from './lib/reforco.js';
+import { pacotes, montarPedido, lerPacote } from './lib/reforco-gemini.js';
+import { conferirTudo } from './lib/especialista/index.js';
+import { conferirAssunto as pistas } from './lib/teoria.js';
+import { conferirAssunto as contas } from './lib/conferir-contas.js';
 import { descritor } from '../app-aluna/js/motor/saeb.js';
 
 export const PASTA = join(RAIZ, 'roteiros', 'reforco');
@@ -26,7 +32,39 @@ export function relatorio({ assuntos, motivos }, meta) {
   return linhas.join('\n');
 }
 
+const caminho = (id) => join(PASTA, `${id}.json`);
+const completo = (a) => a.questoes.every((q) => q.porque);
+export const gravados = () => lerFicha().temas.map((t) => lerJson(caminho(idTema(t.hab))));
+
+function prompts() {
+  const ficha = lerFicha();
+  const lotes = pacotes(gravados(), ficha.porPacote);
+  lotes.forEach((l, i) => writeFileSync(join(RAIZ, 'roteiros', 'prompts', `reforco-${i + 1}.md`), montarPedido(l, ficha, i + 1, lotes.length)));
+  console.log(`${lotes.length} pacotes em roteiros/prompts/ (reforco-1.md … reforco-${lotes.length}.md)`);
+}
+
+function aplicar(arquivo, { testar, substituir }) {
+  if (!arquivo || !existsSync(arquivo)) throw new Error('Diga o arquivo da resposta: --aplicar <arquivo>');
+  const ids = new Set(lerFicha().temas.map((t) => idTema(t.hab)));
+  const { prontos, erros, correcoes } = lerPacote(readFileSync(arquivo, 'utf8'), (id) => (ids.has(id) ? lerJson(caminho(id)) : null));
+  correcoes.forEach((x) => console.log(`🔧 ${x}`));
+  erros.slice(0, 30).forEach((x) => console.log(`❌ ${x}`));
+  if (erros.length > 30) console.log(`❌ … e mais ${erros.length - 30}`);
+  for (const a of prontos) {
+    const avisos = [...conferirTudo([a]).filter((x) => x.regra !== 'habilidade').map((x) => `${x.id}: ${x.detalhe}`), ...pistas(a).map((x) => `${x.id}: ${x.tipo}`), ...(a.materia === 'matematica' ? contas(a) : [])];
+    avisos.forEach((x) => console.log(`   ⚠️ ${x}`));
+    const jaTem = completo(lerJson(caminho(a.id)));
+    const grava = !testar && (!jaTem || substituir);
+    if (grava) gravarJson(caminho(a.id), a);
+    console.log(`${grava ? '✅ gravado' : jaTem && !testar ? '⏭️ já tinha porquês (use --substituir)' : '🔎 só teste'}: ${a.id} ${a.titulo}, ${avisos.length} aviso(s)`);
+  }
+  console.log(`Prontos no total: ${gravados().filter(completo).length} de ${ids.size} temas`);
+  if (erros.length) process.exitCode = 1;
+}
+
 function principal(args) {
+  if (args.includes('--prompts')) { prompts(); return; }
+  if (args.includes('--aplicar')) { aplicar(args[args.indexOf('--aplicar') + 1], { testar: args.includes('--testar'), substituir: args.includes('--substituir') }); return; }
   const i = args.indexOf('--fonte');
   const fonte = i >= 0 ? args[i + 1] : '';
   if (!fonte || !existsSync(join(fonte, 'conteudo', 'lp.js'))) throw new Error('Diga a pasta do Ler e Brincar: --fonte <pasta>');

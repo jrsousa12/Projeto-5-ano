@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydcb7dt",
+      "id": "pmydfycmu",
       "tipo": "conteudo",
       "detalhes": [],
-      "texto": "Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/"
+      "texto": "Dono: pedir ao Gemini os 11 pacotes do reforço (roteiros/fila-gemini.md) e enviar os arquivos aqui; o Claude encaixa com node ferramentas/reforco.js --aplicar <arquivo>"
     }
   ]
 }
