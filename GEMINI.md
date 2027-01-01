@@ -16,3 +16,7 @@ Cada script ou roteiro novo ganha aqui uma linha: o que é e quando usar.
 - `node ferramentas/prompt-gemini.js` (Claude usa): monta os pedidos em `roteiros/prompts/` e `roteiros/lotes/`.
 - `node ferramentas/ciclo.js <arquivo>` (Claude usa): confere e encaixa a sua resposta. Por isso siga o formato JSON do pedido à risca.
 - `node ferramentas/reforco.js` (Claude usa): escolhe as questões do reforço, monta os 11 pedidos `roteiros/prompts/reforco-N.md` (`--prompts`) e encaixa a sua resposta (`--aplicar`). Copie as alternativas erradas exatamente como estão no pedido: é por elas que o encaixe funciona.
+
+## Texto oficial da BNCC
+
+`ferramentas/fichas/bncc-oficial.json`: texto literal das habilidades de Língua Portuguesa e Matemática do 1º ao 5º ano (do PDF do MEC). Use quando precisar citar uma habilidade; não escreva o texto de memória.
