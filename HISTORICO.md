@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 40f1f36 -->
+<!-- ultimo-commit: 4236a47 -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -30,6 +30,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `4c4faba` Reforço, etapa 3: encaixa e corrige as respostas do Gemini nos 22 temas
 - 🔧 Etapa 10.5 (Saeb) fechada: 15 de 15 descritores de Português e 28 de 28 de Matemática com questões
 - 📦 `40f1f36` Reforço, etapa 4: passo Degrau na trilha e no painel; 22 temas aprovados
+- 🔧 Textos de 18 habilidades da BNCC comparados com fontes secundárias: nenhuma diferença de sentido; falta conferir no PDF oficial do MEC
+- 📦 `4236a47` Fecha a etapa 10.5 (Saeb) no registro e atualiza a cobertura
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
