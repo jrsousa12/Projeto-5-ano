@@ -55,7 +55,7 @@ test('escolhe por nível, sem repetir molde, e completa com os mais fáceis', ()
   assert.deepEqual(r.assuntos[0].questoes.map((x) => [x.id, x.origem]), [['rf-ef02ma05-q01', 'mat-1']]);
 });
 
-test('ficha e arquivos gravados: 22 temas × 30, descritores válidos, nada no app', () => {
+test('ficha e arquivos gravados: 22 temas × 30, descritores válidos, fora dos assuntos do 5º ano', () => {
   const ficha = lerFicha();
   const arqs = readdirSync(PASTA).filter((f) => f.endsWith('.json'));
   assert.equal(arqs.length, ficha.temas.length);
@@ -63,9 +63,9 @@ test('ficha e arquivos gravados: 22 temas × 30, descritores válidos, nada no a
   const origens = new Set();
   for (const f of arqs) {
     const a = lerJson(join(PASTA, f));
-    assert.equal(a.revisada, false);
+    assert.equal(a.revisada, true, `${a.id} aprovado pelo dono em 01/01/2027`);
     assert.equal(a.questoes.length, ficha.porNivel * 3, a.id);
-    assert.ok(!noApp.has(a.id) && !existsSync(join(CONTEUDO, a.materia, f)), `${a.id} ainda não entra no app`);
+    assert.ok(!noApp.has(a.id) && !existsSync(join(CONTEUDO, a.materia, f)), `${a.id} não é assunto do 5º ano`);
     for (const x of a.questoes) {
       assert.ok(descritor(x.descritor), x.id);
       assert.ok(!ficha.fora[x.origem], `${x.origem} está barrada`);
@@ -89,11 +89,11 @@ test('ida e volta: a resposta completa encaixa nos 22 temas, mesmo com a ordem t
     assert.deepEqual(erros, [], a.id);
     for (const x of prontos[0].questoes) assert.deepEqual(x.porque, x.alternativas.slice(1).map((e) => `porquê de ${e}`), x.id);
     assert.equal(prontos[0].cartoes.length, 4);
-    assert.equal(prontos[0].revisada, false);
+    assert.equal(prontos[0].revisada, a.revisada);
   }
 });
 
-test('os 22 temas gravados estão completos, válidos e ainda escondidos', () => {
+test('os 22 temas gravados estão completos e válidos', () => {
   for (const a of gravados()) {
     assert.deepEqual(validarAssunto(a, [{ id: a.materia, assuntos: [{ id: a.id }] }]), [], a.id);
     assert.ok(a.questoes.every((x) => x.porque.length === x.alternativas.length - 1), a.id);

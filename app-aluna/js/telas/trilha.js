@@ -2,7 +2,7 @@
 import { esc, md } from '../util/html.js';
 import { hoje, dataBonita } from '../util/datas.js';
 import { clauFala } from '../clau.js';
-import { assunto } from '../conteudo.js';
+import { assunto, temasDoDegrau } from '../conteudo.js';
 import { cabecalho } from '../comum.js';
 import { botaoOuvir, calar } from '../voz.js';
 import { ilustracao } from '../ilustracoes/index.js';
@@ -15,15 +15,26 @@ import { PASSOS, passosDe, faseDe, ativos, esperando, concluidos, completarTrilh
 import { questoesPorDescritor, blocosDoApp, descritoresDoApp } from '../questoes-descritor.js';
 import { jogarRodada } from './pratica.js';
 import { mostrarPasso } from './trilha-fim.js';
+import { telaDegrau } from './degrau.js';
+import { precisaDegrau } from '../motor/degrau.js';
 
 const escritasDe = (lista) => lista.filter((x) => !x.q.sorteada);
+
+// Passo de agora; o Degrau entra antes das questões para quem precisa (e há tema do descritor).
+function passoAgora(e, cod) {
+  const fase = faseDe(e.trilha[cod], hoje());
+  const salva = lerRodada();
+  const comecou = salva?.volta === `#trilha/${cod}` && salva.passo === fase; // rodada do passo já aberta: termina antes
+  return temasDoDegrau(cod).length && precisaDegrau(e, cod, fase) && !comecou ? 'degrau' : fase;
+}
 
 function cartaoItem(e, cod, passos) {
   const item = e.trilha[cod];
   const fase = faseDe(item, hoje());
+  const proximo = passoAgora(e, cod);
   const feitos = fase === 'lembrar' ? passos.length : passos.indexOf(item.passo);
   const bolinhas = passos.map((p, i) => `<li class="${i < feitos ? 'feito' : i === feitos ? 'agora' : ''}">${i < feitos ? '✅' : PASSOS[p].icone}<small>${PASSOS[p].nome}</small></li>`).join('');
-  const agora = lerRodada()?.volta === `#trilha/${cod}` ? '▶️ Continuar' : fase === 'cartoes' && item.rever ? '📖 Rever e tentar de novo' : `${PASSOS[fase].icone} ${PASSOS[fase].nome}`;
+  const agora = lerRodada()?.volta === `#trilha/${cod}` ? '▶️ Continuar' : fase === 'cartoes' && item.rever ? '📖 Rever e tentar de novo' : `${PASSOS[proximo].icone} ${PASSOS[proximo].nome}`;
   return `<article class="cartao trilha-item" style="border-left-color:var(--${descritor(cod).materia})">
     <h2>${esc(nomeDescritor(cod))}</h2><ol class="trilha-passos">${bolinhas}</ol>
     <a class="btn" href="#trilha/${cod}">${agora}</a></article>`;
@@ -89,6 +100,8 @@ export async function telaTrilha(app, cod) {
   const cor = `var(--${materia})`;
   const volta = `#trilha/${cod}`;
   const salva = lerRodada();
+  const passo = passoAgora(app.estado, cod);
+  if (passo === 'degrau') { await telaDegrau(app, cod, cor); return; }
   const continua = salva?.volta === volta && salva.passo === fase && salva.itens?.length;
   const semente = continua ? salva.semente : Date.now();
   const lista = (await questoesPorDescritor(materia, semente))[cod] || [];

@@ -121,7 +121,7 @@ test('Reveja: quase toda questão do conteúdo aprovado acha um cartão da liç�
   const pasta = new URL('../app-aluna/conteudo/', import.meta.url);
   let total = 0;
   let achou = 0;
-  for (const m of readdirSync(pasta).filter((x) => !x.includes('.'))) {
+  for (const m of readdirSync(pasta).filter((x) => !x.includes('.') && x !== 'reforco')) {
     for (const f of readdirSync(new URL(`${m}/`, pasta))) {
       const a = JSON.parse(readFileSync(new URL(`${m}/${f}`, pasta)));
       a.questoes.forEach((q) => { total++; if (cartaoDaQuestao(a, q) >= 0) achou++; });

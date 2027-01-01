@@ -1,6 +1,6 @@
 # Reforço: textos e porquês para revisar (gerado por ferramentas/reforco.js --leitura; não editar)
 
-## Achar a informação no texto (rf-ef15lp03) · 🔎 aguardando aprovação
+## Achar a informação no texto (rf-ef15lp03) · ✅ aprovado
 
 > Clau: Quando uma pergunta pede um dado exato, eu sempre volto ao texto para apontar a frase certa antes de responder.
 
@@ -190,7 +190,7 @@
 - ◻️ Uma moeda antiga, do seu pai. — _A moeda foi levada por Pedro e pai não é citado; confira o objeto de Camila._
 - ◻️ Um telefone de disco, do seu pai. — _O objeto acerta, mas o dono erra; releia de quem era o telefone na segunda frase._
 
-## Ideia principal do texto (rf-ef35lp03) · 🔎 aguardando aprovação
+## Ideia principal do texto (rf-ef35lp03) · ✅ aprovado
 
 > Clau: A ideia principal é o fio que liga todas as frases do texto; se eu tirar esse fio, a história perde o sentido.
 
@@ -380,7 +380,7 @@
 - ◻️ Guardar livros velhos evita que eles estraguem. — _O texto mostra o valor de doar livros lidos, não de mantê-los guardados._
 - ◻️ Ana precisava comprar uma estante maior. — _Estante maior não é citada; o motivo da doação foi compartilhar com a creche._
 
-## Descobrir o que o texto não diz (rf-ef35lp04) · 🔎 aguardando aprovação
+## Descobrir o que o texto não diz (rf-ef35lp04) · ✅ aprovado
 
 > Clau: Mesmo quando o texto não diz tudo com todas as letras, eu junto as pistas com o que já conheço para descobrir o sentido.
 
@@ -570,7 +570,7 @@
 - ◻️ Para pular bem alto. — _Dar meia volta é evitar o obstáculo, não pular sobre a poça._
 - ◻️ Porque esqueceu a chave. — _O motivo escrito é ver a poça funda bloqueando a calçada, não uma chave._
 
-## Ler e entender histórias (rf-ef02lp26) · 🔎 aguardando aprovação
+## Ler e entender histórias (rf-ef02lp26) · ✅ aprovado
 
 > Clau: Ler histórias, poemas e fábulas é como abrir janelas para outros mundos; prestando atenção nos detalhes, cada final fica mais claro.
 
@@ -760,7 +760,7 @@
 - ◻️ As flores do jardim. — _As flores são o resultado das palavras doces, não o que o poema compara às sementes._
 - ◻️ Os livros da estante. — _Livros não são citados no poema; releia o início do primeiro verso._
 
-## Pontuação (rf-ef02lp09) · 🔎 aguardando aprovação
+## Pontuação (rf-ef02lp09) · ✅ aprovado
 
 > Clau: Os sinais de pontuação mostram o tom de cada frase; quando escolho o sinal certo, a leitura flui sem confusão.
 
@@ -951,7 +951,7 @@
 - ◻️ uma pergunta sem voz — _O travessão justamente dá voz ao personagem no diálogo escrito._
 - ◻️ o fim da história — _O travessão abre a fala da mãe, não encerra a narrativa._
 
-## Sinônimos e antônimos (rf-ef02lp10) · 🔎 aguardando aprovação
+## Sinônimos e antônimos (rf-ef02lp10) · ✅ aprovado
 
 > Clau: Testar a palavra nova dentro da mesma frase me ajuda na hora a saber se o sentido ficou parecido ou virou o contrário.
 
@@ -1139,7 +1139,7 @@
 - ◻️ baixo — _'Baixo' descreve pouca altura ou profundidade, parecido com 'raso'._
 - ◻️ plano — _'Plano' indica superfície reta, sem relação com profundidade da piscina._
 
-## Comparar números (rf-ef02ma01) · 🔎 aguardando aprovação
+## Comparar números (rf-ef02ma01) · ✅ aprovado
 
 > Clau: Para comparar números sem errar, eu olho primeiro as dezenas e só depois comparo as unidades.
 
@@ -1331,7 +1331,7 @@
 - ◻️ 78 — _78 é 79 − 1 (antecessor); para o sucessor, faça 79 + 1._
 - ◻️ 89 — _89 é 79 + 10 (uma dezena a mais), não 79 + 1._
 
-## Montar e desmontar números (rf-ef02ma04) · 🔎 aguardando aprovação
+## Montar e desmontar números (rf-ef02ma04) · ✅ aprovado
 
 > Clau: Quando separo dezenas e unidades, cada número vira peças simples de montar, somar ou tirar de cabeça.
 
@@ -1522,7 +1522,7 @@
 - ◻️ 80 — _80 tirou apenas 2 unidades (82 − 2) em vez de 2 dezenas (82 − 20)._
 - ◻️ 72 — _72 tirou só 1 dezena (82 − 10); faltou tirar a outra dezena._
 
-## Somas e subtrações (rf-ef02ma05) · 🔎 aguardando aprovação
+## Somas e subtrações (rf-ef02ma05) · ✅ aprovado
 
 > Clau: Quando eu completo 10 primeiro e confiro a subtração com a adição, as contas de cabeça ficam muito mais rápidas.
 
@@ -1710,7 +1710,7 @@
 - ◻️ 8 — _7 + 8 dá 15, faltando 1 para 16. Faça 16 − 7 = 9._
 - ◻️ 11 — _7 + 11 dá 18, passando 2 de 16. O número que completa é 9._
 
-## Problemas de somar e tirar (rf-ef02ma06) · 🔎 aguardando aprovação
+## Problemas de somar e tirar (rf-ef02ma06) · ✅ aprovado
 
 > Clau: Em problemas de duas contas, eu resolvo a primeira etapa, anoto o resultado e volto à pergunta para finalizar sem pressa.
 
@@ -1901,7 +1901,7 @@
 - ◻️ 90 — _51 + 38 dá 89, pois 1 + 8 = 9 e 50 + 30 = 80._
 - ◻️ 98 — _98 inverteu parte da conta; somando unidades (1 + 8 = 9) e dezenas (5 + 3 = 8), dá 89._
 
-## Multiplicar (rf-ef02ma07) · 🔎 aguardando aprovação
+## Multiplicar (rf-ef02ma07) · ✅ aprovado
 
 > Clau: Quando vejo grupos iguais ou fileiras organizadas, eu troco a soma repetida por uma multiplicação e chego ao total bem mais rápido.
 
@@ -2089,7 +2089,7 @@
 - ◻️ 20 — _9 × 10 é 90; faltando 20, chegaria a 110. De 90 para 100 faltam 10._
 - ◻️ 9 — _9 é a quantidade de pacotes; são 90 figurinhas, faltando 10 para 100._
 
-## Dobro e metade (rf-ef02ma08) · 🔎 aguardando aprovação
+## Dobro e metade (rf-ef02ma08) · ✅ aprovado
 
 > Clau: Dobro é somar o número com ele mesmo e metade é repartir em duas partes iguais; um sempre desfaz o outro.
 
@@ -2277,7 +2277,7 @@
 - ◻️ 61 — _A metade de 40 é 20; somando 40 + 20 obtemos 60, não 61._
 - ◻️ 81 — _81 passa até do dobro de 40 (80). Metade de 40 é 20, e 40 + 20 = 60._
 
-## Sólidos nos objetos (rf-ef02ma14) · 🔎 aguardando aprovação
+## Sólidos nos objetos (rf-ef02ma14) · ✅ aprovado
 
 > Clau: Quando eu observo as faces planas, as partes curvas, as pontas e as arestas, reconheço qualquer sólido nos objetos ao meu redor.
 
@@ -2469,7 +2469,7 @@
 - ◻️ 4 quadrados e 1 triângulo — _Você inverteu as quantidades: só a base é quadrada (1), e os 4 lados são triângulos._
 - ◻️ 5 triângulos — _A base dessa pirâmide é um quadrado (1 quadrado + 4 triângulos), não um triângulo._
 
-## Pesado, leve e litro (rf-ef02ma17) · 🔎 aguardando aprovação
+## Pesado, leve e litro (rf-ef02ma17) · ✅ aprovado
 
 > Clau: Eu olho sempre o que a pergunta mede: quilo e grama para peso, litro e mililitro para líquidos, sem misturar as unidades.
 
@@ -2660,7 +2660,7 @@
 - ◻️ 600 gramas — _600 g é o que Tia Clara já tem; para 1000 g faltam 400 g._
 - ◻️ 500 gramas — _600 + 500 dá 1100 g, passando de 1000 g. Faça 1000 − 600 = 400 g._
 
-## Calendário e semana (rf-ef02ma18) · 🔎 aguardando aprovação
+## Calendário e semana (rf-ef02ma18) · ✅ aprovado
 
 > Clau: Quando eu conto dias e semanas no calendário, nunca conto o dia de hoje como se já tivesse passado.
 
@@ -2851,7 +2851,7 @@
 - ◻️ 5 meses — _8 − 3 = 5 não inclui março e agosto juntos; contando ambos, são 6 meses._
 - ◻️ 8 meses — _8 é apenas o número do mês de agosto; faltou tirar janeiro e fevereiro._
 
-## Moedas e cédulas (rf-ef02ma20) · 🔎 aguardando aprovação
+## Moedas e cédulas (rf-ef02ma20) · ✅ aprovado
 
 > Clau: Quando conto dinheiro, eu sempre somo o valor de cada nota ou moeda em vez de contar só quantas peças existem.
 
@@ -3042,7 +3042,7 @@
 - ◻️ 11 — _11 é 5 + 6 (somou em vez de multiplicar). São 6 cofrinhos de 5: 6 × 5 = 30._
 - ◻️ 36 — _36 é 6 × 6; com 5 reais em cada um dos 6 cofrinhos: 6 × 5 = 30._
 
-## Números até 1000 (rf-ef03ma01) · 🔎 aguardando aprovação
+## Números até 1000 (rf-ef03ma01) · ✅ aprovado
 
 > Clau: Em números de três algarismos, eu olho primeiro as centenas, depois as dezenas e nunca deixo o zero sumir.
 
@@ -3233,7 +3233,7 @@
 - ◻️ 729 — _729 é maior que 725, ficando fora do intervalo pedido._
 - ◻️ 791 — _791 passa muito de 725 e não termina em 9._
 
-## Fatos de somar e multiplicar (rf-ef03ma03) · 🔎 aguardando aprovação
+## Fatos de somar e multiplicar (rf-ef03ma03) · ✅ aprovado
 
 > Clau: Quando eu decoro os fatos básicos e lembro que trocar a ordem dos fatores não muda o produto, multiplico sem travar.
 
@@ -3421,7 +3421,7 @@
 - ◻️ 13 — _13 é 6 + 7 (somou em vez de multiplicar). 6 aquários de 7: 6 × 7 = 42._
 - ◻️ 49 — _49 é 7 × 7 (1 aquário a mais). Com 6 aquários: 42 peixes._
 
-## Problemas de contas (rf-ef03ma06) · 🔎 aguardando aprovação
+## Problemas de contas (rf-ef03ma06) · ✅ aprovado
 
 > Clau: Quando armo a conta com unidade embaixo de unidade e cuido de cada troca, nenhum número de três algarismos me assusta.
 
@@ -3610,7 +3610,7 @@
 - ◻️ 196 — _Entregues: 245 + 180 = 425; restam 620 − 425 = 195 (não 196)._
 - ◻️ 205 — _Você esqueceu a dezena trocada em 620 − 425. Confira: 195 + 425 = 620._
 
-## Problemas de multiplicar (rf-ef03ma07) · 🔎 aguardando aprovação
+## Problemas de multiplicar (rf-ef03ma07) · ✅ aprovado
 
 > Clau: Seja em grupos iguais, fileiras ou combinações de roupas, eu multiplico primeiro e nunca esqueço de somar os soltos no fim.
 
@@ -3798,7 +3798,7 @@
 - ◻️ 17 — _17 é 9 + 8 (somou em vez de multiplicar). 9 × 8 = 72 mexericas._
 - ◻️ 80 — _80 é 10 × 8 (1 sacola a mais). Tire 8 de 80: 72._
 
-## Dividir (rf-ef03ma08) · 🔎 aguardando aprovação
+## Dividir (rf-ef03ma08) · ✅ aprovado
 
 > Clau: Para conferir toda divisão, eu multiplico o resultado pelo divisor e somo o resto; sempre preciso voltar ao número inicial.
 
@@ -3986,7 +3986,7 @@
 - ◻️ 73 — _8 × 73 dá 584, passando de 576. Confira: 8 × 72 = 576._
 - ◻️ 568 — _568 é 576 − 8 (subtraiu em vez de dividir). Faça 576 ÷ 8 = 72._
 
-## Compras e troco (rf-ef03ma24) · 🔎 aguardando aprovação
+## Compras e troco (rf-ef03ma24) · ✅ aprovado
 
 > Clau: Para calcular o troco sem erro, eu somo primeiro tudo o que foi comprado e depois tiro esse total do dinheiro pago.
 

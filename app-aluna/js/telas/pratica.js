@@ -78,9 +78,18 @@ export async function telaPratica(app, alvo = null, treino = false, mid = null) 
   await jogarRodada(app, rodada, { cor, voltar, fim: () => mostrarResultado(app, rodada, cor) });
 }
 
+// O que cada resposta conta: revisão, estatísticas, sequência e figurinhas.
+function registrarNasEstatisticas(app, q, aid, certa) {
+  registrarResposta(app.estado, q, aid, certa, hoje());
+  app.salvar();
+  const fig = figurinhaNova(app.estado);
+  if (fig) { app.salvar(); toast(`${fig.emoji} Figurinha nova no álbum: <strong>${fig.nome}</strong>!`); }
+}
+
 // Joga uma rodada já montada (prática, revisão, treino, relâmpago e trilha), com correção na hora.
-export async function jogarRodada(app, rodada, { cor, voltar, fim }) {
-  const mapa = await questoesDe(rodada.itens, rodada.semente);
+// O Degrau passa os seus: questoes (de onde vêm), licao (para o Reveja) e registrar (não conta nas estatísticas).
+export async function jogarRodada(app, rodada, { cor, voltar, fim, questoes = questoesDe, licao, registrar = registrarNasEstatisticas }) {
+  const mapa = await questoes(rodada.itens, rodada.semente);
   rodada.itens = rodada.itens.filter((x) => mapa.has(x.id));
 
   if (!rodada.itens.length) {
@@ -108,16 +117,13 @@ export async function jogarRodada(app, rodada, { cor, voltar, fim }) {
     montarQuestao(q, app.tela.querySelector('.area-resposta'), (resposta, marcar) => {
       const certa = correta(q, resposta);
       marcar(certa);
-      registrarResposta(app.estado, q, aid, certa, hoje());
       if (certa) rodada.acertos++;
       (rodada.res ||= [])[rodada.i] = { certa, pq: certa ? '' : porqueErrou(q, resposta) };
       rodada.errosSeg = certa ? 0 : (rodada.errosSeg || 0) + 1;
       rodada.i++;
       gravarRodada(rodada);
-      app.salvar();
+      registrar(app, q, aid, certa);
       certa ? somAcerto() : somErro();
-      const fig = figurinhaNova(app.estado);
-      if (fig) { app.salvar(); toast(`${fig.emoji} Figurinha nova no álbum: <strong>${fig.nome}</strong>!`); }
       mostrarRetorno(q, resposta, certa, aid);
     });
     if (app.estado.ajustes.vozAuto) app.tela.querySelector('.btn-ouvir')?.click();
@@ -127,7 +133,7 @@ export async function jogarRodada(app, rodada, { cor, voltar, fim }) {
     const el = app.tela.querySelector('.retorno');
     const pq = certa ? '' : porqueErrou(q, resposta);
     const fala = reacao(certa, app.estado.seqAcertos, rodada.errosSeg || 0);
-    const reveja = certa ? '' : await caixaReveja(aid, q);
+    const reveja = certa ? '' : await caixaReveja(aid, q, licao);
     el.innerHTML = `<div class="caixa-retorno ${certa ? 'ok' : 'erro'}">
       <div class="retorno-clau">${clau(fala.exp, 64)}<strong>${fala.texto}</strong></div>
       ${certa ? '' : respostaCertaHtml(q)}

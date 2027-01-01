@@ -2,11 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: ler relatorios/reforco-leitura.md e aprovar os 22 temas do reforço**
+**Dono: testar no celular o passo Degrau (Minha trilha) e dizer se algo precisa mudar**
 - Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-
-### Depois, nesta ordem
-2. Reforço de 2º e 3º ano, etapa 4: passo Degrau na trilha e no painel, com testes (plano aprovado no NOTAS.md) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
@@ -31,6 +28,7 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Etapas**: (1) motor que escolhe e converte as 660, escondidas; (2) Gemini escreve o porquê das erradas (1320 frases) e os textos de estudo dos 22 temas; (3) conferir e dono aprovar; (4) passo "Degrau" na trilha e no painel, com testes.
 - **Etapa 1 feita**: `ferramentas/reforco.js` gravou as 660 em `roteiros/reforco/` (19 descritores). O Claude leu todas as escolhidas; as ruins ficaram em `fora`, com o motivo, na ficha `ferramentas/fichas/reforco.json`. "Comparar números" ficou em D13 (não D14); dentro de um tema, a pergunta pode mudar o descritor (regras na ficha).
 - **Etapa 2, pedidos prontos**: 11 pacotes de 2 temas em `roteiros/prompts/reforco-N.md`, na `roteiros/fila-gemini.md`. O Gemini devolve cada porquê junto do texto da errada; se ele trocar ou mudar uma alternativa, o motor avisa e não grava. Regra dos textos: nunca dizer à aluna que é matéria de 2º/3º ano.
+- **Etapa 4 feita (01/01/2027)**: o dono aprovou os 22 temas; passo "🪜 Degrau" na trilha e no painel (detalhes em `app-aluna/RECURSOS.md`). Os temas moraram em `roteiros/reforco/` e agora ficam em `app-aluna/conteudo/reforco/`.
 - **Etapa 3, respostas encaixadas (01/01/2027)**: 22 temas completos em `roteiros/reforco/`, `revisada: false`. Consertos depois da leitura: 1 questão com duas respostas certas (`rf-ef02ma01-q12`, a errada 19 virou 32), 1 enunciado que citava o 2º ano (`rf-ef02ma06-q30`), porquês com o caminho do erro trocado e exemplos que entregavam questões. **Não usar `--refazer`**: apagaria porquês e consertos.
 
 ## 30/12/2026 — etapa 11 (calendário)

@@ -1,0 +1,67 @@
+{
+  "LP-D1": [
+    "rf-ef02lp26",
+    "rf-ef15lp03"
+  ],
+  "LP-D14": [
+    "rf-ef02lp09"
+  ],
+  "LP-D3": [
+    "rf-ef02lp10"
+  ],
+  "LP-D4": [
+    "rf-ef02lp26",
+    "rf-ef35lp04"
+  ],
+  "LP-D6": [
+    "rf-ef35lp03"
+  ],
+  "LP-D8": [
+    "rf-ef02lp26"
+  ],
+  "MA-D10": [
+    "rf-ef02ma20"
+  ],
+  "MA-D13": [
+    "rf-ef02ma01",
+    "rf-ef03ma01"
+  ],
+  "MA-D15": [
+    "rf-ef02ma04"
+  ],
+  "MA-D17": [
+    "rf-ef02ma05"
+  ],
+  "MA-D18": [
+    "rf-ef02ma08",
+    "rf-ef03ma03"
+  ],
+  "MA-D19": [
+    "rf-ef02ma05",
+    "rf-ef02ma06",
+    "rf-ef03ma06"
+  ],
+  "MA-D2": [
+    "rf-ef02ma14"
+  ],
+  "MA-D20": [
+    "rf-ef02ma07",
+    "rf-ef02ma08",
+    "rf-ef03ma03",
+    "rf-ef03ma07",
+    "rf-ef03ma08"
+  ],
+  "MA-D23": [
+    "rf-ef02ma20",
+    "rf-ef03ma24"
+  ],
+  "MA-D6": [
+    "rf-ef02ma17"
+  ],
+  "MA-D7": [
+    "rf-ef02ma17"
+  ],
+  "MA-D8": [
+    "rf-ef02ma18"
+  ]
+}

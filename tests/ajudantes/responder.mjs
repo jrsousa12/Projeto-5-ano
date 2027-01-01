@@ -3,7 +3,8 @@ import { readFileSync } from 'node:fs';
 import { questoesSorteadas } from '../../app-aluna/js/motor/sorteio.js';
 import { semMarcas } from '../../app-aluna/js/util/html.js';
 
-const ler = (rel) => JSON.parse(readFileSync(new URL(`../../app-aluna/conteudo/${rel}`, import.meta.url)));
+export const lerConteudo = (rel) => JSON.parse(readFileSync(new URL(`../../app-aluna/conteudo/${rel}`, import.meta.url)));
+const ler = lerConteudo;
 
 // Mapa id → questão de todos os assuntos com conteúdo de uma matéria (a prévia mostra também os não aprovados).
 export function questoesDaMateria(mid) {

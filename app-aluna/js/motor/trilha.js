@@ -17,6 +17,7 @@ export const PASSOS = {
   treino: { icone: '🌿', nome: 'Treinar', nivel: 1, n: 5 },
   desafio: { icone: '🌼', nome: 'Desafio final', nivel: 3, n: 5 },
   lembrar: { icone: '🌳', nome: 'Você ainda lembra?', nivel: 2, n: 3 },
+  degrau: { icone: '🪜', nome: 'Degrau', nivel: 1, n: 5 }, // fora de passosDe: ver motor/degrau.js
 };
 export const passosDe = (escritas) => (escritas < POUCAS ? ['cartoes', 'treino'] : ['cartoes', 'facil', 'media', 'desafio']);
 

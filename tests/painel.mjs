@@ -29,6 +29,7 @@ try {
     historico: [{ data: '2026-12-03', assunto: 'ma-porcentagem', acertos: 8, total: 10 }],
     descritores: { 'LP-D1': { acertos: 9, erros: 1, recentes: '1111111110' }, 'MA-D26': { acertos: 3, erros: 7, recentes: '0100100100' }, 'LP-D3': { acertos: 1, erros: 1, recentes: '01' } },
     diagnostico: { andamento: {}, resultados: { 'LP-D1': { inicio: 0, pts: 2, data: '2026-12-20' }, 'LP-D3': { inicio: 1, pts: 1, data: '2026-12-20' }, 'MA-D26': { inicio: 3, pts: 3, data: '2026-12-20' } } },
+    degrau: { 'LP-D1': { rodadas: 2, acertos: 7, total: 10, data: '2026-12-22', ultimas: [] } },
     trilha: { 'LP-D1': { passo: 'desafio', rever: false, voltas: 0, ultimas: [], desde: '2026-12-20', lembrar: '2026-12-28', concluida: '2026-12-28' },
       'LP-D3': { passo: 'media', rever: true, voltas: 2, ultimas: [], desde: '2026-12-20', lembrar: '', concluida: '' } },
   })));
@@ -59,7 +60,7 @@ try {
   await prof.evaluate(() => { delete navigator.clipboard.writeText; });
   const linha = (t) => prof.locator('.recomposicao tbody tr', { hasText: t }).innerText();
   const [d1, d3, d26] = [await linha('Achar informações'), await linha('sentido das palavras'), await linha('Porcentagem')];
-  conferir(d1.includes('Errou as duas') && d1.includes('Avançou') && d1.includes('Concluída em 28/12'), 'recomposição: descritor que avançou e concluiu a trilha');
+  conferir(d1.includes('Errou as duas') && d1.includes('Avançou') && d1.includes('Concluída em 28/12') && d1.includes('Degrau: 7 de 10 (2 vezes)'), 'recomposição: descritor que avançou e concluiu a trilha');
   conferir(d3.includes('Poucas para avaliar') && d3.includes('Passo 3 de 4') && d3.includes('2 vezes'), 'recomposição: passo da trilha e voltas');
   conferir(d26.includes('Acertou as duas') && d26.includes('Caiu'), 'recomposição: descritor que caiu');
   conferir(await prof.locator('.recomposicao').evaluate((t) => t.scrollWidth <= t.clientWidth + 1 && t.getBoundingClientRect().right <= 390), 'tabela da recomposição cabe na largura do celular');

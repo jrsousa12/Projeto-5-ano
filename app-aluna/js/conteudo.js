@@ -6,6 +6,7 @@ import { hoje as diaDeHoje, diaDeReferencia } from './util/datas.js';
 
 let materias = null;
 let indice = null;
+let degraus = {}; // reforço: descritor → temas do passo "Degrau" (conteudo/reforco/)
 let atividades = [];
 let ajustes = null; // questões escondidas/criadas pelo professor (estado.professor)
 let calendario = null; // datas do professor (estado.calendario.atual)
@@ -18,8 +19,8 @@ async function json(caminho) {
 }
 
 export async function iniciarConteudo() {
-  [materias, indice, atividades] = await Promise.all([json('conteudo/materias.json'), json('conteudo/indice.json'),
-    json('conteudo/atividades.json').then((d) => d.atividades).catch(() => [])]);
+  [materias, indice, atividades, degraus] = await Promise.all([json('conteudo/materias.json'), json('conteudo/indice.json'),
+    json('conteudo/atividades.json').then((d) => d.atividades).catch(() => []), json('conteudo/degraus.json').catch(() => ({}))]);
   return materias.materias;
 }
 
@@ -55,6 +56,10 @@ export async function assunto(aid) {
   const dados = cache.get(aid);
   return ajustes ? { ...dados, questoes: aplicarAjustes(aid, dados.questoes, ajustes) } : dados;
 }
+
+// Temas de reforço ficam fora de materias.json: não entram em simulado, prova, missão nem revisão.
+export const temasDoDegrau = (cod) => degraus[cod] || [];
+export const temaDoDegrau = (id) => json(`conteudo/reforco/${id}.json`);
 
 // Próxima prova a partir de hoje (data e matérias do dia).
 // Depois das 12h, as provas de hoje não contam mais (ver diaDeReferencia).

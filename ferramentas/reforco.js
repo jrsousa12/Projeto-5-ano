@@ -3,12 +3,12 @@
 //      node ferramentas/reforco.js --prompts                         → roteiros/prompts/reforco-N.md (2 temas por pacote)
 //      node ferramentas/reforco.js --aplicar <resposta> [--testar] [--substituir]  → encaixa a resposta do Gemini
 //      node ferramentas/reforco.js --leitura                         → relatorios/reforco-leitura.md (para o dono revisar)
-// Grava em roteiros/reforco/<id>.json: fora do app, sem "porque" nem textos de estudo (etapa 2, Gemini).
+// Grava em app-aluna/conteudo/reforco/<id>.json (o passo "Degrau" do app): fora de materias.json, sem "porque" nem textos de estudo (Gemini).
 // Arquivo que já recebeu "porque" não é trocado, a não ser com --refazer.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { RAIZ, lerJson, gravarJson } from './lib/arquivos.js';
+import { RAIZ, CONTEUDO, lerJson, gravarJson } from './lib/arquivos.js';
 import { idTema, lerFonte, montar } from './lib/reforco.js';
 import { pacotes, montarPedido, lerPacote, leitura } from './lib/reforco-gemini.js';
 import { conferirTudo } from './lib/especialista/index.js';
@@ -16,7 +16,7 @@ import { conferirAssunto as pistas } from './lib/teoria.js';
 import { conferirAssunto as contas } from './lib/conferir-contas.js';
 import { descritor } from '../app-aluna/js/motor/saeb.js';
 
-export const PASTA = join(RAIZ, 'roteiros', 'reforco');
+export const PASTA = join(CONTEUDO, 'reforco');
 export const lerFicha = () => lerJson(join(RAIZ, 'ferramentas', 'fichas', 'reforco.json'));
 
 export function relatorio({ assuntos, motivos }, meta) {
@@ -93,7 +93,7 @@ function principal(args) {
     if (existsSync(arq) && !args.includes('--refazer') && lerJson(arq).questoes.some((q) => q.porque)) { pulados++; continue; }
     gravarJson(arq, a);
   }
-  console.log(`Gravados ${r.assuntos.length - pulados} em roteiros/reforco/${pulados ? ` · ${pulados} já com "porque", não mexidos` : ''}`);
+  console.log(`Gravados ${r.assuntos.length - pulados} em app-aluna/conteudo/reforco/${pulados ? ` · ${pulados} já com "porque", não mexidos` : ''}`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {

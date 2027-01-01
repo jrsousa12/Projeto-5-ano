@@ -2,7 +2,7 @@
 // parou, passos até o fim e a volta depois de 7 dias.
 // Uso: node tests/trilha.mjs (FOTOS=pasta salva capturas)
 import { iniciarServidor } from './ajudantes/servidor.mjs';
-import { responder, questoesDaMateria, questaoDaRodada } from './ajudantes/responder.mjs';
+import { responder, questoesDaMateria, questaoDaRodada, lerConteudo } from './ajudantes/responder.mjs';
 import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
 
 const srv = await iniciarServidor();
@@ -57,6 +57,36 @@ try {
   conferir(await p.locator('.cartao-licao').count() === 3, 'mostra 3 cartões');
   await foto(p, 'tr2-cartoes');
   await p.locator('.entendi').click();
+
+  // Errou as duas no ponto de partida: antes de aquecer vem o Degrau (tema de reforço, fora das estatísticas).
+  const reforco = new Map(['rf-ef02lp26', 'rf-ef15lp03'].flatMap((id) => lerConteudo(`reforco/${id}.json`).questoes.map((q) => [q.id, q])));
+  const degrau = async (erradas) => {
+    await p.waitForSelector('.degrau-cartoes');
+    conferir(await p.locator('.cartao-licao').count() >= 2, 'degrau mostra os cartões do tema');
+    conferir(!/\dº ano|reforço|fácil/i.test(await p.locator('.degrau-cartoes').innerText()), 'não diz de que ano é o tema');
+    await foto(p, 'dg1-cartoes');
+    await p.locator('.entendi').click();
+    for (let n = 0; n < 5; n++) {
+      await p.locator('.placar', { hasText: `Questão ${n + 1} de 5` }).waitFor();
+      const r = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada')));
+      await responder(p, reforco.get(r.itens[r.i].id), n >= erradas);
+      if (n === 0) {
+        await foto(p, 'dg2-erro');
+        conferir(await p.locator('.retorno .link-licao').count() === 0, 'reveja do degrau não tem página de lição');
+      }
+      await p.locator('.retorno .proxima').click();
+    }
+    await p.waitForSelector('.degrau-fim');
+  };
+  const antesDoDegrau = await estado();
+  await degrau(2);
+  await foto(p, 'dg3-fim');
+  const depois = await estado();
+  conferir(depois.degrau['LP-D1'].acertos === 3 && depois.degrau['LP-D1'].total === 5, 'degrau guardado à parte');
+  for (const campo of ['habilidades', 'descritores', 'caderno', 'questoes', 'seqAcertos', 'missao', 'assuntos']) {
+    conferir(JSON.stringify(depois[campo]) === JSON.stringify(antesDoDegrau[campo]), `degrau não mexe em ${campo}`);
+  }
+  await p.locator('.seguir').click();
   await jogar(0, 5, (n) => n > 1);
   await p.waitForSelector('.trilha-fim');
   conferir((await p.locator('.trilha-fim').innerText()).includes('acerte 4 de 5'), '3 de 5: não avança e explica a meta');
@@ -64,6 +94,8 @@ try {
   const antes = (await estado()).trilha['LP-D1'].ultimas;
   await p.locator('.seguir').click();
   await p.locator('.entendi').click();
+  await degrau(0); // não bateu a meta: degrau de novo, com outras questões
+  await p.locator('.seguir').click();
   await jogar(0, 2, () => true);
   const agora = await p.evaluate(() => JSON.parse(localStorage.getItem('clau-rodada')).itens.map((x) => x.id));
   // São 8 questões de nível 1: 3 novas dessas + 2 do nível seguinte, nenhuma repetida.

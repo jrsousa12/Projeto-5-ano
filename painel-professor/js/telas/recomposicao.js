@@ -28,12 +28,14 @@ function celulaTrilha(t) {
   return `${passo}${voltas}`;
 }
 
+const celulaDegrau = (d) => (d ? `<br><small>🪜 Degrau: ${d.acertos} de ${d.total} (${d.rodadas} ${d.rodadas === 1 ? 'vez' : 'vezes'})</small>` : '');
+
 export function recomposicaoHtml(r) {
   if (!trazRecomposicao(r)) return '<p class="nota">Este relatório é de uma versão antiga do app. Peça um relatório novo para ver esta parte.</p>';
   const l = recomposicao(r);
   if (!l.length) return '<p class="nota">Ainda não fez o "🧭 Meu ponto de partida".</p>';
-  return `<p class="nota">Ponto de partida: 2 questões por descritor. Agora: últimas 10 questões. Trilha: reforço, com meta de 80% em cada passo.</p>
+  return `<p class="nota">Ponto de partida: 2 questões por descritor. Agora: últimas 10 questões. Trilha: reforço, com meta de 80% em cada passo. 🪜 Degrau: questões mais simples (2º e 3º ano) antes do passo; não contam nas outras notas.</p>
     <table class="tabela recomposicao"><thead><tr><th>Descritor</th><th>Ponto de partida</th><th>Agora</th><th>Trilha</th></tr></thead><tbody>
     ${l.map((x) => `<tr><td><b>${x.cod.startsWith('LP') ? '📝' : '➗'} ${esc(x.curto)}</b><br><small>${esc(nomeDescritor(x.cod))}</small></td><td>${celulaPartida(x.partida)}</td>
-      <td>${celulaAgora(x)}</td><td>${celulaTrilha(x.trilha)}</td></tr>`).join('')}</tbody></table>`;
+      <td>${celulaAgora(x)}</td><td>${celulaTrilha(x.trilha)}${celulaDegrau(x.degrau)}</td></tr>`).join('')}</tbody></table>`;
 }

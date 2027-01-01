@@ -2,16 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydhtigw",
+      "id": "pmydiqmkq",
       "tipo": "revisar",
       "detalhes": [],
-      "texto": "Dono: ler relatorios/reforco-leitura.md e aprovar os 22 temas do reforço"
-    },
-    {
-      "id": "pmydhtifw",
-      "tipo": "codigo-novo",
-      "detalhes": [],
-      "texto": "Reforço de 2º e 3º ano, etapa 4: passo Degrau na trilha e no painel, com testes (plano aprovado no NOTAS.md)"
+      "texto": "Dono: testar no celular o passo Degrau (Minha trilha) e dizer se algo precisa mudar"
     }
   ]
 }

@@ -20,6 +20,8 @@ function trilhaDe(dados, dia) {
   return { ...item, fase: faseDe(item, dia), numero: passos.indexOf(passo) + 1, total: passo === 'cartoes' ? null : passos.length };
 }
 
+const degrauDe = (d) => (d ? { rodadas: d[0], acertos: d[1], total: d[2], data: d[3] } : null);
+
 function mudanca(partida, meta) {
   if (!partida || !meta || meta.n < MIN_COMPARAR) return '';
   if (partida.inicio.fraco && meta.nivel === 'dominada') return 'avancou';
@@ -38,6 +40,6 @@ export function recomposicao(r) {
     const partida = p ? { inicio: PARTIDAS[p[0]], ultimo: PARTIDAS[p[1]], refeito: p[0] !== p[1], data: p[2] } : null;
     const meta = metas.get(cod) || null;
     return { cod, curto: descritor(cod).curto, partida, meta, poucas: Boolean(meta && meta.n < MIN_COMPARAR),
-      mudou: mudanca(partida, meta), trilha: trilhaDe(r.l?.[cod], r.d) };
+      mudou: mudanca(partida, meta), trilha: trilhaDe(r.l?.[cod], r.d), degrau: degrauDe(r.dg?.[cod]) };
   }).sort((a, b) => ordem(a) - ordem(b) || a.cod.slice(0, 2).localeCompare(b.cod.slice(0, 2)) || num(a.cod) - num(b.cod));
 }

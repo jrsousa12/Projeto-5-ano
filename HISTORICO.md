@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f69c0c7 -->
+<!-- ultimo-commit: 4c4faba -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -24,6 +24,10 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `dd255ee` Reforço de 2º e 3º ano, etapa 1: motor escolhe e converte 660 questões do Ler e Brincar
 - ✅ Resolvido: Dono: pedir ao Gemini os 11 pacotes do reforço (roteiros/fila-gemini.md) e enviar os arquivos aqui; o Claude encaixa com node ferramentas/reforco.js --aplicar <arquivo> — Etapa 3: os 11 pacotes do Gemini foram encaixados nos 22 temas do reforço, lidos e corrigidos (escondidos, aguardando a aprovação do dono)
 - 📦 `f69c0c7` Reforço, etapa 2: 11 pedidos do Gemini e motor que encaixa as respostas
+- 👍 Aprovado pelo dono: reforço (22 temas)
+- ✅ Resolvido: Dono: ler relatorios/reforco-leitura.md e aprovar os 22 temas do reforço — Dono aprovou os 22 temas do reforço (01/01/2027)
+- ✅ Resolvido: Reforço de 2º e 3º ano, etapa 4: passo Degrau na trilha e no painel, com testes (plano aprovado no NOTAS.md) — Etapa 4 do reforço: passo Degrau na trilha e no painel, com testes; temas em app-aluna/conteudo/reforco/
+- 📦 `4c4faba` Reforço, etapa 3: encaixa e corrige as respostas do Gemini nos 22 temas
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
