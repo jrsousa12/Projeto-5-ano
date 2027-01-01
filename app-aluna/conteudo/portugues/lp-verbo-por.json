@@ -413,8 +413,7 @@
         "'pôr' indica ação, e não fenômeno da natureza."
       ],
       "explicacao": "O verbo 'pôr' vem do antigo verbo 'poer' (terminado em -er), por isso faz parte da 2ª conjugação.",
-      "dica": "Lembre qual era a antiga forma do verbo 'pôr'.",
-      "nova": true
+      "dica": "Lembre qual era a antiga forma do verbo 'pôr'."
     },
     {
       "id": "lp-verbo-por-q22",
@@ -434,8 +433,7 @@
         "'pomos' combina com 'nós'."
       ],
       "explicacao": "Na 3ª pessoa do plural do presente do indicativo: 'eles/elas põem'.",
-      "dica": "Repare que quem faz a ação é 'Eles', no plural.",
-      "nova": true
+      "dica": "Repare que quem faz a ação é 'Eles', no plural."
     },
     {
       "id": "lp-verbo-por-q23",
@@ -444,8 +442,7 @@
       "nivel": 1,
       "afirmacao": "Os verbos 'repor', 'propor', 'compor' e 'dispor' são derivados do verbo 'pôr'.",
       "resposta": true,
-      "explicacao": "Verdadeiro! Todos eles derivam de 'pôr', seguem sua conjugação e pertencem à 2ª conjugação.",
-      "nova": true
+      "explicacao": "Verdadeiro! Todos eles derivam de 'pôr', seguem sua conjugação e pertencem à 2ª conjugação."
     },
     {
       "id": "lp-verbo-por-q24",
@@ -465,8 +462,7 @@
         "'pusemos' está no pretérito perfeito (passado), não no presente."
       ],
       "explicacao": "Na 1ª pessoa do plural do presente do indicativo: 'nós pomos'.",
-      "dica": "Procure a forma do presente que combina com 'nós'.",
-      "nova": true
+      "dica": "Procure a forma do presente que combina com 'nós'."
     },
     {
       "id": "lp-verbo-por-q25",
@@ -486,8 +482,7 @@
         "'reponho' é presente do indicativo."
       ],
       "explicacao": "Assim como 'eu porei', no derivado temos 'eu reporei' (futuro do presente do indicativo).",
-      "dica": "Compare com 'eu porei'.",
-      "nova": true
+      "dica": "Compare com 'eu porei'."
     },
     {
       "id": "lp-verbo-por-q26",
@@ -496,8 +491,7 @@
       "nivel": 1,
       "afirmacao": "Na frase 'Ontem ela pôr a mochila no sofá', o verbo está flexionado corretamente no passado.",
       "resposta": false,
-      "explicacao": "Falso! 'pôr' é o infinitivo. No passado (pretérito perfeito), dizemos: 'Ontem ela pôs a mochila no sofá'.",
-      "nova": true
+      "explicacao": "Falso! 'pôr' é o infinitivo. No passado (pretérito perfeito), dizemos: 'Ontem ela pôs a mochila no sofá'."
     },
     {
       "id": "lp-verbo-por-q27",
@@ -517,8 +511,7 @@
         "O futuro do presente é 'porei', 'porás', 'porá'..."
       ],
       "explicacao": "Particípio de pôr: 'posto' (no feminino, 'posta'). Gerúndio: 'pondo'. Infinitivo: 'pôr'.",
-      "dica": "Lembre das três formas nominais: pôr / pondo / posto.",
-      "nova": true
+      "dica": "Lembre das três formas nominais: pôr / pondo / posto."
     },
     {
       "id": "lp-verbo-por-q28",
@@ -538,8 +531,7 @@
         "'pomos' está no presente."
       ],
       "explicacao": "No futuro do presente do indicativo: 'nós poremos'.",
-      "dica": "Procure a terminação de futuro '-emos' para 'nós'.",
-      "nova": true
+      "dica": "Procure a terminação de futuro '-emos' para 'nós'."
     },
     {
       "id": "lp-verbo-por-q29",
@@ -565,8 +557,7 @@
           "Futuro do subjuntivo"
         ]
       ],
-      "explicacao": "As palavras 'se' e 'quando' ajudam a reconhecer rapidamente o modo subjuntivo.",
-      "nova": true
+      "explicacao": "As palavras 'se' e 'quando' ajudam a reconhecer rapidamente o modo subjuntivo."
     },
     {
       "id": "lp-verbo-por-q30",
@@ -586,8 +577,7 @@
         "O imperativo afirmativo de 'vós' é 'componde'."
       ],
       "explicacao": "A terminação '-sses' marca o pretérito imperfeito do subjuntivo na 2ª pessoa do singular ('se tu compusesses').",
-      "dica": "Teste qual palavra vem antes: eu, tu, se tu ou quando eu?",
-      "nova": true
+      "dica": "Teste qual palavra vem antes: eu, tu, se tu ou quando eu?"
     },
     {
       "id": "lp-verbo-por-q31",
@@ -607,8 +597,7 @@
         "'ponhamos' é presente do subjuntivo ou imperativo."
       ],
       "explicacao": "No pretérito imperfeito do indicativo, 'nós' faz 'púnhamos' (ação habitual no passado).",
-      "dica": "Compare com 'eu punha, tu punhas, nós...'.",
-      "nova": true
+      "dica": "Compare com 'eu punha, tu punhas, nós...'."
     },
     {
       "id": "lp-verbo-por-q32",
@@ -617,8 +606,7 @@
       "nivel": 2,
       "afirmacao": "Na frase 'Não ponhais as tintas no chão!', o verbo 'ponhais' está no imperativo negativo (2ª pessoa do plural).",
       "resposta": true,
-      "explicacao": "Verdadeiro! 'Não ponhais vós' é a forma da 2ª pessoa do plural do imperativo negativo do verbo pôr.",
-      "nova": true
+      "explicacao": "Verdadeiro! 'Não ponhais vós' é a forma da 2ª pessoa do plural do imperativo negativo do verbo pôr."
     },
     {
       "id": "lp-verbo-por-q33",
@@ -638,8 +626,7 @@
         "'pões' é presente do indicativo."
       ],
       "explicacao": "Pretérito perfeito do indicativo: eu pus, tu puseste, ele pôs.",
-      "dica": "Lembre a conjugação de 'pôr' para 'tu' no passado perfeito.",
-      "nova": true
+      "dica": "Lembre a conjugação de 'pôr' para 'tu' no passado perfeito."
     },
     {
       "id": "lp-verbo-por-q34",
@@ -659,8 +646,7 @@
         "'compôs' é pretérito perfeito do indicativo."
       ],
       "explicacao": "O gerúndio de 'pôr' é 'pondo'; no derivado 'compor', fica 'compondo'.",
-      "dica": "Procure a forma terminada em -ndo.",
-      "nova": true
+      "dica": "Procure a forma terminada em -ndo."
     },
     {
       "id": "lp-verbo-por-q35",
@@ -680,8 +666,7 @@
         "'Não proponha' é imperativo NEGATIVO."
       ],
       "explicacao": "'Proponha você...' expressa pedido/convite positivo (imperativo afirmativo).",
-      "dica": "Procure o pedido positivo, sem a palavra 'não'.",
-      "nova": true
+      "dica": "Procure o pedido positivo, sem a palavra 'não'."
     },
     {
       "id": "lp-verbo-por-q36",
@@ -696,8 +681,7 @@
         "pomos",
         "põem"
       ],
-      "explicacao": "No presente do indicativo: eu ponho, tu pões, ele põe, nós pomos, vós pondes, eles põem.",
-      "nova": true
+      "explicacao": "No presente do indicativo: eu ponho, tu pões, ele põe, nós pomos, vós pondes, eles põem."
     },
     {
       "id": "lp-verbo-por-q37",
@@ -717,8 +701,7 @@
         "'porão' é futuro do presente do indicativo."
       ],
       "explicacao": "'puseram' termina em -am (passado: já fizeram); 'porão' termina em -ão (futuro: ainda farão).",
-      "dica": "Atenção à regra do AM (passado) e ÃO (futuro) aplicada ao verbo pôr!",
-      "nova": true
+      "dica": "Atenção à regra do AM (passado) e ÃO (futuro) aplicada ao verbo pôr!"
     },
     {
       "id": "lp-verbo-por-q38",
@@ -737,9 +720,8 @@
         "'dispomos' é presente do indicativo.",
         "'dispusemos' é pretérito perfeito do indicativo."
       ],
-      "explicacao": "No pretérito imperfeito do subjuntivo de 'dispor', usamos 'se nós dispusessemos' (forma correta com acento: 'dispuséssemos').",
-      "dica": "Lembre da palavra 'se' abrindo o pretérito imperfeito do subjuntivo.",
-      "nova": true
+      "explicacao": "No pretérito imperfeito do subjuntivo de 'dispor', usamos 'se nós dispuséssemos'.",
+      "dica": "Lembre da palavra 'se' abrindo o pretérito imperfeito do subjuntivo."
     },
     {
       "id": "lp-verbo-por-q39",
@@ -748,8 +730,7 @@
       "nivel": 3,
       "afirmacao": "Na frase 'Não ponha o vestido novo para brincar na lama', 'ponha' está no presente do indicativo.",
       "resposta": false,
-      "explicacao": "Falso! A frase expressa uma proibição/conselho com 'não': trata-se do imperativo negativo ('não ponha você').",
-      "nova": true
+      "explicacao": "Falso! A frase expressa uma proibição/conselho com 'não': trata-se do imperativo negativo ('não ponha você')."
     },
     {
       "id": "lp-verbo-por-q40",
@@ -769,8 +750,7 @@
         "'repõem' é presente do indicativo."
       ],
       "explicacao": "No futuro do subjuntivo: 'quando eles puserem' → 'quando eles repuserem'.",
-      "dica": "Compare com 'quando eles puserem'.",
-      "nova": true
+      "dica": "Compare com 'quando eles puserem'."
     }
   ]
 }

@@ -3,7 +3,19 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 64333cd -->
+<!-- ultimo-commit: e670896 -->
+
+## 01/01/2027
+- 👍 Aprovado pelo dono: lp-pronomes-retos
+- 👍 Aprovado pelo dono: lp-pronomes-obliquos
+- 👍 Aprovado pelo dono: lp-pronomes-tratamento
+- 👍 Aprovado pelo dono: lp-adjetivos-patrios
+- 👍 Aprovado pelo dono: lp-locucao-adjetiva
+- 👍 Aprovado pelo dono: lp-silaba-tonica
+- 👍 Aprovado pelo dono: lp-am-ao
+- 👍 Aprovado pelo dono: lp-verbo-por
+- 👍 Aprovado pelo dono: lp-verbos-auxiliares
+- ✅ Resolvido: Dono: aprovar as 180 questões novas de Português (ou pedir: revise e aprove) — 180 questões novas de Português revisadas e aprovadas (9 assuntos passam a ter 40); cerca de 25 ajustes na revisão
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
@@ -75,6 +87,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `a9e6206` Prepara o pedido ao Gemini de mais questões de Português (9 assuntos, 5 pacotes)
 - 📦 `64333cd` Cria o GEMINI.md e a regra de orientar o Gemini sobre cada script ou roteiro novo
 - ✅ Resolvido: Dono: pedir ao Gemini os 5 pacotes de +20 questões de Português (roteiros/fila-gemini.md) e enviar as respostas aqui — 5 pacotes do Gemini importados: 180 questões novas de Português em 9 assuntos (escondidas até aprovar); 5 ajustes feitos
+- 📦 `e670896` Importa 180 questões novas de Português (Gemini), ainda escondidas até a aprovação
 
 ## 30/12/2026
 - ✅ Resolvido: Etapa 10.5, item 4, parte 3: painel do professor (ponto de partida × situação atual × passo da trilha) — autorizada pelo dono em 29/12 — Painel: seção 'Ponto de partida e trilha de reforço' no relatório da aluna (onde começou, como está agora, passo da trilha; avisa quem avançou ou caiu)

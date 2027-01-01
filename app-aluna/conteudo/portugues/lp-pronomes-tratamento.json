@@ -413,8 +413,7 @@
         "Vossa Senhoria é usado em cartas formais ou comerciais."
       ],
       "explicacao": "No trato próximo e informal entre colegas e amigos, usamos 'você'.",
-      "dica": "Pense na forma mais comum e descontraída entre amigas.",
-      "nova": true
+      "dica": "Pense na forma mais comum e descontraída entre amigas."
     },
     {
       "id": "lp-pronomes-tratamento-q22",
@@ -434,8 +433,7 @@
         "O senhor é uma forma respeitosa comum, não o título de reis e rainhas."
       ],
       "explicacao": "Reis e rainhas recebem o pronome de tratamento 'Vossa Majestade'.",
-      "dica": "Lembre como os personagens falam com a rainha nos contos de fadas.",
-      "nova": true
+      "dica": "Lembre como os personagens falam com a rainha nos contos de fadas."
     },
     {
       "id": "lp-pronomes-tratamento-q23",
@@ -444,8 +442,7 @@
       "nivel": 1,
       "afirmacao": "O pronome de tratamento 'Vossa Alteza' é usado para príncipes, princesas, duques e duquesas.",
       "resposta": true,
-      "explicacao": "Verdadeiro! 'Vossa Alteza' é usado para príncipes e princesas; reis e rainhas usam 'Vossa Majestade'.",
-      "nova": true
+      "explicacao": "Verdadeiro! 'Vossa Alteza' é usado para príncipes e princesas; reis e rainhas usam 'Vossa Majestade'."
     },
     {
       "id": "lp-pronomes-tratamento-q24",
@@ -465,8 +462,7 @@
         "Soberano não é abreviado como 'Sr.'."
       ],
       "explicacao": "'Sr.' é a abreviação tradicional de 'Senhor', usada como forma de respeito.",
-      "dica": "Repare que não há a letra 'a' na abreviação.",
-      "nova": true
+      "dica": "Repare que não há a letra 'a' na abreviação."
     },
     {
       "id": "lp-pronomes-tratamento-q25",
@@ -486,8 +482,7 @@
         "Eles é pronome pessoal do caso reto, não um pronome de tratamento."
       ],
       "explicacao": "Para falar diretamente com vários adultos de modo respeitoso, usamos 'Os senhores'.",
-      "dica": "Veja se a frase está no plural e dirigida a várias pessoas presentes.",
-      "nova": true
+      "dica": "Veja se a frase está no plural e dirigida a várias pessoas presentes."
     },
     {
       "id": "lp-pronomes-tratamento-q26",
@@ -496,8 +491,7 @@
       "nivel": 1,
       "afirmacao": "Quando usamos o pronome 'você', o verbo deve ficar na 2ª pessoa do singular (exemplo: 'você corres').",
       "resposta": false,
-      "explicacao": "Falso! Embora se refira a quem ouve, 'você' leva o verbo para a 3ª pessoa do singular: 'você corre'.",
-      "nova": true
+      "explicacao": "Falso! Embora se refira a quem ouve, 'você' leva o verbo para a 3ª pessoa do singular: 'você corre'."
     },
     {
       "id": "lp-pronomes-tratamento-q27",
@@ -517,8 +511,7 @@
         "V. Ex.ª significa Vossa Excelência."
       ],
       "explicacao": "'Sra.' é a abreviação correta para 'Senhora'.",
-      "dica": "Observe qual abreviação termina com a letra 'a'.",
-      "nova": true
+      "dica": "Observe qual abreviação termina com a letra 'a'."
     },
     {
       "id": "lp-pronomes-tratamento-q28",
@@ -538,8 +531,7 @@
         "Vossa Amizade não é um pronome de tratamento."
       ],
       "explicacao": "Prefeitos, juízes e governadores recebem o pronome de tratamento 'Vossa Excelência'.",
-      "dica": "É o pronome usado para altas autoridades do governo.",
-      "nova": true
+      "dica": "É o pronome usado para altas autoridades do governo."
     },
     {
       "id": "lp-pronomes-tratamento-q29",
@@ -565,8 +557,7 @@
           "V. M."
         ]
       ],
-      "explicacao": "Conhecer as abreviações ajuda a ler e escrever cartas, bilhetes e convites formais.",
-      "nova": true
+      "explicacao": "Conhecer as abreviações ajuda a ler e escrever cartas, bilhetes e convites formais."
     },
     {
       "id": "lp-pronomes-tratamento-q30",
@@ -586,15 +577,14 @@
         "'trouxeste' combina com 'tu', e não com 'você' ('Você já trouxe')."
       ],
       "explicacao": "Pronomes de tratamento levam o verbo para a 3ª pessoa (singular ou plural).",
-      "dica": "Lembre: com 'senhora/você' o verbo fica em 'ele'; com 'senhoras/vocês', em 'eles'.",
-      "nova": true
+      "dica": "Lembre: com 'senhora/você' o verbo fica em 'ele'; com 'senhoras/vocês', em 'eles'."
     },
     {
       "id": "lp-pronomes-tratamento-q31",
       "tipo": "multipla",
       "habilidade": "EF35LP14",
       "nivel": 2,
-      "enunciado": "Leia: 'Dona Lúcia é a bibliotecária mais antiga. Ela avisou que a senhora mesma organizou a estante de contos.' Por que a frase usa 'a senhora'?",
+      "enunciado": "Leia: 'Dona Lúcia é a bibliotecária mais antiga. A senhora mesma organizou a estante de contos.' Por que o texto usa 'A senhora'?",
       "alternativas": [
         "Para demonstrar respeito e retomar Dona Lúcia sem repetir o nome",
         "Porque a bibliotecária é uma rainha de um reino distante",
@@ -607,8 +597,7 @@
         "O pronome 'ela' pode ser usado normalmente; 'a senhora' traz respeito."
       ],
       "explicacao": "'A senhora' une duas funções: mostra respeito e evita repetir 'Dona Lúcia'.",
-      "dica": "Pense no efeito de cortesia da expressão 'a senhora'.",
-      "nova": true
+      "dica": "Pense no efeito de cortesia da expressão 'a senhora'."
     },
     {
       "id": "lp-pronomes-tratamento-q32",
@@ -617,8 +606,7 @@
       "nivel": 2,
       "afirmacao": "Na frase 'Vossa Excelência viajará amanhã', usamos 'Vossa' quando falamos diretamente com a autoridade.",
       "resposta": true,
-      "explicacao": "Verdadeiro! Usamos 'Vossa' ao falar diretamente COM a pessoa; usamos 'Sua' ao falar SOBRE ela com outra pessoa.",
-      "nova": true
+      "explicacao": "Verdadeiro! Usamos 'Vossa' ao falar diretamente COM a pessoa; usamos 'Sua' ao falar SOBRE ela com outra pessoa."
     },
     {
       "id": "lp-pronomes-tratamento-q33",
@@ -638,8 +626,7 @@
         "As senhoras está no feminino plural."
       ],
       "explicacao": "Quando falamos sobre um médico com respeito em um texto, podemos retomá-lo com 'O doutor' (ou 'o senhor').",
-      "dica": "Veja quem está sendo retomado e qual o gênero e número.",
-      "nova": true
+      "dica": "Veja quem está sendo retomado e qual o gênero e número."
     },
     {
       "id": "lp-pronomes-tratamento-q34",
@@ -659,8 +646,7 @@
         "Minha indica posse de quem fala, não é pronome de tratamento."
       ],
       "explicacao": "Quando falamos SOBRE a autoridade (em 3ª pessoa), usamos 'Sua Majestade'.",
-      "dica": "A conselheira está falando COM a rainha ou SOBRE a rainha?",
-      "nova": true
+      "dica": "A conselheira está falando COM a rainha ou SOBRE a rainha?"
     },
     {
       "id": "lp-pronomes-tratamento-q35",
@@ -680,8 +666,7 @@
         "V. Ex.ª significa Vossa Excelência (altas autoridades)."
       ],
       "explicacao": "Em cartas comerciais ou para diretores e gerentes, usa-se Vossa Senhoria (V. S.ª).",
-      "dica": "Lembre qual abreviação corresponde a Vossa Senhoria.",
-      "nova": true
+      "dica": "Lembre qual abreviação corresponde a Vossa Senhoria."
     },
     {
       "id": "lp-pronomes-tratamento-q36",
@@ -691,12 +676,11 @@
       "enunciado": "Coloque as frases em ordem para formar um bilhete educado dirigido à avó.",
       "itens": [
         "Querida vovó,",
-        "A senhora vai vir almoçar aqui em casa no domingo?",
+        "A senhora vem almoçar aqui em casa no domingo?",
         "Se a senhora quiser, posso ajudar a fazer o pudim!",
         "Um beijo grande, Bia."
       ],
-      "explicacao": "Um bilhete começa pela saudação, faz o convite com respeito, oferece ajuda e termina com a despedida e assinatura.",
-      "nova": true
+      "explicacao": "Um bilhete começa pela saudação, faz o convite com respeito, oferece ajuda e termina com a despedida e assinatura."
     },
     {
       "id": "lp-pronomes-tratamento-q37",
@@ -705,7 +689,7 @@
       "nivel": 3,
       "enunciado": "Qual diferença existe entre 'Vossa Excelência chegou' e 'Sua Excelência chegou'?",
       "alternativas": [
-        "'Vossa' fala diretamente com a autoridade; 'Sua' fala sobre ela para outra pessoa",
+        "'Vossa' fala com a autoridade; 'Sua' fala sobre ela",
         "'Vossa' é plural e 'Sua' é singular",
         "'Vossa' é para homens e 'Sua' é para mulheres",
         "Não existe diferença: ambas servem para falar só com amigos"
@@ -716,8 +700,7 @@
         "São expressões formais para autoridades, não para uso informal."
       ],
       "explicacao": "A regra clássica: Vossa = falar COM a pessoa; Sua = falar SOBRE a pessoa.",
-      "dica": "Pense em quem está ouvindo a frase.",
-      "nova": true
+      "dica": "Pense em quem está ouvindo a frase."
     },
     {
       "id": "lp-pronomes-tratamento-q38",
@@ -737,8 +720,7 @@
         "Vossa Senhoria não é o título usado para juízes, além de usar 'Vossa'."
       ],
       "explicacao": "Como o jornal está falando SOBRE o juiz (3ª pessoa), usa 'Sua Excelência'.",
-      "dica": "O jornal fala diretamente com o juiz ou conta a notícia aos leitores?",
-      "nova": true
+      "dica": "O jornal fala diretamente com o juiz ou conta a notícia aos leitores?"
     },
     {
       "id": "lp-pronomes-tratamento-q39",
@@ -747,8 +729,7 @@
       "nivel": 3,
       "afirmacao": "Na frase 'Vocês fizestes uma ótima apresentação!', o verbo 'fizestes' está em concordância correta com 'Vocês'.",
       "resposta": false,
-      "explicacao": "Falso! 'fizestes' combina com 'vós'. Com 'Vocês', o verbo fica na 3ª pessoa do plural: 'Vocês fizeram'.",
-      "nova": true
+      "explicacao": "Falso! 'fizestes' combina com 'vós'. Com 'Vocês', o verbo fica na 3ª pessoa do plural: 'Vocês fizeram'."
     },
     {
       "id": "lp-pronomes-tratamento-q40",
@@ -768,8 +749,7 @@
         "'Você gosta' concorda perfeitamente na 3ª pessoa do singular."
       ],
       "explicacao": "Mesmo começando com 'Vossa', os pronomes de tratamento levam o verbo para a 3ª pessoa: 'precisa', e não 'precisais'.",
-      "dica": "Procure o verbo que não está na 3ª pessoa (ele/eles).",
-      "nova": true
+      "dica": "Procure o verbo que não está na 3ª pessoa (ele/eles)."
     }
   ]
 }

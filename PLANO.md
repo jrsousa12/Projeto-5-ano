@@ -8,12 +8,11 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 31/12._
+_Atualizado em 01/01._
 
 ### 👉 Próxima tarefa
-- Dono: aprovar as 180 questões novas de Português (ou pedir: revise e aprove)
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
+- Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini)
+- **Modelo indicado: undefined** (undefined). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

@@ -440,9 +440,8 @@
         "'amigos' e 'jogo' são substantivos, e não verbos.",
         "'jogo' é substantivo nesta frase, não verbo."
       ],
-      "explicacao": "O verbo 'foram' (do verbo ser/ir) acompanha e auxilia a ação principal 'correndo' (correr).",
-      "dica": "O auxiliar muda conforme a pessoa e o tempo; o principal traz a ação principal.",
-      "nova": true
+      "explicacao": "O verbo 'foram' (do verbo ir) acompanha e auxilia a ação principal 'correndo' (correr).",
+      "dica": "O auxiliar muda conforme a pessoa e o tempo; o principal traz a ação principal."
     },
     {
       "id": "lp-verbos-auxiliares-q22",
@@ -462,18 +461,16 @@
         "No futuro do pretérito seria 'iria' ou 'seria'."
       ],
       "explicacao": "'foi' mostra uma ação já concluída no passado (pretérito perfeito do indicativo).",
-      "dica": "Essa ação já aconteceu, está acontecendo agora ou ainda vai acontecer?",
-      "nova": true
+      "dica": "Essa ação já aconteceu, está acontecendo agora ou ainda vai acontecer?"
     },
     {
       "id": "lp-verbos-auxiliares-q23",
       "tipo": "vf",
       "habilidade": "EF06LP04",
       "nivel": 1,
-      "afirmacao": "Os quatro principais verbos auxiliares trabalhados no livro são: ter, ser, haver e estar.",
+      "afirmacao": "Os quatro principais verbos auxiliares são: ter, ser, haver e estar.",
       "resposta": true,
-      "explicacao": "Verdadeiro! 'Ter', 'ser', 'haver' e 'estar' são os verbos auxiliares usados para acompanhar outros verbos.",
-      "nova": true
+      "explicacao": "Verdadeiro! 'Ter', 'ser', 'haver' e 'estar' são os verbos auxiliares usados para acompanhar outros verbos."
     },
     {
       "id": "lp-verbos-auxiliares-q24",
@@ -493,8 +490,7 @@
         "'terão' está no futuro do presente."
       ],
       "explicacao": "No presente do indicativo: ele tem (sem acento); eles têm (com acento circunflexo).",
-      "dica": "Lembre da diferença gráfica entre singular e plural de 'ter' no presente.",
-      "nova": true
+      "dica": "Lembre da diferença gráfica entre singular e plural de 'ter' no presente."
     },
     {
       "id": "lp-verbos-auxiliares-q25",
@@ -514,8 +510,7 @@
         "'estivemos' está no pretérito perfeito (passado)."
       ],
       "explicacao": "'estaremos' indica uma ação que ainda vai acontecer (futuro do presente do indicativo).",
-      "dica": "Olhe a pista 'Amanhã' e a terminação '-emos' de futuro.",
-      "nova": true
+      "dica": "Olhe a pista 'Amanhã' e a terminação '-emos' de futuro."
     },
     {
       "id": "lp-verbos-auxiliares-q26",
@@ -524,8 +519,7 @@
       "nivel": 1,
       "afirmacao": "Na frase 'Ele tem trabalhado até tarde', a forma 'tem' indica uma ação no futuro.",
       "resposta": false,
-      "explicacao": "Falso! 'tem' está no presente do indicativo (ligado ao particípio 'trabalhado', indicando ação contínua até agora).",
-      "nova": true
+      "explicacao": "Falso! 'tem' está no presente do indicativo (ligado ao particípio 'trabalhado', indicando ação contínua até agora)."
     },
     {
       "id": "lp-verbos-auxiliares-q27",
@@ -545,8 +539,7 @@
         "'foi' é o verbo auxiliar, não o verbo auxiliado."
       ],
       "explicacao": "'foi' é o auxiliar e 'dormir' é o verbo principal (auxiliado) que está no infinitivo.",
-      "dica": "Qual palavra indica a ação que Daniel foi fazer?",
-      "nova": true
+      "dica": "Qual palavra indica a ação que Daniel foi fazer?"
     },
     {
       "id": "lp-verbos-auxiliares-q28",
@@ -566,8 +559,7 @@
         "'haveria' está no futuro do pretérito."
       ],
       "explicacao": "No pretérito imperfeito do indicativo (ideia contínua no passado), usamos 'havia'.",
-      "dica": "Combine com a pista 'Antigamente'.",
-      "nova": true
+      "dica": "Combine com a pista 'Antigamente'."
     },
     {
       "id": "lp-verbos-auxiliares-q29",
@@ -593,8 +585,7 @@
           "Futuro do presente"
         ]
       ],
-      "explicacao": "Cada terminação situa a ação no agora, no passado contínuo, no passado concluído ou no futuro.",
-      "nova": true
+      "explicacao": "Cada terminação situa a ação no agora, no passado contínuo, no passado concluído ou no futuro."
     },
     {
       "id": "lp-verbos-auxiliares-q30",
@@ -614,8 +605,7 @@
         "'somos' é presente do indicativo."
       ],
       "explicacao": "No pretérito imperfeito do indicativo do verbo 'ser': eu era, tu eras, ele era, nós éramos.",
-      "dica": "Procure a forma que indica algo habitual no passado (como 'antigamente nós...').",
-      "nova": true
+      "dica": "Procure a forma que indica algo habitual no passado (como 'antigamente nós...')."
     },
     {
       "id": "lp-verbos-auxiliares-q31",
@@ -635,8 +625,7 @@
         "'serão' é futuro do presente do indicativo."
       ],
       "explicacao": "No imperativo afirmativo (pedido ou conselho para 'vocês'), o verbo 'ser' fica 'sejam'.",
-      "dica": "Qual forma usamos para dar um conselho positivo a um grupo?",
-      "nova": true
+      "dica": "Qual forma usamos para dar um conselho positivo a um grupo?"
     },
     {
       "id": "lp-verbos-auxiliares-q32",
@@ -645,8 +634,7 @@
       "nivel": 2,
       "afirmacao": "Na frase 'Espero que ele tenha trazido o caderno', a forma 'tenha' está no presente do subjuntivo.",
       "resposta": true,
-      "explicacao": "Verdadeiro! A palavra 'que' e a ideia de desejo/esperança mostram que 'tenha' está no presente do subjuntivo.",
-      "nova": true
+      "explicacao": "Verdadeiro! A palavra 'que' e a ideia de desejo/esperança mostram que 'tenha' está no presente do subjuntivo."
     },
     {
       "id": "lp-verbos-auxiliares-q33",
@@ -666,8 +654,7 @@
         "No pretérito perfeito seria 'tiveram'."
       ],
       "explicacao": "'tinham' é a 3ª pessoa do plural do pretérito imperfeito do indicativo do verbo 'ter'.",
-      "dica": "Compare: têm (presente), tiveram (perfeito), tinham (imperfeito).",
-      "nova": true
+      "dica": "Compare: têm (presente), tiveram (perfeito), tinham (imperfeito)."
     },
     {
       "id": "lp-verbos-auxiliares-q34",
@@ -687,8 +674,7 @@
         "'tivemos' é pretérito perfeito do indicativo."
       ],
       "explicacao": "Após 'se' expressando hipótese, usamos o pretérito imperfeito do subjuntivo: 'se nós tivéssemos'.",
-      "dica": "Procure a terminação '-ssemos' característica desse tempo.",
-      "nova": true
+      "dica": "Procure a terminação '-ssemos' característica desse tempo."
     },
     {
       "id": "lp-verbos-auxiliares-q35",
@@ -708,8 +694,7 @@
         "'esteve' indica certeza no passado (indicativo)."
       ],
       "explicacao": "'Talvez... esteja' expressa dúvida ou possibilidade, marca do modo subjuntivo.",
-      "dica": "Procure a frase que expressa dúvida ou possibilidade.",
-      "nova": true
+      "dica": "Procure a frase que expressa dúvida ou possibilidade."
     },
     {
       "id": "lp-verbos-auxiliares-q36",
@@ -722,8 +707,7 @@
         "Hoje nós estamos na biblioteca.",
         "Amanhã nós estaremos no parque."
       ],
-      "explicacao": "estivemos (passado) → estamos (presente) → estaremos (futuro).",
-      "nova": true
+      "explicacao": "A ordem é: estivemos (passado), estamos (presente) e estaremos (futuro)."
     },
     {
       "id": "lp-verbos-auxiliares-q37",
@@ -743,8 +727,7 @@
         "'houvesse' é pretérito imperfeito do subjuntivo."
       ],
       "explicacao": "Com 'quando' (ideia futura incerta), dizemos: 'Quando houver tempo, faremos o jogo'.",
-      "dica": "Teste qual forma cabe depois da palavra 'Quando...'.",
-      "nova": true
+      "dica": "Teste qual forma cabe depois da palavra 'Quando...'."
     },
     {
       "id": "lp-verbos-auxiliares-q38",
@@ -764,8 +747,7 @@
         "Não há negação nem ordem na frase."
       ],
       "explicacao": "'Se... fossem' (hipótese) = pretérito imperfeito do subjuntivo; 'encontrariam' = futuro do pretérito do indicativo.",
-      "dica": "Observe as terminações '-ssem' e '-riam'.",
-      "nova": true
+      "dica": "Observe as terminações '-ssem' e '-riam'."
     },
     {
       "id": "lp-verbos-auxiliares-q39",
@@ -774,8 +756,7 @@
       "nivel": 3,
       "afirmacao": "Na frase 'Eles estiveram na feira ontem e estarão novamente no sábado', 'estiveram' indica futuro e 'estarão' indica passado.",
       "resposta": false,
-      "explicacao": "Falso! É exatamente o contrário: 'estiveram' (-am) indica passado e 'estarão' (-ão) indica futuro.",
-      "nova": true
+      "explicacao": "Falso! É exatamente o contrário: 'estiveram' (-am) indica passado e 'estarão' (-ão) indica futuro."
     },
     {
       "id": "lp-verbos-auxiliares-q40",
@@ -795,8 +776,7 @@
         "'foste' é pretérito perfeito do indicativo (passado)."
       ],
       "explicacao": "No imperativo negativo do verbo 'ser': não sejas tu, não seja você, não sejamos nós, não sejais vós, não sejam vocês.",
-      "dica": "Confira a forma da 2ª pessoa do singular ('tu') do presente do subjuntivo.",
-      "nova": true
+      "dica": "Confira a forma da 2ª pessoa do singular ('tu') do presente do subjuntivo."
     }
   ],
   "revisada": true

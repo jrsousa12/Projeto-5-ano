@@ -1,0 +1,207 @@
+[
+ {
+  "id": "lp-pronomes-retos-q37",
+  "alternativas": [
+   "Um grupo misto usa 'eles'",
+   "Tiago é o nome escrito mais longe do verbo",
+   "Camila não gostou das histórias do avô",
+   "O pronome 'elas' não existe no plural"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "A regra não depende de qual nome está mais longe.",
+   "O texto diz que ambos adoraram ouvir as histórias.",
+   "O pronome 'elas' existe normalmente para grupos femininos."
+  ]
+ },
+ {
+  "id": "lp-pronomes-retos-q38",
+  "alternativas": [
+   "'Ela' ficou longe de 'A chuva'",
+   "O pronome 'Ela' não pode retomar 'A chuva'",
+   "Faltou trocar 'Os meninos' por 'tu'",
+   "Deveria ser usado 'Eles' para se referir à chuva"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "'Ela' pode sim retomar 'A chuva', que é feminino singular.",
+   "'Tu' é singular e não combina com 'Os meninos'.",
+   "'Eles' é masculino plural e não combina com 'A chuva'."
+  ]
+ },
+ {
+  "id": "lp-pronomes-retos-q29",
+  "pares": [
+   [
+    "Eu e meu irmão",
+    "nós"
+   ],
+   [
+    "O médico do posto",
+    "ele"
+   ],
+   [
+    "As alunas da sala",
+    "elas"
+   ],
+   [
+    "Tu e tuas primas",
+    "vós"
+   ]
+  ]
+ },
+ {
+  "id": "lp-pronomes-obliquos-q37",
+  "enunciado": "Leia: 'As crianças colheram as maçãs maduras e puseram-nas na cesta.' Por que aparece 'nas' e NÃO 'as'?"
+ },
+ {
+  "id": "lp-pronomes-tratamento-q31",
+  "enunciado": "Leia: 'Dona Lúcia é a bibliotecária mais antiga. A senhora mesma organizou a estante de contos.' Por que o texto usa 'A senhora'?"
+ },
+ {
+  "id": "lp-pronomes-tratamento-q36",
+  "itens": [
+   "Querida vovó,",
+   "A senhora vem almoçar aqui em casa no domingo?",
+   "Se a senhora quiser, posso ajudar a fazer o pudim!",
+   "Um beijo grande, Bia."
+  ]
+ },
+ {
+  "id": "lp-pronomes-tratamento-q37",
+  "alternativas": [
+   "'Vossa' fala com a autoridade; 'Sua' fala sobre ela",
+   "'Vossa' é plural e 'Sua' é singular",
+   "'Vossa' é para homens e 'Sua' é para mulheres",
+   "Não existe diferença: ambas servem para falar só com amigos"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "Ambas as expressões estão no singular.",
+   "Ambas servem tanto para homens quanto para mulheres.",
+   "São expressões formais para autoridades, não para uso informal."
+  ]
+ },
+ {
+  "id": "lp-adjetivos-patrios-q40",
+  "porque": [
+   "'goiana' é do estado de Goiás, e 'salvadorenha' não é o adjetivo de Salvador.",
+   "Quem nasce na cidade de Goiânia é 'goianiense', e o adjetivo usado para Salvador é 'soteropolitana'.",
+   "'capixaba' é do Espírito Santo, e não de Salvador."
+  ]
+ },
+ {
+  "id": "lp-locucao-adjetiva-q37",
+  "alternativas": [
+   "Porque duas palavras fazem o papel de um adjetivo",
+   "Porque indica uma ação praticada pela boca",
+   "Porque é formada por dois adjetivos iguais",
+   "Porque serve para substituir um pronome do caso reto"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "Quem indica ação é o verbo ou a locução verbal.",
+   "Ela é formada por uma preposição ('de') e um substantivo ('boca').",
+   "Ela dá uma característica ao substantivo; não substitui um pronome."
+  ]
+ },
+ {
+  "id": "lp-locucao-adjetiva-q27",
+  "explicacao": "O adjetivo próprio para 'de leão' é 'leonino'."
+ },
+ {
+  "id": "lp-locucao-adjetiva-q28",
+  "dica": "Qual adjetivo vem da palavra gato?"
+ },
+ {
+  "id": "lp-silaba-tonica-q22",
+  "enunciado": "Qual destas palavras é uma PAROXÍTONA?"
+ },
+ {
+  "id": "lp-silaba-tonica-q27",
+  "enunciado": "Qual palavra contém o dígrafo 'gu' (quando o 'u' não é pronunciado)?"
+ },
+ {
+  "id": "lp-silaba-tonica-q25",
+  "alternativas": [
+   "Porque é uma proparoxítona",
+   "Porque é uma oxítona terminada em -a",
+   "Porque é uma paroxítona terminada em -ra",
+   "Porque começa com a vogal A"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "Em 'abóbora' (a-BÓ-bo-ra), a tônica é a antepenúltima, não a última.",
+   "Não é paroxítona; a sílaba forte não é 'bo'.",
+   "Começar com vogal não cria regra de acentuação."
+  ]
+ },
+ {
+  "id": "lp-silaba-tonica-q37",
+  "alternativas": [
+   "'fábula' é proparoxítona; 'fazenda' é paroxítona",
+   "Porque 'fábula' é mais curta que 'fazenda'",
+   "Porque 'fazenda' não tem sílaba tônica",
+   "Porque palavras com a letra Z não recebem acento"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "O tamanho da palavra não define se há acento.",
+   "Toda palavra de duas ou mais sílabas tem sílaba tônica.",
+   "A letra Z não impede acentuação (ex.: azálea)."
+  ]
+ },
+ {
+  "id": "lp-am-ao-q21",
+  "alternativas": [
+   "brilharam",
+   "brilharão",
+   "brilham",
+   "brilhará"
+  ],
+  "porque": [
+   "'brilharão' termina em -ão e indica futuro, não combina com 'Ontem à noite'.",
+   "'brilham' indica presente, mas 'Ontem à noite' aponta para o passado.",
+   "'brilhará' é futuro e está no singular; não combina com 'as estrelas'."
+  ]
+ },
+ {
+  "id": "lp-am-ao-q37",
+  "alternativas": [
+   "'comeram' fala do passado; 'comerão' fala do futuro",
+   "Porque 'comeram' é singular e 'comerão' é plural",
+   "Porque 'salada' pede -am e 'fruta' pede -ão",
+   "Porque ambas indicam futuro, mas uma tem til"
+  ],
+  "trocarCerta": true,
+  "porque": [
+   "As duas formas estão no plural (3ª pessoa do plural).",
+   "Quem define -am ou -ão é o tempo verbal, não o alimento.",
+   "'comeram' indica passado, não futuro."
+  ]
+ },
+ {
+  "id": "lp-am-ao-q36",
+  "explicacao": "A ordem é: plantaram (passado, -am), regam (presente) e colherão (futuro, -ão)."
+ },
+ {
+  "id": "lp-silaba-tonica-q36",
+  "explicacao": "A ordem é: café, oxítona (última); fazenda, paroxítona (penúltima); médico, proparoxítona (antepenúltima)."
+ },
+ {
+  "id": "lp-verbos-auxiliares-q36",
+  "explicacao": "A ordem é: estivemos (passado), estamos (presente) e estaremos (futuro)."
+ },
+ {
+  "id": "lp-verbo-por-q38",
+  "explicacao": "No pretérito imperfeito do subjuntivo de 'dispor', usamos 'se nós dispuséssemos'."
+ },
+ {
+  "id": "lp-verbos-auxiliares-q21",
+  "explicacao": "O verbo 'foram' (do verbo ir) acompanha e auxilia a ação principal 'correndo' (correr)."
+ },
+ {
+  "id": "lp-verbos-auxiliares-q23",
+  "afirmacao": "Os quatro principais verbos auxiliares são: ter, ser, haver e estar."
+ }
+]
