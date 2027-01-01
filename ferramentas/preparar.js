@@ -61,6 +61,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste do Desafio da Clau (
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Ciclo de vida do sapo', 'node tests/ciclo.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do Meu ponto de partida (diagnóstico)', 'node tests/diagnostico.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste da Minha trilha (reforço)', 'node tests/trilha.mjs');
+if (!process.argv.includes('--sem-navegador')) rodar('Teste do bichinho (coruja ou capivara)', 'node tests/mascote.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do calendário (professor → aluna)', 'node tests/calendario.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste das figuras (tabela, gráfico, reta, malha, mapa, formas, tirinha, cartaz)', 'node tests/figuras.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste dos ícones, jogos e jornada (do Ler e Brincar)', 'node tests/jogos-novos.mjs');

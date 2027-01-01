@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 01/01._
 
 ### 👉 Próxima tarefa
-- Capivara como segundo mascote, à escolha da aluna: aguarda o dono aprovar o plano
+- Dono: escolher o nome novo do app (hoje: Estude com a Clau)
 - **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Etapas

@@ -6,7 +6,7 @@ const olhoFixo = (cx, cy, r = 3.5) => `<circle cx="${cx}" cy="${cy}" r="${r}" fi
 
 export const DESENHOS = {
   clau: {
-    nome: 'Clau, a corujinha', materia: 'portugues',
+    nome: 'A corujinha', materia: 'portugues',
     partes: [
       R('orelhas', '<path d="M30 32 l5 -22 l14 16 z M90 32 l-5 -22 l-14 16 z"/>'),
       R('corpo', '<ellipse cx="60" cy="68" rx="39" ry="45"/>'),

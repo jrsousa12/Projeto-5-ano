@@ -1,5 +1,6 @@
 // Ouvir o texto: usa a voz do próprio aparelho, em português, frase por frase.
 import { semMarcas } from './util/html.js';
+import { nomear } from './mascote-atual.js';
 
 let vozEscolhida = null;
 
@@ -75,7 +76,7 @@ function tocar() {
 export function falar(texto, botao = null) {
   if (!temVoz()) return;
   calar();
-  leitura = { frases: (semMarcas(texto).match(/[^.!?]+[.!?]*\s*/g) || []).map((f) => f.trim()).filter(Boolean), i: 0, botao, modo: 'parado' };
+  leitura = { frases: (nomear(semMarcas(texto)).match(/[^.!?]+[.!?]*\s*/g) || []).map((f) => f.trim()).filter(Boolean), i: 0, botao, modo: 'parado' };
   tocar();
 }
 

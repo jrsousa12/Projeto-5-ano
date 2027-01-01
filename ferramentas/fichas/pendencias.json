@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydl095d",
+      "id": "pmydl5vch",
       "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Capivara como segundo mascote, à escolha da aluna: aguarda o dono aprovar o plano"
+      "texto": "Dono: escolher o nome novo do app (hoje: Estude com a Clau)"
     }
   ]
 }

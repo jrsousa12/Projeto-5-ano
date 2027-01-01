@@ -1,13 +1,21 @@
-// Clau, a corujinha, desenhada em SVG. Expressões em clau-pecas.js (EXPRESSOES). O acessório vem de definirAcessorio().
+// O mascote: Clau, a corujinha (desenhada aqui), ou a capivara (capivara/). Expressões em clau-pecas.js (EXPRESSOES). O acessório vem de definirAcessorio().
 import { COR, EXPRESSOES, ACESSORIOS, olhos, asas, extraAtras, extraFrente } from './clau-pecas.js';
+import { capivaraSvg } from './capivara/index.js';
+import { mascoteAtual, nomear } from './mascote-atual.js';
 
 let acessorioAtual = 'laco';
 export function definirAcessorio(id) { acessorioAtual = ACESSORIOS[id] ? id : 'laco'; }
 
+// O bichinho em uso (corujinha ou capivara): as telas chamam sempre esta.
 export function clau(exp = 'normal', tamanho = 96, acessorio = acessorioAtual) {
+  return bicho(mascoteAtual().bicho, exp, tamanho, acessorio);
+}
+
+export function bicho(tipo, exp = 'normal', tamanho = 96, acessorio = acessorioAtual) {
   if (!EXPRESSOES.includes(exp)) exp = 'normal';
+  if (tipo === 'capivara') return capivaraSvg(exp, tamanho, acessorio, `${nomear('Clau')}, a capivara`);
   const aberto = exp === 'surpresa';
-  return `<svg class="clau clau-${exp}" width="${tamanho}" height="${tamanho}" viewBox="0 0 120 120" role="img" aria-label="Clau, a corujinha">
+  return `<svg class="clau clau-${exp}" width="${tamanho}" height="${tamanho}" viewBox="0 0 120 120" role="img" aria-label="${nomear('Clau')}, a corujinha">
   <style>.arco{fill:none;stroke:${COR.olho};stroke-width:4;stroke-linecap:round}</style>
   ${extraAtras(exp)}
   <path d="M46 104 l-6 12 l12 -5 z M74 104 l6 12 l-12 -5 z" fill="${COR.asa}"/>

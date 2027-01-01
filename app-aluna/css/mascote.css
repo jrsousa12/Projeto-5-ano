@@ -1,0 +1,10 @@
+/* Escolha do bichinho (boas-vindas e perfil) e a capivara */
+.escolha-bicho { border: 0; padding: 0; margin: .4rem 0 0; min-width: 0; }
+.escolha-bicho legend { font-weight: 800; margin-bottom: .4rem; padding: 0; }
+.bichos { display: flex; gap: .7rem; justify-content: center; }
+.bicho { flex: 1; max-width: 170px; cursor: pointer; position: relative; }
+.bicho input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.bicho span { display: flex; flex-direction: column; align-items: center; gap: .3rem; padding: .6rem; border: 3px solid var(--linha); border-radius: var(--raio); background: var(--papel); }
+.bicho input:checked + span { border-color: var(--noite); box-shadow: 0 0 0 3px var(--amarelo); }
+.bicho input:focus-visible + span { outline: 3px solid var(--amarelo); outline-offset: 3px; }
+.meu-bicho { margin-bottom: 1rem; }

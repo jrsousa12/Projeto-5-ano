@@ -1,4 +1,6 @@
 // Perfil: medalhas, desempenho por habilidade, ajustes, instalar e privacidade.
+import { escolhaHtml, ligarEscolha, lerEscolha } from '../mascote-escolha.js';
+import { mascoteDe } from '../motor/mascote.js';
 import { esc } from '../util/html.js';
 import { hoje, sequenciaDias } from '../util/datas.js';
 import { clau } from '../clau.js';
@@ -59,6 +61,8 @@ export function telaPerfil(app) {
       <h2 class="titulo-secao">Estrelas</h2><ul class="lista-simples">${estrelasPorMateria(e)}</ul>
       <h2 class="titulo-secao">Medalhas</h2><div class="grade-medalhas">${medalhas}</div>
       ${trofeusHtml(e)}
+      <h2 class="titulo-secao">Meu bichinho</h2>
+      <form class="form-nome meu-bicho">${escolhaHtml(mascoteDe(e))}<button class="btn" type="submit">Salvar meu bichinho</button></form>
       ${visualClauHtml(e)}
       <div class="grade-jogos premios-links"><a class="btn jogo-btn" href="#colorir">🎨 Prêmios para colorir</a>
       <a class="btn jogo-btn" href="#jornada">🗺️ Minha jornada</a>
@@ -96,6 +100,16 @@ export function telaPerfil(app) {
   ligarRelatorio(app, t);
   ligarBackup(app, t);
   ligarVisualClau(app, t);
+  const bichinho = t.querySelector('.meu-bicho');
+  ligarEscolha(bichinho);
+  bichinho.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    e.mascote = lerEscolha(bichinho);
+    app.salvar();
+    app.aplicarAjustes();
+    toast(`Pronto! Agora é com ${esc(e.mascote.nome)}. 🦉`);
+    app.rotear();
+  });
   t.querySelector('#letra').value = String(a.letra);
   t.querySelector('#letra').addEventListener('change', (ev) => { a.letra = Number(ev.target.value); app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#tema').value = a.tema;

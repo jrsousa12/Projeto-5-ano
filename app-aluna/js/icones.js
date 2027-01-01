@@ -3,6 +3,8 @@
 // O emoji fica no alt: leitor de tela lê igual e, se o desenho não abrir, aparece o emoji de sempre.
 // Não troca dentro de desenhos (svg), caixas de texto e listas, nem onde houver data-emoji.
 import { TELA, FIGURAS } from './icones-mapa.js';
+import { mascoteAtual } from './mascote-atual.js';
+import { capivaraCabeca } from './capivara/index.js';
 
 const PASTA = new URL('../img/icones/', import.meta.url).href;
 const CLAU = new URL('../icons/clau.svg', import.meta.url).href;
@@ -10,10 +12,13 @@ const CLAU = new URL('../icons/clau.svg', import.meta.url).href;
 const EMOJI = /\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier})?(?:\u200D\p{Extended_Pictographic}(?:\uFE0F|\p{Emoji_Modifier})?)*|⛶/gu;
 const FORA = 'svg, script, style, textarea, input, select, option, [data-emoji]';
 
+let capivaraSrc = ''; // 🦉 vira a cabeça da capivara quando ela é o bichinho
+const capivara = () => (capivaraSrc ||= `data:image/svg+xml,${encodeURIComponent(capivaraCabeca())}`);
+
 // Endereço do desenho de um emoji ('' se não houver).
 export function desenhoDe(emoji) {
   const e = emoji.replace(/\uFE0F/g, '');
-  if (e === '🦉') return CLAU;
+  if (e === '🦉') return mascoteAtual().bicho === 'capivara' ? capivara() : CLAU;
   if (Object.hasOwn(TELA, e)) return `${PASTA}${TELA[e]}.svg`;
   return Object.hasOwn(FIGURAS, e) ? `${PASTA}${FIGURAS[e]}.webp` : '';
 }
@@ -65,6 +70,11 @@ function varrer(raiz) {
   const w = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
   while (w.nextNode()) if (/[^\x00-\u2010]/.test(w.currentNode.data)) textos.push(w.currentNode);
   textos.forEach(trocar);
+}
+
+// Trocou o bichinho: os 🦉 que já estão na tela (ex.: o menu) acompanham.
+export function trocarBichoDosIcones() {
+  document.querySelectorAll('img.ic[alt="🦉"]').forEach((i) => { i.src = desenhoDe('🦉'); });
 }
 
 export function ligarIcones(raiz = document.body) {

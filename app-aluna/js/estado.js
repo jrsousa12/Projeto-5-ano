@@ -4,6 +4,7 @@ const CHAVE = 'clau-v1';
 export function base() {
   return {
     nome: '',
+    mascote: null, // { bicho, nome } (motor/mascote.js)
     ajustes: { letra: 1, sons: true, vozAuto: false, tema: 'claro', acessorio: 'laco', clauMomento: true },
     assuntos: {}, questoes: {}, caderno: {}, habilidades: {}, descritores: {}, medalhas: {},
     dias: [], historico: [], tarefas: {}, simulados: [], flash: {}, recordes: {}, missao: null, missoes: 0, casa: {}, professor: null,

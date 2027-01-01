@@ -2,6 +2,8 @@
 import { esc, md } from '../util/html.js';
 import { hoje, diasEntre, dataBonita, sequenciaDias } from '../util/datas.js';
 import { clauFala } from '../clau.js';
+import { escolhaHtml, ligarEscolha, lerEscolha } from '../mascote-escolha.js';
+import { montarMascote } from '../motor/mascote.js';
 import { saudacao } from '../motor/clau-falas.js';
 import { ordemPorProva } from '../util/ordem-provas.js';
 import { listaMaterias, proximaProva, disponivel, assunto } from '../conteudo.js';
@@ -29,17 +31,22 @@ async function mostrarCuriosidade(el) {
 
 export function telaBoasVindas(app) {
   app.tela.innerHTML = `<section class="boasvindas">
-    ${clauFala('Oi! Eu sou a <strong>Clau</strong>, a corujinha que vai estudar com você para as provas! 🦉<br>Como você se chama?', 'feliz', 110)}
+    ${clauFala('Oi! Vamos estudar juntas para as provas! 🦉<br>Como você se chama?', 'feliz', 110)}
     <form class="form-nome"><label for="nome">Seu primeiro nome</label>
       <input id="nome" name="nome" maxlength="20" autocomplete="given-name" required placeholder="Digite aqui">
+      ${escolhaHtml(montarMascote())}
       <button class="btn grande" type="submit">Começar!</button></form>
     <p class="nota">Seu progresso fica guardado só neste aparelho.</p></section>`;
-  app.tela.querySelector('form').addEventListener('submit', (ev) => {
+  const form = app.tela.querySelector('form');
+  ligarEscolha(form);
+  form.addEventListener('submit', (ev) => {
     ev.preventDefault();
     const nome = app.tela.querySelector('#nome').value.trim().split(/\s+/)[0];
     if (!nome) return;
     app.estado.nome = nome.charAt(0).toUpperCase() + nome.slice(1);
+    app.estado.mascote = lerEscolha(form);
     app.salvar();
+    app.aplicarAjustes();
     location.hash = '#inicio';
     app.rotear();
   });
@@ -113,6 +120,7 @@ export function telaInicio(app) {
 
   app.tela.innerHTML = `<section class="inicio">
     ${clauFala(app.momento ? `${saud.texto}<br><small class="fala-momento">${app.momento.fala}</small>` : saud.texto, saud.exp)}
+    ${e.mascote ? '' : '<a class="cartao bicho-novo" href="#perfil">🦉 <strong>Novidade: escolha seu bichinho</strong><br><span>Corujinha ou capivara, com o nome que você quiser</span></a>'}
     ${tarefa}
     ${contagem(e)}
     ${cartaoCalendario(e)}

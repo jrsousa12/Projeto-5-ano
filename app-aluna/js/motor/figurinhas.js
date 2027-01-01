@@ -15,7 +15,7 @@ export const FIGURINHAS = [
   { id: 'pato', nome: 'Pato', img: 'pato', emoji: '🦆', grupo: 'Aves', fato: 'Tem penas, bico achatado e pés com membranas para nadar; bota ovos.' },
   { id: 'pinguim', nome: 'Pinguim', img: 'pinguim', emoji: '🐧', grupo: 'Aves', fato: 'É uma ave que não voa, mas nada muito bem.' },
   { id: 'papagaio', nome: 'Papagaio', img: 'papagaio', emoji: '🦜', grupo: 'Aves', fato: 'Consegue imitar sons, até a voz das pessoas.' },
-  { id: 'coruja', nome: 'Coruja', img: 'coruja', emoji: '🦉', grupo: 'Aves', fato: 'Caça à noite e enxerga muito bem no escuro. Prima da Clau!' },
+  { id: 'coruja', nome: 'Coruja', img: 'coruja', emoji: '🦉', grupo: 'Aves', fato: 'Caça à noite e enxerga muito bem no escuro.' },
   { id: 'baleia', nome: 'Baleia', img: 'baleia', emoji: '🐋', grupo: 'Mamíferos', fato: 'Vive no mar, mas respira pelos pulmões, e o filhote mama.' },
   { id: 'morcego', nome: 'Morcego', img: 'morcego', emoji: '🦇', grupo: 'Mamíferos', fato: 'É o único mamífero que voa de verdade.' },
   { id: 'cachorro', nome: 'Cachorro', img: 'cachorro', emoji: '🐕', grupo: 'Mamíferos', fato: 'Tem pelos e os filhotes mamam o leite da mãe.' },

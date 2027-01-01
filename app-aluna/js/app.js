@@ -1,6 +1,8 @@
 // Início do app: estado, rotas (#tela/parametro), voz, ajustes e medalhas.
 import { aplicarTema } from './tema.js';
 import { definirAcessorio } from './clau.js';
+import { definirMascote, ligarNomeMascote } from './mascote-atual.js';
+import { mascoteDe } from './motor/mascote.js';
 import { acessorioEscolhido } from './motor/clau-visual.js';
 import { carregar, salvar } from './estado.js';
 import { iniciarConteudo, definirAjustes, definirCalendario, proximaProva } from './conteudo.js';
@@ -58,7 +60,7 @@ import { alternar, calar } from './voz.js';
 import { ligarSons } from './sons.js';
 import { registrarSW, avisarConexao } from './pwa.js';
 import { iniciarFaixaInstalar } from './faixa-instalar.js';
-import { ligarIcones } from './icones.js';
+import { ligarIcones, trocarBichoDosIcones } from './icones.js';
 import { ligarAvisoErro } from './aviso-erro.js';
 
 const ROTAS = {
@@ -113,6 +115,7 @@ const ROTAS = {
 
 ligarAvisoErro();
 ligarIcones();
+ligarNomeMascote();
 
 const app = {
   estado: carregar(),
@@ -126,6 +129,8 @@ const app = {
   },
   // Roupa do momento (noite, véspera, dia de prova) ou o acessório escolhido.
   vestirClau() {
+    definirMascote(mascoteDe(this.estado));
+    trocarBichoDosIcones();
     let dias = null;
     try { const p = proximaProva(hoje()); dias = p ? diasEntre(hoje(), p.data) : null; } catch { /* conteúdo ainda não carregou */ }
     this.momento = momentoLigado(this.estado) ? momentoClau(new Date().getHours(), dias) : null;
