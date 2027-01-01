@@ -11,9 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 01/01._
 
 ### 👉 Próxima tarefa
-- Dono: testar no celular o passo Degrau (Minha trilha) e dizer se algo precisa mudar
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 12: Acompanhamento: diário e observações do professor — modelo indicado: **Opus**.
+- Capivara como segundo mascote, à escolha da aluna: aguarda o dono aprovar o plano
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

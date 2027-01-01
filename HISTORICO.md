@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 067b14c -->
+<!-- ultimo-commit: f791c37 -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -34,6 +34,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `4236a47` Fecha a etapa 10.5 (Saeb) no registro e atualiza a cobertura
 - 🔧 BNCC conferida: os 18 textos pendentes são iguais ao oficial; texto de LP e Matemática (1º ao 5º ano) trazido do Ler e Brincar para ferramentas/fichas/bncc-oficial.json
 - 📦 `067b14c` Registra a conferência parcial dos textos da BNCC
+- ✅ Resolvido: Dono: testar no celular o passo Degrau (Minha trilha) e dizer se algo precisa mudar — Dono testou o passo Degrau e aprovou
+- 📦 `f791c37` Guarda o texto oficial da BNCC (LP e Matemática) e registra a conferência
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho
