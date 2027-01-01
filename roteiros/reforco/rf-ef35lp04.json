@@ -1,0 +1,481 @@
+{
+  "id": "rf-ef35lp04",
+  "materia": "portugues",
+  "titulo": "Descobrir o que o texto não diz",
+  "reforco": 3,
+  "habilidades": [
+    "EF35LP04"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef35lp04-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 1,
+      "enunciado": "Ana chorou muito porque o balão estourou. Como Ana ficou?",
+      "alternativas": [
+        "Triste",
+        "Alegre",
+        "Sonolenta"
+      ],
+      "explicacao": "Quem chora porque perdeu algo está triste.",
+      "origem": "lp-075"
+    },
+    {
+      "id": "rf-ef35lp04-q02",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 1,
+      "enunciado": "O cachorro balançava o rabo e pulava quando viu o dono. Como ele estava?",
+      "alternativas": [
+        "Feliz",
+        "Com medo",
+        "Doente"
+      ],
+      "explicacao": "Rabo balançando e pulos mostram que o cachorro está feliz.",
+      "origem": "lp-074"
+    },
+    {
+      "id": "rf-ef35lp04-q03",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 1,
+      "enunciado": "Tito sentou à mesa e pegou o garfo e a faca. O que ele vai fazer?",
+      "alternativas": [
+        "Comer",
+        "Dormir",
+        "Pintar"
+      ],
+      "explicacao": "Garfo e faca são usados para comer.",
+      "origem": "lp-078"
+    },
+    {
+      "id": "rf-ef35lp04-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "O sorvete de Júlia ficou esquecido na mesa, sob o sol quente. Quando ela voltou, só havia uma poça marrom.",
+      "enunciado": "O que aconteceu com o sorvete?",
+      "alternativas": [
+        "Ele derreteu no calor.",
+        "O cachorro comeu tudo.",
+        "Ele continuou bem duro."
+      ],
+      "explicacao": "Deixar sorvete no sol quente faz com que ele derreta e vire uma poça líquida.",
+      "origem": "lp-927"
+    },
+    {
+      "id": "rf-ef35lp04-q05",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Bia sentou-se na cadeira do consultório e abriu bem a boca para o doutor olhar seus dentes.",
+      "enunciado": "Quem está atendendo Bia?",
+      "alternativas": [
+        "O dentista.",
+        "O padeiro.",
+        "Ninguém ali."
+      ],
+      "explicacao": "O profissional que examina os dentes no consultório é o dentista.",
+      "origem": "lp-926"
+    },
+    {
+      "id": "rf-ef35lp04-q06",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "O gatinho Félix chegou perto da tigela vazia e começou a miar olhando para a dona.",
+      "enunciado": "Por que o gatinho Félix estava miando?",
+      "alternativas": [
+        "Porque estava com fome.",
+        "Porque estava com sono.",
+        "Porque estava com medo."
+      ],
+      "explicacao": "Miar perto da tigela vazia mostra que o gato quer comida.",
+      "origem": "lp-1908"
+    },
+    {
+      "id": "rf-ef35lp04-q07",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Caio pegou a bola, calçou as chuteiras e chamou os amigos para o campinho.",
+      "enunciado": "Do que os meninos vão brincar?",
+      "alternativas": [
+        "De futebol.",
+        "De pique.",
+        "Só de pular."
+      ],
+      "explicacao": "Bola, chuteiras e campinho são pistas claras de uma partida de futebol.",
+      "origem": "lp-925"
+    },
+    {
+      "id": "rf-ef35lp04-q08",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Bruna abriu a geladeira, pegou a jarra de água gelada e encheu um copo grande até a borda.",
+      "enunciado": "O que Bruna estava sentindo?",
+      "alternativas": [
+        "Ela estava com muita sede.",
+        "Ela estava com muito sono.",
+        "Ela estava com bastante frio."
+      ],
+      "explicacao": "Encher um copo grande com água gelada mostra que ela tinha sede.",
+      "origem": "lp-1909"
+    },
+    {
+      "id": "rf-ef35lp04-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "O gatinho Mingau subiu no sofá, fechou os olhinhos e começou a ronronar bem baixinho.",
+      "enunciado": "O que vai acontecer com Mingau em seguida?",
+      "alternativas": [
+        "Ele vai dormir.",
+        "Ele vai correr.",
+        "Ele vai comer."
+      ],
+      "explicacao": "Fechar os olhos no sofá e ronronar baixinho são sinais de que o gato está pegando no sono.",
+      "origem": "lp-924"
+    },
+    {
+      "id": "rf-ef35lp04-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Dona Marta pegou a vassoura e a pá e começou a juntar as folhas secas espalhadas pelo quintal.",
+      "enunciado": "O que Dona Marta está fazendo?",
+      "alternativas": [
+        "Varrendo o quintal.",
+        "Espalhando as folhas.",
+        "Pintando o muro."
+      ],
+      "explicacao": "Usar vassoura e pá para juntar folhas secas mostra que ela está varrendo.",
+      "origem": "lp-923"
+    },
+    {
+      "id": "rf-ef35lp04-q11",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Pedro assoprou as oito velinhas do bolo enquanto os amigos batiam palmas.",
+      "enunciado": "Quantos anos Pedro está fazendo?",
+      "alternativas": [
+        "Oito anos.",
+        "Sete anos.",
+        "Todo ano."
+      ],
+      "explicacao": "Cada velinha no bolo de aniversário representa um ano de idade.",
+      "origem": "lp-922"
+    },
+    {
+      "id": "rf-ef35lp04-q12",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "O céu ficou escuro e começaram a cair pingos grossos no telhado. Mamãe correu para tirar as roupas do varal.",
+      "enunciado": "Por que mamãe tirou as roupas do varal?",
+      "alternativas": [
+        "Porque começou a chover.",
+        "Porque o sol estava forte.",
+        "Porque ela lavou tudo."
+      ],
+      "explicacao": "Céu escuro e pingos grossos caindo indicam chuva, que molharia as roupas.",
+      "origem": "lp-921"
+    },
+    {
+      "id": "rf-ef35lp04-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Sofia abriu o pacote de ração e encheu a tigela no quintal. Logo veio um bichinho latindo e abanando o rabo.",
+      "enunciado": "Qual animal veio comer na tigela?",
+      "alternativas": [
+        "Um cachorro.",
+        "Um gatinho.",
+        "Um passarinho."
+      ],
+      "explicacao": "O texto diz que o bichinho veio latindo e abanando o rabo, pistas de um cachorro.",
+      "origem": "lp-920"
+    },
+    {
+      "id": "rf-ef35lp04-q14",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "Mariana colocou o casaco e o gorro para sair. Como está o tempo?",
+      "alternativas": [
+        "Está frio",
+        "Está calor",
+        "Está quente"
+      ],
+      "explicacao": "Casaco e gorro são roupas para o frio.",
+      "origem": "lp-071"
+    },
+    {
+      "id": "rf-ef35lp04-q15",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "A vovó pegou a farinha, os ovos e o açúcar. O que ela vai fazer?",
+      "alternativas": [
+        "Um bolo",
+        "Uma cama",
+        "Um passeio"
+      ],
+      "explicacao": "Farinha, ovos e açúcar são ingredientes de bolo.",
+      "origem": "lp-073"
+    },
+    {
+      "id": "rf-ef35lp04-q16",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "Pedro escovou os dentes e vestiu o pijama. O que ele vai fazer agora?",
+      "alternativas": [
+        "Dormir",
+        "Ir à escola",
+        "Jogar bola"
+      ],
+      "explicacao": "Quem veste pijama e escova os dentes à noite vai dormir.",
+      "origem": "lp-072"
+    },
+    {
+      "id": "rf-ef35lp04-q17",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "Joana bocejou, esfregou os olhos e se espreguiçou. O que ela acabou de fazer?",
+      "alternativas": [
+        "Acordou",
+        "Comeu",
+        "Brincou"
+      ],
+      "explicacao": "Bocejar e se espreguiçar é o que fazemos ao acordar.",
+      "origem": "lp-077"
+    },
+    {
+      "id": "rf-ef35lp04-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "As ruas estavam molhadas e cheias de poças. O que aconteceu antes?",
+      "alternativas": [
+        "Choveu",
+        "Nevou",
+        "Fez calor"
+      ],
+      "explicacao": "Ruas molhadas e poças aparecem depois da chuva.",
+      "origem": "lp-076"
+    },
+    {
+      "id": "rf-ef35lp04-q19",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "O sino tocou e os alunos saíram correndo da sala. O que aconteceu?",
+      "alternativas": [
+        "Acabou a aula",
+        "Vai amanhecer",
+        "Hora do jantar"
+      ],
+      "explicacao": "O sino avisa que a aula terminou e os alunos saem da sala.",
+      "origem": "lp-079"
+    },
+    {
+      "id": "rf-ef35lp04-q20",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "enunciado": "João pegou o guarda-chuva antes de sair. O que provavelmente vai acontecer?",
+      "alternativas": [
+        "Vai chover",
+        "Vai fazer sol",
+        "Vai nevar"
+      ],
+      "explicacao": "João pegou o guarda-chuva, então provavelmente vai chover.",
+      "origem": "lp-008"
+    },
+    {
+      "id": "rf-ef35lp04-q21",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Na aula de ciências, a turma plantou grãos de feijão em dois copinhos com algodão úmido. Um copo ficou perto da janela iluminada e o outro dentro de um armário escuro. Depois de uma semana, o feijão da janela cresceu verde e forte. O do armário ficou pálido e fraquinho.",
+      "enunciado": "O que o experimento mostrou sobre as plantas?",
+      "alternativas": [
+        "Que elas precisam de luz para crescer bem.",
+        "Que elas crescem melhor no escuro.",
+        "Que o algodão não serve para plantar."
+      ],
+      "explicacao": "A diferença entre o feijão na janela e no armário prova que a luz do sol é essencial para a planta.",
+      "origem": "lp-3108"
+    },
+    {
+      "id": "rf-ef35lp04-q22",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "enunciado": "Rui pegou a pá e o balde e foi para a areia. O que ele vai fazer?",
+      "alternativas": [
+        "Fazer um castelo de areia",
+        "Tomar banho de mar com o pai",
+        "Guardar a pá e o balde em casa"
+      ],
+      "explicacao": "Pá e balde na areia servem para construir um castelo.",
+      "origem": "lp-080"
+    },
+    {
+      "id": "rf-ef35lp04-q23",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "A professora pediu silêncio e distribuiu as folhas viradas para baixo.",
+      "enunciado": "O que vai começar?",
+      "alternativas": [
+        "Uma prova ou atividade.",
+        "A hora do recreio.",
+        "A aula de canto."
+      ],
+      "explicacao": "Folhas viradas para baixo em silêncio indicam início de avaliação.",
+      "origem": "lp-3500"
+    },
+    {
+      "id": "rf-ef35lp04-q24",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Bruno usou capacete e joelheiras antes de subir no patinete.",
+      "enunciado": "Com o que se preocupou?",
+      "alternativas": [
+        "Com a própria segurança.",
+        "Com a cor da roupa.",
+        "Com a velocidade."
+      ],
+      "explicacao": "Equipamentos de proteção previnem machucados em quedas.",
+      "origem": "lp-3502"
+    },
+    {
+      "id": "rf-ef35lp04-q25",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Clara guardou o marcador entre as páginas antes de fechar o livro.",
+      "enunciado": "Para quê?",
+      "alternativas": [
+        "Saber onde parou.",
+        "Enfeitar a estante.",
+        "Devolver à loja."
+      ],
+      "explicacao": "O marcador indica a página exata para continuar depois.",
+      "origem": "lp-3503"
+    },
+    {
+      "id": "rf-ef35lp04-q26",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "O vento forte balançou a placa e derrubou o boné de Lucas.",
+      "enunciado": "Como estava o tempo?",
+      "alternativas": [
+        "Ventando muito.",
+        "Bem abafado.",
+        "Seco e parado."
+      ],
+      "explicacao": "Placa balançando e boné voando mostram vento forte.",
+      "origem": "lp-3504"
+    },
+    {
+      "id": "rf-ef35lp04-q27",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "A cozinheira provou o caldo com a colher antes de servir.",
+      "enunciado": "Por que ela provou?",
+      "alternativas": [
+        "Conferir o tempero.",
+        "Esfriar a panela.",
+        "Limpar a colher."
+      ],
+      "explicacao": "Provar o caldo garante que o sabor e o sal estejam certos.",
+      "origem": "lp-3505"
+    },
+    {
+      "id": "rf-ef35lp04-q28",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "A turma comemorou batendo palmas quando o teatro terminou.",
+      "enunciado": "O que acharam da peça?",
+      "alternativas": [
+        "Gostaram muito.",
+        "Acharam demorada.",
+        "Não entenderam nada."
+      ],
+      "explicacao": "Aplaudir no fim mostra aprovação e alegria.",
+      "origem": "lp-3511"
+    },
+    {
+      "id": "rf-ef35lp04-q29",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Os alunos formaram roda e ouviram o colega sem interromper.",
+      "enunciado": "O que praticaram?",
+      "alternativas": [
+        "Respeito ao outro.",
+        "Corrida no pátio.",
+        "Leitura em voz alta."
+      ],
+      "explicacao": "Ouvir sem interromper demonstra respeito na conversa.",
+      "origem": "lp-3506"
+    },
+    {
+      "id": "rf-ef35lp04-q30",
+      "tipo": "multipla",
+      "habilidade": "EF35LP04",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Enzo deu meia volta ao ver a poça funda bloqueando a calçada.",
+      "enunciado": "Por quê?",
+      "alternativas": [
+        "Para não molhar os pés.",
+        "Para pular bem alto.",
+        "Porque esqueceu a chave."
+      ],
+      "explicacao": "Desviar da poça evita molhar os sapatos.",
+      "origem": "lp-3510"
+    }
+  ]
+}

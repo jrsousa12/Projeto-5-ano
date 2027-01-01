@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma01",
+  "materia": "matematica",
+  "titulo": "Comparar números",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA01"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma01-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual número vem logo antes do 58?",
+      "alternativas": [
+        "57",
+        "59",
+        "48"
+      ],
+      "explicacao": "Antes do 58 vem o 57.",
+      "origem": "mat-2938"
+    },
+    {
+      "id": "rf-ef02ma01-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o menor: 15, 51 ou 25?",
+      "alternativas": [
+        "15",
+        "51",
+        "25"
+      ],
+      "explicacao": "O menor entre 15, 51 e 25 é 15.",
+      "origem": "mat-2949"
+    },
+    {
+      "id": "rf-ef02ma01-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o maior: 14, 41 ou 24?",
+      "alternativas": [
+        "41",
+        "14",
+        "24"
+      ],
+      "explicacao": "O maior entre 14, 41 e 24 é 41.",
+      "origem": "mat-2939"
+    },
+    {
+      "id": "rf-ef02ma01-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o maior: 68, 86 ou 58?",
+      "alternativas": [
+        "86",
+        "68",
+        "58"
+      ],
+      "explicacao": "O maior entre 68, 86 e 58 é 86.",
+      "origem": "mat-2948"
+    },
+    {
+      "id": "rf-ef02ma01-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o menor: 27, 72 ou 47?",
+      "alternativas": [
+        "27",
+        "72",
+        "47"
+      ],
+      "explicacao": "O menor entre 27, 72 e 47 é 27.",
+      "origem": "mat-2950"
+    },
+    {
+      "id": "rf-ef02ma01-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o menor: 39, 93 ou 59?",
+      "alternativas": [
+        "39",
+        "93",
+        "59"
+      ],
+      "explicacao": "O menor entre 39, 93 e 59 é 39.",
+      "origem": "mat-2951"
+    },
+    {
+      "id": "rf-ef02ma01-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual destes números é o maior: 61, 16 ou 51?",
+      "alternativas": [
+        "61",
+        "16",
+        "51"
+      ],
+      "explicacao": "O maior entre 61, 16 e 51 é 61.",
+      "origem": "mat-2943"
+    },
+    {
+      "id": "rf-ef02ma01-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual número vem logo depois do 12?",
+      "alternativas": [
+        "13",
+        "11",
+        "22"
+      ],
+      "explicacao": "Depois do 12 vem o 13.",
+      "origem": "mat-2909"
+    },
+    {
+      "id": "rf-ef02ma01-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual número vem logo antes do 26?",
+      "alternativas": [
+        "25",
+        "27",
+        "16"
+      ],
+      "explicacao": "Antes do 26 vem o 25.",
+      "origem": "mat-2929"
+    },
+    {
+      "id": "rf-ef02ma01-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 1,
+      "enunciado": "Qual número vem logo antes do 35?",
+      "alternativas": [
+        "34",
+        "36",
+        "25"
+      ],
+      "explicacao": "Antes do 35 vem o 34.",
+      "origem": "mat-2932"
+    },
+    {
+      "id": "rf-ef02ma01-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é o MENOR número de dois algarismos formado por 6 e 2?",
+      "alternativas": [
+        "26",
+        "27",
+        "20"
+      ],
+      "explicacao": "Começando pelo menor algarismo (2) e depois o 6, formamos 26.",
+      "origem": "mat-1709"
+    },
+    {
+      "id": "rf-ef02ma01-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número é MENOR que 23?",
+      "alternativas": [
+        "18",
+        "25",
+        "19"
+      ],
+      "explicacao": "18 vem antes de 23, portanto é menor.",
+      "origem": "mat-1924"
+    },
+    {
+      "id": "rf-ef02ma01-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na fila da biblioteca, Ana é a oitava. Como escrevemos isso em número ordinal?",
+      "alternativas": [
+        "8º",
+        "8",
+        "18º"
+      ],
+      "explicacao": "Oitava corresponde ao número ordinal 8º.",
+      "origem": "mat-1925"
+    },
+    {
+      "id": "rf-ef02ma01-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é a ordem do menor para o maior: 90, 30 e 60?",
+      "alternativas": [
+        "30, 60 e 90",
+        "60, 30 e 90",
+        "90, 60 e 30"
+      ],
+      "explicacao": "Do menor para o maior temos 30, 60 e 90.",
+      "origem": "mat-1723"
+    },
+    {
+      "id": "rf-ef02ma01-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número tem o algarismo da dezena MENOR que o da unidade?",
+      "alternativas": [
+        "28",
+        "21",
+        "31"
+      ],
+      "explicacao": "Em 28, a dezena é 2 e a unidade é 8, e 2 é menor que 8.",
+      "origem": "mat-1720"
+    },
+    {
+      "id": "rf-ef02ma01-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número está entre 45 e 52?",
+      "alternativas": [
+        "48",
+        "42",
+        "55"
+      ],
+      "explicacao": "48 é maior que 45 e menor que 52.",
+      "origem": "mat-584"
+    },
+    {
+      "id": "rf-ef02ma01-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na corrida de saco, Pedro chegou em 8º lugar e Caio chegou logo depois. Em que lugar Caio chegou?",
+      "alternativas": [
+        "9º lugar",
+        "7º lugar",
+        "10º lugar"
+      ],
+      "explicacao": "Depois do 8º lugar vem o 9º lugar.",
+      "origem": "mat-1721"
+    },
+    {
+      "id": "rf-ef02ma01-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como se lê o número ordinal '10º'?",
+      "alternativas": [
+        "Décimo",
+        "Dez",
+        "Vigésimo"
+      ],
+      "explicacao": "O ordinal 10º se lê décimo.",
+      "origem": "mat-597"
+    },
+    {
+      "id": "rf-ef02ma01-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é o sucessor (vem logo depois) de 49?",
+      "alternativas": [
+        "50",
+        "48",
+        "59"
+      ],
+      "explicacao": "Depois do 49 vem o número 50.",
+      "origem": "mat-1920"
+    },
+    {
+      "id": "rf-ef02ma01-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na prateleira há 29 livros de contos, 19 de bichos e 39 de jogos. Qual coleção tem MENOS livros?",
+      "alternativas": [
+        "De bichos (19)",
+        "De contos (29)",
+        "De jogos (39)"
+      ],
+      "explicacao": "19 é o menor número entre 19, 29 e 39.",
+      "origem": "mat-1718"
+    },
+    {
+      "id": "rf-ef02ma01-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual é o MAIOR número de dois algarismos diferentes que podemos formar com 5, 8 e 3?",
+      "alternativas": [
+        "85",
+        "58",
+        "88"
+      ],
+      "explicacao": "Escolhendo os dois maiores algarismos diferentes (8 e 5), formamos 85.",
+      "origem": "mat-1938"
+    },
+    {
+      "id": "rf-ef02ma01-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Na fila do ônibus, Clara é a 9ª e Mateus está logo na frente dela. Qual é a posição de Mateus?",
+      "alternativas": [
+        "8º lugar",
+        "10º lugar",
+        "7º lugar"
+      ],
+      "explicacao": "Quem está logo na frente do 9º ocupa o 8º lugar.",
+      "origem": "mat-1955"
+    },
+    {
+      "id": "rf-ef02ma01-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual número está logo antes de 100?",
+      "alternativas": [
+        "99",
+        "98",
+        "90"
+      ],
+      "explicacao": "O antecessor de 100 é 99.",
+      "origem": "mat-1954"
+    },
+    {
+      "id": "rf-ef02ma01-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual destas placas mostra o MAIOR número: 87, 78 ou 89?",
+      "alternativas": [
+        "89",
+        "87",
+        "78"
+      ],
+      "explicacao": "Entre 87 e 89, 89 tem mais unidades.",
+      "origem": "mat-1958"
+    },
+    {
+      "id": "rf-ef02ma01-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Como escrevemos 'décimo primeiro' em número ordinal?",
+      "alternativas": [
+        "11º",
+        "10º",
+        "12º"
+      ],
+      "explicacao": "Décimo primeiro é 11º.",
+      "origem": "mat-1949"
+    },
+    {
+      "id": "rf-ef02ma01-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Lucas tem 84 figurinhas, Sofia tem 79 e Tiago tem 88. Quem tem MENOS figurinhas?",
+      "alternativas": [
+        "Sofia (79)",
+        "Lucas (84)",
+        "Tiago (88)"
+      ],
+      "explicacao": "79 tem 7 dezenas, sendo menor que 84 e 88.",
+      "origem": "mat-1946"
+    },
+    {
+      "id": "rf-ef02ma01-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual é a ordem da temperatura mais baixa para a mais alta: 29 °C, 18 °C e 34 °C?",
+      "alternativas": [
+        "18 °C, 29 °C e 34 °C",
+        "34 °C, 29 °C e 18 °C",
+        "29 °C, 18 °C e 34 °C"
+      ],
+      "explicacao": "Do menor para o maior: 18 °C, 29 °C e 34 °C.",
+      "origem": "mat-1941"
+    },
+    {
+      "id": "rf-ef02ma01-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Na gincana, a turma A fez 67 pontos, a B fez 62 e a C fez 69. Qual é a ordem do menor para o maior?",
+      "alternativas": [
+        "62, 67 e 69",
+        "69, 67 e 62",
+        "67, 62 e 69"
+      ],
+      "explicacao": "Todas têm 6 dezenas; olhando as unidades: 2, 7 e 9.",
+      "origem": "mat-1937"
+    },
+    {
+      "id": "rf-ef02ma01-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual é o antecessor (vem logo antes) de 90?",
+      "alternativas": [
+        "89",
+        "91",
+        "80"
+      ],
+      "explicacao": "Antes do 90 vem o número 89.",
+      "origem": "mat-1936"
+    },
+    {
+      "id": "rf-ef02ma01-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual é o sucessor de 79?",
+      "alternativas": [
+        "80",
+        "78",
+        "89"
+      ],
+      "explicacao": "Depois de 79 vem 80.",
+      "origem": "mat-1945"
+    }
+  ]
+}

@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydc61ws",
-      "tipo": "planejamento",
+      "id": "pmydcb7dt",
+      "tipo": "conteudo",
       "detalhes": [],
-      "texto": "Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027"
+      "texto": "Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/"
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Estude com a Clau — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027 — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/ — modelo **Sonnet**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 
@@ -31,6 +31,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - **Motor especialista** (revisor automático, sem internet): `node ferramentas/especialista.js [materia|id,...]` → resumo + `relatorios/especialista.md` (nota de risco; 🔴 olhar primeiro). Confere fatos errados (fichas `ferramentas/fichas/especialista/<materia>.json`), explicação × gabarito, dica que entrega, "porque" repetido, lacuna dobrada, habilidade × matéria, ortografia/digitação/linguagem do 5º ano (`geral.json`) e questões quase iguais. Só avisa; entra no `revisao.js` e no `preparar`. Calibrar = editar a ficha
   - **Corrigir questões já escritas** (sem abrir o JSON): `node ferramentas/corrigir.js --avisos <materia>` (questões com aviso de teoria) ou `--mostrar id1,id2` → escrever as trocas em `roteiros/correcoes/<nome>.json` (`[{id, alternativas, porque, ...}]`; a certa não muda sem `"trocarCerta": true`) → `node ferramentas/corrigir.js <arquivo> [--testar]` (aplica e mostra avisos antes → depois)
   - **Motor de varredura do código** (software limpo): `node ferramentas/varredura.js [--consertar] [--sem-sintaxe]` → resumo + `relatorios/varredura.md`. ❌ erros (importação quebrada ou nome que não existe, link/imagem/ícone que não existe, sintaxe, arquivo > 300 linhas) **travam o `preparar`**; ⚠️ avisos: importações e exportações sem uso, funções esquecidas, arquivos órfãos, imagens sem uso, código repetido (6+ linhas), `console.log`/pendências no código, comandos citados nos documentos que não existem. `--consertar` tira as importações sem uso. Peça comum dos testes de navegador: `tests/ajudantes/teste.mjs`
+  - **Reforço de 2º e 3º ano** (Ler e Brincar): `node ferramentas/reforco.js --fonte <pasta do Ler-e-Brincar> [--gravar]` → `roteiros/reforco/*.json` (22 temas × 30, fora do app) + `relatorios/reforco.md`
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
   - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`
   - **Matemática**: conferidor de contas `node ferramentas/conferir-contas.js [id]` (recalcula contas dos textos e gabaritos; já roda no `validar`/`ciclo`/relatório) · números sorteados: ver `app-aluna/CLAUDE.md` · amostra para o dono ler: `node ferramentas/amostra-sorteio.js [n]` → `relatorios/amostra-sorteio.md`

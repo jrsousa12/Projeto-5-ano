@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma03",
+  "materia": "matematica",
+  "titulo": "Fatos de somar e multiplicar",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA03"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma03-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 2 × 2?",
+      "alternativas": [
+        "4",
+        "5",
+        "6"
+      ],
+      "explicacao": "2 × 2 = 4. São 2 grupos de 2: 2 + 2 = 4.",
+      "origem": "mat-277"
+    },
+    {
+      "id": "rf-ef03ma03-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 3 × 3?",
+      "alternativas": [
+        "9",
+        "10",
+        "12"
+      ],
+      "explicacao": "3 × 3 = 9. São 3 grupos de 3: 3 + 3 + 3 = 9.",
+      "origem": "mat-282"
+    },
+    {
+      "id": "rf-ef03ma03-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Há 3 pratos com 2 balas em cada um. Quantas balas há ao todo?",
+      "alternativas": [
+        "6",
+        "5",
+        "8"
+      ],
+      "explicacao": "3 × 2 = 6. Ao todo são 6 balas.",
+      "origem": "mat-281"
+    },
+    {
+      "id": "rf-ef03ma03-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 2 × 3?",
+      "alternativas": [
+        "6",
+        "5",
+        "9"
+      ],
+      "explicacao": "2 × 3 = 6. São 2 grupos de 3: 3 + 3 = 6.",
+      "origem": "mat-278"
+    },
+    {
+      "id": "rf-ef03ma03-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação tem o mesmo resultado de 6 × 4?",
+      "alternativas": [
+        "8 × 3",
+        "7 × 3",
+        "9 × 3"
+      ],
+      "explicacao": "6 × 4 é igual a 24, e 8 × 3 também é igual a 24.",
+      "origem": "mat-2631"
+    },
+    {
+      "id": "rf-ef03ma03-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Qual conta dá 56?",
+      "alternativas": [
+        "7 × 8",
+        "6 × 9",
+        "8 × 8"
+      ],
+      "explicacao": "Na tabuada, 7 vezes 8 é igual a 56.",
+      "origem": "mat-2633"
+    },
+    {
+      "id": "rf-ef03ma03-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Mamãe colocou 4 maçãs em cada uma das 3 cestas. Quantas maçãs há ao todo?",
+      "alternativas": [
+        "12",
+        "7",
+        "16"
+      ],
+      "explicacao": "3 × 4 = 12. Há 12 maçãs ao todo.",
+      "origem": "mat-338"
+    },
+    {
+      "id": "rf-ef03ma03-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Uma semana tem 7 dias. Quantos dias têm 2 semanas?",
+      "alternativas": [
+        "14",
+        "9",
+        "21"
+      ],
+      "explicacao": "2 × 7 = 14. Duas semanas têm 14 dias.",
+      "origem": "mat-355"
+    },
+    {
+      "id": "rf-ef03ma03-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na estante há 2 prateleiras com 9 livros em cada uma. Quantos livros há na estante?",
+      "alternativas": [
+        "18",
+        "11",
+        "27"
+      ],
+      "explicacao": "2 × 9 = 18. Há 18 livros na estante.",
+      "origem": "mat-351"
+    },
+    {
+      "id": "rf-ef03ma03-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Lucas colocou 8 biscoitos em cada um dos 2 pratos. Quantos biscoitos ele colocou?",
+      "alternativas": [
+        "16",
+        "10",
+        "24"
+      ],
+      "explicacao": "2 × 8 = 16. Ele colocou 16 biscoitos.",
+      "origem": "mat-345"
+    },
+    {
+      "id": "rf-ef03ma03-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "No jardim de casa há 6 vasos com 3 tulipas em cada vaso. Quantas tulipas há no jardim?",
+      "alternativas": [
+        "18",
+        "9",
+        "21"
+      ],
+      "explicacao": "6 × 3 = 18. Há 18 tulipas no jardim.",
+      "origem": "mat-1256"
+    },
+    {
+      "id": "rf-ef03ma03-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Tia Ana arrumou 3 bandejas com 6 bolinhos em cada bandeja. Quantos bolinhos ela arrumou?",
+      "alternativas": [
+        "18",
+        "9",
+        "24"
+      ],
+      "explicacao": "3 × 6 = 18. Ela arrumou 18 bolinhos.",
+      "origem": "mat-353"
+    },
+    {
+      "id": "rf-ef03ma03-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "A janela da sala tem 4 colunas com 4 vidros em cada coluna. Quantos vidros tem a janela?",
+      "alternativas": [
+        "16",
+        "8",
+        "20"
+      ],
+      "explicacao": "4 × 4 = 16. A janela tem 16 vidros.",
+      "origem": "mat-1257"
+    },
+    {
+      "id": "rf-ef03ma03-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na mesa há 3 estojos com 5 lápis em cada um. Quantos lápis há no total?",
+      "alternativas": [
+        "15",
+        "8",
+        "20"
+      ],
+      "explicacao": "3 × 5 = 15. Há 15 lápis no total.",
+      "origem": "mat-342"
+    },
+    {
+      "id": "rf-ef03ma03-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Vovó comprou 2 caixas com 6 ovos em cada caixa. Quantos ovos ela comprou?",
+      "alternativas": [
+        "12",
+        "8",
+        "18"
+      ],
+      "explicacao": "2 × 6 = 12. Ela comprou 12 ovos.",
+      "origem": "mat-341"
+    },
+    {
+      "id": "rf-ef03ma03-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Para a festa, papai encheu 5 pacotes com 3 balões em cada um. Quantos balões ele encheu?",
+      "alternativas": [
+        "15",
+        "8",
+        "18"
+      ],
+      "explicacao": "5 × 3 = 15. Ele encheu 15 balões.",
+      "origem": "mat-340"
+    },
+    {
+      "id": "rf-ef03ma03-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "No bolo de aniversário há 8 duplas de cerejas (2 cerejas em cada dupla). Quantas cerejas enfeitam o bolo?",
+      "alternativas": [
+        "16",
+        "10",
+        "18"
+      ],
+      "explicacao": "8 × 2 = 16. 16 cerejas enfeitam o bolo.",
+      "origem": "mat-1259"
+    },
+    {
+      "id": "rf-ef03ma03-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "5 crianças levantaram as 2 mãos na sala. Quantas mãos ficaram levantadas?",
+      "alternativas": [
+        "10",
+        "7",
+        "12"
+      ],
+      "explicacao": "5 × 2 = 10. Ficaram 10 mãos levantadas.",
+      "origem": "mat-349"
+    },
+    {
+      "id": "rf-ef03ma03-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Cada um dos 3 cachorros ganhou 3 ossinhos. Quantos ossinhos eles ganharam juntos?",
+      "alternativas": [
+        "9",
+        "10",
+        "12"
+      ],
+      "explicacao": "3 × 3 = 9. Eles ganharam 9 ossinhos juntos.",
+      "origem": "mat-348"
+    },
+    {
+      "id": "rf-ef03ma03-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Tabela: 1 maçã = R$ 2,00; 1 laranja = R$ 1,00; 1 mamão = R$ 5,00. Comprou 3 maçãs e 2 laranjas. Quanto gastou ao todo?",
+      "alternativas": [
+        "R$ 8,00",
+        "R$ 10,00",
+        "R$ 6,00"
+      ],
+      "explicacao": "(3 × 2,00) + (2 × 1,00) = 6,00 + 2,00 = R$ 8,00.",
+      "origem": "mat-122"
+    },
+    {
+      "id": "rf-ef03ma03-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Lucas comprou 4 pacotes com 7 figurinhas em cada pacote. Quantas figurinhas ele comprou?",
+      "alternativas": [
+        "28",
+        "11",
+        "35"
+      ],
+      "explicacao": "4 × 7 = 28. Lucas comprou 28 figurinhas.",
+      "origem": "mat-535"
+    },
+    {
+      "id": "rf-ef03ma03-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Ana colou 7 fileiras com 5 adesivos em cada fileira. Quantos adesivos ela colou?",
+      "alternativas": [
+        "35",
+        "12",
+        "40"
+      ],
+      "explicacao": "7 × 5 = 35. Ana colou 35 adesivos.",
+      "origem": "mat-539"
+    },
+    {
+      "id": "rf-ef03ma03-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Lia separou 4 potes com 7 canetinhas coloridas em cada pote. Quantas canetinhas são?",
+      "alternativas": [
+        "28",
+        "11",
+        "35"
+      ],
+      "explicacao": "4 × 7 = 28. São 28 canetinhas coloridas.",
+      "origem": "mat-2613"
+    },
+    {
+      "id": "rf-ef03ma03-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A padaria arrumou 9 bandejas com 7 pães de queijo em cada bandeja. Quantos pães há?",
+      "alternativas": [
+        "63",
+        "16",
+        "70"
+      ],
+      "explicacao": "9 × 7 = 63. Há 63 pães de queijo.",
+      "origem": "mat-2612"
+    },
+    {
+      "id": "rf-ef03ma03-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "No álbum de ciências há 8 páginas com 4 borboletas coladas em cada página. Quantas são?",
+      "alternativas": [
+        "32",
+        "12",
+        "36"
+      ],
+      "explicacao": "8 × 4 = 32. São 32 borboletas coladas.",
+      "origem": "mat-2611"
+    },
+    {
+      "id": "rf-ef03ma03-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Mamãe preparou 6 espetinhos com 9 uvas verdes em cada um. Quantas uvas ela usou?",
+      "alternativas": [
+        "54",
+        "15",
+        "63"
+      ],
+      "explicacao": "6 × 9 = 54. Mamãe usou 54 uvas verdes.",
+      "origem": "mat-2610"
+    },
+    {
+      "id": "rf-ef03ma03-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Num campeonato, 3 times inscreveram 15 jogadores cada um. Quantos jogadores participam?",
+      "alternativas": [
+        "45",
+        "18",
+        "48"
+      ],
+      "explicacao": "15 × 3 = 45. Participam 45 jogadores.",
+      "origem": "mat-2626"
+    },
+    {
+      "id": "rf-ef03ma03-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Tia Bia decorou 3 caixas com 8 cupcakes de morango em cada caixa. Quantos cupcakes são?",
+      "alternativas": [
+        "24",
+        "11",
+        "32"
+      ],
+      "explicacao": "3 × 8 = 24. São 24 cupcakes de morango.",
+      "origem": "mat-2617"
+    },
+    {
+      "id": "rf-ef03ma03-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na bicicletaria há 14 bicicletas estacionadas, cada uma com 2 rodas. Quantas rodas há?",
+      "alternativas": [
+        "28",
+        "16",
+        "30"
+      ],
+      "explicacao": "14 × 2 = 28. Há 28 rodas ao todo.",
+      "origem": "mat-2627"
+    },
+    {
+      "id": "rf-ef03ma03-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA03",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na loja há 6 aquários com 7 peixinhos dourados em cada aquário. Quantos peixes são?",
+      "alternativas": [
+        "42",
+        "13",
+        "49"
+      ],
+      "explicacao": "6 × 7 = 42. São 42 peixinhos dourados.",
+      "origem": "mat-2616"
+    }
+  ]
+}

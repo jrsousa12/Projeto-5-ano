@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma07",
+  "materia": "matematica",
+  "titulo": "Multiplicar",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA07"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma07-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Sofia fez 3 grupos de 9 conchinhas na praia. Quantas conchinhas ela juntou?",
+      "alternativas": [
+        "27",
+        "18",
+        "29"
+      ],
+      "explicacao": "Três grupos de 9 conchinhas somam 9 + 9 + 9 = 27 conchinhas.",
+      "origem": "mat-383"
+    },
+    {
+      "id": "rf-ef02ma07-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "No pomar há 4 fileiras com 7 árvores plantadas. Quantas árvores há no pomar?",
+      "alternativas": [
+        "28",
+        "30",
+        "21"
+      ],
+      "explicacao": "Quatro fileiras de 7 árvores dão 4 × 7 = 28 árvores.",
+      "origem": "mat-382"
+    },
+    {
+      "id": "rf-ef02ma07-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação representa 6 + 6 + 6 + 6 + 6?",
+      "alternativas": [
+        "5 × 6",
+        "6 + 5",
+        "4 × 6"
+      ],
+      "explicacao": "O 6 foi somado 5 vezes, então a conta é 5 × 6 = 30.",
+      "origem": "mat-381"
+    },
+    {
+      "id": "rf-ef02ma07-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação dá o mesmo que 8 + 8 + 8 + 8 + 8 + 8?",
+      "alternativas": [
+        "6 vezes 8",
+        "5 vezes 8",
+        "8 + 6"
+      ],
+      "explicacao": "O número 8 aparece 6 vezes na soma.",
+      "origem": "mat-2019"
+    },
+    {
+      "id": "rf-ef02ma07-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Quanto é 2 grupos de 9 adesivos?",
+      "alternativas": [
+        "18",
+        "11",
+        "27"
+      ],
+      "explicacao": "Dois grupos de 9 adesivos dão 9 + 9 = 18 adesivos.",
+      "origem": "mat-380"
+    },
+    {
+      "id": "rf-ef02ma07-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na estante há 3 fileiras com 8 livros arrumados. Quantos livros são ao todo?",
+      "alternativas": [
+        "24",
+        "16",
+        "26"
+      ],
+      "explicacao": "Três fileiras de 8 livros dão 3 × 8 = 24 livros.",
+      "origem": "mat-378"
+    },
+    {
+      "id": "rf-ef02ma07-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Papai comprou 6 pacotes com 3 pães dentro. Quantos pães ele comprou?",
+      "alternativas": [
+        "18",
+        "9",
+        "15"
+      ],
+      "explicacao": "Seis pacotes de 3 pães formam 6 × 3 = 18 pães.",
+      "origem": "mat-379"
+    },
+    {
+      "id": "rf-ef02ma07-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Em 7 pacotes há 6 figurinhas dentro. Quantas figurinhas são ao todo?",
+      "alternativas": [
+        "42",
+        "36",
+        "49"
+      ],
+      "explicacao": "7 vezes 6 é igual a 42 figurinhas.",
+      "origem": "mat-2015"
+    },
+    {
+      "id": "rf-ef02ma07-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na festa havia 5 mesas com 4 balões presos. Quantos balões havia ao todo?",
+      "alternativas": [
+        "20",
+        "18",
+        "24"
+      ],
+      "explicacao": "Cinco grupos de 4 balões formam 5 × 4 = 20 balões.",
+      "origem": "mat-372"
+    },
+    {
+      "id": "rf-ef02ma07-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual conta mostra 2 grupos de 7 maçãs?",
+      "alternativas": [
+        "2 × 7",
+        "2 + 7",
+        "3 × 7"
+      ],
+      "explicacao": "Dois grupos iguais de 7 maçãs são representados por 2 × 7.",
+      "origem": "mat-373"
+    },
+    {
+      "id": "rf-ef02ma07-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Vovô arrumou 9 grupos de 4 laranjas na cesta. Quantas laranjas há?",
+      "alternativas": [
+        "36",
+        "32",
+        "41"
+      ],
+      "explicacao": "9 vezes 4 é igual a 36 laranjas.",
+      "origem": "mat-2017"
+    },
+    {
+      "id": "rf-ef02ma07-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na horta há 8 fileiras com 6 pés de tomate. Quantos pés de tomate há?",
+      "alternativas": [
+        "48",
+        "42",
+        "56"
+      ],
+      "explicacao": "8 vezes 6 é igual a 48 pés de tomate.",
+      "origem": "mat-2016"
+    },
+    {
+      "id": "rf-ef02ma07-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Vovô plantou 5 fileiras de 5 mudas de alface na horta. Quantas mudas ele plantou?",
+      "alternativas": [
+        "25",
+        "20",
+        "31"
+      ],
+      "explicacao": "5 fileiras de 5 mudas dão 5 + 5 + 5 + 5 + 5 = 25 mudas.",
+      "origem": "mat-938"
+    },
+    {
+      "id": "rf-ef02ma07-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Pedro juntou 5 grupos de 3 bolinhas de gude. Quantas bolinhas ele juntou?",
+      "alternativas": [
+        "15",
+        "8",
+        "12"
+      ],
+      "explicacao": "Cinco grupos de 3 bolinhas formam 5 × 3 = 15 bolinhas.",
+      "origem": "mat-376"
+    },
+    {
+      "id": "rf-ef02ma07-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual soma é igual a 6 vezes o número 4?",
+      "alternativas": [
+        "4 + 4 + 4 + 4 + 4 + 4",
+        "6 + 4",
+        "4 + 4 + 4 + 4"
+      ],
+      "explicacao": "6 vezes o 4 é 4 + 4 + 4 + 4 + 4 + 4: o 4 somado seis vezes.",
+      "origem": "mat-995"
+    },
+    {
+      "id": "rf-ef02ma07-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual conta representa 4 fileiras de 9 cadeiras?",
+      "alternativas": [
+        "4 × 9",
+        "4 + 9",
+        "9 − 4"
+      ],
+      "explicacao": "4 fileiras de 9 cadeiras é 4 × 9.",
+      "origem": "mat-989"
+    },
+    {
+      "id": "rf-ef02ma07-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Davi juntou 6 grupos de 4 tampinhas coloridas. Quantas tampinhas ele conseguiu?",
+      "alternativas": [
+        "24",
+        "20",
+        "29"
+      ],
+      "explicacao": "6 grupos de 4 tampinhas somam 4 + 4 + 4 + 4 + 4 + 4 = 24 tampinhas.",
+      "origem": "mat-939"
+    },
+    {
+      "id": "rf-ef02ma07-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Mamãe arrumou 2 pratos com 6 morangos em cima. Quantos morangos há nos pratos?",
+      "alternativas": [
+        "12",
+        "8",
+        "18"
+      ],
+      "explicacao": "Dois grupos de 6 morangos formam 6 + 6 = 12 morangos.",
+      "origem": "mat-367"
+    },
+    {
+      "id": "rf-ef02ma07-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Tia Ana fez 3 fileiras de 7 vasos na varanda. Quantos vasos ela colocou?",
+      "alternativas": [
+        "21",
+        "14",
+        "24"
+      ],
+      "explicacao": "Três fileiras de 7 vasos somam 7 + 7 + 7 = 21 vasos.",
+      "origem": "mat-374"
+    },
+    {
+      "id": "rf-ef02ma07-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual conta mostra 8 pacotes de 3 biscoitos?",
+      "alternativas": [
+        "8 × 3",
+        "8 + 3",
+        "8 − 3"
+      ],
+      "explicacao": "8 pacotes de 3 biscoitos se escreve 8 × 3.",
+      "origem": "mat-990"
+    },
+    {
+      "id": "rf-ef02ma07-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Uma caixa guarda 9 pacotes de 9 cartinhas. Quantas cartinhas há na caixa?",
+      "alternativas": [
+        "81",
+        "72",
+        "91"
+      ],
+      "explicacao": "9 vezes 9 é igual a 81 cartinhas.",
+      "origem": "mat-2033"
+    },
+    {
+      "id": "rf-ef02ma07-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "No auditório há 9 fileiras de 8 cadeiras. Quantas cadeiras estão arrumadas?",
+      "alternativas": [
+        "72",
+        "64",
+        "81"
+      ],
+      "explicacao": "9 vezes 8 é igual a 72 cadeiras.",
+      "origem": "mat-2032"
+    },
+    {
+      "id": "rf-ef02ma07-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Em uma parede há 9 fileiras de 7 azulejos. Quantos azulejos há na parede?",
+      "alternativas": [
+        "63",
+        "56",
+        "73"
+      ],
+      "explicacao": "9 vezes 7 é igual a 63 azulejos.",
+      "origem": "mat-2030"
+    },
+    {
+      "id": "rf-ef02ma07-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Ana fez 6 pacotes de 9 balas, mas deu 4 balas ao irmão. Quantas sobraram?",
+      "alternativas": [
+        "50",
+        "54",
+        "59"
+      ],
+      "explicacao": "6 vezes 9 dá 54, tirando 4 sobram 50 balas.",
+      "origem": "mat-2037"
+    },
+    {
+      "id": "rf-ef02ma07-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Pedro juntou 8 grupos de 7 tampinhas e achou mais 4 soltas. Quantas tem?",
+      "alternativas": [
+        "60",
+        "56",
+        "65"
+      ],
+      "explicacao": "8 vezes 7 dá 56, e 56 mais 4 dá 60 tampinhas.",
+      "origem": "mat-2036"
+    },
+    {
+      "id": "rf-ef02ma07-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Tia Rosa fez 10 pacotes com 8 biscoitos caseiros. Quantos biscoitos ela fez?",
+      "alternativas": [
+        "80",
+        "70",
+        "91"
+      ],
+      "explicacao": "10 vezes 8 é igual a 80 biscoitos.",
+      "origem": "mat-2034"
+    },
+    {
+      "id": "rf-ef02ma07-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Para completar 70 adesivos, Bia já colou 8 fileiras de 8. Quantos faltam?",
+      "alternativas": [
+        "6",
+        "10",
+        "14"
+      ],
+      "explicacao": "8 vezes 8 dá 64; de 64 para 70 faltam 6 adesivos.",
+      "origem": "mat-2039"
+    },
+    {
+      "id": "rf-ef02ma07-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Léo tem 7 pacotes de 8 figurinhas e Caio tem 60. Quem tem mais figurinhas?",
+      "alternativas": [
+        "Caio tem mais",
+        "Os dois têm igual",
+        "Léo tem mais"
+      ],
+      "explicacao": "Léo tem 7 vezes 8, que é 56; Caio tem 60, então Caio tem mais.",
+      "origem": "mat-2038"
+    },
+    {
+      "id": "rf-ef02ma07-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Beto fez 7 pacotes de 10 balas e deu 1 pacote para Ana. Com quantas balas ficou?",
+      "alternativas": [
+        "60",
+        "70",
+        "51"
+      ],
+      "explicacao": "7 pacotes de 10 são 70; dando 1 pacote de 10, ficam 60 balas.",
+      "origem": "mat-2060"
+    },
+    {
+      "id": "rf-ef02ma07-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Marina quer ter 100 figurinhas. Ela já tem 9 pacotes de 10. Quantas faltam?",
+      "alternativas": [
+        "10",
+        "20",
+        "9"
+      ],
+      "explicacao": "9 pacotes de 10 são 90; para 100 faltam 10 figurinhas.",
+      "origem": "mat-2063"
+    }
+  ]
+}

@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 01/01._
 
 ### 👉 Próxima tarefa
-- Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/
+- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

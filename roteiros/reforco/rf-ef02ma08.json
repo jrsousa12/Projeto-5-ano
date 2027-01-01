@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma08",
+  "materia": "matematica",
+  "titulo": "Dobro e metade",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA08"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma08-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é o dobro de 1?",
+      "alternativas": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explicacao": "O dobro de 1 é 1 + 1 = 2.",
+      "origem": "mat-2999"
+    },
+    {
+      "id": "rf-ef02ma08-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é a metade de 16?",
+      "alternativas": [
+        "8",
+        "10",
+        "14"
+      ],
+      "explicacao": "A metade de 16 é 8, porque 8 + 8 = 16.",
+      "origem": "mat-3005"
+    },
+    {
+      "id": "rf-ef02ma08-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 5 × 2?",
+      "alternativas": [
+        "10",
+        "7",
+        "12"
+      ],
+      "explicacao": "5 × 2 = 10 (ou 5 + 5).",
+      "origem": "mat-020"
+    },
+    {
+      "id": "rf-ef02ma08-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 8 + 8?",
+      "alternativas": [
+        "16",
+        "14",
+        "15"
+      ],
+      "explicacao": "8 + 8 = 16.",
+      "origem": "mat-017"
+    },
+    {
+      "id": "rf-ef02ma08-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Quanto é 3 × 2?",
+      "alternativas": [
+        "6",
+        "4",
+        "5"
+      ],
+      "explicacao": "3 × 2 = 6 (ou 3 + 3).",
+      "origem": "mat-019"
+    },
+    {
+      "id": "rf-ef02ma08-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é o dobro de 10?",
+      "alternativas": [
+        "20",
+        "12",
+        "21"
+      ],
+      "explicacao": "O dobro de 10 é 10 + 10 = 20.",
+      "origem": "mat-3001"
+    },
+    {
+      "id": "rf-ef02ma08-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é o dobro de 21?",
+      "alternativas": [
+        "42",
+        "23",
+        "43"
+      ],
+      "explicacao": "O dobro de 21 é 21 + 21 = 42.",
+      "origem": "mat-3003"
+    },
+    {
+      "id": "rf-ef02ma08-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é a metade de 14?",
+      "alternativas": [
+        "7",
+        "9",
+        "12"
+      ],
+      "explicacao": "A metade de 14 é 7, porque 7 + 7 = 14.",
+      "origem": "mat-3004"
+    },
+    {
+      "id": "rf-ef02ma08-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D18",
+      "nivel": 1,
+      "enunciado": "Qual é a metade de 30?",
+      "alternativas": [
+        "15",
+        "17",
+        "28"
+      ],
+      "explicacao": "A metade de 30 é 15, porque 15 + 15 = 30.",
+      "origem": "mat-3006"
+    },
+    {
+      "id": "rf-ef02ma08-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na sala há 30 cadeiras. A metade delas está ocupada. Quantas cadeiras estão ocupadas?",
+      "alternativas": [
+        "15",
+        "16",
+        "20"
+      ],
+      "explicacao": "A metade de 30 é 15, pois 15 + 15 = 30.",
+      "origem": "mat-525"
+    },
+    {
+      "id": "rf-ef02ma08-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Caio tem 15 anos e seu primo tem o dobro da idade dele. Quantos anos o primo tem?",
+      "alternativas": [
+        "30",
+        "17",
+        "25"
+      ],
+      "explicacao": "O dobro de 15 é 15 + 15 = 30 anos.",
+      "origem": "mat-522"
+    },
+    {
+      "id": "rf-ef02ma08-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Lucas tem 7 figurinhas e seu irmão tem o dobro. Quantas figurinhas o irmão tem?",
+      "alternativas": [
+        "14",
+        "9",
+        "12"
+      ],
+      "explicacao": "O dobro de 7 é 7 + 7 = 14 figurinhas.",
+      "origem": "mat-511"
+    },
+    {
+      "id": "rf-ef02ma08-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Julia fez 25 pontos no jogo e Mariana fez o dobro. Quantos pontos Mariana fez?",
+      "alternativas": [
+        "50",
+        "27",
+        "40"
+      ],
+      "explicacao": "O dobro de 25 é 25 + 25 = 50 pontos.",
+      "origem": "mat-528"
+    },
+    {
+      "id": "rf-ef02ma08-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na biblioteca havia 46 livros de contos na mesa. A metade foi guardada na estante. Quantos livros foram guardados?",
+      "alternativas": [
+        "23",
+        "22",
+        "25"
+      ],
+      "explicacao": "A metade de 46 é 23, pois 23 + 23 = 46.",
+      "origem": "mat-1160"
+    },
+    {
+      "id": "rf-ef02ma08-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Rui saltou 28 vezes na corda e Pedro saltou o dobro. Quantos saltos Pedro deu?",
+      "alternativas": [
+        "56",
+        "55",
+        "46"
+      ],
+      "explicacao": "O dobro de 28 é 28 + 28 = 56.",
+      "origem": "mat-1163"
+    },
+    {
+      "id": "rf-ef02ma08-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Em um pote havia 50 balas de morango. A metade das balas era azedinha. Quantas balas eram azedinhas?",
+      "alternativas": [
+        "25",
+        "24",
+        "27"
+      ],
+      "explicacao": "A metade de 50 é 25, pois 25 + 25 = 50.",
+      "origem": "mat-1164"
+    },
+    {
+      "id": "rf-ef02ma08-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na quadra havia 58 alunos brincando. A metade foi beber água. Quantos alunos foram beber água?",
+      "alternativas": [
+        "29",
+        "28",
+        "31"
+      ],
+      "explicacao": "A metade de 58 é 29, pois 29 + 29 = 58.",
+      "origem": "mat-1172"
+    },
+    {
+      "id": "rf-ef02ma08-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Arthur montou uma torre com 33 blocos e Theo montou uma com o dobro. Quantos blocos Theo usou?",
+      "alternativas": [
+        "66",
+        "65",
+        "56"
+      ],
+      "explicacao": "O dobro de 33 é 33 + 33 = 66.",
+      "origem": "mat-1171"
+    },
+    {
+      "id": "rf-ef02ma08-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Tia Nina assou 31 pãezinhos de queijo e vovó assou o dobro. Quantos pãezinhos vovó assou?",
+      "alternativas": [
+        "62",
+        "61",
+        "52"
+      ],
+      "explicacao": "O dobro de 31 é 31 + 31 = 62.",
+      "origem": "mat-1167"
+    },
+    {
+      "id": "rf-ef02ma08-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Beto fez 18 gols no campeonato e Igor fez o dobro. Quantos gols Igor fez?",
+      "alternativas": [
+        "36",
+        "35",
+        "26"
+      ],
+      "explicacao": "O dobro de 18 é 18 + 18 = 36.",
+      "origem": "mat-1147"
+    },
+    {
+      "id": "rf-ef02ma08-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "No tanque havia 96 peixes. Tiraram a metade. Quantos peixes ficaram no tanque?",
+      "alternativas": [
+        "48",
+        "46",
+        "44"
+      ],
+      "explicacao": "A metade de 96 é 48 peixes.",
+      "origem": "mat-2089"
+    },
+    {
+      "id": "rf-ef02ma08-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Pedro fez 29 pontos e Rui fez o dobro. Quantos pontos Rui fez a mais que Pedro?",
+      "alternativas": [
+        "29",
+        "30",
+        "39"
+      ],
+      "explicacao": "O dobro de 29 é 58; Rui fez 58 − 29 = 29 pontos a mais.",
+      "origem": "mat-2087"
+    },
+    {
+      "id": "rf-ef02ma08-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O dobro de um número é 64. Que número é esse?",
+      "alternativas": [
+        "32",
+        "34",
+        "28"
+      ],
+      "explicacao": "Se o dobro é 64, o número é a metade de 64, que é 32.",
+      "origem": "mat-2084"
+    },
+    {
+      "id": "rf-ef02ma08-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Caio tem 18 figurinhas e Léo tem o dobro. Quantas figurinhas os dois têm juntos?",
+      "alternativas": [
+        "54",
+        "36",
+        "48"
+      ],
+      "explicacao": "Léo tem 36 (dobro de 18); juntos têm 18 + 36 = 54.",
+      "origem": "mat-2080"
+    },
+    {
+      "id": "rf-ef02ma08-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O que é maior: o dobro de 35 ou a metade de 90?",
+      "alternativas": [
+        "O dobro de 35",
+        "A metade de 90",
+        "São iguais"
+      ],
+      "explicacao": "O dobro de 35 é 70 e a metade de 90 é 45; 70 é maior.",
+      "origem": "mat-2091"
+    },
+    {
+      "id": "rf-ef02ma08-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Se a metade de uma caixa tem 39 lápis, quantos lápis há na caixa inteira?",
+      "alternativas": [
+        "78",
+        "68",
+        "89"
+      ],
+      "explicacao": "A caixa inteira tem o dobro de 39, que é 39 + 39 = 78 lápis.",
+      "origem": "mat-2109"
+    },
+    {
+      "id": "rf-ef02ma08-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Tia Nina fez 39 cocadas pela manhã e o dobro à tarde. Quantas fez à tarde?",
+      "alternativas": [
+        "78",
+        "68",
+        "76"
+      ],
+      "explicacao": "O dobro de 39 é 39 + 39 = 78 cocadas.",
+      "origem": "mat-2093"
+    },
+    {
+      "id": "rf-ef02ma08-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Clara tem 34 anos e sua mãe tem o dobro. Qual é a diferença entre as idades delas?",
+      "alternativas": [
+        "34",
+        "35",
+        "24"
+      ],
+      "explicacao": "A mãe tem 68 anos; 68 − 34 = 34 anos de diferença.",
+      "origem": "mat-2110"
+    },
+    {
+      "id": "rf-ef02ma08-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na festa havia 64 balões. Metade era azul, 10 eram verdes e o resto era amarelo. Quantos eram amarelos?",
+      "alternativas": [
+        "22",
+        "32",
+        "23"
+      ],
+      "explicacao": "Metade de 64 é 32 azuis; sobram 32, tirando 10 verdes ficam 22 amarelos.",
+      "origem": "mat-2106"
+    },
+    {
+      "id": "rf-ef02ma08-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Lucas tem 40 carrinhos. Se ele ganhar a metade do que já tem, com quantos fica?",
+      "alternativas": [
+        "60",
+        "61",
+        "81"
+      ],
+      "explicacao": "A metade de 40 é 20; 40 + 20 = 60 carrinhos.",
+      "origem": "mat-2095"
+    }
+  ]
+}

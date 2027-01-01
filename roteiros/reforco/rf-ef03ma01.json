@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma01",
+  "materia": "matematica",
+  "titulo": "Números até 1000",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA01"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma01-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é a ordem do menor para o maior: 810, 795 e 805?",
+      "alternativas": [
+        "795, 805 e 810",
+        "805, 795 e 810",
+        "810, 805 e 795"
+      ],
+      "explicacao": "795 vem antes de 800, depois vem 805 e por último 810.",
+      "origem": "mat-1476"
+    },
+    {
+      "id": "rf-ef03ma01-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como escrevemos com algarismos o número 'quatrocentos e vinte e oito'?",
+      "alternativas": [
+        "428",
+        "482",
+        "438"
+      ],
+      "explicacao": "Quatrocentos (400) + vinte (20) + oito (8) forma 428.",
+      "origem": "mat-1447"
+    },
+    {
+      "id": "rf-ef03ma01-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como se lê o número 290?",
+      "alternativas": [
+        "Duzentos e noventa",
+        "Duzentos e nove",
+        "Novecentos e vinte"
+      ],
+      "explicacao": "O número 290 se lê duzentos e noventa.",
+      "origem": "mat-1477"
+    },
+    {
+      "id": "rf-ef03ma01-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Qual número é igual a 900 + 30 + 2?",
+      "alternativas": [
+        "932",
+        "923",
+        "942"
+      ],
+      "explicacao": "Somando 900 + 30 + 2, temos 932.",
+      "origem": "mat-1474"
+    },
+    {
+      "id": "rf-ef03ma01-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número está entre 360 e 370?",
+      "alternativas": [
+        "369",
+        "358",
+        "375"
+      ],
+      "explicacao": "O número 369 é maior que 360 e menor que 370.",
+      "origem": "mat-2323"
+    },
+    {
+      "id": "rf-ef03ma01-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como escrevemos 'seiscentos e oitenta e um' com algarismos?",
+      "alternativas": [
+        "681",
+        "618",
+        "691"
+      ],
+      "explicacao": "Seiscentos (600) + oitenta (80) + um (1) = 681.",
+      "origem": "mat-1475"
+    },
+    {
+      "id": "rf-ef03ma01-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número representa 'quinhentos e setenta'?",
+      "alternativas": [
+        "570",
+        "507",
+        "750"
+      ],
+      "explicacao": "Quinhentos (500) + setenta (70) = 570.",
+      "origem": "mat-1472"
+    },
+    {
+      "id": "rf-ef03ma01-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na biblioteca da escola há 425 livros de aventura e 452 livros de ciências. Qual coleção tem mais livros?",
+      "alternativas": [
+        "A de ciências (452)",
+        "A de aventura (425)",
+        "As duas têm a mesma quantidade"
+      ],
+      "explicacao": "452 é maior que 425 porque tem 5 dezenas contra 2 dezenas.",
+      "origem": "mat-1468"
+    },
+    {
+      "id": "rf-ef03ma01-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Bia contou 415 conchinhas na praia e Pedro contou 451. Quem contou mais conchinhas?",
+      "alternativas": [
+        "Pedro (451)",
+        "Bia (415)",
+        "Contaram a mesma quantidade"
+      ],
+      "explicacao": "Os dois números têm 4 centenas, mas 451 tem 5 dezenas e 415 tem só 1 dezena.",
+      "origem": "mat-2321"
+    },
+    {
+      "id": "rf-ef03ma01-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como escrevemos 'cento e quatro' usando algarismos?",
+      "alternativas": [
+        "104",
+        "140",
+        "114"
+      ],
+      "explicacao": "Cento (100) e quatro (4) não tem dezenas, então escrevemos 104.",
+      "origem": "mat-2319"
+    },
+    {
+      "id": "rf-ef03ma01-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é o antecessor de 410?",
+      "alternativas": [
+        "409",
+        "411",
+        "400"
+      ],
+      "explicacao": "Antes do número 410 vem o 409.",
+      "origem": "mat-1473"
+    },
+    {
+      "id": "rf-ef03ma01-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número tem o algarismo 4 na ordem das centenas e 7 nas unidades?",
+      "alternativas": [
+        "417",
+        "471",
+        "418"
+      ],
+      "explicacao": "Em 417, o 4 ocupa as centenas e o 7 ocupa as unidades.",
+      "origem": "mat-2320"
+    },
+    {
+      "id": "rf-ef03ma01-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "No número 381, qual algarismo ocupa a ordem das unidades?",
+      "alternativas": [
+        "1",
+        "8",
+        "3"
+      ],
+      "explicacao": "Em 381, o 3 é centena, o 8 é dezena e o 1 é unidade.",
+      "origem": "mat-1471"
+    },
+    {
+      "id": "rf-ef03ma01-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "No número 482, quanto vale o algarismo 8?",
+      "alternativas": [
+        "80",
+        "81",
+        "90"
+      ],
+      "explicacao": "O algarismo 8 está na ordem das dezenas, por isso vale 80.",
+      "origem": "mat-2313"
+    },
+    {
+      "id": "rf-ef03ma01-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na fila do cinema, Lucas pegou a senha 289. Qual é o número da senha seguinte?",
+      "alternativas": [
+        "290",
+        "288",
+        "299"
+      ],
+      "explicacao": "Logo depois do 289 vem o 290.",
+      "origem": "mat-2317"
+    },
+    {
+      "id": "rf-ef03ma01-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número vem logo depois de 249?",
+      "alternativas": [
+        "250",
+        "248",
+        "260"
+      ],
+      "explicacao": "Depois de 249 vem o número 250.",
+      "origem": "mat-1479"
+    },
+    {
+      "id": "rf-ef03ma01-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Como escrevemos 'duzentos e cinquenta e três' em algarismos?",
+      "alternativas": [
+        "253",
+        "235",
+        "263"
+      ],
+      "explicacao": "Duzentos (200) + cinquenta (50) + três (3) = 253.",
+      "origem": "mat-1465"
+    },
+    {
+      "id": "rf-ef03ma01-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Na gincana, o 5º A arrecadou 128 garrafas, o 5º B arrecadou 142 e o 5º C arrecadou 119. Qual turma arrecadou mais garrafas?",
+      "alternativas": [
+        "5º B (142 garrafas)",
+        "5º A (128 garrafas)",
+        "5º C (119 garrafas)"
+      ],
+      "explicacao": "Comparando: 142 é maior que 128 e 119.",
+      "origem": "mat-116"
+    },
+    {
+      "id": "rf-ef03ma01-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual número é MENOR: 215, 251 ou 209?",
+      "alternativas": [
+        "209",
+        "215",
+        "251"
+      ],
+      "explicacao": "209 < 215 < 251.",
+      "origem": "mat-223"
+    },
+    {
+      "id": "rf-ef03ma01-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 2,
+      "enunciado": "Qual é a ordem da distância mais curta para a mais longa: 300 m, 120 m e 250 m?",
+      "alternativas": [
+        "120 m, 250 m e 300 m",
+        "250 m, 120 m e 300 m",
+        "300 m, 250 m e 120 m"
+      ],
+      "explicacao": "120 < 250 < 300.",
+      "origem": "mat-198"
+    },
+    {
+      "id": "rf-ef03ma01-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "No jogo de pontos, Ana fez 740 pontos, Leo fez 704 e Mia fez 744. Quem ficou em segundo lugar?",
+      "alternativas": [
+        "Ana (740)",
+        "Mia (744)",
+        "Leo (704)"
+      ],
+      "explicacao": "Do maior para o menor temos: 744 (1º), 740 (2º) e 704 (3º). Ana ficou em segundo.",
+      "origem": "mat-2327"
+    },
+    {
+      "id": "rf-ef03ma01-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Qual número é formado por 9 centenas, 0 dezenas e 4 unidades?",
+      "alternativas": [
+        "904",
+        "940",
+        "914"
+      ],
+      "explicacao": "Com 9 centenas (900), 0 dezenas e 4 unidades, escrevemos 904.",
+      "origem": "mat-2326"
+    },
+    {
+      "id": "rf-ef03ma01-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Um álbum tem 600 figurinhas e Caio já colou 598. Quantas figurinhas faltam para completar o álbum?",
+      "alternativas": [
+        "2 figurinhas",
+        "12 figurinhas",
+        "1 figurinha"
+      ],
+      "explicacao": "Depois do 598 vêm o 599 e o 600, então faltam 2 figurinhas.",
+      "origem": "mat-2325"
+    },
+    {
+      "id": "rf-ef03ma01-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual é o número que vem imediatamente antes de 910?",
+      "alternativas": [
+        "909",
+        "911",
+        "900"
+      ],
+      "explicacao": "O antecessor de 910 é 909.",
+      "origem": "mat-2329"
+    },
+    {
+      "id": "rf-ef03ma01-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Quantas dezenas inteiras existem no número 600?",
+      "alternativas": [
+        "60 dezenas",
+        "6 dezenas",
+        "600 dezenas"
+      ],
+      "explicacao": "Uma centena vale 10 dezenas, então 6 centenas (600) formam 60 dezenas.",
+      "origem": "mat-2340"
+    },
+    {
+      "id": "rf-ef03ma01-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Uma trilha tem 1000 metros. Se Júlia já caminhou 995 metros, quantos metros faltam para o final?",
+      "alternativas": [
+        "5 metros",
+        "15 metros",
+        "4 metros"
+      ],
+      "explicacao": "De 995 até 1000 faltam 5 metros (996, 997, 998, 999, 1000).",
+      "origem": "mat-2343"
+    },
+    {
+      "id": "rf-ef03ma01-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Pedro estava na página 698 do livro e leu mais 3 páginas. Em qual página ele parou?",
+      "alternativas": [
+        "701",
+        "700",
+        "711"
+      ],
+      "explicacao": "Contando 3 páginas depois de 698: 699, 700 e 701.",
+      "origem": "mat-2335"
+    },
+    {
+      "id": "rf-ef03ma01-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Qual é o MAIOR número de três algarismos diferentes formado por 6, 9 e 1?",
+      "alternativas": [
+        "961",
+        "916",
+        "691"
+      ],
+      "explicacao": "Colocando os algarismos do maior para o menor (9, 6 e 1), formamos 961.",
+      "origem": "mat-2344"
+    },
+    {
+      "id": "rf-ef03ma01-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Qual é a decomposição correta do número 947?",
+      "alternativas": [
+        "900 + 40 + 7",
+        "900 + 70 + 4",
+        "90 + 40 + 7"
+      ],
+      "explicacao": "947 tem 9 centenas (900), 4 dezenas (40) e 7 unidades (7).",
+      "origem": "mat-2336"
+    },
+    {
+      "id": "rf-ef03ma01-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA01",
+      "descritor": "MA-D13",
+      "nivel": 3,
+      "enunciado": "Qual número está entre 715 e 725 e termina com o algarismo 9?",
+      "alternativas": [
+        "719",
+        "729",
+        "791"
+      ],
+      "explicacao": "O número 719 fica entre 715 e 725 e tem 9 nas unidades.",
+      "origem": "mat-2347"
+    }
+  ]
+}

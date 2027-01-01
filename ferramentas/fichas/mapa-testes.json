@@ -29,6 +29,7 @@
     { "padrao": ".claude/**", "testes": [] },
     { "padrao": ".github/**", "testes": [] },
     { "padrao": "roteiros/**", "testes": [] },
+    { "padrao": "roteiros/reforco/**", "testes": ["motores"] },
     { "padrao": "relatorios/**", "testes": [] },
     { "padrao": ".gitignore", "testes": [] },
     { "padrao": "ferramentas/**", "testes": ["motores"] },

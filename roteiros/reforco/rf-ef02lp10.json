@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02lp10",
+  "materia": "portugues",
+  "titulo": "Sinônimos e antônimos",
+  "reforco": 2,
+  "habilidades": [
+    "EF02LP10"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02lp10-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual é o contrário (antônimo) de 'molhado'?",
+      "alternativas": [
+        "seco",
+        "úmido",
+        "gelado"
+      ],
+      "explicacao": "O contrário de estar molhado é estar seco.",
+      "origem": "lp-820"
+    },
+    {
+      "id": "rf-ef02lp10-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual palavra tem o mesmo sentido de 'enorme'?",
+      "alternativas": [
+        "gigante",
+        "minúsculo",
+        "curto"
+      ],
+      "explicacao": "Gigante e enorme significam algo muito grande.",
+      "origem": "lp-821"
+    },
+    {
+      "id": "rf-ef02lp10-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual palavra significa o mesmo que 'achar'?",
+      "alternativas": [
+        "encontrar",
+        "perder",
+        "esconder"
+      ],
+      "explicacao": "Achar e encontrar têm o mesmo sentido.",
+      "origem": "lp-825"
+    },
+    {
+      "id": "rf-ef02lp10-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual par de palavras mostra dois sinônimos (mesmo sentido)?",
+      "alternativas": [
+        "pular e saltar",
+        "subir e descer",
+        "abrir e fechar"
+      ],
+      "explicacao": "Pular e saltar têm o mesmo significado.",
+      "origem": "lp-1899"
+    },
+    {
+      "id": "rf-ef02lp10-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Na frase 'O cachorro é muito valente.', qual palavra pode substituir 'valente' sem mudar o sentido?",
+      "alternativas": [
+        "corajoso",
+        "medroso",
+        "preguiçoso"
+      ],
+      "explicacao": "Valente e corajoso são sinônimos.",
+      "origem": "lp-823"
+    },
+    {
+      "id": "rf-ef02lp10-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Na frase 'A menina ajudou a amiga.', qual palavra tem o mesmo sentido de 'ajudou'?",
+      "alternativas": [
+        "auxiliou",
+        "atrapalhou",
+        "deixou"
+      ],
+      "explicacao": "Auxiliar significa o mesmo que ajudar.",
+      "origem": "lp-829"
+    },
+    {
+      "id": "rf-ef02lp10-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Na frase 'A criança estava sorridente.', qual palavra significa o mesmo que 'sorridente'?",
+      "alternativas": [
+        "risonha",
+        "zangada",
+        "sorriso"
+      ],
+      "explicacao": "Risonha significa o mesmo que sorridente.",
+      "origem": "lp-1865"
+    },
+    {
+      "id": "rf-ef02lp10-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual par de palavras mostra dois antônimos (sentidos contrários)?",
+      "alternativas": [
+        "rir e chorar",
+        "alegre e feliz",
+        "pular e saltar"
+      ],
+      "explicacao": "Rir e chorar têm sentidos contrários, por isso são antônimos.",
+      "origem": "lp-841"
+    },
+    {
+      "id": "rf-ef02lp10-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Na frase 'O quarto está limpo.', qual palavra tem o mesmo sentido de 'limpo'?",
+      "alternativas": [
+        "asseado",
+        "bagunçado",
+        "sujo"
+      ],
+      "explicacao": "Asseado significa limpo, bem cuidado.",
+      "origem": "lp-835"
+    },
+    {
+      "id": "rf-ef02lp10-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 1,
+      "enunciado": "Qual é o contrário de 'acordar'?",
+      "alternativas": [
+        "dormir",
+        "levantar",
+        "pular"
+      ],
+      "explicacao": "Dormir é o contrário de acordar.",
+      "origem": "lp-826"
+    },
+    {
+      "id": "rf-ef02lp10-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Na frase 'O bolo ficou muito saboroso.', qual palavra pode substituir 'saboroso'?",
+      "alternativas": [
+        "delicioso",
+        "salgado",
+        "queimado"
+      ],
+      "explicacao": "Saboroso e delicioso têm o mesmo sentido.",
+      "origem": "lp-2577"
+    },
+    {
+      "id": "rf-ef02lp10-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Na frase 'A tartaruga caminhava lentamente.', qual palavra significa o mesmo que 'lentamente'?",
+      "alternativas": [
+        "devagar",
+        "depressa",
+        "correndo"
+      ],
+      "explicacao": "Lentamente e devagar têm o mesmo sentido.",
+      "origem": "lp-2574"
+    },
+    {
+      "id": "rf-ef02lp10-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Na frase 'O menino ficou contente com o presente.', qual palavra tem o mesmo sentido de 'contente'?",
+      "alternativas": [
+        "satisfeito",
+        "triste",
+        "zangado"
+      ],
+      "explicacao": "Contente e satisfeito expressam alegria.",
+      "origem": "lp-2570"
+    },
+    {
+      "id": "rf-ef02lp10-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Na frase 'O cachorrinho é muito esperto.', qual palavra substitui 'esperto' sem mudar o sentido?",
+      "alternativas": [
+        "sabido",
+        "lento",
+        "preguiçoso"
+      ],
+      "explicacao": "Esperto e sabido têm significados semelhantes.",
+      "origem": "lp-2562"
+    },
+    {
+      "id": "rf-ef02lp10-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Na frase 'A princesa morava num castelo enorme.', qual palavra significa o mesmo que 'enorme'?",
+      "alternativas": [
+        "imenso",
+        "minúsculo",
+        "estreito"
+      ],
+      "explicacao": "Enorme e imenso são sinônimos.",
+      "origem": "lp-2566"
+    },
+    {
+      "id": "rf-ef02lp10-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Qual palavra tem o mesmo sentido de \"feliz\"?",
+      "alternativas": [
+        "contente",
+        "triste",
+        "cansado"
+      ],
+      "explicacao": "\"Contente\" e \"feliz\" significam a mesma coisa.",
+      "origem": "lp-004"
+    },
+    {
+      "id": "rf-ef02lp10-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Qual é o contrário de \"grande\"?",
+      "alternativas": [
+        "pequeno",
+        "enorme",
+        "alto"
+      ],
+      "explicacao": "O contrário de \"grande\" é \"pequeno\".",
+      "origem": "lp-014"
+    },
+    {
+      "id": "rf-ef02lp10-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Qual palavra tem o mesmo sentido de \"bonito\"?",
+      "alternativas": [
+        "belo",
+        "feio",
+        "triste"
+      ],
+      "explicacao": "\"Belo\" e \"bonito\" significam a mesma coisa.",
+      "origem": "lp-013"
+    },
+    {
+      "id": "rf-ef02lp10-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Qual é o contrário de \"cheio\"?",
+      "alternativas": [
+        "vazio",
+        "pesado",
+        "novo"
+      ],
+      "explicacao": "O contrário de cheio é vazio.",
+      "origem": "lp-096"
+    },
+    {
+      "id": "rf-ef02lp10-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 2,
+      "enunciado": "Qual palavra significa o mesmo que 'auxiliar'?",
+      "alternativas": [
+        "ajudar",
+        "atrapalhar",
+        "impedir"
+      ],
+      "explicacao": "Auxiliar e ajudar são sinônimos.",
+      "origem": "lp-2572"
+    },
+    {
+      "id": "rf-ef02lp10-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Na frase 'O artista construiu uma escultura linda.', qual palavra substitui 'construiu'?",
+      "alternativas": [
+        "ergueu",
+        "quebrou",
+        "derrubou"
+      ],
+      "explicacao": "Construir e erguer têm o mesmo sentido.",
+      "origem": "lp-2594"
+    },
+    {
+      "id": "rf-ef02lp10-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'aparecer' na frase 'O sol vai aparecer atrás das nuvens.'?",
+      "alternativas": [
+        "desaparecer",
+        "surgir",
+        "brilhar"
+      ],
+      "explicacao": "O antônimo de aparecer é desaparecer.",
+      "origem": "lp-2583"
+    },
+    {
+      "id": "rf-ef02lp10-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'lembrar' o nome do amigo?",
+      "alternativas": [
+        "esquecer",
+        "recordar",
+        "decorar"
+      ],
+      "explicacao": "O antônimo de lembrar é esquecer.",
+      "origem": "lp-2593"
+    },
+    {
+      "id": "rf-ef02lp10-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual palavra é o contrário de \"escasso\"?",
+      "alternativas": [
+        "Abundante",
+        "Raro",
+        "Pouco"
+      ],
+      "explicacao": "\"Abundante\" indica grande quantidade, o contrário de \"escasso\".",
+      "origem": "lp-3620"
+    },
+    {
+      "id": "rf-ef02lp10-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'vencer' o campeonato?",
+      "alternativas": [
+        "perder",
+        "ganhar",
+        "triunfar"
+      ],
+      "explicacao": "O contrário de vencer é perder.",
+      "origem": "lp-2601"
+    },
+    {
+      "id": "rf-ef02lp10-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'entrada' no teatro?",
+      "alternativas": [
+        "saída",
+        "portão",
+        "chegada"
+      ],
+      "explicacao": "O antônimo de entrada é saída.",
+      "origem": "lp-2595"
+    },
+    {
+      "id": "rf-ef02lp10-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'ligar' a televisão?",
+      "alternativas": [
+        "desligar",
+        "conectar",
+        "acender"
+      ],
+      "explicacao": "O contrário de ligar é desligar.",
+      "origem": "lp-2597"
+    },
+    {
+      "id": "rf-ef02lp10-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'juntar' os brinquedos?",
+      "alternativas": [
+        "espalhar",
+        "reunir",
+        "agrupar"
+      ],
+      "explicacao": "O contrário de juntar é separar ou espalhar.",
+      "origem": "lp-2591"
+    },
+    {
+      "id": "rf-ef02lp10-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'aceitar' um convite?",
+      "alternativas": [
+        "recusar",
+        "receber",
+        "aprovar"
+      ],
+      "explicacao": "O contrário de aceitar é recusar.",
+      "origem": "lp-2585"
+    },
+    {
+      "id": "rf-ef02lp10-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02LP10",
+      "descritor": "LP-D3",
+      "nivel": 3,
+      "enunciado": "Qual é o contrário de 'raso' na piscina?",
+      "alternativas": [
+        "fundo",
+        "baixo",
+        "plano"
+      ],
+      "explicacao": "O contrário de raso é fundo.",
+      "origem": "lp-2599"
+    }
+  ]
+}

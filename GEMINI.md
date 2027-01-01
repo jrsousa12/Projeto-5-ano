@@ -15,3 +15,4 @@ App de revisão escolar. Você ajuda escrevendo conteúdo (e código, só quando
 Cada script ou roteiro novo ganha aqui uma linha: o que é e quando usar.
 - `node ferramentas/prompt-gemini.js` (Claude usa): monta os pedidos em `roteiros/prompts/` e `roteiros/lotes/`.
 - `node ferramentas/ciclo.js <arquivo>` (Claude usa): confere e encaixa a sua resposta. Por isso siga o formato JSON do pedido à risca.
+- `node ferramentas/reforco.js` (Claude usa): escolhe as questões de 2º e 3º ano do reforço, em `roteiros/reforco/`. Ainda sem pedido para você: os prompts dos "porquês" e dos textos de estudo virão em `roteiros/fila-gemini.md`.

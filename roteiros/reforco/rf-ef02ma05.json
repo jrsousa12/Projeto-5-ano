@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma05",
+  "materia": "matematica",
+  "titulo": "Somas e subtrações",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA05"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma05-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto é 11 − 5?",
+      "alternativas": [
+        "6",
+        "14",
+        "16"
+      ],
+      "explicacao": "11 − 5 = 6. Tire 5 de 11 e conte o que sobra: 6.",
+      "origem": "mat-2902"
+    },
+    {
+      "id": "rf-ef02ma05-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto é 9 − 1?",
+      "alternativas": [
+        "8",
+        "9",
+        "10"
+      ],
+      "explicacao": "9 − 1 = 8. Tire 1 de 9 e conte o que sobra: 8.",
+      "origem": "mat-2884"
+    },
+    {
+      "id": "rf-ef02ma05-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto é 3 + 12?",
+      "alternativas": [
+        "15",
+        "16",
+        "51"
+      ],
+      "explicacao": "3 + 12 = 15. Some dezenas com dezenas e unidades com unidades: 0 + 10 = 10 e 3 + 2 = 5. Depois, 10 + 5 = 15.",
+      "origem": "mat-2849"
+    },
+    {
+      "id": "rf-ef02ma05-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto falta para o número 3 completar 10?",
+      "alternativas": [
+        "7",
+        "8",
+        "10"
+      ],
+      "explicacao": "3 + 7 = 10, então faltam 7.",
+      "origem": "mat-3096"
+    },
+    {
+      "id": "rf-ef02ma05-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto falta para o número 11 completar 20?",
+      "alternativas": [
+        "9",
+        "10",
+        "12"
+      ],
+      "explicacao": "11 + 9 = 20, então faltam 9.",
+      "origem": "mat-3102"
+    },
+    {
+      "id": "rf-ef02ma05-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 1,
+      "enunciado": "Quanto falta para o número 4 completar 10?",
+      "alternativas": [
+        "6",
+        "7",
+        "9"
+      ],
+      "explicacao": "4 + 6 = 10, então faltam 6.",
+      "origem": "mat-3097"
+    },
+    {
+      "id": "rf-ef02ma05-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Clara tinha 9 livros de histórias e ganhou mais 8 no aniversário. Com quantos livros ficou?",
+      "alternativas": [
+        "17",
+        "18",
+        "71"
+      ],
+      "explicacao": "9 + 8 = 17. Clara ficou com 17 livros.",
+      "origem": "mat-1827"
+    },
+    {
+      "id": "rf-ef02ma05-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "No quintal ciscavam 7 pintinhos amarelos e 6 pintinhos pretos. Quantos pintinhos havia ao todo?",
+      "alternativas": [
+        "13",
+        "14",
+        "31"
+      ],
+      "explicacao": "7 + 6 = 13. Havia 13 pintinhos ao todo.",
+      "origem": "mat-1826"
+    },
+    {
+      "id": "rf-ef02ma05-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "7 + ___ = 15. Qual número falta?",
+      "alternativas": [
+        "8",
+        "7",
+        "9"
+      ],
+      "explicacao": "7 + 8 = 15, então falta 8.",
+      "origem": "mat-837"
+    },
+    {
+      "id": "rf-ef02ma05-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "9 + ___ = 14. Qual número falta?",
+      "alternativas": [
+        "5",
+        "4",
+        "6"
+      ],
+      "explicacao": "9 + 5 = 14, então falta 5.",
+      "origem": "mat-838"
+    },
+    {
+      "id": "rf-ef02ma05-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Bia tinha 7 maçãs e ganhou mais 5 da vovó. Com quantas maçãs ficou?",
+      "alternativas": [
+        "12",
+        "13",
+        "21"
+      ],
+      "explicacao": "7 + 5 = 12. Bia ficou com 12 maçãs.",
+      "origem": "mat-1595"
+    },
+    {
+      "id": "rf-ef02ma05-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Lucas encheu 8 balões azuis e 4 balões amarelos. Quantos balões encheu?",
+      "alternativas": [
+        "12",
+        "13",
+        "21"
+      ],
+      "explicacao": "8 + 4 = 12. Lucas encheu 12 balões.",
+      "origem": "mat-1596"
+    },
+    {
+      "id": "rf-ef02ma05-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "6 + ___ = 15. Qual número completa essa conta?",
+      "alternativas": [
+        "9",
+        "7",
+        "10"
+      ],
+      "explicacao": "6 + 9 = 15, por isso o número que falta é 9.",
+      "origem": "mat-1849"
+    },
+    {
+      "id": "rf-ef02ma05-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "Para chegar a 20 saindo do 15, quanto falta?",
+      "alternativas": [
+        "5",
+        "3",
+        "6"
+      ],
+      "explicacao": "15 + 5 = 20, então faltam 5.",
+      "origem": "mat-1848"
+    },
+    {
+      "id": "rf-ef02ma05-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "O livro fino tem 20 páginas e Lucas já leu 7. Quantas páginas faltam para ele terminar?",
+      "alternativas": [
+        "13",
+        "14",
+        "27"
+      ],
+      "explicacao": "20 − 7 = 13. Faltam 13 páginas para terminar.",
+      "origem": "mat-1843"
+    },
+    {
+      "id": "rf-ef02ma05-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Na lagoa nadavam 11 patinhos e 6 saíram para a grama. Quantos patinhos ficaram na água?",
+      "alternativas": [
+        "5",
+        "15",
+        "17"
+      ],
+      "explicacao": "11 − 6 = 5. Ficaram 5 patinhos na água.",
+      "origem": "mat-1841"
+    },
+    {
+      "id": "rf-ef02ma05-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Um quebra-cabeça tem 18 peças e Ana já encaixou 9. Quantas peças ainda faltam?",
+      "alternativas": [
+        "9",
+        "11",
+        "27"
+      ],
+      "explicacao": "18 − 9 = 9. Ainda faltam 9 peças.",
+      "origem": "mat-1840"
+    },
+    {
+      "id": "rf-ef02ma05-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "Qual conta dá 12?",
+      "alternativas": [
+        "7 + 5",
+        "7 + 6",
+        "6 + 5"
+      ],
+      "explicacao": "7 + 5 = 12.",
+      "origem": "mat-840"
+    },
+    {
+      "id": "rf-ef02ma05-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 2,
+      "enunciado": "Qual conta dá 8?",
+      "alternativas": [
+        "14 − 6",
+        "14 − 5",
+        "14 − 7"
+      ],
+      "explicacao": "14 − 6 = 8.",
+      "origem": "mat-841"
+    },
+    {
+      "id": "rf-ef02ma05-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Vovó assou 13 bolinhos e as crianças comeram 7 no lanche. Quantos bolinhos sobraram?",
+      "alternativas": [
+        "6",
+        "14",
+        "20"
+      ],
+      "explicacao": "13 − 7 = 6. Sobraram 6 bolinhos.",
+      "origem": "mat-1836"
+    },
+    {
+      "id": "rf-ef02ma05-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Bia tinha 16 balas no pote e deu 9 para seus primos. Com quantas balas ela ficou?",
+      "alternativas": [
+        "7",
+        "13",
+        "25"
+      ],
+      "explicacao": "16 − 9 = 7. Bia ficou com 7 balas.",
+      "origem": "mat-1834"
+    },
+    {
+      "id": "rf-ef02ma05-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Havia 14 passarinhos no fio e 5 voaram para a árvore. Quantos passarinhos ficaram no fio?",
+      "alternativas": [
+        "9",
+        "11",
+        "19"
+      ],
+      "explicacao": "14 − 5 = 9. Ficaram 9 passarinhos no fio.",
+      "origem": "mat-1835"
+    },
+    {
+      "id": "rf-ef02ma05-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "No prato havia 8 biscoitos de chocolate e 8 biscoitos de coco. Quantos biscoitos havia ao todo?",
+      "alternativas": [
+        "16",
+        "17",
+        "61"
+      ],
+      "explicacao": "8 + 8 = 16. Havia 16 biscoitos ao todo.",
+      "origem": "mat-1829"
+    },
+    {
+      "id": "rf-ef02ma05-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Davi estacionou 4 carrinhos na garagem e 9 na pista. Quantos carrinhos ele tem?",
+      "alternativas": [
+        "13",
+        "14",
+        "31"
+      ],
+      "explicacao": "4 + 9 = 13. Davi tem 13 carrinhos.",
+      "origem": "mat-1832"
+    },
+    {
+      "id": "rf-ef02ma05-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "Qual conta abaixo tem o resultado igual a 17?",
+      "alternativas": [
+        "9 + 8",
+        "8 + 8",
+        "9 + 9"
+      ],
+      "explicacao": "9 + 8 = 17.",
+      "origem": "mat-1895"
+    },
+    {
+      "id": "rf-ef02ma05-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "8 + ___ = 17. Qual número falta para completar a soma?",
+      "alternativas": [
+        "9",
+        "8",
+        "11"
+      ],
+      "explicacao": "De 8 para chegar a 17 faltam 9 (8 + 9 = 17).",
+      "origem": "mat-1886"
+    },
+    {
+      "id": "rf-ef02ma05-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "19 − ___ = 11. Qual número falta nesta subtração?",
+      "alternativas": [
+        "8",
+        "9",
+        "6"
+      ],
+      "explicacao": "19 − 8 = 11.",
+      "origem": "mat-1898"
+    },
+    {
+      "id": "rf-ef02ma05-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "9 + ___ = 18. Qual número completa essa soma?",
+      "alternativas": [
+        "9",
+        "8",
+        "11"
+      ],
+      "explicacao": "9 + 9 = 18.",
+      "origem": "mat-1916"
+    },
+    {
+      "id": "rf-ef02ma05-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "15 − ___ = 6. Qual número foi tirado de 15?",
+      "alternativas": [
+        "9",
+        "8",
+        "11"
+      ],
+      "explicacao": "15 − 9 = 6.",
+      "origem": "mat-1911"
+    },
+    {
+      "id": "rf-ef02ma05-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA05",
+      "descritor": "MA-D17",
+      "nivel": 3,
+      "enunciado": "7 + ___ = 16. Qual número completa essa conta?",
+      "alternativas": [
+        "9",
+        "8",
+        "11"
+      ],
+      "explicacao": "7 + 9 = 16.",
+      "origem": "mat-1901"
+    }
+  ]
+}

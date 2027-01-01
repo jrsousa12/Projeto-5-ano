@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma06",
+  "materia": "matematica",
+  "titulo": "Problemas de contas",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA06"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma06-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Caio tem 73 bolinhas e Davi tem 58. Quantas bolinhas Davi tem a menos que Caio?",
+      "alternativas": [
+        "15",
+        "16",
+        "5"
+      ],
+      "explicacao": "A diferença entre 73 e 58 é 73 − 58 = 15 bolinhas.",
+      "origem": "mat-391"
+    },
+    {
+      "id": "rf-ef03ma06-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Na padaria foram feitos 128 pães de manhã e 145 à tarde. Quantos pães foram feitos no dia?",
+      "alternativas": [
+        "273",
+        "283",
+        "272"
+      ],
+      "explicacao": "Juntando os dois períodos: 128 + 145 = 273 pães.",
+      "origem": "mat-392"
+    },
+    {
+      "id": "rf-ef03ma06-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Vovó assou 90 biscoitos e as crianças comeram 34. Quantos biscoitos sobraram?",
+      "alternativas": [
+        "56",
+        "57",
+        "46"
+      ],
+      "explicacao": "Tirando os 34 biscoitos comidos: 90 − 34 = 56 biscoitos.",
+      "origem": "mat-393"
+    },
+    {
+      "id": "rf-ef03ma06-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Para uma excursão vão 120 alunos, mas só 85 entregaram o bilhete. Quantos alunos ainda faltam?",
+      "alternativas": [
+        "35",
+        "45",
+        "34"
+      ],
+      "explicacao": "Faltam 120 − 85 = 35 alunos entregarem o bilhete.",
+      "origem": "mat-394"
+    },
+    {
+      "id": "rf-ef03ma06-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "No sítio há 134 galinhas e 89 patos. Quantas galinhas há a mais que patos?",
+      "alternativas": [
+        "45",
+        "46",
+        "35"
+      ],
+      "explicacao": "Comparando os dois grupos: 134 − 89 = 45 galinhas a mais.",
+      "origem": "mat-395"
+    },
+    {
+      "id": "rf-ef03ma06-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Júlia tinha 57 lápis de cor e ganhou uma caixa com 24 lápis. Com quantos ficou?",
+      "alternativas": [
+        "81",
+        "91",
+        "80"
+      ],
+      "explicacao": "Juntando os lápis: 57 + 24 = 81 lápis de cor.",
+      "origem": "mat-396"
+    },
+    {
+      "id": "rf-ef03ma06-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Um livro tem 210 páginas. Mateus já leu 135 páginas. Quantas páginas faltam para terminar?",
+      "alternativas": [
+        "75",
+        "76",
+        "65"
+      ],
+      "explicacao": "Para completar a leitura: 210 − 135 = 75 páginas.",
+      "origem": "mat-397"
+    },
+    {
+      "id": "rf-ef03ma06-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Lucas precisa de 100 pontos para ganhar o jogo. Ele já fez 68. Quantos pontos faltam?",
+      "alternativas": [
+        "32",
+        "33",
+        "22"
+      ],
+      "explicacao": "Para completar 100 a partir de 68, fazemos 100 − 68 = 32 pontos.",
+      "origem": "mat-387"
+    },
+    {
+      "id": "rf-ef03ma06-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Na horta havia 340 pés de alface. Foram colhidos 125. Quantos pés ficaram na horta?",
+      "alternativas": [
+        "215",
+        "225",
+        "214"
+      ],
+      "explicacao": "Tirando os colhidos: 340 − 125 = 215 pés de alface.",
+      "origem": "mat-398"
+    },
+    {
+      "id": "rf-ef03ma06-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Ana colheu 64 laranjas e Bia colheu 49. Quantas laranjas Ana colheu a mais que Bia?",
+      "alternativas": [
+        "15",
+        "25",
+        "14"
+      ],
+      "explicacao": "Comparando as quantidades: 64 − 49 = 15 laranjas a mais.",
+      "origem": "mat-386"
+    },
+    {
+      "id": "rf-ef03ma06-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "O time azul fez 165 pontos e o time verde fez 148. Quantos pontos o time azul fez a mais?",
+      "alternativas": [
+        "17",
+        "18",
+        "7"
+      ],
+      "explicacao": "A diferença entre os pontos é 165 − 148 = 17 pontos.",
+      "origem": "mat-399"
+    },
+    {
+      "id": "rf-ef03ma06-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Pedro tinha 82 figurinhas e deu 27 para seu primo. Com quantas figurinhas ele ficou?",
+      "alternativas": [
+        "55",
+        "56",
+        "45"
+      ],
+      "explicacao": "Tirando 27 de 82, fazemos 82 − 27 = 55 figurinhas.",
+      "origem": "mat-385"
+    },
+    {
+      "id": "rf-ef03ma06-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Na biblioteca havia 145 livros. Chegaram 38 livros novos. Quantos livros há agora?",
+      "alternativas": [
+        "183",
+        "173",
+        "107"
+      ],
+      "explicacao": "Juntando 145 + 38 = 183 livros no total.",
+      "origem": "mat-384"
+    },
+    {
+      "id": "rf-ef03ma06-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Em um ônibus viajavam 46 pessoas. Na parada desceram 19. Quantas pessoas continuaram no ônibus?",
+      "alternativas": [
+        "27",
+        "28",
+        "17"
+      ],
+      "explicacao": "Tirando as 19 pessoas que desceram: 46 − 19 = 27 pessoas.",
+      "origem": "mat-389"
+    },
+    {
+      "id": "rf-ef03ma06-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Na escola estudam 230 meninas e 215 meninos. Quantos alunos estudam na escola ao todo?",
+      "alternativas": [
+        "445",
+        "455",
+        "444"
+      ],
+      "explicacao": "Somando meninas e meninos: 230 + 215 = 445 alunos.",
+      "origem": "mat-388"
+    },
+    {
+      "id": "rf-ef03ma06-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Havia 382 folhas de cartolina no armário da escola. Foram usadas 194 na feira cultural. Quantas folhas sobraram?",
+      "alternativas": [
+        "188",
+        "212",
+        "198"
+      ],
+      "explicacao": "Fazendo 382 − 194, sobraram 188 folhas de cartolina.",
+      "origem": "mat-2369"
+    },
+    {
+      "id": "rf-ef03ma06-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "O ônibus interestadual percorreu 218 quilômetros de manhã e 195 quilômetros à tarde. Quantos quilômetros ele andou no total?",
+      "alternativas": [
+        "413",
+        "403",
+        "421"
+      ],
+      "explicacao": "Somando 218 + 195, o ônibus percorreu 413 quilômetros.",
+      "origem": "mat-2368"
+    },
+    {
+      "id": "rf-ef03ma06-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Davi quer juntar 360 tampinhas para a arte da escola. Ele já tem 275. Quantas tampinhas ainda faltam?",
+      "alternativas": [
+        "85",
+        "95",
+        "80"
+      ],
+      "explicacao": "Para chegar a 360 tampinhas: 360 − 275 = 85 tampinhas.",
+      "origem": "mat-931"
+    },
+    {
+      "id": "rf-ef03ma06-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Para encher um tanque são necessários 400 litros de água. Já foram colocados 235 litros. Quantos litros ainda faltam?",
+      "alternativas": [
+        "165",
+        "235",
+        "175"
+      ],
+      "explicacao": "De 235 para 400 faltam 165 litros (400 − 235 = 165).",
+      "origem": "mat-2370"
+    },
+    {
+      "id": "rf-ef03ma06-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Para pintar o muro, são necessárias 160 latas de tinta. Já compraram 95 latas. Quantas latas faltam?",
+      "alternativas": [
+        "65",
+        "75",
+        "60"
+      ],
+      "explicacao": "Para chegar a 160 latas: 160 − 95 = 65 latas.",
+      "origem": "mat-923"
+    },
+    {
+      "id": "rf-ef03ma06-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Uma enciclopédia tem 950 páginas. Tiago já leu 375 páginas no mês passado e 285 neste mês. Quantas páginas faltam ler?",
+      "alternativas": [
+        "290",
+        "291",
+        "300"
+      ],
+      "explicacao": "Tiago já leu 375 + 285 = 660 páginas. Faltam 950 − 660 = 290 páginas.",
+      "origem": "mat-2392"
+    },
+    {
+      "id": "rf-ef03ma06-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "No pomar do sítio há 487 laranjeiras e 395 limoeiros. Quantas árvores frutíferas há ao todo nesse pomar?",
+      "alternativas": [
+        "882",
+        "872",
+        "782"
+      ],
+      "explicacao": "Somando 487 + 395, encontramos 882 árvores ao todo.",
+      "origem": "mat-2393"
+    },
+    {
+      "id": "rf-ef03ma06-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "A gráfica imprimiu 920 folhetos e entregou 648 para a escola. Quantos folhetos ainda ficaram na gráfica?",
+      "alternativas": [
+        "272",
+        "328",
+        "282"
+      ],
+      "explicacao": "Subtraindo 648 de 920 (920 − 648), ficaram 272 folhetos.",
+      "origem": "mat-2390"
+    },
+    {
+      "id": "rf-ef03ma06-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Na fazenda foram colhidos 576 abacaxis na segunda-feira e 368 na terça-feira. Quantos abacaxis foram colhidos ao todo?",
+      "alternativas": [
+        "944",
+        "934",
+        "844"
+      ],
+      "explicacao": "Juntando 576 + 368, foram colhidos 944 abacaxis.",
+      "origem": "mat-2385"
+    },
+    {
+      "id": "rf-ef03ma06-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "No supermercado havia 842 pacotes de biscoito. Foram vendidos 567 no fim de semana. Quantos pacotes restaram?",
+      "alternativas": [
+        "275",
+        "325",
+        "285"
+      ],
+      "explicacao": "Tirando 567 de 842 (842 − 567), restaram 275 pacotes de biscoito.",
+      "origem": "mat-2396"
+    },
+    {
+      "id": "rf-ef03ma06-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "O auditório tem 800 lugares. Já foram vendidos 435 ingressos pela internet e 240 na bilheteria. Quantos lugares ainda estão livres?",
+      "alternativas": [
+        "125",
+        "126",
+        "135"
+      ],
+      "explicacao": "Foram vendidos 435 + 240 = 675 ingressos. Sobram 800 − 675 = 125 lugares.",
+      "origem": "mat-2384"
+    },
+    {
+      "id": "rf-ef03ma06-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Luana tem 615 conchinhas e sua prima tem 478. Quantas conchinhas a prima precisa juntar para ficar com a mesma quantidade de Luana?",
+      "alternativas": [
+        "137",
+        "138",
+        "147"
+      ],
+      "explicacao": "A diferença entre 615 e 478 é 137 conchinhas (615 − 478 = 137).",
+      "origem": "mat-2397"
+    },
+    {
+      "id": "rf-ef03ma06-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Um álbum completo tem 720 figurinhas. Igor já tem 465 e ganhou um pacote com 85 figurinhas novas. Quantas ainda faltam?",
+      "alternativas": [
+        "170",
+        "171",
+        "180"
+      ],
+      "explicacao": "Igor passou a ter 465 + 85 = 550 figurinhas. Faltam 720 − 550 = 170 figurinhas.",
+      "origem": "mat-2387"
+    },
+    {
+      "id": "rf-ef03ma06-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Havia 750 tijolos na construção. Os pedreiros usaram 385 no muro e depois chegaram mais 160 tijolos. Quantos tijolos há agora?",
+      "alternativas": [
+        "525",
+        "365",
+        "515"
+      ],
+      "explicacao": "Sobraram 750 − 385 = 365 tijolos; com mais 160, ficaram 365 + 160 = 525.",
+      "origem": "mat-2386"
+    },
+    {
+      "id": "rf-ef03ma06-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Um caminhão transportava 620 caixas de leite. Deixou 245 no mercado A e 180 no mercado B. Quantas caixas ainda estão no caminhão?",
+      "alternativas": [
+        "195",
+        "196",
+        "205"
+      ],
+      "explicacao": "Foram entregues 245 + 180 = 425 caixas. Ainda restam 620 − 425 = 195 caixas.",
+      "origem": "mat-2378"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "_leia": "Reforço de 2º e 3º ano (motor: ferramentas/reforco.js). Um tema por habilidade do Ler e Brincar. descritor: ligação com o Saeb (fichas-saeb.js); regras: a 1ª que casar com o enunciado (minúsculas) vence o descritor do tema. excluir: enunciados fora do tema (expressão regular). fora: questões barradas na leitura, pelo id de lá, com o motivo. Calibrar = editar esta ficha e rodar o motor.",
+  "porNivel": 10,
+  "temas": [
+    {
+      "hab": "EF15LP03",
+      "materia": "portugues",
+      "titulo": "Achar a informação no texto",
+      "descritor": "LP-D1"
+    },
+    {
+      "hab": "EF35LP03",
+      "materia": "portugues",
+      "titulo": "Ideia principal do texto",
+      "descritor": "LP-D6"
+    },
+    {
+      "hab": "EF35LP04",
+      "materia": "portugues",
+      "titulo": "Descobrir o que o texto não diz",
+      "descritor": "LP-D4"
+    },
+    {
+      "hab": "EF02LP26",
+      "materia": "portugues",
+      "titulo": "Ler e entender histórias",
+      "descritor": "LP-D1",
+      "regras": [
+        {
+          "re": "por que|por quê|motivo",
+          "descritor": "LP-D8"
+        },
+        {
+          "re": "pista|sentia|qualidade|papel d|serve|valoriza|preparando|arrumando|reage",
+          "descritor": "LP-D4"
+        }
+      ]
+    },
+    {
+      "hab": "EF02LP09",
+      "materia": "portugues",
+      "titulo": "Pontuação",
+      "descritor": "LP-D14"
+    },
+    {
+      "hab": "EF02LP10",
+      "materia": "portugues",
+      "titulo": "Sinônimos e antônimos",
+      "descritor": "LP-D3"
+    },
+    {
+      "hab": "EF02MA01",
+      "materia": "matematica",
+      "titulo": "Comparar números",
+      "descritor": "MA-D13",
+      "excluir": "par[:?]|é par|ímpar"
+    },
+    {
+      "hab": "EF02MA04",
+      "materia": "matematica",
+      "titulo": "Montar e desmontar números",
+      "descritor": "MA-D15",
+      "excluir": "^quanto é 1 dezenas"
+    },
+    {
+      "hab": "EF02MA05",
+      "materia": "matematica",
+      "titulo": "Somas e subtrações",
+      "descritor": "MA-D17",
+      "regras": [
+        {
+          "re": "tinha|ganhou|comprou|havia|sobraram|ao todo|quantos|quantas",
+          "descritor": "MA-D19"
+        }
+      ]
+    },
+    {
+      "hab": "EF02MA06",
+      "materia": "matematica",
+      "titulo": "Problemas de somar e tirar",
+      "descritor": "MA-D19"
+    },
+    {
+      "hab": "EF02MA07",
+      "materia": "matematica",
+      "titulo": "Multiplicar",
+      "descritor": "MA-D20",
+      "regras": [
+        {
+          "re": "^(quanto é|qual é o resultado)",
+          "descritor": "MA-D18"
+        }
+      ]
+    },
+    {
+      "hab": "EF02MA08",
+      "materia": "matematica",
+      "titulo": "Dobro e metade",
+      "descritor": "MA-D20",
+      "regras": [
+        {
+          "re": "^(quanto é|qual é (o dobro|a metade|o triplo|a terça parte) de \\d)",
+          "descritor": "MA-D18"
+        }
+      ]
+    },
+    {
+      "hab": "EF02MA14",
+      "materia": "matematica",
+      "titulo": "Sólidos nos objetos",
+      "descritor": "MA-D2",
+      "regras": [
+        {
+          "re": "lados|retangular\\?|figura lembra",
+          "descritor": "MA-D3"
+        }
+      ]
+    },
+    {
+      "hab": "EF02MA17",
+      "materia": "matematica",
+      "titulo": "Pesado, leve e litro",
+      "descritor": "MA-D7",
+      "regras": [
+        {
+          "re": "pesa mais|pesa menos|combina|costum|unidade|instrumento|menos de 1 quilo|mais de 1 quilo|mais que 1 quilo",
+          "descritor": "MA-D6"
+        }
+      ],
+      "excluir": " cabe menos| cabe mais"
+    },
+    {
+      "hab": "EF02MA18",
+      "materia": "matematica",
+      "titulo": "Calendário e semana",
+      "descritor": "MA-D8"
+    },
+    {
+      "hab": "EF02MA20",
+      "materia": "matematica",
+      "titulo": "Moedas e cédulas",
+      "descritor": "MA-D10",
+      "regras": [
+        {
+          "re": "gast|pag[oa]|cust|sobrou|compr",
+          "descritor": "MA-D23"
+        }
+      ],
+      "excluir": "saquinho|repart|dividi|moedas: \\d|peso de|moedas e (achou|gastou)"
+    },
+    {
+      "hab": "EF03MA01",
+      "materia": "matematica",
+      "titulo": "Números até 1000",
+      "descritor": "MA-D13",
+      "regras": [
+        {
+          "re": "decompos|decompomos|é igual a \\d+ \\+|formado por",
+          "descritor": "MA-D15"
+        }
+      ]
+    },
+    {
+      "hab": "EF03MA03",
+      "materia": "matematica",
+      "titulo": "Fatos de somar e multiplicar",
+      "descritor": "MA-D20",
+      "regras": [
+        {
+          "re": "r\\$",
+          "descritor": "MA-D23"
+        },
+        {
+          "re": "^(quanto é|qual (multiplicação|é o resultado|conta))",
+          "descritor": "MA-D18"
+        }
+      ]
+    },
+    {
+      "hab": "EF03MA06",
+      "materia": "matematica",
+      "titulo": "Problemas de contas",
+      "descritor": "MA-D19"
+    },
+    {
+      "hab": "EF03MA07",
+      "materia": "matematica",
+      "titulo": "Problemas de multiplicar",
+      "descritor": "MA-D20"
+    },
+    {
+      "hab": "EF03MA08",
+      "materia": "matematica",
+      "titulo": "Dividir",
+      "descritor": "MA-D20",
+      "regras": [
+        {
+          "re": "^(quanto é|qual é o resultado)",
+          "descritor": "MA-D18"
+        }
+      ],
+      "excluir": "é par|ímpar"
+    },
+    {
+      "hab": "EF03MA24",
+      "materia": "matematica",
+      "titulo": "Compras e troco",
+      "descritor": "MA-D23",
+      "regras": [
+        {
+          "re": "quantas moedas|quais notas|quantas notas",
+          "descritor": "MA-D10"
+        }
+      ]
+    }
+  ],
+  "fora": {
+    "lp-1042": "a pergunta fala de segunda-feira e o texto não",
+    "lp-271": "a resposta não combina com a pergunta",
+    "lp-3243": "erro de concordância no texto",
+    "lp-3109": "uma errada é meio certa",
+    "lp-3501": "pergunta vaga",
+    "lp-1847": "\"quietinho\" também serve",
+    "lp-2564": "\"fragância\" está escrito errado",
+    "mat-1961": "99 também pode ser formado com 4 e 9",
+    "mat-110": "não é do tema",
+    "mat-2177": "prisma triangular tem 5 faces, não 3",
+    "mat-2305": "pergunta um mês e a resposta são dois",
+    "mat-2306": "contagem de dias com duas respostas possíveis",
+    "mat-571": "não é medida de tempo",
+    "mat-504": "batata não é fruta",
+    "mat-1331": "abóbora entre frutas confunde",
+    "mat-330": "copo de 1 litro não é real",
+    "mat-2609": "colmeia tem uma abelha rainha só",
+    "mat-890": "não é compra",
+    "mat-390": "\"o álbum cabe\" está errado",
+    "mat-928": "\"a bandeja cabe\" está errado",
+    "mat-1410": "contagem de dias com duas respostas possíveis",
+    "mat-018": "não é do tema",
+    "mat-1842": "não é compra",
+    "lp-2584": "\"avistar\" não é bem sinônimo de \"observar\""
+  },
+  "porMolde": 3
+}

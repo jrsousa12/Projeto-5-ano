@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma24",
+  "materia": "matematica",
+  "titulo": "Compras e troco",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA24"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma24-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Um caderno custa 8 reais. Pagando com 10 reais, quanto sobra de troco?",
+      "alternativas": [
+        "2 reais",
+        "3 reais",
+        "4 reais"
+      ],
+      "explicacao": "10 − 8 = 2 reais.",
+      "origem": "mat-3045"
+    },
+    {
+      "id": "rf-ef03ma24-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Se um lápis custa 3 reais e você paga com 5 reais, qual é o troco?",
+      "alternativas": [
+        "2 reais",
+        "1 real",
+        "4 reais"
+      ],
+      "explicacao": "5 − 3 = 2 reais de troco.",
+      "origem": "mat-3041"
+    },
+    {
+      "id": "rf-ef03ma24-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Lia comprou uma borracha de 3 reais e pagou com 5 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explicacao": "5 − 3 = 2. O troco foi de 2 reais.",
+      "origem": "mat-857"
+    },
+    {
+      "id": "rf-ef03ma24-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Léo comprou um lápis de 6 reais e pagou com 10 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "4",
+        "5",
+        "16"
+      ],
+      "explicacao": "10 − 6 = 4. O troco foi de 4 reais.",
+      "origem": "mat-853"
+    },
+    {
+      "id": "rf-ef03ma24-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Um bolo custa 14 reais e você paga com uma nota de 20 reais. Qual o troco?",
+      "alternativas": [
+        "6 reais",
+        "5 reais",
+        "8 reais"
+      ],
+      "explicacao": "20 − 14 = 6 reais.",
+      "origem": "mat-3060"
+    },
+    {
+      "id": "rf-ef03ma24-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Se um suco custa 6 reais e você paga com 10 reais, qual o troco?",
+      "alternativas": [
+        "4 reais",
+        "3 reais",
+        "6 reais"
+      ],
+      "explicacao": "10 − 6 = 4 reais.",
+      "origem": "mat-3054"
+    },
+    {
+      "id": "rf-ef03ma24-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Teo comprou um sorvete de 7 reais e pagou com 10 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "3",
+        "4",
+        "17"
+      ],
+      "explicacao": "10 − 7 = 3. O troco foi de 3 reais.",
+      "origem": "mat-858"
+    },
+    {
+      "id": "rf-ef03ma24-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Ana comprou um suco de 6 reais e pagou com uma nota de 10 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "4",
+        "5",
+        "16"
+      ],
+      "explicacao": "10 − 6 = 4. Ana recebeu 4 reais de troco.",
+      "origem": "mat-1647"
+    },
+    {
+      "id": "rf-ef03ma24-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Rafael comprou 3 pães franceses (R$ 1,00 cada) e 1 copo de suco (R$ 4,00). Pagou com R$ 10,00. Qual foi o troco?",
+      "alternativas": [
+        "R$ 3,00",
+        "R$ 7,00",
+        "R$ 2,00"
+      ],
+      "explicacao": "3 + 4 = 7. Troco: 10 − 7 = R$ 3,00.",
+      "origem": "mat-108"
+    },
+    {
+      "id": "rf-ef03ma24-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Marina comprou 1 caderno (R$ 14,00) e 2 borrachas (R$ 2,00 cada). Pagou com R$ 20,00. Quanto sobrou de troco?",
+      "alternativas": [
+        "R$ 2,00",
+        "R$ 4,00",
+        "R$ 6,00"
+      ],
+      "explicacao": "14 + 2 + 2 = 18. Troco: 20 − 18 = R$ 2,00.",
+      "origem": "mat-107"
+    },
+    {
+      "id": "rf-ef03ma24-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na quitanda, o quilo da banana custa R$ 5,00 e a manga custa R$ 3,00. Vovó comprou 2 kg de banana e 2 mangas. Quanto gastou?",
+      "alternativas": [
+        "R$ 16,00",
+        "R$ 8,00",
+        "R$ 13,00"
+      ],
+      "explicacao": "2 kg de banana custam R$ 10,00 e 2 mangas custam R$ 6,00. Ao todo são R$ 16,00.",
+      "origem": "mat-1659"
+    },
+    {
+      "id": "rf-ef03ma24-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Tabela: 1 kg de cenoura = R$ 4,00; 1 repolho = R$ 3,00; 1 alface = R$ 2,00. Comprou 1 kg de cenoura, 1 repolho e 1 alface. Quanto gastou?",
+      "alternativas": [
+        "R$ 9,00",
+        "R$ 7,00",
+        "R$ 10,00"
+      ],
+      "explicacao": "4,00 + 3,00 + 2,00 = R$ 9,00.",
+      "origem": "mat-130"
+    },
+    {
+      "id": "rf-ef03ma24-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Tabela: 1 pote de geleia = R$ 9,00; 1 pão de forma = R$ 7,00; 1 manteiga = R$ 8,00. Comprou 1 pão de forma e 1 manteiga. Pagou com R$ 20,00. Qual o troco?",
+      "alternativas": [
+        "R$ 5,00",
+        "R$ 15,00",
+        "R$ 6,00"
+      ],
+      "explicacao": "7,00 + 8,00 = R$ 15,00. Troco: 20,00 − 15,00 = R$ 5,00.",
+      "origem": "mat-131"
+    },
+    {
+      "id": "rf-ef03ma24-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Tia Bia trocou uma nota de 10 reais por moedas de 1 real. Quantas moedas ela recebeu?",
+      "alternativas": [
+        "10 moedas",
+        "5 moedas",
+        "20 moedas"
+      ],
+      "explicacao": "Como cada moeda vale 1 real, 10 reais equivalem a 10 moedas de 1 real.",
+      "origem": "mat-622"
+    },
+    {
+      "id": "rf-ef03ma24-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Pedro levou uma nota de 20 reais à padaria e gastou 12 reais. Quantos reais ele recebeu de troco?",
+      "alternativas": [
+        "8",
+        "12",
+        "32"
+      ],
+      "explicacao": "20 − 12 = 8. Pedro recebeu 8 reais de troco.",
+      "origem": "mat-603"
+    },
+    {
+      "id": "rf-ef03ma24-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na papelaria, o caderno custa 11 reais e o apontador custa 3 reais. Pedro comprou 1 caderno e 2 apontadores e pagou com 20 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "3 reais",
+        "17 reais",
+        "6 reais"
+      ],
+      "explicacao": "1 caderno (11 reais) + 2 apontadores (6 reais) = 17 reais. Pagando com 20 reais, o troco é 20 − 17 = 3 reais.",
+      "origem": "mat-813"
+    },
+    {
+      "id": "rf-ef03ma24-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Dona Lúcia gastou 37 reais na farmácia e pagou com uma nota de 50 reais. Quanto ela recebeu de troco?",
+      "alternativas": [
+        "13 reais",
+        "23 reais",
+        "27 reais"
+      ],
+      "explicacao": "50 menos 37 é igual a 13 reais de troco.",
+      "origem": "mat-1669"
+    },
+    {
+      "id": "rf-ef03ma24-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Caio comprou um gibizinho de R$ 8,00 e um álbum de R$ 15,00. Pagou com R$ 30,00. Qual foi o troco?",
+      "alternativas": [
+        "R$ 7,00",
+        "R$ 17,00",
+        "R$ 23,00"
+      ],
+      "explicacao": "8 + 15 = 23 reais. De R$ 30,00 sobram R$ 7,00 de troco.",
+      "origem": "mat-1670"
+    },
+    {
+      "id": "rf-ef03ma24-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Bia pagou um brinquedo de 26 reais com uma nota de 50 reais e recebeu 3 notas de troco. Quais notas ela recebeu?",
+      "alternativas": [
+        "1 nota de 20 e 2 de 2",
+        "2 notas de 10 e 1 de 5",
+        "1 nota de 20 e 2 de 5"
+      ],
+      "explicacao": "50 − 26 = 24 reais. Com 3 notas, ela recebeu 1 de 20 e 2 de 2 reais (20 + 2 + 2 = 24).",
+      "origem": "mat-1663"
+    },
+    {
+      "id": "rf-ef03ma24-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Tabela: 1 pastel = R$ 6,00; 1 caldo de cana = R$ 4,00. Ana comprou 2 pastéis e 1 caldo de cana. Pagou com R$ 20,00. Qual foi o troco?",
+      "alternativas": [
+        "R$ 4,00",
+        "R$ 10,00",
+        "R$ 16,00"
+      ],
+      "explicacao": "2 pastéis (R$ 12,00) + 1 caldo (R$ 4,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00.",
+      "origem": "mat-1658"
+    },
+    {
+      "id": "rf-ef03ma24-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Mamãe pagou uma conta de 164 reais usando 200 reais. Quanto ela recebeu de troco?",
+      "alternativas": [
+        "36",
+        "37",
+        "364"
+      ],
+      "explicacao": "200 − 164 = 36. Ela recebeu 36 reais de troco.",
+      "origem": "mat-2513"
+    },
+    {
+      "id": "rf-ef03ma24-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tio Pedro comprou uma bicicleta infantil por 245 reais e pagou com 300 reais. Qual foi o troco?",
+      "alternativas": [
+        "55",
+        "56",
+        "545"
+      ],
+      "explicacao": "300 − 245 = 55. O troco foi de 55 reais.",
+      "origem": "mat-2515"
+    },
+    {
+      "id": "rf-ef03ma24-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tabela: vaso = 36 reais; saco de terra = 15 reais; muda de rosa = 12 reais. Vovó comprou 1 vaso, 1 saco de terra e 2 mudas. Pagou com 100 reais. Qual o troco?",
+      "alternativas": [
+        "25 reais",
+        "75 reais",
+        "37 reais"
+      ],
+      "explicacao": "A compra deu 36 + 15 + 24 = 75 reais; pagando com 100 reais, o troco é 25 reais.",
+      "origem": "mat-2539"
+    },
+    {
+      "id": "rf-ef03ma24-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tabela: livro de ciências = 44 reais; atlas = 52 reais; dicionário = 39 reais. A escola comprou o livro de ciências e o atlas com 100 reais. Qual foi o troco?",
+      "alternativas": [
+        "4 reais",
+        "96 reais",
+        "14 reais"
+      ],
+      "explicacao": "Os dois livros custam 44 + 52 = 96 reais; pagando com 100 reais, sobram 4 reais.",
+      "origem": "mat-2536"
+    },
+    {
+      "id": "rf-ef03ma24-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Na feira de artesanato, o chapéu custa 38 reais e a bolsa custa 49 reais. Tia Clara comprou os dois e pagou com 100 reais. Quanto sobrou de troco?",
+      "alternativas": [
+        "13 reais",
+        "87 reais",
+        "23 reais"
+      ],
+      "explicacao": "Chapéu e bolsa custam 38 + 49 = 87 reais; pagando com 100 reais, sobram 13 reais.",
+      "origem": "mat-2533"
+    },
+    {
+      "id": "rf-ef03ma24-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "O clube comprou redes de gol por 365 reais e pagou com 500 reais. Quanto sobrou de troco?",
+      "alternativas": [
+        "135",
+        "136",
+        "865"
+      ],
+      "explicacao": "500 − 365 = 135. Sobraram 135 reais de troco.",
+      "origem": "mat-2521"
+    },
+    {
+      "id": "rf-ef03ma24-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Dona Ana deu uma nota de 100 reais para pagar um pedido de 76 reais. Qual foi o troco?",
+      "alternativas": [
+        "24",
+        "25",
+        "176"
+      ],
+      "explicacao": "100 − 76 = 24. O troco foi de 24 reais.",
+      "origem": "mat-2593"
+    },
+    {
+      "id": "rf-ef03ma24-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tabela de preços: camiseta = 35 reais; bermuda = 28 reais; boné = 19 reais. Pedro comprou 1 camiseta e 1 bermuda, pagando com 100 reais. Qual foi o troco?",
+      "alternativas": [
+        "37 reais",
+        "63 reais",
+        "47 reais"
+      ],
+      "explicacao": "Camiseta e bermuda custam 35 + 28 = 63 reais; o troco para 100 reais é 37 reais.",
+      "origem": "mat-2525"
+    },
+    {
+      "id": "rf-ef03ma24-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "No armazém, 1 saco de ração para aves custa 47 reais e 1 comedouro custa 29 reais. Tio Marcos comprou 2 sacos de ração e pagou com 100 reais. Qual foi o troco?",
+      "alternativas": [
+        "6 reais",
+        "94 reais",
+        "16 reais"
+      ],
+      "explicacao": "Dois sacos custam 47 + 47 = 94 reais; pagando com 100 reais, o troco é 6 reais.",
+      "origem": "mat-2556"
+    },
+    {
+      "id": "rf-ef03ma24-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA24",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tabela: 1 pacote de ração = 64 reais; 1 coleira = 22 reais; 1 tigela = 18 reais. Davi comprou 1 ração e 1 coleira com 100 reais. Quanto recebeu de troco?",
+      "alternativas": [
+        "14 reais",
+        "86 reais",
+        "24 reais"
+      ],
+      "explicacao": "Ração e coleira custam 64 + 22 = 86 reais; pagando com 100 reais, o troco é 14 reais.",
+      "origem": "mat-2551"
+    }
+  ]
+}

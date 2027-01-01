@@ -1,0 +1,492 @@
+{
+  "id": "rf-ef15lp03",
+  "materia": "portugues",
+  "titulo": "Achar a informação no texto",
+  "reforco": 3,
+  "habilidades": [
+    "EF15LP03"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef15lp03-q01",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "O gato preto dormia no sofá azul.",
+      "enunciado": "Onde o gato dormia?",
+      "alternativas": [
+        "No sofá",
+        "Na cama",
+        "No chão"
+      ],
+      "explicacao": "O texto diz que o gato dormia no sofá azul.",
+      "origem": "lp-081"
+    },
+    {
+      "id": "rf-ef15lp03-q02",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Na sexta-feira, Rita foi ao parque com a mãe.",
+      "enunciado": "Com quem Rita foi ao parque?",
+      "alternativas": [
+        "Com a mãe",
+        "Com o pai",
+        "Com a avó"
+      ],
+      "explicacao": "O texto diz que Rita foi com a mãe.",
+      "origem": "lp-082"
+    },
+    {
+      "id": "rf-ef15lp03-q03",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Pedro acordou cedo e tomou café com leite.",
+      "enunciado": "O que Pedro tomou?",
+      "alternativas": [
+        "Café com leite",
+        "Suco de laranja",
+        "Pão com manteiga"
+      ],
+      "explicacao": "O texto diz que Pedro tomou café com leite.",
+      "origem": "lp-083"
+    },
+    {
+      "id": "rf-ef15lp03-q04",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Marina perdeu a borracha. O colega Davi achou perto da lixeira.",
+      "enunciado": "Quem encontrou a borracha de Marina?",
+      "alternativas": [
+        "O colega Davi.",
+        "A própria Marina.",
+        "A professora Rita."
+      ],
+      "explicacao": "A última frase conta que o colega Davi achou a borracha perto da lixeira.",
+      "origem": "lp-1029"
+    },
+    {
+      "id": "rf-ef15lp03-q05",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "No sábado, papai levou Lucas para cortar o cabelo no salão da esquina.",
+      "enunciado": "Quando Lucas cortou o cabelo?",
+      "alternativas": [
+        "No sábado.",
+        "No domingo.",
+        "Na segunda."
+      ],
+      "explicacao": "Logo no início o texto informa que foi no sábado.",
+      "origem": "lp-1028"
+    },
+    {
+      "id": "rf-ef15lp03-q06",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Ensaiaram na sala de aula. Na sexta, cantaram no pátio para os pais.",
+      "enunciado": "Onde cantaram para os pais?",
+      "alternativas": [
+        "No pátio da escola.",
+        "Na sala de aula.",
+        "Na rua da escola."
+      ],
+      "explicacao": "Os ensaios foram na sala, mas a apresentação para os pais aconteceu no pátio.",
+      "origem": "lp-1041"
+    },
+    {
+      "id": "rf-ef15lp03-q07",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "O cachorro Totó enterrou o osso de borracha perto da roseira no quintal.",
+      "enunciado": "Onde Totó enterrou o osso?",
+      "alternativas": [
+        "Perto da roseira no quintal.",
+        "Debaixo da mesa da sala.",
+        "Longe da roseira do jardim."
+      ],
+      "explicacao": "O texto diz que o osso ficou enterrado perto da roseira no quintal.",
+      "origem": "lp-1025"
+    },
+    {
+      "id": "rf-ef15lp03-q08",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "No sábado à noite, papai levou o filho Tiago ao circo.",
+      "enunciado": "Quem foi ao circo no sábado à noite?",
+      "alternativas": [
+        "Papai e Tiago.",
+        "Apenas o papai.",
+        "Tiago e a mamãe."
+      ],
+      "explicacao": "O texto conta que papai levou o filho Tiago para assistir ao circo no sábado.",
+      "origem": "lp-1040"
+    },
+    {
+      "id": "rf-ef15lp03-q09",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Ontem à tarde, Mateus montou um quebra-cabeça na sala.",
+      "enunciado": "Quando Mateus montou o quebra-cabeça?",
+      "alternativas": [
+        "Ontem à tarde.",
+        "Hoje bem cedinho.",
+        "Na semana passada."
+      ],
+      "explicacao": "O texto diz que Mateus montou o quebra-cabeça ontem à tarde.",
+      "origem": "lp-1024"
+    },
+    {
+      "id": "rf-ef15lp03-q10",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "No recreio, Júlia e Bia comeram maçã. As duas sentaram no banco do pátio.",
+      "enunciado": "Onde Júlia e Bia sentaram?",
+      "alternativas": [
+        "No banco do pátio.",
+        "Na cadeira da sala.",
+        "Na grama do campo."
+      ],
+      "explicacao": "A segunda frase diz que as duas sentaram no banco do pátio.",
+      "origem": "lp-1027"
+    },
+    {
+      "id": "rf-ef15lp03-q11",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Na roda, eles inventaram um jogo de adivinhação e cada um esperava a sua vez de falar sem tumulto.",
+      "enunciado": "Que pista mostra boa convivência na brincadeira?",
+      "alternativas": [
+        "Cada um esperava a sua vez de falar sem tumulto.",
+        "Ninguém deixava os outros falarem.",
+        "Eles brigaram por causa das charadas."
+      ],
+      "explicacao": "Esperar a vez sem tumulto é uma pista clara de organização e respeito mútuo.",
+      "origem": "lp-258"
+    },
+    {
+      "id": "rf-ef15lp03-q12",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Cauê escreveu uma carta caprichada para o primo, em vez de mandar uma mensagem apressada.",
+      "enunciado": "Qual pista mostra o capricho de Cauê ao escrever?",
+      "alternativas": [
+        "Escreveu uma carta caprichada, sem pressa.",
+        "Mandou só uma mensagem apressada para o primo.",
+        "Escreveu uma carta para a professora da escola."
+      ],
+      "explicacao": "O contraste entre 'carta caprichada' e 'mensagem apressada' mostra o esmero de Cauê.",
+      "origem": "lp-279"
+    },
+    {
+      "id": "rf-ef15lp03-q13",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "A professora pediu que respirassem fundo e falassem devagar. Repetiram duas vezes e o ritmo melhorou.",
+      "enunciado": "O que aconteceu depois da orientação?",
+      "alternativas": [
+        "O ritmo melhorou depois de repetirem duas vezes.",
+        "A peça foi cancelada pela direção.",
+        "Ninguém conseguiu falar uma palavra."
+      ],
+      "explicacao": "O texto afirma que, depois de repetirem duas vezes, o ritmo melhorou.",
+      "origem": "lp-276"
+    },
+    {
+      "id": "rf-ef15lp03-q14",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "No ensaio de teatro, alguns alunos ficavam nervosos, falavam rápido demais e erravam falas.",
+      "enunciado": "Qual pista mostra uma dificuldade no começo do ensaio?",
+      "alternativas": [
+        "Ficar nervosos, falar rápido demais e errar falas.",
+        "Saber todas as falas de cor sem precisar ensaiar.",
+        "Falar devagar demais e dormir em cena."
+      ],
+      "explicacao": "A pista está na descrição do nervosismo, da fala apressada e dos erros nas falas.",
+      "origem": "lp-275"
+    },
+    {
+      "id": "rf-ef15lp03-q15",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Pedro lavou bem as laranjas, espremeu, coou o suco e provou um pouquinho.",
+      "enunciado": "Qual pista mostra o cuidado de Pedro com o suco?",
+      "alternativas": [
+        "Lavou bem as laranjas e coou o suco.",
+        "Espremeu as laranjas sem lavar e sem coar.",
+        "Provou o suco antes de espremer as laranjas."
+      ],
+      "explicacao": "Lavar as frutas e coar os bagaços são pistas de preparo caprichoso.",
+      "origem": "lp-273"
+    },
+    {
+      "id": "rf-ef15lp03-q16",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Lorena separou os livros por assunto: histórias de um lado, ciências e jogos do outro.",
+      "enunciado": "Qual pista mostra como ela dividiu o acervo?",
+      "alternativas": [
+        "Por assunto: histórias num lado, ciências e jogos no outro.",
+        "Pelo tamanho: livros grandes de um lado, pequenos do outro.",
+        "Por cor da capa: livros azuis de um lado, vermelhos do outro."
+      ],
+      "explicacao": "O texto detalha exatamente essa separação por assunto nas prateleiras.",
+      "origem": "lp-270"
+    },
+    {
+      "id": "rf-ef15lp03-q17",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "No recreio de quinta-feira, Laura dividiu seu pacote de biscoitos integrais com a amiga Camila. As duas sentaram no banco debaixo da mangueira do pátio. Depois, beberam água no bebedouro.",
+      "enunciado": "O que Laura dividiu e onde as duas amigas sentaram?",
+      "alternativas": [
+        "Biscoitos; no banco sob a mangueira.",
+        "Um sanduíche; na escada da biblioteca.",
+        "Biscoitos; na mesa do refeitório."
+      ],
+      "explicacao": "Laura dividiu biscoitos integrais e elas sentaram no banco debaixo da mangueira.",
+      "origem": "lp-3148"
+    },
+    {
+      "id": "rf-ef15lp03-q18",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Com uma vara comprida e sem pressa, eles soltaram a pipa sem estragar nada.",
+      "enunciado": "Que pistas indicam que a retirada da pipa foi bem-sucedida?",
+      "alternativas": [
+        "Soltaram a pipa com uma vara, sem estragar nada.",
+        "Puxaram a linha com força e rasgaram o papel.",
+        "Subiram na árvore para pegar a pipa."
+      ],
+      "explicacao": "A frase destaca o uso da vara, a calma ('sem pressa') e a preservação da pipa.",
+      "origem": "lp-268"
+    },
+    {
+      "id": "rf-ef15lp03-q19",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Na estante cheia de Lorena, os livros ficavam empilhados. Ao procurar um, ela demorava.",
+      "enunciado": "Qual pista mostra o problema antes da organização?",
+      "alternativas": [
+        "Os livros ficavam empilhados e ela demorava a procurar.",
+        "A estante estava vazia e os livros ficavam na caixa.",
+        "Lorena tinha livros demais e queria dar todos embora."
+      ],
+      "explicacao": "O texto aponta o empilhamento e a demora ao procurar os livros.",
+      "origem": "lp-269"
+    },
+    {
+      "id": "rf-ef15lp03-q20",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Ontem à tarde, Mariana encontrou um gatinho cinza escondido atrás dos vasos da varanda. Ela deu leite morno em um pires azul e colocou uma almofada macia para ele. O gatinho dormiu logo depois.",
+      "enunciado": "Onde o gatinho estava escondido e o que ele bebeu?",
+      "alternativas": [
+        "Atrás dos vasos da varanda; leite morno.",
+        "Debaixo da mesa da sala; água gelada.",
+        "Atrás dos vasos da varanda; água gelada."
+      ],
+      "explicacao": "O gatinho estava atrás dos vasos da varanda e bebeu leite morno num pires azul.",
+      "origem": "lp-3140"
+    },
+    {
+      "id": "rf-ef15lp03-q21",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Bia esqueceu seu guarda-chuva amarelo na casa da tia Clara no domingo. Na segunda-feira choveu forte, então Bia foi para a escola usando uma capa azul da mãe. Na quarta-feira, tia Clara trouxe o guarda-chuva amarelo de volta.",
+      "enunciado": "O que Bia usou na segunda-feira e quando recuperou o guarda-chuva?",
+      "alternativas": [
+        "Uma capa azul; na quarta-feira.",
+        "O guarda-chuva; na segunda-feira.",
+        "Uma capa azul; no domingo."
+      ],
+      "explicacao": "Na segunda-feira ela usou a capa azul da mãe e recuperou seu guarda-chuva na quarta-feira.",
+      "origem": "lp-3168"
+    },
+    {
+      "id": "rf-ef15lp03-q22",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "No mercado municipal, a barraca de frutas do Seu Manuel abre às seis da manhã. Ele organiza maçãs vermelhas na frente, bananas no meio e abacaxis no fundo. Dona Lúcia sempre chega às sete horas para comprar bananas maduras.",
+      "enunciado": "Onde ficam as bananas na barraca e que horas Dona Lúcia chega?",
+      "alternativas": [
+        "No meio da barraca; às sete horas.",
+        "Na frente da barraca; às seis horas.",
+        "No meio da barraca; às seis horas."
+      ],
+      "explicacao": "As bananas ficam no meio da barraca e Dona Lúcia chega às sete horas.",
+      "origem": "lp-3169"
+    },
+    {
+      "id": "rf-ef15lp03-q23",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Vovô guardou suas ferramentas velhas em um baú de madeira na garagem. No sábado, Lucas ajudou a limpar as chaves de fenda e os martelos com um pano seco. Em agradecimento, Vovô ensinou Lucas a fazer um carrinho de rolimã.",
+      "enunciado": "Onde ficava o baú e o que Vovô ensinou Lucas a fazer?",
+      "alternativas": [
+        "Na garagem; um carrinho de rolimã.",
+        "No quintal; uma pipa colorida.",
+        "Na garagem; uma pipa colorida."
+      ],
+      "explicacao": "O baú ficava na garagem e Vovô ensinou Lucas a fazer um carrinho de rolimã.",
+      "origem": "lp-3166"
+    },
+    {
+      "id": "rf-ef15lp03-q24",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Durante a semana do meio ambiente, os alunos plantaram vinte mudas de árvores ao redor da praça do bairro. O jardineiro Seu Antônio ajudou a cavar os buracos na terra. Cada turma ficou responsável por regar cinco mudas todas as manhãs.",
+      "enunciado": "Quem ajudou a cavar os buracos e quantas mudas cada turma regava?",
+      "alternativas": [
+        "Seu Antônio; cinco mudas por turma.",
+        "Os alunos; vinte mudas por turma.",
+        "Seu Antônio; vinte mudas por turma."
+      ],
+      "explicacao": "Seu Antônio ajudou a cavar e cada turma regava cinco mudas todas as manhãs.",
+      "origem": "lp-3167"
+    },
+    {
+      "id": "rf-ef15lp03-q25",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "No sábado, Tiago e seu pai foram até a oficina consertar o pneu da bicicleta. O mecânico mergulhou a câmara de ar em uma bacia com água para achar o furo. Depois de colar um remendo redondo, encheu o pneu novamente.",
+      "enunciado": "Como o mecânico achou o furo e onde eles foram?",
+      "alternativas": [
+        "Numa bacia com água; até a oficina.",
+        "Olhando com uma lupa; foram à loja.",
+        "Numa bacia com água; ficaram em casa."
+      ],
+      "explicacao": "Eles foram à oficina e o mecânico mergulhou a câmara numa bacia com água.",
+      "origem": "lp-3180"
+    },
+    {
+      "id": "rf-ef15lp03-q26",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Mamãe comprou um aquário retangular no sábado. No domingo, ela lavou as pedrinhas coloridas, colocou plantas artificiais e encheu com água tratada. Só na terça-feira ela trouxe dois peixinhos laranjas da loja para morar no aquário.",
+      "enunciado": "Quando os peixinhos foram colocados no aquário e qual era a cor deles?",
+      "alternativas": [
+        "Na terça-feira; eram peixinhos laranjas.",
+        "No sábado; eram peixinhos dourados.",
+        "Na terça-feira; eram peixinhos azuis."
+      ],
+      "explicacao": "Ela trouxe dois peixinhos laranjas da loja na terça-feira.",
+      "origem": "lp-3164"
+    },
+    {
+      "id": "rf-ef15lp03-q27",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Na aula de arte, os alunos fizeram máscaras de animais usando pratos de papelão e tinta guache. Lucas fez uma máscara de leão com juba de lã amarela. No final da aula, penduraram todas as máscaras no varal do corredor.",
+      "enunciado": "De que animal era a máscara de Lucas e onde penduraram?",
+      "alternativas": [
+        "De leão; no varal do corredor.",
+        "De tigre; na parede da sala.",
+        "De leão; na parede da sala."
+      ],
+      "explicacao": "Lucas fez uma máscara de leão e penduraram todas no varal do corredor.",
+      "origem": "lp-3181"
+    },
+    {
+      "id": "rf-ef15lp03-q28",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Na festa de encerramento do ano, cada turma apresentou uma dança no pátio coberto. O 2º ano dançou ciranda com fitas coloridas, e o 3º ano apresentou uma dança folclórica com chapéus de palha. No final, todos lancharam salgados e suco de uva.",
+      "enunciado": "O que o 3º ano apresentou e o que todos beberam no final?",
+      "alternativas": [
+        "Uma dança folclórica; suco de uva.",
+        "Uma ciranda com fitas; refrigerante.",
+        "Uma dança folclórica; refrigerante."
+      ],
+      "explicacao": "O 3º ano apresentou uma dança folclórica e todos beberam suco de uva.",
+      "origem": "lp-3165"
+    },
+    {
+      "id": "rf-ef15lp03-q29",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Vovó Nina costura colchas de retalhos na máquina antiga da sala. Na terça-feira, ela juntou quadrados de tecido azul, verde e florido para fazer uma manta. No domingo, deu a colcha pronta de presente para a neta Sofia.",
+      "enunciado": "Onde fica a máquina de costura e quem ganhou a colcha?",
+      "alternativas": [
+        "Na sala; a neta Sofia.",
+        "No quarto; a filha Clara.",
+        "Na sala; a filha Clara."
+      ],
+      "explicacao": "A máquina fica na sala e Vovó Nina deu a colcha para a neta Sofia.",
+      "origem": "lp-3182"
+    },
+    {
+      "id": "rf-ef15lp03-q30",
+      "tipo": "multipla",
+      "habilidade": "EF15LP03",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Na quinta-feira, a professora Ana pediu que os alunos trouxessem objetos antigos para uma exposição na sala. Camila levou um telefone de disco preto do seu avô, e Pedro trouxe uma moeda de mil novecentos e oitenta. A exposição aconteceu na sexta-feira.",
+      "enunciado": "O que Camila levou e de quem era o objeto?",
+      "alternativas": [
+        "Um telefone de disco, do seu avô.",
+        "Uma moeda antiga, do seu pai.",
+        "Um telefone de disco, do seu pai."
+      ],
+      "explicacao": "Camila levou um telefone de disco preto que pertencia ao seu avô.",
+      "origem": "lp-3162"
+    }
+  ]
+}

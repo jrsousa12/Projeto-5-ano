@@ -1,0 +1,492 @@
+{
+  "id": "rf-ef02lp26",
+  "materia": "portugues",
+  "titulo": "Ler e entender histórias",
+  "reforco": 2,
+  "habilidades": [
+    "EF02LP26"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02lp26-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "O macaco Chico pulou no galho. Ele pegou uma manga bem madura.",
+      "enunciado": "Que fruta o macaco Chico pegou?",
+      "alternativas": [
+        "Uma manga madura.",
+        "Uma banana verde.",
+        "Uma goiaba doce."
+      ],
+      "explicacao": "O texto conta que Chico pegou uma manga bem madura.",
+      "origem": "lp-1346"
+    },
+    {
+      "id": "rf-ef02lp26-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "'A lua redonda brilha no céu. Parece um pedaço de queijo no véu.'",
+      "enunciado": "Com o que o poema compara a lua?",
+      "alternativas": [
+        "Um pedaço de queijo.",
+        "Uma bola de prata.",
+        "Um prato de leite."
+      ],
+      "explicacao": "O segundo verso diz que a lua parece um pedaço de queijo.",
+      "origem": "lp-1350"
+    },
+    {
+      "id": "rf-ef02lp26-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 1,
+      "texto": "Yasmin abriu a janela. Ela viu o sol brilhando forte.",
+      "enunciado": "Qual pista mostra que fazia calor?",
+      "alternativas": [
+        "O sol brilhando forte.",
+        "Ela abriu a janela.",
+        "Estava muito frio."
+      ],
+      "explicacao": "O sol brilhando forte indica que o dia estava quente.",
+      "origem": "lp-1366"
+    },
+    {
+      "id": "rf-ef02lp26-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "O caracol Tito leva a casinha. Quando chove, ele entra lá dentro.",
+      "enunciado": "Quando o caracol entra na casinha?",
+      "alternativas": [
+        "Quando chove.",
+        "Quando faz sol.",
+        "Quando anoitece."
+      ],
+      "explicacao": "O texto conta que ele entra na casinha quando chove.",
+      "origem": "lp-1357"
+    },
+    {
+      "id": "rf-ef02lp26-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Cauã ganhou uma pipa amarela do seu avô.",
+      "enunciado": "De que cor era a pipa de Cauã?",
+      "alternativas": [
+        "Era amarela.",
+        "Era vermelha.",
+        "Era azulada."
+      ],
+      "explicacao": "O texto conta logo no início que Cauã ganhou uma pipa amarela.",
+      "origem": "lp-1337"
+    },
+    {
+      "id": "rf-ef02lp26-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "O peixinho Dourado gosta de passar por dentro do castelo.",
+      "enunciado": "Por onde o peixinho gosta de passar?",
+      "alternativas": [
+        "Por dentro do castelo.",
+        "Por baixo das pedras.",
+        "Por cima das plantas."
+      ],
+      "explicacao": "O texto diz que ele gosta de passar por dentro do castelo.",
+      "origem": "lp-1348"
+    },
+    {
+      "id": "rf-ef02lp26-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Alice tomou sopa de legumes no jantar. Ela usou uma colher pequena.",
+      "enunciado": "O que Alice tomou no jantar?",
+      "alternativas": [
+        "Sopa de legumes.",
+        "Caldo de feijão.",
+        "Suco de morango."
+      ],
+      "explicacao": "A primeira frase diz que Alice tomou sopa de legumes.",
+      "origem": "lp-1356"
+    },
+    {
+      "id": "rf-ef02lp26-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "Na fábula, o rato roeu a rede do leão. Assim ele ficou livre.",
+      "enunciado": "Como o rato libertou o leão?",
+      "alternativas": [
+        "Roeu a rede.",
+        "Cortou a corda.",
+        "Abriu a jaula."
+      ],
+      "explicacao": "O texto conta que o rato roeu a rede com seus dentes.",
+      "origem": "lp-1355"
+    },
+    {
+      "id": "rf-ef02lp26-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 1,
+      "texto": "'O sapinho na lagoa canta alegre sem parar. Faz coachar bem baixinho.'",
+      "enunciado": "Onde está o sapinho do poema?",
+      "alternativas": [
+        "Na lagoa.",
+        "No jardim.",
+        "No telhado."
+      ],
+      "explicacao": "O primeiro verso diz que o sapinho está na lagoa.",
+      "origem": "lp-1365"
+    },
+    {
+      "id": "rf-ef02lp26-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D8",
+      "nivel": 1,
+      "texto": "Rex ouviu o barulho do portão abrindo e correu até a entrada.",
+      "enunciado": "Por que Rex correu até a entrada?",
+      "alternativas": [
+        "Porque ouviu o portão abrir.",
+        "Porque queria sair na rua.",
+        "Porque viu um gato passar."
+      ],
+      "explicacao": "O texto explica que Rex ouviu o barulho do portão abrindo.",
+      "origem": "lp-1379"
+    },
+    {
+      "id": "rf-ef02lp26-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "O patinho Feio nadava sozinho no lago porque os outros patos riam dele. Na primavera virou cisne.",
+      "enunciado": "Como o patinho se sentia no começo da história?",
+      "alternativas": [
+        "Triste e sozinho no lago.",
+        "Alegre com muitos amigos.",
+        "Bravo com os peixinhos."
+      ],
+      "explicacao": "Ele nadava sozinho porque os outros riam dele.",
+      "origem": "lp-2998"
+    },
+    {
+      "id": "rf-ef02lp26-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "No poema: 'O relógio na parede faz tique-taque sem parar. Avisa quando é hora de acordar e estudar.'",
+      "enunciado": "Para que serve o relógio no poema?",
+      "alternativas": [
+        "Avisar a hora de acordar.",
+        "Tocar música para dançar.",
+        "Mostrar o tempo de chuva."
+      ],
+      "explicacao": "O poema diz que o relógio avisa quando é hora de acordar e estudar.",
+      "origem": "lp-2999"
+    },
+    {
+      "id": "rf-ef02lp26-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Pedro colocou o casaco de lã, pegou as luvas e fechou a janela. O vento soprava forte lá fora.",
+      "enunciado": "Qual pista do texto mostra que fazia frio?",
+      "alternativas": [
+        "Ele vestiu casaco e luvas.",
+        "Ele fechou a porta da sala.",
+        "Ele saiu para brincar fora."
+      ],
+      "explicacao": "Vestir casaco de lã e luvas indica que estava frio.",
+      "origem": "lp-2989"
+    },
+    {
+      "id": "rf-ef02lp26-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Ana misturou farinha, ovos e leite na tigela. Depois, colocou a massa no forno quente.",
+      "enunciado": "O que Ana estava preparando na cozinha?",
+      "alternativas": [
+        "Um bolo ou massa assada.",
+        "Uma salada de frutas.",
+        "Um suco gelado de uva."
+      ],
+      "explicacao": "Misturar farinha, ovos e leite e levar ao forno mostra que ela fazia um bolo.",
+      "origem": "lp-2990"
+    },
+    {
+      "id": "rf-ef02lp26-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D8",
+      "nivel": 2,
+      "texto": "O gatinho Mingau olhou para o prato vazio e miou alto perto da dona. Ela abriu o pacote de ração.",
+      "enunciado": "Por que o gatinho miou perto da dona?",
+      "alternativas": [
+        "Porque estava com fome.",
+        "Porque queria tomar banho.",
+        "Porque estava com sono."
+      ],
+      "explicacao": "O prato vazio e a dona abrindo a ração mostram que Mingau tinha fome.",
+      "origem": "lp-2991"
+    },
+    {
+      "id": "rf-ef02lp26-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 2,
+      "texto": "Lucas separou o caderno de desenho, a borracha e os lápis de cor. Guardou tudo dentro da mochila.",
+      "enunciado": "Para onde Lucas estava se arrumando para ir?",
+      "alternativas": [
+        "Para a escola.",
+        "Para a piscina.",
+        "Para o parquinho."
+      ],
+      "explicacao": "Guardar caderno, borracha e lápis na mochila mostra que ele ia à escola.",
+      "origem": "lp-2992"
+    },
+    {
+      "id": "rf-ef02lp26-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "O sapo pulou no lago e assustou os peixes.",
+      "enunciado": "Quem se assustou?",
+      "alternativas": [
+        "Os peixes",
+        "Os patos",
+        "As rãs"
+      ],
+      "explicacao": "O texto diz que o sapo assustou os peixes.",
+      "origem": "lp-084"
+    },
+    {
+      "id": "rf-ef02lp26-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D8",
+      "nivel": 2,
+      "texto": "A cigarra cantou o verão todo enquanto a formiga carregava folhas. No inverno, a formiga tinha comida.",
+      "enunciado": "Por que a formiga tinha comida no inverno?",
+      "alternativas": [
+        "Porque trabalhou no verão.",
+        "Porque cantou o dia todo.",
+        "Porque ganhou da cigarra."
+      ],
+      "explicacao": "A formiga carregou folhas durante o verão inteiro para guardar comida.",
+      "origem": "lp-2993"
+    },
+    {
+      "id": "rf-ef02lp26-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "No poema: 'Pula, pula, pipoquinha, dentro da panela quente. Vai estourando branquinha para alegrar toda a gente.'",
+      "enunciado": "Onde a pipoca estoura segundo o poema?",
+      "alternativas": [
+        "Dentro da panela quente.",
+        "Em cima da mesa fria.",
+        "Dentro do pacote azul."
+      ],
+      "explicacao": "O poema diz que a pipoca pula dentro da panela quente.",
+      "origem": "lp-2994"
+    },
+    {
+      "id": "rf-ef02lp26-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 2,
+      "texto": "Mariana regou a sementinha todos os dias e deixou o vaso no sol. Logo nasceu uma folhinha verde.",
+      "enunciado": "O que ajudou a sementinha a crescer?",
+      "alternativas": [
+        "Água e luz do sol.",
+        "Sombra e vento frio.",
+        "Areia seca no escuro."
+      ],
+      "explicacao": "Mariana regou todos os dias e deixou o vaso no sol.",
+      "origem": "lp-2995"
+    },
+    {
+      "id": "rf-ef02lp26-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D8",
+      "nivel": 3,
+      "texto": "O cão viu seu reflexo na água e quis pegar o outro osso, maior. Ao latir, deixou o seu cair no rio.",
+      "enunciado": "Por que o cão ficou sem nenhum osso?",
+      "alternativas": [
+        "Por querer pegar o que não era seu.",
+        "Porque outro cão roubou o osso.",
+        "Porque o osso derreteu na água."
+      ],
+      "explicacao": "A ganância fez o cão abrir a boca para o reflexo e perder o próprio osso.",
+      "origem": "lp-3034"
+    },
+    {
+      "id": "rf-ef02lp26-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Lúcia separou as garrafas plásticas e as caixas de papelão em lixeiras diferentes na escola.",
+      "enunciado": "Para que serve separar esses materiais?",
+      "alternativas": [
+        "Para ajudar na reciclagem do lixo.",
+        "Para deixar as lixeiras mais cheias.",
+        "Para guardar brinquedos velhos."
+      ],
+      "explicacao": "Separar plástico e papelão facilita a reciclagem e cuida do ambiente.",
+      "origem": "lp-3035"
+    },
+    {
+      "id": "rf-ef02lp26-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "O barco enfrentou ondas altas, mas o marinheiro segurou o leme olhando o farol até chegar ao porto.",
+      "enunciado": "Qual foi o papel do farol na história?",
+      "alternativas": [
+        "Guiar o barco até o porto seguro.",
+        "Acalmar as ondas altas do mar.",
+        "Avisar os peixes sobre o barco."
+      ],
+      "explicacao": "A luz do farol orienta os marinheiros para encontrarem o porto.",
+      "origem": "lp-3036"
+    },
+    {
+      "id": "rf-ef02lp26-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "No poema: 'Quando erro uma conta, não fico zangado. Apago com calma e tento de novo ao lado.'",
+      "enunciado": "Como a criança do poema reage ao errar?",
+      "alternativas": [
+        "Mantém a calma e tenta outra vez.",
+        "Rasga a folha e desiste da tarefa.",
+        "Fica brava com o caderno."
+      ],
+      "explicacao": "O poema mostra paciência para apagar e tentar novamente.",
+      "origem": "lp-3037"
+    },
+    {
+      "id": "rf-ef02lp26-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "Pedro viu a avó procurando a chave por toda a sala. Lembrou que ela tinha deixado em cima da mesa da cozinha e foi buscar.",
+      "enunciado": "Como Pedro ajudou a avó?",
+      "alternativas": [
+        "Lembrou onde a chave estava e buscou.",
+        "Comprou uma chave nova na rua.",
+        "Procurou apenas no quarto dela."
+      ],
+      "explicacao": "Pedro recordou o lugar exato na cozinha e trouxe a chave.",
+      "origem": "lp-3027"
+    },
+    {
+      "id": "rf-ef02lp26-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "O vento norte e o sol apostaram quem tiraria o casaco de um viajante. O vento soprou forte e o homem se agasalhou mais. O sol brilhou suave e o homem tirou o casaco.",
+      "enunciado": "Como o sol venceu a aposta contra o vento?",
+      "alternativas": [
+        "Aquecendo o viajante com suavidade.",
+        "Soprando mais forte que o vento.",
+        "Fazendo chover sobre o viajante."
+      ],
+      "explicacao": "O calor suave do sol fez o viajante sentir calor e tirar o casaco.",
+      "origem": "lp-3030"
+    },
+    {
+      "id": "rf-ef02lp26-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "'O lápis desliza no papel branco e cria estrelas, casas e dragões. Basta fechar os olhos para inventar canções.'",
+      "enunciado": "O que o poema valoriza na criança?",
+      "alternativas": [
+        "A criatividade e a imaginação.",
+        "Apenas saber copiar desenhos.",
+        "Guardar os lápis na caixa."
+      ],
+      "explicacao": "Criar estrelas e dragões no papel mostra o poder da imaginação.",
+      "origem": "lp-3026"
+    },
+    {
+      "id": "rf-ef02lp26-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D4",
+      "nivel": 3,
+      "texto": "Davi encontrou um relógio perdido no pátio da escola. Levou imediatamente para a diretoria para acharem o dono.",
+      "enunciado": "Qual qualidade Davi demonstrou?",
+      "alternativas": [
+        "Honestidade e respeito pelos outros.",
+        "Vontade de ficar com o relógio.",
+        "Pressa para ir embora da escola."
+      ],
+      "explicacao": "Entregar um objeto achado na diretoria mostra honestidade.",
+      "origem": "lp-3031"
+    },
+    {
+      "id": "rf-ef02lp26-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D8",
+      "nivel": 3,
+      "texto": "O machado do lenhador caiu no rio. Ele recusou o machado de ouro do duende, que premiou sua honestidade.",
+      "enunciado": "Por que o duende premiou o lenhador?",
+      "alternativas": [
+        "Porque ele falou a verdade sobre o machado.",
+        "Porque ele mergulhou fundo no rio.",
+        "Porque ele pediu um machado de ouro."
+      ],
+      "explicacao": "O lenhador recusou o machado de ouro por não ser seu, mostrando honestidade.",
+      "origem": "lp-3025"
+    },
+    {
+      "id": "rf-ef02lp26-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02LP26",
+      "descritor": "LP-D1",
+      "nivel": 3,
+      "texto": "No poema: 'As palavras são sementes que plantamos ao falar. Palavras doces trazem flores para quem vai escutar.'",
+      "enunciado": "O que o poema compara às sementes?",
+      "alternativas": [
+        "As palavras que dizemos.",
+        "As flores do jardim.",
+        "Os livros da estante."
+      ],
+      "explicacao": "O primeiro verso diz que as palavras são sementes plantadas ao falar.",
+      "origem": "lp-3032"
+    }
+  ]
+}

@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma14",
+  "materia": "matematica",
+  "titulo": "Sólidos nos objetos",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA14"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma14-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 1,
+      "enunciado": "Uma caixa de leite tem formato parecido com qual sólido?",
+      "alternativas": [
+        "Bloco retangular",
+        "Esfera",
+        "Cone"
+      ],
+      "explicacao": "A caixa de leite lembra um bloco retangular.",
+      "origem": "mat-3077"
+    },
+    {
+      "id": "rf-ef02ma14-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D3",
+      "nivel": 1,
+      "enunciado": "Qual figura lembra o formato de uma porta retangular?",
+      "alternativas": [
+        "Retângulo",
+        "Círculo",
+        "Triângulo"
+      ],
+      "explicacao": "A porta tem 4 lados com dois pares iguais, formando um retângulo.",
+      "origem": "mat-3065"
+    },
+    {
+      "id": "rf-ef02ma14-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D3",
+      "nivel": 1,
+      "enunciado": "Quantos lados iguais tem um quadrado?",
+      "alternativas": [
+        "4",
+        "3",
+        "6"
+      ],
+      "explicacao": "O quadrado tem 4 lados do mesmo tamanho.",
+      "origem": "mat-3063"
+    },
+    {
+      "id": "rf-ef02ma14-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 1,
+      "enunciado": "Qual objeto tem formato parecido com um cubo?",
+      "alternativas": [
+        "Dado de jogo",
+        "Lata de suco",
+        "Chapéu de festa"
+      ],
+      "explicacao": "O dado de jogo tem 6 faces quadradas iguais como um cubo.",
+      "origem": "mat-3067"
+    },
+    {
+      "id": "rf-ef02ma14-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D3",
+      "nivel": 1,
+      "enunciado": "Quantos lados tem um triângulo?",
+      "alternativas": [
+        "3",
+        "4",
+        "5"
+      ],
+      "explicacao": "Todo triângulo tem 3 lados.",
+      "origem": "mat-3062"
+    },
+    {
+      "id": "rf-ef02ma14-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 1,
+      "enunciado": "Qual objeto tem formato parecido com uma esfera?",
+      "alternativas": [
+        "Bola de futebol",
+        "Caixa de sapato",
+        "Dado de jogo"
+      ],
+      "explicacao": "A bola de futebol é redonda como uma esfera.",
+      "origem": "mat-3066"
+    },
+    {
+      "id": "rf-ef02ma14-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Qual sólido tem 6 faces quadradas do mesmo tamanho?",
+      "alternativas": [
+        "cubo",
+        "cone",
+        "esfera"
+      ],
+      "explicacao": "O cubo possui 6 faces quadradas iguais.",
+      "origem": "mat-1090"
+    },
+    {
+      "id": "rf-ef02ma14-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Qual sólido tem 1 base redonda e 1 ponta no alto?",
+      "alternativas": [
+        "cone",
+        "cilindro",
+        "cubo"
+      ],
+      "explicacao": "O cone tem base circular e apenas um vértice (ponta).",
+      "origem": "mat-1092"
+    },
+    {
+      "id": "rf-ef02ma14-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Um tambor de brinquedo redondo lembra qual sólido geométrico?",
+      "alternativas": [
+        "cilindro",
+        "pirâmide",
+        "esfera"
+      ],
+      "explicacao": "O tambor tem duas tampas redondas e lado curvo, como o cilindro.",
+      "origem": "mat-1083"
+    },
+    {
+      "id": "rf-ef02ma14-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Qual sólido tem faces laterais em forma de triângulo?",
+      "alternativas": [
+        "pirâmide",
+        "cubo",
+        "cilindro"
+      ],
+      "explicacao": "Os lados da pirâmide são triângulos que se juntam no topo.",
+      "origem": "mat-1094"
+    },
+    {
+      "id": "rf-ef02ma14-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Um lápis apontado tem a ponta parecida com qual sólido?",
+      "alternativas": [
+        "cone",
+        "esfera",
+        "cubo"
+      ],
+      "explicacao": "A ponta do lápis afina até um vértice, como o cone.",
+      "origem": "mat-1082"
+    },
+    {
+      "id": "rf-ef02ma14-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Uma melancia bem redondinha lembra qual sólido geométrico?",
+      "alternativas": [
+        "esfera",
+        "cilindro",
+        "cubo"
+      ],
+      "explicacao": "A melancia redonda lembra uma esfera.",
+      "origem": "mat-1081"
+    },
+    {
+      "id": "rf-ef02ma14-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Quantas pontas (vértices) tem um cubo?",
+      "alternativas": [
+        "8",
+        "6",
+        "4"
+      ],
+      "explicacao": "O cubo tem 4 pontas em cima e 4 pontas embaixo, somando 8.",
+      "origem": "mat-1096"
+    },
+    {
+      "id": "rf-ef02ma14-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D3",
+      "nivel": 2,
+      "enunciado": "Uma caixa de presente com todos os lados quadrados lembra qual sólido?",
+      "alternativas": [
+        "cubo",
+        "cilindro",
+        "cone"
+      ],
+      "explicacao": "Quando todas as faces são quadradas iguais, temos um cubo.",
+      "origem": "mat-1087"
+    },
+    {
+      "id": "rf-ef02ma14-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Se olharmos um cone bem de baixo, pela sua base, qual figura vemos?",
+      "alternativas": [
+        "Um círculo",
+        "Um triângulo",
+        "Um quadrado"
+      ],
+      "explicacao": "A base do cone é redonda, formando um círculo.",
+      "origem": "mat-2174"
+    },
+    {
+      "id": "rf-ef02ma14-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Qual desses objetos lembra um cubo?",
+      "alternativas": [
+        "bloco de montar quadradinho",
+        "canudo de suco",
+        "chapéu de palhaço"
+      ],
+      "explicacao": "O bloco de montar quadradinho tem 6 faces iguais, como o cubo.",
+      "origem": "mat-1073"
+    },
+    {
+      "id": "rf-ef02ma14-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Quantas arestas (quinas) tem uma pirâmide de base quadrada?",
+      "alternativas": [
+        "8",
+        "5",
+        "6"
+      ],
+      "explicacao": "São 4 arestas na base quadrada e 4 subindo até o topo, dando 8.",
+      "origem": "mat-2172"
+    },
+    {
+      "id": "rf-ef02ma14-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Qual destas duplas tem apenas sólidos com superfícies curvas?",
+      "alternativas": [
+        "Esfera e cilindro",
+        "Cubo e pirâmide",
+        "Bloco e cone"
+      ],
+      "explicacao": "Tanto a esfera quanto o cilindro possuem partes arredondadas (curvas).",
+      "origem": "mat-2168"
+    },
+    {
+      "id": "rf-ef02ma14-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Uma pilha de lanterna tem a forma de qual sólido geométrico?",
+      "alternativas": [
+        "Cilindro",
+        "Pirâmide",
+        "Esfera"
+      ],
+      "explicacao": "A pilha é redonda nas pontas e alongada no meio, igual a um cilindro.",
+      "origem": "mat-448"
+    },
+    {
+      "id": "rf-ef02ma14-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 2,
+      "enunciado": "Quantas faces planas tem uma esfera?",
+      "alternativas": [
+        "0",
+        "1",
+        "6"
+      ],
+      "explicacao": "A esfera tem 0 faces planas: não tem nenhuma.",
+      "origem": "mat-1103"
+    },
+    {
+      "id": "rf-ef02ma14-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Lucas cortou uma esfera bem ao meio. Como ficou a parte plana do corte?",
+      "alternativas": [
+        "Um círculo",
+        "Um quadrado",
+        "Um triângulo"
+      ],
+      "explicacao": "Ao cortar uma bola ao meio, a face plana aberta tem forma de círculo.",
+      "origem": "mat-2176"
+    },
+    {
+      "id": "rf-ef02ma14-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Bia juntou 2 cubos iguais colando uma face na outra. Qual sólido ela formou?",
+      "alternativas": [
+        "Um bloco retangular",
+        "Uma pirâmide",
+        "Um cilindro"
+      ],
+      "explicacao": "Ao juntar dois cubos lado a lado, a figura fica mais comprida, virando um bloco retangular.",
+      "origem": "mat-2175"
+    },
+    {
+      "id": "rf-ef02ma14-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Somando os vértices de 1 cubo e 1 cone, quantos vértices temos ao todo?",
+      "alternativas": [
+        "9",
+        "8",
+        "11"
+      ],
+      "explicacao": "O cubo tem 8 vértices e o cone tem 1; 8 + 1 = 9 vértices.",
+      "origem": "mat-2178"
+    },
+    {
+      "id": "rf-ef02ma14-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Somando as faces planas de 2 cilindros e 1 cone, quantas faces planas são?",
+      "alternativas": [
+        "5",
+        "3",
+        "4"
+      ],
+      "explicacao": "Dois cilindros têm 4 faces planas no total, mais 1 do cone = 5 faces.",
+      "origem": "mat-2179"
+    },
+    {
+      "id": "rf-ef02ma14-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Qual destes objetos mistura um cilindro embaixo e uma semiesfera (metade de bola) em cima?",
+      "alternativas": [
+        "Um cogumelo de brinquedo",
+        "Uma caixa de leite",
+        "Um dado"
+      ],
+      "explicacao": "O caule lembra um cilindro e o chapéu redondo lembra metade de uma esfera.",
+      "origem": "mat-2195"
+    },
+    {
+      "id": "rf-ef02ma14-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Se tirarmos a tampa de cima de uma lata cilíndrica, quantas bases circulares sobram na lata?",
+      "alternativas": [
+        "1",
+        "2",
+        "3"
+      ],
+      "explicacao": "A lata tinha 2 bases circulares; tirando a de cima, sobra 1 base no fundo.",
+      "origem": "mat-2196"
+    },
+    {
+      "id": "rf-ef02ma14-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Qual sólido tem o maior número de faces planas?",
+      "alternativas": [
+        "Bloco retangular (6)",
+        "Pirâmide quadrada (5)",
+        "Cilindro (2)"
+      ],
+      "explicacao": "O bloco retangular tem 6 faces planas, mais que a pirâmide (5) e o cilindro (2).",
+      "origem": "mat-2197"
+    },
+    {
+      "id": "rf-ef02ma14-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Pedro montou um boneco usando 1 esfera na cabeça, 1 cilindro no corpo e 2 blocos nas pernas. Quantos sólidos rolam?",
+      "alternativas": [
+        "2",
+        "4",
+        "3"
+      ],
+      "explicacao": "Apenas a esfera e o cilindro rolam (2 sólidos); os blocos não rolam.",
+      "origem": "mat-2187"
+    },
+    {
+      "id": "rf-ef02ma14-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Qual sólido geométrico tem 9 arestas (quinas)?",
+      "alternativas": [
+        "Prisma triangular",
+        "Cubo",
+        "Pirâmide quadrada"
+      ],
+      "explicacao": "O prisma triangular tem 3 arestas na frente, 3 atrás e 3 ligando os lados: 9 arestas.",
+      "origem": "mat-2191"
+    },
+    {
+      "id": "rf-ef02ma14-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA14",
+      "descritor": "MA-D2",
+      "nivel": 3,
+      "enunciado": "Se carimbarmos todas as faces de uma pirâmide de base quadrada, quais figuras aparecem?",
+      "alternativas": [
+        "1 quadrado e 4 triângulos",
+        "4 quadrados e 1 triângulo",
+        "5 triângulos"
+      ],
+      "explicacao": "A base é 1 quadrado e os 4 lados que sobem são triângulos.",
+      "origem": "mat-2185"
+    }
+  ]
+}

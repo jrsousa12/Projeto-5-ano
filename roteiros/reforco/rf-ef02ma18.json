@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma18",
+  "materia": "matematica",
+  "titulo": "Calendário e semana",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA18"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma18-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Quantos dias há no fim de semana (sábado e domingo)?",
+      "alternativas": [
+        "2",
+        "3",
+        "5"
+      ],
+      "explicacao": "O fim de semana junta 2 dias: sábado e domingo.",
+      "origem": "mat-3076"
+    },
+    {
+      "id": "rf-ef02ma18-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Qual dia vem logo antes de sábado?",
+      "alternativas": [
+        "Sexta-feira",
+        "Domingo",
+        "Quinta-feira"
+      ],
+      "explicacao": "Antes de sábado vem sexta-feira.",
+      "origem": "mat-3070"
+    },
+    {
+      "id": "rf-ef02ma18-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Quantos meses tem um ano completo?",
+      "alternativas": [
+        "12",
+        "10",
+        "6"
+      ],
+      "explicacao": "Um ano inteiro tem 12 meses.",
+      "origem": "mat-3071"
+    },
+    {
+      "id": "rf-ef02ma18-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Quando o ponteiro grande está no 12 e o pequeno no 3, que horas são?",
+      "alternativas": [
+        "3 horas",
+        "12 horas",
+        "6 horas"
+      ],
+      "explicacao": "O ponteiro pequeno no 3 indica 3 horas em ponto.",
+      "origem": "mat-3072"
+    },
+    {
+      "id": "rf-ef02ma18-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Quantos dias tem uma semana inteira?",
+      "alternativas": [
+        "7",
+        "5",
+        "10"
+      ],
+      "explicacao": "A semana tem 7 dias: domingo a sábado.",
+      "origem": "mat-3068"
+    },
+    {
+      "id": "rf-ef02ma18-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 1,
+      "enunciado": "Qual dia vem logo depois de quarta-feira?",
+      "alternativas": [
+        "Quinta-feira",
+        "Terça-feira",
+        "Sexta-feira"
+      ],
+      "explicacao": "Na ordem da semana, após quarta-feira vem quinta-feira.",
+      "origem": "mat-3069"
+    },
+    {
+      "id": "rf-ef02ma18-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Hoje é dia 30 de maio e o mês de maio tem 31 dias. Que dia será amanhã?",
+      "alternativas": [
+        "Dia 31 de maio",
+        "Dia 1 de junho",
+        "Dia 29 de maio"
+      ],
+      "explicacao": "Como maio vai até o dia 31, depois do dia 30 vem o dia 31 de maio.",
+      "origem": "mat-572"
+    },
+    {
+      "id": "rf-ef02ma18-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Pedro tem consulta no dentista dia 19. Hoje é dia 14. Quantos dias faltam?",
+      "alternativas": [
+        "5 dias",
+        "4 dias",
+        "6 dias"
+      ],
+      "explicacao": "De 14 até 19 faltam 19 − 14 = 5 dias.",
+      "origem": "mat-574"
+    },
+    {
+      "id": "rf-ef02ma18-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Quantos dias há na semana em que você vai para a escola (de segunda a sexta-feira)?",
+      "alternativas": [
+        "5 dias",
+        "7 dias",
+        "6 dias"
+      ],
+      "explicacao": "De segunda-feira até sexta-feira são 5 dias de aula.",
+      "origem": "mat-575"
+    },
+    {
+      "id": "rf-ef02ma18-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Que dia da semana fica bem no meio entre terça-feira e quinta-feira?",
+      "alternativas": [
+        "Quarta-feira",
+        "Segunda-feira",
+        "Sexta-feira"
+      ],
+      "explicacao": "A sequência é terça-feira, quarta-feira e quinta-feira.",
+      "origem": "mat-576"
+    },
+    {
+      "id": "rf-ef02ma18-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Se hoje é dia 2 e a feira acontece toda semana (de 7 em 7 dias), qual será o dia da próxima feira?",
+      "alternativas": [
+        "Dia 9",
+        "Dia 8",
+        "Dia 10"
+      ],
+      "explicacao": "Somando 7 dias ao dia 2 (2 + 7), a próxima feira será dia 9.",
+      "origem": "mat-577"
+    },
+    {
+      "id": "rf-ef02ma18-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Que mês vem depois de março?",
+      "alternativas": [
+        "Abril",
+        "Fevereiro",
+        "Maio"
+      ],
+      "explicacao": "Depois de março vem abril.",
+      "origem": "mat-310"
+    },
+    {
+      "id": "rf-ef02ma18-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Hoje é dia 10. Que dia será daqui a 5 dias?",
+      "alternativas": [
+        "Dia 15",
+        "Dia 5",
+        "Dia 16"
+      ],
+      "explicacao": "10 + 5 = 15. Será dia 15.",
+      "origem": "mat-312"
+    },
+    {
+      "id": "rf-ef02ma18-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Hoje é dia 20. Que dia foi há 3 dias?",
+      "alternativas": [
+        "Dia 17",
+        "Dia 23",
+        "Dia 16"
+      ],
+      "explicacao": "20 − 3 = 17. Foi dia 17.",
+      "origem": "mat-313"
+    },
+    {
+      "id": "rf-ef02ma18-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Paulo ficou 21 dias na casa dos avós. Quantas semanas completas ele ficou lá?",
+      "alternativas": [
+        "3 semanas",
+        "2 semanas",
+        "5 semanas"
+      ],
+      "explicacao": "Como 1 semana tem 7 dias, 3 semanas têm 7 + 7 + 7 = 21 dias.",
+      "origem": "mat-1443"
+    },
+    {
+      "id": "rf-ef02ma18-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Qual destes dias NÃO faz parte dos dias de aula da semana?",
+      "alternativas": [
+        "Domingo",
+        "Quarta-feira",
+        "Segunda-feira"
+      ],
+      "explicacao": "Domingo faz parte do fim de semana e não tem aula regular.",
+      "origem": "mat-1440"
+    },
+    {
+      "id": "rf-ef02ma18-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Qual é o segundo mês do ano?",
+      "alternativas": [
+        "Fevereiro",
+        "Janeiro",
+        "Março"
+      ],
+      "explicacao": "Janeiro é o 1º mês e fevereiro é o 2º.",
+      "origem": "mat-1444"
+    },
+    {
+      "id": "rf-ef02ma18-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Qual mês fica entre fevereiro e abril?",
+      "alternativas": [
+        "Março",
+        "Janeiro",
+        "Maio"
+      ],
+      "explicacao": "A ordem dos meses é fevereiro, março e abril.",
+      "origem": "mat-1418"
+    },
+    {
+      "id": "rf-ef02ma18-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "Um bimestre tem 2 meses. Quantos meses têm 3 bimestres?",
+      "alternativas": [
+        "6 meses",
+        "5 meses",
+        "8 meses"
+      ],
+      "explicacao": "Três bimestres somam 2 + 2 + 2 = 6 meses.",
+      "origem": "mat-1416"
+    },
+    {
+      "id": "rf-ef02ma18-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 2,
+      "enunciado": "O jogo de futebol será dia 22 e hoje é dia 15. Quantos dias faltam para o jogo?",
+      "alternativas": [
+        "7 dias",
+        "6 dias",
+        "9 dias"
+      ],
+      "explicacao": "De 15 até 22 faltam 7 dias (22 − 15 = 7).",
+      "origem": "mat-1394"
+    },
+    {
+      "id": "rf-ef02ma18-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Hoje é domingo. Quantos dias faltam para sábado?",
+      "alternativas": [
+        "6 dias",
+        "7 dias",
+        "5 dias"
+      ],
+      "explicacao": "De domingo a sábado são 6 dias: segunda, terça, quarta, quinta, sexta e sábado.",
+      "origem": "mat-306"
+    },
+    {
+      "id": "rf-ef02ma18-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Quantos dias há em 6 semanas completas?",
+      "alternativas": [
+        "42 dias",
+        "36 dias",
+        "49 dias"
+      ],
+      "explicacao": "6 vezes 7 dias = 42 dias.",
+      "origem": "mat-2308"
+    },
+    {
+      "id": "rf-ef02ma18-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Quantos dias faltam para acabar um ano comum (365 dias) se já passaram 300 dias?",
+      "alternativas": [
+        "65 dias",
+        "55 dias",
+        "76 dias"
+      ],
+      "explicacao": "365 − 300 = 65 dias.",
+      "origem": "mat-2301"
+    },
+    {
+      "id": "rf-ef02ma18-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Se dia 1º de maio foi sexta-feira, que dia da semana foi dia 10 de maio?",
+      "alternativas": [
+        "Domingo",
+        "Sábado",
+        "Segunda-feira"
+      ],
+      "explicacao": "Dia 1º e dia 8 são sextas-feiras; dia 9 é sábado e dia 10 é domingo.",
+      "origem": "mat-2300"
+    },
+    {
+      "id": "rf-ef02ma18-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Um remédio deve ser tomado por 21 dias. Quantas semanas dura o tratamento?",
+      "alternativas": [
+        "3 semanas",
+        "2 semanas",
+        "5 semanas"
+      ],
+      "explicacao": "3 vezes 7 dias = 21 dias.",
+      "origem": "mat-2302"
+    },
+    {
+      "id": "rf-ef02ma18-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Quantos meses existem em 3 anos inteiros?",
+      "alternativas": [
+        "36 meses",
+        "24 meses",
+        "30 meses"
+      ],
+      "explicacao": "Um ano tem 12 meses; 12 + 12 + 12 = 36 meses.",
+      "origem": "mat-2279"
+    },
+    {
+      "id": "rf-ef02ma18-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Lucas viajou por 35 dias. Quantas semanas completas ele ficou viajando?",
+      "alternativas": [
+        "5 semanas",
+        "4 semanas",
+        "7 semanas"
+      ],
+      "explicacao": "5 vezes 7 dias = 35 dias, então foram 5 semanas.",
+      "origem": "mat-2278"
+    },
+    {
+      "id": "rf-ef02ma18-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Quantos meses faltam para acabar o ano se estamos no início de agosto?",
+      "alternativas": [
+        "5 meses",
+        "4 meses",
+        "7 meses"
+      ],
+      "explicacao": "Faltam agosto, setembro, outubro, novembro e dezembro: 5 meses.",
+      "origem": "mat-2289"
+    },
+    {
+      "id": "rf-ef02ma18-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Quantos dias têm juntos os meses de julho (31 dias) e agosto (31 dias)?",
+      "alternativas": [
+        "62 dias",
+        "60 dias",
+        "61 dias"
+      ],
+      "explicacao": "31 + 31 = 62 dias.",
+      "origem": "mat-2284"
+    },
+    {
+      "id": "rf-ef02ma18-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA18",
+      "descritor": "MA-D8",
+      "nivel": 3,
+      "enunciado": "Bia começou um curso em março e terminou em agosto. Quantos meses durou o curso, contando março e agosto?",
+      "alternativas": [
+        "6 meses",
+        "5 meses",
+        "8 meses"
+      ],
+      "explicacao": "Março, abril, maio, junho, julho e agosto: são 6 meses.",
+      "origem": "mat-2285"
+    }
+  ]
+}

@@ -2,8 +2,8 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027**
-- Modelo indicado: **Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+**Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/**
+- Modelo indicado: **Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
@@ -21,12 +21,12 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Limite respeitado nesses pedidos**: as regras do material de sala. D8 só com hora, minuto e segundo; D20 sem combinações, proporção nem fileiras e colunas (não estão nas páginas do livro). Para cobrir isso, o dono precisa liberar.
 - Editor do professor: questão com texto de leitura ou figura não vira modelo (o formulário não guarda os dois, e a pergunta chegaria à aluna sem eles).
 
-## 01/01/2027 — questões de 2º e 3º ano no reforço (plano proposto, falta o "sim" do dono)
+## 01/01/2027 — questões de 2º e 3º ano no reforço (plano aprovado pelo dono; etapa 1 feita)
 - Dono decidiu: **entram**. Fonte: repositório Ler e Brincar, **6729 questões em 39 temas** (o 1901 era de um documento antigo de lá). Todas com 3 alternativas e explicação; nenhuma com "porquê" das erradas.
 - **Servem à trilha** (têm descritor do Saeb): 22 temas, 3986 questões, 18 descritores. **Ficam fora** por ora: 17 temas, 2743 questões (rimas, sílabas, ordem alfabética, ortografia, acentos, classes de palavras, sequências): a trilha anda por descritor.
 - **Proposta**: 30 questões por tema (10 de cada nível quando houver) = 660, de preferência as que não dependem de desenho. Passo novo na trilha, "🪜 Degrau", só para quem começou no nível mais baixo ou não bateu a meta: 5 questões do 2º/3º ano e depois volta ao passo do 5º ano. Não entram em simulado, prova, missão nem estatística do 5º ano.
 - **Etapas**: (1) motor que escolhe e converte as 660, escondidas; (2) Gemini escreve o porquê das erradas (1320 frases) e os textos de estudo dos 22 temas; (3) conferir e dono aprovar; (4) passo "Degrau" na trilha e no painel, com testes.
-- Ligação tema × descritor a conferir na etapa 1 (ex.: "Comparar números" com a reta numérica é aproximada).
+- **Etapa 1 feita**: `ferramentas/reforco.js` gravou as 660 em `roteiros/reforco/` (19 descritores). O Claude leu todas as escolhidas; as ruins ficaram em `fora`, com o motivo, na ficha `ferramentas/fichas/reforco.json`. "Comparar números" ficou em D13 (não D14); dentro de um tema, a pergunta pode mudar o descritor (regras na ficha).
 
 ## 30/12/2026 — etapa 11 (calendário)
 - Dono aprovou: **um calendário só para as duas alunas**; link com o **calendário inteiro** (não um link por prova: corrigir ou apagar ficaria confuso); prazo opcional nas tarefas; pais veem no aparelho da aluna até a etapa 13.

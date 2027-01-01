@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma08",
+  "materia": "matematica",
+  "titulo": "Dividir",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA08"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma08-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Mamãe repartiu 16 maçãs igualmente entre 2 cestas. Quantas maçãs ficaram em cada cesta?",
+      "alternativas": [
+        "8",
+        "9",
+        "14"
+      ],
+      "explicacao": "16 ÷ 2 = 8. Ficaram 8 maçãs em cada cesta.",
+      "origem": "mat-459"
+    },
+    {
+      "id": "rf-ef03ma08-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Papai repartiu 14 lápis igualmente entre 3 filhos. Quantos lápis cada filho ganhou e quantos restaram na caixa?",
+      "alternativas": [
+        "4 lápis cada e restaram 2",
+        "5 lápis cada e restou 1",
+        "3 lápis cada e restaram 3"
+      ],
+      "explicacao": "3 grupos de 4 dão 12 lápis: 4 lápis cada e restaram 2 na caixa.",
+      "origem": "mat-1326"
+    },
+    {
+      "id": "rf-ef03ma08-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual divisão tem como resultado o número 6?",
+      "alternativas": [
+        "30 ÷ 5",
+        "24 ÷ 6",
+        "35 ÷ 5"
+      ],
+      "explicacao": "30 ÷ 5 = 6, pois 5 × 6 = 30. A divisão é 30 ÷ 5.",
+      "origem": "mat-1327"
+    },
+    {
+      "id": "rf-ef03ma08-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Havia 17 balas para repartir igualmente entre 4 crianças. Quantas balas cada uma recebeu e quantas sobraram?",
+      "alternativas": [
+        "4 balas cada e sobrou 1",
+        "5 balas cada e sobrou 1",
+        "3 balas cada e sobraram 2"
+      ],
+      "explicacao": "4 grupos de 4 dão 16 balas: 4 balas cada e sobrou 1.",
+      "origem": "mat-1325"
+    },
+    {
+      "id": "rf-ef03ma08-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Se 4 × 7 = 28, qual é o resultado de 28 ÷ 4?",
+      "alternativas": [
+        "7",
+        "6",
+        "9"
+      ],
+      "explicacao": "A divisão é a operação inversa da multiplicação: 28 dividido por 4 é 7.",
+      "origem": "mat-1328"
+    },
+    {
+      "id": "rf-ef03ma08-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Quanto é 18 ÷ 3?",
+      "alternativas": [
+        "6",
+        "7",
+        "15"
+      ],
+      "explicacao": "18 ÷ 3 = 6. Repartindo 18 em 3 partes iguais, cada parte fica com 6, porque 3 × 6 = 18.",
+      "origem": "mat-100"
+    },
+    {
+      "id": "rf-ef03ma08-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Quanto é 14 ÷ 2?",
+      "alternativas": [
+        "7",
+        "8",
+        "12"
+      ],
+      "explicacao": "14 ÷ 2 = 7, porque 7 + 7 = 14.",
+      "origem": "mat-055"
+    },
+    {
+      "id": "rf-ef03ma08-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Bia organizou 20 livros igualmente em 2 prateleiras. Quantos livros ficaram em cada prateleira?",
+      "alternativas": [
+        "10",
+        "11",
+        "18"
+      ],
+      "explicacao": "20 ÷ 2 = 10. Ficaram 10 livros em cada prateleira.",
+      "origem": "mat-468"
+    },
+    {
+      "id": "rf-ef03ma08-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Tia Clara repartiu 18 ovos igualmente entre 6 receitas de bolo. Quantos ovos usou em cada receita?",
+      "alternativas": [
+        "3",
+        "4",
+        "12"
+      ],
+      "explicacao": "18 ÷ 6 = 3. Ela usou 3 ovos em cada receita.",
+      "origem": "mat-467"
+    },
+    {
+      "id": "rf-ef03ma08-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Lucas repartiu 18 morangos igualmente em 2 tigelas. Quantos morangos ficaram em cada tigela?",
+      "alternativas": [
+        "9",
+        "10",
+        "16"
+      ],
+      "explicacao": "18 ÷ 2 = 9. Ficaram 9 morangos em cada tigela.",
+      "origem": "mat-463"
+    },
+    {
+      "id": "rf-ef03ma08-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Papai repartiu 20 maçãs igualmente entre 4 crianças. Quantas maçãs cada criança recebeu?",
+      "alternativas": [
+        "5",
+        "6",
+        "16"
+      ],
+      "explicacao": "20 ÷ 4 = 5. Cada criança recebeu 5 maçãs.",
+      "origem": "mat-1275"
+    },
+    {
+      "id": "rf-ef03ma08-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Tio Rui dividiu 15 mangas igualmente entre 5 vizinhos. Quantas mangas cada vizinho ganhou?",
+      "alternativas": [
+        "3",
+        "4",
+        "10"
+      ],
+      "explicacao": "15 ÷ 5 = 3. Cada vizinho ganhou 3 mangas.",
+      "origem": "mat-1305"
+    },
+    {
+      "id": "rf-ef03ma08-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "O tratador dividiu 14 frutas igualmente entre 7 araras. Quantas frutas cada arara recebeu?",
+      "alternativas": [
+        "2",
+        "3",
+        "7"
+      ],
+      "explicacao": "14 ÷ 7 = 2. Cada arara recebeu 2 frutas.",
+      "origem": "mat-1306"
+    },
+    {
+      "id": "rf-ef03ma08-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Divida 8 maçãs entre 2 crianças. Quantas cada uma recebe?",
+      "alternativas": [
+        "4",
+        "5",
+        "6"
+      ],
+      "explicacao": "8 ÷ 2 = 4 maçãs para cada criança.",
+      "origem": "mat-009"
+    },
+    {
+      "id": "rf-ef03ma08-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D18",
+      "nivel": 2,
+      "enunciado": "Quanto é 15 ÷ 3?",
+      "alternativas": [
+        "5",
+        "6",
+        "12"
+      ],
+      "explicacao": "15 ÷ 3 = 5, porque 5 + 5 + 5 = 15.",
+      "origem": "mat-056"
+    },
+    {
+      "id": "rf-ef03ma08-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Vovó repartiu 18 rosquinhas igualmente em 2 potes. Quantas rosquinhas ficaram em cada pote?",
+      "alternativas": [
+        "9",
+        "10",
+        "16"
+      ],
+      "explicacao": "18 ÷ 2 = 9. Ficaram 9 rosquinhas em cada pote.",
+      "origem": "mat-1267"
+    },
+    {
+      "id": "rf-ef03ma08-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Se 8 × 14 = 112, qual é o resultado da divisão 112 ÷ 8?",
+      "alternativas": [
+        "14",
+        "17",
+        "12"
+      ],
+      "explicacao": "A divisão é o inverso da multiplicação: se 8 × 14 = 112, então 112 ÷ 8 = 14.",
+      "origem": "mat-2482"
+    },
+    {
+      "id": "rf-ef03ma08-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Lucas guardou 18 tênis divididos igualmente em 9 prateleiras. Quantos tênis ficaram em cada prateleira?",
+      "alternativas": [
+        "2",
+        "3",
+        "9"
+      ],
+      "explicacao": "18 ÷ 9 = 2. Ficaram 2 tênis em cada prateleira.",
+      "origem": "mat-1303"
+    },
+    {
+      "id": "rf-ef03ma08-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Mamãe guardou 16 luvas repartidas igualmente em 8 gavetas. Quantas luvas ficaram em cada gaveta?",
+      "alternativas": [
+        "2",
+        "3",
+        "8"
+      ],
+      "explicacao": "16 ÷ 8 = 2. Ficaram 2 luvas em cada gaveta.",
+      "origem": "mat-1304"
+    },
+    {
+      "id": "rf-ef03ma08-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual divisão exata tem como resultado o número 25?",
+      "alternativas": [
+        "150 ÷ 6",
+        "140 ÷ 6",
+        "125 ÷ 6"
+      ],
+      "explicacao": "6 × 25 = 150, por isso 150 dividido por 6 dá exatamente 25.",
+      "origem": "mat-2483"
+    },
+    {
+      "id": "rf-ef03ma08-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Para a excursão, 420 alunos foram divididos igualmente em 7 ônibus. Quantos alunos foram em cada ônibus?",
+      "alternativas": [
+        "60",
+        "61",
+        "413"
+      ],
+      "explicacao": "420 ÷ 7 = 60. Foram 60 alunos em cada ônibus.",
+      "origem": "mat-2480"
+    },
+    {
+      "id": "rf-ef03ma08-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A florista repartiu 432 rosas igualmente em 8 vasos grandes. Quantas rosas ficaram em cada vaso?",
+      "alternativas": [
+        "54",
+        "55",
+        "424"
+      ],
+      "explicacao": "432 ÷ 8 = 54. Ficaram 54 rosas em cada vaso.",
+      "origem": "mat-2481"
+    },
+    {
+      "id": "rf-ef03ma08-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O padeiro fez 68 pãezinhos e vai embalar 8 em cada pacote. Quantos pacotes completos ele monta e quantos pãezinhos restam?",
+      "alternativas": [
+        "8 pacotes e restam 4",
+        "9 pacotes e restam 4",
+        "8 pacotes e restam 2"
+      ],
+      "explicacao": "8 × 8 = 64 pãezinhos embalados em 8 pacotes, restando 68 − 64 = 4 pãezinhos.",
+      "origem": "mat-2495"
+    },
+    {
+      "id": "rf-ef03ma08-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A livraria repartiu 648 livros igualmente em 9 estantes. Quantos livros ficaram em cada estante?",
+      "alternativas": [
+        "72",
+        "73",
+        "639"
+      ],
+      "explicacao": "648 ÷ 9 = 72. Ficaram 72 livros em cada estante.",
+      "origem": "mat-2486"
+    },
+    {
+      "id": "rf-ef03ma08-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Bia tem 53 figurinhas e quer repartir igualmente entre 6 amigas. Quantas figurinhas cada amiga recebe e quantas sobram?",
+      "alternativas": [
+        "8 cada e sobram 5",
+        "9 cada e sobra 1",
+        "7 cada e sobram 11"
+      ],
+      "explicacao": "6 × 8 = 48 figurinhas distribuídas, e sobram 53 − 48 = 5 figurinhas.",
+      "origem": "mat-2494"
+    },
+    {
+      "id": "rf-ef03ma08-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O sítio dividiu 672 mangas igualmente em 7 caixas grandes. Quantas mangas ficaram em cada caixa?",
+      "alternativas": [
+        "96",
+        "97",
+        "665"
+      ],
+      "explicacao": "672 ÷ 7 = 96. Ficaram 96 mangas em cada caixa.",
+      "origem": "mat-2487"
+    },
+    {
+      "id": "rf-ef03ma08-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A turma juntou 250 tampinhas, mas 34 estavam amassadas. O restante foi dividido igualmente em 6 caixas. Quantas ficaram em cada caixa?",
+      "alternativas": [
+        "36",
+        "37",
+        "41"
+      ],
+      "explicacao": "Sobraram 250 − 34 = 216 tampinhas boas; dividindo por 6, ficam 36 em cada caixa.",
+      "origem": "mat-2497"
+    },
+    {
+      "id": "rf-ef03ma08-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O depósito repartiu 504 garrafas igualmente em 6 caixotes. Quantas garrafas ficaram em cada caixote?",
+      "alternativas": [
+        "84",
+        "85",
+        "498"
+      ],
+      "explicacao": "504 ÷ 6 = 84. Ficaram 84 garrafas em cada caixote.",
+      "origem": "mat-2484"
+    },
+    {
+      "id": "rf-ef03ma08-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Havia 145 laranjas em um cesto e mais 95 em outro. Tudo foi repartido igualmente em 8 sacolas. Quantas laranjas ficaram em cada sacola?",
+      "alternativas": [
+        "30",
+        "31",
+        "25"
+      ],
+      "explicacao": "Ao todo são 145 + 95 = 240 laranjas; dividindo por 8, ficam 240 ÷ 8 = 30 em cada sacola.",
+      "origem": "mat-2496"
+    },
+    {
+      "id": "rf-ef03ma08-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA08",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na obra foram divididos 576 tijolos igualmente em 8 pilhas. Quantos tijolos há em cada pilha?",
+      "alternativas": [
+        "72",
+        "73",
+        "568"
+      ],
+      "explicacao": "576 ÷ 8 = 72. Há 72 tijolos em cada pilha.",
+      "origem": "mat-2485"
+    }
+  ]
+}

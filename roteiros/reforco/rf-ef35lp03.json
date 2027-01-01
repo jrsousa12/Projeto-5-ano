@@ -1,0 +1,492 @@
+{
+  "id": "rf-ef35lp03",
+  "materia": "portugues",
+  "titulo": "Ideia principal do texto",
+  "reforco": 3,
+  "habilidades": [
+    "EF35LP03"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef35lp03-q01",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Mari toca chocalho com o bebê. Mari canta e sorri para ele.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Mari brincando com o bebê.",
+        "Do chocalho da caixa azul.",
+        "De Mari brigando com o bebê."
+      ],
+      "explicacao": "O texto mostra Mari cantando, brincando e sorrindo com o bebê. Não há briga no texto.",
+      "origem": "lp-470"
+    },
+    {
+      "id": "rf-ef35lp03-q02",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Rafa lava as mãos antes do lanche. Rafa seca na toalha.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Rafa lavando as mãos.",
+        "Da toalha molhada.",
+        "De Rafa sujando as mãos."
+      ],
+      "explicacao": "O texto conta passo a passo Rafa lavando as mãos. Ele limpa as mãos, não suja.",
+      "origem": "lp-472"
+    },
+    {
+      "id": "rf-ef35lp03-q03",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Lucas rega as plantas do quintal. Lucas usa o regador azul. Cuida das flores.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Lucas cuidando de plantas.",
+        "Do regador azul do Lucas.",
+        "Do quintal sem flores."
+      ],
+      "explicacao": "O texto fala sobre Lucas regando e cuidando das plantas. Há flores no quintal, então não está sem flores.",
+      "origem": "lp-462"
+    },
+    {
+      "id": "rf-ef35lp03-q04",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Sofia lê livros antes de dormir. Sofia guarda os livros na estante.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Sofia lendo livros.",
+        "Da estante do quarto.",
+        "De Sofia jogando bola."
+      ],
+      "explicacao": "O foco do texto é Sofia lendo livros e cuidando deles. Jogar bola não aparece no texto.",
+      "origem": "lp-460"
+    },
+    {
+      "id": "rf-ef35lp03-q05",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Caio arruma a mochila para a aula. Caio põe o caderno e o estojo.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Caio arrumando a mochila.",
+        "Do estojo quebrado no chão.",
+        "De Caio faltando à aula."
+      ],
+      "explicacao": "Todas as frases mostram Caio arrumando a mochila para ir à aula. Não há falta à aula no texto.",
+      "origem": "lp-466"
+    },
+    {
+      "id": "rf-ef35lp03-q06",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Duda monta blocos no tapete. Duda faz torres e mostra ao irmão.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Duda brincando de montar.",
+        "Do tapete colorido da sala.",
+        "Do irmão mais velho da Duda."
+      ],
+      "explicacao": "O texto mostra Duda montando torres com blocos. O tapete é só o lugar onde ela brinca.",
+      "origem": "lp-464"
+    },
+    {
+      "id": "rf-ef35lp03-q07",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Vovó faz bolo de banana na cozinha. Vovó amassa as bananas.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "Da vovó fazendo bolo.",
+        "Da cozinha da casa.",
+        "Do bolo de chocolate."
+      ],
+      "explicacao": "O texto mostra a vovó preparando um bolo de banana. O bolo é de banana, não de chocolate.",
+      "origem": "lp-468"
+    },
+    {
+      "id": "rf-ef35lp03-q08",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Pedro anda de bicicleta na praça. Pedro toca a campainha. Pedro pedala devagar.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "De Pedro andando de bike.",
+        "Da praça cheia de gente.",
+        "De Pedro dormindo cedo."
+      ],
+      "explicacao": "O texto mostra Pedro andando de bicicleta na praça. Ele não está dormindo no texto.",
+      "origem": "lp-458"
+    },
+    {
+      "id": "rf-ef35lp03-q09",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Bia pinta desenhos coloridos. Bia usa lápis de cor. Bia guarda na pasta.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "Dos desenhos da Bia.",
+        "Da pasta da escola.",
+        "Da roupa da Bia."
+      ],
+      "explicacao": "O assunto do texto são os desenhos que Bia pinta e guarda. A roupa dela não aparece no texto.",
+      "origem": "lp-456"
+    },
+    {
+      "id": "rf-ef35lp03-q10",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 1,
+      "texto": "Tico é um cachorro alegre. Tico corre no quintal. Tico abana o rabo para Leo.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "Do cachorro Tico.",
+        "Do quintal da casa.",
+        "Do lanche do Leo."
+      ],
+      "explicacao": "O texto fala o tempo todo do cachorro Tico e do que ele faz. O quintal e o lanche não são o assunto principal.",
+      "origem": "lp-454"
+    },
+    {
+      "id": "rf-ef35lp03-q11",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "Os golfinhos são animais marinhos muito inteligentes. Eles vivem em grupos e se comunicam por meio de assobios. Esses mamíferos também gostam de saltar fora da água.",
+      "enunciado": "Qual é o assunto principal do texto?",
+      "alternativas": [
+        "Como são os golfinhos.",
+        "O som dos assobios no mar.",
+        "A vida dos tubarões brancos."
+      ],
+      "explicacao": "O texto descreve características dos golfinhos; os assobios são apenas um detalhe.",
+      "origem": "lp-997"
+    },
+    {
+      "id": "rf-ef35lp03-q12",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "A biblioteca da escola foi reformada neste mês. As paredes ganharam tinta azul. As prateleiras ficaram baixas.",
+      "enunciado": "Qual é o assunto principal do texto?",
+      "alternativas": [
+        "A reforma da biblioteca da escola.",
+        "A cor azul clara das paredes.",
+        "A compra de cadernos novos."
+      ],
+      "explicacao": "O texto todo fala sobre a reforma da biblioteca; a cor da parede é só um detalhe.",
+      "origem": "lp-994"
+    },
+    {
+      "id": "rf-ef35lp03-q13",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "Brincar de pular corda é divertido. Duas pessoas batem a corda e outra salta no meio. Cantar músicas ajuda a manter o ritmo.",
+      "enunciado": "Do que o texto fala?",
+      "alternativas": [
+        "Da brincadeira de pular corda.",
+        "De músicas antigas de roda.",
+        "De corridas na quadra da escola."
+      ],
+      "explicacao": "O assunto central é a brincadeira de pular corda; cantar é apenas um detalhe.",
+      "origem": "lp-995"
+    },
+    {
+      "id": "rf-ef35lp03-q14",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "Vovô pegou uma lupa e abriu um álbum antigo. Mostrou selos de vários países aos netos, que adoraram os desenhos.",
+      "enunciado": "Sobre o que o texto trata?",
+      "alternativas": [
+        "Vovô mostrando sua coleção de selos aos netos.",
+        "Vovô escrevendo cartas para amigos distantes.",
+        "Os netos desenhando mapas no caderno."
+      ],
+      "explicacao": "Com a lupa e o álbum, o avô apresentou os selos de vários países às crianças.",
+      "origem": "lp-3232"
+    },
+    {
+      "id": "rf-ef35lp03-q15",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "Nina colocou terra adubada em três garrafas cortadas. Depois plantou mudinhas de hortelã, manjericão e cebolinha. Pendurou tudo na parede da varanda onde bate sol.",
+      "enunciado": "Qual é a ideia principal do texto?",
+      "alternativas": [
+        "Nina montando uma pequena horta na varanda.",
+        "Nina colhendo frutas no quintal da avó.",
+        "Nina limpando as garrafas para reciclar."
+      ],
+      "explicacao": "Ao plantar temperos em garrafas na varanda, Nina criou uma pequena horta.",
+      "origem": "lp-3233"
+    },
+    {
+      "id": "rf-ef35lp03-q16",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "Lia limpou a estante e foi arrumando o quarto: organizou os brinquedos e varreu o chão.",
+      "enunciado": "Do que trata o texto?",
+      "alternativas": [
+        "De Lia limpando e arrumando o próprio quarto.",
+        "De Lia decorando a sala para uma festa.",
+        "De Lia procurando um livro perdido na estante."
+      ],
+      "explicacao": "Limpar a poeira, guardar brinquedos e varrer mostram Lia arrumando seu quarto.",
+      "origem": "lp-3242"
+    },
+    {
+      "id": "rf-ef35lp03-q17",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "A gata Lili subiu na poltrona. Amassou a almofada com as patinhas, se enrolou e começou a ronronar de olhos fechados.",
+      "enunciado": "Do que fala esse texto?",
+      "alternativas": [
+        "Da gata Lili se ajeitando para dormir na poltrona.",
+        "Da gata Lili brincando com um novelo de lã.",
+        "Da gata Lili pedindo comida na cozinha."
+      ],
+      "explicacao": "Amassar a almofada, enrolar-se e fechar os olhos mostram que Lili foi dormir.",
+      "origem": "lp-3230"
+    },
+    {
+      "id": "rf-ef35lp03-q18",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "A turma ensaiou uma música com flautas e chocalhos durante semanas. No dia da apresentação, os pais encheram o auditório. Ao final, todos aplaudiram de pé os pequenos músicos.",
+      "enunciado": "Qual é a ideia principal do texto?",
+      "alternativas": [
+        "O sucesso da apresentação musical dos alunos.",
+        "A compra de novos instrumentos para a escola.",
+        "Uma aula silenciosa de leitura na biblioteca."
+      ],
+      "explicacao": "Os ensaios e os aplausos dos pais mostram o sucesso da apresentação musical da turma.",
+      "origem": "lp-3241"
+    },
+    {
+      "id": "rf-ef35lp03-q19",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "No recreio, a turma formou duas filas no pátio. Cada criança tentava acertar a bola dentro do cesto colorido. Quando alguém marcava ponto, todos batiam palmas.",
+      "enunciado": "Qual é o tema principal do texto?",
+      "alternativas": [
+        "Uma brincadeira de acertar a bola no cesto.",
+        "Uma aula de pintura na sala de artes.",
+        "Uma corrida de bicicleta na praça."
+      ],
+      "explicacao": "O texto descreve as crianças jogando e comemorando pontos ao acertar a bola no cesto.",
+      "origem": "lp-3231"
+    },
+    {
+      "id": "rf-ef35lp03-q20",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 2,
+      "texto": "No domingo de manhã, Lucas pegou sua vara de pescar e um balde. Ele foi com o tio até a beira do rio. Os dois ficaram em silêncio esperando os peixes morderem a isca.",
+      "enunciado": "Qual é a ideia principal desse texto?",
+      "alternativas": [
+        "Lucas foi pescar no rio com o tio.",
+        "Lucas limpou o balde no quintal.",
+        "O tio comprou peixes na feira."
+      ],
+      "explicacao": "O texto junta a saída com vara e balde e a ida ao rio para mostrar que foram pescar.",
+      "origem": "lp-3225"
+    },
+    {
+      "id": "rf-ef35lp03-q21",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Mariana olhou pela janela e viu as ruas molhadas. Calçou suas galochas amarelas e vestiu a capa impermeável. Pegou a mochila e saiu pulando as poças da calçada. Mesmo sem sol, ela sorria no caminho da escola.",
+      "enunciado": "O que podemos entender sobre o dia de Mariana?",
+      "alternativas": [
+        "Ela foi feliz para a escola mesmo em dia chuvoso.",
+        "Ela voltou para casa porque esqueceu o guarda-chuva.",
+        "Ela ficou triste por causa das poças na calçada."
+      ],
+      "explicacao": "As ruas molhadas, galochas e capa mostram chuva, e o sorriso mostra que ela estava contente.",
+      "origem": "lp-3250"
+    },
+    {
+      "id": "rf-ef35lp03-q22",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "O estádio estava lotado e a torcida cantava sem parar. Faltava apenas um minuto para o apito final e o placar marcava empate. O atacante chutou forte no canto e a bola entrou. Todos pularam abraçados nas arquibancadas.",
+      "enunciado": "Qual é a ideia principal dessa cena?",
+      "alternativas": [
+        "A comemoração de um gol decisivo no fim do jogo.",
+        "O treino silencioso dos jogadores antes da partida.",
+        "A tristeza da torcida com a derrota do time."
+      ],
+      "explicacao": "O gol marcado faltando um minuto desempatou o jogo e fez a torcida vibrar.",
+      "origem": "lp-3251"
+    },
+    {
+      "id": "rf-ef35lp03-q23",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Téo passou a semana inteira estudando as tabuadas com fichas coloridas. No dia da atividade, leu cada questão com calma e conferiu suas contas. Quando recebeu a folha corrigida, viu uma estrela dourada no topo. Ele correu para mostrar ao pai.",
+      "enunciado": "O que o texto mostra principalmente?",
+      "alternativas": [
+        "O esforço de Téo nos estudos trouxe um bom resultado.",
+        "Téo achou a prova difícil e não conseguiu terminar.",
+        "O pai ajudou Téo a fazer as contas durante a aula."
+      ],
+      "explicacao": "Estudar a semana toda e ganhar uma estrela dourada indicam que Téo foi muito bem na atividade.",
+      "origem": "lp-3252"
+    },
+    {
+      "id": "rf-ef35lp03-q24",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Na cozinha, havia farinha espalhada na mesa e cascas de ovos perto da pia. O cheiro doce de chocolate saía do forno quentinho. Bia escondia um pacote embrulhado atrás das costas enquanto a mãe entrava. Na mesa estava escrito 'Parabéns, mamãe!' em um cartão.",
+      "enunciado": "Qual é a ideia principal do texto?",
+      "alternativas": [
+        "Bia preparou uma surpresa de aniversário para a mãe.",
+        "Bia sujou a cozinha e ficou de castigo sem sobremesa.",
+        "A mãe estava ensinando Bia a limpar o fogão."
+      ],
+      "explicacao": "O bolo assando, o presente escondido e o cartão de parabéns revelam uma festa surpresa para a mãe.",
+      "origem": "lp-3253"
+    },
+    {
+      "id": "rf-ef35lp03-q25",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "As folhas das árvores começaram a ficar amareladas e a cair pelo jardim. O vento soprava mais fresco no fim da tarde. As crianças tiraram os casacos leves do armário para brincar na praça. O calor forte dos últimos meses tinha ido embora.",
+      "enunciado": "Do que o texto fala principalmente?",
+      "alternativas": [
+        "Da chegada do outono e do clima mais fresco.",
+        "De um dia muito quente de verão na praia.",
+        "De uma tempestade que derrubou todas as árvores."
+      ],
+      "explicacao": "Folhas caindo, vento fresco e fim do calor descrevem a chegada do outono.",
+      "origem": "lp-3254"
+    },
+    {
+      "id": "rf-ef35lp03-q26",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Rafa viu um filhote de passarinho caído perto do arbusto. O bichinho piava baixinho e ainda não sabia voar. Com muito cuidado, Rafa pegou uma escada com o pai e devolveu o filhote ao ninho. A mãe passarinho logo pousou ao lado dele.",
+      "enunciado": "Qual é a ideia principal dessa história?",
+      "alternativas": [
+        "Rafa e o pai salvaram um filhote de passarinho.",
+        "Rafa levou um passarinho para criar na gaiola.",
+        "O passarinho machucou a asa ao bater na janela."
+      ],
+      "explicacao": "Eles ajudaram o filhote indefeso a voltar em segurança para o ninho junto da mãe.",
+      "origem": "lp-3255"
+    },
+    {
+      "id": "rf-ef35lp03-q27",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Toda manhã, Dona Rosa coloca alpiste na janela e água limpa na vasilha. No começo, os bem-te-vis ficavam longe, desconfiados. Hoje eles pousam bem pertinho e cantam enquanto ela toma café. A visita das aves alegra o dia da idosa.",
+      "enunciado": "O que o texto transmite como ideia principal?",
+      "alternativas": [
+        "A amizade criada entre Dona Rosa e os passarinhos.",
+        "O trabalho de Dona Rosa limpando as janelas.",
+        "O barulho dos pássaros atrapalhando o sono dela."
+      ],
+      "explicacao": "Com paciência e alimento diário, Dona Rosa conquistou a confiança e a companhia dos pássaros.",
+      "origem": "lp-3256"
+    },
+    {
+      "id": "rf-ef35lp03-q28",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Lucas abriu o zíper da mochila e procurou em todos os bolsos. Olhou debaixo da carteira e perguntou aos colegas da fila. Sem encontrar o estojo, lembrou que tinha feito a lição na mesa da sala de casa. Suspirou aliviado ao saber onde estava.",
+      "enunciado": "Qual é o assunto principal do texto?",
+      "alternativas": [
+        "Lucas percebeu que esqueceu seu estojo em casa.",
+        "Lucas perdeu o estojo no recreio e nunca achou.",
+        "Um colega pegou o estojo de Lucas por engano."
+      ],
+      "explicacao": "Ao lembrar onde fez a lição, Lucas descobriu que havia deixado o estojo em casa.",
+      "origem": "lp-3257"
+    },
+    {
+      "id": "rf-ef35lp03-q29",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Os castores cortam galhos com seus dentes fortes e empilham tudo no rio. Eles usam lama e pedras para fechar os espaços entre os troncos. Assim constroem barreiras que formam lagos calmos. Dentro desses lagos ficam suas tocas protegidas.",
+      "enunciado": "Qual é a ideia principal desse texto informativo?",
+      "alternativas": [
+        "Como os castores constroem barreiras e abrigos nos rios.",
+        "Por que os castores gostam de nadar no mar salgado.",
+        "Como os peixes fogem dos castores durante a noite."
+      ],
+      "explicacao": "O texto explica os materiais e o motivo pelos quais os castores constroem represas.",
+      "origem": "lp-3258"
+    },
+    {
+      "id": "rf-ef35lp03-q30",
+      "tipo": "multipla",
+      "habilidade": "EF35LP03",
+      "descritor": "LP-D6",
+      "nivel": 3,
+      "texto": "Os livros usados que ficavam guardados na prateleira de Ana já tinham sido lidos várias vezes. Ela conversou com os pais e decidiu doar os exemplares para uma creche do bairro. As crianças pequenas ficaram encantadas com as figuras coloridas. Ana percebeu que compartilhar traz muita alegria.",
+      "enunciado": "Qual é a mensagem principal desse texto?",
+      "alternativas": [
+        "Doar livros leva alegria a outras crianças.",
+        "Guardar livros velhos evita que eles estraguem.",
+        "Ana precisava comprar uma estante maior."
+      ],
+      "explicacao": "Ao doar seus livros já lidos, Ana proporcionou alegria às crianças da creche e sentiu-se feliz.",
+      "origem": "lp-3274"
+    }
+  ]
+}

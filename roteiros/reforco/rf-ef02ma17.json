@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma17",
+  "materia": "matematica",
+  "titulo": "Pesado, leve e litro",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA17"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma17-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 1,
+      "enunciado": "Qual instrumento usamos para medir o peso de frutas na feira?",
+      "alternativas": [
+        "Balança",
+        "Régua",
+        "Relógio"
+      ],
+      "explicacao": "A balança serve para medir a massa ou peso.",
+      "origem": "mat-3074"
+    },
+    {
+      "id": "rf-ef02ma17-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 1,
+      "enunciado": "Um lápis mede 15 centímetros e uma borracha mede 4. Qual é mais comprido?",
+      "alternativas": [
+        "O lápis",
+        "A borracha",
+        "Têm o mesmo tamanho"
+      ],
+      "explicacao": "O lápis é mais comprido: 15 centímetros é maior que 4 centímetros.",
+      "origem": "mat-3075"
+    },
+    {
+      "id": "rf-ef02ma17-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 1,
+      "enunciado": "Qual instrumento usamos para medir o comprimento de um caderno?",
+      "alternativas": [
+        "Régua",
+        "Balança",
+        "Termômetro"
+      ],
+      "explicacao": "A régua mede comprimentos em centímetros.",
+      "origem": "mat-3073"
+    },
+    {
+      "id": "rf-ef02ma17-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Vovô encheu 6 garrafas de 1 litro com suco de caju. Quantos litros de suco ele guardou?",
+      "alternativas": [
+        "6 litros",
+        "7 litros",
+        "12 litros"
+      ],
+      "explicacao": "Seis garrafas de 1 litro formam 6 litros de suco.",
+      "origem": "mat-508"
+    },
+    {
+      "id": "rf-ef02ma17-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Bia comprou 2 pacotes de café de 500 gramas. Juntos, eles pesam quanto?",
+      "alternativas": [
+        "1 quilo",
+        "100 gramas",
+        "5 quilos"
+      ],
+      "explicacao": "500 gramas + 500 gramas = 1000 gramas, que é igual a 1 quilo.",
+      "origem": "mat-505"
+    },
+    {
+      "id": "rf-ef02ma17-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 2,
+      "enunciado": "Qual destas coisas tem menos de 1 quilo?",
+      "alternativas": [
+        "Uma maçã",
+        "Uma bicicleta",
+        "Um sofá"
+      ],
+      "explicacao": "Uma maçã pesa cerca de 150 gramas, bem menos que 1 quilo.",
+      "origem": "mat-507"
+    },
+    {
+      "id": "rf-ef02ma17-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Um balde tem 8 litros de água e outro balde tem 6 litros. Quantos litros há nos dois juntos?",
+      "alternativas": [
+        "14 litros",
+        "2 litros",
+        "12 litros"
+      ],
+      "explicacao": "Juntando os dois baldes: 8 + 6 = 14 litros de água.",
+      "origem": "mat-506"
+    },
+    {
+      "id": "rf-ef02ma17-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 2,
+      "enunciado": "Qual unidade usamos para medir coisas bem leves, como um pacote de tempero?",
+      "alternativas": [
+        "Grama (g)",
+        "Quilômetro (km)",
+        "Litro (L)"
+      ],
+      "explicacao": "Para pesos pequenos menores que 1 quilo, usamos o grama (g).",
+      "origem": "mat-501"
+    },
+    {
+      "id": "rf-ef02ma17-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Em um garrafão havia 10 litros de água. Foram bebidos 3 litros. Quantos litros sobraram?",
+      "alternativas": [
+        "7 litros",
+        "13 litros",
+        "5 litros"
+      ],
+      "explicacao": "Tirando 3 litros de 10 litros (10 − 3), sobraram 7 litros.",
+      "origem": "mat-500"
+    },
+    {
+      "id": "rf-ef02ma17-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Uma jarra cheia tem 3 litros de água. Quantos litros há em 3 jarras cheias?",
+      "alternativas": [
+        "9 litros",
+        "6 litros",
+        "12 litros"
+      ],
+      "explicacao": "Três jarras de 3 litros somam 3 + 3 + 3 = 9 litros.",
+      "origem": "mat-503"
+    },
+    {
+      "id": "rf-ef02ma17-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Lucas pesa 28 quilos e sua irmã mais nova pesa 15 quilos. Qual é o peso dos dois juntos?",
+      "alternativas": [
+        "43 quilos",
+        "33 quilos",
+        "13 quilos"
+      ],
+      "explicacao": "Somando os dois pesos: 28 + 15 = 43 quilos.",
+      "origem": "mat-502"
+    },
+    {
+      "id": "rf-ef02ma17-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Num galão havia 30 litros de água. Usaram 15 litros para lavar o quintal. Quantos litros sobraram?",
+      "alternativas": [
+        "15 litros",
+        "45 litros",
+        "10 litros"
+      ],
+      "explicacao": "Fazendo 30 − 15, sobram 15 litros de água no galão.",
+      "origem": "mat-1388"
+    },
+    {
+      "id": "rf-ef02ma17-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Uma caixa tem 6 pacotes de 2 quilos de farinha. Quantos quilos há na caixa?",
+      "alternativas": [
+        "12 quilos",
+        "8 quilos",
+        "10 quilos"
+      ],
+      "explicacao": "São 6 pacotes de 2 quilos: 2 + 2 + 2 + 2 + 2 + 2 = 12 quilos.",
+      "origem": "mat-1348"
+    },
+    {
+      "id": "rf-ef02ma17-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Vovô colheu 16 quilos de mandioca e deu 7 quilos para a vizinha. Com quantos quilos ele ficou?",
+      "alternativas": [
+        "9 quilos",
+        "8 quilos",
+        "23 quilos"
+      ],
+      "explicacao": "Tirando 7 quilos de 16 quilos (16 − 7), sobram 9 quilos.",
+      "origem": "mat-1381"
+    },
+    {
+      "id": "rf-ef02ma17-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Quantos litros de suco há em 7 caixinhas de 1 litro?",
+      "alternativas": [
+        "7 litros",
+        "5 litros",
+        "8 litros"
+      ],
+      "explicacao": "Sete caixinhas de 1 litro somam 7 litros.",
+      "origem": "mat-1382"
+    },
+    {
+      "id": "rf-ef02ma17-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 2,
+      "enunciado": "Qual destes objetos pesa menos?",
+      "alternativas": [
+        "Um botão de camisa",
+        "Uma mochila cheia",
+        "Um tijolo"
+      ],
+      "explicacao": "O botão é muito pequeno e leve, pesando apenas poucos gramas.",
+      "origem": "mat-1333"
+    },
+    {
+      "id": "rf-ef02ma17-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D6",
+      "nivel": 2,
+      "enunciado": "Qual destes objetos pesa mais que 1 quilo?",
+      "alternativas": [
+        "Uma bicicleta",
+        "Uma borracha",
+        "Um lápis"
+      ],
+      "explicacao": "A bicicleta é pesada e tem vários quilos; o lápis e a borracha pesam poucos gramas.",
+      "origem": "mat-1344"
+    },
+    {
+      "id": "rf-ef02ma17-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Uma sacola tem 3 pacotes de 3 quilos de sal. Qual é o peso total?",
+      "alternativas": [
+        "9 quilos",
+        "6 quilos",
+        "15 quilos"
+      ],
+      "explicacao": "Somando 3 + 3 + 3 quilos, temos 9 quilos de sal.",
+      "origem": "mat-1384"
+    },
+    {
+      "id": "rf-ef02ma17-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Um pacote de feijão pesa 1 quilo. Quanto pesam 4 pacotes iguais?",
+      "alternativas": [
+        "4 quilos",
+        "2 quilos",
+        "5 quilos"
+      ],
+      "explicacao": "Quatro pacotes de 1 quilo pesam 1 + 1 + 1 + 1 = 4 quilos.",
+      "origem": "mat-1335"
+    },
+    {
+      "id": "rf-ef02ma17-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 2,
+      "enunciado": "Em uma panela cabem 5 litros de sopa. Em outra cabem 3 litros. Qual é a diferença entre elas?",
+      "alternativas": [
+        "2 litros",
+        "8 litros",
+        "3 litros"
+      ],
+      "explicacao": "Fazendo 5 − 3, a diferença é de 2 litros.",
+      "origem": "mat-1345"
+    },
+    {
+      "id": "rf-ef02ma17-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Um garrafão cheio pesa 21 quilos. Quando está vazio, pesa 1 quilo. Quanto pesa só a água dentro dele?",
+      "alternativas": [
+        "20 quilos",
+        "22 quilos",
+        "19 quilos"
+      ],
+      "explicacao": "21 − 1 = 20 quilos de água.",
+      "origem": "mat-2248"
+    },
+    {
+      "id": "rf-ef02ma17-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Para encher uma piscina infantil de 90 litros, Léo usou 7 baldes de 10 litros. Quantos litros ainda faltam?",
+      "alternativas": [
+        "20 litros",
+        "10 litros",
+        "31 litros"
+      ],
+      "explicacao": "7 baldes de 10 L são 70 litros; de 70 para 90 faltam 20 litros.",
+      "origem": "mat-2228"
+    },
+    {
+      "id": "rf-ef02ma17-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Na balança, 1 caixa de maçãs e 1 pacote de 4 quilos pesam juntos 19 quilos. Quanto pesa só a caixa de maçãs?",
+      "alternativas": [
+        "15 quilos",
+        "23 quilos",
+        "14 quilos"
+      ],
+      "explicacao": "19 − 4 = 15 quilos.",
+      "origem": "mat-2229"
+    },
+    {
+      "id": "rf-ef02ma17-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Beto pesa 34 quilos. Seu irmão mais velho pesa o dobro menos 8 quilos. Quanto pesa o irmão?",
+      "alternativas": [
+        "60 quilos",
+        "68 quilos",
+        "76 quilos"
+      ],
+      "explicacao": "O dobro de 34 é 68; 68 − 8 = 60 quilos.",
+      "origem": "mat-2258"
+    },
+    {
+      "id": "rf-ef02ma17-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Em um prato da balança há 12 quilos e no outro há 5 quilos. Quantos quilos precisamos pôr no lado mais leve para equilibrar?",
+      "alternativas": [
+        "7 quilos",
+        "17 quilos",
+        "6 quilos"
+      ],
+      "explicacao": "Para 5 chegar em 12 faltam 12 − 5 = 7 quilos.",
+      "origem": "mat-2240"
+    },
+    {
+      "id": "rf-ef02ma17-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Uma mangueira solta 6 litros de água por minuto. Quantos litros ela solta em 9 minutos?",
+      "alternativas": [
+        "54 litros",
+        "48 litros",
+        "61 litros"
+      ],
+      "explicacao": "9 vezes 6 litros é igual a 54 litros.",
+      "origem": "mat-2241"
+    },
+    {
+      "id": "rf-ef02ma17-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Pedro tem um pacote de 1 quilo de açúcar e usou 350 gramas no doce. Quantos gramas sobraram?",
+      "alternativas": [
+        "650 gramas",
+        "750 gramas",
+        "540 gramas"
+      ],
+      "explicacao": "1 quilo tem 1000 gramas; 1000 − 350 = 650 gramas.",
+      "origem": "mat-2239"
+    },
+    {
+      "id": "rf-ef02ma17-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Dona Rosa comprou 3 caixas com 4 pacotes de 1 quilo de sal. Quantos quilos de sal ela comprou?",
+      "alternativas": [
+        "12 quilos",
+        "7 quilos",
+        "16 quilos"
+      ],
+      "explicacao": "3 vezes 4 pacotes = 12 pacotes de 1 quilo, que dá 12 quilos.",
+      "origem": "mat-2242"
+    },
+    {
+      "id": "rf-ef02ma17-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Um tanque tinha 65 litros de combustível. Gastaram 28 litros na viagem. Quantos litros sobraram?",
+      "alternativas": [
+        "37 litros",
+        "43 litros",
+        "47 litros"
+      ],
+      "explicacao": "65 − 28 = 37 litros.",
+      "origem": "mat-2243"
+    },
+    {
+      "id": "rf-ef02ma17-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA17",
+      "descritor": "MA-D7",
+      "nivel": 3,
+      "enunciado": "Tia Clara tem 600 gramas de chocolate e precisa de 1 quilo (1000 gramas) para os ovos de Páscoa. Quanto falta?",
+      "alternativas": [
+        "400 gramas",
+        "600 gramas",
+        "500 gramas"
+      ],
+      "explicacao": "1000 − 600 = 400 gramas.",
+      "origem": "mat-2253"
+    }
+  ]
+}

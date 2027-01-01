@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef03ma07",
+  "materia": "matematica",
+  "titulo": "Problemas de multiplicar",
+  "reforco": 3,
+  "habilidades": [
+    "EF03MA07"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef03ma07-q01",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Cada estojo tem 2 lápis. Quantos lápis há em 5 estojos?",
+      "alternativas": [
+        "10",
+        "7",
+        "12"
+      ],
+      "explicacao": "5 × 2 = 10. Há 10 lápis.",
+      "origem": "mat-286"
+    },
+    {
+      "id": "rf-ef03ma07-q02",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 1,
+      "enunciado": "Cada caixa tem 2 ursinhos. Quantos ursinhos há em 4 caixas?",
+      "alternativas": [
+        "8",
+        "9",
+        "10"
+      ],
+      "explicacao": "4 × 2 = 8. Há 8 ursinhos.",
+      "origem": "mat-284"
+    },
+    {
+      "id": "rf-ef03ma07-q03",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na sapateira há 9 pares de sapatos. Sabendo que cada par tem 2 pés, quantos sapatos há ao todo?",
+      "alternativas": [
+        "18",
+        "11",
+        "20"
+      ],
+      "explicacao": "9 × 2 = 18. Há 18 sapatos ao todo.",
+      "origem": "mat-1238"
+    },
+    {
+      "id": "rf-ef03ma07-q04",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Vovó arrumou 3 pratos com 6 rosquinhas em cada um. Quantas rosquinhas há ao todo?",
+      "alternativas": [
+        "18",
+        "9",
+        "24"
+      ],
+      "explicacao": "3 × 6 = 18. Há 18 rosquinhas ao todo.",
+      "origem": "mat-1203"
+    },
+    {
+      "id": "rf-ef03ma07-q05",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Cada pessoa tem 10 dedos nos pés. Quantos dedos nos pés têm 2 crianças juntas?",
+      "alternativas": [
+        "20",
+        "12",
+        "30"
+      ],
+      "explicacao": "2 × 10 = 20. As 2 crianças têm 20 dedos nos pés.",
+      "origem": "mat-361"
+    },
+    {
+      "id": "rf-ef03ma07-q06",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual soma de parcelas iguais corresponde à multiplicação 4 × 9?",
+      "alternativas": [
+        "9 + 9 + 9 + 9",
+        "4 + 4 + 4 + 4",
+        "9 + 9 + 9"
+      ],
+      "explicacao": "4 × 9 significa somar o número 9 quatro vezes: 9 + 9 + 9 + 9.",
+      "origem": "mat-1591"
+    },
+    {
+      "id": "rf-ef03ma07-q07",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação representa a soma 7 + 7 + 7 + 7 + 7?",
+      "alternativas": [
+        "5 × 7",
+        "7 × 7",
+        "4 × 7"
+      ],
+      "explicacao": "O número 7 aparece somado 5 vezes, o que é igual a 5 × 7.",
+      "origem": "mat-1590"
+    },
+    {
+      "id": "rf-ef03ma07-q08",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Cada joaninha tem 2 antenas. Quantas antenas têm 8 joaninhas?",
+      "alternativas": [
+        "16",
+        "10",
+        "18"
+      ],
+      "explicacao": "8 × 2 = 16. Têm 16 antenas.",
+      "origem": "mat-295"
+    },
+    {
+      "id": "rf-ef03ma07-q09",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Ana tem 3 blusas e 4 saias diferentes. De quantas maneiras ela pode combinar 1 blusa e 1 saia?",
+      "alternativas": [
+        "12",
+        "7",
+        "9"
+      ],
+      "explicacao": "Multiplicamos 3 blusas por 4 saias: 3 × 4 = 12 combinações.",
+      "origem": "mat-1593"
+    },
+    {
+      "id": "rf-ef03ma07-q10",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Para organizar 6 fileiras com 4 cadeiras em cada fileira, quantas cadeiras são precisas?",
+      "alternativas": [
+        "24",
+        "25",
+        "20"
+      ],
+      "explicacao": "6 fileiras vezes 4 cadeiras é igual a 24 cadeiras.",
+      "origem": "mat-1592"
+    },
+    {
+      "id": "rf-ef03ma07-q11",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na sorveteria há 4 sabores de sorvete e 2 tipos de casquinha. Quantas opções diferentes existem?",
+      "alternativas": [
+        "8",
+        "6",
+        "12"
+      ],
+      "explicacao": "Multiplicamos 4 sabores por 2 casquinhas: 4 × 2 = 8 opções.",
+      "origem": "mat-1594"
+    },
+    {
+      "id": "rf-ef03ma07-q12",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Uma dúzia tem 12 unidades. A cliente da feira levou duas dúzias de bananas. Quantas bananas ela levou?",
+      "alternativas": [
+        "24",
+        "20",
+        "12"
+      ],
+      "explicacao": "Duas dúzias = 12 + 12 = 24 bananas.",
+      "origem": "mat-104"
+    },
+    {
+      "id": "rf-ef03ma07-q13",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Lucas comprou 1 dúzia de ovos (R$ 12,00) e 2 maços de cheiro-verde (R$ 3,00 cada). Quanto gastou ao todo?",
+      "alternativas": [
+        "R$ 18,00",
+        "R$ 15,00",
+        "R$ 21,00"
+      ],
+      "explicacao": "12 + 3 + 3 = 18. Ele gastou R$ 18,00.",
+      "origem": "mat-106"
+    },
+    {
+      "id": "rf-ef03ma07-q14",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Bia comprou 4 pacotes com 10 adesivos em cada um e ganhou mais 6 soltos. Quantos adesivos ela tem?",
+      "alternativas": [
+        "46",
+        "40",
+        "56"
+      ],
+      "explicacao": "4 pacotes de 10 adesivos dão 40; somando os 6 soltos (40 + 6), Bia tem 46 adesivos.",
+      "origem": "mat-643"
+    },
+    {
+      "id": "rf-ef03ma07-q15",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação tem o mesmo resultado que 4 × 9?",
+      "alternativas": [
+        "6 × 6",
+        "5 × 7",
+        "4 × 8"
+      ],
+      "explicacao": "4 × 9 = 36 e 6 × 6 também é igual a 36.",
+      "origem": "mat-2429"
+    },
+    {
+      "id": "rf-ef03ma07-q16",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Qual multiplicação representa o total de quadradinhos em uma grade com 7 linhas e 12 colunas?",
+      "alternativas": [
+        "7 × 12",
+        "7 + 12",
+        "6 × 12"
+      ],
+      "explicacao": "Uma grade com 7 linhas e 12 colunas tem 7 × 12 = 84 quadradinhos.",
+      "origem": "mat-2433"
+    },
+    {
+      "id": "rf-ef03ma07-q17",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Na lanchonete há 6 sabores de vitamina e 3 tamanhos de copo. Quantas escolhas diferentes de 1 vitamina e 1 copo existem?",
+      "alternativas": [
+        "18",
+        "9",
+        "24"
+      ],
+      "explicacao": "Fazendo 6 × 3, encontramos 18 opções diferentes.",
+      "origem": "mat-2432"
+    },
+    {
+      "id": "rf-ef03ma07-q18",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Para o desfile da escola, há 4 tipos de bandeira e 5 cores de fita. Quantas combinações diferentes de 1 bandeira e 1 fita podem ser feitas?",
+      "alternativas": [
+        "20",
+        "21",
+        "25"
+      ],
+      "explicacao": "Multiplicando 4 × 5, temos 20 combinações diferentes.",
+      "origem": "mat-2430"
+    },
+    {
+      "id": "rf-ef03ma07-q19",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Caio tem 3 caixas com 10 carrinhos em cada uma e mais 5 carrinhos soltos. Quantos carrinhos ele tem?",
+      "alternativas": [
+        "35",
+        "18",
+        "45"
+      ],
+      "explicacao": "3 caixas de 10 carrinhos dão 30 carrinhos; somando os 5 soltos, temos 30 + 5 = 35.",
+      "origem": "mat-552"
+    },
+    {
+      "id": "rf-ef03ma07-q20",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 2,
+      "enunciado": "Pedro brincava com 4 carrinhos. Cada carrinho tem 4 rodas. Quantas rodas têm os 4 carrinhos?",
+      "alternativas": [
+        "16",
+        "8",
+        "20"
+      ],
+      "explicacao": "4 × 4 = 16. Os 4 carrinhos têm 16 rodas.",
+      "origem": "mat-350"
+    },
+    {
+      "id": "rf-ef03ma07-q21",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na aula de arte há 9 grupos e cada grupo recebeu 8 pincéis. Quantos pincéis foram distribuídos?",
+      "alternativas": [
+        "72",
+        "17",
+        "80"
+      ],
+      "explicacao": "9 × 8 = 72. Foram distribuídos 72 pincéis.",
+      "origem": "mat-1799"
+    },
+    {
+      "id": "rf-ef03ma07-q22",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Caio montou 8 torres usando 7 peças de encaixe em cada torre. Quantas peças ele usou?",
+      "alternativas": [
+        "56",
+        "15",
+        "63"
+      ],
+      "explicacao": "8 × 7 = 56. Caio usou 56 peças.",
+      "origem": "mat-1798"
+    },
+    {
+      "id": "rf-ef03ma07-q23",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "No torneio da escola jogaram 7 times com 5 crianças em cada time. Quantas crianças participaram?",
+      "alternativas": [
+        "35",
+        "12",
+        "40"
+      ],
+      "explicacao": "7 × 5 = 35. Participaram 35 crianças.",
+      "origem": "mat-1797"
+    },
+    {
+      "id": "rf-ef03ma07-q24",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Tia Lúcia fez 9 saquinhos surpresa com 6 balas de goma em cada um. Quantas balas ela colocou?",
+      "alternativas": [
+        "54",
+        "15",
+        "60"
+      ],
+      "explicacao": "9 × 6 = 54. Ela colocou 54 balas.",
+      "origem": "mat-1796"
+    },
+    {
+      "id": "rf-ef03ma07-q25",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A diretora entregou 6 estojos novos com 8 canetinhas em cada um. Quantas canetinhas foram entregues?",
+      "alternativas": [
+        "48",
+        "14",
+        "56"
+      ],
+      "explicacao": "6 × 8 = 48. Foram entregues 48 canetinhas.",
+      "origem": "mat-1795"
+    },
+    {
+      "id": "rf-ef03ma07-q26",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Um tabuleiro de damas tem 8 linhas com 8 quadradinhos em cada linha. Quantos quadradinhos há?",
+      "alternativas": [
+        "64",
+        "16",
+        "72"
+      ],
+      "explicacao": "8 × 8 = 64. Há 64 quadradinhos no tabuleiro.",
+      "origem": "mat-1794"
+    },
+    {
+      "id": "rf-ef03ma07-q27",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "No canteiro da escola há 7 fileiras com 9 mudas de girassol em cada fila. Quantas mudas há?",
+      "alternativas": [
+        "63",
+        "16",
+        "72"
+      ],
+      "explicacao": "7 × 9 = 63. Há 63 mudas de girassol.",
+      "origem": "mat-1793"
+    },
+    {
+      "id": "rf-ef03ma07-q28",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "Na padaria há 4 prateleiras com 9 bolinhos em cada uma. Quantos bolinhos há ao todo?",
+      "alternativas": [
+        "36",
+        "13",
+        "45"
+      ],
+      "explicacao": "4 × 9 = 36. Há 36 bolinhos ao todo.",
+      "origem": "mat-1791"
+    },
+    {
+      "id": "rf-ef03ma07-q29",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "A cozinheira comprou 8 caixinhas com 6 ovos em cada uma. Quantos ovos ela comprou?",
+      "alternativas": [
+        "48",
+        "14",
+        "54"
+      ],
+      "explicacao": "8 × 6 = 48. Ela comprou 48 ovos.",
+      "origem": "mat-1790"
+    },
+    {
+      "id": "rf-ef03ma07-q30",
+      "tipo": "multipla",
+      "habilidade": "EF03MA07",
+      "descritor": "MA-D20",
+      "nivel": 3,
+      "enunciado": "O feirante encheu 9 sacolas com 8 mexericas em cada sacola. Quantas mexericas são?",
+      "alternativas": [
+        "72",
+        "17",
+        "80"
+      ],
+      "explicacao": "9 × 8 = 72. São 72 mexericas ao todo.",
+      "origem": "mat-2619"
+    }
+  ]
+}

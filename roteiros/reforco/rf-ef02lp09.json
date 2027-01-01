@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02lp09",
+  "materia": "portugues",
+  "titulo": "Pontuação",
+  "reforco": 2,
+  "habilidades": [
+    "EF02LP09"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02lp09-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal de pontuação completa a frase: 'Como você se chama___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "Como é uma pergunta, usamos o ponto de interrogação (?).",
+      "origem": "lp-1582"
+    },
+    {
+      "id": "rf-ef02lp09-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal completa a frase: 'O cachorro dormiu no tapete___'",
+      "alternativas": [
+        ". (ponto final)",
+        "? (interrogação)",
+        "! (exclamação)"
+      ],
+      "explicacao": "Como é uma frase afirmativa simples, usamos ponto final (.).",
+      "origem": "lp-1583"
+    },
+    {
+      "id": "rf-ef02lp09-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal falta na pergunta: 'Quem deixou a porta aberta___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "A frase faz uma pergunta e precisa do ponto de interrogação (?).",
+      "origem": "lp-1594"
+    },
+    {
+      "id": "rf-ef02lp09-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal completa a frase: 'Parabéns pelo desenho lindo___'",
+      "alternativas": [
+        "! (exclamação)",
+        ". (ponto final)",
+        "? (interrogação)"
+      ],
+      "explicacao": "Ao dar parabéns com emoção, usamos o ponto de exclamação (!).",
+      "origem": "lp-1596"
+    },
+    {
+      "id": "rf-ef02lp09-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal de pontuação falta em: 'Onde está o meu lápis___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "É uma pergunta, então termina com ponto de interrogação (?).",
+      "origem": "lp-1585"
+    },
+    {
+      "id": "rf-ef02lp09-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Complete a fala de surpresa: 'Nossa, como você cresceu___'",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Frases de surpresa terminam com ponto de exclamação (!).",
+      "origem": "lp-2121"
+    },
+    {
+      "id": "rf-ef02lp09-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual frase termina corretamente com ponto final (.)?",
+      "alternativas": [
+        "A abelha pousou na flor.",
+        "Qual é o nome do seu cachorro.",
+        "Que susto enorme."
+      ],
+      "explicacao": "'A abelha pousou na flor.' é uma afirmação simples e usa ponto final (.).",
+      "origem": "lp-2120"
+    },
+    {
+      "id": "rf-ef02lp09-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Complete a frase do diário: 'Hoje eu desenhei um foguete azul___'",
+      "alternativas": [
+        ". (ponto final)",
+        "? (interrogação)",
+        "! (exclamação)"
+      ],
+      "explicacao": "Como é uma frase declarativa que conta o que aconteceu, usamos ponto final (.).",
+      "origem": "lp-2123"
+    },
+    {
+      "id": "rf-ef02lp09-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Qual sinal completa o aviso rápido: 'Cuidado com a poça de água___'",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Avisos urgentes levam ponto de exclamação (!) no final.",
+      "origem": "lp-2125"
+    },
+    {
+      "id": "rf-ef02lp09-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 1,
+      "enunciado": "Se colocarmos '?' no fim de 'O lanche está na mesa.', a frase vira:",
+      "alternativas": [
+        "uma pergunta",
+        "um grito de susto",
+        "uma ordem"
+      ],
+      "explicacao": "O ponto de interrogação (?) transforma a afirmação em uma pergunta.",
+      "origem": "lp-2124"
+    },
+    {
+      "id": "rf-ef02lp09-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual sinal combina com uma pergunta?",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto)",
+        "! (exclamação)"
+      ],
+      "explicacao": "A interrogação (?) é usada em perguntas.",
+      "origem": "lp-005"
+    },
+    {
+      "id": "rf-ef02lp09-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual frase está com a pontuação certa?",
+      "alternativas": [
+        "Onde você mora?",
+        "Onde você mora.",
+        "Onde você mora!"
+      ],
+      "explicacao": "Uma pergunta termina com ponto de interrogação.",
+      "origem": "lp-088"
+    },
+    {
+      "id": "rf-ef02lp09-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual sinal completa o grito de alegria: 'Viva, ganhei uma bicicleta nova___'?",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Usamos o ponto de exclamação (!) para mostrar alegria e entusiasmo.",
+      "origem": "lp-2521"
+    },
+    {
+      "id": "rf-ef02lp09-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Escolha a frase que faz uma pergunta:",
+      "alternativas": [
+        "Quem trouxe brigadeiro para a festa?",
+        "Quem trouxe brigadeiro para a festa!",
+        "Quem trouxe brigadeiro para a festa."
+      ],
+      "explicacao": "Perguntas terminam com ponto de interrogação (?).",
+      "origem": "lp-2522"
+    },
+    {
+      "id": "rf-ef02lp09-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual sinal completa a fala: 'Que estrela brilhante no céu___'?",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Frases que começam com 'Que' admirando algo usam '!'.",
+      "origem": "lp-2529"
+    },
+    {
+      "id": "rf-ef02lp09-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Complete a pergunta: 'Por que a galinha cacarejou tão alto___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "Frases que começam com 'Por que' perguntando algo levam '?'.",
+      "origem": "lp-2528"
+    },
+    {
+      "id": "rf-ef02lp09-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual sinal completa a frase de espanto: 'Ai, bati o joelho na cadeira___'?",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Expressões de dor ou susto usam ponto de exclamação (!).",
+      "origem": "lp-2532"
+    },
+    {
+      "id": "rf-ef02lp09-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Complete a pergunta da tia: 'Vocês já lavaram as mãos para o lanche___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "É uma pergunta feita às crianças, por isso leva '?'.",
+      "origem": "lp-2533"
+    },
+    {
+      "id": "rf-ef02lp09-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Complete a pergunta: 'Quando vamos visitar nossos primos___'",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        "! (exclamação)"
+      ],
+      "explicacao": "A palavra 'Quando' inicia uma pergunta, que pede '?'.",
+      "origem": "lp-2530"
+    },
+    {
+      "id": "rf-ef02lp09-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 2,
+      "enunciado": "Qual sinal completa o pedido de socorro: 'Socorro, meu balão voou longe___'?",
+      "alternativas": [
+        "! (exclamação)",
+        "? (interrogação)",
+        ". (ponto final)"
+      ],
+      "explicacao": "Gritos de socorro levam ponto de exclamação (!).",
+      "origem": "lp-2537"
+    },
+    {
+      "id": "rf-ef02lp09-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal usamos para mostrar espanto, alegria ou susto?",
+      "alternativas": [
+        "Ponto de exclamação (!)",
+        "Ponto final (.)",
+        "Dois-pontos (:)"
+      ],
+      "explicacao": "O ponto de exclamação (!) expressa emoção ou surpresa.",
+      "origem": "lp-3575"
+    },
+    {
+      "id": "rf-ef02lp09-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal anuncia que uma fala ou lista vai começar?",
+      "alternativas": [
+        "Dois-pontos (:)",
+        "Ponto final (.)",
+        "Ponto de exclamação (!)"
+      ],
+      "explicacao": "Os dois-pontos (:) anunciam falas, explicações ou listas.",
+      "origem": "lp-3577"
+    },
+    {
+      "id": "rf-ef02lp09-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal indica quem vai falar em um diálogo?",
+      "alternativas": [
+        "Travessão (—)",
+        "Ponto de interrogação (?)",
+        "Vírgula (,)"
+      ],
+      "explicacao": "O travessão (—) marca o início da fala de um personagem.",
+      "origem": "lp-3576"
+    },
+    {
+      "id": "rf-ef02lp09-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual frase precisa de ponto final no fim?",
+      "alternativas": [
+        "A biblioteca abre às oito horas",
+        "Qual é o seu livro favorito",
+        "Que história incrível"
+      ],
+      "explicacao": "\"A biblioteca abre às oito horas\" é uma afirmação simples.",
+      "origem": "lp-3588"
+    },
+    {
+      "id": "rf-ef02lp09-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal falta em \"Quantos anos você tem___\"?",
+      "alternativas": [
+        "? (interrogação)",
+        ". (ponto final)",
+        ": (dois-pontos)"
+      ],
+      "explicacao": "É uma pergunta, portanto falta o ponto de interrogação (?).",
+      "origem": "lp-3598"
+    },
+    {
+      "id": "rf-ef02lp09-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual frase está pontuada corretamente para uma pergunta?",
+      "alternativas": [
+        "Que horas são agora?",
+        "Que horas são agora!",
+        "Que horas são agora."
+      ],
+      "explicacao": "Como é uma pergunta, precisa do ponto de interrogação (?).",
+      "origem": "lp-3580"
+    },
+    {
+      "id": "rf-ef02lp09-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal encerra uma frase comum afirmativa?",
+      "alternativas": [
+        "Ponto final (.)",
+        "Ponto de interrogação (?)",
+        "Dois-pontos (:)"
+      ],
+      "explicacao": "Frases declarativas terminam com ponto final (.).",
+      "origem": "lp-3579"
+    },
+    {
+      "id": "rf-ef02lp09-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual sinal separa itens de uma lista, como \"maçã, uva e pera\"?",
+      "alternativas": [
+        "Vírgula (,)",
+        "Travessão (—)",
+        "Ponto final (.)"
+      ],
+      "explicacao": "A vírgula (,) separa elementos em uma enumeração.",
+      "origem": "lp-3578"
+    },
+    {
+      "id": "rf-ef02lp09-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Qual opção usa a vírgula corretamente na lista?",
+      "alternativas": [
+        "Comprei pão, queijo e leite.",
+        "Comprei pão queijo, e leite.",
+        "Comprei, pão queijo e leite."
+      ],
+      "explicacao": "A vírgula separa \"pão\" e \"queijo\" antes do \"e\".",
+      "origem": "lp-3582"
+    },
+    {
+      "id": "rf-ef02lp09-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02LP09",
+      "descritor": "LP-D14",
+      "nivel": 3,
+      "enunciado": "Na frase \"Mamãe perguntou: — Você já lanchou?\", o travessão mostra:",
+      "alternativas": [
+        "a fala da mãe",
+        "uma pergunta sem voz",
+        "o fim da história"
+      ],
+      "explicacao": "O travessão indica o começo da fala da personagem.",
+      "origem": "lp-3583"
+    }
+  ]
+}

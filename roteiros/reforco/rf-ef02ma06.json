@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma06",
+  "materia": "matematica",
+  "titulo": "Problemas de somar e tirar",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA06"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma06-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Lucas tinha 13 lápis e achou mais 6. Com quantos ficou?",
+      "alternativas": [
+        "19",
+        "20",
+        "91"
+      ],
+      "explicacao": "13 + 6 = 19. Ficou com 19 lápis.",
+      "origem": "mat-2731"
+    },
+    {
+      "id": "rf-ef02ma06-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Bia encheu 4 balões e ganhou mais 11. Com quantos ficou?",
+      "alternativas": [
+        "15",
+        "16",
+        "51"
+      ],
+      "explicacao": "4 + 11 = 15. Ficou com 15 balões.",
+      "origem": "mat-2732"
+    },
+    {
+      "id": "rf-ef02ma06-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Sofia tinha 9 livros e pegou mais 3. Com quantos ficou?",
+      "alternativas": [
+        "12",
+        "13",
+        "21"
+      ],
+      "explicacao": "9 + 3 = 12. Ficou com 12 livros.",
+      "origem": "mat-2733"
+    },
+    {
+      "id": "rf-ef02ma06-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "No aquário havia 4 peixes. Depois chegaram mais 14. Quantos peixes há agora?",
+      "alternativas": [
+        "18",
+        "19",
+        "81"
+      ],
+      "explicacao": "4 + 14 = 18. Agora há 18 peixes.",
+      "origem": "mat-2735"
+    },
+    {
+      "id": "rf-ef02ma06-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Helena comprou 14 balas e ganhou mais 3. Com quantas ficou?",
+      "alternativas": [
+        "17",
+        "18",
+        "71"
+      ],
+      "explicacao": "14 + 3 = 17. Ficou com 17 balas.",
+      "origem": "mat-2720"
+    },
+    {
+      "id": "rf-ef02ma06-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Caio fez 10 biscoitos e ganhou mais 2. Com quantos ficou?",
+      "alternativas": [
+        "12",
+        "13",
+        "21"
+      ],
+      "explicacao": "10 + 2 = 12. Ficou com 12 biscoitos.",
+      "origem": "mat-2716"
+    },
+    {
+      "id": "rf-ef02ma06-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Marina tinha 5 adesivos e recebeu mais 10. Com quantos ficou?",
+      "alternativas": [
+        "15",
+        "16",
+        "51"
+      ],
+      "explicacao": "5 + 10 = 15. Ficou com 15 adesivos.",
+      "origem": "mat-2717"
+    },
+    {
+      "id": "rf-ef02ma06-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Davi tinha 20 maçãs e comeu 11. Quantas sobraram?",
+      "alternativas": [
+        "9",
+        "11",
+        "31"
+      ],
+      "explicacao": "20 − 11 = 9. Sobraram 9 maçãs.",
+      "origem": "mat-2759"
+    },
+    {
+      "id": "rf-ef02ma06-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Ana tinha 12 maçãs e ganhou mais 7. Com quantas ficou?",
+      "alternativas": [
+        "19",
+        "20",
+        "91"
+      ],
+      "explicacao": "12 + 7 = 19. Ficou com 19 maçãs.",
+      "origem": "mat-2749"
+    },
+    {
+      "id": "rf-ef02ma06-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 1,
+      "enunciado": "Rafael tinha na caixa 13 carrinhos e guardou 7. Quantos restaram?",
+      "alternativas": [
+        "6",
+        "14",
+        "20"
+      ],
+      "explicacao": "13 − 7 = 6. Sobraram 6 carrinhos.",
+      "origem": "mat-2808"
+    },
+    {
+      "id": "rf-ef02ma06-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "No jardim voavam 9 borboletas amarelas e 9 borboletas azuis. Quantas borboletas havia?",
+      "alternativas": [
+        "18",
+        "19",
+        "81"
+      ],
+      "explicacao": "9 + 9 = 18. Havia 18 borboletas.",
+      "origem": "mat-1885"
+    },
+    {
+      "id": "rf-ef02ma06-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "A caixa tinha 14 ovos e papai usou 7 para fazer panquecas. Quantos ovos sobraram?",
+      "alternativas": [
+        "7",
+        "13",
+        "21"
+      ],
+      "explicacao": "14 − 7 = 7. Sobraram 7 ovos.",
+      "origem": "mat-1884"
+    },
+    {
+      "id": "rf-ef02ma06-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Havia 48 sonhos, fizeram mais 32 e venderam 65. Quantos sobraram?",
+      "alternativas": [
+        "15 sonhos",
+        "80 sonhos",
+        "25 sonhos"
+      ],
+      "explicacao": "48 + 32 = 80; 80 − 65 = 15.",
+      "origem": "mat-273"
+    },
+    {
+      "id": "rf-ef02ma06-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Lorena tinha 31 adesivos, ganhou 19 e colou 27 no caderno. Quantos restaram?",
+      "alternativas": [
+        "23 adesivos",
+        "50 adesivos",
+        "13 adesivos"
+      ],
+      "explicacao": "31 + 19 = 50; 50 − 27 = 23.",
+      "origem": "mat-272"
+    },
+    {
+      "id": "rf-ef02ma06-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Havia 39 flores, nasceram 21 e colheram 16 para o vaso. Quantas ficaram?",
+      "alternativas": [
+        "44 flores",
+        "60 flores",
+        "34 flores"
+      ],
+      "explicacao": "39 + 21 = 60; 60 − 16 = 44.",
+      "origem": "mat-271"
+    },
+    {
+      "id": "rf-ef02ma06-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Tinha 58 clipes, colocaram mais 22 e usaram 35. Quantos sobraram?",
+      "alternativas": [
+        "45 clipes",
+        "80 clipes",
+        "35 clipes"
+      ],
+      "explicacao": "58 + 22 = 80; 80 − 35 = 45.",
+      "origem": "mat-270"
+    },
+    {
+      "id": "rf-ef02ma06-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Fizeram 30 biscoitos de coco e 20 de chocolate; comeram 22. Quantos sobraram?",
+      "alternativas": [
+        "28 biscoitos",
+        "50 biscoitos",
+        "18 biscoitos"
+      ],
+      "explicacao": "30 + 20 = 50; 50 − 22 = 28.",
+      "origem": "mat-246"
+    },
+    {
+      "id": "rf-ef02ma06-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Havia 38 carros, entraram 16 e saíram 24. Quantos carros ficaram?",
+      "alternativas": [
+        "30 carros",
+        "54 carros",
+        "20 carros"
+      ],
+      "explicacao": "38 + 16 = 54; 54 − 24 = 30.",
+      "origem": "mat-247"
+    },
+    {
+      "id": "rf-ef02ma06-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Bia achou 23 conchas, depois 17, e deu 15 para a irmã. Com quantas ficou?",
+      "alternativas": [
+        "25 conchas",
+        "40 conchas",
+        "20 conchas"
+      ],
+      "explicacao": "23 + 17 = 40; 40 − 15 = 25.",
+      "origem": "mat-244"
+    },
+    {
+      "id": "rf-ef02ma06-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 2,
+      "enunciado": "Fizeram 65 brigadeiros e 35 beijinhos; entregaram 75 na festa. Quantos sobraram?",
+      "alternativas": [
+        "25 doces",
+        "100 doces",
+        "35 doces"
+      ],
+      "explicacao": "65 + 35 = 100; 100 − 75 = 25.",
+      "origem": "mat-275"
+    },
+    {
+      "id": "rf-ef02ma06-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Na cesta havia 87 cerejas e tia Carla usou 42 para decorar bolos. Quantas sobraram?",
+      "alternativas": [
+        "45",
+        "46",
+        "129"
+      ],
+      "explicacao": "87 − 42 = 45. Sobraram 45 cerejas.",
+      "origem": "mat-1897"
+    },
+    {
+      "id": "rf-ef02ma06-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Léo guardou 29 tampinhas azuis e 51 tampinhas verdes. Quantas tampinhas ele guardou ao todo?",
+      "alternativas": [
+        "80",
+        "70",
+        "81"
+      ],
+      "explicacao": "29 + 51 = 80. Léo guardou 80 tampinhas ao todo.",
+      "origem": "mat-687"
+    },
+    {
+      "id": "rf-ef02ma06-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Havia 75 bananas na cesta da cozinha. Durante a semana comeram 28 bananas. Quantas bananas restaram?",
+      "alternativas": [
+        "47",
+        "53",
+        "103"
+      ],
+      "explicacao": "75 − 28 = 47. Restaram 47 bananas.",
+      "origem": "mat-684"
+    },
+    {
+      "id": "rf-ef02ma06-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "No estacionamento havia 39 carros e chegaram mais 42 carros. Quantos carros estão estacionados agora?",
+      "alternativas": [
+        "81",
+        "71",
+        "82"
+      ],
+      "explicacao": "39 + 42 = 81. Estão 81 carros estacionados agora.",
+      "origem": "mat-685"
+    },
+    {
+      "id": "rf-ef02ma06-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Júlia tinha 67 balas no pote e deu 19 balas para os colegas. Com quantas balas Júlia ficou?",
+      "alternativas": [
+        "48",
+        "52",
+        "86"
+      ],
+      "explicacao": "67 − 19 = 48. Júlia ficou com 48 balas.",
+      "origem": "mat-682"
+    },
+    {
+      "id": "rf-ef02ma06-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "No jogo, a equipe azul fez 46 pontos e a equipe verde também fez 46 pontos. Quantos pontos fizeram juntas?",
+      "alternativas": [
+        "92",
+        "82",
+        "93"
+      ],
+      "explicacao": "46 + 46 = 92. As duas equipes fizeram 92 pontos juntas.",
+      "origem": "mat-683"
+    },
+    {
+      "id": "rf-ef02ma06-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Davi tinha 90 blocos de montar e usou 45 para fazer um castelo. Quantos blocos ficaram na caixa?",
+      "alternativas": [
+        "45",
+        "55",
+        "135"
+      ],
+      "explicacao": "90 − 45 = 45. Ficaram 45 blocos na caixa.",
+      "origem": "mat-680"
+    },
+    {
+      "id": "rf-ef02ma06-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "No lago havia 53 peixes dourados e foram colocados mais 27 peixes. Quantos peixes há no lago agora?",
+      "alternativas": [
+        "80",
+        "70",
+        "81"
+      ],
+      "explicacao": "53 + 27 = 80. Há 80 peixes no lago agora.",
+      "origem": "mat-681"
+    },
+    {
+      "id": "rf-ef02ma06-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "O feirante levou 79 maçãs e vendeu 47 pela manhã. Quantas maçãs ainda ficaram na banca?",
+      "alternativas": [
+        "32",
+        "33",
+        "126"
+      ],
+      "explicacao": "79 − 47 = 32. Ficaram 32 maçãs na banca.",
+      "origem": "mat-1908"
+    },
+    {
+      "id": "rf-ef02ma06-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA06",
+      "descritor": "MA-D19",
+      "nivel": 3,
+      "enunciado": "Na sala do 2º ano há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?",
+      "alternativas": [
+        "89",
+        "90",
+        "98"
+      ],
+      "explicacao": "51 + 38 = 89. Há 89 lápis no total.",
+      "origem": "mat-1909"
+    }
+  ]
+}

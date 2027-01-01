@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma04",
+  "materia": "matematica",
+  "titulo": "Montar e desmontar números",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA04"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma04-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Quanto é 2 dezenas e 4 unidades?",
+      "alternativas": [
+        "24",
+        "42",
+        "25"
+      ],
+      "explicacao": "2 dezenas (20) mais 4 unidades formam 24.",
+      "origem": "mat-2965"
+    },
+    {
+      "id": "rf-ef02ma04-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Como podemos decompor o número 95?",
+      "alternativas": [
+        "90 + 5",
+        "50 + 9",
+        "9 + 5"
+      ],
+      "explicacao": "O número 95 tem 9 dezenas (90) e 5 unidades (5).",
+      "origem": "mat-2998"
+    },
+    {
+      "id": "rf-ef02ma04-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Quanto é 3 dezenas e 7 unidades?",
+      "alternativas": [
+        "37",
+        "73",
+        "38"
+      ],
+      "explicacao": "3 dezenas (30) mais 7 unidades formam 37.",
+      "origem": "mat-2972"
+    },
+    {
+      "id": "rf-ef02ma04-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Quanto é 5 dezenas e 9 unidades?",
+      "alternativas": [
+        "59",
+        "95",
+        "60"
+      ],
+      "explicacao": "5 dezenas (50) mais 9 unidades formam 59.",
+      "origem": "mat-2983"
+    },
+    {
+      "id": "rf-ef02ma04-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Como podemos decompor o número 63?",
+      "alternativas": [
+        "60 + 3",
+        "30 + 6",
+        "6 + 3"
+      ],
+      "explicacao": "O número 63 tem 6 dezenas (60) e 3 unidades (3).",
+      "origem": "mat-2994"
+    },
+    {
+      "id": "rf-ef02ma04-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 1,
+      "enunciado": "Como podemos decompor o número 39?",
+      "alternativas": [
+        "30 + 9",
+        "90 + 3",
+        "3 + 9"
+      ],
+      "explicacao": "O número 39 tem 3 dezenas (30) e 9 unidades (9).",
+      "origem": "mat-2989"
+    },
+    {
+      "id": "rf-ef02ma04-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "No número 47, qual é o valor do algarismo 4?",
+      "alternativas": [
+        "40",
+        "41",
+        "50"
+      ],
+      "explicacao": "O 4 está na casa das dezenas, então vale 40.",
+      "origem": "mat-1968"
+    },
+    {
+      "id": "rf-ef02ma04-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Como decompomos o número 36 em dezenas e unidades?",
+      "alternativas": [
+        "3 dezenas e 6 unidades",
+        "6 dezenas e 3 unidades",
+        "3 dezenas e 3 unidades"
+      ],
+      "explicacao": "36 tem 3 dezenas e 6 unidades.",
+      "origem": "mat-1966"
+    },
+    {
+      "id": "rf-ef02ma04-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Saquinhos com 10 sementes cada: 8 saquinhos de 10 e 9 sementes soltas. Quantas há ao todo?",
+      "alternativas": [
+        "89 sementes",
+        "17 sementes",
+        "98 sementes"
+      ],
+      "explicacao": "80 + 9 = 89 sementes.",
+      "origem": "mat-181"
+    },
+    {
+      "id": "rf-ef02ma04-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Quantas unidades valem 6 dezenas?",
+      "alternativas": [
+        "60 unidades",
+        "6 unidades",
+        "16 unidades"
+      ],
+      "explicacao": "Se 1 dezena tem 10 unidades, 6 dezenas valem 60 unidades.",
+      "origem": "mat-1506"
+    },
+    {
+      "id": "rf-ef02ma04-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Qual número é formado por 2 dezenas e 3 unidades?",
+      "alternativas": [
+        "23",
+        "32",
+        "20"
+      ],
+      "explicacao": "2 dezenas (20) e 3 unidades formam 23.",
+      "origem": "mat-1507"
+    },
+    {
+      "id": "rf-ef02ma04-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Qual soma representa o número 87?",
+      "alternativas": [
+        "80 + 7",
+        "70 + 8",
+        "8 + 7"
+      ],
+      "explicacao": "O número 87 é formado por 80 + 7.",
+      "origem": "mat-1505"
+    },
+    {
+      "id": "rf-ef02ma04-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Qual número tem 1 dezena e 4 unidades?",
+      "alternativas": [
+        "14",
+        "24",
+        "10"
+      ],
+      "explicacao": "1 dezena (10) e 4 unidades formam 14.",
+      "origem": "mat-1519"
+    },
+    {
+      "id": "rf-ef02ma04-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Quantas dezenas inteiras há no número 80?",
+      "alternativas": [
+        "8 dezenas",
+        "80 dezenas",
+        "18 dezenas"
+      ],
+      "explicacao": "Como 1 dezena vale 10, em 80 há 8 dezenas.",
+      "origem": "mat-1502"
+    },
+    {
+      "id": "rf-ef02ma04-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Se tirarmos 3 dezenas do número 78, qual número sobra?",
+      "alternativas": [
+        "48",
+        "49",
+        "38"
+      ],
+      "explicacao": "78 menos 30 (3 dezenas) é igual a 48.",
+      "origem": "mat-1518"
+    },
+    {
+      "id": "rf-ef02ma04-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Quanto é 40 + 9?",
+      "alternativas": [
+        "49",
+        "59",
+        "40"
+      ],
+      "explicacao": "40 mais 9 é igual a 49.",
+      "origem": "mat-1501"
+    },
+    {
+      "id": "rf-ef02ma04-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Se juntarmos 4 dezenas com 2 dezenas, qual número formamos?",
+      "alternativas": [
+        "60",
+        "42",
+        "50"
+      ],
+      "explicacao": "4 dezenas mais 2 dezenas dão 6 dezenas, que é 60.",
+      "origem": "mat-1510"
+    },
+    {
+      "id": "rf-ef02ma04-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Luana juntou 60 palitos em amarrados de 10. Quantos amarrados de 10 ela fez?",
+      "alternativas": [
+        "6 amarrados",
+        "60 amarrados",
+        "16 amarrados"
+      ],
+      "explicacao": "Em 60 palitos cabem 6 grupos de 10 palitos.",
+      "origem": "mat-1513"
+    },
+    {
+      "id": "rf-ef02ma04-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "No número 49, qual algarismo ocupa a casa das unidades?",
+      "alternativas": [
+        "9",
+        "4",
+        "8"
+      ],
+      "explicacao": "Em 49, o 4 fica na dezena e o 9 fica na unidade.",
+      "origem": "mat-1508"
+    },
+    {
+      "id": "rf-ef02ma04-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 2,
+      "enunciado": "Qual número é igual a 70 + 3?",
+      "alternativas": [
+        "73",
+        "37",
+        "70"
+      ],
+      "explicacao": "70 mais 3 forma o número 73.",
+      "origem": "mat-1509"
+    },
+    {
+      "id": "rf-ef02ma04-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Na feira havia 6 caixas com 10 laranjas e 14 laranjas soltas. Quantas laranjas havia ao todo?",
+      "alternativas": [
+        "74",
+        "64",
+        "85"
+      ],
+      "explicacao": "6 caixas de 10 dão 60; somando 14 soltas, temos 74 laranjas.",
+      "origem": "mat-1980"
+    },
+    {
+      "id": "rf-ef02ma04-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Quanto falta para 60 + ___ ser igual a 75?",
+      "alternativas": [
+        "15",
+        "5",
+        "16"
+      ],
+      "explicacao": "De 60 para 75 faltam 15 unidades.",
+      "origem": "mat-1995"
+    },
+    {
+      "id": "rf-ef02ma04-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Na biblioteca chegaram 4 caixas com 10 livros e 3 caixas com 10 livros. Quantos livros chegaram ao todo?",
+      "alternativas": [
+        "70",
+        "43",
+        "60"
+      ],
+      "explicacao": "4 dezenas + 3 dezenas = 7 dezenas, que são 70 livros.",
+      "origem": "mat-1994"
+    },
+    {
+      "id": "rf-ef02ma04-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Qual número tem 2 dezenas a mais que 67?",
+      "alternativas": [
+        "87",
+        "69",
+        "47"
+      ],
+      "explicacao": "67 + 20 = 87.",
+      "origem": "mat-1987"
+    },
+    {
+      "id": "rf-ef02ma04-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Se trocarmos de lugar os algarismos do número 69, quanto o novo número aumenta?",
+      "alternativas": [
+        "27",
+        "30",
+        "17"
+      ],
+      "explicacao": "Trocando 69 vira 96; de 69 para 96 aumenta 27.",
+      "origem": "mat-1997"
+    },
+    {
+      "id": "rf-ef02ma04-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Qual número está entre 70 e 80 e tem 6 unidades?",
+      "alternativas": [
+        "76",
+        "67",
+        "86"
+      ],
+      "explicacao": "7 dezenas e 6 unidades formam 76.",
+      "origem": "mat-1996"
+    },
+    {
+      "id": "rf-ef02ma04-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "A professora tem 5 pacotes com 10 lápis e ganhou mais 2 pacotes de 10 e 3 lápis soltos. Quantos lápis tem agora?",
+      "alternativas": [
+        "73",
+        "53",
+        "84"
+      ],
+      "explicacao": "5 pacotes + 2 pacotes = 7 pacotes (70), mais 3 soltos = 73.",
+      "origem": "mat-1985"
+    },
+    {
+      "id": "rf-ef02ma04-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Se somarmos 4 dezenas ao número 51, qual número obtemos?",
+      "alternativas": [
+        "91",
+        "55",
+        "81"
+      ],
+      "explicacao": "51 + 40 = 91.",
+      "origem": "mat-1990"
+    },
+    {
+      "id": "rf-ef02ma04-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Em uma caixa há 93 botões. Se guardarmos em saquinhos de 10, quantos botões ficarão soltos?",
+      "alternativas": [
+        "3",
+        "9",
+        "13"
+      ],
+      "explicacao": "93 tem 9 grupos de 10 (90) e sobram 3 unidades soltas.",
+      "origem": "mat-1988"
+    },
+    {
+      "id": "rf-ef02ma04-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA04",
+      "descritor": "MA-D15",
+      "nivel": 3,
+      "enunciado": "Bia tinha 82 palitos e usou 2 dezenas para fazer um trabalho. Quantos palitos sobraram?",
+      "alternativas": [
+        "62",
+        "80",
+        "72"
+      ],
+      "explicacao": "82 − 20 = 62 palitos.",
+      "origem": "mat-1992"
+    }
+  ]
+}

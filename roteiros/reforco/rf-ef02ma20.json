@@ -1,0 +1,462 @@
+{
+  "id": "rf-ef02ma20",
+  "materia": "matematica",
+  "titulo": "Moedas e cédulas",
+  "reforco": 2,
+  "habilidades": [
+    "EF02MA20"
+  ],
+  "revisada": false,
+  "questoes": [
+    {
+      "id": "rf-ef02ma20-q01",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Duas notas de 2 reais formam quantos reais?",
+      "alternativas": [
+        "4 reais",
+        "2 reais",
+        "6 reais"
+      ],
+      "explicacao": "2 + 2 = 4 reais.",
+      "origem": "mat-3038"
+    },
+    {
+      "id": "rf-ef02ma20-q02",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Uma nota de 5 reais mais uma nota de 2 reais dá quanto?",
+      "alternativas": [
+        "7 reais",
+        "6 reais",
+        "10 reais"
+      ],
+      "explicacao": "5 + 2 = 7 reais.",
+      "origem": "mat-3039"
+    },
+    {
+      "id": "rf-ef02ma20-q03",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Um picolé custa 4 reais. Quanto custam 2 picolés iguais?",
+      "alternativas": [
+        "8 reais",
+        "6 reais",
+        "10 reais"
+      ],
+      "explicacao": "4 + 4 = 8 reais.",
+      "origem": "mat-3049"
+    },
+    {
+      "id": "rf-ef02ma20-q04",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Quantas notas de 2 reais precisamos para juntar 10 reais?",
+      "alternativas": [
+        "5 notas",
+        "4 notas",
+        "8 notas"
+      ],
+      "explicacao": "Cinco notas de 2 reais somam 10 reais: a resposta é 5 notas.",
+      "origem": "mat-3048"
+    },
+    {
+      "id": "rf-ef02ma20-q05",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Quanto falta para 7 reais chegarem a 10 reais?",
+      "alternativas": [
+        "3 reais",
+        "2 reais",
+        "5 reais"
+      ],
+      "explicacao": "10 − 7 = 3 reais.",
+      "origem": "mat-3044"
+    },
+    {
+      "id": "rf-ef02ma20-q06",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Quantas moedas de 1 real formam 5 reais?",
+      "alternativas": [
+        "5 moedas",
+        "4 moedas",
+        "10 moedas"
+      ],
+      "explicacao": "Cinco moedas de 1 real somam 5 reais.",
+      "origem": "mat-3037"
+    },
+    {
+      "id": "rf-ef02ma20-q07",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Qual nota tem maior valor: 2 reais, 5 reais ou 10 reais?",
+      "alternativas": [
+        "10 reais",
+        "5 reais",
+        "2 reais"
+      ],
+      "explicacao": "Entre 2, 5 e 10, a nota de 10 reais vale mais.",
+      "origem": "mat-3047"
+    },
+    {
+      "id": "rf-ef02ma20-q08",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Qual destas quantias é menor: 5 reais, 8 reais ou 12 reais?",
+      "alternativas": [
+        "5 reais",
+        "8 reais",
+        "12 reais"
+      ],
+      "explicacao": "Entre 5, 8 e 12, o menor valor é 5 reais.",
+      "origem": "mat-3061"
+    },
+    {
+      "id": "rf-ef02ma20-q09",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 1,
+      "enunciado": "Bia juntou 3 notas de 5 reais. Quantos reais ela tem?",
+      "alternativas": [
+        "15 reais",
+        "10 reais",
+        "20 reais"
+      ],
+      "explicacao": "5 + 5 + 5 = 15 reais.",
+      "origem": "mat-3059"
+    },
+    {
+      "id": "rf-ef02ma20-q10",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 1,
+      "enunciado": "Uma borracha custa 2 reais e um apontador custa 3 reais. Qual o total?",
+      "alternativas": [
+        "5 reais",
+        "4 reais",
+        "7 reais"
+      ],
+      "explicacao": "2 + 3 = 5 reais.",
+      "origem": "mat-3053"
+    },
+    {
+      "id": "rf-ef02ma20-q11",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Davi tinha R$ 50,00, gastou R$ 18,00 no almoço e R$ 12,00 no lanche. Quanto sobrou?",
+      "alternativas": [
+        "R$ 20,00",
+        "R$ 30,00",
+        "R$ 15,00"
+      ],
+      "explicacao": "Gastou 18 + 12 = 30; sobrou 50 − 30 = 20.",
+      "origem": "mat-252"
+    },
+    {
+      "id": "rf-ef02ma20-q12",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Qual valor é o MENOR: R$ 47,00, R$ 39,00 ou R$ 51,00?",
+      "alternativas": [
+        "R$ 39,00",
+        "R$ 47,00",
+        "R$ 51,00"
+      ],
+      "explicacao": "39 < 47 < 51.",
+      "origem": "mat-187"
+    },
+    {
+      "id": "rf-ef02ma20-q13",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Pacote de sal (R$ 3,00), garrafa de óleo (R$ 8,00) e pacote de arroz (R$ 24,00). Qual é a ordem do mais barato para o mais caro?",
+      "alternativas": [
+        "R$ 3,00, R$ 8,00 e R$ 24,00",
+        "R$ 8,00, R$ 3,00 e R$ 24,00",
+        "R$ 24,00, R$ 8,00 e R$ 3,00"
+      ],
+      "explicacao": "Do mais barato para o mais caro: R$ 3,00, R$ 8,00 e R$ 24,00.",
+      "origem": "mat-114"
+    },
+    {
+      "id": "rf-ef02ma20-q14",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na padaria, o pão doce custa 3 reais e o achocolatado custa 4 reais. Bia comprou 2 pães doces e 2 achocolatados. Quanto ela gastou?",
+      "alternativas": [
+        "14 reais",
+        "7 reais",
+        "11 reais"
+      ],
+      "explicacao": "2 pães doces (6 reais) + 2 achocolatados (8 reais) = 14 reais.",
+      "origem": "mat-812"
+    },
+    {
+      "id": "rf-ef02ma20-q15",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na barraca, o ingresso da cama elástica custa 6 reais e o da pescaria custa 4 reais. Caio foi 2 vezes na cama elástica e 1 vez na pescaria. Quanto gastou?",
+      "alternativas": [
+        "16 reais",
+        "10 reais",
+        "14 reais"
+      ],
+      "explicacao": "2 vezes na cama elástica (12 reais) + 1 vez na pescaria (4 reais) = 16 reais.",
+      "origem": "mat-816"
+    },
+    {
+      "id": "rf-ef02ma20-q16",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Lia tem 4 moedas de 50 centavos no bolso. Quantos reais ela tem?",
+      "alternativas": [
+        "2 reais",
+        "4 reais",
+        "5 reais"
+      ],
+      "explicacao": "Duas moedas de 50 centavos formam 1 real. Então 4 moedas formam 2 reais.",
+      "origem": "mat-2582"
+    },
+    {
+      "id": "rf-ef02ma20-q17",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na feira, a bandeja de morango custa 7 reais e o cacho de banana custa 4 reais. Mamãe comprou 2 bandejas de morango e 1 cacho de banana. Quanto gastou?",
+      "alternativas": [
+        "18 reais",
+        "11 reais",
+        "15 reais"
+      ],
+      "explicacao": "2 bandejas de morango (14 reais) + 1 cacho de banana (4 reais) = 18 reais.",
+      "origem": "mat-815"
+    },
+    {
+      "id": "rf-ef02ma20-q18",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Na sorveteria, o picolé de fruta custa 3 reais e o picolé de chocolate custa 5 reais. Tiago comprou 3 picolés de fruta e 1 de chocolate. Quanto pagou?",
+      "alternativas": [
+        "14 reais",
+        "8 reais",
+        "18 reais"
+      ],
+      "explicacao": "3 picolés de fruta (9 reais) + 1 de chocolate (5 reais) = 14 reais.",
+      "origem": "mat-814"
+    },
+    {
+      "id": "rf-ef02ma20-q19",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 2,
+      "enunciado": "Nina juntou 7 notas de 2 reais no cofre. Quantos reais ela juntou ao todo?",
+      "alternativas": [
+        "14",
+        "9",
+        "16"
+      ],
+      "explicacao": "7 × 2 = 14. Nina juntou 14 reais ao todo.",
+      "origem": "mat-1686"
+    },
+    {
+      "id": "rf-ef02ma20-q20",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 2,
+      "enunciado": "Gabriel tinha R$ 45,00, ganhou R$ 35,00 e comprou um jogo de R$ 50,00. Quanto sobrou?",
+      "alternativas": [
+        "R$ 30,00",
+        "R$ 80,00",
+        "R$ 20,00"
+      ],
+      "explicacao": "45 + 35 = 80; 80 − 50 = 30.",
+      "origem": "mat-260"
+    },
+    {
+      "id": "rf-ef02ma20-q21",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Vovô tinha 70 reais e deu 40 reais para os netos comprarem lanche. Com quantos reais vovô ficou?",
+      "alternativas": [
+        "30",
+        "31",
+        "110"
+      ],
+      "explicacao": "70 − 40 = 30. Vovô ficou com 30 reais.",
+      "origem": "mat-617"
+    },
+    {
+      "id": "rf-ef02ma20-q22",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Uma camiseta custa 29 reais e um boné custa 11 reais. Quanto custam as duas peças juntas?",
+      "alternativas": [
+        "40",
+        "30",
+        "41"
+      ],
+      "explicacao": "29 + 11 = 40. As duas peças juntas custam 40 reais.",
+      "origem": "mat-616"
+    },
+    {
+      "id": "rf-ef02ma20-q23",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 3,
+      "enunciado": "Rafael juntou 9 moedas de 5 reais no cofrinho. Quantos reais ele juntou ao todo?",
+      "alternativas": [
+        "45",
+        "14",
+        "50"
+      ],
+      "explicacao": "9 × 5 = 45. Ele juntou 45 reais ao todo.",
+      "origem": "mat-1792"
+    },
+    {
+      "id": "rf-ef02ma20-q24",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 3,
+      "enunciado": "Caio tem 1 nota de 50 reais, 1 nota de 20 reais e 3 notas de 5 reais. Quanto ele tem?",
+      "alternativas": [
+        "85 reais",
+        "75 reais",
+        "90 reais"
+      ],
+      "explicacao": "50 + 20 = 70 reais, mais 3 notas de 5 reais (15 reais), totalizando 85 reais.",
+      "origem": "mat-2600"
+    },
+    {
+      "id": "rf-ef02ma20-q25",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Na barraca, o suco custa 6 reais e o pastel custa 8 reais. Quanto custam 2 sucos e 2 pastéis?",
+      "alternativas": [
+        "28 reais",
+        "22 reais",
+        "30 reais"
+      ],
+      "explicacao": "Dois sucos custam 12 reais e dois pastéis custam 16 reais. Juntos custam 28 reais.",
+      "origem": "mat-2601"
+    },
+    {
+      "id": "rf-ef02ma20-q26",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 3,
+      "enunciado": "Quantas notas de 5 reais podemos trocar por uma nota de 100 reais?",
+      "alternativas": [
+        "20 notas",
+        "10 notas",
+        "15 notas"
+      ],
+      "explicacao": "Como 2 notas de 5 formam 10 reais, para formar 100 reais precisamos de 20 notas de 5.",
+      "origem": "mat-2603"
+    },
+    {
+      "id": "rf-ef02ma20-q27",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Na papelaria, o caderno custa 14 reais e a agenda custa 22 reais. Quanto custam 2 cadernos e 1 agenda?",
+      "alternativas": [
+        "50 reais",
+        "36 reais",
+        "58 reais"
+      ],
+      "explicacao": "Dois cadernos custam 28 reais. Somando 22 reais da agenda, o total é 50 reais.",
+      "origem": "mat-2607"
+    },
+    {
+      "id": "rf-ef02ma20-q28",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D23",
+      "nivel": 3,
+      "enunciado": "Tia Clara tem uma nota de 100 reais e quer comprar um vestido de 68 reais e um cinto de 25 reais. O dinheiro dá?",
+      "alternativas": [
+        "Sim, e sobram 7 reais.",
+        "Não, faltam 7 reais.",
+        "Sim, e sobram 17 reais."
+      ],
+      "explicacao": "68 + 25 = 93 reais. Como 93 é menor que 100, o dinheiro dá e sobram 7 reais.",
+      "origem": "mat-2608"
+    },
+    {
+      "id": "rf-ef02ma20-q29",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 3,
+      "enunciado": "Tio Marcos guardou 4 cédulas de 20 reais na carteira. Quantos reais ele guardou?",
+      "alternativas": [
+        "80",
+        "24",
+        "84"
+      ],
+      "explicacao": "20 × 4 = 80. Ele guardou 80 reais.",
+      "origem": "mat-1246"
+    },
+    {
+      "id": "rf-ef02ma20-q30",
+      "tipo": "multipla",
+      "habilidade": "EF02MA20",
+      "descritor": "MA-D10",
+      "nivel": 3,
+      "enunciado": "Júlia guardou 5 moedas de 1 real em cada um dos 6 cofrinhos. Quantos reais ela guardou?",
+      "alternativas": [
+        "30",
+        "11",
+        "36"
+      ],
+      "explicacao": "5 × 6 = 30. Ela guardou 30 reais.",
+      "origem": "mat-360"
+    }
+  ]
+}
