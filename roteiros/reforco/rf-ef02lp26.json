@@ -22,7 +22,11 @@
         "Uma goiaba doce."
       ],
       "explicacao": "O texto conta que Chico pegou uma manga bem madura.",
-      "origem": "lp-1346"
+      "origem": "lp-1346",
+      "porque": [
+        "Banana não aparece nessa história; releia o final da segunda frase para ver a fruta.",
+        "Goiaba não é citada no texto; confira qual fruta madura Chico pegou no galho."
+      ]
     },
     {
       "id": "rf-ef02lp26-q02",
@@ -38,7 +42,11 @@
         "Um prato de leite."
       ],
       "explicacao": "O segundo verso diz que a lua parece um pedaço de queijo.",
-      "origem": "lp-1350"
+      "origem": "lp-1350",
+      "porque": [
+        "Bola de prata não aparece no poema; releia o segundo verso após 'Parece'.",
+        "O poema não cita prato de leite; confira o alimento amarelo mencionado no final."
+      ]
     },
     {
       "id": "rf-ef02lp26-q03",
@@ -54,7 +62,11 @@
         "Estava muito frio."
       ],
       "explicacao": "O sol brilhando forte indica que o dia estava quente.",
-      "origem": "lp-1366"
+      "origem": "lp-1366",
+      "porque": [
+        "Abrir a janela é uma ação que pode acontecer em qualquer clima; veja o que ela viu.",
+        "Sol brilhando forte contradiz a ideia de frio; procure a pista de calor."
+      ]
     },
     {
       "id": "rf-ef02lp26-q04",
@@ -70,7 +82,11 @@
         "Quando anoitece."
       ],
       "explicacao": "O texto conta que ele entra na casinha quando chove.",
-      "origem": "lp-1357"
+      "origem": "lp-1357",
+      "porque": [
+        "O texto não fala em sol; releia o trecho antes de 'ele entra lá dentro'.",
+        "Anoitecer não é citado na história; confira a mudança de tempo escrita na frase."
+      ]
     },
     {
       "id": "rf-ef02lp26-q05",
@@ -86,7 +102,11 @@
         "Era azulada."
       ],
       "explicacao": "O texto conta logo no início que Cauã ganhou uma pipa amarela.",
-      "origem": "lp-1337"
+      "origem": "lp-1337",
+      "porque": [
+        "Vermelha não aparece no texto; confira a cor escrita logo após 'pipa'.",
+        "Azulada não foi mencionada na frase; releia a cor da pipa que o avô deu."
+      ]
     },
     {
       "id": "rf-ef02lp26-q06",
@@ -102,7 +122,11 @@
         "Por cima das plantas."
       ],
       "explicacao": "O texto diz que ele gosta de passar por dentro do castelo.",
-      "origem": "lp-1348"
+      "origem": "lp-1348",
+      "porque": [
+        "Pedras não aparecem na frase; confira o caminho exato escrito após 'por dentro'.",
+        "Plantas não são citadas; releia o lugar por onde o peixinho gosta de passar."
+      ]
     },
     {
       "id": "rf-ef02lp26-q07",
@@ -118,7 +142,11 @@
         "Suco de morango."
       ],
       "explicacao": "A primeira frase diz que Alice tomou sopa de legumes.",
-      "origem": "lp-1356"
+      "origem": "lp-1356",
+      "porque": [
+        "Feijão não aparece no texto; releia o prato escrito na primeira frase.",
+        "O texto fala em colher pequena e outro alimento, não em suco de morango."
+      ]
     },
     {
       "id": "rf-ef02lp26-q08",
@@ -134,7 +162,11 @@
         "Abriu a jaula."
       ],
       "explicacao": "O texto conta que o rato roeu a rede com seus dentes.",
-      "origem": "lp-1355"
+      "origem": "lp-1355",
+      "porque": [
+        "O rato não cortou corda com ferramenta; releia a ação escrita logo após 'rato'.",
+        "Jaula não aparece nessa fábula; confira o que prendeu o leão e como saiu."
+      ]
     },
     {
       "id": "rf-ef02lp26-q09",
@@ -150,7 +182,11 @@
         "No telhado."
       ],
       "explicacao": "O primeiro verso diz que o sapinho está na lagoa.",
-      "origem": "lp-1365"
+      "origem": "lp-1365",
+      "porque": [
+        "Jardim não aparece no poema; releia o lugar citado logo no primeiro verso.",
+        "Telhado não é mencionado; confira onde o sapinho canta alegre sem parar."
+      ]
     },
     {
       "id": "rf-ef02lp26-q10",
@@ -166,7 +202,11 @@
         "Porque viu um gato passar."
       ],
       "explicacao": "O texto explica que Rex ouviu o barulho do portão abrindo.",
-      "origem": "lp-1379"
+      "origem": "lp-1379",
+      "porque": [
+        "O texto não fala em passeio na rua; leia o som que fez Rex correr.",
+        "Nenhum gato é citado na frase; observe o motivo escrito antes de 'correu'."
+      ]
     },
     {
       "id": "rf-ef02lp26-q11",
@@ -182,7 +222,11 @@
         "Bravo com os peixinhos."
       ],
       "explicacao": "Ele nadava sozinho porque os outros riam dele.",
-      "origem": "lp-2998"
+      "origem": "lp-2998",
+      "porque": [
+        "Ele nadava sozinho e os outros riam dele, o oposto de ter muitos amigos.",
+        "Peixinhos não aparecem na história; foque em como se sente quem fica sozinho."
+      ]
     },
     {
       "id": "rf-ef02lp26-q12",
@@ -198,7 +242,11 @@
         "Mostrar o tempo de chuva."
       ],
       "explicacao": "O poema diz que o relógio avisa quando é hora de acordar e estudar.",
-      "origem": "lp-2999"
+      "origem": "lp-2999",
+      "porque": [
+        "O poema cita 'tique-taque', não música para dançar; releia o segundo verso.",
+        "Chuva não é citada no poema; confira os dois horários que o relógio avisa."
+      ]
     },
     {
       "id": "rf-ef02lp26-q13",
@@ -214,7 +262,11 @@
         "Ele saiu para brincar fora."
       ],
       "explicacao": "Vestir casaco de lã e luvas indica que estava frio.",
-      "origem": "lp-2989"
+      "origem": "lp-2989",
+      "porque": [
+        "O texto diz que ele fechou a janela, não a porta; veja as roupas vestidas.",
+        "Não há brincadeira fora; observe os itens de proteção contra o frio."
+      ]
     },
     {
       "id": "rf-ef02lp26-q14",
@@ -230,7 +282,11 @@
         "Um suco gelado de uva."
       ],
       "explicacao": "Misturar farinha, ovos e leite e levar ao forno mostra que ela fazia um bolo.",
-      "origem": "lp-2990"
+      "origem": "lp-2990",
+      "porque": [
+        "Frutas não aparecem na receita e salada não vai ao forno quente.",
+        "Farinha, ovos, leite e forno quente não combinam com preparo de suco."
+      ]
     },
     {
       "id": "rf-ef02lp26-q15",
@@ -246,7 +302,11 @@
         "Porque estava com sono."
       ],
       "explicacao": "O prato vazio e a dona abrindo a ração mostram que Mingau tinha fome.",
-      "origem": "lp-2991"
+      "origem": "lp-2991",
+      "porque": [
+        "A dona abriu o pacote de ração, não preparou banho; note o prato vazio.",
+        "Ele não fechou os olhos nem deitou; miar perto do prato vazio pede comida."
+      ]
     },
     {
       "id": "rf-ef02lp26-q16",
@@ -262,7 +322,11 @@
         "Para o parquinho."
       ],
       "explicacao": "Guardar caderno, borracha e lápis na mochila mostra que ele ia à escola.",
-      "origem": "lp-2992"
+      "origem": "lp-2992",
+      "porque": [
+        "Caderno, borracha e lápis não são itens de piscina; pense no lugar de estudo.",
+        "Para o parquinho não se leva caderno e borracha na mochila."
+      ]
     },
     {
       "id": "rf-ef02lp26-q17",
@@ -278,7 +342,11 @@
         "As rãs"
       ],
       "explicacao": "O texto diz que o sapo assustou os peixes.",
-      "origem": "lp-084"
+      "origem": "lp-084",
+      "porque": [
+        "Patos não aparecem na frase; releia quem está logo depois de 'assustou'.",
+        "Rãs não são citadas no texto; confira o animal mencionado no fim da frase."
+      ]
     },
     {
       "id": "rf-ef02lp26-q18",
@@ -294,7 +362,11 @@
         "Porque ganhou da cigarra."
       ],
       "explicacao": "A formiga carregou folhas durante o verão inteiro para guardar comida.",
-      "origem": "lp-2993"
+      "origem": "lp-2993",
+      "porque": [
+        "Quem cantou o verão todo foi a cigarra, não a formiga; releia o sujeito.",
+        "A cigarra não guardou comida; foi a formiga quem trabalhou carregando folhas."
+      ]
     },
     {
       "id": "rf-ef02lp26-q19",
@@ -310,7 +382,11 @@
         "Dentro do pacote azul."
       ],
       "explicacao": "O poema diz que a pipoca pula dentro da panela quente.",
-      "origem": "lp-2994"
+      "origem": "lp-2994",
+      "porque": [
+        "A pipoca estoura no calor, não na mesa fria; releia o segundo verso.",
+        "Pacote azul não existe no poema; confira o utensílio quente citado."
+      ]
     },
     {
       "id": "rf-ef02lp26-q20",
@@ -326,7 +402,11 @@
         "Areia seca no escuro."
       ],
       "explicacao": "Mariana regou todos os dias e deixou o vaso no sol.",
-      "origem": "lp-2995"
+      "origem": "lp-2995",
+      "porque": [
+        "O texto cita sol e rega diária, não sombra nem vento frio.",
+        "Mariana molhava a planta todo dia no sol; isso contradiz seco e escuro."
+      ]
     },
     {
       "id": "rf-ef02lp26-q21",
@@ -342,7 +422,11 @@
         "Porque o osso derreteu na água."
       ],
       "explicacao": "A ganância fez o cão abrir a boca para o reflexo e perder o próprio osso.",
-      "origem": "lp-3034"
+      "origem": "lp-3034",
+      "porque": [
+        "Era apenas o próprio reflexo na água, não outro cão de verdade.",
+        "Ossos não derretem na água; ele deixou o osso cair ao abrir a boca."
+      ]
     },
     {
       "id": "rf-ef02lp26-q22",
@@ -358,7 +442,11 @@
         "Para guardar brinquedos velhos."
       ],
       "explicacao": "Separar plástico e papelão facilita a reciclagem e cuida do ambiente.",
-      "origem": "lp-3035"
+      "origem": "lp-3035",
+      "porque": [
+        "Separar organiza melhor o descarte, não tem objetivo de encher as lixeiras.",
+        "Garrafas e papelão nas lixeiras servem para reciclagem, não para guardar brinquedos."
+      ]
     },
     {
       "id": "rf-ef02lp26-q23",
@@ -374,7 +462,11 @@
         "Avisar os peixes sobre o barco."
       ],
       "explicacao": "A luz do farol orienta os marinheiros para encontrarem o porto.",
-      "origem": "lp-3036"
+      "origem": "lp-3036",
+      "porque": [
+        "A luz de um farol não muda o tamanho das ondas; ela orienta o caminho.",
+        "O farol é feito para guiar marinheiros até o porto, não peixes."
+      ]
     },
     {
       "id": "rf-ef02lp26-q24",
@@ -390,7 +482,11 @@
         "Fica brava com o caderno."
       ],
       "explicacao": "O poema mostra paciência para apagar e tentar novamente.",
-      "origem": "lp-3037"
+      "origem": "lp-3037",
+      "porque": [
+        "O poema diz para apagar com calma e tentar de novo, nunca desistir.",
+        "O primeiro verso afirma 'não fico zangado'; confira a atitude tranquila."
+      ]
     },
     {
       "id": "rf-ef02lp26-q25",
@@ -406,7 +502,11 @@
         "Procurou apenas no quarto dela."
       ],
       "explicacao": "Pedro recordou o lugar exato na cozinha e trouxe a chave.",
-      "origem": "lp-3027"
+      "origem": "lp-3027",
+      "porque": [
+        "O texto não fala em loja ou compra; Pedro lembrou onde a chave estava.",
+        "A chave estava na mesa da cozinha, e quarto não é citado na cena."
+      ]
     },
     {
       "id": "rf-ef02lp26-q26",
@@ -422,7 +522,11 @@
         "Fazendo chover sobre o viajante."
       ],
       "explicacao": "O calor suave do sol fez o viajante sentir calor e tirar o casaco.",
-      "origem": "lp-3030"
+      "origem": "lp-3030",
+      "porque": [
+        "O sol não sopra; ele usa calor suave para vencer a aposta.",
+        "Chuva não aparece nessa fábula; releia a última frase para ver como o sol agiu."
+      ]
     },
     {
       "id": "rf-ef02lp26-q27",
@@ -438,7 +542,11 @@
         "Guardar os lápis na caixa."
       ],
       "explicacao": "Criar estrelas e dragões no papel mostra o poder da imaginação.",
-      "origem": "lp-3026"
+      "origem": "lp-3026",
+      "porque": [
+        "O poema fala em criar e inventar com o lápis, não apenas copiar.",
+        "O lápis desliza no papel criando mundos, o oposto de ficar guardado."
+      ]
     },
     {
       "id": "rf-ef02lp26-q28",
@@ -454,7 +562,11 @@
         "Pressa para ir embora da escola."
       ],
       "explicacao": "Entregar um objeto achado na diretoria mostra honestidade.",
-      "origem": "lp-3031"
+      "origem": "lp-3031",
+      "porque": [
+        "Se quisesse ficar com o relógio, Davi não o levaria imediatamente à diretoria.",
+        "A ação mostra cuidado para achar o dono, sem pressa para sair."
+      ]
     },
     {
       "id": "rf-ef02lp26-q29",
@@ -470,7 +582,11 @@
         "Porque ele pediu um machado de ouro."
       ],
       "explicacao": "O lenhador recusou o machado de ouro por não ser seu, mostrando honestidade.",
-      "origem": "lp-3025"
+      "origem": "lp-3025",
+      "porque": [
+        "O texto não cita mergulho; observe o motivo ligado à recusa do ouro.",
+        "Ele justamente recusou o machado de ouro por não ser o seu."
+      ]
     },
     {
       "id": "rf-ef02lp26-q30",
@@ -486,7 +602,74 @@
         "Os livros da estante."
       ],
       "explicacao": "O primeiro verso diz que as palavras são sementes plantadas ao falar.",
-      "origem": "lp-3032"
+      "origem": "lp-3032",
+      "porque": [
+        "As flores são o resultado das palavras doces, não o que o poema compara às sementes.",
+        "Livros não são citados no poema; releia o início do primeiro verso."
+      ]
     }
+  ],
+  "clau": "Ler histórias, poemas e fábulas é como abrir janelas para outros mundos; prestando atenção nos detalhes, cada final fica mais claro.",
+  "objetivos": [
+    "Vou aprender a identificar personagens, lugares e acontecimentos em histórias.",
+    "Vou aprender a entender como os personagens se sentem e por que algo acontece.",
+    "Vou aprender a perceber comparações em poemas e ensinamentos em fábulas."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Quem, onde e o quê na história",
+      "texto": "Toda história gira em torno de um **personagem**, de um **lugar** e de um **acontecimento**. Ao ler, repare em quem participa da cena, onde ela se passa e o que mudou do começo ao fim. Volte à frase exata para não trocar nomes.",
+      "exemplo": "Texto: 'No jardim, a formiga Tuca achou um grão de milho.' Personagem: formiga Tuca. Lugar: jardim. Acontecimento: achou um grão de milho."
+    },
+    {
+      "titulo": "Sentimentos dos personagens",
+      "texto": "Nas narrativas, você descobre o **sentimento** do personagem pelo que ele faz, diz ou passa. Se todos riem dele ou ele fica isolado, provavelmente está triste. Se ajuda os amigos ou vence um desafio, costuma sentir alegria ou orgulho.",
+      "exemplo": "Texto: 'Ao ver o brinquedo consertado pelo avô, Bento sorriu e deu um abraço apertado.' As ações indicam gratidão e felicidade."
+    },
+    {
+      "titulo": "Causa e consequência",
+      "texto": "A **causa** é o motivo que faz alguma coisa acontecer; a **consequência** é o resultado. Perguntar 'por quê?' ajuda a achar a causa antes da ação. Não misture o motivo com o que aconteceu depois.",
+      "exemplo": "Texto: 'Como a chuva começou forte, a turma guardou as bolas e voltou para a quadra coberta.' Causa: chuva forte. Consequência: voltar para a quadra coberta."
+    },
+    {
+      "titulo": "Comparações nos poemas",
+      "texto": "Os **poemas** brincam com rimas e imagens que comparam uma coisa a outra usando palavras como 'parece' ou 'é como'. Leia o verso inteiro para perceber qual imagem o poeta escolheu. A comparação não é literal, é criativa.",
+      "exemplo": "Verso: 'As nuvens fofas no céu parecem pedaços de algodão.' Aqui, o poeta compara as nuvens a pedaços de algodão pela maciez e cor."
+    },
+    {
+      "titulo": "Mensagens nas fábulas",
+      "texto": "Uma **fábula** é uma história curta, muitas vezes com animais, que termina com um ensinamento. Observe a escolha de cada personagem e o resultado final. O erro de um e o acerto de outro mostram a lição da história.",
+      "exemplo": "Em uma fábula em que a tartaruga vence a corrida andando sem parar enquanto a lebre dorme, a lição é que a constância vale mais que a pressa."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Trocar o personagem principal, o lugar da cena ou o objeto citado por outro parecido que não está no texto.",
+    "Confundir a causa (o motivo) com o resultado que aconteceu depois.",
+    "Em poemas, escolher uma comparação que você inventou em vez da imagem que o verso realmente escreveu."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Personagem",
+      "significado": "Ser ou pessoa que participa e age dentro da história."
+    },
+    {
+      "termo": "Causa",
+      "significado": "Motivo ou razão que provoca um acontecimento na narrativa."
+    },
+    {
+      "termo": "Poema",
+      "significado": "Texto em versos que pode usar ritmo, rimas e comparações criativas."
+    },
+    {
+      "termo": "Fábula",
+      "significado": "História curta, geralmente com animais, que traz um ensinamento no final."
+    }
+  ],
+  "resumao": [
+    "Ao ler uma história, identifique quem são os personagens, onde estão e o que acontece.",
+    "As ações e reações dos personagens revelam como eles se sentem em cada parte.",
+    "A causa responde 'por que aconteceu?', e não se confunde com o resultado final.",
+    "Nos poemas, leia com atenção as comparações criadas pelos versos.",
+    "Nas fábulas, observe as atitudes e o final para descobrir o ensinamento principal."
   ]
 }

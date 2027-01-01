@@ -11,8 +11,9 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 01/01._
 
 ### 👉 Próxima tarefa
-- Dono: pedir ao Gemini os 11 pacotes do reforço (roteiros/fila-gemini.md) e enviar os arquivos aqui; o Claude encaixa com node ferramentas/reforco.js --aplicar <arquivo>
-- **Modelo indicado: Sonnet** (importar e conferir o JSON do Gemini é mecânico: os motores (importar, validar, revisão) fazem o trabalho pesado). Trocar com `/model`.
+- Dono: ler relatorios/reforco-leitura.md e aprovar os 22 temas do reforço
+- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
+- **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

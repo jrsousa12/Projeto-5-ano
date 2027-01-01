@@ -1,6 +1,6 @@
 # Fila do Gemini — comece por aqui
 
-> 👉 **Fila atual: os 11 pacotes do reforço** (aberta em 01/01/2027). A fila anterior, dos 5 pacotes de Português, já foi feita e importada.
+> ✅ **Os 11 pacotes do reforço já foram feitos e encaixados (01/01/2027).** Não há pacote pendente. Se o professor disser "próximo", avise que a fila acabou.
 
 Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Estude com a Clau** (5º ano). Este arquivo diz o que fazer e em que ordem. O pedido completo de cada pacote está no arquivo indicado na tabela.
 

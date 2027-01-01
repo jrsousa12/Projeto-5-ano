@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: dd255ee -->
+<!-- ultimo-commit: f69c0c7 -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -22,6 +22,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `112a2ef` Registra a decisão e o plano do reforço de 2º e 3º ano
 - ✅ Resolvido: Reforço de 2º e 3º ano, etapa 2: preparar os prompts do Gemini (1320 porquês e os textos de estudo dos 22 temas) a partir de roteiros/reforco/ — Etapa 2, pedidos prontos: 11 pacotes (2 temas cada) em roteiros/prompts/reforco-N.md, fila do Gemini atualizada e motor reforco.js --aplicar para encaixar as respostas
 - 📦 `dd255ee` Reforço de 2º e 3º ano, etapa 1: motor escolhe e converte 660 questões do Ler e Brincar
+- ✅ Resolvido: Dono: pedir ao Gemini os 11 pacotes do reforço (roteiros/fila-gemini.md) e enviar os arquivos aqui; o Claude encaixa com node ferramentas/reforco.js --aplicar <arquivo> — Etapa 3: os 11 pacotes do Gemini foram encaixados nos 22 temas do reforço, lidos e corrigidos (escondidos, aguardando a aprovação do dono)
+- 📦 `f69c0c7` Reforço, etapa 2: 11 pedidos do Gemini e motor que encaixa as respostas
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho

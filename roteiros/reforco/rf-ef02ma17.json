@@ -21,7 +21,11 @@
         "Relógio"
       ],
       "explicacao": "A balança serve para medir a massa ou peso.",
-      "origem": "mat-3074"
+      "origem": "mat-3074",
+      "porque": [
+        "A régua mede comprimento em centímetros, não o peso das frutas.",
+        "O relógio mede a passagem do tempo (horas e minutos), não a massa."
+      ]
     },
     {
       "id": "rf-ef02ma17-q02",
@@ -36,7 +40,11 @@
         "Têm o mesmo tamanho"
       ],
       "explicacao": "O lápis é mais comprido: 15 centímetros é maior que 4 centímetros.",
-      "origem": "mat-3075"
+      "origem": "mat-3075",
+      "porque": [
+        "4 centímetros é menor que 15 centímetros; a borracha é mais curta.",
+        "15 cm e 4 cm são medidas diferentes; 15 é maior que 4."
+      ]
     },
     {
       "id": "rf-ef02ma17-q03",
@@ -51,7 +59,11 @@
         "Termômetro"
       ],
       "explicacao": "A régua mede comprimentos em centímetros.",
-      "origem": "mat-3073"
+      "origem": "mat-3073",
+      "porque": [
+        "A balança mede massa (peso), não o comprimento de um caderno.",
+        "O termômetro mede temperatura, não centímetros de comprimento."
+      ]
     },
     {
       "id": "rf-ef02ma17-q04",
@@ -66,7 +78,11 @@
         "12 litros"
       ],
       "explicacao": "Seis garrafas de 1 litro formam 6 litros de suco.",
-      "origem": "mat-508"
+      "origem": "mat-508",
+      "porque": [
+        "São 6 garrafas de 1 L: 6 × 1 = 6 litros (não 7).",
+        "12 litros seriam 6 garrafas de 2 L; aqui cada uma tem 1 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q05",
@@ -81,7 +97,11 @@
         "5 quilos"
       ],
       "explicacao": "500 gramas + 500 gramas = 1000 gramas, que é igual a 1 quilo.",
-      "origem": "mat-505"
+      "origem": "mat-505",
+      "porque": [
+        "500 g + 500 g dá 1000 g (1 quilo), não 100 g.",
+        "500 + 500 é 1000 g = 1 kg; 5 quilos seriam 5000 g."
+      ]
     },
     {
       "id": "rf-ef02ma17-q06",
@@ -96,7 +116,11 @@
         "Um sofá"
       ],
       "explicacao": "Uma maçã pesa cerca de 150 gramas, bem menos que 1 quilo.",
-      "origem": "mat-507"
+      "origem": "mat-507",
+      "porque": [
+        "Uma bicicleta é feita de metal e pesa bem mais que 1 quilo.",
+        "Um sofá é um móvel pesado que passa muito de 1 quilo."
+      ]
     },
     {
       "id": "rf-ef02ma17-q07",
@@ -111,7 +135,11 @@
         "12 litros"
       ],
       "explicacao": "Juntando os dois baldes: 8 + 6 = 14 litros de água.",
-      "origem": "mat-506"
+      "origem": "mat-506",
+      "porque": [
+        "2 é 8 − 6 (subtraiu em vez de juntar). Nos dois juntos: 8 + 6 = 14 L.",
+        "8 + 6 dá 14 litros, não 12. Confira: 6 + 6 = 12 e mais 2 = 14."
+      ]
     },
     {
       "id": "rf-ef02ma17-q08",
@@ -126,7 +154,11 @@
         "Litro (L)"
       ],
       "explicacao": "Para pesos pequenos menores que 1 quilo, usamos o grama (g).",
-      "origem": "mat-501"
+      "origem": "mat-501",
+      "porque": [
+        "Quilômetro mede grandes distâncias de estrada, não o peso de um tempero.",
+        "Litro mede líquidos (capacidade), não o peso de um pacote leve."
+      ]
     },
     {
       "id": "rf-ef02ma17-q09",
@@ -141,7 +173,11 @@
         "5 litros"
       ],
       "explicacao": "Tirando 3 litros de 10 litros (10 − 3), sobraram 7 litros.",
-      "origem": "mat-500"
+      "origem": "mat-500",
+      "porque": [
+        "13 é 10 + 3 (somou em vez de tirar). Como beberam 3: 10 − 3 = 7 L.",
+        "10 − 3 dá 7 litros, não 5. Confira: 7 + 3 = 10."
+      ]
     },
     {
       "id": "rf-ef02ma17-q10",
@@ -156,7 +192,11 @@
         "12 litros"
       ],
       "explicacao": "Três jarras de 3 litros somam 3 + 3 + 3 = 9 litros.",
-      "origem": "mat-503"
+      "origem": "mat-503",
+      "porque": [
+        "6 é 3 + 3 (contou só 2 jarras). Para 3 jarras: 3 + 3 + 3 = 9 L.",
+        "12 litros seriam 4 jarras de 3 L; com 3 jarras temos 9 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q11",
@@ -171,7 +211,11 @@
         "13 quilos"
       ],
       "explicacao": "Somando os dois pesos: 28 + 15 = 43 quilos.",
-      "origem": "mat-502"
+      "origem": "mat-502",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' (8 + 5 = 13). Total: 28 + 15 = 43 kg.",
+        "13 é 28 − 15 (subtraiu em vez de somar). Juntos: 28 + 15 = 43 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q12",
@@ -186,7 +230,11 @@
         "10 litros"
       ],
       "explicacao": "Fazendo 30 − 15, sobram 15 litros de água no galão.",
-      "origem": "mat-1388"
+      "origem": "mat-1388",
+      "porque": [
+        "45 é 30 + 15 (somou em vez de tirar). Usaram 15: 30 − 15 = 15 L.",
+        "30 − 15 dá 15 litros, não 10. Confira: 15 + 15 = 30."
+      ]
     },
     {
       "id": "rf-ef02ma17-q13",
@@ -201,7 +249,11 @@
         "10 quilos"
       ],
       "explicacao": "São 6 pacotes de 2 quilos: 2 + 2 + 2 + 2 + 2 + 2 = 12 quilos.",
-      "origem": "mat-1348"
+      "origem": "mat-1348",
+      "porque": [
+        "8 é 6 + 2 (somou em vez de multiplicar). São 6 pacotes de 2 kg: 6 × 2 = 12 kg.",
+        "10 kg seriam 5 pacotes de 2 kg; com 6 pacotes temos 12 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q14",
@@ -216,7 +268,11 @@
         "23 quilos"
       ],
       "explicacao": "Tirando 7 quilos de 16 quilos (16 − 7), sobram 9 quilos.",
-      "origem": "mat-1381"
+      "origem": "mat-1381",
+      "porque": [
+        "16 − 7 dá 9 kg, pois 9 + 7 = 16 (8 + 7 daria 15).",
+        "23 é 16 + 7 (somou em vez de tirar). Como deu 7 kg: 16 − 7 = 9 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q15",
@@ -231,7 +287,11 @@
         "8 litros"
       ],
       "explicacao": "Sete caixinhas de 1 litro somam 7 litros.",
-      "origem": "mat-1382"
+      "origem": "mat-1382",
+      "porque": [
+        "5 litros seriam 5 caixinhas de 1 L; aqui são 7 caixinhas (7 L).",
+        "7 × 1 L dá exatamente 7 litros, não 8 litros."
+      ]
     },
     {
       "id": "rf-ef02ma17-q16",
@@ -246,7 +306,11 @@
         "Um tijolo"
       ],
       "explicacao": "O botão é muito pequeno e leve, pesando apenas poucos gramas.",
-      "origem": "mat-1333"
+      "origem": "mat-1333",
+      "porque": [
+        "Uma mochila cheia de livros pesa alguns quilos, muito mais que um botão.",
+        "Um tijolo é denso e pesado; o botão é o mais leve dos três."
+      ]
     },
     {
       "id": "rf-ef02ma17-q17",
@@ -261,7 +325,11 @@
         "Um lápis"
       ],
       "explicacao": "A bicicleta é pesada e tem vários quilos; o lápis e a borracha pesam poucos gramas.",
-      "origem": "mat-1344"
+      "origem": "mat-1344",
+      "porque": [
+        "Uma borracha escolar é bem leve e pesa apenas alguns gramas.",
+        "Um lápis pesa poucos gramas, bem menos de 1 quilo."
+      ]
     },
     {
       "id": "rf-ef02ma17-q18",
@@ -276,7 +344,11 @@
         "15 quilos"
       ],
       "explicacao": "Somando 3 + 3 + 3 quilos, temos 9 quilos de sal.",
-      "origem": "mat-1384"
+      "origem": "mat-1384",
+      "porque": [
+        "6 é 3 + 3 (somou os números ou só 2 pacotes). São 3 × 3 = 9 kg.",
+        "15 kg seriam 5 pacotes de 3 kg; com 3 pacotes temos 9 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q19",
@@ -291,7 +363,11 @@
         "5 quilos"
       ],
       "explicacao": "Quatro pacotes de 1 quilo pesam 1 + 1 + 1 + 1 = 4 quilos.",
-      "origem": "mat-1335"
+      "origem": "mat-1335",
+      "porque": [
+        "2 kg seriam apenas 2 pacotes; com 4 pacotes de 1 kg temos 4 kg.",
+        "4 × 1 kg dá 4 quilos, não 5 quilos."
+      ]
     },
     {
       "id": "rf-ef02ma17-q20",
@@ -306,7 +382,11 @@
         "3 litros"
       ],
       "explicacao": "Fazendo 5 − 3, a diferença é de 2 litros.",
-      "origem": "mat-1345"
+      "origem": "mat-1345",
+      "porque": [
+        "8 é 5 + 3 (somou em vez de achar a diferença). Faça 5 − 3 = 2 L.",
+        "3 é a capacidade da segunda panela; a diferença é 5 − 3 = 2 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q21",
@@ -321,7 +401,11 @@
         "19 quilos"
       ],
       "explicacao": "21 − 1 = 20 quilos de água.",
-      "origem": "mat-2248"
+      "origem": "mat-2248",
+      "porque": [
+        "22 é 21 + 1 (somou o peso vazio em vez de tirar). Faça 21 − 1 = 20 kg.",
+        "21 − 1 dá 20 quilos, não 19. Confira: 20 + 1 = 21."
+      ]
     },
     {
       "id": "rf-ef02ma17-q22",
@@ -336,7 +420,11 @@
         "31 litros"
       ],
       "explicacao": "7 baldes de 10 L são 70 litros; de 70 para 90 faltam 20 litros.",
-      "origem": "mat-2228"
+      "origem": "mat-2228",
+      "porque": [
+        "7 × 10 L dá 70 L; se faltassem 10 L, o total seria 80 L, não 90 L.",
+        "70 + 31 dá 101 L, passando de 90 L. De 70 para 90 faltam 20 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q23",
@@ -351,7 +439,11 @@
         "14 quilos"
       ],
       "explicacao": "19 − 4 = 15 quilos.",
-      "origem": "mat-2229"
+      "origem": "mat-2229",
+      "porque": [
+        "23 é 19 + 4 (somou o pacote em vez de tirar). Faça 19 − 4 = 15 kg.",
+        "14 + 4 dá 18 kg, faltando 1 para 19 kg. O certo é 15 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q24",
@@ -366,7 +458,11 @@
         "76 quilos"
       ],
       "explicacao": "O dobro de 34 é 68; 68 − 8 = 60 quilos.",
-      "origem": "mat-2258"
+      "origem": "mat-2258",
+      "porque": [
+        "Você parou no dobro (34 + 34 = 68). Falta tirar 8 kg: 68 − 8 = 60 kg.",
+        "76 é 68 + 8 (somou 8 em vez de tirar). Faça 68 − 8 = 60 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q25",
@@ -381,7 +477,11 @@
         "6 quilos"
       ],
       "explicacao": "Para 5 chegar em 12 faltam 12 − 5 = 7 quilos.",
-      "origem": "mat-2240"
+      "origem": "mat-2240",
+      "porque": [
+        "17 é 12 + 5 (somou os pratos). Para equilibrar, faça 12 − 5 = 7 kg.",
+        "5 + 6 dá 11 kg, ainda 1 kg abaixo de 12 kg. Faltam 7 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q26",
@@ -396,7 +496,11 @@
         "61 litros"
       ],
       "explicacao": "9 vezes 6 litros é igual a 54 litros.",
-      "origem": "mat-2241"
+      "origem": "mat-2241",
+      "porque": [
+        "48 é 8 × 6 (faltou 1 minuto). Para 9 × 6: 48 + 6 = 54 L.",
+        "9 × 6 é 54, não 61. Confira: 10 × 6 = 60 e 60 − 6 = 54 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q27",
@@ -411,7 +515,11 @@
         "540 gramas"
       ],
       "explicacao": "1 quilo tem 1000 gramas; 1000 − 350 = 650 gramas.",
-      "origem": "mat-2239"
+      "origem": "mat-2239",
+      "porque": [
+        "750 + 350 dá 1100 g, passando de 1000 g. O certo é 1000 − 350 = 650 g.",
+        "540 + 350 dá 890 g, faltando 110 g para 1000 g. Resposta: 650 g."
+      ]
     },
     {
       "id": "rf-ef02ma17-q28",
@@ -426,7 +534,11 @@
         "16 quilos"
       ],
       "explicacao": "3 vezes 4 pacotes = 12 pacotes de 1 quilo, que dá 12 quilos.",
-      "origem": "mat-2242"
+      "origem": "mat-2242",
+      "porque": [
+        "7 é 3 + 4 (somou em vez de multiplicar). São 3 × 4 = 12 pacotes (12 kg).",
+        "16 kg seriam 4 caixas de 4 kg; com 3 caixas temos 12 kg."
+      ]
     },
     {
       "id": "rf-ef02ma17-q29",
@@ -441,7 +553,11 @@
         "47 litros"
       ],
       "explicacao": "65 − 28 = 37 litros.",
-      "origem": "mat-2243"
+      "origem": "mat-2243",
+      "porque": [
+        "Você tirou 5 de 8 sem trocar 1 dezena. Faça 65 − 28 = 37 L.",
+        "47 + 28 dá 75 L, passando 10 de 65 L. O certo é 37 L."
+      ]
     },
     {
       "id": "rf-ef02ma17-q30",
@@ -456,7 +572,75 @@
         "500 gramas"
       ],
       "explicacao": "1000 − 600 = 400 gramas.",
-      "origem": "mat-2253"
+      "origem": "mat-2253",
+      "porque": [
+        "600 g é o que Tia Clara já tem; para 1000 g faltam 400 g.",
+        "600 + 500 dá 1100 g, passando de 1000 g. Faça 1000 − 600 = 400 g."
+      ]
     }
+  ],
+  "clau": "Eu olho sempre o que a pergunta mede: quilo e grama para peso, litro e mililitro para líquidos, sem misturar as unidades.",
+  "objetivos": [
+    "Vou aprender a escolher a unidade e o instrumento certos para massa, capacidade e comprimento.",
+    "Vou aprender a converter 1 quilo em 1000 gramas e 1 litro em 1000 mililitros.",
+    "Vou aprender a resolver problemas juntando, tirando e comparando quilos e litros."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Quilo e grama medem peso (massa)",
+      "texto": "Para saber quanto algo pesa (sua **massa**), usamos a balança. Itens mais pesados são medidos em **quilograma** (quilo, kg). Itens bem leves, como temperos ou frutas pequenas, são medidos em **grama** (g).",
+      "exemplo": "Uma maçã pesa menos de 1 quilo (medida em gramas). Um saco grande de arroz ou uma bicicleta pesam mais de 1 quilo (medidos em quilogramas)."
+    },
+    {
+      "titulo": "Litro e mililitro medem líquidos (capacidade)",
+      "texto": "Para medir quanto líquido cabe em um recipiente (**capacidade**), usamos **litro** (L) e **mililitro** (mL). Nunca use litro para medir peso nem quilo para medir volume de água.",
+      "exemplo": "A água de um garrafão ou de uma piscina se mede em litros (L). O líquido de um copo pequeno ou de um remédio se mede em mililitros (mL)."
+    },
+    {
+      "titulo": "A relação do 1000",
+      "texto": "Lembre-se sempre da troca exata: **1 quilo = 1000 gramas** e **1 litro = 1000 mililitros**. Cuidado para não pensar que 1 quilo tem apenas 100 gramas.",
+      "exemplo": "Dois pacotes de 500 g somam: 500 + 500 = 1000 g = 1 kg. Se você tem 1 kg (1000 g) e usa 250 g, sobram: 1000 − 250 = 750 g."
+    },
+    {
+      "titulo": "Qual instrumento usar?",
+      "texto": "Cada medida pede um **instrumento diferente**. A **balança** mede massa (peso). A **régua** ou fita métrica mede comprimento. O **relógio** mede tempo e o **termômetro** mede temperatura.",
+      "exemplo": "Para saber o comprimento de um livro, usamos régua. Para saber quanto pesam laranjas na feira, usamos balança."
+    },
+    {
+      "titulo": "Resolver problemas com medidas",
+      "texto": "Em problemas com quilos e litros, primeiro descubra se você precisa **somar**, **tirar** ou **multiplicar**. Quando o recipiente cheio inclui o peso da embalagem vazia, tire o peso do recipiente para achar só o conteúdo.",
+      "exemplo": "Uma caixa cheia de morangos pesa 12 kg; vazia, pesa 2 kg. Só os morangos pesam: 12 − 2 = 10 kg."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Trocar a unidade de medida (usar litro para peso ou quilômetro para massa).",
+    "Achar que 1 quilo vale 100 gramas em vez de 1000 gramas.",
+    "Somar os valores quando o problema diz que algo foi gasto, bebido ou dado.",
+    "Achar que um objeto maior é sempre mais pesado (uma bola de praia grande pode ser mais leve que um tijolo)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Massa (peso)",
+      "significado": "Quantidade de matéria de um corpo, medida em quilograma (kg) ou grama (g) na balança."
+    },
+    {
+      "termo": "Capacidade",
+      "significado": "Quantidade de líquido que cabe em um recipiente, medida em litro (L) ou mililitro (mL)."
+    },
+    {
+      "termo": "Quilograma (kg)",
+      "significado": "Unidade de massa igual a 1000 gramas."
+    },
+    {
+      "termo": "Litro (L)",
+      "significado": "Unidade de capacidade igual a 1000 mililitros."
+    }
+  ],
+  "resumao": [
+    "Quilograma (kg) e grama (g) medem massa (peso); litro (L) e mililitro (mL) medem capacidade.",
+    "1 quilo equivale a 1000 gramas, e 1 litro equivale a 1000 mililitros.",
+    "A balança mede peso, a régua mede comprimento, o relógio mede tempo e o termômetro mede temperatura.",
+    "Quando algo é consumido, vendido ou tirado, use subtração; quando junta ou enche, use adição ou multiplicação.",
+    "Para achar só o peso do conteúdo, subtraia o peso da embalagem vazia do peso total."
   ]
 }

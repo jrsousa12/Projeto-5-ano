@@ -130,3 +130,20 @@ export function lerPacote(txt, buscar) {
   if (!assuntos.length && !erros.length) erros.push('não achei nenhum bloco com "porques" nesse arquivo');
   return { prontos, erros, correcoes };
 }
+
+// Relatório para o dono ler: textos de estudo e porquês de cada assunto já completo.
+export function leitura(assuntos) {
+  const l = ['# Reforço: textos e porquês para revisar (gerado por ferramentas/reforco.js --leitura; não editar)', ''];
+  for (const a of assuntos) {
+    l.push(`## ${a.titulo} (${a.id}) · ${a.revisada ? '✅ aprovado' : '🔎 aguardando aprovação'}`, '', `> Clau: ${a.clau}`, '', ...a.objetivos.map((x) => `- ${x}`), '', '### Cartões');
+    a.cartoes.forEach((c, i) => l.push(`${i + 1}. **${c.titulo}**: ${c.texto}\n   - Exemplo: ${c.exemplo}`));
+    l.push('', '### Fique de olho', ...a.fiqueDeOlho.map((x) => `- ${x}`), '', '### Palavras-chave', ...a.palavrasChave.map((p) => `- **${p.termo}**: ${p.significado}`),
+      '', '### Resumão', ...a.resumao.map((x) => `- ${x}`), '', '### Questões');
+    for (const q of a.questoes) {
+      l.push('', `**${curto(q.id)}** (nível ${q.nivel}) ${q.texto ? `«${q.texto}» ` : ''}${q.enunciado}`, `- ✅ ${q.alternativas[0]} — ${q.explicacao}`,
+        ...q.porque.map((p, i) => `- ◻️ ${q.alternativas[i + 1]} — _${p}_`));
+    }
+    l.push('');
+  }
+  return l.join('\n');
+}

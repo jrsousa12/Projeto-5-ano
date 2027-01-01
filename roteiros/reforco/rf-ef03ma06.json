@@ -21,7 +21,11 @@
         "5"
       ],
       "explicacao": "A diferença entre 73 e 58 é 73 − 58 = 15 bolinhas.",
-      "origem": "mat-391"
+      "origem": "mat-391",
+      "porque": [
+        "73 − 58 dá 15, não 16. Confira pela prova real: 15 + 58 = 73.",
+        "Você esqueceu a dezena da diferença: 73 − 58 = 15 (não 5)."
+      ]
     },
     {
       "id": "rf-ef03ma06-q02",
@@ -36,7 +40,11 @@
         "272"
       ],
       "explicacao": "Juntando os dois períodos: 128 + 145 = 273 pães.",
-      "origem": "mat-392"
+      "origem": "mat-392",
+      "porque": [
+        "Você somou 1 dezena a mais: 128 + 145 = 273 (8 + 5 = 13, 2 + 4 + 1 = 7).",
+        "Na unidade, 8 + 5 = 13 (termina em 3), então o total é 273."
+      ]
     },
     {
       "id": "rf-ef03ma06-q03",
@@ -51,7 +59,11 @@
         "46"
       ],
       "explicacao": "Tirando os 34 biscoitos comidos: 90 − 34 = 56 biscoitos.",
-      "origem": "mat-393"
+      "origem": "mat-393",
+      "porque": [
+        "90 − 34 dá 56, não 57. Confira: 56 + 34 = 90.",
+        "Você tirou 1 dezena a mais na troca: 90 − 34 = 56 (não 46)."
+      ]
     },
     {
       "id": "rf-ef03ma06-q04",
@@ -66,7 +78,11 @@
         "34"
       ],
       "explicacao": "Faltam 120 − 85 = 35 alunos entregarem o bilhete.",
-      "origem": "mat-394"
+      "origem": "mat-394",
+      "porque": [
+        "Você esqueceu que trocou 1 dezena ao fazer 120 − 85. O certo é 35.",
+        "34 + 85 dá 119, faltando 1 para 120. Faltam 35 alunos."
+      ]
     },
     {
       "id": "rf-ef03ma06-q05",
@@ -81,7 +97,11 @@
         "35"
       ],
       "explicacao": "Comparando os dois grupos: 134 − 89 = 45 galinhas a mais.",
-      "origem": "mat-395"
+      "origem": "mat-395",
+      "porque": [
+        "46 + 89 dá 135, passando 1 de 134. A diferença é 45.",
+        "Você tirou 1 dezena a mais: 134 − 89 = 45 (não 35)."
+      ]
     },
     {
       "id": "rf-ef03ma06-q06",
@@ -96,7 +116,11 @@
         "80"
       ],
       "explicacao": "Juntando os lápis: 57 + 24 = 81 lápis de cor.",
-      "origem": "mat-396"
+      "origem": "mat-396",
+      "porque": [
+        "57 + 24 dá 81 (5 + 2 + 1 = 8 dezenas), não 91.",
+        "Na unidade, 7 + 4 = 11 (termina em 1), então a soma é 81."
+      ]
     },
     {
       "id": "rf-ef03ma06-q07",
@@ -111,7 +135,11 @@
         "65"
       ],
       "explicacao": "Para completar a leitura: 210 − 135 = 75 páginas.",
-      "origem": "mat-397"
+      "origem": "mat-397",
+      "porque": [
+        "76 + 135 dá 211, passando 1 de 210. Faltam 75 páginas.",
+        "Você tirou 1 dezena a mais na troca: 210 − 135 = 75."
+      ]
     },
     {
       "id": "rf-ef03ma06-q08",
@@ -126,7 +154,11 @@
         "22"
       ],
       "explicacao": "Para completar 100 a partir de 68, fazemos 100 − 68 = 32 pontos.",
-      "origem": "mat-387"
+      "origem": "mat-387",
+      "porque": [
+        "68 + 33 dá 101, passando 1 de 100. O certo é 32 pontos.",
+        "Você esqueceu a dezena emprestada: 100 − 68 = 32 (não 22)."
+      ]
     },
     {
       "id": "rf-ef03ma06-q09",
@@ -141,7 +173,11 @@
         "214"
       ],
       "explicacao": "Tirando os colhidos: 340 − 125 = 215 pés de alface.",
-      "origem": "mat-398"
+      "origem": "mat-398",
+      "porque": [
+        "Você esqueceu de descontar a dezena trocada em 340 − 125. Sobra: 215.",
+        "214 + 125 dá 339, faltando 1 para 340. O certo é 215."
+      ]
     },
     {
       "id": "rf-ef03ma06-q10",
@@ -156,7 +192,11 @@
         "14"
       ],
       "explicacao": "Comparando as quantidades: 64 − 49 = 15 laranjas a mais.",
-      "origem": "mat-386"
+      "origem": "mat-386",
+      "porque": [
+        "Você não descontou a dezena trocada em 64 − 49. Confira: 15 + 49 = 64.",
+        "14 + 49 dá 63, faltando 1 para 64. A diferença é 15."
+      ]
     },
     {
       "id": "rf-ef03ma06-q11",
@@ -171,7 +211,11 @@
         "7"
       ],
       "explicacao": "A diferença entre os pontos é 165 − 148 = 17 pontos.",
-      "origem": "mat-399"
+      "origem": "mat-399",
+      "porque": [
+        "18 + 148 dá 166, passando 1 de 165. O certo é 17.",
+        "Você esqueceu a dezena da diferença: 165 − 148 = 17 (não 7)."
+      ]
     },
     {
       "id": "rf-ef03ma06-q12",
@@ -186,7 +230,11 @@
         "45"
       ],
       "explicacao": "Tirando 27 de 82, fazemos 82 − 27 = 55 figurinhas.",
-      "origem": "mat-385"
+      "origem": "mat-385",
+      "porque": [
+        "56 + 27 dá 83, passando 1 de 82. Faça 82 − 27 = 55.",
+        "Você tirou 1 dezena a mais em 82 − 27. Confira: 55 + 27 = 82."
+      ]
     },
     {
       "id": "rf-ef03ma06-q13",
@@ -201,7 +249,11 @@
         "107"
       ],
       "explicacao": "Juntando 145 + 38 = 183 livros no total.",
-      "origem": "mat-384"
+      "origem": "mat-384",
+      "porque": [
+        "Você esqueceu o 'vai 1' de 5 + 8 = 13 em 145 + 38. Total: 183.",
+        "107 é 145 − 38 (subtraiu em vez de somar). Como chegaram 38: 145 + 38 = 183."
+      ]
     },
     {
       "id": "rf-ef03ma06-q14",
@@ -216,7 +268,11 @@
         "17"
       ],
       "explicacao": "Tirando as 19 pessoas que desceram: 46 − 19 = 27 pessoas.",
-      "origem": "mat-389"
+      "origem": "mat-389",
+      "porque": [
+        "28 + 19 dá 47, passando 1 de 46. O certo é 27.",
+        "Você tirou 1 dezena a mais em 46 − 19. Confira: 27 + 19 = 46."
+      ]
     },
     {
       "id": "rf-ef03ma06-q15",
@@ -231,7 +287,11 @@
         "444"
       ],
       "explicacao": "Somando meninas e meninos: 230 + 215 = 445 alunos.",
-      "origem": "mat-388"
+      "origem": "mat-388",
+      "porque": [
+        "230 + 215 dá 445 (3 + 1 = 4 dezenas, sem 'vai 1'), não 455.",
+        "Nas unidades, 0 + 5 = 5, então o total é 445 alunos."
+      ]
     },
     {
       "id": "rf-ef03ma06-q16",
@@ -246,7 +306,11 @@
         "198"
       ],
       "explicacao": "Fazendo 382 − 194, sobraram 188 folhas de cartolina.",
-      "origem": "mat-2369"
+      "origem": "mat-2369",
+      "porque": [
+        "Você subtraiu o menor pelo maior nas dezenas e unidades sem trocar. Faça 382 − 194 = 188.",
+        "Você não descontou a dezena trocada em 382 − 194. O certo é 188."
+      ]
     },
     {
       "id": "rf-ef03ma06-q17",
@@ -261,7 +325,11 @@
         "421"
       ],
       "explicacao": "Somando 218 + 195, o ônibus percorreu 413 quilômetros.",
-      "origem": "mat-2368"
+      "origem": "mat-2368",
+      "porque": [
+        "Você esqueceu o 'vai 1' de 8 + 5 = 13 em 218 + 195. Total: 413.",
+        "421 passa 8 do total. Comece pelas unidades: 8 + 5 = 13, fica 3 e vai 1. O total é 413."
+      ]
     },
     {
       "id": "rf-ef03ma06-q18",
@@ -276,7 +344,11 @@
         "80"
       ],
       "explicacao": "Para chegar a 360 tampinhas: 360 − 275 = 85 tampinhas.",
-      "origem": "mat-931"
+      "origem": "mat-931",
+      "porque": [
+        "Você não descontou a dezena trocada em 360 − 275. Faltam 85 tampinhas.",
+        "80 + 275 dá 355, faltando 5 para 360. O certo é 85."
+      ]
     },
     {
       "id": "rf-ef03ma06-q19",
@@ -291,7 +363,11 @@
         "175"
       ],
       "explicacao": "De 235 para 400 faltam 165 litros (400 − 235 = 165).",
-      "origem": "mat-2370"
+      "origem": "mat-2370",
+      "porque": [
+        "235 é o que já foi colocado; para 400 faltam 400 − 235 = 165 L.",
+        "Você esqueceu a dezena trocada em 400 − 235. Confira: 165 + 235 = 400."
+      ]
     },
     {
       "id": "rf-ef03ma06-q20",
@@ -306,7 +382,11 @@
         "60"
       ],
       "explicacao": "Para chegar a 160 latas: 160 − 95 = 65 latas.",
-      "origem": "mat-923"
+      "origem": "mat-923",
+      "porque": [
+        "Você esqueceu de descontar a dezena trocada em 160 − 95. Faltam 65.",
+        "60 + 95 dá 155, faltando 5 para 160. O certo é 65 latas."
+      ]
     },
     {
       "id": "rf-ef03ma06-q21",
@@ -321,7 +401,11 @@
         "300"
       ],
       "explicacao": "Tiago já leu 375 + 285 = 660 páginas. Faltam 950 − 660 = 290 páginas.",
-      "origem": "mat-2392"
+      "origem": "mat-2392",
+      "porque": [
+        "Lidos: 375 + 285 = 660; faltam 950 − 660 = 290 páginas (não 291).",
+        "660 + 300 dá 960, passando 10 de 950. O certo é 290."
+      ]
     },
     {
       "id": "rf-ef03ma06-q22",
@@ -336,7 +420,11 @@
         "782"
       ],
       "explicacao": "Somando 487 + 395, encontramos 882 árvores ao todo.",
-      "origem": "mat-2393"
+      "origem": "mat-2393",
+      "porque": [
+        "Você esqueceu o 'vai 1' de 7 + 5 = 12 em 487 + 395. Total: 882.",
+        "Você esqueceu de somar a centena do 'vai 1' (8 + 9 + 1 = 18). Total: 882."
+      ]
     },
     {
       "id": "rf-ef03ma06-q23",
@@ -351,7 +439,11 @@
         "282"
       ],
       "explicacao": "Subtraindo 648 de 920 (920 − 648), ficaram 272 folhetos.",
-      "origem": "mat-2390"
+      "origem": "mat-2390",
+      "porque": [
+        "Você subtraiu o menor pelo maior sem fazer as trocas. Faça 920 − 648 = 272.",
+        "Você não descontou a dezena trocada em 920 − 648. O certo é 272."
+      ]
     },
     {
       "id": "rf-ef03ma06-q24",
@@ -366,7 +458,11 @@
         "844"
       ],
       "explicacao": "Juntando 576 + 368, foram colhidos 944 abacaxis.",
-      "origem": "mat-2385"
+      "origem": "mat-2385",
+      "porque": [
+        "Você esqueceu o 'vai 1' de 6 + 8 = 14 em 576 + 368. Total: 944.",
+        "Você esqueceu a centena que subiu de 7 + 6 + 1 = 14. Total: 944."
+      ]
     },
     {
       "id": "rf-ef03ma06-q25",
@@ -381,7 +477,11 @@
         "285"
       ],
       "explicacao": "Tirando 567 de 842 (842 − 567), restaram 275 pacotes de biscoito.",
-      "origem": "mat-2396"
+      "origem": "mat-2396",
+      "porque": [
+        "Você subtraiu o menor pelo maior nas dezenas e unidades. Faça 842 − 567 = 275.",
+        "Você não descontou a dezena trocada em 842 − 567. Confira: 275 + 567 = 842."
+      ]
     },
     {
       "id": "rf-ef03ma06-q26",
@@ -396,7 +496,11 @@
         "135"
       ],
       "explicacao": "Foram vendidos 435 + 240 = 675 ingressos. Sobram 800 − 675 = 125 lugares.",
-      "origem": "mat-2384"
+      "origem": "mat-2384",
+      "porque": [
+        "Vendidos: 435 + 240 = 675; livres: 800 − 675 = 125 (não 126).",
+        "Você esqueceu a dezena trocada em 800 − 675. O certo é 125."
+      ]
     },
     {
       "id": "rf-ef03ma06-q27",
@@ -411,7 +515,11 @@
         "147"
       ],
       "explicacao": "A diferença entre 615 e 478 é 137 conchinhas (615 − 478 = 137).",
-      "origem": "mat-2397"
+      "origem": "mat-2397",
+      "porque": [
+        "138 + 478 dá 616, passando 1 de 615. A diferença é 137.",
+        "Você não descontou a dezena trocada em 615 − 478. O certo é 137."
+      ]
     },
     {
       "id": "rf-ef03ma06-q28",
@@ -426,7 +534,11 @@
         "180"
       ],
       "explicacao": "Igor passou a ter 465 + 85 = 550 figurinhas. Faltam 720 − 550 = 170 figurinhas.",
-      "origem": "mat-2387"
+      "origem": "mat-2387",
+      "porque": [
+        "Total de Igor: 465 + 85 = 550; faltam 720 − 550 = 170 (não 171).",
+        "550 + 180 dá 730, passando 10 de 720. O certo é 170."
+      ]
     },
     {
       "id": "rf-ef03ma06-q29",
@@ -441,7 +553,11 @@
         "515"
       ],
       "explicacao": "Sobraram 750 − 385 = 365 tijolos; com mais 160, ficaram 365 + 160 = 525.",
-      "origem": "mat-2386"
+      "origem": "mat-2386",
+      "porque": [
+        "Você parou na primeira conta (750 − 385 = 365). Falta somar 160: 365 + 160 = 525.",
+        "515 fica 10 abaixo do total. Confira as dezenas: 6 + 6 = 12, fica 2 e vai 1. O certo é 525."
+      ]
     },
     {
       "id": "rf-ef03ma06-q30",
@@ -456,7 +572,70 @@
         "205"
       ],
       "explicacao": "Foram entregues 245 + 180 = 425 caixas. Ainda restam 620 − 425 = 195 caixas.",
-      "origem": "mat-2378"
+      "origem": "mat-2378",
+      "porque": [
+        "Entregues: 245 + 180 = 425; restam 620 − 425 = 195 (não 196).",
+        "Você esqueceu a dezena trocada em 620 − 425. Confira: 195 + 425 = 620."
+      ]
     }
+  ],
+  "clau": "Quando armo a conta com unidade embaixo de unidade e cuido de cada troca, nenhum número de três algarismos me assusta.",
+  "objetivos": [
+    "Vou aprender a juntar, tirar, comparar e completar quantidades com números até 1000.",
+    "Vou aprender a armar a conta alinhando centena, dezena e unidade e fazendo as trocas certas.",
+    "Vou aprender a resolver problemas de duas contas até chegar à pergunta final."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Juntar, tirar, comparar ou completar",
+      "texto": "Um problema pode pedir para **juntar** (adição), **retirar** (subtração), **comparar** ('a mais' ou 'a menos', subtração) ou **completar** ('quanto falta', subtração). Leia o sentido da frase antes de escolher o sinal.",
+      "exemplo": "Lucas precisa de 150 pontos e já tem 90. 'Quanto falta' pede subtração: 150 − 90 = 60 pontos. Nunca some 150 + 90."
+    },
+    {
+      "titulo": "Armar a conta alinhada",
+      "texto": "Para somar ou subtrair números com três algarismos, alinhe sempre **unidade embaixo de unidade**, **dezena embaixo de dezena** e **centena embaixo de centena**. Comece o cálculo sempre pela coluna das unidades.",
+      "exemplo": "214 + 32: coloque o 3 embaixo do 1 (dezenas) e o 2 embaixo do 4 (unidades). Unidades: 4 + 2 = 6; dezenas: 1 + 3 = 4; centenas: 2. Total: 246."
+    },
+    {
+      "titulo": "O 'vai 1' e a troca na subtração",
+      "texto": "Na adição, quando uma coluna soma 10 ou mais, suba a dezena extra (**vai 1**) para a coluna à esquerda. Na subtração, se o algarismo de cima for menor que o de baixo, **troque** 1 dezena por 10 unidades (ou 1 centena por 10 dezenas).",
+      "exemplo": "Para 402 − 158: não dá para tirar 8 de 2 nem emprestar do 0. Troque 1 centena (4 vira 3, 0 vira 10; depois 10 vira 9 e 2 vira 12). Agora: 12 − 8 = 4, 9 − 5 = 4, 3 − 1 = 2. Resultado: 244."
+    },
+    {
+      "titulo": "Problemas com duas contas",
+      "texto": "Em situações com **duas etapas**, some primeiro o que foi entregue, gasto ou lido e só depois tire do total. Você também pode checar o resultado somando as partes para ver se fecha o total inicial.",
+      "exemplo": "Um teatro tem 500 lugares. Venderam 180 ingressos ontem e 120 hoje. Passo 1: 180 + 120 = 300 vendidos. Passo 2: 500 − 300 = 200 lugares livres."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Esquecer o 'vai 1' na adição ou subtrair o menor pelo maior sem fazer a troca na subtração.",
+    "Errar o resultado por 10 ao esquecer uma dezena emprestada ou recebida.",
+    "Parar na primeira conta em problemas de duas etapas e esquecer de responder à pergunta final.",
+    "Somar os números quando o enunciado pergunta 'quanto falta' ou 'a mais / a menos'."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Diferença",
+      "significado": "Resultado de uma subtração que mostra quanto um número é maior ou menor que outro."
+    },
+    {
+      "termo": "Alinhamento",
+      "significado": "Organização da conta em colunas: centena sob centena, dezena sob dezena e unidade sob unidade."
+    },
+    {
+      "termo": "Troca (empréstimo)",
+      "significado": "Transformar 1 dezena em 10 unidades (ou 1 centena em 10 dezenas) para conseguir subtrair."
+    },
+    {
+      "termo": "Prova real",
+      "significado": "Conferência feita com a operação inversa (somar para testar uma subtração)."
+    }
+  ],
+  "resumao": [
+    "Juntar usa adição; retirar, comparar ('a mais / a menos') e completar ('quanto falta') usam subtração.",
+    "Arme a conta alinhando centena, dezena e unidade e comece sempre pelas unidades.",
+    "Na adição, leve o 'vai 1' para a coluna da esquerda sempre que a soma passar de 9.",
+    "Na subtração, faça a troca de 1 dezena por 10 unidades (ou 1 centena por 10 dezenas) quando precisar.",
+    "Em problemas de duas contas, use o resultado do primeiro passo para terminar o segundo e faça a prova real."
   ]
 }

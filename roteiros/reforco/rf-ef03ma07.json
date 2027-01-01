@@ -21,7 +21,11 @@
         "12"
       ],
       "explicacao": "5 × 2 = 10. Há 10 lápis.",
-      "origem": "mat-286"
+      "origem": "mat-286",
+      "porque": [
+        "7 é 5 + 2 (somou em vez de multiplicar). Em 5 estojos de 2: 5 × 2 = 10.",
+        "12 seriam 6 estojos de 2; com 5 estojos temos 10 lápis."
+      ]
     },
     {
       "id": "rf-ef03ma07-q02",
@@ -36,7 +40,11 @@
         "10"
       ],
       "explicacao": "4 × 2 = 8. Há 8 ursinhos.",
-      "origem": "mat-284"
+      "origem": "mat-284",
+      "porque": [
+        "4 × 2 dá 8 ursinhos (2 + 2 + 2 + 2), não 9.",
+        "10 seriam 5 caixas de 2; com 4 caixas temos 8 ursinhos."
+      ]
     },
     {
       "id": "rf-ef03ma07-q03",
@@ -51,7 +59,11 @@
         "20"
       ],
       "explicacao": "9 × 2 = 18. Há 18 sapatos ao todo.",
-      "origem": "mat-1238"
+      "origem": "mat-1238",
+      "porque": [
+        "11 é 9 + 2 (somou em vez de multiplicar). 9 × 2 = 18 sapatos.",
+        "20 sapatos seriam 10 pares; com 9 pares são 18."
+      ]
     },
     {
       "id": "rf-ef03ma07-q04",
@@ -66,7 +78,11 @@
         "24"
       ],
       "explicacao": "3 × 6 = 18. Há 18 rosquinhas ao todo.",
-      "origem": "mat-1203"
+      "origem": "mat-1203",
+      "porque": [
+        "9 é 3 + 6 (somou em vez de multiplicar). 3 pratos de 6: 3 × 6 = 18.",
+        "24 seriam 4 pratos de 6; com 3 pratos temos 18 rosquinhas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q05",
@@ -81,7 +97,11 @@
         "30"
       ],
       "explicacao": "2 × 10 = 20. As 2 crianças têm 20 dedos nos pés.",
-      "origem": "mat-361"
+      "origem": "mat-361",
+      "porque": [
+        "12 é 2 + 10 (somou em vez de multiplicar). 2 × 10 = 20 dedos.",
+        "30 dedos seriam 3 crianças; com 2 crianças são 20 dedos."
+      ]
     },
     {
       "id": "rf-ef03ma07-q06",
@@ -96,7 +116,11 @@
         "9 + 9 + 9"
       ],
       "explicacao": "4 × 9 significa somar o número 9 quatro vezes: 9 + 9 + 9 + 9.",
-      "origem": "mat-1591"
+      "origem": "mat-1591",
+      "porque": [
+        "Essa soma representa 4 × 4 (16), não 4 × 9 (36).",
+        "Aqui o 9 aparece só 3 vezes (27); 4 × 9 precisa de quatro 9."
+      ]
     },
     {
       "id": "rf-ef03ma07-q07",
@@ -111,7 +135,11 @@
         "4 × 7"
       ],
       "explicacao": "O número 7 aparece somado 5 vezes, o que é igual a 5 × 7.",
-      "origem": "mat-1590"
+      "origem": "mat-1590",
+      "porque": [
+        "7 × 7 soma o 7 sete vezes (49); na frase ele aparece 5 vezes.",
+        "4 × 7 soma o 7 só quatro vezes (28); conte todas as parcelas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q08",
@@ -126,7 +154,11 @@
         "18"
       ],
       "explicacao": "8 × 2 = 16. Têm 16 antenas.",
-      "origem": "mat-295"
+      "origem": "mat-295",
+      "porque": [
+        "10 é 8 + 2 (somou em vez de multiplicar). 8 × 2 = 16 antenas.",
+        "18 antenas seriam 9 joaninhas; com 8 joaninhas são 16."
+      ]
     },
     {
       "id": "rf-ef03ma07-q09",
@@ -141,7 +173,11 @@
         "9"
       ],
       "explicacao": "Multiplicamos 3 blusas por 4 saias: 3 × 4 = 12 combinações.",
-      "origem": "mat-1593"
+      "origem": "mat-1593",
+      "porque": [
+        "7 é 3 + 4 (somou em vez de multiplicar). Em combinações: 3 × 4 = 12.",
+        "9 é 3 × 3 (como se fossem 3 saias); com 4 saias são 12 combinações."
+      ]
     },
     {
       "id": "rf-ef03ma07-q10",
@@ -156,7 +192,11 @@
         "20"
       ],
       "explicacao": "6 fileiras vezes 4 cadeiras é igual a 24 cadeiras.",
-      "origem": "mat-1592"
+      "origem": "mat-1592",
+      "porque": [
+        "6 × 4 dá 24 cadeiras, não 25. Confira: 4 + 4 + 4 = 12 e 12 + 12 = 24.",
+        "20 é 5 × 4 (faltou 1 fileira). Com 6 fileiras são 24 cadeiras."
+      ]
     },
     {
       "id": "rf-ef03ma07-q11",
@@ -171,7 +211,11 @@
         "12"
       ],
       "explicacao": "Multiplicamos 4 sabores por 2 casquinhas: 4 × 2 = 8 opções.",
-      "origem": "mat-1594"
+      "origem": "mat-1594",
+      "porque": [
+        "6 é 4 + 2 (somou em vez de multiplicar). Em combinações: 4 × 2 = 8.",
+        "12 seriam 4 sabores × 3 casquinhas; com 2 casquinhas são 8 opções."
+      ]
     },
     {
       "id": "rf-ef03ma07-q12",
@@ -186,7 +230,11 @@
         "12"
       ],
       "explicacao": "Duas dúzias = 12 + 12 = 24 bananas.",
-      "origem": "mat-104"
+      "origem": "mat-104",
+      "porque": [
+        "Cada dúzia vale 12 (não 10). Duas dúzias: 12 + 12 = 24 bananas.",
+        "12 é apenas 1 dúzia; a cliente levou duas dúzias (24)."
+      ]
     },
     {
       "id": "rf-ef03ma07-q13",
@@ -201,7 +249,11 @@
         "R$ 21,00"
       ],
       "explicacao": "12 + 3 + 3 = 18. Ele gastou R$ 18,00.",
-      "origem": "mat-106"
+      "origem": "mat-106",
+      "porque": [
+        "R$ 15,00 contou só 1 maço de cheiro-verde (12 + 3). São 2 maços: 12 + 6 = 18.",
+        "2 × 3 = 6 e 12 + 6 = R$ 18,00 (não R$ 21,00, que teria 3 maços)."
+      ]
     },
     {
       "id": "rf-ef03ma07-q14",
@@ -216,7 +268,11 @@
         "56"
       ],
       "explicacao": "4 pacotes de 10 adesivos dão 40; somando os 6 soltos (40 + 6), Bia tem 46 adesivos.",
-      "origem": "mat-643"
+      "origem": "mat-643",
+      "porque": [
+        "Você parou em 4 × 10 = 40. Falta somar os 6 soltos: 40 + 6 = 46.",
+        "56 tem 1 dezena a mais; 4 pacotes (40) + 6 soltos = 46."
+      ]
     },
     {
       "id": "rf-ef03ma07-q15",
@@ -231,7 +287,11 @@
         "4 × 8"
       ],
       "explicacao": "4 × 9 = 36 e 6 × 6 também é igual a 36.",
-      "origem": "mat-2429"
+      "origem": "mat-2429",
+      "porque": [
+        "4 × 9 = 36, mas 5 × 7 = 35 (falta 1 para 36).",
+        "4 × 9 = 36, mas 4 × 8 = 32 (faltam 4 para 36)."
+      ]
     },
     {
       "id": "rf-ef03ma07-q16",
@@ -246,7 +306,11 @@
         "6 × 12"
       ],
       "explicacao": "Uma grade com 7 linhas e 12 colunas tem 7 × 12 = 84 quadradinhos.",
-      "origem": "mat-2433"
+      "origem": "mat-2433",
+      "porque": [
+        "7 + 12 dá 19; uma grade de linhas e colunas usa × (7 × 12 = 84).",
+        "6 × 12 tem apenas 6 linhas (72); a grade tem 7 linhas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q17",
@@ -261,7 +325,11 @@
         "24"
       ],
       "explicacao": "Fazendo 6 × 3, encontramos 18 opções diferentes.",
-      "origem": "mat-2432"
+      "origem": "mat-2432",
+      "porque": [
+        "9 é 6 + 3 (somou em vez de multiplicar). Combinações: 6 × 3 = 18.",
+        "24 seriam 6 sabores × 4 tamanhos; com 3 tamanhos são 18 escolhas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q18",
@@ -276,7 +344,11 @@
         "25"
       ],
       "explicacao": "Multiplicando 4 × 5, temos 20 combinações diferentes.",
-      "origem": "mat-2430"
+      "origem": "mat-2430",
+      "porque": [
+        "4 × 5 dá 20 combinações, não 21. Conte de 5 em 5 quatro vezes.",
+        "25 é 5 × 5; como há 4 tipos de bandeira: 4 × 5 = 20."
+      ]
     },
     {
       "id": "rf-ef03ma07-q19",
@@ -291,7 +363,11 @@
         "45"
       ],
       "explicacao": "3 caixas de 10 carrinhos dão 30 carrinhos; somando os 5 soltos, temos 30 + 5 = 35.",
-      "origem": "mat-552"
+      "origem": "mat-552",
+      "porque": [
+        "18 é 3 + 10 + 5 (somou em vez de multiplicar). São 30 + 5 = 35.",
+        "45 seriam 4 caixas (40) + 5 soltos; com 3 caixas são 35."
+      ]
     },
     {
       "id": "rf-ef03ma07-q20",
@@ -306,7 +382,11 @@
         "20"
       ],
       "explicacao": "4 × 4 = 16. Os 4 carrinhos têm 16 rodas.",
-      "origem": "mat-350"
+      "origem": "mat-350",
+      "porque": [
+        "8 é 4 + 4 (somou só os números). 4 × 4 = 16 rodas.",
+        "20 rodas seriam 5 carrinhos; com 4 carrinhos temos 16 rodas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q21",
@@ -321,7 +401,11 @@
         "80"
       ],
       "explicacao": "9 × 8 = 72. Foram distribuídos 72 pincéis.",
-      "origem": "mat-1799"
+      "origem": "mat-1799",
+      "porque": [
+        "17 é 9 + 8 (somou em vez de multiplicar). 9 × 8 = 72 pincéis.",
+        "80 é 10 × 8 (1 grupo a mais). Tire 8 de 80: 72."
+      ]
     },
     {
       "id": "rf-ef03ma07-q22",
@@ -336,7 +420,11 @@
         "63"
       ],
       "explicacao": "8 × 7 = 56. Caio usou 56 peças.",
-      "origem": "mat-1798"
+      "origem": "mat-1798",
+      "porque": [
+        "15 é 8 + 7 (somou em vez de multiplicar). 8 torres × 7 peças = 56.",
+        "63 é 9 × 7 (1 torre a mais). Para 8 torres: 56 peças."
+      ]
     },
     {
       "id": "rf-ef03ma07-q23",
@@ -351,7 +439,11 @@
         "40"
       ],
       "explicacao": "7 × 5 = 35. Participaram 35 crianças.",
-      "origem": "mat-1797"
+      "origem": "mat-1797",
+      "porque": [
+        "12 é 7 + 5 (somou em vez de multiplicar). 7 × 5 = 35 crianças.",
+        "40 é 8 × 5 (1 time a mais). Com 7 times: 35 crianças."
+      ]
     },
     {
       "id": "rf-ef03ma07-q24",
@@ -366,7 +458,11 @@
         "60"
       ],
       "explicacao": "9 × 6 = 54. Ela colocou 54 balas.",
-      "origem": "mat-1796"
+      "origem": "mat-1796",
+      "porque": [
+        "15 é 9 + 6 (somou em vez de multiplicar). 9 × 6 = 54 balas.",
+        "60 é 10 × 6 (1 saquinho a mais). Tire 6 de 60: 54."
+      ]
     },
     {
       "id": "rf-ef03ma07-q25",
@@ -381,7 +477,11 @@
         "56"
       ],
       "explicacao": "6 × 8 = 48. Foram entregues 48 canetinhas.",
-      "origem": "mat-1795"
+      "origem": "mat-1795",
+      "porque": [
+        "14 é 6 + 8 (somou em vez de multiplicar). 6 × 8 = 48 canetinhas.",
+        "56 é 7 × 8 (1 estojo a mais). Com 6 estojos: 48."
+      ]
     },
     {
       "id": "rf-ef03ma07-q26",
@@ -396,7 +496,11 @@
         "72"
       ],
       "explicacao": "8 × 8 = 64. Há 64 quadradinhos no tabuleiro.",
-      "origem": "mat-1794"
+      "origem": "mat-1794",
+      "porque": [
+        "16 é 8 + 8 (somou em vez de multiplicar). 8 × 8 = 64 quadradinhos.",
+        "72 é 9 × 8 (1 linha a mais). O tabuleiro tem 8 × 8 = 64."
+      ]
     },
     {
       "id": "rf-ef03ma07-q27",
@@ -411,7 +515,11 @@
         "72"
       ],
       "explicacao": "7 × 9 = 63. Há 63 mudas de girassol.",
-      "origem": "mat-1793"
+      "origem": "mat-1793",
+      "porque": [
+        "16 é 7 + 9 (somou em vez de multiplicar). 7 × 9 = 63 mudas.",
+        "72 é 8 × 9 (1 fileira a mais). Com 7 fileiras: 63 mudas."
+      ]
     },
     {
       "id": "rf-ef03ma07-q28",
@@ -426,7 +534,11 @@
         "45"
       ],
       "explicacao": "4 × 9 = 36. Há 36 bolinhos ao todo.",
-      "origem": "mat-1791"
+      "origem": "mat-1791",
+      "porque": [
+        "13 é 4 + 9 (somou em vez de multiplicar). 4 × 9 = 36 bolinhos.",
+        "45 é 5 × 9 (1 prateleira a mais). Com 4 prateleiras: 36."
+      ]
     },
     {
       "id": "rf-ef03ma07-q29",
@@ -441,7 +553,11 @@
         "54"
       ],
       "explicacao": "8 × 6 = 48. Ela comprou 48 ovos.",
-      "origem": "mat-1790"
+      "origem": "mat-1790",
+      "porque": [
+        "14 é 8 + 6 (somou em vez de multiplicar). 8 × 6 = 48 ovos.",
+        "54 é 9 × 6 (1 caixinha a mais). Com 8 caixinhas: 48."
+      ]
     },
     {
       "id": "rf-ef03ma07-q30",
@@ -456,7 +572,69 @@
         "80"
       ],
       "explicacao": "9 × 8 = 72. São 72 mexericas ao todo.",
-      "origem": "mat-2619"
+      "origem": "mat-2619",
+      "porque": [
+        "17 é 9 + 8 (somou em vez de multiplicar). 9 × 8 = 72 mexericas.",
+        "80 é 10 × 8 (1 sacola a mais). Tire 8 de 80: 72."
+      ]
     }
+  ],
+  "clau": "Seja em grupos iguais, fileiras ou combinações de roupas, eu multiplico primeiro e nunca esqueço de somar os soltos no fim.",
+  "objetivos": [
+    "Vou aprender a resolver problemas de multiplicação com grupos iguais e itens soltos.",
+    "Vou aprender a contar fileiras, colunas e combinações usando multiplicação.",
+    "Vou aprender a usar o valor da dúzia (12) e escolher a conta certa para cada história."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Grupos iguais mais os soltos",
+      "texto": "Quando um problema traz pacotes iguais e depois cita **itens soltos**, faça primeiro a multiplicação dos pacotes e só no final **some** os que estão fora.",
+      "exemplo": "5 caixas com 10 lápis e 3 lápis soltos. Passo 1: 5 × 10 = 50. Passo 2: 50 + 3 = 53 lápis ao todo."
+    },
+    {
+      "titulo": "Fileiras, colunas e grades",
+      "texto": "Em uma **disposição retangular** (fileiras e colunas, ou linhas de uma grade), basta multiplicar a quantidade de linhas pela quantidade de elementos em cada linha.",
+      "exemplo": "Uma grade com 4 linhas e 8 colunas tem 4 × 8 = 32 quadradinhos (nunca 4 + 8 = 12)."
+    },
+    {
+      "titulo": "Combinações também se multiplicam",
+      "texto": "Para saber de quantas maneiras podemos **combinar** dois conjuntos (como tipos de pão e recheios), multiplique a quantidade de opções de um conjunto pela do outro. Não some as opções.",
+      "exemplo": "2 tipos de suco e 3 tipos de sanduíche: cada suco combina com os 3 sanduíches. Total: 2 × 3 = 6 combinações diferentes (não 2 + 3 = 5)."
+    },
+    {
+      "titulo": "Lembre-se da dúzia (12)",
+      "texto": "Uma **dúzia** vale exatamente **12 unidades** (e meia dúzia vale 6). Quando o problema fala em duas ou três dúzias, multiplique 12 pela quantidade de dúzias.",
+      "exemplo": "3 dúzias de limões: 3 × 12 = 36 limões (ou 12 + 12 + 12 = 36)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Somar as opções em problemas de combinação (2 + 5 = 7) em vez de multiplicar (2 × 5 = 10).",
+    "Parar na multiplicação e esquecer de somar os itens que ficaram soltos fora dos pacotes.",
+    "Ir para o resultado vizinho da tabuada (um grupo a mais ou a menos)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Disposição retangular",
+      "significado": "Organização de objetos em linhas e colunas iguais, contada por multiplicação."
+    },
+    {
+      "termo": "Combinação",
+      "significado": "Junção de uma opção de um grupo com uma opção de outro; o total é achado multiplicando."
+    },
+    {
+      "termo": "Dúzia",
+      "significado": "Conjunto formado por exatamente 12 unidades."
+    },
+    {
+      "termo": "Itens soltos",
+      "significado": "Unidades que estão fora dos grupos iguais e são somadas depois da multiplicação."
+    }
+  ],
+  "resumao": [
+    "Em problemas de grupos iguais com soltos, multiplique primeiro e some os soltos no final.",
+    "Linhas e colunas (grades ou fileiras) são contadas multiplicando os dois números.",
+    "Combinações (como roupas ou sabores e tamanhos) usam multiplicação, nunca soma.",
+    "Uma dúzia vale 12 unidades; duas dúzias valem 24.",
+    "Confira a tabuada para não cair no resultado vizinho (um grupo a mais ou a menos)."
   ]
 }

@@ -21,7 +21,11 @@
         "5"
       ],
       "explicacao": "O dobro de 1 é 1 + 1 = 2.",
-      "origem": "mat-2999"
+      "origem": "mat-2999",
+      "porque": [
+        "4 é o dobro de 2 (2 + 2); o dobro de 1 é 1 + 1 = 2.",
+        "O dobro de 1 é 1 + 1 = 2; 5 é muito acima de duas vezes 1."
+      ]
     },
     {
       "id": "rf-ef02ma08-q02",
@@ -36,7 +40,11 @@
         "14"
       ],
       "explicacao": "A metade de 16 é 8, porque 8 + 8 = 16.",
-      "origem": "mat-3005"
+      "origem": "mat-3005",
+      "porque": [
+        "10 + 10 dá 20, acima de 16. A metade de 16 é 8, pois 8 + 8 = 16.",
+        "14 é 16 − 2 (tirou 2 em vez de repartir ao meio). Metade de 16 é 8."
+      ]
     },
     {
       "id": "rf-ef02ma08-q03",
@@ -51,7 +59,11 @@
         "12"
       ],
       "explicacao": "5 × 2 = 10 (ou 5 + 5).",
-      "origem": "mat-020"
+      "origem": "mat-020",
+      "porque": [
+        "7 é 5 + 2 (somou 2 em vez de dobrar). 5 × 2 = 5 + 5 = 10.",
+        "12 é 6 × 2; como o primeiro número é 5, 5 × 2 = 10."
+      ]
     },
     {
       "id": "rf-ef02ma08-q04",
@@ -66,7 +78,11 @@
         "15"
       ],
       "explicacao": "8 + 8 = 16.",
-      "origem": "mat-017"
+      "origem": "mat-017",
+      "porque": [
+        "14 é 7 + 7; para 8 + 8, some mais 2 e obtenha 16.",
+        "15 é 8 + 7; somando mais 1, temos 8 + 8 = 16."
+      ]
     },
     {
       "id": "rf-ef02ma08-q05",
@@ -81,7 +97,11 @@
         "5"
       ],
       "explicacao": "3 × 2 = 6 (ou 3 + 3).",
-      "origem": "mat-019"
+      "origem": "mat-019",
+      "porque": [
+        "4 é 2 × 2; para 3 × 2, faça 3 + 3 = 6.",
+        "5 é 3 + 2 (somou 2 em vez de dobrar). 3 × 2 = 6."
+      ]
     },
     {
       "id": "rf-ef02ma08-q06",
@@ -96,7 +116,11 @@
         "21"
       ],
       "explicacao": "O dobro de 10 é 10 + 10 = 20.",
-      "origem": "mat-3001"
+      "origem": "mat-3001",
+      "porque": [
+        "12 é 10 + 2 (somou 2 em vez de dobrar). O dobro de 10 é 10 + 10 = 20.",
+        "10 + 10 dá 20, não 21. Confira: duas dezenas formam 20."
+      ]
     },
     {
       "id": "rf-ef02ma08-q07",
@@ -111,7 +135,11 @@
         "43"
       ],
       "explicacao": "O dobro de 21 é 21 + 21 = 42.",
-      "origem": "mat-3003"
+      "origem": "mat-3003",
+      "porque": [
+        "23 é 21 + 2 (somou 2 em vez de dobrar). Faça 21 + 21 = 42.",
+        "21 + 21 dá 42 (20 + 20 = 40 e 1 + 1 = 2), não 43."
+      ]
     },
     {
       "id": "rf-ef02ma08-q08",
@@ -126,7 +154,11 @@
         "12"
       ],
       "explicacao": "A metade de 14 é 7, porque 7 + 7 = 14.",
-      "origem": "mat-3004"
+      "origem": "mat-3004",
+      "porque": [
+        "9 + 9 dá 18, acima de 14. A metade de 14 é 7, pois 7 + 7 = 14.",
+        "12 é 14 − 2 (tirou 2 em vez de dividir por 2). Metade de 14 é 7."
+      ]
     },
     {
       "id": "rf-ef02ma08-q09",
@@ -141,7 +173,11 @@
         "28"
       ],
       "explicacao": "A metade de 30 é 15, porque 15 + 15 = 30.",
-      "origem": "mat-3006"
+      "origem": "mat-3006",
+      "porque": [
+        "17 + 17 dá 34, acima de 30. A metade de 30 é 15, pois 15 + 15 = 30.",
+        "28 é 30 − 2 (tirou 2 em vez de repartir ao meio). Metade de 30 é 15."
+      ]
     },
     {
       "id": "rf-ef02ma08-q10",
@@ -156,7 +192,11 @@
         "20"
       ],
       "explicacao": "A metade de 30 é 15, pois 15 + 15 = 30.",
-      "origem": "mat-525"
+      "origem": "mat-525",
+      "porque": [
+        "16 + 16 dá 32, acima de 30. Repartindo 30 em 2 iguais, temos 15.",
+        "20 + 20 dá 40, não 30. A metade de 30 é 15 cadeiras."
+      ]
     },
     {
       "id": "rf-ef02ma08-q11",
@@ -171,7 +211,11 @@
         "25"
       ],
       "explicacao": "O dobro de 15 é 15 + 15 = 30 anos.",
-      "origem": "mat-522"
+      "origem": "mat-522",
+      "porque": [
+        "17 é 15 + 2 (somou 2 em vez de dobrar). O dobro de 15 é 15 + 15 = 30.",
+        "25 é 15 + 10; dobrando 15, temos 10 + 10 = 20 e 5 + 5 = 10: total 30."
+      ]
     },
     {
       "id": "rf-ef02ma08-q12",
@@ -186,7 +230,11 @@
         "12"
       ],
       "explicacao": "O dobro de 7 é 7 + 7 = 14 figurinhas.",
-      "origem": "mat-511"
+      "origem": "mat-511",
+      "porque": [
+        "9 é 7 + 2 (somou 2 em vez de dobrar). Faça 7 + 7 = 14.",
+        "12 é o dobro de 6; para 7 figurinhas, 7 + 7 = 14."
+      ]
     },
     {
       "id": "rf-ef02ma08-q13",
@@ -201,7 +249,11 @@
         "40"
       ],
       "explicacao": "O dobro de 25 é 25 + 25 = 50 pontos.",
-      "origem": "mat-528"
+      "origem": "mat-528",
+      "porque": [
+        "27 é 25 + 2 (somou 2 em vez de dobrar). Faça 25 + 25 = 50.",
+        "40 é o dobro de 20; faltou dobrar o 5: 40 + 10 = 50."
+      ]
     },
     {
       "id": "rf-ef02ma08-q14",
@@ -216,7 +268,11 @@
         "25"
       ],
       "explicacao": "A metade de 46 é 23, pois 23 + 23 = 46.",
-      "origem": "mat-1160"
+      "origem": "mat-1160",
+      "porque": [
+        "22 + 22 dá 44, faltando 2 para 46. A metade de 46 é 23.",
+        "25 + 25 dá 50, acima de 46. Separe: metade de 40 (20) + metade de 6 (3) = 23."
+      ]
     },
     {
       "id": "rf-ef02ma08-q15",
@@ -231,7 +287,11 @@
         "46"
       ],
       "explicacao": "O dobro de 28 é 28 + 28 = 56.",
-      "origem": "mat-1163"
+      "origem": "mat-1163",
+      "porque": [
+        "28 + 28 dá 56 (8 + 8 = 16, termina em 6), não 55.",
+        "46 esqueceu a dezena do 'vai 1' em 28 + 28. O certo é 56."
+      ]
     },
     {
       "id": "rf-ef02ma08-q16",
@@ -246,7 +306,11 @@
         "27"
       ],
       "explicacao": "A metade de 50 é 25, pois 25 + 25 = 50.",
-      "origem": "mat-1164"
+      "origem": "mat-1164",
+      "porque": [
+        "24 + 24 dá 48, faltando 2 para 50. A metade de 50 é 25.",
+        "27 + 27 dá 54, acima de 50. Confira fazendo 25 + 25 = 50."
+      ]
     },
     {
       "id": "rf-ef02ma08-q17",
@@ -261,7 +325,11 @@
         "31"
       ],
       "explicacao": "A metade de 58 é 29, pois 29 + 29 = 58.",
-      "origem": "mat-1172"
+      "origem": "mat-1172",
+      "porque": [
+        "28 + 28 dá 56, faltando 2 para 58. A metade de 58 é 29.",
+        "31 + 31 dá 62, acima de 58. Separe 50 (25) + 8 (4) = 29."
+      ]
     },
     {
       "id": "rf-ef02ma08-q18",
@@ -276,7 +344,11 @@
         "56"
       ],
       "explicacao": "O dobro de 33 é 33 + 33 = 66.",
-      "origem": "mat-1171"
+      "origem": "mat-1171",
+      "porque": [
+        "33 + 33 dá 66, pois 3 + 3 = 6 nas unidades e nas dezenas.",
+        "56 tem só 5 dezenas; dobrando 30 + 30 dá 60, mais 6 = 66."
+      ]
     },
     {
       "id": "rf-ef02ma08-q19",
@@ -291,7 +363,11 @@
         "52"
       ],
       "explicacao": "O dobro de 31 é 31 + 31 = 62.",
-      "origem": "mat-1167"
+      "origem": "mat-1167",
+      "porque": [
+        "31 + 31 dá 62, pois 1 + 1 = 2 nas unidades e 30 + 30 = 60.",
+        "52 tem 5 dezenas em vez de 6; 31 + 31 = 62."
+      ]
     },
     {
       "id": "rf-ef02ma08-q20",
@@ -306,7 +382,11 @@
         "26"
       ],
       "explicacao": "O dobro de 18 é 18 + 18 = 36.",
-      "origem": "mat-1147"
+      "origem": "mat-1147",
+      "porque": [
+        "18 + 18 dá 36 (8 + 8 = 16, termina em 6), não 35.",
+        "26 esqueceu a dezena do 'vai 1' em 18 + 18. O dobro de 18 é 36."
+      ]
     },
     {
       "id": "rf-ef02ma08-q21",
@@ -321,7 +401,11 @@
         "44"
       ],
       "explicacao": "A metade de 96 é 48 peixes.",
-      "origem": "mat-2089"
+      "origem": "mat-2089",
+      "porque": [
+        "46 + 46 dá 92, faltando 4 para 96. A metade de 96 é 48.",
+        "44 + 44 dá 88, faltando 8 para 96. Separe 80 (40) + 16 (8) = 48."
+      ]
     },
     {
       "id": "rf-ef02ma08-q22",
@@ -336,7 +420,11 @@
         "39"
       ],
       "explicacao": "O dobro de 29 é 58; Rui fez 58 − 29 = 29 pontos a mais.",
-      "origem": "mat-2087"
+      "origem": "mat-2087",
+      "porque": [
+        "O dobro de 29 é 58; a diferença é 58 − 29 = 29, não 30.",
+        "58 − 29 dá 29; 39 + 29 daria 68, passando de 58."
+      ]
     },
     {
       "id": "rf-ef02ma08-q23",
@@ -351,7 +439,11 @@
         "28"
       ],
       "explicacao": "Se o dobro é 64, o número é a metade de 64, que é 32.",
-      "origem": "mat-2084"
+      "origem": "mat-2084",
+      "porque": [
+        "O dobro de 34 é 68, acima de 64. Metade de 64 é 32.",
+        "O dobro de 28 é 56, abaixo de 64. Confira: 32 + 32 = 64."
+      ]
     },
     {
       "id": "rf-ef02ma08-q24",
@@ -366,7 +458,11 @@
         "48"
       ],
       "explicacao": "Léo tem 36 (dobro de 18); juntos têm 18 + 36 = 54.",
-      "origem": "mat-2080"
+      "origem": "mat-2080",
+      "porque": [
+        "Você parou no dobro (Léo tem 36). Falta somar os 18 de Caio: 18 + 36 = 54.",
+        "48 errou a soma final; 18 + 36 dá 54 figurinhas juntas."
+      ]
     },
     {
       "id": "rf-ef02ma08-q25",
@@ -381,7 +477,11 @@
         "São iguais"
       ],
       "explicacao": "O dobro de 35 é 70 e a metade de 90 é 45; 70 é maior.",
-      "origem": "mat-2091"
+      "origem": "mat-2091",
+      "porque": [
+        "A metade de 90 é 45, menor que o dobro de 35 (35 + 35 = 70).",
+        "70 (dobro de 35) e 45 (metade de 90) não são iguais; 70 é maior."
+      ]
     },
     {
       "id": "rf-ef02ma08-q26",
@@ -396,7 +496,11 @@
         "89"
       ],
       "explicacao": "A caixa inteira tem o dobro de 39, que é 39 + 39 = 78 lápis.",
-      "origem": "mat-2109"
+      "origem": "mat-2109",
+      "porque": [
+        "68 esqueceu a dezena do 'vai 1' em 39 + 39 (9 + 9 = 18). Total: 78.",
+        "39 + 39 dá 78, pois 40 + 40 = 80 e tiramos 2: 78."
+      ]
     },
     {
       "id": "rf-ef02ma08-q27",
@@ -411,7 +515,11 @@
         "76"
       ],
       "explicacao": "O dobro de 39 é 39 + 39 = 78 cocadas.",
-      "origem": "mat-2093"
+      "origem": "mat-2093",
+      "porque": [
+        "68 esqueceu o 'vai 1' de 9 + 9 = 18 ao fazer 39 + 39. O certo é 78.",
+        "39 + 39 dá 78 (9 + 9 = 18, termina em 8), não 76."
+      ]
     },
     {
       "id": "rf-ef02ma08-q28",
@@ -426,7 +534,11 @@
         "24"
       ],
       "explicacao": "A mãe tem 68 anos; 68 − 34 = 34 anos de diferença.",
-      "origem": "mat-2110"
+      "origem": "mat-2110",
+      "porque": [
+        "A mãe tem 68 anos (34 + 34); a diferença 68 − 34 é 34, não 35.",
+        "68 − 34 dá 34; 24 + 34 daria 58, faltando 10 anos."
+      ]
     },
     {
       "id": "rf-ef02ma08-q29",
@@ -441,7 +553,11 @@
         "23"
       ],
       "explicacao": "Metade de 64 é 32 azuis; sobram 32, tirando 10 verdes ficam 22 amarelos.",
-      "origem": "mat-2106"
+      "origem": "mat-2106",
+      "porque": [
+        "Você parou na metade (32 azuis). Falta tirar os 10 verdes dos outros 32: 32 − 10 = 22.",
+        "32 − 10 dá 22 balões amarelos, não 23. Confira: 32 + 10 + 22 = 64."
+      ]
     },
     {
       "id": "rf-ef02ma08-q30",
@@ -456,7 +572,69 @@
         "81"
       ],
       "explicacao": "A metade de 40 é 20; 40 + 20 = 60 carrinhos.",
-      "origem": "mat-2095"
+      "origem": "mat-2095",
+      "porque": [
+        "A metade de 40 é 20; somando 40 + 20 obtemos 60, não 61.",
+        "81 passa até do dobro de 40 (80). Metade de 40 é 20, e 40 + 20 = 60."
+      ]
     }
+  ],
+  "clau": "Dobro é somar o número com ele mesmo e metade é repartir em duas partes iguais; um sempre desfaz o outro.",
+  "objetivos": [
+    "Vou aprender a calcular o dobro somando o número com ele mesmo.",
+    "Vou aprender a achar a metade repartindo em duas partes iguais.",
+    "Vou aprender a resolver problemas que comparam ou juntam usando dobro e metade."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Dobro é duas vezes",
+      "texto": "Calcular o **dobro** de um número é multiplicá-lo por 2, ou seja, somar esse número com ele mesmo. Cuidado para não somar apenas 2, pois isso dá um valor bem menor.",
+      "exemplo": "Qual é o dobro de 14? Somando 14 com ele mesmo: 14 + 14 = 28 (e não 14 + 2 = 16). Também podemos separar: 10 + 10 = 20 e 4 + 4 = 8; 20 + 8 = 28."
+    },
+    {
+      "titulo": "Metade é repartir em 2 partes iguais",
+      "texto": "A **metade** divide a quantidade em dois grupos exatamente iguais. Você pode pensar: qual número somado com ele mesmo dá o total? Separar dezenas e unidades facilita bastante.",
+      "exemplo": "Qual é a metade de 26? Separe 26 em 20 + 6. Metade de 20 é 10; metade de 6 é 3. Juntando: 10 + 3 = 13. Confira: 13 + 13 = 26."
+    },
+    {
+      "titulo": "Dobro e metade desfazem um ao outro",
+      "texto": "Dobro e metade são **ideias inversas**. Se você conhece o dobro e quer voltar ao número original, calcule a metade. Se conhece a metade e quer achar o inteiro, calcule o dobro.",
+      "exemplo": "Se a metade de uma caixa tem 16 lápis, a caixa inteira tem o dobro: 16 + 16 = 32 lápis. Se o dobro de um número é 48, o número é a metade: 24."
+    },
+    {
+      "titulo": "Ler até o fim nos problemas",
+      "texto": "Alguns problemas calculam o dobro ou a metade e depois pedem o **total junto**, a **diferença** ou o que **sobrou**. Sempre releia a pergunta final para não parar no meio da resolução.",
+      "exemplo": "Bia tem 12 selos e Rui tem o dobro. Quantos têm juntos? Passo 1: Rui tem 12 + 12 = 24. Passo 2: juntos têm 12 + 24 = 36 selos."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Somar 2 (como 30 + 2 = 32) em vez de dobrar o número (30 + 30 = 60).",
+    "Calcular o dobro quando a pergunta pede a metade, ou vice-versa.",
+    "Parar no valor do dobro quando a pergunta pede o total dos dois juntos ou a diferença entre eles."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Dobro",
+      "significado": "Resultado de multiplicar um número por 2 ou somá-lo com ele mesmo."
+    },
+    {
+      "termo": "Metade",
+      "significado": "Cada uma das duas partes exatamente iguais em que um todo é repartido."
+    },
+    {
+      "termo": "Ideias inversas",
+      "significado": "Operações opostas que se desfazem: o dobro desfaz a metade e a metade desfaz o dobro."
+    },
+    {
+      "termo": "Diferença",
+      "significado": "Resultado de subtrair um valor do outro para ver quanto um tem a mais."
+    }
+  ],
+  "resumao": [
+    "Dobro é duas vezes o número (some o número com ele mesmo, nunca apenas + 2).",
+    "Metade é repartir em 2 partes iguais; confira somando a resposta com ela mesma.",
+    "Separar dezenas e unidades deixa o cálculo de dobro e metade mais simples de cabeça.",
+    "Se o problema dá a metade, dobre para achar o inteiro; se dá o dobro, divida ao meio.",
+    "Releia sempre a pergunta final para saber se precisa juntar ou subtrair depois."
   ]
 }

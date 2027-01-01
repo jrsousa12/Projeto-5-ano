@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { converter, motivoFora, escolher, molde, posicaoCerta, montar } from '../ferramentas/lib/reforco.js';
+import { validarAssunto } from '../ferramentas/lib/regras.js';
 import { pacotes, montarPedido, lerPacote, arquivoResposta } from '../ferramentas/lib/reforco-gemini.js';
 import { PASTA, lerFicha, gravados } from '../ferramentas/reforco.js';
 import { CONTEUDO, RAIZ, lerJson, materias } from '../ferramentas/lib/arquivos.js';
@@ -90,6 +91,15 @@ test('ida e volta: a resposta completa encaixa nos 22 temas, mesmo com a ordem t
     assert.equal(prontos[0].cartoes.length, 4);
     assert.equal(prontos[0].revisada, false);
   }
+});
+
+test('os 22 temas gravados estão completos, válidos e ainda escondidos', () => {
+  for (const a of gravados()) {
+    assert.deepEqual(validarAssunto(a, [{ id: a.materia, assuntos: [{ id: a.id }] }]), [], a.id);
+    assert.ok(a.questoes.every((x) => x.porque.length === x.alternativas.length - 1), a.id);
+  }
+  const q = gravados().find((a) => a.id === 'rf-ef02ma01').questoes[11];
+  assert.deepEqual(q.alternativas.filter((n) => Number(n) < 23), ['18'], 'só uma resposta certa');
 });
 
 test('resposta com problema não encaixa e diz o que faltou', () => {

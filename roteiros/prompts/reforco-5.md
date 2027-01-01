@@ -387,7 +387,7 @@ Um bloco JSON válido **por assunto**, sem comentários e sem nada entre eles:
 - Erradas: "33" · "126"
 - Explicação que já existe: 79 − 47 = 32. Ficaram 32 maçãs na banca.
 
-**q30** Na sala do 2º ano há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?
+**q30** Na sala de aula há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?
 - Certa: 89
 - Erradas: "90" · "98"
 - Explicação que já existe: 51 + 38 = 89. Há 89 lápis no total.

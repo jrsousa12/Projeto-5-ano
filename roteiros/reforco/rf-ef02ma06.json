@@ -21,7 +21,11 @@
         "91"
       ],
       "explicacao": "13 + 6 = 19. Ficou com 19 lápis.",
-      "origem": "mat-2731"
+      "origem": "mat-2731",
+      "porque": [
+        "13 + 6 dá 19, pois 3 + 6 = 9 (não 10); conte a partir de 13 sem incluí-lo.",
+        "91 inverteu os algarismos de 19. São 1 dezena e 9 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma06-q02",
@@ -36,7 +40,11 @@
         "51"
       ],
       "explicacao": "4 + 11 = 15. Ficou com 15 balões.",
-      "origem": "mat-2732"
+      "origem": "mat-2732",
+      "porque": [
+        "11 + 4 dá 15, pois 1 + 4 = 5. Você somou 1 a mais.",
+        "51 inverteu os algarismos de 15. O certo é 1 dezena e 5 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma06-q03",
@@ -51,7 +59,11 @@
         "21"
       ],
       "explicacao": "9 + 3 = 12. Ficou com 12 livros.",
-      "origem": "mat-2733"
+      "origem": "mat-2733",
+      "porque": [
+        "9 + 3 = 12 (complete 10 com 1 e junte os outros 2). 13 é 9 + 4.",
+        "21 inverteu os algarismos de 12. Confira: 9 + 3 = 12."
+      ]
     },
     {
       "id": "rf-ef02ma06-q04",
@@ -66,7 +78,11 @@
         "81"
       ],
       "explicacao": "4 + 14 = 18. Agora há 18 peixes.",
-      "origem": "mat-2735"
+      "origem": "mat-2735",
+      "porque": [
+        "14 + 4 dá 18, pois 4 + 4 = 8. 19 é 14 + 5.",
+        "81 inverteu os algarismos de 18. São 1 dezena e 8 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma06-q05",
@@ -81,7 +97,11 @@
         "71"
       ],
       "explicacao": "14 + 3 = 17. Ficou com 17 balas.",
-      "origem": "mat-2720"
+      "origem": "mat-2720",
+      "porque": [
+        "14 + 3 dá 17, pois 4 + 3 = 7. 18 soma 1 a mais.",
+        "71 inverteu os algarismos de 17. A soma certa é 17."
+      ]
     },
     {
       "id": "rf-ef02ma06-q06",
@@ -96,7 +116,11 @@
         "21"
       ],
       "explicacao": "10 + 2 = 12. Ficou com 12 biscoitos.",
-      "origem": "mat-2716"
+      "origem": "mat-2716",
+      "porque": [
+        "10 + 2 dá 12, pois 0 + 2 = 2. 13 é 10 + 3.",
+        "21 inverteu os algarismos de 12. Juntando 10 + 2, temos 12."
+      ]
     },
     {
       "id": "rf-ef02ma06-q07",
@@ -111,7 +135,11 @@
         "51"
       ],
       "explicacao": "5 + 10 = 15. Ficou com 15 adesivos.",
-      "origem": "mat-2717"
+      "origem": "mat-2717",
+      "porque": [
+        "5 + 10 dá 15, não 16. Você somou 1 a mais.",
+        "51 inverteu os algarismos de 15. São 1 dezena e 5 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma06-q08",
@@ -126,7 +154,11 @@
         "31"
       ],
       "explicacao": "20 − 11 = 9. Sobraram 9 maçãs.",
-      "origem": "mat-2759"
+      "origem": "mat-2759",
+      "porque": [
+        "11 foi o que Davi comeu, mas o que sobra é 20 − 11 = 9.",
+        "31 é 20 + 11 (somou em vez de tirar). Como ele comeu, faça 20 − 11 = 9."
+      ]
     },
     {
       "id": "rf-ef02ma06-q09",
@@ -141,7 +173,11 @@
         "91"
       ],
       "explicacao": "12 + 7 = 19. Ficou com 19 maçãs.",
-      "origem": "mat-2749"
+      "origem": "mat-2749",
+      "porque": [
+        "12 + 7 dá 19, pois 2 + 7 = 9. 20 é 12 + 8.",
+        "91 inverteu os algarismos de 19. Confira: 12 + 7 = 19."
+      ]
     },
     {
       "id": "rf-ef02ma06-q10",
@@ -156,7 +192,11 @@
         "20"
       ],
       "explicacao": "13 − 7 = 6. Sobraram 6 carrinhos.",
-      "origem": "mat-2808"
+      "origem": "mat-2808",
+      "porque": [
+        "14 + 7 dá 21, acima de 13. A subtração correta é 13 − 7 = 6.",
+        "20 é 13 + 7 (somou em vez de tirar). Para o que restou, faça 13 − 7 = 6."
+      ]
     },
     {
       "id": "rf-ef02ma06-q11",
@@ -171,7 +211,11 @@
         "81"
       ],
       "explicacao": "9 + 9 = 18. Havia 18 borboletas.",
-      "origem": "mat-1885"
+      "origem": "mat-1885",
+      "porque": [
+        "9 + 9 = 18; 19 é 9 + 10. Confira: 9 + 1 = 10 e 10 + 8 = 18.",
+        "81 inverteu os algarismos de 18. O dobro de 9 borboletas é 18."
+      ]
     },
     {
       "id": "rf-ef02ma06-q12",
@@ -186,7 +230,11 @@
         "21"
       ],
       "explicacao": "14 − 7 = 7. Sobraram 7 ovos.",
-      "origem": "mat-1884"
+      "origem": "mat-1884",
+      "porque": [
+        "13 + 7 dá 20, não 14. Tirando 7 de 14, sobram 7 ovos.",
+        "21 é 14 + 7 (somou em vez de tirar). Como papai usou 7, faça 14 − 7 = 7."
+      ]
     },
     {
       "id": "rf-ef02ma06-q13",
@@ -201,7 +249,11 @@
         "25 sonhos"
       ],
       "explicacao": "48 + 32 = 80; 80 − 65 = 15.",
-      "origem": "mat-273"
+      "origem": "mat-273",
+      "porque": [
+        "Você parou na primeira conta (48 + 32 = 80). Falta tirar os 65 vendidos: 80 − 65 = 15.",
+        "25 + 65 dá 90, acima de 80. O certo é 80 − 65 = 15 sonhos."
+      ]
     },
     {
       "id": "rf-ef02ma06-q14",
@@ -216,7 +268,11 @@
         "13 adesivos"
       ],
       "explicacao": "31 + 19 = 50; 50 − 27 = 23.",
-      "origem": "mat-272"
+      "origem": "mat-272",
+      "porque": [
+        "Você parou na primeira conta (31 + 19 = 50). Falta tirar os 27 colados: 50 − 27 = 23.",
+        "13 + 27 dá 40, não 50. Faça 50 − 27 = 23 adesivos."
+      ]
     },
     {
       "id": "rf-ef02ma06-q15",
@@ -231,7 +287,11 @@
         "34 flores"
       ],
       "explicacao": "39 + 21 = 60; 60 − 16 = 44.",
-      "origem": "mat-271"
+      "origem": "mat-271",
+      "porque": [
+        "Você parou na primeira conta (39 + 21 = 60). Falta tirar as 16 colhidas: 60 − 16 = 44.",
+        "34 + 16 dá 50, não 60. Faça 60 − 16 = 44 flores."
+      ]
     },
     {
       "id": "rf-ef02ma06-q16",
@@ -246,7 +306,11 @@
         "35 clipes"
       ],
       "explicacao": "58 + 22 = 80; 80 − 35 = 45.",
-      "origem": "mat-270"
+      "origem": "mat-270",
+      "porque": [
+        "Você parou na primeira conta (58 + 22 = 80). Falta tirar os 35 usados: 80 − 35 = 45.",
+        "35 foi a quantidade usada; 80 − 35 dá 45 clipes que sobraram."
+      ]
     },
     {
       "id": "rf-ef02ma06-q17",
@@ -261,7 +325,11 @@
         "18 biscoitos"
       ],
       "explicacao": "30 + 20 = 50; 50 − 22 = 28.",
-      "origem": "mat-246"
+      "origem": "mat-246",
+      "porque": [
+        "Você parou na primeira conta (30 + 20 = 50). Falta tirar os 22 comidos: 50 − 22 = 28.",
+        "18 + 22 dá 40, não 50. Confira: 50 − 22 = 28 biscoitos."
+      ]
     },
     {
       "id": "rf-ef02ma06-q18",
@@ -276,7 +344,11 @@
         "20 carros"
       ],
       "explicacao": "38 + 16 = 54; 54 − 24 = 30.",
-      "origem": "mat-247"
+      "origem": "mat-247",
+      "porque": [
+        "Você parou na primeira conta (38 + 16 = 54). Falta tirar os 24 que saíram: 54 − 24 = 30.",
+        "20 + 24 dá 44, não 54. Faça 54 − 24 = 30 carros."
+      ]
     },
     {
       "id": "rf-ef02ma06-q19",
@@ -291,7 +363,11 @@
         "20 conchas"
       ],
       "explicacao": "23 + 17 = 40; 40 − 15 = 25.",
-      "origem": "mat-244"
+      "origem": "mat-244",
+      "porque": [
+        "Você parou na primeira conta (23 + 17 = 40). Falta tirar as 15 dadas: 40 − 15 = 25.",
+        "20 + 15 dá 35, não 40. Confira: 40 − 15 = 25 conchas."
+      ]
     },
     {
       "id": "rf-ef02ma06-q20",
@@ -306,7 +382,11 @@
         "35 doces"
       ],
       "explicacao": "65 + 35 = 100; 100 − 75 = 25.",
-      "origem": "mat-275"
+      "origem": "mat-275",
+      "porque": [
+        "Você parou na primeira conta (65 + 35 = 100). Falta tirar os 75 entregues: 100 − 75 = 25.",
+        "35 + 75 dá 110, acima de 100. O certo é 100 − 75 = 25 doces."
+      ]
     },
     {
       "id": "rf-ef02ma06-q21",
@@ -321,7 +401,11 @@
         "129"
       ],
       "explicacao": "87 − 42 = 45. Sobraram 45 cerejas.",
-      "origem": "mat-1897"
+      "origem": "mat-1897",
+      "porque": [
+        "46 + 42 dá 88, um a mais que 87. Tire 42 de 87: 87 − 42 = 45.",
+        "129 é 87 + 42 (somou em vez de tirar). Como usou 42, faça 87 − 42 = 45."
+      ]
     },
     {
       "id": "rf-ef02ma06-q22",
@@ -336,7 +420,11 @@
         "81"
       ],
       "explicacao": "29 + 51 = 80. Léo guardou 80 tampinhas ao todo.",
-      "origem": "mat-687"
+      "origem": "mat-687",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' (9 + 1 = 10). O certo é 29 + 51 = 80.",
+        "81 é 29 + 52; somando 9 + 1 = 10 e 20 + 50 + 10, dá 80."
+      ]
     },
     {
       "id": "rf-ef02ma06-q23",
@@ -351,7 +439,11 @@
         "103"
       ],
       "explicacao": "75 − 28 = 47. Restaram 47 bananas.",
-      "origem": "mat-684"
+      "origem": "mat-684",
+      "porque": [
+        "Você tirou 5 de 8 nas unidades sem fazer a troca. Troque 1 dezena: 75 − 28 = 47.",
+        "103 é 75 + 28 (somou em vez de tirar). Faça 75 − 28 = 47."
+      ]
     },
     {
       "id": "rf-ef02ma06-q24",
@@ -366,7 +458,11 @@
         "82"
       ],
       "explicacao": "39 + 42 = 81. Estão 81 carros estacionados agora.",
-      "origem": "mat-685"
+      "origem": "mat-685",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' (9 + 2 = 11). O total certo é 39 + 42 = 81.",
+        "82 é 39 + 43; como 9 + 2 = 11, a unidade final é 1 (81)."
+      ]
     },
     {
       "id": "rf-ef02ma06-q25",
@@ -381,7 +477,11 @@
         "86"
       ],
       "explicacao": "67 − 19 = 48. Júlia ficou com 48 balas.",
-      "origem": "mat-682"
+      "origem": "mat-682",
+      "porque": [
+        "Você tirou 7 de 9 nas unidades sem trocar 1 dezena. Faça 67 − 19 = 48.",
+        "86 é 67 + 19 (somou em vez de tirar). Como deu 19, faça 67 − 19 = 48."
+      ]
     },
     {
       "id": "rf-ef02ma06-q26",
@@ -396,7 +496,11 @@
         "93"
       ],
       "explicacao": "46 + 46 = 92. As duas equipes fizeram 92 pontos juntas.",
-      "origem": "mat-683"
+      "origem": "mat-683",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' (6 + 6 = 12). O certo é 46 + 46 = 92.",
+        "93 é 46 + 47; 6 + 6 = 12 termina em 2, dando 92."
+      ]
     },
     {
       "id": "rf-ef02ma06-q27",
@@ -411,7 +515,11 @@
         "135"
       ],
       "explicacao": "90 − 45 = 45. Ficaram 45 blocos na caixa.",
-      "origem": "mat-680"
+      "origem": "mat-680",
+      "porque": [
+        "Você não trocou 1 dezena para tirar o 5. Confira: 55 + 45 = 100; o certo é 45.",
+        "135 é 90 + 45 (somou em vez de tirar). Faça 90 − 45 = 45."
+      ]
     },
     {
       "id": "rf-ef02ma06-q28",
@@ -426,7 +534,11 @@
         "81"
       ],
       "explicacao": "53 + 27 = 80. Há 80 peixes no lago agora.",
-      "origem": "mat-681"
+      "origem": "mat-681",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' (3 + 7 = 10). O certo é 53 + 27 = 80.",
+        "81 é 53 + 28; somando 53 + 27, obtemos exatamente 80."
+      ]
     },
     {
       "id": "rf-ef02ma06-q29",
@@ -441,7 +553,11 @@
         "126"
       ],
       "explicacao": "79 − 47 = 32. Ficaram 32 maçãs na banca.",
-      "origem": "mat-1908"
+      "origem": "mat-1908",
+      "porque": [
+        "33 + 47 dá 80, um a mais que 79. Confira: 79 − 47 = 32.",
+        "126 é 79 + 47 (somou em vez de tirar). Como vendeu 47, faça 79 − 47 = 32."
+      ]
     },
     {
       "id": "rf-ef02ma06-q30",
@@ -449,14 +565,82 @@
       "habilidade": "EF02MA06",
       "descritor": "MA-D19",
       "nivel": 3,
-      "enunciado": "Na sala do 2º ano há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?",
+      "enunciado": "Na sala de aula há 51 lápis pretos e 38 lápis coloridos. Quantos lápis há no total?",
       "alternativas": [
         "89",
         "90",
         "98"
       ],
       "explicacao": "51 + 38 = 89. Há 89 lápis no total.",
-      "origem": "mat-1909"
+      "origem": "mat-1909",
+      "porque": [
+        "51 + 38 dá 89, pois 1 + 8 = 9 e 50 + 30 = 80.",
+        "98 inverteu parte da conta; somando unidades (1 + 8 = 9) e dezenas (5 + 3 = 8), dá 89."
+      ]
     }
+  ],
+  "clau": "Em problemas de duas contas, eu resolvo a primeira etapa, anoto o resultado e volto à pergunta para finalizar sem pressa.",
+  "objetivos": [
+    "Vou aprender a perceber se o problema pede para juntar ou tirar.",
+    "Vou aprender a resolver problemas de duas etapas, uma conta de cada vez.",
+    "Vou aprender a reler a pergunta final para conferir se a resposta faz sentido."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Juntar ou tirar?",
+      "texto": "Antes de fazer a conta, descubra o que a história faz com a quantidade. Palavras como 'ganhou', 'chegaram', 'juntou' ou 'fez mais' costumam indicar **adição**. Já 'comeu', 'deu', 'usou', 'vendeu' ou 'saíram' costumam indicar **subtração**.",
+      "exemplo": "Havia 16 fichas e Marina ganhou 4: ganhou aumenta, então 16 + 4 = 20. Depois ela usou 7: usou diminui, então 20 − 7 = 13."
+    },
+    {
+      "titulo": "Problemas com duas contas",
+      "texto": "Em muitos problemas acontecem **duas ações** seguidas. Não pare na primeira conta: resolva o primeiro passo, guarde o novo total e use esse número na segunda conta.",
+      "exemplo": "Havia 25 livros, chegaram 15 e emprestaram 18. Passo 1: 25 + 15 = 40. Passo 2: 40 − 18 = 22 livros."
+    },
+    {
+      "titulo": "Trocar 1 dezena por 10 unidades",
+      "texto": "Na subtração, quando a unidade de cima é menor que a de baixo, faça a **troca**: pegue 1 dezena emprestada da casa da esquerda e transforme em 10 unidades. Não subtraia o de cima pelo de baixo ao contrário.",
+      "exemplo": "Quanto é 62 − 18? Como 2 é menor que 8, troque 1 dezena (6 vira 5) e o 2 vira 12. Agora: 12 − 8 = 4 e 5 − 1 = 4. Resultado: 44."
+    },
+    {
+      "titulo": "Somar quando passa de 9",
+      "texto": "Na adição, se a soma das unidades der 10 ou mais, escreva a unidade e leve **1 dezena** para a coluna das dezenas. Esquecer esse 'vai 1' deixa a resposta 10 unidades menor.",
+      "exemplo": "Quanto é 37 + 25? Unidades: 7 + 5 = 12 (fica 2, vai 1 dezena). Dezenas: 3 + 2 + 1 = 6. Resultado: 62."
+    },
+    {
+      "titulo": "Volte à pergunta no final",
+      "texto": "Ao terminar, releia a **pergunta final** e veja se o número faz sentido. Se a história terminou tirando coisas, o resultado tem de ser menor que o total. Se terminou juntando, tem de ser maior.",
+      "exemplo": "Em uma cesta com 50 frutas, venderam 20. Uma resposta como 70 não faz sentido, pois venderam parte delas. O certo é 50 − 20 = 30."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Parar na primeira conta em problemas que têm dois passos seguidos.",
+    "Somar os números quando a história diz que algo saiu, foi usado ou comido.",
+    "Na subtração, subtrair o algarismo menor pelo maior sem fazer a troca de 1 dezena por 10 unidades.",
+    "Na adição, esquecer de somar a dezena que subiu ('vai 1')."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Adição",
+      "significado": "Operação usada para juntar ou acrescentar quantidades."
+    },
+    {
+      "termo": "Subtração",
+      "significado": "Operação usada para retirar, separar ou descobrir o que sobrou."
+    },
+    {
+      "termo": "Troca (reagrupamento)",
+      "significado": "Passar 10 unidades para virar 1 dezena na adição, ou 1 dezena para virar 10 unidades na subtração."
+    },
+    {
+      "termo": "Problema de duas etapas",
+      "significado": "Situação que precisa de uma primeira conta e depois de uma segunda para chegar à pergunta final."
+    }
+  ],
+  "resumao": [
+    "Leia a história para decidir se ela junta (adição) ou retira (subtração).",
+    "Nos problemas de duas etapas, não pare no primeiro resultado; continue até a pergunta final.",
+    "Na adição, quando as unidades somarem 10 ou mais, lembre de somar 1 na casa das dezenas.",
+    "Na subtração, se faltar unidade em cima, troque 1 dezena por 10 unidades antes de tirar.",
+    "Sempre confira no final se o resultado é coerente com o que aconteceu na história."
   ]
 }

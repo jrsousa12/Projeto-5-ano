@@ -21,7 +21,11 @@
         "810, 805 e 795"
       ],
       "explicacao": "795 vem antes de 800, depois vem 805 e por último 810.",
-      "origem": "mat-1476"
+      "origem": "mat-1476",
+      "porque": [
+        "805 tem 8 centenas e é maior que 795 (7 centenas); comece por 795.",
+        "Essa ordem vai do maior para o menor, ao contrário do que foi pedido."
+      ]
     },
     {
       "id": "rf-ef03ma01-q02",
@@ -36,7 +40,11 @@
         "438"
       ],
       "explicacao": "Quatrocentos (400) + vinte (20) + oito (8) forma 428.",
-      "origem": "mat-1447"
+      "origem": "mat-1447",
+      "porque": [
+        "482 inverteu dezenas e unidades (quatrocentos e oitenta e dois), não vinte e oito.",
+        "438 tem 3 dezenas (trinta), mas o número pedido tem 2 dezenas (vinte)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q03",
@@ -51,7 +59,11 @@
         "Novecentos e vinte"
       ],
       "explicacao": "O número 290 se lê duzentos e noventa.",
-      "origem": "mat-1477"
+      "origem": "mat-1477",
+      "porque": [
+        "'Duzentos e nove' se escreve 209; o 9 nas dezenas vale noventa (290).",
+        "'Novecentos e vinte' seria 920; em 290, o 2 está nas centenas."
+      ]
     },
     {
       "id": "rf-ef03ma01-q04",
@@ -66,7 +78,11 @@
         "942"
       ],
       "explicacao": "Somando 900 + 30 + 2, temos 932.",
-      "origem": "mat-1474"
+      "origem": "mat-1474",
+      "porque": [
+        "923 inverteu dezenas (30) e unidades (2); a soma correta é 932.",
+        "942 tem 4 dezenas (40), mas a soma traz apenas 3 dezenas (30)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q05",
@@ -81,7 +97,11 @@
         "375"
       ],
       "explicacao": "O número 369 é maior que 360 e menor que 370.",
-      "origem": "mat-2323"
+      "origem": "mat-2323",
+      "porque": [
+        "358 é menor que 360, então fica antes do intervalo pedido.",
+        "375 é maior que 370, então passa do intervalo pedido."
+      ]
     },
     {
       "id": "rf-ef03ma01-q06",
@@ -96,7 +116,11 @@
         "691"
       ],
       "explicacao": "Seiscentos (600) + oitenta (80) + um (1) = 681.",
-      "origem": "mat-1475"
+      "origem": "mat-1475",
+      "porque": [
+        "618 inverteu oitenta e um; são 8 dezenas (80) e 1 unidade.",
+        "691 tem 9 dezenas (noventa), não 8 dezenas (oitenta)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q07",
@@ -111,7 +135,11 @@
         "750"
       ],
       "explicacao": "Quinhentos (500) + setenta (70) = 570.",
-      "origem": "mat-1472"
+      "origem": "mat-1472",
+      "porque": [
+        "507 coloca o 7 nas unidades (quinhentos e sete); setenta é 70.",
+        "750 inverteu centena e dezena (setecentos e cinquenta), não quinhentos e setenta."
+      ]
     },
     {
       "id": "rf-ef03ma01-q08",
@@ -126,7 +154,11 @@
         "As duas têm a mesma quantidade"
       ],
       "explicacao": "452 é maior que 425 porque tem 5 dezenas contra 2 dezenas.",
-      "origem": "mat-1468"
+      "origem": "mat-1468",
+      "porque": [
+        "425 tem 2 dezenas, menos que as 5 dezenas de 452.",
+        "425 e 452 usam os mesmos algarismos em ordens diferentes; 452 é maior."
+      ]
     },
     {
       "id": "rf-ef03ma01-q09",
@@ -141,7 +173,11 @@
         "Contaram a mesma quantidade"
       ],
       "explicacao": "Os dois números têm 4 centenas, mas 451 tem 5 dezenas e 415 tem só 1 dezena.",
-      "origem": "mat-2321"
+      "origem": "mat-2321",
+      "porque": [
+        "415 tem apenas 1 dezena, menos que as 5 dezenas de 451.",
+        "A ordem dos algarismos muda o valor: 451 é maior que 415."
+      ]
     },
     {
       "id": "rf-ef03ma01-q10",
@@ -156,7 +192,11 @@
         "114"
       ],
       "explicacao": "Cento (100) e quatro (4) não tem dezenas, então escrevemos 104.",
-      "origem": "mat-2319"
+      "origem": "mat-2319",
+      "porque": [
+        "140 é cento e quarenta (4 dezenas); em cento e quatro, o zero guarda a dezena.",
+        "114 é cento e quatorze (1 dezena e 4 unidades), não cento e quatro."
+      ]
     },
     {
       "id": "rf-ef03ma01-q11",
@@ -171,7 +211,11 @@
         "400"
       ],
       "explicacao": "Antes do número 410 vem o 409.",
-      "origem": "mat-1473"
+      "origem": "mat-1473",
+      "porque": [
+        "411 é o sucessor (410 + 1); antecessor é o número antes (410 − 1).",
+        "400 é 410 − 10 (uma dezena antes), não o número logo antes de 410."
+      ]
     },
     {
       "id": "rf-ef03ma01-q12",
@@ -186,7 +230,11 @@
         "418"
       ],
       "explicacao": "Em 417, o 4 ocupa as centenas e o 7 ocupa as unidades.",
-      "origem": "mat-2320"
+      "origem": "mat-2320",
+      "porque": [
+        "Em 471, o 7 está nas dezenas e o 1 nas unidades; ele precisa estar nas unidades.",
+        "Em 418, o algarismo das unidades é 8, não 7."
+      ]
     },
     {
       "id": "rf-ef03ma01-q13",
@@ -201,7 +249,11 @@
         "3"
       ],
       "explicacao": "Em 381, o 3 é centena, o 8 é dezena e o 1 é unidade.",
-      "origem": "mat-1471"
+      "origem": "mat-1471",
+      "porque": [
+        "Em 381, o 8 ocupa a ordem das dezenas (vale 80), não das unidades.",
+        "Em 381, o 3 ocupa a ordem das centenas (vale 300)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q14",
@@ -216,7 +268,11 @@
         "90"
       ],
       "explicacao": "O algarismo 8 está na ordem das dezenas, por isso vale 80.",
-      "origem": "mat-2313"
+      "origem": "mat-2313",
+      "porque": [
+        "81 junta 80 + 1; o valor posicional do algarismo 8 sozinho é 80.",
+        "90 seriam 9 dezenas; em 482 há 8 dezenas (80)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q15",
@@ -231,7 +287,11 @@
         "299"
       ],
       "explicacao": "Logo depois do 289 vem o 290.",
-      "origem": "mat-2317"
+      "origem": "mat-2317",
+      "porque": [
+        "288 é a senha anterior (289 − 1); a seguinte é 289 + 1 = 290.",
+        "299 é 289 + 10 (uma dezena a mais), não a próxima senha."
+      ]
     },
     {
       "id": "rf-ef03ma01-q16",
@@ -246,7 +306,11 @@
         "260"
       ],
       "explicacao": "Depois de 249 vem o número 250.",
-      "origem": "mat-1479"
+      "origem": "mat-1479",
+      "porque": [
+        "248 vem antes de 249 (249 − 1); depois de 249 vem 250.",
+        "260 pula 11 números (249 + 11); o número logo depois é 250."
+      ]
     },
     {
       "id": "rf-ef03ma01-q17",
@@ -261,7 +325,11 @@
         "263"
       ],
       "explicacao": "Duzentos (200) + cinquenta (50) + três (3) = 253.",
-      "origem": "mat-1465"
+      "origem": "mat-1465",
+      "porque": [
+        "235 inverteu dezenas (50) e unidades (3); o certo é 253.",
+        "263 tem 6 dezenas (sessenta), mas o número pedido tem 5 dezenas (cinquenta)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q18",
@@ -276,7 +344,11 @@
         "5º C (119 garrafas)"
       ],
       "explicacao": "Comparando: 142 é maior que 128 e 119.",
-      "origem": "mat-116"
+      "origem": "mat-116",
+      "porque": [
+        "128 tem 2 dezenas, menos que as 4 dezenas de 142.",
+        "119 tem apenas 1 dezena e foi a menor arrecadação."
+      ]
     },
     {
       "id": "rf-ef03ma01-q19",
@@ -291,7 +363,11 @@
         "251"
       ],
       "explicacao": "209 < 215 < 251.",
-      "origem": "mat-223"
+      "origem": "mat-223",
+      "porque": [
+        "215 tem 1 dezena; 209 tem 0 dezenas, portanto 209 é menor.",
+        "251 tem 5 dezenas e é o maior número dos três."
+      ]
     },
     {
       "id": "rf-ef03ma01-q20",
@@ -306,7 +382,11 @@
         "300 m, 250 m e 120 m"
       ],
       "explicacao": "120 < 250 < 300.",
-      "origem": "mat-198"
+      "origem": "mat-198",
+      "porque": [
+        "250 m é maior que 120 m; comece pela distância de 1 centena (120 m).",
+        "Essa ordem começa pela mais longa (300 m), ao contrário do pedido."
+      ]
     },
     {
       "id": "rf-ef03ma01-q21",
@@ -321,7 +401,11 @@
         "Leo (704)"
       ],
       "explicacao": "Do maior para o menor temos: 744 (1º), 740 (2º) e 704 (3º). Ana ficou em segundo.",
-      "origem": "mat-2327"
+      "origem": "mat-2327",
+      "porque": [
+        "744 é a maior pontuação (1º lugar), não o segundo lugar.",
+        "704 tem 0 dezenas e é a menor pontuação (3º lugar)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q22",
@@ -336,7 +420,11 @@
         "914"
       ],
       "explicacao": "Com 9 centenas (900), 0 dezenas e 4 unidades, escrevemos 904.",
-      "origem": "mat-2326"
+      "origem": "mat-2326",
+      "porque": [
+        "940 coloca o 4 nas dezenas e 0 nas unidades; o pedido tem 0 dezenas e 4 unidades.",
+        "914 tem 1 dezena, mas o enunciado diz 0 dezenas (904)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q23",
@@ -351,7 +439,11 @@
         "1 figurinha"
       ],
       "explicacao": "Depois do 598 vêm o 599 e o 600, então faltam 2 figurinhas.",
-      "origem": "mat-2325"
+      "origem": "mat-2325",
+      "porque": [
+        "598 + 12 daria 610, passando de 600. Faça 600 − 598 = 2.",
+        "598 + 1 dá 599, faltando ainda 1 figurinha para 600."
+      ]
     },
     {
       "id": "rf-ef03ma01-q24",
@@ -366,7 +458,11 @@
         "900"
       ],
       "explicacao": "O antecessor de 910 é 909.",
-      "origem": "mat-2329"
+      "origem": "mat-2329",
+      "porque": [
+        "911 vem logo depois de 910 (910 + 1), não antes.",
+        "900 é 910 − 10 (uma dezena antes); logo antes de 910 vem 909."
+      ]
     },
     {
       "id": "rf-ef03ma01-q25",
@@ -381,7 +477,11 @@
         "600 dezenas"
       ],
       "explicacao": "Uma centena vale 10 dezenas, então 6 centenas (600) formam 60 dezenas.",
-      "origem": "mat-2340"
+      "origem": "mat-2340",
+      "porque": [
+        "6 dezenas valem apenas 60; 600 tem 6 centenas, que são 60 dezenas.",
+        "600 é o total de unidades; 600 dezenas valeriam 6000."
+      ]
     },
     {
       "id": "rf-ef03ma01-q26",
@@ -396,7 +496,11 @@
         "4 metros"
       ],
       "explicacao": "De 995 até 1000 faltam 5 metros (996, 997, 998, 999, 1000).",
-      "origem": "mat-2343"
+      "origem": "mat-2343",
+      "porque": [
+        "995 + 15 daria 1010 m, passando de 1000 m. Faltam 5 m.",
+        "995 + 4 dá 999 m, faltando ainda 1 metro para 1000 m."
+      ]
     },
     {
       "id": "rf-ef03ma01-q27",
@@ -411,7 +515,11 @@
         "711"
       ],
       "explicacao": "Contando 3 páginas depois de 698: 699, 700 e 701.",
-      "origem": "mat-2335"
+      "origem": "mat-2335",
+      "porque": [
+        "698 + 2 dá 700; faltou contar a 3ª página (701).",
+        "698 + 3 dá 701, não 711 (que seria 698 + 13)."
+      ]
     },
     {
       "id": "rf-ef03ma01-q28",
@@ -426,7 +534,11 @@
         "691"
       ],
       "explicacao": "Colocando os algarismos do maior para o menor (9, 6 e 1), formamos 961.",
-      "origem": "mat-2344"
+      "origem": "mat-2344",
+      "porque": [
+        "916 deixou o 6 nas unidades; pondo o 6 nas dezenas temos 961, que é maior.",
+        "691 colocou o 6 nas centenas em vez do 9; 961 é o maior."
+      ]
     },
     {
       "id": "rf-ef03ma01-q29",
@@ -441,7 +553,11 @@
         "90 + 40 + 7"
       ],
       "explicacao": "947 tem 9 centenas (900), 4 dezenas (40) e 7 unidades (7).",
-      "origem": "mat-2336"
+      "origem": "mat-2336",
+      "porque": [
+        "Essa soma dá 974, invertendo as dezenas (40) com as unidades (7).",
+        "Essa soma dá 137; o 9 nas centenas vale 900, não 90."
+      ]
     },
     {
       "id": "rf-ef03ma01-q30",
@@ -456,7 +572,75 @@
         "791"
       ],
       "explicacao": "O número 719 fica entre 715 e 725 e tem 9 nas unidades.",
-      "origem": "mat-2347"
+      "origem": "mat-2347",
+      "porque": [
+        "729 é maior que 725, ficando fora do intervalo pedido.",
+        "791 passa muito de 725 e não termina em 9."
+      ]
     }
+  ],
+  "clau": "Em números de três algarismos, eu olho primeiro as centenas, depois as dezenas e nunca deixo o zero sumir.",
+  "objetivos": [
+    "Vou aprender a ler, escrever e decompor números até 1000 em centenas, dezenas e unidades.",
+    "Vou aprender a usar o zero para guardar o lugar das dezenas ou unidades vazias.",
+    "Vou aprender a comparar números começando pelas centenas e achar antecessor e sucessor."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Centena, dezena e unidade",
+      "texto": "Em um número de três algarismos, cada posição tem um valor: a **centena** (esquerda) vale 100, a **dezena** (meio) vale 10 e a **unidade** (direita) vale 1. O mesmo algarismo muda de valor conforme a casa que ocupa.",
+      "exemplo": "No número 536: o 5 está nas centenas (vale 500), o 3 está nas dezenas (vale 30) e o 6 nas unidades (vale 6). Logo: 536 = 500 + 30 + 6."
+    },
+    {
+      "titulo": "O zero que guarda o lugar",
+      "texto": "Quando uma ordem está vazia (sem dezenas ou sem unidades), escrevemos o **zero** para guardar esse lugar. Sem o zero, o número muda completamente de tamanho e de leitura.",
+      "exemplo": "'Trezentos e sete' não tem dezenas: escrevemos 307 (e não 370, que é trezentos e setenta). Já 'trezentos e setenta' não tem unidades: escrevemos 370."
+    },
+    {
+      "titulo": "Comparar começando pelas centenas",
+      "texto": "Para saber qual número é maior ou menor, compare da esquerda para a direita: primeiro as **centenas**. Se empatarem, compare as **dezenas**. Só olhe as unidades se centenas e dezenas forem iguais.",
+      "exemplo": "Compare 628 e 682: as centenas empatam (6). Nas dezenas, 8 é maior que 2. Portanto, 682 > 628. Do menor para o maior: 628, 682."
+    },
+    {
+      "titulo": "Antes e depois na virada da dezena ou centena",
+      "texto": "O **antecessor** tira 1 e o **sucessor** soma 1. Atenção especial quando o número termina em **0** ou **9**: ao voltar de 0 a dezena muda para 9 na anterior, e ao avançar de 9 a próxima vira 0.",
+      "exemplo": "Antecessor de 320: 320 − 1 = 319. Sucessor de 399: 399 + 1 = 400. Quando vira a dezena em 589, o próximo é 590."
+    },
+    {
+      "titulo": "Montar o maior número com três algarismos",
+      "texto": "Para formar o maior número possível com três algarismos diferentes, coloque o maior na casa das **centenas**, o do meio nas **dezenas** e o menor nas **unidades**.",
+      "exemplo": "Com os algarismos 2, 7 e 4: o maior número é 742 (7 na centena, 4 na dezena, 2 na unidade). O menor número é 247."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Esquecer o zero ou colocá-lo na casa errada (escrever 140 em vez de 104).",
+    "Trocar o algarismo da dezena pelo da unidade (escrever 482 em vez de 428).",
+    "Comparar números pelo último algarismo sem olhar primeiro centenas e dezenas.",
+    "Errar o antecessor ou sucessor quando muda a dezena ou a centena (como antes de 410 ou depois de 249)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Centena",
+      "significado": "Grupo de 100 unidades (ou 10 dezenas); ocupa a casa da esquerda nos números de 3 algarismos."
+    },
+    {
+      "termo": "Zero intercalado",
+      "significado": "Zero colocado no meio do número (como em 307) para marcar que não há dezenas."
+    },
+    {
+      "termo": "Decomposição",
+      "significado": "Escrita do número como soma do valor de cada casa (ex.: 536 = 500 + 30 + 6)."
+    },
+    {
+      "termo": "Valor posicional",
+      "significado": "Valor que um algarismo representa de acordo com a ordem (centena, dezena ou unidade) em que está."
+    }
+  ],
+  "resumao": [
+    "Nos números até 1000, a centena vale 100, a dezena vale 10 e a unidade vale 1.",
+    "Use o zero para guardar o lugar de uma ordem vazia (como 104 ou 570).",
+    "Compare sempre da esquerda para a direita: primeiro centenas, depois dezenas e por fim unidades.",
+    "Antecessor é tirar 1 e sucessor é somar 1, cuidando das viradas de 9 para 0 e de 0 para 9.",
+    "Para montar o maior número com três algarismos, organize-os do maior para o menor."
   ]
 }

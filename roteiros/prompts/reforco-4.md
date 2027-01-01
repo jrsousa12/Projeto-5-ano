@@ -139,7 +139,7 @@ Um bloco JSON válido **por assunto**, sem comentários e sem nada entre eles:
 
 **q12** Qual número é MENOR que 23?
 - Certa: 18
-- Erradas: "25" · "19"
+- Erradas: "25" · "32"
 - Explicação que já existe: 18 vem antes de 23, portanto é menor.
 
 **q13** Na fila da biblioteca, Ana é a oitava. Como escrevemos isso em número ordinal?

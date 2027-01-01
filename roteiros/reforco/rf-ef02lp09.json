@@ -21,7 +21,11 @@
         "! (exclamação)"
       ],
       "explicacao": "Como é uma pergunta, usamos o ponto de interrogação (?).",
-      "origem": "lp-1582"
+      "origem": "lp-1582",
+      "porque": [
+        "O ponto final serve para afirmar algo, mas 'Como você se chama' pede uma resposta.",
+        "A exclamação expressa emoção ou susto; aqui há uma pergunta direta sobre o nome."
+      ]
     },
     {
       "id": "rf-ef02lp09-q02",
@@ -36,7 +40,11 @@
         "! (exclamação)"
       ],
       "explicacao": "Como é uma frase afirmativa simples, usamos ponto final (.).",
-      "origem": "lp-1583"
+      "origem": "lp-1583",
+      "porque": [
+        "A frase não pergunta nada; ela apenas conta onde o cachorro dormiu.",
+        "Não há susto, alegria forte nem aviso em 'O cachorro dormiu no tapete'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q03",
@@ -51,7 +59,11 @@
         "! (exclamação)"
       ],
       "explicacao": "A frase faz uma pergunta e precisa do ponto de interrogação (?).",
-      "origem": "lp-1594"
+      "origem": "lp-1594",
+      "porque": [
+        "A palavra 'Quem' abre uma dúvida que exige resposta, não uma afirmação simples.",
+        "Não é um grito de emoção; 'Quem deixou a porta aberta' faz uma pergunta."
+      ]
     },
     {
       "id": "rf-ef02lp09-q04",
@@ -66,7 +78,11 @@
         "? (interrogação)"
       ],
       "explicacao": "Ao dar parabéns com emoção, usamos o ponto de exclamação (!).",
-      "origem": "lp-1596"
+      "origem": "lp-1596",
+      "porque": [
+        "Dar parabéns traz entusiasmo; o ponto final deixaria a frase sem emoção.",
+        "'Parabéns pelo desenho lindo' não faz nenhuma pergunta ao leitor."
+      ]
     },
     {
       "id": "rf-ef02lp09-q05",
@@ -81,7 +97,11 @@
         "! (exclamação)"
       ],
       "explicacao": "É uma pergunta, então termina com ponto de interrogação (?).",
-      "origem": "lp-1585"
+      "origem": "lp-1585",
+      "porque": [
+        "A palavra 'Onde' indica busca por resposta, portanto não combina com ponto final.",
+        "Não se trata de um susto ou elogio, mas de uma pergunta sobre o lápis."
+      ]
     },
     {
       "id": "rf-ef02lp09-q06",
@@ -96,7 +116,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Frases de surpresa terminam com ponto de exclamação (!).",
-      "origem": "lp-2121"
+      "origem": "lp-2121",
+      "porque": [
+        "'Nossa, como você cresceu' admira o crescimento; não espera resposta como pergunta.",
+        "O ponto final não mostra o tom de surpresa marcado pela palavra 'Nossa'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q07",
@@ -111,7 +135,11 @@
         "Que susto enorme."
       ],
       "explicacao": "'A abelha pousou na flor.' é uma afirmação simples e usa ponto final (.).",
-      "origem": "lp-2120"
+      "origem": "lp-2120",
+      "porque": [
+        "'Qual' indica uma pergunta, então deveria terminar com '?', não ponto final.",
+        "Essa frase expressa susto e pede ponto de exclamação '!' no final."
+      ]
     },
     {
       "id": "rf-ef02lp09-q08",
@@ -126,7 +154,11 @@
         "! (exclamação)"
       ],
       "explicacao": "Como é uma frase declarativa que conta o que aconteceu, usamos ponto final (.).",
-      "origem": "lp-2123"
+      "origem": "lp-2123",
+      "porque": [
+        "O registro do diário apenas conta um fato do dia, sem perguntar nada.",
+        "Não há emoção forte, susto nem aviso em relatar o desenho feito hoje."
+      ]
     },
     {
       "id": "rf-ef02lp09-q09",
@@ -141,7 +173,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Avisos urgentes levam ponto de exclamação (!) no final.",
-      "origem": "lp-2125"
+      "origem": "lp-2125",
+      "porque": [
+        "Um aviso como 'Cuidado com a poça' alerta alguém, não faz pergunta.",
+        "O ponto final não transmite a urgência pedida por um aviso rápido."
+      ]
     },
     {
       "id": "rf-ef02lp09-q10",
@@ -156,7 +192,11 @@
         "uma ordem"
       ],
       "explicacao": "O ponto de interrogação (?) transforma a afirmação em uma pergunta.",
-      "origem": "lp-2124"
+      "origem": "lp-2124",
+      "porque": [
+        "Quem indica susto é o ponto de exclamação '!', não o '?'.",
+        "O sinal '?' nunca transforma uma afirmação em ordem; ele cria uma dúvida."
+      ]
     },
     {
       "id": "rf-ef02lp09-q11",
@@ -171,7 +211,11 @@
         "! (exclamação)"
       ],
       "explicacao": "A interrogação (?) é usada em perguntas.",
-      "origem": "lp-005"
+      "origem": "lp-005",
+      "porque": [
+        "O ponto final fecha afirmações comuns, nunca perguntas diretas.",
+        "A exclamação indica emoção ou surpresa; perguntas pedem outro sinal."
+      ]
     },
     {
       "id": "rf-ef02lp09-q12",
@@ -186,7 +230,11 @@
         "Onde você mora!"
       ],
       "explicacao": "Uma pergunta termina com ponto de interrogação.",
-      "origem": "lp-088"
+      "origem": "lp-088",
+      "porque": [
+        "'Onde' abre uma pergunta; o ponto final deixa a pontuação errada.",
+        "A exclamação expressa emoção; para saber o endereço usa-se '?'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q13",
@@ -201,7 +249,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Usamos o ponto de exclamação (!) para mostrar alegria e entusiasmo.",
-      "origem": "lp-2521"
+      "origem": "lp-2521",
+      "porque": [
+        "'Viva, ganhei uma bicicleta nova' comemora uma novidade, não faz pergunta.",
+        "O ponto final apagaria a alegria e o entusiasmo expressos por 'Viva'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q14",
@@ -216,7 +268,11 @@
         "Quem trouxe brigadeiro para a festa."
       ],
       "explicacao": "Perguntas terminam com ponto de interrogação (?).",
-      "origem": "lp-2522"
+      "origem": "lp-2522",
+      "porque": [
+        "A frase pergunta sobre quem trouxe brigadeiro; não é só uma exclamação.",
+        "'Quem' inicia uma dúvida que precisa de '?', nunca ponto final."
+      ]
     },
     {
       "id": "rf-ef02lp09-q15",
@@ -231,7 +287,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Frases que começam com 'Que' admirando algo usam '!'.",
-      "origem": "lp-2529"
+      "origem": "lp-2529",
+      "porque": [
+        "Apesar do 'Que', a frase admira a estrela em vez de perguntar algo.",
+        "O ponto final não marca o tom de admiração dessa fala."
+      ]
     },
     {
       "id": "rf-ef02lp09-q16",
@@ -246,7 +306,11 @@
         "! (exclamação)"
       ],
       "explicacao": "Frases que começam com 'Por que' perguntando algo levam '?'.",
-      "origem": "lp-2528"
+      "origem": "lp-2528",
+      "porque": [
+        "A expressão 'Por que' abre uma pergunta e não combina com ponto final.",
+        "A frase busca saber o motivo do cacarejo, não expressa surpresa."
+      ]
     },
     {
       "id": "rf-ef02lp09-q17",
@@ -261,7 +325,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Expressões de dor ou susto usam ponto de exclamação (!).",
-      "origem": "lp-2532"
+      "origem": "lp-2532",
+      "porque": [
+        "'Ai, bati o joelho' relata dor e susto, sem fazer pergunta.",
+        "O ponto final não transmite a reação imediata marcada por 'Ai'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q18",
@@ -276,7 +344,11 @@
         "! (exclamação)"
       ],
       "explicacao": "É uma pergunta feita às crianças, por isso leva '?'.",
-      "origem": "lp-2533"
+      "origem": "lp-2533",
+      "porque": [
+        "A tia espera resposta sobre lavar as mãos, então não é afirmação simples.",
+        "Não é um aviso urgente nem comemoração; a frase verifica uma ação."
+      ]
     },
     {
       "id": "rf-ef02lp09-q19",
@@ -291,7 +363,11 @@
         "! (exclamação)"
       ],
       "explicacao": "A palavra 'Quando' inicia uma pergunta, que pede '?'.",
-      "origem": "lp-2530"
+      "origem": "lp-2530",
+      "porque": [
+        "'Quando' pede uma data ou momento como resposta, não aceita ponto final.",
+        "A frase pergunta sobre a visita aos primos, sem expressar susto ou alegria."
+      ]
     },
     {
       "id": "rf-ef02lp09-q20",
@@ -306,7 +382,11 @@
         ". (ponto final)"
       ],
       "explicacao": "Gritos de socorro levam ponto de exclamação (!).",
-      "origem": "lp-2537"
+      "origem": "lp-2537",
+      "porque": [
+        "'Socorro' pede ajuda com urgência e não formula uma pergunta.",
+        "O ponto final não mostra a urgência e o desespero de um pedido de socorro."
+      ]
     },
     {
       "id": "rf-ef02lp09-q21",
@@ -321,7 +401,11 @@
         "Dois-pontos (:)"
       ],
       "explicacao": "O ponto de exclamação (!) expressa emoção ou surpresa.",
-      "origem": "lp-3575"
+      "origem": "lp-3575",
+      "porque": [
+        "O ponto final fecha afirmações neutras, sem indicar espanto ou alegria.",
+        "Os dois-pontos anunciam uma fala ou lista; não mostram emoção."
+      ]
     },
     {
       "id": "rf-ef02lp09-q22",
@@ -336,7 +420,11 @@
         "Ponto de exclamação (!)"
       ],
       "explicacao": "Os dois-pontos (:) anunciam falas, explicações ou listas.",
-      "origem": "lp-3577"
+      "origem": "lp-3577",
+      "porque": [
+        "O ponto final encerra uma ideia, em vez de abrir fala ou lista.",
+        "A exclamação indica emoção ou surpresa; não anuncia começo de lista."
+      ]
     },
     {
       "id": "rf-ef02lp09-q23",
@@ -351,7 +439,11 @@
         "Vírgula (,)"
       ],
       "explicacao": "O travessão (—) marca o início da fala de um personagem.",
-      "origem": "lp-3576"
+      "origem": "lp-3576",
+      "porque": [
+        "A interrogação marca perguntas no fim da frase, não quem fala no diálogo.",
+        "A vírgula faz pausa curta e separa itens; não abre falas de personagens."
+      ]
     },
     {
       "id": "rf-ef02lp09-q24",
@@ -366,7 +458,11 @@
         "Que história incrível"
       ],
       "explicacao": "\"A biblioteca abre às oito horas\" é uma afirmação simples.",
-      "origem": "lp-3588"
+      "origem": "lp-3588",
+      "porque": [
+        "'Qual' forma uma pergunta que precisa de '?', não de ponto final.",
+        "Essa frase expressa admiração e pede exclamação '!' no final."
+      ]
     },
     {
       "id": "rf-ef02lp09-q25",
@@ -381,7 +477,11 @@
         ": (dois-pontos)"
       ],
       "explicacao": "É uma pergunta, portanto falta o ponto de interrogação (?).",
-      "origem": "lp-3598"
+      "origem": "lp-3598",
+      "porque": [
+        "'Quantos' pede um número como resposta, não é uma afirmação simples.",
+        "Os dois-pontos anunciam fala ou lista, nunca encerram uma pergunta."
+      ]
     },
     {
       "id": "rf-ef02lp09-q26",
@@ -396,7 +496,11 @@
         "Que horas são agora."
       ],
       "explicacao": "Como é uma pergunta, precisa do ponto de interrogação (?).",
-      "origem": "lp-3580"
+      "origem": "lp-3580",
+      "porque": [
+        "Aqui a frase pede o horário como resposta; a exclamação não combina.",
+        "Uma pergunta sobre as horas precisa de '?', nunca ponto final."
+      ]
     },
     {
       "id": "rf-ef02lp09-q27",
@@ -411,7 +515,11 @@
         "Dois-pontos (:)"
       ],
       "explicacao": "Frases declarativas terminam com ponto final (.).",
-      "origem": "lp-3579"
+      "origem": "lp-3579",
+      "porque": [
+        "A interrogação fecha perguntas, nunca frases afirmativas comuns.",
+        "Os dois-pontos anunciam fala ou explicação; não encerram frases afirmativas."
+      ]
     },
     {
       "id": "rf-ef02lp09-q28",
@@ -426,7 +534,11 @@
         "Ponto final (.)"
       ],
       "explicacao": "A vírgula (,) separa elementos em uma enumeração.",
-      "origem": "lp-3578"
+      "origem": "lp-3578",
+      "porque": [
+        "O travessão abre falas em diálogos; não separa frutas em uma lista.",
+        "O ponto final encerra a frase inteira, sem separar itens internos."
+      ]
     },
     {
       "id": "rf-ef02lp09-q29",
@@ -441,7 +553,11 @@
         "Comprei, pão queijo e leite."
       ],
       "explicacao": "A vírgula separa \"pão\" e \"queijo\" antes do \"e\".",
-      "origem": "lp-3582"
+      "origem": "lp-3582",
+      "porque": [
+        "Faltou vírgula entre 'pão' e 'queijo', e ela não deve ficar antes do 'e'.",
+        "A vírgula não entra logo após o verbo 'Comprei'; ela vai entre 'pão' e 'queijo'."
+      ]
     },
     {
       "id": "rf-ef02lp09-q30",
@@ -456,7 +572,78 @@
         "o fim da história"
       ],
       "explicacao": "O travessão indica o começo da fala da personagem.",
-      "origem": "lp-3583"
+      "origem": "lp-3583",
+      "porque": [
+        "O travessão justamente dá voz ao personagem no diálogo escrito.",
+        "O travessão abre a fala da mãe, não encerra a narrativa."
+      ]
     }
+  ],
+  "clau": "Os sinais de pontuação mostram o tom de cada frase; quando escolho o sinal certo, a leitura flui sem confusão.",
+  "objetivos": [
+    "Vou aprender a escolher entre ponto final, interrogação e exclamação.",
+    "Vou aprender a usar a vírgula para separar itens de uma lista.",
+    "Vou aprender a reconhecer dois-pontos e travessão nos diálogos."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Ponto final: contar ou afirmar",
+      "texto": "O **ponto final** (.) encerra frases que apenas contam um fato ou afirmam algo, sem fazer pergunta nem expressar forte emoção. Quando você lê uma frase com ponto final, a voz desce suavemente no término.",
+      "exemplo": "'A turma plantou sementes no canteiro.' A frase apenas informa o que aconteceu, por isso termina com ponto final."
+    },
+    {
+      "titulo": "Interrogação: fazer perguntas",
+      "texto": "O **ponto de interrogação** (?) fecha qualquer frase que pede uma resposta. Palavras como 'quem', 'onde', 'quando', 'qual', 'por que' e 'quantos' costumam abrir perguntas. Sem esse sinal, a dúvida não fica clara na leitura.",
+      "exemplo": "'Qual é o horário do ônibus escolar?' Como a frase espera uma resposta, ela leva ponto de interrogação no final."
+    },
+    {
+      "titulo": "Exclamação: emoção, susto ou aviso",
+      "texto": "O **ponto de exclamação** (!) mostra sentimento forte: alegria, surpresa, admiração, dor, susto ou aviso urgente. Ele também fecha frases começadas por 'Que' ou 'Como' quando admiram algo em vez de perguntar.",
+      "exemplo": "'Que dia ensolarado maravilhoso!' Não é pergunta nem aviso neutro: a frase expressa admiração, então usa exclamação."
+    },
+    {
+      "titulo": "Vírgula para separar listas",
+      "texto": "A **vírgula** (,) cria uma pequena pausa e separa os itens de uma enumeração. Entre o penúltimo e o último item, usamos a palavra 'e' no lugar da vírgula. Também não se coloca vírgula logo depois do verbo antes da lista.",
+      "exemplo": "'Levei borracha, apontador e régua.' A vírgula separa 'borracha' de 'apontador', e o 'e' liga o último item ('régua')."
+    },
+    {
+      "titulo": "Dois-pontos e travessão no diálogo",
+      "texto": "Nos diálogos, os **dois-pontos** (:) anunciam que uma fala ou lista vai começar. Logo na linha seguinte, o **travessão** (—) marca exatamente o início da fala do personagem. Assim o leitor sabe quem está falando.",
+      "exemplo": "A treinadora avisou: — O treino começa em cinco minutos. Os dois-pontos anunciam a fala, e o travessão indica a voz dela."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Usar ponto final em frases que fazem perguntas com 'quem', 'onde', 'qual', 'quando' ou 'por que'.",
+    "Confundir ponto de exclamação com interrogação em frases começadas por 'Que' ou 'Como'.",
+    "Colocar vírgula antes do 'e' no último item da lista ou logo depois do verbo."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Ponto final (.)",
+      "significado": "Sinal que encerra frases declarativas, que contam ou afirmam alguma informação."
+    },
+    {
+      "termo": "Interrogação (?)",
+      "significado": "Sinal usado no fim de perguntas que esperam uma resposta."
+    },
+    {
+      "termo": "Exclamação (!)",
+      "significado": "Sinal que marca surpresa, alegria, susto, admiração ou aviso urgente."
+    },
+    {
+      "termo": "Vírgula (,)",
+      "significado": "Sinal de pausa curta usado para separar itens de uma lista."
+    },
+    {
+      "termo": "Travessão (—)",
+      "significado": "Traço maior que indica o início da fala de um personagem no diálogo."
+    }
+  ],
+  "resumao": [
+    "O ponto final (.) encerra frases que apenas contam ou afirmam um fato.",
+    "O ponto de interrogação (?) fecha perguntas, muitas vezes abertas por quem, onde, qual ou quando.",
+    "O ponto de exclamação (!) expressa surpresa, alegria, admiração, dor, susto ou aviso rápido.",
+    "A vírgula (,) separa os itens de uma lista, deixando o 'e' entre os dois últimos elementos.",
+    "Os dois-pontos (:) anunciam a fala ou a lista, e o travessão (—) inicia a fala do personagem."
   ]
 }

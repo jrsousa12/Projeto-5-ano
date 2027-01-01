@@ -21,7 +21,11 @@
         "29"
       ],
       "explicacao": "Três grupos de 9 conchinhas somam 9 + 9 + 9 = 27 conchinhas.",
-      "origem": "mat-383"
+      "origem": "mat-383",
+      "porque": [
+        "18 é 2 × 9 (faltou 1 grupo de 9). Para 3 grupos, faça 18 + 9 = 27.",
+        "3 × 9 é 27, não 29. Confira: 9 + 9 = 18 e 18 + 9 = 27."
+      ]
     },
     {
       "id": "rf-ef02ma07-q02",
@@ -36,7 +40,11 @@
         "21"
       ],
       "explicacao": "Quatro fileiras de 7 árvores dão 4 × 7 = 28 árvores.",
-      "origem": "mat-382"
+      "origem": "mat-382",
+      "porque": [
+        "4 × 7 é 28, não 30. Some 7 quatro vezes: 7 + 7 = 14 e 14 + 14 = 28.",
+        "21 é 3 × 7 (faltou 1 fileira). Somando mais 7 árvores: 21 + 7 = 28."
+      ]
     },
     {
       "id": "rf-ef02ma07-q03",
@@ -51,7 +59,11 @@
         "4 × 6"
       ],
       "explicacao": "O 6 foi somado 5 vezes, então a conta é 5 × 6 = 30.",
-      "origem": "mat-381"
+      "origem": "mat-381",
+      "porque": [
+        "6 + 5 dá apenas 11, pois soma os dois números; o 6 aparece 5 vezes (5 × 6 = 30).",
+        "4 × 6 soma o 6 só quatro vezes (24); conte quantas vezes o 6 se repete."
+      ]
     },
     {
       "id": "rf-ef02ma07-q04",
@@ -66,7 +78,11 @@
         "8 + 6"
       ],
       "explicacao": "O número 8 aparece 6 vezes na soma.",
-      "origem": "mat-2019"
+      "origem": "mat-2019",
+      "porque": [
+        "5 × 8 soma o 8 apenas cinco vezes (40); há seis parcelas de 8 na soma.",
+        "8 + 6 dá 14, mas o 8 se repete 6 vezes: 6 × 8 = 48."
+      ]
     },
     {
       "id": "rf-ef02ma07-q05",
@@ -81,7 +97,11 @@
         "27"
       ],
       "explicacao": "Dois grupos de 9 adesivos dão 9 + 9 = 18 adesivos.",
-      "origem": "mat-380"
+      "origem": "mat-380",
+      "porque": [
+        "11 é 2 + 9 (somou em vez de multiplicar). Dois grupos de 9 dão 9 + 9 = 18.",
+        "27 é 3 × 9 (um grupo de 9 a mais). Para 2 grupos, faça 2 × 9 = 18."
+      ]
     },
     {
       "id": "rf-ef02ma07-q06",
@@ -96,7 +116,11 @@
         "26"
       ],
       "explicacao": "Três fileiras de 8 livros dão 3 × 8 = 24 livros.",
-      "origem": "mat-378"
+      "origem": "mat-378",
+      "porque": [
+        "16 é 2 × 8 (faltou 1 fileira). Com 3 fileiras de 8: 16 + 8 = 24.",
+        "3 × 8 é 24, não 26. Confira: 8 + 8 = 16 e 16 + 8 = 24."
+      ]
     },
     {
       "id": "rf-ef02ma07-q07",
@@ -111,7 +135,11 @@
         "15"
       ],
       "explicacao": "Seis pacotes de 3 pães formam 6 × 3 = 18 pães.",
-      "origem": "mat-379"
+      "origem": "mat-379",
+      "porque": [
+        "9 é 6 + 3 (somou em vez de multiplicar). São 6 pacotes de 3: 6 × 3 = 18.",
+        "15 é 5 × 3 (faltou 1 pacote). Somando mais 3 pães: 15 + 3 = 18."
+      ]
     },
     {
       "id": "rf-ef02ma07-q08",
@@ -126,7 +154,11 @@
         "49"
       ],
       "explicacao": "7 vezes 6 é igual a 42 figurinhas.",
-      "origem": "mat-2015"
+      "origem": "mat-2015",
+      "porque": [
+        "36 é 6 × 6 (faltou 1 grupo de 6). Para 7 × 6, faça 36 + 6 = 42.",
+        "49 é 7 × 7 (um 7 a mais). A conta pedida é 7 × 6 = 42."
+      ]
     },
     {
       "id": "rf-ef02ma07-q09",
@@ -141,7 +173,11 @@
         "24"
       ],
       "explicacao": "Cinco grupos de 4 balões formam 5 × 4 = 20 balões.",
-      "origem": "mat-372"
+      "origem": "mat-372",
+      "porque": [
+        "5 × 4 é 20, não 18. Conte de 4 em 4 cinco vezes: 4, 8, 12, 16, 20.",
+        "24 é 6 × 4 (1 mesa a mais). Com 5 mesas de 4: 5 × 4 = 20."
+      ]
     },
     {
       "id": "rf-ef02ma07-q10",
@@ -156,7 +192,11 @@
         "3 × 7"
       ],
       "explicacao": "Dois grupos iguais de 7 maçãs são representados por 2 × 7.",
-      "origem": "mat-373"
+      "origem": "mat-373",
+      "porque": [
+        "2 + 7 dá 9, pois junta só os dois números; grupos iguais usam × (2 × 7 = 14).",
+        "3 × 7 indica 3 grupos de 7 (21); a pergunta fala em 2 grupos."
+      ]
     },
     {
       "id": "rf-ef02ma07-q11",
@@ -171,7 +211,11 @@
         "41"
       ],
       "explicacao": "9 vezes 4 é igual a 36 laranjas.",
-      "origem": "mat-2017"
+      "origem": "mat-2017",
+      "porque": [
+        "32 é 8 × 4 (faltou 1 grupo de 4). Com 9 grupos: 32 + 4 = 36.",
+        "9 × 4 é 36, não 41. Confira: 10 × 4 = 40 e 40 − 4 = 36."
+      ]
     },
     {
       "id": "rf-ef02ma07-q12",
@@ -186,7 +230,11 @@
         "56"
       ],
       "explicacao": "8 vezes 6 é igual a 48 pés de tomate.",
-      "origem": "mat-2016"
+      "origem": "mat-2016",
+      "porque": [
+        "42 é 7 × 6 (faltou 1 fileira de 6). Somando mais 6: 42 + 6 = 48.",
+        "56 é 8 × 7 (um a mais em cada fileira). Para 8 × 6, tire 8: 48."
+      ]
     },
     {
       "id": "rf-ef02ma07-q13",
@@ -201,7 +249,11 @@
         "31"
       ],
       "explicacao": "5 fileiras de 5 mudas dão 5 + 5 + 5 + 5 + 5 = 25 mudas.",
-      "origem": "mat-938"
+      "origem": "mat-938",
+      "porque": [
+        "20 é 4 × 5 (faltou 1 fileira de 5). Somando mais 5 mudas: 20 + 5 = 25.",
+        "5 × 5 é 25, não 31. Conte de 5 em 5 cinco vezes: 5, 10, 15, 20, 25."
+      ]
     },
     {
       "id": "rf-ef02ma07-q14",
@@ -216,7 +268,11 @@
         "12"
       ],
       "explicacao": "Cinco grupos de 3 bolinhas formam 5 × 3 = 15 bolinhas.",
-      "origem": "mat-376"
+      "origem": "mat-376",
+      "porque": [
+        "8 é 5 + 3 (somou em vez de multiplicar). Em 5 grupos de 3: 5 × 3 = 15.",
+        "12 é 4 × 3 (faltou 1 grupo). Somando mais 3 bolinhas: 12 + 3 = 15."
+      ]
     },
     {
       "id": "rf-ef02ma07-q15",
@@ -231,7 +287,11 @@
         "4 + 4 + 4 + 4"
       ],
       "explicacao": "6 vezes o 4 é 4 + 4 + 4 + 4 + 4 + 4: o 4 somado seis vezes.",
-      "origem": "mat-995"
+      "origem": "mat-995",
+      "porque": [
+        "6 + 4 dá 10; 6 vezes 4 significa somar o 4 seis vezes (24).",
+        "Aqui o 4 aparece só quatro vezes (16); faltam dois 4 para dar 6 × 4 = 24."
+      ]
     },
     {
       "id": "rf-ef02ma07-q16",
@@ -246,7 +306,11 @@
         "9 − 4"
       ],
       "explicacao": "4 fileiras de 9 cadeiras é 4 × 9.",
-      "origem": "mat-989"
+      "origem": "mat-989",
+      "porque": [
+        "4 + 9 dá 13, mas 4 fileiras de 9 repetem o 9 quatro vezes (4 × 9 = 36).",
+        "9 − 4 subtrai (dá 5), em vez de juntar as 4 fileiras iguais (4 × 9)."
+      ]
     },
     {
       "id": "rf-ef02ma07-q17",
@@ -261,7 +325,11 @@
         "29"
       ],
       "explicacao": "6 grupos de 4 tampinhas somam 4 + 4 + 4 + 4 + 4 + 4 = 24 tampinhas.",
-      "origem": "mat-939"
+      "origem": "mat-939",
+      "porque": [
+        "20 é 5 × 4 (faltou 1 grupo de 4). Com 6 grupos: 20 + 4 = 24.",
+        "6 × 4 é 24, não 29. Confira: 4 + 4 + 4 = 12 e 12 + 12 = 24."
+      ]
     },
     {
       "id": "rf-ef02ma07-q18",
@@ -276,7 +344,11 @@
         "18"
       ],
       "explicacao": "Dois grupos de 6 morangos formam 6 + 6 = 12 morangos.",
-      "origem": "mat-367"
+      "origem": "mat-367",
+      "porque": [
+        "8 é 2 + 6 (somou em vez de multiplicar). Dois pratos de 6 dão 6 + 6 = 12.",
+        "18 é 3 × 6 (1 prato a mais). Com 2 pratos de 6: 2 × 6 = 12."
+      ]
     },
     {
       "id": "rf-ef02ma07-q19",
@@ -291,7 +363,11 @@
         "24"
       ],
       "explicacao": "Três fileiras de 7 vasos somam 7 + 7 + 7 = 21 vasos.",
-      "origem": "mat-374"
+      "origem": "mat-374",
+      "porque": [
+        "14 é 2 × 7 (faltou 1 fileira). Com 3 fileiras de 7: 14 + 7 = 21.",
+        "3 × 7 é 21, não 24. Confira: 7 + 7 = 14 e 14 + 7 = 21."
+      ]
     },
     {
       "id": "rf-ef02ma07-q20",
@@ -306,7 +382,11 @@
         "8 − 3"
       ],
       "explicacao": "8 pacotes de 3 biscoitos se escreve 8 × 3.",
-      "origem": "mat-990"
+      "origem": "mat-990",
+      "porque": [
+        "8 + 3 dá 11; 8 pacotes de 3 se escrevem 8 × 3 (dá 24).",
+        "8 − 3 tira 3 de 8 (dá 5), não junta os 8 pacotes iguais."
+      ]
     },
     {
       "id": "rf-ef02ma07-q21",
@@ -321,7 +401,11 @@
         "91"
       ],
       "explicacao": "9 vezes 9 é igual a 81 cartinhas.",
-      "origem": "mat-2033"
+      "origem": "mat-2033",
+      "porque": [
+        "72 é 8 × 9 (faltou 1 pacote de 9). Somando mais 9: 72 + 9 = 81.",
+        "9 × 9 é 81, não 91. Confira: 10 × 9 = 90 e 90 − 9 = 81."
+      ]
     },
     {
       "id": "rf-ef02ma07-q22",
@@ -336,7 +420,11 @@
         "81"
       ],
       "explicacao": "9 vezes 8 é igual a 72 cadeiras.",
-      "origem": "mat-2032"
+      "origem": "mat-2032",
+      "porque": [
+        "64 é 8 × 8 (faltou 1 fileira). Para 9 × 8, faça 8 × 8 + 8 = 72.",
+        "81 é 9 × 9 (1 cadeira a mais por fileira). A conta é 9 × 8 = 72."
+      ]
     },
     {
       "id": "rf-ef02ma07-q23",
@@ -351,7 +439,11 @@
         "73"
       ],
       "explicacao": "9 vezes 7 é igual a 63 azulejos.",
-      "origem": "mat-2030"
+      "origem": "mat-2030",
+      "porque": [
+        "56 é 8 × 7 (faltou 1 fileira de 7). Somando mais 7: 56 + 7 = 63.",
+        "9 × 7 é 63, não 73. Confira: 10 × 7 = 70 e 70 − 7 = 63."
+      ]
     },
     {
       "id": "rf-ef02ma07-q24",
@@ -366,7 +458,11 @@
         "59"
       ],
       "explicacao": "6 vezes 9 dá 54, tirando 4 sobram 50 balas.",
-      "origem": "mat-2037"
+      "origem": "mat-2037",
+      "porque": [
+        "Você parou na multiplicação (6 × 9 = 54). Falta tirar as 4 dadas: 54 − 4 = 50.",
+        "59 é mais que 54, mas Ana deu balas e ficou com menos. Faça 6 × 9 = 54 e depois 54 − 4 = 50."
+      ]
     },
     {
       "id": "rf-ef02ma07-q25",
@@ -381,7 +477,11 @@
         "65"
       ],
       "explicacao": "8 vezes 7 dá 56, e 56 mais 4 dá 60 tampinhas.",
-      "origem": "mat-2036"
+      "origem": "mat-2036",
+      "porque": [
+        "Você parou em 8 × 7 = 56. Falta somar as 4 tampinhas soltas: 56 + 4 = 60.",
+        "56 + 4 dá 60, não 65. Confira somando as unidades: 6 + 4 = 10."
+      ]
     },
     {
       "id": "rf-ef02ma07-q26",
@@ -396,7 +496,11 @@
         "91"
       ],
       "explicacao": "10 vezes 8 é igual a 80 biscoitos.",
-      "origem": "mat-2034"
+      "origem": "mat-2034",
+      "porque": [
+        "70 é 10 × 7 (1 biscoito a menos em cada pacote). Com 8 em cada um: 10 × 8 = 80.",
+        "10 × 8 é 80, não 91. Todo número multiplicado por 10 ganha um zero à direita."
+      ]
     },
     {
       "id": "rf-ef02ma07-q27",
@@ -411,7 +515,11 @@
         "14"
       ],
       "explicacao": "8 vezes 8 dá 64; de 64 para 70 faltam 6 adesivos.",
-      "origem": "mat-2039"
+      "origem": "mat-2039",
+      "porque": [
+        "8 × 8 é 64; se faltassem 10, o total seria 74, não 70. Faça 70 − 64 = 6.",
+        "64 + 14 dá 78, passando de 70. De 64 para 70 faltam apenas 6."
+      ]
     },
     {
       "id": "rf-ef02ma07-q28",
@@ -426,7 +534,11 @@
         "Léo tem mais"
       ],
       "explicacao": "Léo tem 7 vezes 8, que é 56; Caio tem 60, então Caio tem mais.",
-      "origem": "mat-2038"
+      "origem": "mat-2038",
+      "porque": [
+        "Léo tem 7 × 8 = 56 figurinhas, e Caio tem 60; 56 é menor que 60.",
+        "7 × 8 dá 56, que é menor que as 60 figurinhas de Caio."
+      ]
     },
     {
       "id": "rf-ef02ma07-q29",
@@ -441,7 +553,11 @@
         "51"
       ],
       "explicacao": "7 pacotes de 10 são 70; dando 1 pacote de 10, ficam 60 balas.",
-      "origem": "mat-2060"
+      "origem": "mat-2060",
+      "porque": [
+        "Você parou em 7 × 10 = 70. Falta tirar 1 pacote de 10: 70 − 10 = 60.",
+        "70 − 10 dá 60, não 51. Tire 1 dezena inteira de 70."
+      ]
     },
     {
       "id": "rf-ef02ma07-q30",
@@ -456,7 +572,69 @@
         "9"
       ],
       "explicacao": "9 pacotes de 10 são 90; para 100 faltam 10 figurinhas.",
-      "origem": "mat-2063"
+      "origem": "mat-2063",
+      "porque": [
+        "9 × 10 é 90; faltando 20, chegaria a 110. De 90 para 100 faltam 10.",
+        "9 é a quantidade de pacotes; são 90 figurinhas, faltando 10 para 100."
+      ]
     }
+  ],
+  "clau": "Quando vejo grupos iguais ou fileiras organizadas, eu troco a soma repetida por uma multiplicação e chego ao total bem mais rápido.",
+  "objetivos": [
+    "Vou aprender a entender a multiplicação como uma soma de grupos iguais.",
+    "Vou aprender a contar fileiras e colunas usando a conta de multiplicar.",
+    "Vou aprender a resolver problemas que multiplicam e depois somam ou tiram."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Multiplicar é juntar grupos iguais",
+      "texto": "A **multiplicação** (×) é um atalho para somar o mesmo número várias vezes. O primeiro número diz quantos grupos existem; o segundo mostra quantos itens há em cada grupo. Não some os dois números entre si.",
+      "exemplo": "4 cestas com 3 laranjas em cada: em vez de fazer 4 + 3 (que daria 7), some o 3 quatro vezes: 3 + 3 + 3 + 3 = 12. Em multiplicação: 4 × 3 = 12."
+    },
+    {
+      "titulo": "Fileiras e colunas",
+      "texto": "Quando os objetos estão organizados em **fileiras** e **colunas**, basta multiplicar o número de fileiras pela quantidade em cada fileira. Esse arranjo forma um retângulo e evita contar item por item.",
+      "exemplo": "3 fileiras com 5 cadeiras cada: 5 + 5 + 5 = 15. Escrevemos 3 × 5 = 15 cadeiras ao todo."
+    },
+    {
+      "titulo": "Escrever a conta certa",
+      "texto": "Para transformar uma **soma repetida** em multiplicação, conte quantas vezes o número aparece repetido. Essa quantidade vira o primeiro fator, e o número repetido vira o segundo.",
+      "exemplo": "Em 7 + 7 + 7 + 7, o número 7 aparece 4 vezes. Por isso escrevemos 4 × 7 (e não 7 + 4, que daria 11)."
+    },
+    {
+      "titulo": "Multiplicar e depois juntar ou tirar",
+      "texto": "Em alguns problemas, a multiplicação é só o **primeiro passo**. Depois de achar o total dos grupos iguais, leia o restante da frase para somar os itens soltos, tirar os que saíram ou descobrir quanto falta.",
+      "exemplo": "3 pacotes de 6 adesivos e mais 2 soltos. Passo 1: 3 × 6 = 18. Passo 2: 18 + 2 = 20 adesivos no total."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Somar os dois números (como 3 + 10) em vez de multiplicar os grupos iguais (3 × 10).",
+    "Contar um grupo a mais ou a menos na hora de somar parcelas iguais.",
+    "Parar logo após a multiplicação e esquecer de somar os soltos ou tirar o que foi dado."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Multiplicação",
+      "significado": "Operação (×) usada para juntar várias vezes a mesma quantidade de forma rápida."
+    },
+    {
+      "termo": "Soma de parcelas iguais",
+      "significado": "Adição em que o mesmo número se repete várias vezes, equivalente a uma multiplicação."
+    },
+    {
+      "termo": "Fileira",
+      "significado": "Linha reta de objetos ou pessoas organizados lado a lado."
+    },
+    {
+      "termo": "Fator",
+      "significado": "Cada número multiplicado em uma conta de vezes."
+    }
+  ],
+  "resumao": [
+    "Multiplicar é juntar grupos de mesmo tamanho sem precisar somar de um em um.",
+    "O primeiro número indica quantos grupos há; o segundo indica quantos itens existem em cada grupo.",
+    "Em fileiras iguais, multiplique a quantidade de fileiras pelos itens de cada fileira.",
+    "Nunca troque 'grupos de' por uma adição simples entre os dois números.",
+    "Em problemas de duas etapas, termine a multiplicação e depois faça a soma ou subtração final."
   ]
 }

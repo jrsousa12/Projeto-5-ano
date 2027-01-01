@@ -21,7 +21,11 @@
         "gelado"
       ],
       "explicacao": "O contrário de estar molhado é estar seco.",
-      "origem": "lp-820"
+      "origem": "lp-820",
+      "porque": [
+        "'Úmido' tem sentido parecido com 'molhado', e a pergunta pediu o contrário.",
+        "'Gelado' indica temperatura fria, não o oposto de estar molhado."
+      ]
     },
     {
       "id": "rf-ef02lp10-q02",
@@ -36,7 +40,11 @@
         "curto"
       ],
       "explicacao": "Gigante e enorme significam algo muito grande.",
-      "origem": "lp-821"
+      "origem": "lp-821",
+      "porque": [
+        "'Minúsculo' é o contrário de 'enorme', não uma palavra de mesmo sentido.",
+        "'Curto' indica pequeno comprimento; o oposto de 'enorme' não foi pedido."
+      ]
     },
     {
       "id": "rf-ef02lp10-q03",
@@ -51,7 +59,11 @@
         "esconder"
       ],
       "explicacao": "Achar e encontrar têm o mesmo sentido.",
-      "origem": "lp-825"
+      "origem": "lp-825",
+      "porque": [
+        "'Perder' é o contrário de 'achar'; a pergunta busca o mesmo sentido.",
+        "'Esconder' é tirar de vista, diferente de achar ou encontrar algo."
+      ]
     },
     {
       "id": "rf-ef02lp10-q04",
@@ -66,7 +78,11 @@
         "abrir e fechar"
       ],
       "explicacao": "Pular e saltar têm o mesmo significado.",
-      "origem": "lp-1899"
+      "origem": "lp-1899",
+      "porque": [
+        "'Subir' e 'descer' têm sentidos contrários, portanto são antônimos.",
+        "'Abrir' e 'fechar' indicam ações opostas; o pedido é por sinônimos."
+      ]
     },
     {
       "id": "rf-ef02lp10-q05",
@@ -81,7 +97,11 @@
         "preguiçoso"
       ],
       "explicacao": "Valente e corajoso são sinônimos.",
-      "origem": "lp-823"
+      "origem": "lp-823",
+      "porque": [
+        "'Medroso' é o contrário de 'valente' e mudaria totalmente o sentido da frase.",
+        "'Preguiçoso' fala de falta de disposição, sem relação com coragem."
+      ]
     },
     {
       "id": "rf-ef02lp10-q06",
@@ -96,7 +116,11 @@
         "deixou"
       ],
       "explicacao": "Auxiliar significa o mesmo que ajudar.",
-      "origem": "lp-829"
+      "origem": "lp-829",
+      "porque": [
+        "'Atrapalhou' é o contrário de 'ajudou', não um sinônimo.",
+        "'Deixou' não significa prestar ajuda à amiga; teste a troca na frase."
+      ]
     },
     {
       "id": "rf-ef02lp10-q07",
@@ -111,7 +135,11 @@
         "sorriso"
       ],
       "explicacao": "Risonha significa o mesmo que sorridente.",
-      "origem": "lp-1865"
+      "origem": "lp-1865",
+      "porque": [
+        "'Zangada' mostra mau humor, o oposto de estar sorridente.",
+        "'Sorriso' é o nome do gesto, não substitui 'sorridente' em 'estava sorriso'."
+      ]
     },
     {
       "id": "rf-ef02lp10-q08",
@@ -126,7 +154,11 @@
         "pular e saltar"
       ],
       "explicacao": "Rir e chorar têm sentidos contrários, por isso são antônimos.",
-      "origem": "lp-841"
+      "origem": "lp-841",
+      "porque": [
+        "'Alegre' e 'feliz' têm sentidos parecidos; são sinônimos, não antônimos.",
+        "'Pular' e 'saltar' expressam a mesma ação, portanto são sinônimos."
+      ]
     },
     {
       "id": "rf-ef02lp10-q09",
@@ -141,7 +173,11 @@
         "sujo"
       ],
       "explicacao": "Asseado significa limpo, bem cuidado.",
-      "origem": "lp-835"
+      "origem": "lp-835",
+      "porque": [
+        "'Bagunçado' indica desordem, sentido oposto ao de quarto limpo.",
+        "'Sujo' é o antônimo de 'limpo', não uma palavra de mesmo sentido."
+      ]
     },
     {
       "id": "rf-ef02lp10-q10",
@@ -156,7 +192,11 @@
         "pular"
       ],
       "explicacao": "Dormir é o contrário de acordar.",
-      "origem": "lp-826"
+      "origem": "lp-826",
+      "porque": [
+        "'Levantar' acontece depois de acordar; não é o contrário de acordar.",
+        "'Pular' é outra ação do corpo, sem sentido oposto a acordar."
+      ]
     },
     {
       "id": "rf-ef02lp10-q11",
@@ -171,7 +211,11 @@
         "queimado"
       ],
       "explicacao": "Saboroso e delicioso têm o mesmo sentido.",
-      "origem": "lp-2577"
+      "origem": "lp-2577",
+      "porque": [
+        "'Salgado' indica o tipo de tempero, mas um bolo pode ser doce e saboroso.",
+        "'Queimado' indica que estragou no forno, o contrário de ficar bom."
+      ]
     },
     {
       "id": "rf-ef02lp10-q12",
@@ -186,7 +230,11 @@
         "correndo"
       ],
       "explicacao": "Lentamente e devagar têm o mesmo sentido.",
-      "origem": "lp-2574"
+      "origem": "lp-2574",
+      "porque": [
+        "'Depressa' é o contrário de 'lentamente'; a questão pede o mesmo sentido.",
+        "'Correndo' indica rapidez e muda o sentido de andar bem devagar."
+      ]
     },
     {
       "id": "rf-ef02lp10-q13",
@@ -201,7 +249,11 @@
         "zangado"
       ],
       "explicacao": "Contente e satisfeito expressam alegria.",
-      "origem": "lp-2570"
+      "origem": "lp-2570",
+      "porque": [
+        "'Triste' é o contrário de 'contente'; aqui queremos o mesmo sentido.",
+        "'Zangado' expressa raiva, ideia oposta à alegria de ficar contente."
+      ]
     },
     {
       "id": "rf-ef02lp10-q14",
@@ -216,7 +268,11 @@
         "preguiçoso"
       ],
       "explicacao": "Esperto e sabido têm significados semelhantes.",
-      "origem": "lp-2562"
+      "origem": "lp-2562",
+      "porque": [
+        "'Lento' é o contrário de ágil ou esperto; não mantém o sentido da frase.",
+        "'Preguiçoso' indica falta de vontade de agir, diferente de esperto."
+      ]
     },
     {
       "id": "rf-ef02lp10-q15",
@@ -231,7 +287,11 @@
         "estreito"
       ],
       "explicacao": "Enorme e imenso são sinônimos.",
-      "origem": "lp-2566"
+      "origem": "lp-2566",
+      "porque": [
+        "'Minúsculo' é o contrário de 'enorme', portanto mudaria o tamanho do castelo.",
+        "'Estreito' significa pouco largo; não equivale a algo muito grande."
+      ]
     },
     {
       "id": "rf-ef02lp10-q16",
@@ -246,7 +306,11 @@
         "cansado"
       ],
       "explicacao": "\"Contente\" e \"feliz\" significam a mesma coisa.",
-      "origem": "lp-004"
+      "origem": "lp-004",
+      "porque": [
+        "'Triste' expressa o contrário de 'feliz', não o mesmo sentido.",
+        "'Cansado' indica falta de energia, sem relação com alegria ou felicidade."
+      ]
     },
     {
       "id": "rf-ef02lp10-q17",
@@ -261,7 +325,11 @@
         "alto"
       ],
       "explicacao": "O contrário de \"grande\" é \"pequeno\".",
-      "origem": "lp-014"
+      "origem": "lp-014",
+      "porque": [
+        "'Enorme' é sinônimo de 'grande', e a pergunta pediu o contrário.",
+        "'Alto' também indica tamanho maior; o oposto de 'grande' indica tamanho menor."
+      ]
     },
     {
       "id": "rf-ef02lp10-q18",
@@ -276,7 +344,11 @@
         "triste"
       ],
       "explicacao": "\"Belo\" e \"bonito\" significam a mesma coisa.",
-      "origem": "lp-013"
+      "origem": "lp-013",
+      "porque": [
+        "'Feio' é o contrário de 'bonito'; a pergunta busca uma palavra de mesmo sentido.",
+        "'Triste' descreve sentimento, não tem ligação com aparência bonita."
+      ]
     },
     {
       "id": "rf-ef02lp10-q19",
@@ -291,7 +363,11 @@
         "novo"
       ],
       "explicacao": "O contrário de cheio é vazio.",
-      "origem": "lp-096"
+      "origem": "lp-096",
+      "porque": [
+        "'Pesado' trata de massa e tem como oposto 'leve', não 'cheio'.",
+        "'Novo' trata de tempo de uso; o oposto de 'novo' é 'velho'."
+      ]
     },
     {
       "id": "rf-ef02lp10-q20",
@@ -306,7 +382,11 @@
         "impedir"
       ],
       "explicacao": "Auxiliar e ajudar são sinônimos.",
-      "origem": "lp-2572"
+      "origem": "lp-2572",
+      "porque": [
+        "'Atrapalhar' é o contrário de 'auxiliar', não o mesmo sentido.",
+        "'Impedir' significa bloquear alguém, o oposto de ajudar."
+      ]
     },
     {
       "id": "rf-ef02lp10-q21",
@@ -321,7 +401,11 @@
         "derrubou"
       ],
       "explicacao": "Construir e erguer têm o mesmo sentido.",
-      "origem": "lp-2594"
+      "origem": "lp-2594",
+      "porque": [
+        "'Quebrou' indica destruir em partes, o contrário de construir.",
+        "'Derrubou' significa pôr abaixo; não substitui 'construiu' na frase."
+      ]
     },
     {
       "id": "rf-ef02lp10-q22",
@@ -336,7 +420,11 @@
         "brilhar"
       ],
       "explicacao": "O antônimo de aparecer é desaparecer.",
-      "origem": "lp-2583"
+      "origem": "lp-2583",
+      "porque": [
+        "'Surgir' tem o mesmo sentido de 'aparecer', e o pedido é o contrário.",
+        "'Brilhar' descreve a luz do sol, não o oposto de aparecer."
+      ]
     },
     {
       "id": "rf-ef02lp10-q23",
@@ -351,7 +439,11 @@
         "decorar"
       ],
       "explicacao": "O antônimo de lembrar é esquecer.",
-      "origem": "lp-2593"
+      "origem": "lp-2593",
+      "porque": [
+        "'Recordar' é sinônimo de 'lembrar'; a questão quer o antônimo.",
+        "'Decorar' significa guardar na memória, ideia parecida com lembrar."
+      ]
     },
     {
       "id": "rf-ef02lp10-q24",
@@ -366,7 +458,11 @@
         "Pouco"
       ],
       "explicacao": "\"Abundante\" indica grande quantidade, o contrário de \"escasso\".",
-      "origem": "lp-3620"
+      "origem": "lp-3620",
+      "porque": [
+        "'Raro' tem sentido próximo de 'escasso', e a pergunta pede o contrário.",
+        "'Pouco' é sinônimo de 'escasso'; o oposto indica grande quantidade."
+      ]
     },
     {
       "id": "rf-ef02lp10-q25",
@@ -381,7 +477,11 @@
         "triunfar"
       ],
       "explicacao": "O contrário de vencer é perder.",
-      "origem": "lp-2601"
+      "origem": "lp-2601",
+      "porque": [
+        "'Ganhar' é sinônimo de 'vencer', não o contrário pedido.",
+        "'Triunfar' também significa vencer; procure o resultado oposto."
+      ]
     },
     {
       "id": "rf-ef02lp10-q26",
@@ -396,7 +496,11 @@
         "chegada"
       ],
       "explicacao": "O antônimo de entrada é saída.",
-      "origem": "lp-2595"
+      "origem": "lp-2595",
+      "porque": [
+        "'Portão' é apenas o objeto de passagem, não o oposto de 'entrada'.",
+        "'Chegada' tem como contrário 'partida', não 'entrada'."
+      ]
     },
     {
       "id": "rf-ef02lp10-q27",
@@ -411,7 +515,11 @@
         "acender"
       ],
       "explicacao": "O contrário de ligar é desligar.",
-      "origem": "lp-2597"
+      "origem": "lp-2597",
+      "porque": [
+        "'Conectar' é parecido com 'ligar'; a pergunta pede a ação contrária.",
+        "'Acender' também aproxima de ligar a luz, não de interromper o aparelho."
+      ]
     },
     {
       "id": "rf-ef02lp10-q28",
@@ -426,7 +534,11 @@
         "agrupar"
       ],
       "explicacao": "O contrário de juntar é separar ou espalhar.",
-      "origem": "lp-2591"
+      "origem": "lp-2591",
+      "porque": [
+        "'Reunir' é sinônimo de 'juntar', e o enunciado pede o contrário.",
+        "'Agrupar' significa pôr junto, mesma ideia de 'juntar'."
+      ]
     },
     {
       "id": "rf-ef02lp10-q29",
@@ -441,7 +553,11 @@
         "aprovar"
       ],
       "explicacao": "O contrário de aceitar é recusar.",
-      "origem": "lp-2585"
+      "origem": "lp-2585",
+      "porque": [
+        "'Receber' um convite não impede recusá-lo; falta a ideia de negar.",
+        "'Aprovar' é parecido com aceitar, não o contrário pedido."
+      ]
     },
     {
       "id": "rf-ef02lp10-q30",
@@ -456,7 +572,69 @@
         "plano"
       ],
       "explicacao": "O contrário de raso é fundo.",
-      "origem": "lp-2599"
+      "origem": "lp-2599",
+      "porque": [
+        "'Baixo' descreve pouca altura ou profundidade, parecido com 'raso'.",
+        "'Plano' indica superfície reta, sem relação com profundidade da piscina."
+      ]
     }
+  ],
+  "clau": "Testar a palavra nova dentro da mesma frase me ajuda na hora a saber se o sentido ficou parecido ou virou o contrário.",
+  "objetivos": [
+    "Vou aprender a diferenciar sinônimos e antônimos pelo sentido.",
+    "Vou aprender a testar a troca de palavras dentro da própria frase.",
+    "Vou aprender a ler o comando com atenção para não trocar igual por contrário."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Sinônimo: sentido parecido",
+      "texto": "**Sinônimos** são palavras diferentes que têm sentido igual ou muito parecido. Usamos sinônimos para evitar repetir a mesma palavra muitas vezes em um texto. Quando trocamos uma pela outra, a ideia principal da frase continua igual.",
+      "exemplo": "Em 'O atleta chegou rápido à linha de chegada', podemos trocar 'rápido' por 'veloz': 'O atleta chegou veloz à linha de chegada.' O sentido se mantém."
+    },
+    {
+      "titulo": "Antônimo: sentido contrário",
+      "texto": "**Antônimos** são palavras que têm sentidos opostos, ou seja, contrários um do outro. Quando trocamos uma palavra por seu antônimo, a frase passa a dizer a ideia invertida. Em alguns casos, prefixos como 'in-' ou 'im-' criam esse contrário.",
+      "exemplo": "O antônimo de 'claro' é 'escuro'. Já 'possível' vira seu contrário com 'im-': 'impossível'. Em 'A sala estava clara', o contrário é 'A sala estava escura'."
+    },
+    {
+      "titulo": "Leia o comando antes de responder",
+      "texto": "O engano mais comum é errar o que a pergunta pediu. Veja sempre se o enunciado busca o **mesmo sentido** (sinônimo) ou o **contrário** (antônimo). Grife ou mentalize essa palavra antes de olhar as alternativas.",
+      "exemplo": "Pergunta: 'Qual é o antônimo de abrir?' Se você marcar 'destrancar', deu sinônimo e errou. A palavra pedida é o contrário: 'fechar'."
+    },
+    {
+      "titulo": "Cuidado com palavras do mesmo assunto",
+      "texto": "Nem toda palavra que lembra o mesmo tema é sinônimo ou antônimo. Um sinônimo precisa caber no lugar exato da palavra original na frase, sem mudar a ação. Faça o **teste de substituição** em voz baixa.",
+      "exemplo": "Na frase 'O café está quente', a palavra 'xícara' pertence ao mesmo assunto, mas não substitui 'quente'. Um sinônimo adequado seria 'fervente', e um antônimo seria 'frio'."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Marcar o contrário (antônimo) quando a pergunta pediu uma palavra de mesmo sentido (sinônimo).",
+    "Marcar um sinônimo quando a pergunta pediu exatamente o oposto.",
+    "Escolher uma palavra que combina com o tema ou tem a mesma família (como 'sorriso' no lugar de 'sorridente'), mas não cabe no lugar exato da frase."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Sinônimo",
+      "significado": "Palavra diferente que tem significado igual ou muito parecido com outra."
+    },
+    {
+      "termo": "Antônimo",
+      "significado": "Palavra que expressa o sentido contrário ou oposto de outra."
+    },
+    {
+      "termo": "Prefixo de negação",
+      "significado": "Pedaço colocado no início da palavra, como 'in-' ou 'im-', para formar o contrário."
+    },
+    {
+      "termo": "Teste de substituição",
+      "significado": "Troca da palavra original pela alternativa dentro da frase para checar se o sentido se mantém."
+    }
+  ],
+  "resumao": [
+    "Sinônimos são palavras diferentes com sentidos iguais ou parecidos.",
+    "Antônimos são palavras com sentidos contrários ou opostos.",
+    "Prefixos como 'in-' e 'im-' podem transformar uma palavra em seu antônimo.",
+    "Sempre confira primeiro se a questão pede o mesmo sentido ou o contrário.",
+    "Troque a palavra dentro da frase para ter certeza de que ela cabe ali sem quebrar o sentido."
   ]
 }

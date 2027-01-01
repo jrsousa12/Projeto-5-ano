@@ -21,7 +21,11 @@
         "6"
       ],
       "explicacao": "2 × 2 = 4. São 2 grupos de 2: 2 + 2 = 4.",
-      "origem": "mat-277"
+      "origem": "mat-277",
+      "porque": [
+        "2 × 2 dá 4 (2 + 2), não 5; 5 seria 2 + 3.",
+        "6 é 3 × 2 (um grupo de 2 a mais); para 2 × 2 temos 4."
+      ]
     },
     {
       "id": "rf-ef03ma03-q02",
@@ -36,7 +40,11 @@
         "12"
       ],
       "explicacao": "3 × 3 = 9. São 3 grupos de 3: 3 + 3 + 3 = 9.",
-      "origem": "mat-282"
+      "origem": "mat-282",
+      "porque": [
+        "3 × 3 é 9 (3 + 3 + 3), não 10.",
+        "12 é 4 × 3 (um grupo de 3 a mais); 3 × 3 dá 9."
+      ]
     },
     {
       "id": "rf-ef03ma03-q03",
@@ -51,7 +59,11 @@
         "8"
       ],
       "explicacao": "3 × 2 = 6. Ao todo são 6 balas.",
-      "origem": "mat-281"
+      "origem": "mat-281",
+      "porque": [
+        "5 é 3 + 2 (somou em vez de multiplicar). Em 3 pratos de 2: 3 × 2 = 6.",
+        "8 seriam 4 pratos de 2; com 3 pratos temos 6 balas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q04",
@@ -66,7 +78,11 @@
         "9"
       ],
       "explicacao": "2 × 3 = 6. São 2 grupos de 3: 3 + 3 = 6.",
-      "origem": "mat-278"
+      "origem": "mat-278",
+      "porque": [
+        "5 é 2 + 3 (somou em vez de multiplicar). Dois grupos de 3 dão 6.",
+        "9 é 3 × 3 (1 grupo de 3 a mais). Para 2 × 3: 3 + 3 = 6."
+      ]
     },
     {
       "id": "rf-ef03ma03-q05",
@@ -81,7 +97,11 @@
         "9 × 3"
       ],
       "explicacao": "6 × 4 é igual a 24, e 8 × 3 também é igual a 24.",
-      "origem": "mat-2631"
+      "origem": "mat-2631",
+      "porque": [
+        "6 × 4 = 24, mas 7 × 3 = 21 (faltam 3 para 24).",
+        "6 × 4 = 24, mas 9 × 3 = 27 (passa 3 de 24)."
+      ]
     },
     {
       "id": "rf-ef03ma03-q06",
@@ -96,7 +116,11 @@
         "8 × 8"
       ],
       "explicacao": "Na tabuada, 7 vezes 8 é igual a 56.",
-      "origem": "mat-2633"
+      "origem": "mat-2633",
+      "porque": [
+        "6 × 9 dá 54, faltando 2 para 56. A conta que dá 56 é 7 × 8.",
+        "8 × 8 dá 64 (8 a mais que 56). Confira: 7 × 8 = 56."
+      ]
     },
     {
       "id": "rf-ef03ma03-q07",
@@ -111,7 +135,11 @@
         "16"
       ],
       "explicacao": "3 × 4 = 12. Há 12 maçãs ao todo.",
-      "origem": "mat-338"
+      "origem": "mat-338",
+      "porque": [
+        "7 é 4 + 3 (somou em vez de multiplicar). 3 cestas de 4: 3 × 4 = 12.",
+        "16 é 4 × 4 (1 cesta a mais). Com 3 cestas: 12 maçãs."
+      ]
     },
     {
       "id": "rf-ef03ma03-q08",
@@ -126,7 +154,11 @@
         "21"
       ],
       "explicacao": "2 × 7 = 14. Duas semanas têm 14 dias.",
-      "origem": "mat-355"
+      "origem": "mat-355",
+      "porque": [
+        "9 é 7 + 2 (somou em vez de multiplicar). 2 semanas: 2 × 7 = 14 dias.",
+        "21 dias são 3 semanas (3 × 7); 2 semanas têm 14 dias."
+      ]
     },
     {
       "id": "rf-ef03ma03-q09",
@@ -141,7 +173,11 @@
         "27"
       ],
       "explicacao": "2 × 9 = 18. Há 18 livros na estante.",
-      "origem": "mat-351"
+      "origem": "mat-351",
+      "porque": [
+        "11 é 2 + 9 (somou em vez de multiplicar). 2 × 9 = 9 + 9 = 18.",
+        "27 seriam 3 prateleiras de 9; com 2 prateleiras temos 18 livros."
+      ]
     },
     {
       "id": "rf-ef03ma03-q10",
@@ -156,7 +192,11 @@
         "24"
       ],
       "explicacao": "2 × 8 = 16. Ele colocou 16 biscoitos.",
-      "origem": "mat-345"
+      "origem": "mat-345",
+      "porque": [
+        "10 é 8 + 2 (somou em vez de multiplicar). 2 × 8 = 8 + 8 = 16.",
+        "24 seriam 3 pratos de 8; com 2 pratos temos 16 biscoitos."
+      ]
     },
     {
       "id": "rf-ef03ma03-q11",
@@ -171,7 +211,11 @@
         "21"
       ],
       "explicacao": "6 × 3 = 18. Há 18 tulipas no jardim.",
-      "origem": "mat-1256"
+      "origem": "mat-1256",
+      "porque": [
+        "9 é 6 + 3 (somou em vez de multiplicar). 6 vasos de 3: 6 × 3 = 18.",
+        "21 seriam 7 vasos de 3; com 6 vasos são 18 tulipas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q12",
@@ -186,7 +230,11 @@
         "24"
       ],
       "explicacao": "3 × 6 = 18. Ela arrumou 18 bolinhos.",
-      "origem": "mat-353"
+      "origem": "mat-353",
+      "porque": [
+        "9 é 3 + 6 (somou em vez de multiplicar). 3 bandejas de 6: 3 × 6 = 18.",
+        "24 seriam 4 bandejas de 6; com 3 bandejas temos 18 bolinhos."
+      ]
     },
     {
       "id": "rf-ef03ma03-q13",
@@ -201,7 +249,11 @@
         "20"
       ],
       "explicacao": "4 × 4 = 16. A janela tem 16 vidros.",
-      "origem": "mat-1257"
+      "origem": "mat-1257",
+      "porque": [
+        "8 é 4 + 4 (somou só os números). Em 4 colunas de 4: 4 × 4 = 16.",
+        "20 é 5 × 4 (1 coluna a mais). A janela tem 4 × 4 = 16 vidros."
+      ]
     },
     {
       "id": "rf-ef03ma03-q14",
@@ -216,7 +268,11 @@
         "20"
       ],
       "explicacao": "3 × 5 = 15. Há 15 lápis no total.",
-      "origem": "mat-342"
+      "origem": "mat-342",
+      "porque": [
+        "8 é 3 + 5 (somou em vez de multiplicar). 3 estojos de 5: 3 × 5 = 15.",
+        "20 seriam 4 estojos de 5; com 3 estojos temos 15 lápis."
+      ]
     },
     {
       "id": "rf-ef03ma03-q15",
@@ -231,7 +287,11 @@
         "18"
       ],
       "explicacao": "2 × 6 = 12. Ela comprou 12 ovos.",
-      "origem": "mat-341"
+      "origem": "mat-341",
+      "porque": [
+        "8 é 2 + 6 (somou em vez de multiplicar). 2 caixas de 6: 2 × 6 = 12.",
+        "18 seriam 3 caixas de 6; com 2 caixas temos 12 ovos."
+      ]
     },
     {
       "id": "rf-ef03ma03-q16",
@@ -246,7 +306,11 @@
         "18"
       ],
       "explicacao": "5 × 3 = 15. Ele encheu 15 balões.",
-      "origem": "mat-340"
+      "origem": "mat-340",
+      "porque": [
+        "8 é 5 + 3 (somou em vez de multiplicar). 5 pacotes de 3: 5 × 3 = 15.",
+        "18 seriam 6 pacotes de 3; com 5 pacotes temos 15 balões."
+      ]
     },
     {
       "id": "rf-ef03ma03-q17",
@@ -261,7 +325,11 @@
         "18"
       ],
       "explicacao": "8 × 2 = 16. 16 cerejas enfeitam o bolo.",
-      "origem": "mat-1259"
+      "origem": "mat-1259",
+      "porque": [
+        "10 é 8 + 2 (somou em vez de multiplicar). 8 duplas de 2: 8 × 2 = 16.",
+        "18 seriam 9 duplas de 2; com 8 duplas temos 16 cerejas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q18",
@@ -276,7 +344,11 @@
         "12"
       ],
       "explicacao": "5 × 2 = 10. Ficaram 10 mãos levantadas.",
-      "origem": "mat-349"
+      "origem": "mat-349",
+      "porque": [
+        "7 é 5 + 2 (somou em vez de multiplicar). 5 crianças × 2 mãos = 10.",
+        "12 mãos seriam 6 crianças; com 5 crianças temos 10 mãos."
+      ]
     },
     {
       "id": "rf-ef03ma03-q19",
@@ -291,7 +363,11 @@
         "12"
       ],
       "explicacao": "3 × 3 = 9. Eles ganharam 9 ossinhos juntos.",
-      "origem": "mat-348"
+      "origem": "mat-348",
+      "porque": [
+        "3 × 3 dá 9 ossinhos (3 + 3 + 3), não 10.",
+        "12 ossinhos seriam 4 cachorros ganhando 3; com 3 cachorros são 9."
+      ]
     },
     {
       "id": "rf-ef03ma03-q20",
@@ -306,7 +382,11 @@
         "R$ 6,00"
       ],
       "explicacao": "(3 × 2,00) + (2 × 1,00) = 6,00 + 2,00 = R$ 8,00.",
-      "origem": "mat-122"
+      "origem": "mat-122",
+      "porque": [
+        "3 maçãs dão R$ 6,00 e 2 laranjas dão R$ 2,00; somando dá R$ 8,00, não R$ 10,00.",
+        "R$ 6,00 é só o preço das 3 maçãs; faltou somar R$ 2,00 das 2 laranjas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q21",
@@ -321,7 +401,11 @@
         "35"
       ],
       "explicacao": "4 × 7 = 28. Lucas comprou 28 figurinhas.",
-      "origem": "mat-535"
+      "origem": "mat-535",
+      "porque": [
+        "11 é 4 + 7 (somou em vez de multiplicar). 4 pacotes de 7: 4 × 7 = 28.",
+        "35 é 5 × 7 (1 pacote a mais). Para 4 pacotes: 28 figurinhas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q22",
@@ -336,7 +420,11 @@
         "40"
       ],
       "explicacao": "7 × 5 = 35. Ana colou 35 adesivos.",
-      "origem": "mat-539"
+      "origem": "mat-539",
+      "porque": [
+        "12 é 7 + 5 (somou em vez de multiplicar). 7 fileiras de 5: 7 × 5 = 35.",
+        "40 é 8 × 5 (1 fileira a mais). Com 7 fileiras: 35 adesivos."
+      ]
     },
     {
       "id": "rf-ef03ma03-q23",
@@ -351,7 +439,11 @@
         "35"
       ],
       "explicacao": "4 × 7 = 28. São 28 canetinhas coloridas.",
-      "origem": "mat-2613"
+      "origem": "mat-2613",
+      "porque": [
+        "11 é 4 + 7 (somou em vez de multiplicar). 4 potes de 7: 4 × 7 = 28.",
+        "35 é 5 × 7 (1 pote a mais). Com 4 potes: 28 canetinhas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q24",
@@ -366,7 +458,11 @@
         "70"
       ],
       "explicacao": "9 × 7 = 63. Há 63 pães de queijo.",
-      "origem": "mat-2612"
+      "origem": "mat-2612",
+      "porque": [
+        "16 é 9 + 7 (somou em vez de multiplicar). 9 bandejas de 7: 9 × 7 = 63.",
+        "70 é 10 × 7 (1 bandeja a mais). Tire 7 de 70: 63."
+      ]
     },
     {
       "id": "rf-ef03ma03-q25",
@@ -381,7 +477,11 @@
         "36"
       ],
       "explicacao": "8 × 4 = 32. São 32 borboletas coladas.",
-      "origem": "mat-2611"
+      "origem": "mat-2611",
+      "porque": [
+        "12 é 8 + 4 (somou em vez de multiplicar). 8 páginas de 4: 8 × 4 = 32.",
+        "36 é 9 × 4 (1 página a mais). Com 8 páginas: 32 borboletas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q26",
@@ -396,7 +496,11 @@
         "63"
       ],
       "explicacao": "6 × 9 = 54. Mamãe usou 54 uvas verdes.",
-      "origem": "mat-2610"
+      "origem": "mat-2610",
+      "porque": [
+        "15 é 6 + 9 (somou em vez de multiplicar). 6 espetinhos de 9: 6 × 9 = 54.",
+        "63 é 7 × 9 (1 espetinho a mais). Para 6 espetinhos: 54 uvas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q27",
@@ -411,7 +515,11 @@
         "48"
       ],
       "explicacao": "15 × 3 = 45. Participam 45 jogadores.",
-      "origem": "mat-2626"
+      "origem": "mat-2626",
+      "porque": [
+        "18 é 3 + 15 (somou em vez de multiplicar). 3 × 15 = 15 + 15 + 15 = 45.",
+        "48 é 3 × 16; como são 15 por time, 3 × 15 = 45."
+      ]
     },
     {
       "id": "rf-ef03ma03-q28",
@@ -426,7 +534,11 @@
         "32"
       ],
       "explicacao": "3 × 8 = 24. São 24 cupcakes de morango.",
-      "origem": "mat-2617"
+      "origem": "mat-2617",
+      "porque": [
+        "11 é 3 + 8 (somou em vez de multiplicar). 3 caixas de 8: 3 × 8 = 24.",
+        "32 é 4 × 8 (1 caixa a mais). Com 3 caixas: 24 cupcakes."
+      ]
     },
     {
       "id": "rf-ef03ma03-q29",
@@ -441,7 +553,11 @@
         "30"
       ],
       "explicacao": "14 × 2 = 28. Há 28 rodas ao todo.",
-      "origem": "mat-2627"
+      "origem": "mat-2627",
+      "porque": [
+        "16 é 14 + 2 (somou em vez de multiplicar). 14 × 2 = 14 + 14 = 28.",
+        "30 é 15 × 2 (1 bicicleta a mais). Com 14 bicicletas: 28 rodas."
+      ]
     },
     {
       "id": "rf-ef03ma03-q30",
@@ -456,7 +572,69 @@
         "49"
       ],
       "explicacao": "6 × 7 = 42. São 42 peixinhos dourados.",
-      "origem": "mat-2616"
+      "origem": "mat-2616",
+      "porque": [
+        "13 é 6 + 7 (somou em vez de multiplicar). 6 aquários de 7: 6 × 7 = 42.",
+        "49 é 7 × 7 (1 aquário a mais). Com 6 aquários: 42 peixes."
+      ]
     }
+  ],
+  "clau": "Quando eu decoro os fatos básicos e lembro que trocar a ordem dos fatores não muda o produto, multiplico sem travar.",
+  "objetivos": [
+    "Vou aprender a usar fatos básicos da multiplicação como grupos iguais.",
+    "Vou aprender a trocar a ordem dos números na multiplicação mantendo o mesmo resultado.",
+    "Vou aprender a multiplicar preços pela quantidade e somar itens de uma tabela."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Tabuada como grupos iguais",
+      "texto": "Os **fatos básicos** da multiplicação nascem da soma de grupos iguais. Saber que 4 × 3 é 4 grupos de 3 evita erros e deixa o cálculo mental muito mais rápido.",
+      "exemplo": "Quanto é 3 × 7? São 3 grupos de 7: 7 + 7 = 14 e 14 + 7 = 21. Logo, 3 × 7 = 21 (e não 3 + 7 = 10)."
+    },
+    {
+      "titulo": "Trocar a ordem não muda o produto",
+      "texto": "Na multiplicação, você pode trocar os **fatores** de lugar sem mudar o resultado (**produto**). Isso ajuda a usar o fato da tabuada que você lembra melhor.",
+      "exemplo": "2 × 9 é igual a 9 × 2: 9 + 9 = 18. Da mesma forma, 6 × 4 = 24 e 4 × 6 = 24."
+    },
+    {
+      "titulo": "Usar uma conta conhecida para achar outra",
+      "texto": "Esqueceu um resultado da tabuada? Parta de uma conta **vizinha** que você conhece e some ou tire um grupo. Assim você descobre o produto sem chutar.",
+      "exemplo": "Para achar 8 × 6, lembre que 5 × 6 = 30. Some mais 3 grupos de 6 (18): 30 + 18 = 48. Para 9 × 8, faça 10 × 8 = 80 e tire 8: 72."
+    },
+    {
+      "titulo": "Ler tabela de preços e multiplicar",
+      "texto": "Quando uma **tabela de preços** mostra o valor de 1 unidade e alguém compra várias, multiplique o preço pela quantidade de cada produto antes de somar tudo no final.",
+      "exemplo": "Se 1 caderno custa R$ 4,00 e 1 caneta custa R$ 2,00, comprar 2 cadernos e 3 canetas dá: (2 × 4) + (3 × 2) = 8 + 6 = R$ 14,00."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Somar os dois números (como 5 + 9 = 14) quando o problema pede grupos iguais (5 × 9 = 45).",
+    "Confundir um resultado da tabuada com o resultado vizinho (um grupo a mais ou a menos).",
+    "Em tabelas de preços, somar o valor unitário de cada item sem multiplicar pela quantidade comprada."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Fatores",
+      "significado": "Os números que estão sendo multiplicados em uma conta de vezes."
+    },
+    {
+      "termo": "Produto",
+      "significado": "O resultado final de uma multiplicação."
+    },
+    {
+      "termo": "Tabela de preços",
+      "significado": "Quadro que informa quanto custa cada unidade de um produto."
+    },
+    {
+      "termo": "Cálculo mental",
+      "significado": "Forma de resolver contas de cabeça usando fatos conhecidos e atalhos."
+    }
+  ],
+  "resumao": [
+    "A multiplicação representa grupos iguais; nunca troque × por uma soma simples entre os dois números.",
+    "Trocar a ordem dos fatores não altera o produto (ex.: 3 × 7 = 7 × 3 = 21).",
+    "Se esquecer um fato da tabuada, parta de um vizinho conhecido (como × 5 ou × 10) e ajuste.",
+    "Em problemas de tabela de preços, multiplique cada preço pela quantidade antes de somar.",
+    "Confira sempre se o resultado não é um grupo a mais nem um grupo a menos."
   ]
 }

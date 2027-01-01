@@ -21,7 +21,11 @@
         "4 reais"
       ],
       "explicacao": "10 − 8 = 2 reais.",
-      "origem": "mat-3045"
+      "origem": "mat-3045",
+      "porque": [
+        "8 + 3 dá 11 reais, passando de 10. O troco é 10 − 8 = 2 reais.",
+        "8 + 4 dá 12 reais, passando de 10. Confira: 2 + 8 = 10."
+      ]
     },
     {
       "id": "rf-ef03ma24-q02",
@@ -36,7 +40,11 @@
         "4 reais"
       ],
       "explicacao": "5 − 3 = 2 reais de troco.",
-      "origem": "mat-3041"
+      "origem": "mat-3041",
+      "porque": [
+        "3 + 1 dá 4 reais, faltando 1 para 5. Faça 5 − 3 = 2 reais.",
+        "3 + 4 dá 7 reais, passando de 5. O troco certo é 2 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q03",
@@ -51,7 +59,11 @@
         "8"
       ],
       "explicacao": "5 − 3 = 2. O troco foi de 2 reais.",
-      "origem": "mat-857"
+      "origem": "mat-857",
+      "porque": [
+        "3 é o preço da borracha, não o troco. Subtraia: 5 − 3 = 2 reais.",
+        "8 é 5 + 3 (somou em vez de tirar). Troco: 5 − 3 = 2 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q04",
@@ -66,7 +78,11 @@
         "16"
       ],
       "explicacao": "10 − 6 = 4. O troco foi de 4 reais.",
-      "origem": "mat-853"
+      "origem": "mat-853",
+      "porque": [
+        "6 + 5 dá 11 reais, passando de 10. O troco é 10 − 6 = 4 reais.",
+        "16 é 10 + 6 (somou em vez de tirar). Troco: 10 − 6 = 4 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q05",
@@ -81,7 +97,11 @@
         "8 reais"
       ],
       "explicacao": "20 − 14 = 6 reais.",
-      "origem": "mat-3060"
+      "origem": "mat-3060",
+      "porque": [
+        "14 + 5 dá 19 reais, faltando 1 para 20. Faça 20 − 14 = 6 reais.",
+        "14 + 8 dá 22 reais, passando de 20. O troco certo é 6 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q06",
@@ -96,7 +116,11 @@
         "6 reais"
       ],
       "explicacao": "10 − 6 = 4 reais.",
-      "origem": "mat-3054"
+      "origem": "mat-3054",
+      "porque": [
+        "6 + 3 dá 9 reais, faltando 1 para 10. Faça 10 − 6 = 4 reais.",
+        "6 é o preço do suco; pagando com 10, o troco é 10 − 6 = 4 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q07",
@@ -111,7 +135,11 @@
         "17"
       ],
       "explicacao": "10 − 7 = 3. O troco foi de 3 reais.",
-      "origem": "mat-858"
+      "origem": "mat-858",
+      "porque": [
+        "7 + 4 dá 11 reais, passando de 10. O troco é 10 − 7 = 3 reais.",
+        "17 é 10 + 7 (somou em vez de tirar). Troco: 10 − 7 = 3 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q08",
@@ -126,7 +154,11 @@
         "16"
       ],
       "explicacao": "10 − 6 = 4. Ana recebeu 4 reais de troco.",
-      "origem": "mat-1647"
+      "origem": "mat-1647",
+      "porque": [
+        "6 + 5 dá 11 reais, passando de 10. Faça 10 − 6 = 4 reais.",
+        "Você somou o preço do suco à nota (10 + 6); troco subtrai: 10 − 6 = 4."
+      ]
     },
     {
       "id": "rf-ef03ma24-q09",
@@ -141,7 +173,11 @@
         "R$ 2,00"
       ],
       "explicacao": "3 + 4 = 7. Troco: 10 − 7 = R$ 3,00.",
-      "origem": "mat-108"
+      "origem": "mat-108",
+      "porque": [
+        "Você parou no total da compra (3 + 4 = 7). Falta tirar de 10: troco R$ 3,00.",
+        "7 + 2 dá 9 reais, faltando 1 para 10. O troco é R$ 3,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q10",
@@ -156,7 +192,11 @@
         "R$ 6,00"
       ],
       "explicacao": "14 + 2 + 2 = 18. Troco: 20 − 18 = R$ 2,00.",
-      "origem": "mat-107"
+      "origem": "mat-107",
+      "porque": [
+        "Você esqueceu de contar a segunda borracha (14 + 2 = 16). São R$ 18,00; troco R$ 2,00.",
+        "6 é 20 − 14 (não incluiu as 2 borrachas). Total 18; troco R$ 2,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q11",
@@ -171,7 +211,11 @@
         "R$ 13,00"
       ],
       "explicacao": "2 kg de banana custam R$ 10,00 e 2 mangas custam R$ 6,00. Ao todo são R$ 16,00.",
-      "origem": "mat-1659"
+      "origem": "mat-1659",
+      "porque": [
+        "8 é 5 + 3 (preço de só 1 de cada). Com 2 de cada: 10 + 6 = R$ 16,00.",
+        "13 contou 2 kg de banana (10) + só 1 manga (3). Faltou a 2ª manga (16)."
+      ]
     },
     {
       "id": "rf-ef03ma24-q12",
@@ -186,7 +230,11 @@
         "R$ 10,00"
       ],
       "explicacao": "4,00 + 3,00 + 2,00 = R$ 9,00.",
-      "origem": "mat-130"
+      "origem": "mat-130",
+      "porque": [
+        "7 é 4 + 3 (esqueceu a alface de R$ 2,00). Total: 4 + 3 + 2 = R$ 9,00.",
+        "4 + 3 + 2 dá R$ 9,00, não R$ 10,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q13",
@@ -201,7 +249,11 @@
         "R$ 6,00"
       ],
       "explicacao": "7,00 + 8,00 = R$ 15,00. Troco: 20,00 − 15,00 = R$ 5,00.",
-      "origem": "mat-131"
+      "origem": "mat-131",
+      "porque": [
+        "Você parou no total da compra (7 + 8 = 15). Troco: 20 − 15 = R$ 5,00.",
+        "15 + 6 dá 21 reais, passando de 20. O troco certo é R$ 5,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q14",
@@ -216,7 +268,11 @@
         "20 moedas"
       ],
       "explicacao": "Como cada moeda vale 1 real, 10 reais equivalem a 10 moedas de 1 real.",
-      "origem": "mat-622"
+      "origem": "mat-622",
+      "porque": [
+        "5 moedas de 1 real valem só 5 reais; para 10 reais são 10 moedas.",
+        "20 moedas de 1 real valem 20 reais, o dobro da nota de 10."
+      ]
     },
     {
       "id": "rf-ef03ma24-q15",
@@ -231,7 +287,11 @@
         "32"
       ],
       "explicacao": "20 − 12 = 8. Pedro recebeu 8 reais de troco.",
-      "origem": "mat-603"
+      "origem": "mat-603",
+      "porque": [
+        "12 é o valor gasto na padaria, não o troco. Faça 20 − 12 = 8 reais.",
+        "32 é 20 + 12 (somou em vez de tirar). Troco: 20 − 12 = 8 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q16",
@@ -246,7 +306,11 @@
         "6 reais"
       ],
       "explicacao": "1 caderno (11 reais) + 2 apontadores (6 reais) = 17 reais. Pagando com 20 reais, o troco é 20 − 17 = 3 reais.",
-      "origem": "mat-813"
+      "origem": "mat-813",
+      "porque": [
+        "Você parou no total da compra (11 + 6 = 17). Troco: 20 − 17 = 3 reais.",
+        "Você contou só 1 apontador (11 + 3 = 14); com 2 apontadores, troco é 3."
+      ]
     },
     {
       "id": "rf-ef03ma24-q17",
@@ -261,7 +325,11 @@
         "27 reais"
       ],
       "explicacao": "50 menos 37 é igual a 13 reais de troco.",
-      "origem": "mat-1669"
+      "origem": "mat-1669",
+      "porque": [
+        "Você não descontou a dezena trocada em 50 − 37. Confira: 13 + 37 = 50.",
+        "37 + 27 dá 64, muito acima de 50. O troco é 13 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q18",
@@ -276,7 +344,11 @@
         "R$ 23,00"
       ],
       "explicacao": "8 + 15 = 23 reais. De R$ 30,00 sobram R$ 7,00 de troco.",
-      "origem": "mat-1670"
+      "origem": "mat-1670",
+      "porque": [
+        "Você não descontou a dezena trocada em 30 − 23. Troco certo: R$ 7,00.",
+        "23 é o total da compra (8 + 15), não o troco de R$ 30,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q19",
@@ -291,7 +363,11 @@
         "1 nota de 20 e 2 de 5"
       ],
       "explicacao": "50 − 26 = 24 reais. Com 3 notas, ela recebeu 1 de 20 e 2 de 2 reais (20 + 2 + 2 = 24).",
-      "origem": "mat-1663"
+      "origem": "mat-1663",
+      "porque": [
+        "Essas notas somam 25 reais (10 + 10 + 5), mas o troco é 50 − 26 = 24.",
+        "Essas notas somam 30 reais (20 + 5 + 5), passando de 24 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q20",
@@ -306,7 +382,11 @@
         "R$ 16,00"
       ],
       "explicacao": "2 pastéis (R$ 12,00) + 1 caldo (R$ 4,00) = R$ 16,00. O troco para R$ 20,00 é R$ 4,00.",
-      "origem": "mat-1658"
+      "origem": "mat-1658",
+      "porque": [
+        "10 é 20 − 10 (contou só 1 pastel + caldo). Com 2 pastéis (16), troco R$ 4,00.",
+        "R$ 16,00 é o total da compra (12 + 4), não o troco de R$ 20,00."
+      ]
     },
     {
       "id": "rf-ef03ma24-q21",
@@ -321,7 +401,11 @@
         "364"
       ],
       "explicacao": "200 − 164 = 36. Ela recebeu 36 reais de troco.",
-      "origem": "mat-2513"
+      "origem": "mat-2513",
+      "porque": [
+        "164 + 37 dá 201, passando 1 de 200. O troco é 36 reais.",
+        "364 é 200 + 164 (somou em vez de tirar). Faça 200 − 164 = 36."
+      ]
     },
     {
       "id": "rf-ef03ma24-q22",
@@ -336,7 +420,11 @@
         "545"
       ],
       "explicacao": "300 − 245 = 55. O troco foi de 55 reais.",
-      "origem": "mat-2515"
+      "origem": "mat-2515",
+      "porque": [
+        "245 + 56 dá 301, passando 1 de 300. O troco é 55 reais.",
+        "545 é 300 + 245 (somou em vez de tirar). Faça 300 − 245 = 55."
+      ]
     },
     {
       "id": "rf-ef03ma24-q23",
@@ -351,7 +439,11 @@
         "37 reais"
       ],
       "explicacao": "A compra deu 36 + 15 + 24 = 75 reais; pagando com 100 reais, o troco é 25 reais.",
-      "origem": "mat-2539"
+      "origem": "mat-2539",
+      "porque": [
+        "Você parou no total da compra (36 + 15 + 24 = 75). Troco: 100 − 75 = 25.",
+        "Você contou só 1 muda de rosa (total 63); com 2 mudas (75), troco é 25."
+      ]
     },
     {
       "id": "rf-ef03ma24-q24",
@@ -366,7 +458,11 @@
         "14 reais"
       ],
       "explicacao": "Os dois livros custam 44 + 52 = 96 reais; pagando com 100 reais, sobram 4 reais.",
-      "origem": "mat-2536"
+      "origem": "mat-2536",
+      "porque": [
+        "96 é o total dos livros (44 + 52), não o troco de 100 reais.",
+        "Você esqueceu a dezena trocada em 100 − 96. Troco certo: 4 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q25",
@@ -381,7 +477,11 @@
         "23 reais"
       ],
       "explicacao": "Chapéu e bolsa custam 38 + 49 = 87 reais; pagando com 100 reais, sobram 13 reais.",
-      "origem": "mat-2533"
+      "origem": "mat-2533",
+      "porque": [
+        "87 é o total gasto (38 + 49), não o troco de 100 reais.",
+        "Você esqueceu a dezena trocada em 100 − 87. Confira: 13 + 87 = 100."
+      ]
     },
     {
       "id": "rf-ef03ma24-q26",
@@ -396,7 +496,11 @@
         "865"
       ],
       "explicacao": "500 − 365 = 135. Sobraram 135 reais de troco.",
-      "origem": "mat-2521"
+      "origem": "mat-2521",
+      "porque": [
+        "365 + 136 dá 501, passando 1 de 500. O troco é 135 reais.",
+        "865 é 500 + 365 (somou em vez de tirar). Faça 500 − 365 = 135."
+      ]
     },
     {
       "id": "rf-ef03ma24-q27",
@@ -411,7 +515,11 @@
         "176"
       ],
       "explicacao": "100 − 76 = 24. O troco foi de 24 reais.",
-      "origem": "mat-2593"
+      "origem": "mat-2593",
+      "porque": [
+        "76 + 25 dá 101, passando 1 de 100. O troco é 24 reais.",
+        "176 é 100 + 76 (somou em vez de tirar). Faça 100 − 76 = 24."
+      ]
     },
     {
       "id": "rf-ef03ma24-q28",
@@ -426,7 +534,11 @@
         "47 reais"
       ],
       "explicacao": "Camiseta e bermuda custam 35 + 28 = 63 reais; o troco para 100 reais é 37 reais.",
-      "origem": "mat-2525"
+      "origem": "mat-2525",
+      "porque": [
+        "63 é o total da compra (35 + 28), não o troco de 100 reais.",
+        "Você esqueceu a dezena trocada em 100 − 63. Confira: 37 + 63 = 100."
+      ]
     },
     {
       "id": "rf-ef03ma24-q29",
@@ -441,7 +553,11 @@
         "16 reais"
       ],
       "explicacao": "Dois sacos custam 47 + 47 = 94 reais; pagando com 100 reais, o troco é 6 reais.",
-      "origem": "mat-2556"
+      "origem": "mat-2556",
+      "porque": [
+        "94 é o preço dos 2 sacos (47 + 47), não o troco de 100 reais.",
+        "Você esqueceu a dezena trocada em 100 − 94. Troco certo: 6 reais."
+      ]
     },
     {
       "id": "rf-ef03ma24-q30",
@@ -456,7 +572,70 @@
         "24 reais"
       ],
       "explicacao": "Ração e coleira custam 64 + 22 = 86 reais; pagando com 100 reais, o troco é 14 reais.",
-      "origem": "mat-2551"
+      "origem": "mat-2551",
+      "porque": [
+        "86 é o total da compra (64 + 22), não o troco de 100 reais.",
+        "Você esqueceu a dezena trocada em 100 − 86. Confira: 14 + 86 = 100."
+      ]
     }
+  ],
+  "clau": "Para calcular o troco sem erro, eu somo primeiro tudo o que foi comprado e depois tiro esse total do dinheiro pago.",
+  "objetivos": [
+    "Vou aprender a somar compras multiplicando quando há mais de um item igual.",
+    "Vou aprender a calcular o troco subtraindo o total da compra do dinheiro entregue.",
+    "Vou aprender a ler tabelas de preços pegando apenas os produtos comprados e conferir o troco."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Somar o que foi comprado",
+      "texto": "Antes de pensar no troco, descubra o **total da compra**. Se a pessoa comprou mais de uma unidade do mesmo produto, multiplique o preço pela quantidade antes de somar os demais itens.",
+      "exemplo": "1 suco (R$ 5,00) e 2 salgados (R$ 4,00 cada): primeiro 2 × 4 = R$ 8,00. Depois some: 5 + 8 = R$ 13,00 no total."
+    },
+    {
+      "titulo": "Calcular o troco",
+      "texto": "O **troco** é o dinheiro que volta para o comprador quando ele paga mais que o valor da compra. A fórmula é sempre: **troco = dinheiro pago − total da compra**. Nunca some os dois valores.",
+      "exemplo": "A compra deu R$ 13,00 e a pessoa pagou com uma nota de R$ 20,00. Troco: 20 − 13 = R$ 7,00 (e não 20 + 13 = 33)."
+    },
+    {
+      "titulo": "Conferir o troco somando de volta",
+      "texto": "Para ter certeza de que o troco está exato, faça a **prova real**: some o valor da compra com o troco encontrado. O resultado precisa ser exatamente o dinheiro entregue no caixa.",
+      "exemplo": "Compra de R$ 13,00 e troco de R$ 7,00: 13 + 7 = 20 reais. Bateu com a nota entregue, então a conta está correta."
+    },
+    {
+      "titulo": "Ler a tabela de preços com atenção",
+      "texto": "Uma **tabela de preços** costuma listar mais produtos do que a pessoa comprou. Leia devagar quais itens entraram na compra e quantos foram, para não somar um produto que ficou fora.",
+      "exemplo": "Tabela: água R$ 3,00; bolo R$ 7,00; café R$ 5,00. Se comprou só bolo e café: 7 + 5 = R$ 12,00 (a água não entra na conta)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Responder o total da compra quando a pergunta pede o troco.",
+    "Somar o dinheiro entregue com o preço em vez de subtrair.",
+    "Somar apenas 1 unidade quando a pessoa comprou 2 ou mais itens iguais.",
+    "Incluir na soma um produto da tabela que não foi citado na compra."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Troco",
+      "significado": "Quantia devolvida ao comprador quando o pagamento é maior que o valor total da compra."
+    },
+    {
+      "termo": "Total da compra",
+      "significado": "Soma do preço de todos os itens comprados, contando as quantidades de cada um."
+    },
+    {
+      "termo": "Prova real do troco",
+      "significado": "Conferência somando o total da compra com o troco para ver se dá o valor entregue."
+    },
+    {
+      "termo": "Tabela de preços",
+      "significado": "Lista com os valores de vários produtos; só entram na conta os itens comprados."
+    }
+  ],
+  "resumao": [
+    "Calcule primeiro o total da compra, multiplicando quando houver mais de um item igual.",
+    "Troco é sempre dinheiro pago menos total da compra; nunca some os dois.",
+    "Não pare no total da compra se a pergunta pedir o troco.",
+    "Em tabelas de preços, use apenas os produtos citados no enunciado.",
+    "Confira seu troco somando: total da compra + troco = dinheiro pago."
   ]
 }

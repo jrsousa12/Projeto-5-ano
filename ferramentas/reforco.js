@@ -2,6 +2,7 @@
 // Uso: node ferramentas/reforco.js --fonte <pasta do Ler-e-Brincar> [--gravar] [--refazer]
 //      node ferramentas/reforco.js --prompts                         → roteiros/prompts/reforco-N.md (2 temas por pacote)
 //      node ferramentas/reforco.js --aplicar <resposta> [--testar] [--substituir]  → encaixa a resposta do Gemini
+//      node ferramentas/reforco.js --leitura                         → relatorios/reforco-leitura.md (para o dono revisar)
 // Grava em roteiros/reforco/<id>.json: fora do app, sem "porque" nem textos de estudo (etapa 2, Gemini).
 // Arquivo que já recebeu "porque" não é trocado, a não ser com --refazer.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -9,7 +10,7 @@ import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { RAIZ, lerJson, gravarJson } from './lib/arquivos.js';
 import { idTema, lerFonte, montar } from './lib/reforco.js';
-import { pacotes, montarPedido, lerPacote } from './lib/reforco-gemini.js';
+import { pacotes, montarPedido, lerPacote, leitura } from './lib/reforco-gemini.js';
 import { conferirTudo } from './lib/especialista/index.js';
 import { conferirAssunto as pistas } from './lib/teoria.js';
 import { conferirAssunto as contas } from './lib/conferir-contas.js';
@@ -43,6 +44,12 @@ function prompts() {
   console.log(`${lotes.length} pacotes em roteiros/prompts/ (reforco-1.md … reforco-${lotes.length}.md)`);
 }
 
+function gravarLeitura() {
+  const prontos = gravados().filter(completo);
+  writeFileSync(join(RAIZ, 'relatorios', 'reforco-leitura.md'), leitura(prontos));
+  console.log(`${prontos.length} temas em relatorios/reforco-leitura.md`);
+}
+
 function aplicar(arquivo, { testar, substituir }) {
   if (!arquivo || !existsSync(arquivo)) throw new Error('Diga o arquivo da resposta: --aplicar <arquivo>');
   const ids = new Set(lerFicha().temas.map((t) => idTema(t.hab)));
@@ -64,6 +71,7 @@ function aplicar(arquivo, { testar, substituir }) {
 
 function principal(args) {
   if (args.includes('--prompts')) { prompts(); return; }
+  if (args.includes('--leitura')) { gravarLeitura(); return; }
   if (args.includes('--aplicar')) { aplicar(args[args.indexOf('--aplicar') + 1], { testar: args.includes('--testar'), substituir: args.includes('--substituir') }); return; }
   const i = args.indexOf('--fonte');
   const fonte = i >= 0 ? args[i + 1] : '';

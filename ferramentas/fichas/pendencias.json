@@ -2,10 +2,16 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydfycmu",
-      "tipo": "conteudo",
+      "id": "pmydhtigw",
+      "tipo": "revisar",
       "detalhes": [],
-      "texto": "Dono: pedir ao Gemini os 11 pacotes do reforço (roteiros/fila-gemini.md) e enviar os arquivos aqui; o Claude encaixa com node ferramentas/reforco.js --aplicar <arquivo>"
+      "texto": "Dono: ler relatorios/reforco-leitura.md e aprovar os 22 temas do reforço"
+    },
+    {
+      "id": "pmydhtifw",
+      "tipo": "codigo-novo",
+      "detalhes": [],
+      "texto": "Reforço de 2º e 3º ano, etapa 4: passo Degrau na trilha e no painel, com testes (plano aprovado no NOTAS.md)"
     }
   ]
 }

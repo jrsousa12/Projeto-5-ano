@@ -21,7 +21,11 @@
         "5"
       ],
       "explicacao": "O fim de semana junta 2 dias: sábado e domingo.",
-      "origem": "mat-3076"
+      "origem": "mat-3076",
+      "porque": [
+        "O fim de semana tem só 2 dias (sábado e domingo), sem incluir sexta-feira.",
+        "5 é a quantidade de dias úteis (segunda a sexta), não de fim de semana."
+      ]
     },
     {
       "id": "rf-ef02ma18-q02",
@@ -36,7 +40,11 @@
         "Quinta-feira"
       ],
       "explicacao": "Antes de sábado vem sexta-feira.",
-      "origem": "mat-3070"
+      "origem": "mat-3070",
+      "porque": [
+        "Domingo vem logo depois de sábado, não antes.",
+        "Entre quinta-feira e sábado existe sexta-feira; quinta fica dois dias antes."
+      ]
     },
     {
       "id": "rf-ef02ma18-q03",
@@ -51,7 +59,11 @@
         "6"
       ],
       "explicacao": "Um ano inteiro tem 12 meses.",
-      "origem": "mat-3071"
+      "origem": "mat-3071",
+      "porque": [
+        "O ano não tem 10 meses; conte de janeiro a dezembro para achar 12.",
+        "6 meses formam apenas meio ano (um semestre), não o ano inteiro."
+      ]
     },
     {
       "id": "rf-ef02ma18-q04",
@@ -66,7 +78,11 @@
         "6 horas"
       ],
       "explicacao": "O ponteiro pequeno no 3 indica 3 horas em ponto.",
-      "origem": "mat-3072"
+      "origem": "mat-3072",
+      "porque": [
+        "O ponteiro grande no 12 indica hora em ponto; quem marca a hora é o pequeno (3).",
+        "Para 6 horas, o ponteiro pequeno deveria estar no 6, não no 3."
+      ]
     },
     {
       "id": "rf-ef02ma18-q05",
@@ -81,7 +97,11 @@
         "10"
       ],
       "explicacao": "A semana tem 7 dias: domingo a sábado.",
-      "origem": "mat-3068"
+      "origem": "mat-3068",
+      "porque": [
+        "5 dias correspondem apenas aos dias de aula (segunda a sexta), faltando sábado e domingo.",
+        "A semana completa tem 7 dias, nunca 10 dias."
+      ]
     },
     {
       "id": "rf-ef02ma18-q06",
@@ -96,7 +116,11 @@
         "Sexta-feira"
       ],
       "explicacao": "Na ordem da semana, após quarta-feira vem quinta-feira.",
-      "origem": "mat-3069"
+      "origem": "mat-3069",
+      "porque": [
+        "Terça-feira vem antes de quarta-feira; a pergunta pede o dia seguinte.",
+        "Sexta-feira pula quinta-feira e fica dois dias depois de quarta."
+      ]
     },
     {
       "id": "rf-ef02ma18-q07",
@@ -111,7 +135,11 @@
         "Dia 29 de maio"
       ],
       "explicacao": "Como maio vai até o dia 31, depois do dia 30 vem o dia 31 de maio.",
-      "origem": "mat-572"
+      "origem": "mat-572",
+      "porque": [
+        "Como maio tem 31 dias, ainda falta o dia 31 antes de chegar a 1º de junho.",
+        "Dia 29 foi ontem (30 − 1); amanhã é 30 + 1 = 31 de maio."
+      ]
     },
     {
       "id": "rf-ef02ma18-q08",
@@ -126,7 +154,11 @@
         "6 dias"
       ],
       "explicacao": "De 14 até 19 faltam 19 − 14 = 5 dias.",
-      "origem": "mat-574"
+      "origem": "mat-574",
+      "porque": [
+        "Você tirou 1 dia a menos: 19 − 14 = 5 dias (15, 16, 17, 18 e 19).",
+        "Você contou o dia 14 (hoje) junto; sem contar hoje, faltam 5 dias."
+      ]
     },
     {
       "id": "rf-ef02ma18-q09",
@@ -141,7 +173,11 @@
         "6 dias"
       ],
       "explicacao": "De segunda-feira até sexta-feira são 5 dias de aula.",
-      "origem": "mat-575"
+      "origem": "mat-575",
+      "porque": [
+        "7 dias incluem sábado e domingo; de segunda a sexta são 5 dias.",
+        "6 dias incluiriam um dia do fim de semana; segunda a sexta soma 5."
+      ]
     },
     {
       "id": "rf-ef02ma18-q10",
@@ -156,7 +192,11 @@
         "Sexta-feira"
       ],
       "explicacao": "A sequência é terça-feira, quarta-feira e quinta-feira.",
-      "origem": "mat-576"
+      "origem": "mat-576",
+      "porque": [
+        "Segunda-feira vem antes de terça-feira, fora do intervalo até quinta.",
+        "Sexta-feira vem depois de quinta-feira, fora do intervalo."
+      ]
     },
     {
       "id": "rf-ef02ma18-q11",
@@ -171,7 +211,11 @@
         "Dia 10"
       ],
       "explicacao": "Somando 7 dias ao dia 2 (2 + 7), a próxima feira será dia 9.",
-      "origem": "mat-577"
+      "origem": "mat-577",
+      "porque": [
+        "2 + 6 dá 8; uma semana inteira soma 7 dias (2 + 7 = 9).",
+        "2 + 8 dá 10 (passou 1 dia). Somando 1 semana: 2 + 7 = 9."
+      ]
     },
     {
       "id": "rf-ef02ma18-q12",
@@ -186,7 +230,11 @@
         "Maio"
       ],
       "explicacao": "Depois de março vem abril.",
-      "origem": "mat-310"
+      "origem": "mat-310",
+      "porque": [
+        "Fevereiro vem antes de março; a pergunta pede o mês seguinte.",
+        "Maio pula o mês de abril; a ordem é março, abril e maio."
+      ]
     },
     {
       "id": "rf-ef02ma18-q13",
@@ -201,7 +249,11 @@
         "Dia 16"
       ],
       "explicacao": "10 + 5 = 15. Será dia 15.",
-      "origem": "mat-312"
+      "origem": "mat-312",
+      "porque": [
+        "5 é 10 − 5 (subtraiu em vez de somar). 'Daqui a 5 dias' soma: 10 + 5 = 15.",
+        "10 + 5 dá 15, não 16. Conte 5 dias após o 10."
+      ]
     },
     {
       "id": "rf-ef02ma18-q14",
@@ -216,7 +268,11 @@
         "Dia 16"
       ],
       "explicacao": "20 − 3 = 17. Foi dia 17.",
-      "origem": "mat-313"
+      "origem": "mat-313",
+      "porque": [
+        "23 é 20 + 3 (somou em vez de voltar). 'Há 3 dias' tira: 20 − 3 = 17.",
+        "20 − 3 dá 17, não 16 (16 seria há 4 dias)."
+      ]
     },
     {
       "id": "rf-ef02ma18-q15",
@@ -231,7 +287,11 @@
         "5 semanas"
       ],
       "explicacao": "Como 1 semana tem 7 dias, 3 semanas têm 7 + 7 + 7 = 21 dias.",
-      "origem": "mat-1443"
+      "origem": "mat-1443",
+      "porque": [
+        "2 semanas têm só 14 dias (2 × 7 = 14); faltariam 7 dias para 21.",
+        "5 semanas têm 35 dias (5 × 7 = 35), bem acima de 21."
+      ]
     },
     {
       "id": "rf-ef02ma18-q16",
@@ -246,7 +306,11 @@
         "Segunda-feira"
       ],
       "explicacao": "Domingo faz parte do fim de semana e não tem aula regular.",
-      "origem": "mat-1440"
+      "origem": "mat-1440",
+      "porque": [
+        "Quarta-feira é dia útil e faz parte dos dias normais de aula.",
+        "Segunda-feira abre os 5 dias úteis de aula da semana."
+      ]
     },
     {
       "id": "rf-ef02ma18-q17",
@@ -261,7 +325,11 @@
         "Março"
       ],
       "explicacao": "Janeiro é o 1º mês e fevereiro é o 2º.",
-      "origem": "mat-1444"
+      "origem": "mat-1444",
+      "porque": [
+        "Janeiro é o 1º mês do ano; a pergunta pede o 2º.",
+        "Março é o 3º mês do ano, logo depois de fevereiro."
+      ]
     },
     {
       "id": "rf-ef02ma18-q18",
@@ -276,7 +344,11 @@
         "Maio"
       ],
       "explicacao": "A ordem dos meses é fevereiro, março e abril.",
-      "origem": "mat-1418"
+      "origem": "mat-1418",
+      "porque": [
+        "Janeiro vem antes de fevereiro, fora do meio entre fevereiro e abril.",
+        "Maio vem depois de abril, não entre fevereiro e abril."
+      ]
     },
     {
       "id": "rf-ef02ma18-q19",
@@ -291,7 +363,11 @@
         "8 meses"
       ],
       "explicacao": "Três bimestres somam 2 + 2 + 2 = 6 meses.",
-      "origem": "mat-1416"
+      "origem": "mat-1416",
+      "porque": [
+        "3 bimestres de 2 meses somam 3 × 2 = 6 meses, não 5 (3 + 2).",
+        "8 meses seriam 4 bimestres (4 × 2 = 8); com 3 bimestres temos 6."
+      ]
     },
     {
       "id": "rf-ef02ma18-q20",
@@ -306,7 +382,11 @@
         "9 dias"
       ],
       "explicacao": "De 15 até 22 faltam 7 dias (22 − 15 = 7).",
-      "origem": "mat-1394"
+      "origem": "mat-1394",
+      "porque": [
+        "22 − 15 dá 7 dias, não 6. Conte do 16 ao 22.",
+        "15 + 9 daria dia 24, passando de 22. O certo é 22 − 15 = 7."
+      ]
     },
     {
       "id": "rf-ef02ma18-q21",
@@ -321,7 +401,11 @@
         "5 dias"
       ],
       "explicacao": "De domingo a sábado são 6 dias: segunda, terça, quarta, quinta, sexta e sábado.",
-      "origem": "mat-306"
+      "origem": "mat-306",
+      "porque": [
+        "7 dias cairiam no próximo domingo; para sábado falta 1 dia a menos (6).",
+        "5 dias a partir de domingo chegam apenas na sexta-feira; sábado é o 6º."
+      ]
     },
     {
       "id": "rf-ef02ma18-q22",
@@ -336,7 +420,11 @@
         "49 dias"
       ],
       "explicacao": "6 vezes 7 dias = 42 dias.",
-      "origem": "mat-2308"
+      "origem": "mat-2308",
+      "porque": [
+        "36 é 6 × 6 (usou 6 dias por semana); cada semana tem 7 dias: 6 × 7 = 42.",
+        "49 é 7 × 7 (7 semanas); com 6 semanas são 42 dias."
+      ]
     },
     {
       "id": "rf-ef02ma18-q23",
@@ -351,7 +439,11 @@
         "76 dias"
       ],
       "explicacao": "365 − 300 = 65 dias.",
-      "origem": "mat-2301"
+      "origem": "mat-2301",
+      "porque": [
+        "55 + 300 dá 355, faltando 10 dias para 365. Faça 365 − 300 = 65.",
+        "76 + 300 dá 376, passando de 365. O certo é 65 dias."
+      ]
     },
     {
       "id": "rf-ef02ma18-q24",
@@ -366,7 +458,11 @@
         "Segunda-feira"
       ],
       "explicacao": "Dia 1º e dia 8 são sextas-feiras; dia 9 é sábado e dia 10 é domingo.",
-      "origem": "mat-2300"
+      "origem": "mat-2300",
+      "porque": [
+        "Dia 8 é sexta e dia 9 é sábado; dia 10 é o dia seguinte: domingo.",
+        "Segunda-feira seria dia 11; 1 + 7 = 8 (sexta), 9 (sábado) e 10 (domingo)."
+      ]
     },
     {
       "id": "rf-ef02ma18-q25",
@@ -381,7 +477,11 @@
         "5 semanas"
       ],
       "explicacao": "3 vezes 7 dias = 21 dias.",
-      "origem": "mat-2302"
+      "origem": "mat-2302",
+      "porque": [
+        "2 semanas duram apenas 14 dias (2 × 7 = 14); 21 dias equivalem a 3 semanas.",
+        "5 semanas duram 35 dias (5 × 7 = 35), acima de 21 dias."
+      ]
     },
     {
       "id": "rf-ef02ma18-q26",
@@ -396,7 +496,11 @@
         "30 meses"
       ],
       "explicacao": "Um ano tem 12 meses; 12 + 12 + 12 = 36 meses.",
-      "origem": "mat-2279"
+      "origem": "mat-2279",
+      "porque": [
+        "24 meses são apenas 2 anos (2 × 12 = 24); faltou somar mais 12.",
+        "3 anos de 12 meses somam 3 × 12 = 36 meses, não 30 (3 × 10)."
+      ]
     },
     {
       "id": "rf-ef02ma18-q27",
@@ -411,7 +515,11 @@
         "7 semanas"
       ],
       "explicacao": "5 vezes 7 dias = 35 dias, então foram 5 semanas.",
-      "origem": "mat-2278"
+      "origem": "mat-2278",
+      "porque": [
+        "4 semanas são 28 dias (4 × 7 = 28); faltaram 7 dias para 35.",
+        "7 semanas seriam 49 dias (7 × 7 = 49); com 35 dias temos 5 semanas."
+      ]
     },
     {
       "id": "rf-ef02ma18-q28",
@@ -426,7 +534,11 @@
         "7 meses"
       ],
       "explicacao": "Faltam agosto, setembro, outubro, novembro e dezembro: 5 meses.",
-      "origem": "mat-2289"
+      "origem": "mat-2289",
+      "porque": [
+        "Você deixou agosto de fora; contando a partir do início de agosto até dezembro são 5 meses.",
+        "7 meses foram os que já passaram (janeiro a julho), não os que faltam."
+      ]
     },
     {
       "id": "rf-ef02ma18-q29",
@@ -441,7 +553,11 @@
         "61 dias"
       ],
       "explicacao": "31 + 31 = 62 dias.",
-      "origem": "mat-2284"
+      "origem": "mat-2284",
+      "porque": [
+        "60 é 30 + 30; julho e agosto têm 31 dias cada: 31 + 31 = 62.",
+        "61 é 31 + 30; como ambos têm 31 dias, a soma dá 62."
+      ]
     },
     {
       "id": "rf-ef02ma18-q30",
@@ -456,7 +572,75 @@
         "8 meses"
       ],
       "explicacao": "Março, abril, maio, junho, julho e agosto: são 6 meses.",
-      "origem": "mat-2285"
+      "origem": "mat-2285",
+      "porque": [
+        "8 − 3 = 5 não inclui março e agosto juntos; contando ambos, são 6 meses.",
+        "8 é apenas o número do mês de agosto; faltou tirar janeiro e fevereiro."
+      ]
     }
+  ],
+  "clau": "Quando eu conto dias e semanas no calendário, nunca conto o dia de hoje como se já tivesse passado.",
+  "objetivos": [
+    "Vou aprender a colocar os 7 dias da semana e os 12 meses do ano em ordem.",
+    "Vou aprender a contar quantos dias faltam entre duas datas sem contar o dia de hoje.",
+    "Vou aprender a converter semanas em dias, anos em meses e ler horas em ponto."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Dias da semana em ordem",
+      "texto": "Uma **semana** inteira tem **7 dias**: domingo, segunda-feira, terça-feira, quarta-feira, quinta-feira, sexta-feira e sábado. De segunda a sexta são 5 dias úteis (de aula), e sábado e domingo formam o fim de semana (2 dias).",
+      "exemplo": "Que dia vem logo antes de quinta-feira? Quarta-feira. E logo depois de quinta-feira? Sexta-feira. Os 5 dias úteis mais 2 do fim de semana dão 7 dias."
+    },
+    {
+      "titulo": "Os 12 meses do ano",
+      "texto": "Um **ano completo** tem **12 meses** na ordem: janeiro, fevereiro, março, abril, maio, junho, julho, agosto, setembro, outubro, novembro e dezembro. Um **bimestre** junta 2 meses.",
+      "exemplo": "Qual é o 5º mês do ano? Conte: janeiro (1º), fevereiro (2º), março (3º), abril (4º), maio (5º). Em 2 anos há 12 + 12 = 24 meses."
+    },
+    {
+      "titulo": "Contar quantos dias faltam",
+      "texto": "Para saber quantos dias faltam de uma data até outra, faça uma **subtração** (data futura menos data de hoje). Assim você não comete o erro de contar o dia de hoje como um dia que já passou.",
+      "exemplo": "Hoje é dia 6 e a festa será dia 11. Faça: 11 − 6 = 5 dias (contando: 7, 8, 9, 10 e 11). Já quando o problema diz 'contando o início e o fim', inclua os dois."
+    },
+    {
+      "titulo": "Semanas em dias e virada do mês",
+      "texto": "Como **1 semana = 7 dias**, somar 7 dias mantém o mesmo dia da semana seguinte. E antes de virar o mês, confira quantos dias o mês atual tem (30, 31 ou 28/29 em fevereiro).",
+      "exemplo": "Se dia 4 foi terça-feira, somando 7 dias (4 + 7 = 11), dia 11 também é terça-feira. E 4 semanas completas têm 4 × 7 = 28 dias."
+    },
+    {
+      "titulo": "Hora em ponto no relógio de ponteiros",
+      "texto": "No relógio analógico, o **ponteiro pequeno** indica a hora e o **ponteiro grande** indica os minutos. Quando o ponteiro grande aponta exatamente para o **12**, é uma **hora em ponto**.",
+      "exemplo": "Ponteiro grande no 12 e ponteiro pequeno no 9: são exatamente 9 horas em ponto."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Contar o dia de hoje ao calcular quantos dias faltam para uma data futura.",
+    "Usar 5 dias (só dias de aula) ou 10 dias no lugar de 7 dias para uma semana inteira.",
+    "Trocar 'antes' por 'depois' ou pular um dia/mês na sequência.",
+    "Ler o ponteiro grande (minutos) como se fosse a hora em ponto no relógio."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Semana",
+      "significado": "Período de 7 dias seguidos, de domingo até sábado."
+    },
+    {
+      "termo": "Fim de semana",
+      "significado": "Os 2 dias de descanso da semana: sábado e domingo."
+    },
+    {
+      "termo": "Bimestre",
+      "significado": "Período formado por 2 meses seguidos."
+    },
+    {
+      "termo": "Hora em ponto",
+      "significado": "Horário exato em que o ponteiro grande aponta para o número 12."
+    }
+  ],
+  "resumao": [
+    "Uma semana inteira tem 7 dias (5 úteis + 2 de fim de semana); um ano tem 12 meses.",
+    "Para saber quantos dias faltam até uma data, subtraia a data de hoje da data futura.",
+    "A cada 7 dias, o dia da semana se repete exatamente igual.",
+    "Confira quantos dias o mês tem antes de passar para o dia 1 do mês seguinte.",
+    "Na hora em ponto, o ponteiro grande fica no 12 e o pequeno mostra a hora."
   ]
 }

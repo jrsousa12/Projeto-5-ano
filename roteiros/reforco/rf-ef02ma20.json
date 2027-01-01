@@ -21,7 +21,11 @@
         "6 reais"
       ],
       "explicacao": "2 + 2 = 4 reais.",
-      "origem": "mat-3038"
+      "origem": "mat-3038",
+      "porque": [
+        "2 é o valor de uma única nota (ou a quantidade de notas). Duas de 2: 2 + 2 = 4.",
+        "6 seriam 3 notas de 2 reais; com 2 notas temos 4 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q02",
@@ -36,7 +40,11 @@
         "10 reais"
       ],
       "explicacao": "5 + 2 = 7 reais.",
-      "origem": "mat-3039"
+      "origem": "mat-3039",
+      "porque": [
+        "5 + 2 dá 7 reais, não 6. Conte 2 a partir de 5: 6, 7.",
+        "10 é 5 × 2 (multiplicou em vez de somar). Juntando as notas: 5 + 2 = 7."
+      ]
     },
     {
       "id": "rf-ef02ma20-q03",
@@ -51,7 +59,11 @@
         "10 reais"
       ],
       "explicacao": "4 + 4 = 8 reais.",
-      "origem": "mat-3049"
+      "origem": "mat-3049",
+      "porque": [
+        "6 é 4 + 2 (somou 2 em vez de dobrar). Dois picolés custam 4 + 4 = 8.",
+        "10 reais seriam para picolés de 5 reais; 4 + 4 = 8 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q04",
@@ -66,7 +78,11 @@
         "8 notas"
       ],
       "explicacao": "Cinco notas de 2 reais somam 10 reais: a resposta é 5 notas.",
-      "origem": "mat-3048"
+      "origem": "mat-3048",
+      "porque": [
+        "4 notas de 2 reais somam só 8 reais (4 × 2 = 8); faltam 2 reais.",
+        "8 notas de 2 reais dariam 16 reais; para 10 reais bastam 5 notas."
+      ]
     },
     {
       "id": "rf-ef02ma20-q05",
@@ -81,7 +97,11 @@
         "5 reais"
       ],
       "explicacao": "10 − 7 = 3 reais.",
-      "origem": "mat-3044"
+      "origem": "mat-3044",
+      "porque": [
+        "7 + 2 dá 9 reais, faltando 1 real para 10. Faça 10 − 7 = 3.",
+        "7 + 5 dá 12 reais, passando de 10. Faltam apenas 3 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q06",
@@ -96,7 +116,11 @@
         "10 moedas"
       ],
       "explicacao": "Cinco moedas de 1 real somam 5 reais.",
-      "origem": "mat-3037"
+      "origem": "mat-3037",
+      "porque": [
+        "4 moedas de 1 real dão só 4 reais; para 5 reais precisamos de 5.",
+        "10 moedas de 1 real somam 10 reais, o dobro do pedido."
+      ]
     },
     {
       "id": "rf-ef02ma20-q07",
@@ -111,7 +135,11 @@
         "2 reais"
       ],
       "explicacao": "Entre 2, 5 e 10, a nota de 10 reais vale mais.",
-      "origem": "mat-3047"
+      "origem": "mat-3047",
+      "porque": [
+        "5 é menor que 10; comparando os valores, 10 reais é a maior nota.",
+        "2 reais é o menor valor entre 2, 5 e 10."
+      ]
     },
     {
       "id": "rf-ef02ma20-q08",
@@ -126,7 +154,11 @@
         "12 reais"
       ],
       "explicacao": "Entre 5, 8 e 12, o menor valor é 5 reais.",
-      "origem": "mat-3061"
+      "origem": "mat-3061",
+      "porque": [
+        "8 é maior que 5; a pergunta pede a menor quantia.",
+        "12 reais é o maior valor do trio, não o menor."
+      ]
     },
     {
       "id": "rf-ef02ma20-q09",
@@ -141,7 +173,11 @@
         "20 reais"
       ],
       "explicacao": "5 + 5 + 5 = 15 reais.",
-      "origem": "mat-3059"
+      "origem": "mat-3059",
+      "porque": [
+        "10 reais são apenas 2 notas de 5; faltou somar a terceira nota (15).",
+        "20 reais seriam 4 notas de 5; com 3 notas temos 15 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q10",
@@ -156,7 +192,11 @@
         "7 reais"
       ],
       "explicacao": "2 + 3 = 5 reais.",
-      "origem": "mat-3053"
+      "origem": "mat-3053",
+      "porque": [
+        "2 + 3 dá 5 reais, não 4. Confira somando 3 + 2.",
+        "7 reais passa do total; 2 + 3 = 5 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q11",
@@ -171,7 +211,11 @@
         "R$ 15,00"
       ],
       "explicacao": "Gastou 18 + 12 = 30; sobrou 50 − 30 = 20.",
-      "origem": "mat-252"
+      "origem": "mat-252",
+      "porque": [
+        "Você parou no total gasto (18 + 12 = 30). Falta tirar de 50: 50 − 30 = 20.",
+        "30 + 15 dá 45, faltando 5 para 50. O troco certo é R$ 20,00."
+      ]
     },
     {
       "id": "rf-ef02ma20-q12",
@@ -186,7 +230,11 @@
         "R$ 51,00"
       ],
       "explicacao": "39 < 47 < 51.",
-      "origem": "mat-187"
+      "origem": "mat-187",
+      "porque": [
+        "47 é maior que 39; compare primeiro a dezena (3 é menor que 4 e 5).",
+        "R$ 51,00 é o maior valor dos três, não o menor."
+      ]
     },
     {
       "id": "rf-ef02ma20-q13",
@@ -201,7 +249,11 @@
         "R$ 24,00, R$ 8,00 e R$ 3,00"
       ],
       "explicacao": "Do mais barato para o mais caro: R$ 3,00, R$ 8,00 e R$ 24,00.",
-      "origem": "mat-114"
+      "origem": "mat-114",
+      "porque": [
+        "R$ 8,00 é mais caro que R$ 3,00; comece sempre pelo menor valor.",
+        "Essa ordem vai do mais caro para o mais barato, ao contrário do pedido."
+      ]
     },
     {
       "id": "rf-ef02ma20-q14",
@@ -216,7 +268,11 @@
         "11 reais"
       ],
       "explicacao": "2 pães doces (6 reais) + 2 achocolatados (8 reais) = 14 reais.",
-      "origem": "mat-812"
+      "origem": "mat-812",
+      "porque": [
+        "7 é 3 + 4 (preço de só 1 de cada). Para 2 de cada, dobre: 14 reais.",
+        "11 é 1 pão doce (3) + 2 achocolatados (8). Faltou o segundo pão doce: 6 + 8 = 14 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q15",
@@ -231,7 +287,11 @@
         "14 reais"
       ],
       "explicacao": "2 vezes na cama elástica (12 reais) + 1 vez na pescaria (4 reais) = 16 reais.",
-      "origem": "mat-816"
+      "origem": "mat-816",
+      "porque": [
+        "10 é 6 + 4 (só 1 de cada). Caio foi 2 vezes na cama elástica: 12 + 4 = 16.",
+        "14 é 1 cama elástica (6) + 2 pescarias (8): trocou as quantidades. São 12 + 4 = 16 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q16",
@@ -246,7 +306,11 @@
         "5 reais"
       ],
       "explicacao": "Duas moedas de 50 centavos formam 1 real. Então 4 moedas formam 2 reais.",
-      "origem": "mat-2582"
+      "origem": "mat-2582",
+      "porque": [
+        "Você contou 4 moedas como se valessem 1 real cada; cada par de 50 centavos vale 1 real (2).",
+        "5 reais precisariam de 10 moedas de 50 centavos; 4 moedas valem 2 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q17",
@@ -261,7 +325,11 @@
         "15 reais"
       ],
       "explicacao": "2 bandejas de morango (14 reais) + 1 cacho de banana (4 reais) = 18 reais.",
-      "origem": "mat-815"
+      "origem": "mat-815",
+      "porque": [
+        "11 é 7 + 4 (só 1 bandeja de morango). São 2 bandejas: 14 + 4 = 18 reais.",
+        "15 é 1 bandeja (7) + 2 cachos (8): trocou as quantidades. São 2 bandejas: 14 + 4 = 18 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q18",
@@ -276,7 +344,11 @@
         "18 reais"
       ],
       "explicacao": "3 picolés de fruta (9 reais) + 1 de chocolate (5 reais) = 14 reais.",
-      "origem": "mat-814"
+      "origem": "mat-814",
+      "porque": [
+        "8 é 3 + 5 (só 1 de cada). Para 3 de fruta: 9 + 5 = 14 reais.",
+        "18 seriam 3 de chocolate (15) + 1 de fruta (3); aqui é o inverso (14)."
+      ]
     },
     {
       "id": "rf-ef02ma20-q19",
@@ -291,7 +363,11 @@
         "16"
       ],
       "explicacao": "7 × 2 = 14. Nina juntou 14 reais ao todo.",
-      "origem": "mat-1686"
+      "origem": "mat-1686",
+      "porque": [
+        "9 é 7 + 2 (somou quantidade e valor). São 7 notas de 2: 7 × 2 = 14.",
+        "16 seriam 8 notas de 2 reais; com 7 notas temos 14 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q20",
@@ -306,7 +382,11 @@
         "R$ 20,00"
       ],
       "explicacao": "45 + 35 = 80; 80 − 50 = 30.",
-      "origem": "mat-260"
+      "origem": "mat-260",
+      "porque": [
+        "Você parou na primeira conta (45 + 35 = 80). Falta tirar os 50: 80 − 50 = 30.",
+        "80 − 50 dá R$ 30,00, não R$ 20,00 (20 + 50 seria 70)."
+      ]
     },
     {
       "id": "rf-ef02ma20-q21",
@@ -321,7 +401,11 @@
         "110"
       ],
       "explicacao": "70 − 40 = 30. Vovô ficou com 30 reais.",
-      "origem": "mat-617"
+      "origem": "mat-617",
+      "porque": [
+        "70 − 40 dá 30 reais exatos (7 dezenas − 4 dezenas = 3 dezenas).",
+        "110 é 70 + 40 (somou em vez de tirar). Como ele deu 40: 70 − 40 = 30."
+      ]
     },
     {
       "id": "rf-ef02ma20-q22",
@@ -336,7 +420,11 @@
         "41"
       ],
       "explicacao": "29 + 11 = 40. As duas peças juntas custam 40 reais.",
-      "origem": "mat-616"
+      "origem": "mat-616",
+      "porque": [
+        "Você esqueceu a dezena do 'vai 1' em 29 + 11 (9 + 1 = 10). Total: 40.",
+        "29 + 11 dá 40 exatos (30 + 10 = 40), não 41."
+      ]
     },
     {
       "id": "rf-ef02ma20-q23",
@@ -351,7 +439,11 @@
         "50"
       ],
       "explicacao": "9 × 5 = 45. Ele juntou 45 reais ao todo.",
-      "origem": "mat-1792"
+      "origem": "mat-1792",
+      "porque": [
+        "14 é 9 + 5 (somou em vez de multiplicar). Com 9 de 5 reais: 9 × 5 = 45.",
+        "50 seriam 10 de 5 reais; com 9, o total é 45 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q24",
@@ -366,7 +458,11 @@
         "90 reais"
       ],
       "explicacao": "50 + 20 = 70 reais, mais 3 notas de 5 reais (15 reais), totalizando 85 reais.",
-      "origem": "mat-2600"
+      "origem": "mat-2600",
+      "porque": [
+        "75 somou só 1 nota de 5 reais (50 + 20 + 5). Faltam outras duas de 5: 85.",
+        "50 + 20 + 15 dá 85 reais, não 90 (90 precisaria de mais 5 reais)."
+      ]
     },
     {
       "id": "rf-ef02ma20-q25",
@@ -381,7 +477,11 @@
         "30 reais"
       ],
       "explicacao": "Dois sucos custam 12 reais e dois pastéis custam 16 reais. Juntos custam 28 reais.",
-      "origem": "mat-2601"
+      "origem": "mat-2601",
+      "porque": [
+        "22 é 1 suco (6) + 2 pastéis (16). Faltou o segundo suco: 12 + 16 = 28 reais.",
+        "2 × 6 = 12 e 2 × 8 = 16; somando 12 + 16 dá 28 reais."
+      ]
     },
     {
       "id": "rf-ef02ma20-q26",
@@ -396,7 +496,11 @@
         "15 notas"
       ],
       "explicacao": "Como 2 notas de 5 formam 10 reais, para formar 100 reais precisamos de 20 notas de 5.",
-      "origem": "mat-2603"
+      "origem": "mat-2603",
+      "porque": [
+        "10 notas de 5 reais somam só 50 reais (10 × 5 = 50), metade de 100.",
+        "15 notas de 5 reais somam 75 reais; para 100 reais são 20 notas."
+      ]
     },
     {
       "id": "rf-ef02ma20-q27",
@@ -411,7 +515,11 @@
         "58 reais"
       ],
       "explicacao": "Dois cadernos custam 28 reais. Somando 22 reais da agenda, o total é 50 reais.",
-      "origem": "mat-2607"
+      "origem": "mat-2607",
+      "porque": [
+        "36 é 14 + 22 (só 1 caderno). Com 2 cadernos: 28 + 22 = 50 reais.",
+        "58 seriam 2 agendas (44) + 1 caderno (14); aqui são 2 cadernos e 1 agenda."
+      ]
     },
     {
       "id": "rf-ef02ma20-q28",
@@ -426,7 +534,11 @@
         "Sim, e sobram 17 reais."
       ],
       "explicacao": "68 + 25 = 93 reais. Como 93 é menor que 100, o dinheiro dá e sobram 7 reais.",
-      "origem": "mat-2608"
+      "origem": "mat-2608",
+      "porque": [
+        "68 + 25 dá 93 reais, menor que 100; então o dinheiro dá e sobram 7 reais.",
+        "Você não somou o 'vai 1' em 68 + 25 (deu 83 em vez de 93). Sobra: 100 − 93 = 7."
+      ]
     },
     {
       "id": "rf-ef02ma20-q29",
@@ -441,7 +553,11 @@
         "84"
       ],
       "explicacao": "20 × 4 = 80. Ele guardou 80 reais.",
-      "origem": "mat-1246"
+      "origem": "mat-1246",
+      "porque": [
+        "24 é 20 + 4 (somou em vez de multiplicar). São 4 notas de 20: 4 × 20 = 80.",
+        "4 × 20 dá 80 exatos (4 × 2 dezenas = 8 dezenas), sem 4 soltos."
+      ]
     },
     {
       "id": "rf-ef02ma20-q30",
@@ -456,7 +572,75 @@
         "36"
       ],
       "explicacao": "5 × 6 = 30. Ela guardou 30 reais.",
-      "origem": "mat-360"
+      "origem": "mat-360",
+      "porque": [
+        "11 é 5 + 6 (somou em vez de multiplicar). São 6 cofrinhos de 5: 6 × 5 = 30.",
+        "36 é 6 × 6; com 5 reais em cada um dos 6 cofrinhos: 6 × 5 = 30."
+      ]
     }
+  ],
+  "clau": "Quando conto dinheiro, eu sempre somo o valor de cada nota ou moeda em vez de contar só quantas peças existem.",
+  "objetivos": [
+    "Vou aprender a somar valores de cédulas e moedas do real sem contar apenas as peças.",
+    "Vou aprender a trocar notas e moedas por outras de mesmo valor, como duas de 50 centavos = 1 real.",
+    "Vou aprender a calcular quanto gastei e quanto sobrou nas compras."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Some o valor, não a quantidade de notas",
+      "texto": "Cada cédula ou moeda tem um **valor diferente**. Ter 3 notas de 2 reais dá menos dinheiro que ter 1 nota de 10 reais. Sempre some o valor escrito em cada uma.",
+      "exemplo": "1 nota de 10 reais + 2 notas de 5 reais: não são 3 reais (3 notas). Somando os valores: 10 + 5 + 5 = 20 reais."
+    },
+    {
+      "titulo": "Moedas de 50 centavos formam reais",
+      "texto": "No sistema monetário brasileiro, **100 centavos = 1 real**. Por isso, **2 moedas de 50 centavos** valem exatamente **1 real**. Junte as moedas em pares para contar mais rápido.",
+      "exemplo": "6 moedas de 50 centavos: forme 3 pares de 2 moedas. Cada par vale 1 real, então 6 moedas = 3 reais."
+    },
+    {
+      "titulo": "Trocar por notas ou moedas equivalentes",
+      "texto": "Você pode **trocar** uma nota maior por várias menores que somem o mesmo valor. Para saber quantas peças precisa, conte de tanto em tanto até chegar ao valor total.",
+      "exemplo": "Quantas notas de 10 reais formam 50 reais? Conte de 10 em 10: 10, 20, 30, 40, 50. Precisamos de 5 notas de 10 reais."
+    },
+    {
+      "titulo": "Compras com mais de um item igual",
+      "texto": "Quando alguém compra **2 ou 3 unidades** do mesmo produto, multiplique ou some o preço daquele item antes de juntar o resto. Esquecer de repetir o preço deixa a conta menor.",
+      "exemplo": "Suco custa 5 reais e bolo custa 7 reais. Comprando 2 sucos e 1 bolo: 2 × 5 = 10 reais; depois 10 + 7 = 17 reais no total."
+    },
+    {
+      "titulo": "Quanto gastou e quanto sobrou",
+      "texto": "Se o problema pergunta **quanto sobrou** ou se o dinheiro **dá**, primeiro some tudo o que foi gasto e depois subtraia do dinheiro que a pessoa tinha. Não pare no total da compra.",
+      "exemplo": "Lucas tinha R$ 40,00, gastou R$ 14,00 e R$ 11,00. Passo 1: 14 + 11 = 25 reais gastos. Passo 2: 40 − 25 = 15 reais de sobra."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Contar quantas cédulas ou moedas existem em vez de somar o valor de cada uma.",
+    "Somar o preço de apenas 1 unidade quando a pessoa comprou 2 ou 3 iguais.",
+    "Parar no total gasto quando a pergunta quer saber quanto sobrou ou quanto falta.",
+    "Esquecer que 2 moedas de 50 centavos valem 1 real (e não 2 reais)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Valor monetário",
+      "significado": "Quantia que uma cédula ou moeda representa em reais (R$) ou centavos."
+    },
+    {
+      "termo": "Equivalência",
+      "significado": "Troca de notas ou moedas diferentes que somam exatamente o mesmo valor."
+    },
+    {
+      "termo": "Centavos",
+      "significado": "Partes menores do real; 100 centavos formam 1 real."
+    },
+    {
+      "termo": "Troco (sobra)",
+      "significado": "Dinheiro que volta quando o valor pago é maior que o preço total da compra."
+    }
+  ],
+  "resumao": [
+    "Some sempre o valor escrito nas cédulas e moedas, nunca apenas a quantidade de peças.",
+    "Duas moedas de 50 centavos equivalem a 1 real (100 centavos).",
+    "Para trocar uma nota maior por menores, conte de tanto em tanto até igualar o valor.",
+    "Quando comprar mais de uma unidade do mesmo item, some ou multiplique o preço antes do total.",
+    "Para saber quanto sobrou, calcule o gasto total primeiro e depois subtraia do dinheiro inicial."
   ]
 }

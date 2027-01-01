@@ -22,7 +22,11 @@
         "De Mari brigando com o bebê."
       ],
       "explicacao": "O texto mostra Mari cantando, brincando e sorrindo com o bebê. Não há briga no texto.",
-      "origem": "lp-470"
+      "origem": "lp-470",
+      "porque": [
+        "O chocalho é apenas um detalhe, e caixa azul nem aparece; olhe a ação principal de Mari.",
+        "Cantar e sorrir mostram carinho, nunca briga; confira o clima real da cena."
+      ]
     },
     {
       "id": "rf-ef35lp03-q02",
@@ -38,7 +42,11 @@
         "De Rafa sujando as mãos."
       ],
       "explicacao": "O texto conta passo a passo Rafa lavando as mãos. Ele limpa as mãos, não suja.",
-      "origem": "lp-472"
+      "origem": "lp-472",
+      "porque": [
+        "A toalha é só um detalhe final e nem aparece molhada; veja a ação principal de Rafa.",
+        "O texto mostra exatamente o oposto: lavar e secar; releia a primeira frase."
+      ]
     },
     {
       "id": "rf-ef35lp03-q03",
@@ -54,7 +62,11 @@
         "Do quintal sem flores."
       ],
       "explicacao": "O texto fala sobre Lucas regando e cuidando das plantas. Há flores no quintal, então não está sem flores.",
-      "origem": "lp-462"
+      "origem": "lp-462",
+      "porque": [
+        "O regador é apenas o objeto usado; pense no que Lucas faz nas três frases.",
+        "A última frase diz que ele cuida das flores, então o quintal tem flores."
+      ]
     },
     {
       "id": "rf-ef35lp03-q04",
@@ -70,7 +82,11 @@
         "De Sofia jogando bola."
       ],
       "explicacao": "O foco do texto é Sofia lendo livros e cuidando deles. Jogar bola não aparece no texto.",
-      "origem": "lp-460"
+      "origem": "lp-460",
+      "porque": [
+        "A estante é só um detalhe de onde ela guarda; observe a atividade principal de Sofia.",
+        "Bola não aparece em nenhuma frase; confira o que Sofia faz antes de dormir."
+      ]
     },
     {
       "id": "rf-ef35lp03-q05",
@@ -86,7 +102,11 @@
         "De Caio faltando à aula."
       ],
       "explicacao": "Todas as frases mostram Caio arrumando a mochila para ir à aula. Não há falta à aula no texto.",
-      "origem": "lp-466"
+      "origem": "lp-466",
+      "porque": [
+        "O estojo não está quebrado nem no chão; veja a ação que une as duas frases.",
+        "Ele está justamente preparando o material para ir à aula, não faltando."
+      ]
     },
     {
       "id": "rf-ef35lp03-q06",
@@ -102,7 +122,11 @@
         "Do irmão mais velho da Duda."
       ],
       "explicacao": "O texto mostra Duda montando torres com blocos. O tapete é só o lugar onde ela brinca.",
-      "origem": "lp-464"
+      "origem": "lp-464",
+      "porque": [
+        "O tapete é só o lugar, e sala nem aparece; foque na brincadeira de Duda.",
+        "O irmão é citado só no fim, e sem idade; observe o que Duda faz o tempo todo."
+      ]
     },
     {
       "id": "rf-ef35lp03-q07",
@@ -118,7 +142,11 @@
         "Do bolo de chocolate."
       ],
       "explicacao": "O texto mostra a vovó preparando um bolo de banana. O bolo é de banana, não de chocolate.",
-      "origem": "lp-468"
+      "origem": "lp-468",
+      "porque": [
+        "A cozinha é apenas o lugar da cena; pense na ação que a vovó realiza.",
+        "A primeira frase diz bolo de banana, não de chocolate; releia o sabor."
+      ]
     },
     {
       "id": "rf-ef35lp03-q08",
@@ -134,7 +162,11 @@
         "De Pedro dormindo cedo."
       ],
       "explicacao": "O texto mostra Pedro andando de bicicleta na praça. Ele não está dormindo no texto.",
-      "origem": "lp-458"
+      "origem": "lp-458",
+      "porque": [
+        "A praça é só o cenário e não cita multidão; foque no que Pedro faz.",
+        "Pedalar e tocar campainha mostram Pedro acordado em movimento, nunca dormindo."
+      ]
     },
     {
       "id": "rf-ef35lp03-q09",
@@ -150,7 +182,11 @@
         "Da roupa da Bia."
       ],
       "explicacao": "O assunto do texto são os desenhos que Bia pinta e guarda. A roupa dela não aparece no texto.",
-      "origem": "lp-456"
+      "origem": "lp-456",
+      "porque": [
+        "A pasta aparece só na última frase como detalhe; veja o que une todo o texto.",
+        "Roupas não são mencionadas em nenhuma frase; confira o que Bia pinta e guarda."
+      ]
     },
     {
       "id": "rf-ef35lp03-q10",
@@ -166,7 +202,11 @@
         "Do lanche do Leo."
       ],
       "explicacao": "O texto fala o tempo todo do cachorro Tico e do que ele faz. O quintal e o lanche não são o assunto principal.",
-      "origem": "lp-454"
+      "origem": "lp-454",
+      "porque": [
+        "O quintal é só o lugar onde Tico corre; note quem aparece nas três frases.",
+        "Lanche não existe no texto e Leo aparece só no fim; foque no personagem central."
+      ]
     },
     {
       "id": "rf-ef35lp03-q11",
@@ -182,7 +222,11 @@
         "A vida dos tubarões brancos."
       ],
       "explicacao": "O texto descreve características dos golfinhos; os assobios são apenas um detalhe.",
-      "origem": "lp-997"
+      "origem": "lp-997",
+      "porque": [
+        "Assobios aparecem só como um detalhe da comunicação; o texto fala de várias características.",
+        "Tubarões não são citados em nenhum momento; releia qual animal aparece no início."
+      ]
     },
     {
       "id": "rf-ef35lp03-q12",
@@ -198,7 +242,11 @@
         "A compra de cadernos novos."
       ],
       "explicacao": "O texto todo fala sobre a reforma da biblioteca; a cor da parede é só um detalhe.",
-      "origem": "lp-994"
+      "origem": "lp-994",
+      "porque": [
+        "A cor das paredes é apenas um detalhe; junte tinta e prateleiras para ver o todo.",
+        "Cadernos não aparecem no texto; confira o que realmente mudou na biblioteca."
+      ]
     },
     {
       "id": "rf-ef35lp03-q13",
@@ -214,7 +262,11 @@
         "De corridas na quadra da escola."
       ],
       "explicacao": "O assunto central é a brincadeira de pular corda; cantar é apenas um detalhe.",
-      "origem": "lp-995"
+      "origem": "lp-995",
+      "porque": [
+        "Músicas aparecem só no final para ajudar no ritmo; não é o assunto central.",
+        "Corridas e quadra não existem nesse texto; releia qual brincadeira abre a frase."
+      ]
     },
     {
       "id": "rf-ef35lp03-q14",
@@ -230,7 +282,11 @@
         "Os netos desenhando mapas no caderno."
       ],
       "explicacao": "Com a lupa e o álbum, o avô apresentou os selos de vários países às crianças.",
-      "origem": "lp-3232"
+      "origem": "lp-3232",
+      "porque": [
+        "O texto não fala em escrever cartas; veja o que vovô tirou para mostrar aos netos.",
+        "Os netos só admiraram os desenhos dos selos, não desenharam mapas."
+      ]
     },
     {
       "id": "rf-ef35lp03-q15",
@@ -246,7 +302,11 @@
         "Nina limpando as garrafas para reciclar."
       ],
       "explicacao": "Ao plantar temperos em garrafas na varanda, Nina criou uma pequena horta.",
-      "origem": "lp-3233"
+      "origem": "lp-3233",
+      "porque": [
+        "São temperos na varanda, não frutas na casa da avó; releia o que foi plantado.",
+        "O texto não fala em limpar para reciclar, mas em plantar mudinhas nas garrafas."
+      ]
     },
     {
       "id": "rf-ef35lp03-q16",
@@ -262,7 +322,11 @@
         "De Lia procurando um livro perdido na estante."
       ],
       "explicacao": "Limpar a poeira, guardar brinquedos e varrer mostram Lia arrumando seu quarto.",
-      "origem": "lp-3242"
+      "origem": "lp-3242",
+      "porque": [
+        "Ela não decorou a sala nem preparou festa; observe o cômodo citado na frase.",
+        "Livro perdido não aparece no texto; confira as três tarefas de organização."
+      ]
     },
     {
       "id": "rf-ef35lp03-q17",
@@ -278,7 +342,11 @@
         "Da gata Lili pedindo comida na cozinha."
       ],
       "explicacao": "Amassar a almofada, enrolar-se e fechar os olhos mostram que Lili foi dormir.",
-      "origem": "lp-3230"
+      "origem": "lp-3230",
+      "porque": [
+        "Novelo de lã não existe no texto; note que ela fecha os olhos e ronrona.",
+        "Cozinha e comida não são citadas; releia a poltrona e a almofada no texto."
+      ]
     },
     {
       "id": "rf-ef35lp03-q18",
@@ -294,7 +362,11 @@
         "Uma aula silenciosa de leitura na biblioteca."
       ],
       "explicacao": "Os ensaios e os aplausos dos pais mostram o sucesso da apresentação musical da turma.",
-      "origem": "lp-3241"
+      "origem": "lp-3241",
+      "porque": [
+        "O texto não fala em comprar instrumentos, e sim em ensaiar e se apresentar.",
+        "Há música, auditório cheio e aplausos, o oposto de uma leitura silenciosa."
+      ]
     },
     {
       "id": "rf-ef35lp03-q19",
@@ -310,7 +382,11 @@
         "Uma corrida de bicicleta na praça."
       ],
       "explicacao": "O texto descreve as crianças jogando e comemorando pontos ao acertar a bola no cesto.",
-      "origem": "lp-3231"
+      "origem": "lp-3231",
+      "porque": [
+        "Pintura e sala de artes não aparecem; releia que eles estão no pátio com bola.",
+        "Bicicletas e praça não estão no texto; confira o alvo colorido citado na frase."
+      ]
     },
     {
       "id": "rf-ef35lp03-q20",
@@ -326,7 +402,11 @@
         "O tio comprou peixes na feira."
       ],
       "explicacao": "O texto junta a saída com vara e balde e a ida ao rio para mostrar que foram pescar.",
-      "origem": "lp-3225"
+      "origem": "lp-3225",
+      "porque": [
+        "O balde é só um item levado ao rio, sem limpeza nem quintal no texto.",
+        "Feira não aparece na cena; eles foram esperar os peixes na beira do rio."
+      ]
     },
     {
       "id": "rf-ef35lp03-q21",
@@ -342,7 +422,11 @@
         "Ela ficou triste por causa das poças na calçada."
       ],
       "explicacao": "As ruas molhadas, galochas e capa mostram chuva, e o sorriso mostra que ela estava contente.",
-      "origem": "lp-3250"
+      "origem": "lp-3250",
+      "porque": [
+        "Ela não voltou para casa; vestiu capa e galochas e seguiu até a escola.",
+        "A última frase diz que ela sorria, o contrário de ficar triste."
+      ]
     },
     {
       "id": "rf-ef35lp03-q22",
@@ -358,7 +442,11 @@
         "A tristeza da torcida com a derrota do time."
       ],
       "explicacao": "O gol marcado faltando um minuto desempatou o jogo e fez a torcida vibrar.",
-      "origem": "lp-3251"
+      "origem": "lp-3251",
+      "porque": [
+        "O estádio lotado e a torcida cantando mostram uma partida oficial barulhenta, não treino.",
+        "A torcida pulou abraçada porque o gol desempatou a favor; não houve derrota."
+      ]
     },
     {
       "id": "rf-ef35lp03-q23",
@@ -374,7 +462,11 @@
         "O pai ajudou Téo a fazer as contas durante a aula."
       ],
       "explicacao": "Estudar a semana toda e ganhar uma estrela dourada indicam que Téo foi muito bem na atividade.",
-      "origem": "lp-3252"
+      "origem": "lp-3252",
+      "porque": [
+        "A estrela dourada prova um ótimo resultado, não dificuldade para terminar.",
+        "Téo estudou sozinho e só correu para mostrar a folha ao pai depois."
+      ]
     },
     {
       "id": "rf-ef35lp03-q24",
@@ -390,7 +482,11 @@
         "A mãe estava ensinando Bia a limpar o fogão."
       ],
       "explicacao": "O bolo assando, o presente escondido e o cartão de parabéns revelam uma festa surpresa para a mãe.",
-      "origem": "lp-3253"
+      "origem": "lp-3253",
+      "porque": [
+        "Não há castigo no texto; o cartão de parabéns mostra uma homenagem alegre.",
+        "O presente escondido e o bolo pronto indicam surpresa, não aula de limpeza."
+      ]
     },
     {
       "id": "rf-ef35lp03-q25",
@@ -406,7 +502,11 @@
         "De uma tempestade que derrubou todas as árvores."
       ],
       "explicacao": "Folhas caindo, vento fresco e fim do calor descrevem a chegada do outono.",
-      "origem": "lp-3254"
+      "origem": "lp-3254",
+      "porque": [
+        "O texto diz que o calor foi embora e não cita praia; note o vento fresco.",
+        "Apenas as folhas caíram aos poucos; não existe tempestade no texto."
+      ]
     },
     {
       "id": "rf-ef35lp03-q26",
@@ -422,7 +522,11 @@
         "O passarinho machucou a asa ao bater na janela."
       ],
       "explicacao": "Eles ajudaram o filhote indefeso a voltar em segurança para o ninho junto da mãe.",
-      "origem": "lp-3255"
+      "origem": "lp-3255",
+      "porque": [
+        "Gaiola não aparece; eles usaram escada para devolver o filhote ao ninho.",
+        "Janela e asa machucada não estão no texto; o filhote apenas não sabia voar."
+      ]
     },
     {
       "id": "rf-ef35lp03-q27",
@@ -438,7 +542,11 @@
         "O barulho dos pássaros atrapalhando o sono dela."
       ],
       "explicacao": "Com paciência e alimento diário, Dona Rosa conquistou a confiança e a companhia dos pássaros.",
-      "origem": "lp-3256"
+      "origem": "lp-3256",
+      "porque": [
+        "Ela coloca alpiste e água, não limpa vidros; observe a relação com as aves.",
+        "O canto acontece no café da manhã e a última frase diz que isso a alegra."
+      ]
     },
     {
       "id": "rf-ef35lp03-q28",
@@ -454,7 +562,11 @@
         "Um colega pegou o estojo de Lucas por engano."
       ],
       "explicacao": "Ao lembrar onde fez a lição, Lucas descobriu que havia deixado o estojo em casa.",
-      "origem": "lp-3257"
+      "origem": "lp-3257",
+      "porque": [
+        "Ele não perdeu na escola; na última frase, lembrou que o deixou em casa.",
+        "Nenhum colega pegou o estojo; Lucas apenas o esqueceu na mesa da sala."
+      ]
     },
     {
       "id": "rf-ef35lp03-q29",
@@ -470,7 +582,11 @@
         "Como os peixes fogem dos castores durante a noite."
       ],
       "explicacao": "O texto explica os materiais e o motivo pelos quais os castores constroem represas.",
-      "origem": "lp-3258"
+      "origem": "lp-3258",
+      "porque": [
+        "O texto fala em rios e lagos calmos, não em mar salgado.",
+        "Peixes e fuga não aparecem em nenhuma frase desse texto informativo."
+      ]
     },
     {
       "id": "rf-ef35lp03-q30",
@@ -486,7 +602,74 @@
         "Ana precisava comprar uma estante maior."
       ],
       "explicacao": "Ao doar seus livros já lidos, Ana proporcionou alegria às crianças da creche e sentiu-se feliz.",
-      "origem": "lp-3274"
+      "origem": "lp-3274",
+      "porque": [
+        "O texto mostra o valor de doar livros lidos, não de mantê-los guardados.",
+        "Estante maior não é citada; o motivo da doação foi compartilhar com a creche."
+      ]
     }
+  ],
+  "clau": "A ideia principal é o fio que liga todas as frases do texto; se eu tirar esse fio, a história perde o sentido.",
+  "objetivos": [
+    "Vou aprender a descobrir o assunto que atravessa o texto inteiro.",
+    "Vou aprender a separar a ideia principal de um detalhe pequeno.",
+    "Vou aprender a resumir o texto em poucas palavras para testar minha escolha."
+  ],
+  "cartoes": [
+    {
+      "titulo": "O que é a ideia principal",
+      "texto": "A **ideia principal** é o assunto mais importante do texto, aquilo de que ele fala do começo ao fim. Ela funciona como um título que resume todas as frases juntas. Para encontrá-la, pergunte: sobre o que esse texto inteiro trata?",
+      "exemplo": "Texto: 'Clara encheu o balde, esfregou as rodas da bicicleta e secou tudo com pano.' Todas as frases giram em torno de uma ação só: Clara limpando a bicicleta."
+    },
+    {
+      "titulo": "Ideia principal é diferente de detalhe",
+      "texto": "Um **detalhe** é uma informação pequena, como a cor de um objeto, o nome de um lugar ou uma peça usada em uma cena. O detalhe ajuda a montar a imagem, mas não resume o texto inteiro. Não confunda uma parte pequena com o todo.",
+      "exemplo": "Texto: 'João pegou o capacete verde e treinou manobras de patins na rampa durante a tarde.' 'O capacete verde' é só um detalhe; a ideia principal é João treinando patins."
+    },
+    {
+      "titulo": "Junte todas as frases",
+      "texto": "Para achar a ideia central, não olhe apenas a primeira ou a última frase. Faça uma **síntese**: leia o início, o meio e o fim e junte o que se repete. Quando o texto mostra pistas sem dizer o nome exato, ligue todas elas.",
+      "exemplo": "Texto: 'O alarme tocou cedo. Mateus vestiu o uniforme, arrumou o lanche e saiu para pegar o ônibus escolar.' Juntando as pistas, o texto trata de Mateus se preparando para ir à escola."
+    },
+    {
+      "titulo": "Descarte o que o texto não mostra",
+      "texto": "Algumas alternativas inventam fatos que **não existem** no texto ou trocam o sentimento da cena. Sempre confira se a opção combina com o que as frases realmente contam. Se uma opção contradiz uma pista, ela está fora.",
+      "exemplo": "Texto: 'Lúcia sorria enquanto entregava o desenho feito com carinho à avó.' A opção 'Lúcia rasgou o desenho por raiva' contradiz o carinho e o sorriso do texto."
+    },
+    {
+      "titulo": "Teste se serve para o texto inteiro",
+      "texto": "Use o **teste do guarda-chuva**: imagine que a alternativa escolhida é um guarda-chuva. Ela precisa cobrir todas as frases do texto, não apenas uma. Se sobrar muita coisa de fora, procure uma frase mais ampla.",
+      "exemplo": "Texto: 'As abelhas visitam flores para coletar néctar, levam pólen de uma planta para outra e ajudam a formar frutos.' 'O trabalho das abelhas na polinização' cobre todas as frases."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Escolher um detalhe pequeno, como a cor de um objeto ou o lugar da cena, no lugar do assunto principal.",
+    "Marcar uma alternativa que inventa um problema, sentimento ou personagem que não aparece no texto.",
+    "Decidir a resposta lendo só a primeira frase, sem verificar como o texto termina."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Ideia principal",
+      "significado": "O assunto central do texto, que reúne o sentido de todas as frases juntas."
+    },
+    {
+      "termo": "Detalhe",
+      "significado": "Informação menor que enriquece a cena, mas não resume o texto inteiro."
+    },
+    {
+      "termo": "Síntese",
+      "significado": "Resumo curto que junta o início, o meio e o fim em uma única frase."
+    },
+    {
+      "termo": "Teste do guarda-chuva",
+      "significado": "Conferência para saber se a resposta escolhida cobre todas as frases do texto."
+    }
+  ],
+  "resumao": [
+    "A ideia principal mostra do que o texto fala do começo ao fim, como um título.",
+    "Um detalhe, como uma cor, um objeto ou um cômodo, não resume o texto todo.",
+    "Junte as pistas do início, do meio e do fim antes de escolher sua resposta.",
+    "Descarte opções que contradizem as frases ou inventam fatos fora do texto.",
+    "Uma boa resposta de ideia principal funciona como um guarda-chuva que cobre todas as frases."
   ]
 }

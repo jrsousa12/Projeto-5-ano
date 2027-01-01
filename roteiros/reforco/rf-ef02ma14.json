@@ -21,7 +21,11 @@
         "Cone"
       ],
       "explicacao": "A caixa de leite lembra um bloco retangular.",
-      "origem": "mat-3077"
+      "origem": "mat-3077",
+      "porque": [
+        "A esfera é toda redonda como uma bola; a caixa de leite tem lados planos e cantos.",
+        "O cone tem base circular e ponta no topo; a caixa de leite tem 6 faces retangulares."
+      ]
     },
     {
       "id": "rf-ef02ma14-q02",
@@ -36,7 +40,11 @@
         "Triângulo"
       ],
       "explicacao": "A porta tem 4 lados com dois pares iguais, formando um retângulo.",
-      "origem": "mat-3065"
+      "origem": "mat-3065",
+      "porque": [
+        "O círculo é redondo e sem lados retos; uma porta tem 4 lados e 4 cantos.",
+        "O triângulo tem apenas 3 lados; a porta tem 4 lados (dois pares iguais)."
+      ]
     },
     {
       "id": "rf-ef02ma14-q03",
@@ -51,7 +59,11 @@
         "6"
       ],
       "explicacao": "O quadrado tem 4 lados do mesmo tamanho.",
-      "origem": "mat-3063"
+      "origem": "mat-3063",
+      "porque": [
+        "3 é o número de lados do triângulo; o quadrado tem 4 lados iguais.",
+        "6 é a quantidade de faces do cubo, não de lados do quadrado."
+      ]
     },
     {
       "id": "rf-ef02ma14-q04",
@@ -66,7 +78,11 @@
         "Chapéu de festa"
       ],
       "explicacao": "O dado de jogo tem 6 faces quadradas iguais como um cubo.",
-      "origem": "mat-3067"
+      "origem": "mat-3067",
+      "porque": [
+        "A lata de suco tem tampas redondas e lado curvo, lembrando um cilindro.",
+        "O chapéu de festa tem base redonda e afina numa ponta, como um cone."
+      ]
     },
     {
       "id": "rf-ef02ma14-q05",
@@ -81,7 +97,11 @@
         "5"
       ],
       "explicacao": "Todo triângulo tem 3 lados.",
-      "origem": "mat-3062"
+      "origem": "mat-3062",
+      "porque": [
+        "4 lados formam um quadrado ou retângulo; o prefixo 'tri' indica 3 lados.",
+        "5 lados formam um pentágono; o triângulo sempre tem exatamente 3 lados."
+      ]
     },
     {
       "id": "rf-ef02ma14-q06",
@@ -96,7 +116,11 @@
         "Dado de jogo"
       ],
       "explicacao": "A bola de futebol é redonda como uma esfera.",
-      "origem": "mat-3066"
+      "origem": "mat-3066",
+      "porque": [
+        "A caixa de sapato tem faces planas e retangulares, lembrando um bloco retangular.",
+        "O dado tem 6 faces quadradas planas, lembrando um cubo, não uma esfera."
+      ]
     },
     {
       "id": "rf-ef02ma14-q07",
@@ -111,7 +135,11 @@
         "esfera"
       ],
       "explicacao": "O cubo possui 6 faces quadradas iguais.",
-      "origem": "mat-1090"
+      "origem": "mat-1090",
+      "porque": [
+        "O cone tem apenas 1 face plana (a base circular) e lateral curva.",
+        "A esfera não tem nenhuma face plana; é toda arredondada."
+      ]
     },
     {
       "id": "rf-ef02ma14-q08",
@@ -126,7 +154,11 @@
         "cubo"
       ],
       "explicacao": "O cone tem base circular e apenas um vértice (ponta).",
-      "origem": "mat-1092"
+      "origem": "mat-1092",
+      "porque": [
+        "O cilindro tem 2 bases redondas e nenhuma ponta; o cone tem 1 base e 1 ponta.",
+        "O cubo tem 6 faces quadradas e 8 pontas, sem base circular."
+      ]
     },
     {
       "id": "rf-ef02ma14-q09",
@@ -141,7 +173,11 @@
         "esfera"
       ],
       "explicacao": "O tambor tem duas tampas redondas e lado curvo, como o cilindro.",
-      "origem": "mat-1083"
+      "origem": "mat-1083",
+      "porque": [
+        "A pirâmide tem faces laterais triangulares e uma ponta; o tambor é redondo.",
+        "A esfera é toda redonda como bola; o tambor tem duas faces planas circulares."
+      ]
     },
     {
       "id": "rf-ef02ma14-q10",
@@ -156,7 +192,11 @@
         "cilindro"
       ],
       "explicacao": "Os lados da pirâmide são triângulos que se juntam no topo.",
-      "origem": "mat-1094"
+      "origem": "mat-1094",
+      "porque": [
+        "O cubo tem todas as faces em forma de quadrado, nunca de triângulo.",
+        "O cilindro tem 2 bases circulares e uma lateral curva, sem triângulos."
+      ]
     },
     {
       "id": "rf-ef02ma14-q11",
@@ -171,7 +211,11 @@
         "cubo"
       ],
       "explicacao": "A ponta do lápis afina até um vértice, como o cone.",
-      "origem": "mat-1082"
+      "origem": "mat-1082",
+      "porque": [
+        "A esfera é totalmente redonda; a ponta apontada do lápis afina até um bico.",
+        "O cubo tem 6 faces quadradas; não afina em uma ponta redonda."
+      ]
     },
     {
       "id": "rf-ef02ma14-q12",
@@ -186,7 +230,11 @@
         "cubo"
       ],
       "explicacao": "A melancia redonda lembra uma esfera.",
-      "origem": "mat-1081"
+      "origem": "mat-1081",
+      "porque": [
+        "O cilindro tem 2 bases planas circulares; uma melancia bem redonda não tem faces planas.",
+        "O cubo tem lados planos e cantos retos; não lembra uma fruta redonda."
+      ]
     },
     {
       "id": "rf-ef02ma14-q13",
@@ -201,7 +249,11 @@
         "4"
       ],
       "explicacao": "O cubo tem 4 pontas em cima e 4 pontas embaixo, somando 8.",
-      "origem": "mat-1096"
+      "origem": "mat-1096",
+      "porque": [
+        "6 é a quantidade de faces do cubo; conte os cantos (4 em cima + 4 embaixo = 8).",
+        "4 é o número de pontas de uma face só; no cubo inteiro são 8 vértices."
+      ]
     },
     {
       "id": "rf-ef02ma14-q14",
@@ -216,7 +268,11 @@
         "cone"
       ],
       "explicacao": "Quando todas as faces são quadradas iguais, temos um cubo.",
-      "origem": "mat-1087"
+      "origem": "mat-1087",
+      "porque": [
+        "O cilindro tem base redonda e lateral curva, sem lados quadrados.",
+        "O cone tem base circular e ponta fina; não tem faces quadradas."
+      ]
     },
     {
       "id": "rf-ef02ma14-q15",
@@ -231,7 +287,11 @@
         "Um quadrado"
       ],
       "explicacao": "A base do cone é redonda, formando um círculo.",
-      "origem": "mat-2174"
+      "origem": "mat-2174",
+      "porque": [
+        "De lado o cone lembra um triângulo, mas olhando pela base de baixo vê-se um círculo.",
+        "O quadrado é base de cubo ou pirâmide quadrada; o cone tem base redonda."
+      ]
     },
     {
       "id": "rf-ef02ma14-q16",
@@ -246,7 +306,11 @@
         "chapéu de palhaço"
       ],
       "explicacao": "O bloco de montar quadradinho tem 6 faces iguais, como o cubo.",
-      "origem": "mat-1073"
+      "origem": "mat-1073",
+      "porque": [
+        "O canudo é fino, redondo e comprido, lembrando um cilindro.",
+        "O chapéu de palhaço tem base circular e ponta no topo, como um cone."
+      ]
     },
     {
       "id": "rf-ef02ma14-q17",
@@ -261,7 +325,11 @@
         "6"
       ],
       "explicacao": "São 4 arestas na base quadrada e 4 subindo até o topo, dando 8.",
-      "origem": "mat-2172"
+      "origem": "mat-2172",
+      "porque": [
+        "5 é o total de faces ou de vértices da pirâmide quadrada, não de arestas.",
+        "6 é o número de arestas da pirâmide triangular; na quadrada são 4 + 4 = 8."
+      ]
     },
     {
       "id": "rf-ef02ma14-q18",
@@ -276,7 +344,11 @@
         "Bloco e cone"
       ],
       "explicacao": "Tanto a esfera quanto o cilindro possuem partes arredondadas (curvas).",
-      "origem": "mat-2168"
+      "origem": "mat-2168",
+      "porque": [
+        "Tanto o cubo quanto a pirâmide têm apenas faces planas e não rolam.",
+        "O bloco retangular só tem faces planas; a dupla precisa ter curvas nos dois."
+      ]
     },
     {
       "id": "rf-ef02ma14-q19",
@@ -291,7 +363,11 @@
         "Esfera"
       ],
       "explicacao": "A pilha é redonda nas pontas e alongada no meio, igual a um cilindro.",
-      "origem": "mat-448"
+      "origem": "mat-448",
+      "porque": [
+        "A pirâmide tem base reta e faces triangulares; a pilha é redonda e alongada.",
+        "A esfera é redonda como bola; a pilha tem duas pontas planas circulares."
+      ]
     },
     {
       "id": "rf-ef02ma14-q20",
@@ -306,7 +382,11 @@
         "6"
       ],
       "explicacao": "A esfera tem 0 faces planas: não tem nenhuma.",
-      "origem": "mat-1103"
+      "origem": "mat-1103",
+      "porque": [
+        "1 face plana é o que tem o cone; a esfera é toda curva e não apoia plana.",
+        "6 faces planas pertencem ao cubo e ao bloco retangular, não à esfera."
+      ]
     },
     {
       "id": "rf-ef02ma14-q21",
@@ -321,7 +401,11 @@
         "Um triângulo"
       ],
       "explicacao": "Ao cortar uma bola ao meio, a face plana aberta tem forma de círculo.",
-      "origem": "mat-2176"
+      "origem": "mat-2176",
+      "porque": [
+        "O corte de uma forma redonda não gera lados retos nem cantos de quadrado.",
+        "Triângulo tem 3 lados retos; o corte ao meio de uma esfera gera borda redonda."
+      ]
     },
     {
       "id": "rf-ef02ma14-q22",
@@ -336,7 +420,11 @@
         "Um cilindro"
       ],
       "explicacao": "Ao juntar dois cubos lado a lado, a figura fica mais comprida, virando um bloco retangular.",
-      "origem": "mat-2175"
+      "origem": "mat-2175",
+      "porque": [
+        "Juntar dois cubos não cria ponta fina nem faces triangulares.",
+        "Dois cubos têm faces planas retas e não viram um sólido arredondado."
+      ]
     },
     {
       "id": "rf-ef02ma14-q23",
@@ -351,7 +439,11 @@
         "11"
       ],
       "explicacao": "O cubo tem 8 vértices e o cone tem 1; 8 + 1 = 9 vértices.",
-      "origem": "mat-2178"
+      "origem": "mat-2178",
+      "porque": [
+        "8 é apenas a quantidade de vértices do cubo; faltou somar 1 vértice do cone.",
+        "O cubo tem 8 vértices e o cone tem 1: 8 + 1 = 9 (não 11)."
+      ]
     },
     {
       "id": "rf-ef02ma14-q24",
@@ -366,7 +458,11 @@
         "4"
       ],
       "explicacao": "Dois cilindros têm 4 faces planas no total, mais 1 do cone = 5 faces.",
-      "origem": "mat-2179"
+      "origem": "mat-2179",
+      "porque": [
+        "3 contou só 1 face por sólido; cada cilindro tem 2 faces planas (2 + 2 + 1 = 5).",
+        "4 é o total de faces planas dos 2 cilindros; faltou somar 1 base do cone."
+      ]
     },
     {
       "id": "rf-ef02ma14-q25",
@@ -381,7 +477,11 @@
         "Um dado"
       ],
       "explicacao": "O caule lembra um cilindro e o chapéu redondo lembra metade de uma esfera.",
-      "origem": "mat-2195"
+      "origem": "mat-2195",
+      "porque": [
+        "A caixa de leite lembra apenas um bloco retangular, sem partes curvas.",
+        "O dado é apenas um cubo com 6 faces quadradas, sem cilindro nem bola."
+      ]
     },
     {
       "id": "rf-ef02ma14-q26",
@@ -396,7 +496,11 @@
         "3"
       ],
       "explicacao": "A lata tinha 2 bases circulares; tirando a de cima, sobra 1 base no fundo.",
-      "origem": "mat-2196"
+      "origem": "mat-2196",
+      "porque": [
+        "2 era o total antes de tirar a tampa; sem a de cima, resta 1 base circular.",
+        "O cilindro nunca tem 3 bases circulares; eram 2 e tirou-se 1, sobrando 1."
+      ]
     },
     {
       "id": "rf-ef02ma14-q27",
@@ -411,7 +515,11 @@
         "Cilindro (2)"
       ],
       "explicacao": "O bloco retangular tem 6 faces planas, mais que a pirâmide (5) e o cilindro (2).",
-      "origem": "mat-2197"
+      "origem": "mat-2197",
+      "porque": [
+        "5 faces planas são menos que as 6 faces do bloco retangular.",
+        "O cilindro tem apenas 2 faces planas (as bases), menos que 5 e 6."
+      ]
     },
     {
       "id": "rf-ef02ma14-q28",
@@ -426,7 +534,11 @@
         "3"
       ],
       "explicacao": "Apenas a esfera e o cilindro rolam (2 sólidos); os blocos não rolam.",
-      "origem": "mat-2187"
+      "origem": "mat-2187",
+      "porque": [
+        "4 conta todos os sólidos do boneco, mas os 2 blocos não rolam.",
+        "Os 2 blocos têm faces planas e não rolam; só esfera e cilindro rolam (2)."
+      ]
     },
     {
       "id": "rf-ef02ma14-q29",
@@ -441,7 +553,11 @@
         "Pirâmide quadrada"
       ],
       "explicacao": "O prisma triangular tem 3 arestas na frente, 3 atrás e 3 ligando os lados: 9 arestas.",
-      "origem": "mat-2191"
+      "origem": "mat-2191",
+      "porque": [
+        "O cubo tem 12 arestas (4 em cima, 4 embaixo e 4 nos lados), não 9.",
+        "A pirâmide quadrada tem 8 arestas (4 na base + 4 subindo), não 9."
+      ]
     },
     {
       "id": "rf-ef02ma14-q30",
@@ -456,7 +572,79 @@
         "5 triângulos"
       ],
       "explicacao": "A base é 1 quadrado e os 4 lados que sobem são triângulos.",
-      "origem": "mat-2185"
+      "origem": "mat-2185",
+      "porque": [
+        "Você inverteu as quantidades: só a base é quadrada (1), e os 4 lados são triângulos.",
+        "A base dessa pirâmide é um quadrado (1 quadrado + 4 triângulos), não um triângulo."
+      ]
     }
+  ],
+  "clau": "Quando eu observo as faces planas, as partes curvas, as pontas e as arestas, reconheço qualquer sólido nos objetos ao meu redor.",
+  "objetivos": [
+    "Vou aprender a reconhecer cubo, bloco retangular, esfera, cilindro, cone e pirâmide em objetos.",
+    "Vou aprender a diferenciar faces planas, partes curvas, vértices e arestas.",
+    "Vou aprender a identificar as figuras planas que aparecem nas faces dos sólidos."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Sólidos nos objetos do dia a dia",
+      "texto": "Um **sólido geométrico** é uma figura espacial, ou seja, tem volume e pode ser segurado. Muitos objetos lembram sólidos conhecidos. O **cubo** tem todas as faces quadradas e o **bloco retangular** tem faces retangulares. A **esfera** é totalmente redonda. O **cilindro** tem duas tampas redondas e o **cone** tem uma base redonda e uma ponta.",
+      "exemplo": "Um rolo de papel higiênico lembra um cilindro. Uma casquinha de sorvete lembra um cone. Um livro grosso fechado lembra um bloco retangular."
+    },
+    {
+      "titulo": "Faces planas e partes curvas",
+      "texto": "A **face plana** é o lado reto do sólido, que apoia firme na mesa sem rolar. Já a **superfície curva** é arredondada e permite que o objeto role. Alguns sólidos só têm faces planas, outros só têm curva e outros misturam os dois.",
+      "exemplo": "O cubo tem 6 faces planas (não rola). A esfera tem 0 faces planas e é toda curva (rola em qualquer direção). O cilindro tem 2 faces planas circulares e 1 parte curva."
+    },
+    {
+      "titulo": "Vértices e arestas",
+      "texto": "**Vértice** é cada ponta (canto) onde as arestas se encontram. **Aresta** é cada linha reta (quina) onde duas faces planas se encostam. Não confunda vértice com aresta nem com face.",
+      "exemplo": "No cubo: são 6 faces quadradas, 8 vértices (4 em cima e 4 embaixo) e 12 arestas (4 em cima, 4 embaixo e 4 nos lados)."
+    },
+    {
+      "titulo": "Cone e pirâmide: qual a diferença?",
+      "texto": "Tanto o **cone** quanto a **pirâmide** afinam até uma ponta no topo. A diferença está na base e nos lados: o cone tem base circular e lateral curva. A pirâmide tem base reta (como quadrado ou triângulo) e faces laterais triangulares planas.",
+      "exemplo": "Uma tenda com base quadrada e 4 lados triangulares é uma pirâmide de base quadrada (5 faces: 1 quadrado + 4 triângulos). Um funil de cozinha lembra um cone."
+    },
+    {
+      "titulo": "Figura plana e sólido não são iguais",
+      "texto": "Uma **figura plana** (quadrado, retângulo, triângulo, círculo) é desenhada no papel e é chata, sem volume. Ela aparece quando carimbamos uma face de um sólido. Não esqueça de contar também a face de baixo (base) do sólido.",
+      "exemplo": "Se você carimbar a base de um cilindro em tinta, aparece um círculo. Se carimbar um lado de um bloco retangular, aparece um retângulo (ou quadrado)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Confundir cone (base redonda e lado curvo) com pirâmide (base reta e lados triangulares).",
+    "Confundir figura plana (quadrado, círculo) com sólido geométrico (cubo, esfera).",
+    "Trocar face (lado plano), vértice (ponta) e aresta (linha reta onde as faces se encontram).",
+    "Esquecer de contar a face de baixo (a base) quando soma as faces de um sólido."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Sólido geométrico",
+      "significado": "Figura com volume (três dimensões), como cubo, esfera, cilindro, cone e pirâmide."
+    },
+    {
+      "termo": "Face plana",
+      "significado": "Superfície reta e chata de um sólido que forma um polígono ou círculo."
+    },
+    {
+      "termo": "Vértice",
+      "significado": "Cada ponta ou canto onde as arestas de um sólido se encontram."
+    },
+    {
+      "termo": "Aresta",
+      "significado": "Segmento de reta (quina) onde duas faces planas se unem."
+    },
+    {
+      "termo": "Figura plana",
+      "significado": "Forma achatada sem volume, como quadrado, triângulo, retângulo e círculo."
+    }
+  ],
+  "resumao": [
+    "Objetos do dia a dia lembram sólidos como cubo, bloco retangular, esfera, cilindro, cone e pirâmide.",
+    "Faces planas são lados retos; superfícies curvas permitem ao sólido rolar.",
+    "Vértices são as pontas, arestas são as linhas de encontro e faces são os lados.",
+    "O cone tem base redonda e lateral curva; a pirâmide tem base reta e faces laterais triangulares.",
+    "Ao carimbar uma face plana de um sólido, obtemos uma figura plana (círculo, quadrado, retângulo ou triângulo)."
   ]
 }

@@ -22,7 +22,11 @@
         "No chão"
       ],
       "explicacao": "O texto diz que o gato dormia no sofá azul.",
-      "origem": "lp-081"
+      "origem": "lp-081",
+      "porque": [
+        "O texto não cita cama; procure a palavra que indica onde o gato dormia.",
+        "O chão não aparece na frase; volte ao trecho logo depois de 'dormia'."
+      ]
     },
     {
       "id": "rf-ef15lp03-q02",
@@ -38,7 +42,11 @@
         "Com a avó"
       ],
       "explicacao": "O texto diz que Rita foi com a mãe.",
-      "origem": "lp-082"
+      "origem": "lp-082",
+      "porque": [
+        "O pai não é citado no texto; releia quem acompanhou Rita ao parque.",
+        "A avó não aparece nessa frase; confira a pessoa escrita no final do texto."
+      ]
     },
     {
       "id": "rf-ef15lp03-q03",
@@ -54,7 +62,11 @@
         "Pão com manteiga"
       ],
       "explicacao": "O texto diz que Pedro tomou café com leite.",
-      "origem": "lp-083"
+      "origem": "lp-083",
+      "porque": [
+        "Suco não está no texto; releia o que aparece logo depois de 'tomou'.",
+        "Pão não foi mencionado na frase; confira exatamente a bebida citada."
+      ]
     },
     {
       "id": "rf-ef15lp03-q04",
@@ -70,7 +82,11 @@
         "A professora Rita."
       ],
       "explicacao": "A última frase conta que o colega Davi achou a borracha perto da lixeira.",
-      "origem": "lp-1029"
+      "origem": "lp-1029",
+      "porque": [
+        "Marina foi quem perdeu a borracha, não quem achou; releia a segunda frase.",
+        "Nenhuma professora aparece no texto; confira o nome de quem achou perto da lixeira."
+      ]
     },
     {
       "id": "rf-ef15lp03-q05",
@@ -86,7 +102,11 @@
         "Na segunda."
       ],
       "explicacao": "Logo no início o texto informa que foi no sábado.",
-      "origem": "lp-1028"
+      "origem": "lp-1028",
+      "porque": [
+        "Domingo não é citado na frase; observe o dia da semana escrito no início.",
+        "Segunda não aparece no texto; volte à primeira expressão da frase para conferir."
+      ]
     },
     {
       "id": "rf-ef15lp03-q06",
@@ -102,7 +122,11 @@
         "Na rua da escola."
       ],
       "explicacao": "Os ensaios foram na sala, mas a apresentação para os pais aconteceu no pátio.",
-      "origem": "lp-1041"
+      "origem": "lp-1041",
+      "porque": [
+        "Na sala eles apenas ensaiaram; releia a segunda frase para ver onde cantaram aos pais.",
+        "A rua não é mencionada; confira o lugar exato citado na frase da apresentação."
+      ]
     },
     {
       "id": "rf-ef15lp03-q07",
@@ -118,7 +142,11 @@
         "Longe da roseira do jardim."
       ],
       "explicacao": "O texto diz que o osso ficou enterrado perto da roseira no quintal.",
-      "origem": "lp-1025"
+      "origem": "lp-1025",
+      "porque": [
+        "Nem mesa nem sala aparecem no texto; procure onde o osso ficou no quintal.",
+        "O texto usa 'perto', não 'longe', e fala em quintal; releia o final."
+      ]
     },
     {
       "id": "rf-ef15lp03-q08",
@@ -134,7 +162,11 @@
         "Tiago e a mamãe."
       ],
       "explicacao": "O texto conta que papai levou o filho Tiago para assistir ao circo no sábado.",
-      "origem": "lp-1040"
+      "origem": "lp-1040",
+      "porque": [
+        "O papai não foi sozinho; a frase diz que ele levou outra pessoa junto.",
+        "A mamãe não aparece no texto; confira quem acompanhou Tiago ao circo."
+      ]
     },
     {
       "id": "rf-ef15lp03-q09",
@@ -150,7 +182,11 @@
         "Na semana passada."
       ],
       "explicacao": "O texto diz que Mateus montou o quebra-cabeça ontem à tarde.",
-      "origem": "lp-1024"
+      "origem": "lp-1024",
+      "porque": [
+        "A frase não fala em 'hoje' nem 'cedinho'; releia a expressão de tempo inicial.",
+        "Semana passada não aparece no texto; observe exatamente quando Mateus montou o jogo."
+      ]
     },
     {
       "id": "rf-ef15lp03-q10",
@@ -166,7 +202,11 @@
         "Na grama do campo."
       ],
       "explicacao": "A segunda frase diz que as duas sentaram no banco do pátio.",
-      "origem": "lp-1027"
+      "origem": "lp-1027",
+      "porque": [
+        "Cadeira e sala não são citadas; leia a segunda frase para achar o assento.",
+        "Grama e campo não aparecem no texto; confira onde as duas sentaram no pátio."
+      ]
     },
     {
       "id": "rf-ef15lp03-q11",
@@ -182,7 +222,11 @@
         "Eles brigaram por causa das charadas."
       ],
       "explicacao": "Esperar a vez sem tumulto é uma pista clara de organização e respeito mútuo.",
-      "origem": "lp-258"
+      "origem": "lp-258",
+      "porque": [
+        "Isso contradiz o texto, que destaca respeito na hora de falar; releia o trecho final.",
+        "Não há briga no texto; procure a atitude escrita logo após 'jogo de adivinhação'."
+      ]
     },
     {
       "id": "rf-ef15lp03-q12",
@@ -198,7 +242,11 @@
         "Escreveu uma carta para a professora da escola."
       ],
       "explicacao": "O contraste entre 'carta caprichada' e 'mensagem apressada' mostra o esmero de Cauê.",
-      "origem": "lp-279"
+      "origem": "lp-279",
+      "porque": [
+        "O texto diz 'em vez de' mensagem apressada; confira o que Cauê fez realmente.",
+        "A carta era para o primo, não para a professora; releia quem recebeu a carta."
+      ]
     },
     {
       "id": "rf-ef15lp03-q13",
@@ -214,7 +262,11 @@
         "Ninguém conseguiu falar uma palavra."
       ],
       "explicacao": "O texto afirma que, depois de repetirem duas vezes, o ritmo melhorou.",
-      "origem": "lp-276"
+      "origem": "lp-276",
+      "porque": [
+        "O texto não fala em cancelamento nem em direção; leia o resultado na última frase.",
+        "Isso não aconteceu; confira o que ocorreu depois de repetirem duas vezes."
+      ]
     },
     {
       "id": "rf-ef15lp03-q14",
@@ -230,7 +282,11 @@
         "Falar devagar demais e dormir em cena."
       ],
       "explicacao": "A pista está na descrição do nervosismo, da fala apressada e dos erros nas falas.",
-      "origem": "lp-275"
+      "origem": "lp-275",
+      "porque": [
+        "O texto mostra o contrário: eles erravam falas; releia o final da frase.",
+        "Eles falavam rápido demais e ninguém dormiu; confira os três sinais citados."
+      ]
     },
     {
       "id": "rf-ef15lp03-q15",
@@ -246,7 +302,11 @@
         "Provou o suco antes de espremer as laranjas."
       ],
       "explicacao": "Lavar as frutas e coar os bagaços são pistas de preparo caprichoso.",
-      "origem": "lp-273"
+      "origem": "lp-273",
+      "porque": [
+        "O texto afirma que Pedro lavou e coou; releia cada ação da sequência.",
+        "A ordem está invertida; confira que provar foi a última ação de Pedro."
+      ]
     },
     {
       "id": "rf-ef15lp03-q16",
@@ -262,7 +322,11 @@
         "Por cor da capa: livros azuis de um lado, vermelhos do outro."
       ],
       "explicacao": "O texto detalha exatamente essa separação por assunto nas prateleiras.",
-      "origem": "lp-270"
+      "origem": "lp-270",
+      "porque": [
+        "Tamanho não é o critério citado; releia a palavra logo após 'separou os livros'.",
+        "Cores não aparecem no texto; confira o critério usado antes dos dois-pontos."
+      ]
     },
     {
       "id": "rf-ef15lp03-q17",
@@ -278,7 +342,11 @@
         "Biscoitos; na mesa do refeitório."
       ],
       "explicacao": "Laura dividiu biscoitos integrais e elas sentaram no banco debaixo da mangueira.",
-      "origem": "lp-3148"
+      "origem": "lp-3148",
+      "porque": [
+        "As duas partes estão erradas; confira o lanche dividido e o lugar no pátio.",
+        "O lanche acerta, mas o lugar erra; releia onde ficava o banco em que sentaram."
+      ]
     },
     {
       "id": "rf-ef15lp03-q18",
@@ -294,7 +362,11 @@
         "Subiram na árvore para pegar a pipa."
       ],
       "explicacao": "A frase destaca o uso da vara, a calma ('sem pressa') e a preservação da pipa.",
-      "origem": "lp-268"
+      "origem": "lp-268",
+      "porque": [
+        "O texto destaca 'sem estragar nada'; confira qual objeto eles usaram para soltar.",
+        "Nenhuma árvore é citada na frase; releia o instrumento usado na retirada."
+      ]
     },
     {
       "id": "rf-ef15lp03-q19",
@@ -310,7 +382,11 @@
         "Lorena tinha livros demais e queria dar todos embora."
       ],
       "explicacao": "O texto aponta o empilhamento e a demora ao procurar os livros.",
-      "origem": "lp-269"
+      "origem": "lp-269",
+      "porque": [
+        "A estante estava cheia, não vazia; releia a primeira frase com atenção.",
+        "O texto não fala em doar livros; confira o problema citado na segunda frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q20",
@@ -326,7 +402,11 @@
         "Atrás dos vasos da varanda; água gelada."
       ],
       "explicacao": "O gatinho estava atrás dos vasos da varanda e bebeu leite morno num pires azul.",
-      "origem": "lp-3140"
+      "origem": "lp-3140",
+      "porque": [
+        "As duas partes contradizem o texto; releia onde o gatinho estava e o que bebeu.",
+        "O lugar está certo, mas a bebida erra; confira o líquido posto no pires azul."
+      ]
     },
     {
       "id": "rf-ef15lp03-q21",
@@ -342,7 +422,11 @@
         "Uma capa azul; no domingo."
       ],
       "explicacao": "Na segunda-feira ela usou a capa azul da mãe e recuperou seu guarda-chuva na quarta-feira.",
-      "origem": "lp-3168"
+      "origem": "lp-3168",
+      "porque": [
+        "Ela havia esquecido o guarda-chuva no domingo; confira o que usou na segunda e quando recuperou.",
+        "A capa acerta, mas domingo foi quando esqueceu; releia o dia da última frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q22",
@@ -358,7 +442,11 @@
         "No meio da barraca; às seis horas."
       ],
       "explicacao": "As bananas ficam no meio da barraca e Dona Lúcia chega às sete horas.",
-      "origem": "lp-3169"
+      "origem": "lp-3169",
+      "porque": [
+        "Na frente ficam as maçãs e às seis abre a barraca; confira as bananas e Dona Lúcia.",
+        "O lugar das bananas acerta, mas seis horas é a abertura; confira a chegada de Dona Lúcia."
+      ]
     },
     {
       "id": "rf-ef15lp03-q23",
@@ -374,7 +462,11 @@
         "Na garagem; uma pipa colorida."
       ],
       "explicacao": "O baú ficava na garagem e Vovô ensinou Lucas a fazer um carrinho de rolimã.",
-      "origem": "lp-3166"
+      "origem": "lp-3166",
+      "porque": [
+        "Nem quintal nem pipa aparecem no texto; confira o local do baú e o brinquedo ensinado.",
+        "A garagem está certa, mas o brinquedo erra; releia o final da última frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q24",
@@ -390,7 +482,11 @@
         "Seu Antônio; vinte mudas por turma."
       ],
       "explicacao": "Seu Antônio ajudou a cavar e cada turma regava cinco mudas todas as manhãs.",
-      "origem": "lp-3167"
+      "origem": "lp-3167",
+      "porque": [
+        "Vinte era o total de mudas plantadas; confira quem cavou e quantas cada turma regava.",
+        "O ajudante acerta, mas vinte é o total geral; releia a última frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q25",
@@ -406,7 +502,11 @@
         "Numa bacia com água; ficaram em casa."
       ],
       "explicacao": "Eles foram à oficina e o mecânico mergulhou a câmara numa bacia com água.",
-      "origem": "lp-3180"
+      "origem": "lp-3180",
+      "porque": [
+        "Nem lupa nem loja aparecem no texto; releia a primeira e a segunda frases.",
+        "O método acerta, mas o lugar erra; confira para onde Tiago e o pai foram."
+      ]
     },
     {
       "id": "rf-ef15lp03-q26",
@@ -422,7 +522,11 @@
         "Na terça-feira; eram peixinhos azuis."
       ],
       "explicacao": "Ela trouxe dois peixinhos laranjas da loja na terça-feira.",
-      "origem": "lp-3164"
+      "origem": "lp-3164",
+      "porque": [
+        "No sábado ela comprou só o aquário; confira o dia dos peixes e a cor escrita.",
+        "O dia acerta, mas a cor erra; releia a última frase para ver a cor."
+      ]
     },
     {
       "id": "rf-ef15lp03-q27",
@@ -438,7 +542,11 @@
         "De leão; na parede da sala."
       ],
       "explicacao": "Lucas fez uma máscara de leão e penduraram todas no varal do corredor.",
-      "origem": "lp-3181"
+      "origem": "lp-3181",
+      "porque": [
+        "Nem tigre nem parede aparecem no texto; confira o animal de Lucas e o local final.",
+        "O animal acerta, mas o lugar erra; releia onde penduraram todas as máscaras."
+      ]
     },
     {
       "id": "rf-ef15lp03-q28",
@@ -454,7 +562,11 @@
         "Uma dança folclórica; refrigerante."
       ],
       "explicacao": "O 3º ano apresentou uma dança folclórica e todos beberam suco de uva.",
-      "origem": "lp-3165"
+      "origem": "lp-3165",
+      "porque": [
+        "A ciranda foi do 2º ano e refrigerante não é citado; confira o 3º ano e a bebida.",
+        "A dança do 3º ano acerta, mas a bebida erra; releia o final da última frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q29",
@@ -470,7 +582,11 @@
         "Na sala; a filha Clara."
       ],
       "explicacao": "A máquina fica na sala e Vovó Nina deu a colcha para a neta Sofia.",
-      "origem": "lp-3182"
+      "origem": "lp-3182",
+      "porque": [
+        "Nem quarto nem Clara aparecem no texto; confira o cômodo da máquina e a neta citada.",
+        "A sala está certa, mas o nome da presenteada erra; releia a última frase."
+      ]
     },
     {
       "id": "rf-ef15lp03-q30",
@@ -486,7 +602,74 @@
         "Um telefone de disco, do seu pai."
       ],
       "explicacao": "Camila levou um telefone de disco preto que pertencia ao seu avô.",
-      "origem": "lp-3162"
+      "origem": "lp-3162",
+      "porque": [
+        "A moeda foi levada por Pedro e pai não é citado; confira o objeto de Camila.",
+        "O objeto acerta, mas o dono erra; releia de quem era o telefone na segunda frase."
+      ]
     }
+  ],
+  "clau": "Quando uma pergunta pede um dado exato, eu sempre volto ao texto para apontar a frase certa antes de responder.",
+  "objetivos": [
+    "Vou aprender a voltar ao texto para encontrar informações escritas.",
+    "Vou aprender a usar palavras-guia como quem, onde, quando e o quê.",
+    "Vou aprender a conferir perguntas duplas para acertar as duas partes."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Volte ao texto antes de escolher",
+      "texto": "Uma **informação explícita** é aquela que está escrita diretamente nas frases do texto. Você não precisa adivinhar nem lembrar de cabeça. Releia o trecho com calma e encontre a frase que responde à pergunta.",
+      "exemplo": "Texto: 'Na terça, Helena guardou os cadernos na mochila verde.' Pergunta: Onde ela guardou os cadernos? Voltando à frase, a resposta escrita é: na mochila verde."
+    },
+    {
+      "titulo": "Use palavras que guiam a busca",
+      "texto": "A **palavra-guia** da pergunta mostra exatamente que tipo de dado procurar. 'Quem' busca uma pessoa ou personagem. 'Onde' busca um lugar, 'quando' busca um tempo e 'o quê' busca uma ação ou objeto.",
+      "exemplo": "Texto: 'Rafael entregou a chave para a síndica na portaria ontem.' Pergunta: Quem recebeu a chave? A guia 'quem' leva direto à pessoa citada: a síndica."
+    },
+    {
+      "titulo": "Não troque dados parecidos",
+      "texto": "Um texto costuma citar mais de um lugar, horário ou objeto. O cuidado está em ligar cada dado à **ação certa**. Leia a frase inteira para não misturar o que aconteceu antes com o que aconteceu depois.",
+      "exemplo": "Texto: 'As meninas treinaram na quadra coberta, mas o jogo final foi no ginásio.' Pergunta: Onde foi o jogo final? A quadra foi só para o treino; a resposta certa é no ginásio."
+    },
+    {
+      "titulo": "Atenção às perguntas duplas",
+      "texto": "Algumas questões fazem **duas perguntas** na mesma frase, ligadas pela palavra 'e'. Uma alternativa errada pode trazer a primeira parte certa e a segunda errada. Confira as duas respostas separadamente no texto.",
+      "exemplo": "Texto: 'Beatriz comprou um caderno listrado e pagou com uma nota de vinte reais.' Pergunta: O que ela comprou e como pagou? Parte 1: caderno listrado. Parte 2: nota de vinte reais."
+    },
+    {
+      "titulo": "Confira se está mesmo escrito",
+      "texto": "Antes de marcar a resposta, faça um teste rápido de **verificação**. Aponte no texto as palavras que provam sua escolha. Se o texto diz 'perto da porta', não marque 'longe da porta' nem invente outro lugar.",
+      "exemplo": "Texto: 'O ônibus saiu às oito horas com destino ao museu.' A opção 'saiu às nove horas' parece parecida, mas contradiz o horário escrito. A prova no texto confirma: oito horas."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Responder pelo que parece comum no dia a dia, sem reler o texto para conferir o que realmente está escrito.",
+    "Escolher um lugar, nome ou horário que aparece no texto, mas pertence a outra frase ou ação.",
+    "Em perguntas com duas partes, ler só a primeira metade da alternativa e esquecer de conferir a segunda."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Informação explícita",
+      "significado": "Dado que aparece escrito de forma direta no próprio texto, sem precisar adivinhar."
+    },
+    {
+      "termo": "Palavra-guia",
+      "significado": "Palavra da pergunta, como quem, onde, quando ou o quê, que aponta qual dado buscar."
+    },
+    {
+      "termo": "Pergunta dupla",
+      "significado": "Questão que pede duas informações diferentes na mesma frase e exige conferir as duas."
+    },
+    {
+      "termo": "Verificação",
+      "significado": "Ato de voltar ao texto e apontar exatamente o trecho que comprova a resposta."
+    }
+  ],
+  "resumao": [
+    "Para achar uma informação no texto, volte sempre às frases escritas em vez de tentar adivinhar.",
+    "Observe palavras-guia como quem, onde, quando e o quê para saber exatamente o que procurar.",
+    "Leia a frase completa para não trocar nomes, objetos, lugares ou horários citados em partes diferentes.",
+    "Quando a pergunta pedir duas informações, confira cada metade da alternativa separadamente no texto.",
+    "A resposta correta precisa bater com as palavras do texto, sem contradizer nenhum detalhe."
   ]
 }

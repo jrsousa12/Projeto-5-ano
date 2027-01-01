@@ -21,7 +21,11 @@
         "25"
       ],
       "explicacao": "2 dezenas (20) mais 4 unidades formam 24.",
-      "origem": "mat-2965"
+      "origem": "mat-2965",
+      "porque": [
+        "42 inverteu as casas (4 dezenas e 2 unidades); 2 dezenas ficam na esquerda.",
+        "25 tem 5 unidades, mas a pergunta pede 20 + 4 = 24."
+      ]
     },
     {
       "id": "rf-ef02ma04-q02",
@@ -36,7 +40,11 @@
         "9 + 5"
       ],
       "explicacao": "O número 95 tem 9 dezenas (90) e 5 unidades (5).",
-      "origem": "mat-2998"
+      "origem": "mat-2998",
+      "porque": [
+        "50 + 9 dá 59, pois trocou a dezena (9) pela unidade (5).",
+        "9 + 5 dá apenas 14; na dezena, o 9 vale 90, não 9."
+      ]
     },
     {
       "id": "rf-ef02ma04-q03",
@@ -51,7 +59,11 @@
         "38"
       ],
       "explicacao": "3 dezenas (30) mais 7 unidades formam 37.",
-      "origem": "mat-2972"
+      "origem": "mat-2972",
+      "porque": [
+        "73 inverteu os algarismos (7 dezenas e 3 unidades); o 3 deve ir nas dezenas.",
+        "38 tem 8 unidades, mas 30 + 7 = 37."
+      ]
     },
     {
       "id": "rf-ef02ma04-q04",
@@ -66,7 +78,11 @@
         "60"
       ],
       "explicacao": "5 dezenas (50) mais 9 unidades formam 59.",
-      "origem": "mat-2983"
+      "origem": "mat-2983",
+      "porque": [
+        "95 trocou as casas (9 dezenas e 5 unidades); 5 dezenas valem 50.",
+        "60 equivale a 59 + 1; 5 dezenas e 9 unidades formam 59."
+      ]
     },
     {
       "id": "rf-ef02ma04-q05",
@@ -81,7 +97,11 @@
         "6 + 3"
       ],
       "explicacao": "O número 63 tem 6 dezenas (60) e 3 unidades (3).",
-      "origem": "mat-2994"
+      "origem": "mat-2994",
+      "porque": [
+        "30 + 6 forma 36, não 63; as casas foram invertidas.",
+        "6 + 3 dá apenas 9; na casa das dezenas, o 6 vale 60."
+      ]
     },
     {
       "id": "rf-ef02ma04-q06",
@@ -96,7 +116,11 @@
         "3 + 9"
       ],
       "explicacao": "O número 39 tem 3 dezenas (30) e 9 unidades (9).",
-      "origem": "mat-2989"
+      "origem": "mat-2989",
+      "porque": [
+        "90 + 3 forma 93, pois trocou a dezena (3) pela unidade (9).",
+        "3 + 9 soma apenas 12; o 3 nas dezenas vale 30."
+      ]
     },
     {
       "id": "rf-ef02ma04-q07",
@@ -111,7 +135,11 @@
         "50"
       ],
       "explicacao": "O 4 está na casa das dezenas, então vale 40.",
-      "origem": "mat-1968"
+      "origem": "mat-1968",
+      "porque": [
+        "41 soma 40 + 1; o valor posicional do algarismo 4 sozinho nas dezenas é 40.",
+        "50 seriam 5 dezenas; em 47, há apenas 4 dezenas (40)."
+      ]
     },
     {
       "id": "rf-ef02ma04-q08",
@@ -126,7 +154,11 @@
         "3 dezenas e 3 unidades"
       ],
       "explicacao": "36 tem 3 dezenas e 6 unidades.",
-      "origem": "mat-1966"
+      "origem": "mat-1966",
+      "porque": [
+        "6 dezenas e 3 unidades formam 63, invertendo as casas de 36.",
+        "3 dezenas e 3 unidades dão 33; faltaram 3 unidades para 36."
+      ]
     },
     {
       "id": "rf-ef02ma04-q09",
@@ -141,7 +173,11 @@
         "98 sementes"
       ],
       "explicacao": "80 + 9 = 89 sementes.",
-      "origem": "mat-181"
+      "origem": "mat-181",
+      "porque": [
+        "17 é 8 + 9; cada saquinho vale 10, então 8 saquinhos dão 80 + 9 = 89.",
+        "98 inverteu as casas (9 dezenas e 8 soltas); são 8 saquinhos e 9 soltas."
+      ]
     },
     {
       "id": "rf-ef02ma04-q10",
@@ -156,7 +192,11 @@
         "16 unidades"
       ],
       "explicacao": "Se 1 dezena tem 10 unidades, 6 dezenas valem 60 unidades.",
-      "origem": "mat-1506"
+      "origem": "mat-1506",
+      "porque": [
+        "6 é só a quantidade de dezenas; cada uma vale 10, logo 6 × 10 = 60.",
+        "16 soma 6 + 10 em vez de contar 6 grupos de 10 (60)."
+      ]
     },
     {
       "id": "rf-ef02ma04-q11",
@@ -171,7 +211,11 @@
         "20"
       ],
       "explicacao": "2 dezenas (20) e 3 unidades formam 23.",
-      "origem": "mat-1507"
+      "origem": "mat-1507",
+      "porque": [
+        "32 inverteu as casas (3 dezenas e 2 unidades); 2 dezenas ficam na esquerda.",
+        "20 tem só as 2 dezenas; faltou somar as 3 unidades (20 + 3 = 23)."
+      ]
     },
     {
       "id": "rf-ef02ma04-q12",
@@ -186,7 +230,11 @@
         "8 + 7"
       ],
       "explicacao": "O número 87 é formado por 80 + 7.",
-      "origem": "mat-1505"
+      "origem": "mat-1505",
+      "porque": [
+        "70 + 8 forma 78, invertendo as casas de 87.",
+        "8 + 7 dá apenas 15; o 8 está nas dezenas e vale 80."
+      ]
     },
     {
       "id": "rf-ef02ma04-q13",
@@ -201,7 +249,11 @@
         "10"
       ],
       "explicacao": "1 dezena (10) e 4 unidades formam 14.",
-      "origem": "mat-1519"
+      "origem": "mat-1519",
+      "porque": [
+        "24 tem 2 dezenas, não 1; 1 dezena e 4 unidades dão 10 + 4 = 14.",
+        "10 tem só a dezena; faltou somar as 4 unidades soltas."
+      ]
     },
     {
       "id": "rf-ef02ma04-q14",
@@ -216,7 +268,11 @@
         "18 dezenas"
       ],
       "explicacao": "Como 1 dezena vale 10, em 80 há 8 dezenas.",
-      "origem": "mat-1502"
+      "origem": "mat-1502",
+      "porque": [
+        "80 é o número de unidades; 80 dezenas seriam 800, não 80.",
+        "18 dezenas equivalem a 180; divida 80 por grupos de 10 para achar 8."
+      ]
     },
     {
       "id": "rf-ef02ma04-q15",
@@ -231,7 +287,11 @@
         "38"
       ],
       "explicacao": "78 menos 30 (3 dezenas) é igual a 48.",
-      "origem": "mat-1518"
+      "origem": "mat-1518",
+      "porque": [
+        "78 − 30 dá 48; a casa das unidades (8) não muda ao tirar dezenas inteiras.",
+        "38 é 78 − 40 (tirou 4 dezenas em vez de 3 dezenas)."
+      ]
     },
     {
       "id": "rf-ef02ma04-q16",
@@ -246,7 +306,11 @@
         "40"
       ],
       "explicacao": "40 mais 9 é igual a 49.",
-      "origem": "mat-1501"
+      "origem": "mat-1501",
+      "porque": [
+        "59 é 50 + 9; mantendo as 4 dezenas, 40 + 9 = 49.",
+        "40 esqueceu de somar as 9 unidades ao 40."
+      ]
     },
     {
       "id": "rf-ef02ma04-q17",
@@ -261,7 +325,11 @@
         "50"
       ],
       "explicacao": "4 dezenas mais 2 dezenas dão 6 dezenas, que é 60.",
-      "origem": "mat-1510"
+      "origem": "mat-1510",
+      "porque": [
+        "42 trata o 2 como unidade em vez de dezena (40 + 20 = 60).",
+        "50 soma apenas 4 + 1 dezenas; 4 + 2 dezenas dão 60."
+      ]
     },
     {
       "id": "rf-ef02ma04-q18",
@@ -276,7 +344,11 @@
         "16 amarrados"
       ],
       "explicacao": "Em 60 palitos cabem 6 grupos de 10 palitos.",
-      "origem": "mat-1513"
+      "origem": "mat-1513",
+      "porque": [
+        "60 é o total de palitos; cada amarrado junta 10, dando 6 grupos.",
+        "16 amarrados de 10 teriam 160 palitos; 6 grupos de 10 dão 60."
+      ]
     },
     {
       "id": "rf-ef02ma04-q19",
@@ -291,7 +363,11 @@
         "8"
       ],
       "explicacao": "Em 49, o 4 fica na dezena e o 9 fica na unidade.",
-      "origem": "mat-1508"
+      "origem": "mat-1508",
+      "porque": [
+        "O 4 fica na casa das dezenas (vale 40); as unidades ficam na direita.",
+        "O algarismo 8 não aparece em 49; o dígito da direita é 9."
+      ]
     },
     {
       "id": "rf-ef02ma04-q20",
@@ -306,7 +382,11 @@
         "70"
       ],
       "explicacao": "70 mais 3 forma o número 73.",
-      "origem": "mat-1509"
+      "origem": "mat-1509",
+      "porque": [
+        "37 inverteu as casas (30 + 7); 70 fica nas dezenas e 3 nas unidades.",
+        "70 esqueceu de somar as 3 unidades ao 70."
+      ]
     },
     {
       "id": "rf-ef02ma04-q21",
@@ -321,7 +401,11 @@
         "85"
       ],
       "explicacao": "6 caixas de 10 dão 60; somando 14 soltas, temos 74 laranjas.",
-      "origem": "mat-1980"
+      "origem": "mat-1980",
+      "porque": [
+        "64 somou só 60 + 4, esquecendo a dezena que veio das 14 laranjas soltas.",
+        "85 passa do total; 6 caixas (60) + 14 soltas = 74."
+      ]
     },
     {
       "id": "rf-ef02ma04-q22",
@@ -336,7 +420,11 @@
         "16"
       ],
       "explicacao": "De 60 para 75 faltam 15 unidades.",
-      "origem": "mat-1995"
+      "origem": "mat-1995",
+      "porque": [
+        "60 + 5 dá 65, faltando ainda 10 unidades para chegar a 75.",
+        "60 + 16 dá 76, passando 1 unidade de 75."
+      ]
     },
     {
       "id": "rf-ef02ma04-q23",
@@ -351,7 +439,11 @@
         "60"
       ],
       "explicacao": "4 dezenas + 3 dezenas = 7 dezenas, que são 70 livros.",
-      "origem": "mat-1994"
+      "origem": "mat-1994",
+      "porque": [
+        "43 juntou os algarismos 4 e 3 como se fossem 40 + 3; ambos são caixas de 10.",
+        "60 soma só 6 caixas de 10; 4 + 3 = 7 caixas, que dão 70."
+      ]
     },
     {
       "id": "rf-ef02ma04-q24",
@@ -366,7 +458,11 @@
         "47"
       ],
       "explicacao": "67 + 20 = 87.",
-      "origem": "mat-1987"
+      "origem": "mat-1987",
+      "porque": [
+        "69 somou 2 unidades (67 + 2) em vez de 2 dezenas (67 + 20).",
+        "47 subtraiu 2 dezenas (67 − 20) em vez de somar."
+      ]
     },
     {
       "id": "rf-ef02ma04-q25",
@@ -381,7 +477,11 @@
         "17"
       ],
       "explicacao": "Trocando 69 vira 96; de 69 para 96 aumenta 27.",
-      "origem": "mat-1997"
+      "origem": "mat-1997",
+      "porque": [
+        "De 69 para 99 seriam 30; de 69 para 96 a diferença é 96 − 69 = 27.",
+        "69 + 17 dá 86, não 96; confira fazendo 96 − 69."
+      ]
     },
     {
       "id": "rf-ef02ma04-q26",
@@ -396,7 +496,11 @@
         "86"
       ],
       "explicacao": "7 dezenas e 6 unidades formam 76.",
-      "origem": "mat-1996"
+      "origem": "mat-1996",
+      "porque": [
+        "67 fica entre 60 e 70, não entre 70 e 80; inverteu as casas.",
+        "86 fica acima de 80; a dezena precisa ser 7 (76)."
+      ]
     },
     {
       "id": "rf-ef02ma04-q27",
@@ -411,7 +515,11 @@
         "84"
       ],
       "explicacao": "5 pacotes + 2 pacotes = 7 pacotes (70), mais 3 soltos = 73.",
-      "origem": "mat-1985"
+      "origem": "mat-1985",
+      "porque": [
+        "53 esqueceu de somar os 2 pacotes de 10 (50 + 20 + 3 = 73).",
+        "84 tem 8 dezenas e 4 unidades; 7 pacotes (70) + 3 soltos dão 73."
+      ]
     },
     {
       "id": "rf-ef02ma04-q28",
@@ -426,7 +534,11 @@
         "81"
       ],
       "explicacao": "51 + 40 = 91.",
-      "origem": "mat-1990"
+      "origem": "mat-1990",
+      "porque": [
+        "55 somou 4 unidades (51 + 4) em vez de 4 dezenas (51 + 40).",
+        "81 somou apenas 3 dezenas (51 + 30); faltou mais 1 dezena."
+      ]
     },
     {
       "id": "rf-ef02ma04-q29",
@@ -441,7 +553,11 @@
         "13"
       ],
       "explicacao": "93 tem 9 grupos de 10 (90) e sobram 3 unidades soltas.",
-      "origem": "mat-1988"
+      "origem": "mat-1988",
+      "porque": [
+        "9 é a quantidade de saquinhos de 10 completos, não os botões que sobram soltos.",
+        "13 são mais de 10, então daria para montar mais um saquinho e sobrariam 3."
+      ]
     },
     {
       "id": "rf-ef02ma04-q30",
@@ -456,7 +572,75 @@
         "72"
       ],
       "explicacao": "82 − 20 = 62 palitos.",
-      "origem": "mat-1992"
+      "origem": "mat-1992",
+      "porque": [
+        "80 tirou apenas 2 unidades (82 − 2) em vez de 2 dezenas (82 − 20).",
+        "72 tirou só 1 dezena (82 − 10); faltou tirar a outra dezena."
+      ]
     }
+  ],
+  "clau": "Quando separo dezenas e unidades, cada número vira peças simples de montar, somar ou tirar de cabeça.",
+  "objetivos": [
+    "Vou aprender a montar e desmontar números em dezenas e unidades.",
+    "Vou aprender a descobrir quanto vale cada algarismo dependendo da casa que ocupa.",
+    "Vou aprender a juntar grupos de 10 e somar o que fica solto."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Dezena vale 10, unidade vale 1",
+      "texto": "Cada **dezena** é um pacote fechado com 10 unidades. Cada **unidade** vale 1 solto. Quando escrevemos um número de dois algarismos, o da esquerda conta quantos grupos de 10 existem, e o da direita conta os soltos.",
+      "exemplo": "4 dezenas e 5 unidades: 4 pacotes de 10 dão 40. Somando 5 soltos: 40 + 5 = 45. Não inverta os algarismos (54 seriam 5 dezenas e 4 unidades)."
+    },
+    {
+      "titulo": "Desmontar (decompor) um número",
+      "texto": "**Decompor** é abrir o número em uma soma de dezenas inteiras mais unidades. O algarismo das dezenas nunca aparece sozinho como 3 ou 6 na soma: ele aparece com o seu valor real (30 ou 60).",
+      "exemplo": "Para decompor 58: o 5 está nas dezenas (vale 50) e o 8 está nas unidades (vale 8). Logo, 58 = 50 + 8 (não 5 + 8, que daria 13)."
+    },
+    {
+      "titulo": "O valor muda conforme o lugar",
+      "texto": "O **valor posicional** é quanto um algarismo vale por causa da casa em que está. Em 72, o 7 vale 70 porque ocupa a casa das dezenas. Já em 27, o 7 vale apenas 7 porque ocupa a casa das unidades.",
+      "exemplo": "No número 64: qual é o valor do 6? Está nas dezenas, então vale 60. Qual é o algarismo das unidades? É o 4 (vale 4)."
+    },
+    {
+      "titulo": "Somar e tirar dezenas inteiras",
+      "texto": "Para juntar ou tirar **dezenas inteiras** (10, 20, 30...), você só precisa mexer na casa das dezenas. O algarismo das unidades continua exatamente igual.",
+      "exemplo": "Quanto é 35 + 2 dezenas? 2 dezenas valem 20. Some na dezena: 30 + 20 = 50, mantendo o 5 das unidades. Resultado: 55."
+    },
+    {
+      "titulo": "Grupos de 10 e o que fica solto",
+      "texto": "Em problemas com saquinhos ou caixas de 10, transforme primeiro todos os grupos em dezenas inteiras e depois **some as unidades soltas**. Se as soltas passarem de 9, elas formam mais uma dezena.",
+      "exemplo": "3 caixas de 10 laranjas + 12 soltas: 3 caixas = 30. Some as soltas: 30 + 12 = 42 laranjas (ou seja, 4 dezenas e 2 soltas)."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Inverter a casa das dezenas com a das unidades (escrever 42 no lugar de 24).",
+    "Decompor um número somando os algarismos soltos (7 + 4) em vez do valor real (70 + 4).",
+    "Ao somar ou tirar dezenas inteiras, mexer na unidade em vez de mudar apenas a dezena.",
+    "Esquecer de contar os itens que ficaram soltos fora dos grupos de 10."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Decompor",
+      "significado": "Desmontar um número em uma soma de dezenas inteiras e unidades (ex.: 46 = 40 + 6)."
+    },
+    {
+      "termo": "Valor posicional",
+      "significado": "Valor que um algarismo assume por causa da casa (dezena ou unidade) que ocupa."
+    },
+    {
+      "termo": "Unidades soltas",
+      "significado": "Itens que ficam fora dos grupos completos de 10."
+    },
+    {
+      "termo": "Dezenas inteiras",
+      "significado": "Números formados apenas por grupos exatos de 10, como 10, 20, 30, 40 e 50."
+    }
+  ],
+  "resumao": [
+    "Cada dezena vale 10 unidades; o algarismo da esquerda conta os grupos de 10.",
+    "Ao decompor, escreva o valor real da dezena (ex.: 58 = 50 + 8, não 5 + 8).",
+    "O valor de um algarismo depende da casa que ele ocupa (dezena ou unidade).",
+    "Somar ou tirar dezenas inteiras muda só a casa das dezenas; a unidade não muda.",
+    "Em problemas de caixas ou pacotes de 10, transforme os grupos em dezenas e some os soltos."
   ]
 }

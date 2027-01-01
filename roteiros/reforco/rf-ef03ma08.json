@@ -21,7 +21,11 @@
         "14"
       ],
       "explicacao": "16 ÷ 2 = 8. Ficaram 8 maçãs em cada cesta.",
-      "origem": "mat-459"
+      "origem": "mat-459",
+      "porque": [
+        "9 × 2 dá 18, passando de 16. A metade exata de 16 é 8.",
+        "14 é 16 − 2 (subtraiu em vez de dividir). Faça 16 ÷ 2 = 8."
+      ]
     },
     {
       "id": "rf-ef03ma08-q02",
@@ -36,7 +40,11 @@
         "3 lápis cada e restaram 3"
       ],
       "explicacao": "3 grupos de 4 dão 12 lápis: 4 lápis cada e restaram 2 na caixa.",
-      "origem": "mat-1326"
+      "origem": "mat-1326",
+      "porque": [
+        "3 × 5 dá 15, mais 1 seriam 16 lápis (passa de 14). O certo é 4 cada e sobram 2.",
+        "Se restam 3 lápis para 3 filhos, ainda cabe mais 1 para cada: 4 cada e sobram 2."
+      ]
     },
     {
       "id": "rf-ef03ma08-q03",
@@ -51,7 +59,11 @@
         "35 ÷ 5"
       ],
       "explicacao": "30 ÷ 5 = 6, pois 5 × 6 = 30. A divisão é 30 ÷ 5.",
-      "origem": "mat-1327"
+      "origem": "mat-1327",
+      "porque": [
+        "24 ÷ 6 dá 4 (pois 6 × 4 = 24), não 6.",
+        "35 ÷ 5 dá 7 (pois 5 × 7 = 35), não 6."
+      ]
     },
     {
       "id": "rf-ef03ma08-q04",
@@ -66,7 +78,11 @@
         "3 balas cada e sobraram 2"
       ],
       "explicacao": "4 grupos de 4 dão 16 balas: 4 balas cada e sobrou 1.",
-      "origem": "mat-1325"
+      "origem": "mat-1325",
+      "porque": [
+        "4 × 5 dá 20, mais 1 seriam 21 balas (passa de 17). Faça 4 × 4 = 16 e sobra 1.",
+        "4 × 3 + 2 dá 14 balas, faltando 3 para 17. O certo é 4 cada e sobra 1."
+      ]
     },
     {
       "id": "rf-ef03ma08-q05",
@@ -81,7 +97,11 @@
         "9"
       ],
       "explicacao": "A divisão é a operação inversa da multiplicação: 28 dividido por 4 é 7.",
-      "origem": "mat-1328"
+      "origem": "mat-1328",
+      "porque": [
+        "4 × 6 dá 24, faltando 4 para 28. Como 4 × 7 = 28, 28 ÷ 4 = 7.",
+        "4 × 9 dá 36, passando de 28. A divisão inversa é 28 ÷ 4 = 7."
+      ]
     },
     {
       "id": "rf-ef03ma08-q06",
@@ -96,7 +116,11 @@
         "15"
       ],
       "explicacao": "18 ÷ 3 = 6. Repartindo 18 em 3 partes iguais, cada parte fica com 6, porque 3 × 6 = 18.",
-      "origem": "mat-100"
+      "origem": "mat-100",
+      "porque": [
+        "3 × 7 dá 21, passando de 18. Confira na tabuada: 3 × 6 = 18.",
+        "15 é 18 − 3 (subtraiu em vez de dividir). Faça 18 ÷ 3 = 6."
+      ]
     },
     {
       "id": "rf-ef03ma08-q07",
@@ -111,7 +135,11 @@
         "12"
       ],
       "explicacao": "14 ÷ 2 = 7, porque 7 + 7 = 14.",
-      "origem": "mat-055"
+      "origem": "mat-055",
+      "porque": [
+        "2 × 8 dá 16, passando de 14. A metade de 14 é 7.",
+        "12 é 14 − 2 (subtraiu em vez de dividir). Faça 14 ÷ 2 = 7."
+      ]
     },
     {
       "id": "rf-ef03ma08-q08",
@@ -126,7 +154,11 @@
         "18"
       ],
       "explicacao": "20 ÷ 2 = 10. Ficaram 10 livros em cada prateleira.",
-      "origem": "mat-468"
+      "origem": "mat-468",
+      "porque": [
+        "2 × 11 dá 22, passando de 20. Dividindo 20 em 2: 10 livros.",
+        "18 é 20 − 2 (subtraiu em vez de dividir). Faça 20 ÷ 2 = 10."
+      ]
     },
     {
       "id": "rf-ef03ma08-q09",
@@ -141,7 +173,11 @@
         "12"
       ],
       "explicacao": "18 ÷ 6 = 3. Ela usou 3 ovos em cada receita.",
-      "origem": "mat-467"
+      "origem": "mat-467",
+      "porque": [
+        "6 × 4 dá 24, passando de 18. Na tabuada: 6 × 3 = 18.",
+        "12 é 18 − 6 (subtraiu em vez de dividir). Faça 18 ÷ 6 = 3."
+      ]
     },
     {
       "id": "rf-ef03ma08-q10",
@@ -156,7 +192,11 @@
         "16"
       ],
       "explicacao": "18 ÷ 2 = 9. Ficaram 9 morangos em cada tigela.",
-      "origem": "mat-463"
+      "origem": "mat-463",
+      "porque": [
+        "2 × 10 dá 20, passando de 18. Repartindo 18 por 2: 9 morangos.",
+        "16 é 18 − 2 (subtraiu em vez de dividir). Faça 18 ÷ 2 = 9."
+      ]
     },
     {
       "id": "rf-ef03ma08-q11",
@@ -171,7 +211,11 @@
         "16"
       ],
       "explicacao": "20 ÷ 4 = 5. Cada criança recebeu 5 maçãs.",
-      "origem": "mat-1275"
+      "origem": "mat-1275",
+      "porque": [
+        "4 × 6 dá 24, passando de 20. Confira: 4 × 5 = 20.",
+        "16 é 20 − 4 (subtraiu em vez de dividir). Faça 20 ÷ 4 = 5."
+      ]
     },
     {
       "id": "rf-ef03ma08-q12",
@@ -186,7 +230,11 @@
         "10"
       ],
       "explicacao": "15 ÷ 5 = 3. Cada vizinho ganhou 3 mangas.",
-      "origem": "mat-1305"
+      "origem": "mat-1305",
+      "porque": [
+        "5 × 4 dá 20, passando de 15. Na tabuada: 5 × 3 = 15.",
+        "10 é 15 − 5 (subtraiu em vez de dividir). Faça 15 ÷ 5 = 3."
+      ]
     },
     {
       "id": "rf-ef03ma08-q13",
@@ -201,7 +249,11 @@
         "7"
       ],
       "explicacao": "14 ÷ 7 = 2. Cada arara recebeu 2 frutas.",
-      "origem": "mat-1306"
+      "origem": "mat-1306",
+      "porque": [
+        "7 × 3 dá 21, passando de 14. Confira: 7 × 2 = 14.",
+        "7 é 14 − 7 (subtraiu em vez de dividir). Faça 14 ÷ 7 = 2."
+      ]
     },
     {
       "id": "rf-ef03ma08-q14",
@@ -216,7 +268,11 @@
         "6"
       ],
       "explicacao": "8 ÷ 2 = 4 maçãs para cada criança.",
-      "origem": "mat-009"
+      "origem": "mat-009",
+      "porque": [
+        "2 × 5 dá 10, passando de 8. Metade de 8 é 4 maçãs.",
+        "6 é 8 − 2 (subtraiu em vez de dividir). Faça 8 ÷ 2 = 4."
+      ]
     },
     {
       "id": "rf-ef03ma08-q15",
@@ -231,7 +287,11 @@
         "12"
       ],
       "explicacao": "15 ÷ 3 = 5, porque 5 + 5 + 5 = 15.",
-      "origem": "mat-056"
+      "origem": "mat-056",
+      "porque": [
+        "3 × 6 dá 18, passando de 15. Na tabuada: 3 × 5 = 15.",
+        "12 é 15 − 3 (subtraiu em vez de dividir). Faça 15 ÷ 3 = 5."
+      ]
     },
     {
       "id": "rf-ef03ma08-q16",
@@ -246,7 +306,11 @@
         "16"
       ],
       "explicacao": "18 ÷ 2 = 9. Ficaram 9 rosquinhas em cada pote.",
-      "origem": "mat-1267"
+      "origem": "mat-1267",
+      "porque": [
+        "2 × 10 dá 20, passando de 18. Em cada pote ficam 9 rosquinhas.",
+        "16 tira 2 de 18 em vez de repartir em 2 potes: 18 ÷ 2 = 9."
+      ]
     },
     {
       "id": "rf-ef03ma08-q17",
@@ -261,7 +325,11 @@
         "12"
       ],
       "explicacao": "A divisão é o inverso da multiplicação: se 8 × 14 = 112, então 112 ÷ 8 = 14.",
-      "origem": "mat-2482"
+      "origem": "mat-2482",
+      "porque": [
+        "8 × 17 dá 136, acima de 112. Pela conta dada: 112 ÷ 8 = 14.",
+        "8 × 12 dá 96, faltando 16 para 112. O certo é 14."
+      ]
     },
     {
       "id": "rf-ef03ma08-q18",
@@ -276,7 +344,11 @@
         "9"
       ],
       "explicacao": "18 ÷ 9 = 2. Ficaram 2 tênis em cada prateleira.",
-      "origem": "mat-1303"
+      "origem": "mat-1303",
+      "porque": [
+        "9 × 3 dá 27, passando de 18. Confira: 9 × 2 = 18.",
+        "9 é 18 − 9 (subtraiu em vez de dividir). Faça 18 ÷ 9 = 2."
+      ]
     },
     {
       "id": "rf-ef03ma08-q19",
@@ -291,7 +363,11 @@
         "8"
       ],
       "explicacao": "16 ÷ 8 = 2. Ficaram 2 luvas em cada gaveta.",
-      "origem": "mat-1304"
+      "origem": "mat-1304",
+      "porque": [
+        "8 × 3 dá 24, passando de 16. Na tabuada: 8 × 2 = 16.",
+        "8 é 16 − 8 (subtraiu em vez de dividir). Faça 16 ÷ 8 = 2."
+      ]
     },
     {
       "id": "rf-ef03ma08-q20",
@@ -306,7 +382,11 @@
         "125 ÷ 6"
       ],
       "explicacao": "6 × 25 = 150, por isso 150 dividido por 6 dá exatamente 25.",
-      "origem": "mat-2483"
+      "origem": "mat-2483",
+      "porque": [
+        "6 × 25 = 150, e 140 ÷ 6 não é exata (sobra 2).",
+        "125 ÷ 6 não dá exata (6 × 20 = 120, sobram 5). A exata é 150 ÷ 6."
+      ]
     },
     {
       "id": "rf-ef03ma08-q21",
@@ -321,7 +401,11 @@
         "413"
       ],
       "explicacao": "420 ÷ 7 = 60. Foram 60 alunos em cada ônibus.",
-      "origem": "mat-2480"
+      "origem": "mat-2480",
+      "porque": [
+        "7 × 61 dá 427, passando de 420. Como 7 × 60 = 420, o certo é 60.",
+        "413 é 420 − 7 (subtraiu em vez de dividir). Faça 420 ÷ 7 = 60."
+      ]
     },
     {
       "id": "rf-ef03ma08-q22",
@@ -336,7 +420,11 @@
         "424"
       ],
       "explicacao": "432 ÷ 8 = 54. Ficaram 54 rosas em cada vaso.",
-      "origem": "mat-2481"
+      "origem": "mat-2481",
+      "porque": [
+        "8 × 55 dá 440, passando de 432. Confira: 8 × 54 = 432.",
+        "424 é 432 − 8 (subtraiu em vez de dividir). Faça 432 ÷ 8 = 54."
+      ]
     },
     {
       "id": "rf-ef03ma08-q23",
@@ -351,7 +439,11 @@
         "8 pacotes e restam 2"
       ],
       "explicacao": "8 × 8 = 64 pãezinhos embalados em 8 pacotes, restando 68 − 64 = 4 pãezinhos.",
-      "origem": "mat-2495"
+      "origem": "mat-2495",
+      "porque": [
+        "8 × 9 dá 72, mais 4 seriam 76 pãezinhos (passa de 68). O certo é 8 e restam 4.",
+        "8 × 8 = 64; 64 + 2 dá 66, faltando 2 pãezinhos para 68."
+      ]
     },
     {
       "id": "rf-ef03ma08-q24",
@@ -366,7 +458,11 @@
         "639"
       ],
       "explicacao": "648 ÷ 9 = 72. Ficaram 72 livros em cada estante.",
-      "origem": "mat-2486"
+      "origem": "mat-2486",
+      "porque": [
+        "9 × 73 dá 657, passando de 648. Confira: 9 × 72 = 648.",
+        "639 é 648 − 9 (subtraiu em vez de dividir). Faça 648 ÷ 9 = 72."
+      ]
     },
     {
       "id": "rf-ef03ma08-q25",
@@ -381,7 +477,11 @@
         "7 cada e sobram 11"
       ],
       "explicacao": "6 × 8 = 48 figurinhas distribuídas, e sobram 53 − 48 = 5 figurinhas.",
-      "origem": "mat-2494"
+      "origem": "mat-2494",
+      "porque": [
+        "6 × 9 + 1 dá 55, passando de 53. O certo é 8 cada e sobram 5.",
+        "O resto 11 é maior que o divisor 6; ainda dá 1 figurinha a mais para cada amiga."
+      ]
     },
     {
       "id": "rf-ef03ma08-q26",
@@ -396,7 +496,11 @@
         "665"
       ],
       "explicacao": "672 ÷ 7 = 96. Ficaram 96 mangas em cada caixa.",
-      "origem": "mat-2487"
+      "origem": "mat-2487",
+      "porque": [
+        "7 × 97 dá 679, passando de 672. Confira: 7 × 96 = 672.",
+        "665 é 672 − 7 (subtraiu em vez de dividir). Faça 672 ÷ 7 = 96."
+      ]
     },
     {
       "id": "rf-ef03ma08-q27",
@@ -411,7 +515,11 @@
         "41"
       ],
       "explicacao": "Sobraram 250 − 34 = 216 tampinhas boas; dividindo por 6, ficam 36 em cada caixa.",
-      "origem": "mat-2497"
+      "origem": "mat-2497",
+      "porque": [
+        "Boas: 250 − 34 = 216. Como 6 × 37 = 222, o certo é 36.",
+        "41 errou ao dividir 250 por 6 sem tirar as 34 amassadas antes."
+      ]
     },
     {
       "id": "rf-ef03ma08-q28",
@@ -426,7 +534,11 @@
         "498"
       ],
       "explicacao": "504 ÷ 6 = 84. Ficaram 84 garrafas em cada caixote.",
-      "origem": "mat-2484"
+      "origem": "mat-2484",
+      "porque": [
+        "6 × 85 dá 510, passando de 504. Confira: 6 × 84 = 504.",
+        "498 é 504 − 6 (subtraiu em vez de dividir). Faça 504 ÷ 6 = 84."
+      ]
     },
     {
       "id": "rf-ef03ma08-q29",
@@ -441,7 +553,11 @@
         "25"
       ],
       "explicacao": "Ao todo são 145 + 95 = 240 laranjas; dividindo por 8, ficam 240 ÷ 8 = 30 em cada sacola.",
-      "origem": "mat-2496"
+      "origem": "mat-2496",
+      "porque": [
+        "Total: 145 + 95 = 240. Como 8 × 31 = 248, o certo é 30.",
+        "8 × 25 dá apenas 200 laranjas, faltando 40 para 240."
+      ]
     },
     {
       "id": "rf-ef03ma08-q30",
@@ -456,7 +572,69 @@
         "568"
       ],
       "explicacao": "576 ÷ 8 = 72. Há 72 tijolos em cada pilha.",
-      "origem": "mat-2485"
+      "origem": "mat-2485",
+      "porque": [
+        "8 × 73 dá 584, passando de 576. Confira: 8 × 72 = 576.",
+        "568 é 576 − 8 (subtraiu em vez de dividir). Faça 576 ÷ 8 = 72."
+      ]
     }
+  ],
+  "clau": "Para conferir toda divisão, eu multiplico o resultado pelo divisor e somo o resto; sempre preciso voltar ao número inicial.",
+  "objetivos": [
+    "Vou aprender a dividir repartindo em partes iguais ou vendo quantos grupos cabem.",
+    "Vou aprender a usar a tabuada ao contrário para resolver divisões exatas.",
+    "Vou aprender a calcular o resto e conferir se ele é menor que o divisor."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Repartir em partes iguais",
+      "texto": "A **divisão** (÷) reparte uma quantidade em grupos de mesmo tamanho ou descobre quantos grupos completos cabem em um total. Não troque divisão por subtração simples: tirar apenas uma vez não reparte o todo.",
+      "exemplo": "24 cadernos repartidos igualmente entre 4 estantes: fazemos 24 ÷ 4 = 6 cadernos por estante (e não 24 − 4 = 20)."
+    },
+    {
+      "titulo": "Usar a tabuada ao contrário",
+      "texto": "Multiplicação e divisão são **operações inversas**. Para achar o resultado de uma divisão, pergunte: qual número multiplicado pelo **divisor** dá exatamente o total (**dividendo**)?",
+      "exemplo": "Quanto é 36 ÷ 9? Pense na tabuada do 9: 9 × 4 = 36. Portanto, 36 ÷ 9 = 4."
+    },
+    {
+      "titulo": "O resto na divisão não exata",
+      "texto": "Quando o total não se reparte igualmente sem sobrar, o que fica de fora se chama **resto**. Regra obrigatória: o resto precisa ser sempre **menor** que o divisor. Se for igual ou maior, ainda cabe mais um grupo.",
+      "exemplo": "Repartir 19 balas entre 5 amigos: 5 × 3 = 15 (sobram 19 − 15 = 4 balas). Como 4 é menor que 5, cada amigo ganha 3 balas e sobram 4."
+    },
+    {
+      "titulo": "Problemas com duas contas",
+      "texto": "Se o problema junta duas cestas ou tira itens estragados antes de repartir, faça essa **primeira conta** antes de dividir. Assim você reparte apenas a quantidade correta.",
+      "exemplo": "Havia 100 folhas e rasgaram 10; o restante foi dividido entre 9 mesas. Passo 1: 100 − 10 = 90. Passo 2: 90 ÷ 9 = 10 folhas por mesa."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Subtrair em vez de dividir (fazer 240 − 6 = 234 no lugar de 240 ÷ 6 = 40).",
+    "Errar por 1 na tabuada na hora de achar o resultado da divisão.",
+    "Deixar um resto maior ou igual ao divisor (se sobrou 11 para dividir por 6, ainda cabe mais 1 para cada)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Divisão",
+      "significado": "Operação (÷) usada para repartir igualmente ou descobrir quantos grupos iguais cabem em um total."
+    },
+    {
+      "termo": "Dividendo e divisor",
+      "significado": "Dividendo é o total que será repartido; divisor é o número de partes ou o tamanho de cada grupo."
+    },
+    {
+      "termo": "Quociente",
+      "significado": "Resultado principal da divisão, indicando quanto fica em cada parte ou quantos grupos se formam."
+    },
+    {
+      "termo": "Resto",
+      "significado": "Quantidade que sobra quando a divisão não é exata; é sempre menor que o divisor."
+    }
+  ],
+  "resumao": [
+    "Dividir é repartir em partes iguais ou descobrir quantos grupos iguais cabem no total.",
+    "Use a tabuada ao contrário: procure o número que, multiplicado pelo divisor, fecha o dividendo.",
+    "O resto de uma divisão é sempre menor que o divisor.",
+    "Em problemas de duas etapas, junte ou tire primeiro e só depois divida o total correto.",
+    "Confira sempre fazendo: (quociente × divisor) + resto = dividendo."
   ]
 }

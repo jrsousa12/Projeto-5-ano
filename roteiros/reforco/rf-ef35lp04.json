@@ -21,7 +21,11 @@
         "Sonolenta"
       ],
       "explicacao": "Quem chora porque perdeu algo está triste.",
-      "origem": "lp-075"
+      "origem": "lp-075",
+      "porque": [
+        "Chorar porque o balão estourou mostra perda, o oposto de alegria.",
+        "Não há pista de bocejo ou cansaço; o motivo do choro foi perder o balão."
+      ]
     },
     {
       "id": "rf-ef35lp04-q02",
@@ -36,7 +40,11 @@
         "Doente"
       ],
       "explicacao": "Rabo balançando e pulos mostram que o cachorro está feliz.",
-      "origem": "lp-074"
+      "origem": "lp-074",
+      "porque": [
+        "Cachorro com medo costuma se esconder; pular e abanar o rabo mostram alegria.",
+        "Um cachorro doente fica quieto e abatido, não pula animado ao ver o dono."
+      ]
     },
     {
       "id": "rf-ef35lp04-q03",
@@ -51,7 +59,11 @@
         "Pintar"
       ],
       "explicacao": "Garfo e faca são usados para comer.",
-      "origem": "lp-078"
+      "origem": "lp-078",
+      "porque": [
+        "Garfo e faca não são usados para dormir; pense em qual ação combina com talheres.",
+        "Para pintar usamos pincel ou lápis, não garfo e faca na mesa."
+      ]
     },
     {
       "id": "rf-ef35lp04-q04",
@@ -67,7 +79,11 @@
         "Ele continuou bem duro."
       ],
       "explicacao": "Deixar sorvete no sol quente faz com que ele derreta e vire uma poça líquida.",
-      "origem": "lp-927"
+      "origem": "lp-927",
+      "porque": [
+        "Nenhum cachorro aparece na cena; a pista principal é o sol quente sobre a mesa.",
+        "A frase diz que sobrou 'uma poça marrom', mostrando que ele não ficou sólido."
+      ]
     },
     {
       "id": "rf-ef35lp04-q05",
@@ -83,7 +99,11 @@
         "Ninguém ali."
       ],
       "explicacao": "O profissional que examina os dentes no consultório é o dentista.",
-      "origem": "lp-926"
+      "origem": "lp-926",
+      "porque": [
+        "O padeiro faz pães na padaria; procure quem examina dentes em consultório.",
+        "A frase fala em 'o doutor olhar seus dentes', provando que há um profissional atendendo."
+      ]
     },
     {
       "id": "rf-ef35lp04-q06",
@@ -99,7 +119,11 @@
         "Porque estava com medo."
       ],
       "explicacao": "Miar perto da tigela vazia mostra que o gato quer comida.",
-      "origem": "lp-1908"
+      "origem": "lp-1908",
+      "porque": [
+        "Se estivesse com sono, Félix procuraria dormir; observe a pista da tigela vazia.",
+        "Não há sinal de susto; miar perto da tigela vazia indica pedido de comida."
+      ]
     },
     {
       "id": "rf-ef35lp04-q07",
@@ -115,7 +139,11 @@
         "Só de pular."
       ],
       "explicacao": "Bola, chuteiras e campinho são pistas claras de uma partida de futebol.",
-      "origem": "lp-925"
+      "origem": "lp-925",
+      "porque": [
+        "Para brincar de pique não se usam chuteiras nem bola no campinho.",
+        "Chuteiras e bola apontam para um esporte específico disputado no campinho."
+      ]
     },
     {
       "id": "rf-ef35lp04-q08",
@@ -131,7 +159,11 @@
         "Ela estava com bastante frio."
       ],
       "explicacao": "Encher um copo grande com água gelada mostra que ela tinha sede.",
-      "origem": "lp-1909"
+      "origem": "lp-1909",
+      "porque": [
+        "Quem tem sono vai descansar; pegar água gelada e encher um copo mostra outra necessidade.",
+        "No frio ninguém busca água gelada; repare no tamanho do copo cheio até a borda."
+      ]
     },
     {
       "id": "rf-ef35lp04-q09",
@@ -147,7 +179,11 @@
         "Ele vai comer."
       ],
       "explicacao": "Fechar os olhos no sofá e ronronar baixinho são sinais de que o gato está pegando no sono.",
-      "origem": "lp-924"
+      "origem": "lp-924",
+      "porque": [
+        "Fechar os olhos e ronronar bem baixinho são sinais de calma, não de corrida.",
+        "Não há tigela nem comida na cena; observe o sofá e os olhos fechados."
+      ]
     },
     {
       "id": "rf-ef35lp04-q10",
@@ -163,7 +199,11 @@
         "Pintando o muro."
       ],
       "explicacao": "Usar vassoura e pá para juntar folhas secas mostra que ela está varrendo.",
-      "origem": "lp-923"
+      "origem": "lp-923",
+      "porque": [
+        "A palavra 'juntar' com vassoura e pá mostra limpeza, o contrário de espalhar.",
+        "Vassoura, pá e folhas secas são pistas de varrição, não de pintura."
+      ]
     },
     {
       "id": "rf-ef35lp04-q11",
@@ -179,7 +219,11 @@
         "Todo ano."
       ],
       "explicacao": "Cada velinha no bolo de aniversário representa um ano de idade.",
-      "origem": "lp-922"
+      "origem": "lp-922",
+      "porque": [
+        "Você contou uma velinha a menos; cada uma das oito velinhas vale um ano.",
+        "A pergunta pede a idade exata nessa festa, mostrada pelo número de velinhas."
+      ]
     },
     {
       "id": "rf-ef35lp04-q12",
@@ -195,7 +239,11 @@
         "Porque ela lavou tudo."
       ],
       "explicacao": "Céu escuro e pingos grossos caindo indicam chuva, que molharia as roupas.",
-      "origem": "lp-921"
+      "origem": "lp-921",
+      "porque": [
+        "Céu escuro e pingos grossos mostram o oposto de um dia de sol.",
+        "A frase diz que ela correu para tirar as roupas do varal, não que acabou de lavar."
+      ]
     },
     {
       "id": "rf-ef35lp04-q13",
@@ -211,7 +259,11 @@
         "Um passarinho."
       ],
       "explicacao": "O texto diz que o bichinho veio latindo e abanando o rabo, pistas de um cachorro.",
-      "origem": "lp-920"
+      "origem": "lp-920",
+      "porque": [
+        "Gatos miam em vez de latir; releia os sons e gestos do bichinho.",
+        "Passarinhos não latem nem abanam o rabo; ligue essas pistas ao animal correto."
+      ]
     },
     {
       "id": "rf-ef35lp04-q14",
@@ -226,7 +278,11 @@
         "Está quente"
       ],
       "explicacao": "Casaco e gorro são roupas para o frio.",
-      "origem": "lp-071"
+      "origem": "lp-071",
+      "porque": [
+        "Casaco e gorro servem para esquentar o corpo, nunca para dias de calor.",
+        "Em dia quente não usamos gorro; pense no tipo de clima que pede agasalho."
+      ]
     },
     {
       "id": "rf-ef35lp04-q15",
@@ -241,7 +297,11 @@
         "Um passeio"
       ],
       "explicacao": "Farinha, ovos e açúcar são ingredientes de bolo.",
-      "origem": "lp-073"
+      "origem": "lp-073",
+      "porque": [
+        "Farinha, ovos e açúcar são alimentos de cozinha, não materiais para arrumar cama.",
+        "Ingredientes de cozinha não servem para passear; junte os três para lembrar da receita."
+      ]
     },
     {
       "id": "rf-ef35lp04-q16",
@@ -256,7 +316,11 @@
         "Jogar bola"
       ],
       "explicacao": "Quem veste pijama e escova os dentes à noite vai dormir.",
-      "origem": "lp-072"
+      "origem": "lp-072",
+      "porque": [
+        "Para a escola vestimos uniforme, não pijama; pense no momento em que se usa pijama.",
+        "Ninguém veste pijama e escova os dentes para sair jogando bola."
+      ]
     },
     {
       "id": "rf-ef35lp04-q17",
@@ -271,7 +335,11 @@
         "Brincou"
       ],
       "explicacao": "Bocejar e se espreguiçar é o que fazemos ao acordar.",
-      "origem": "lp-077"
+      "origem": "lp-077",
+      "porque": [
+        "Bocejar e esfregar os olhos não acontecem por causa da refeição, mas do sono.",
+        "Espreguiçar ao abrir os olhos indica transição do sono para ficar desperta."
+      ]
     },
     {
       "id": "rf-ef35lp04-q18",
@@ -286,7 +354,11 @@
         "Fez calor"
       ],
       "explicacao": "Ruas molhadas e poças aparecem depois da chuva.",
-      "origem": "lp-076"
+      "origem": "lp-076",
+      "porque": [
+        "A pista 'poças' e 'ruas molhadas' indica água líquida caindo, não neve.",
+        "Calor seca o chão em vez de criar poças; pense no que molha toda a rua."
+      ]
     },
     {
       "id": "rf-ef35lp04-q19",
@@ -301,7 +373,11 @@
         "Hora do jantar"
       ],
       "explicacao": "O sino avisa que a aula terminou e os alunos saem da sala.",
-      "origem": "lp-079"
+      "origem": "lp-079",
+      "porque": [
+        "O sino da escola não avisa o nascer do sol, e sim o fim da aula.",
+        "A cena acontece em uma sala com alunos e sino escolar, não em casa jantando."
+      ]
     },
     {
       "id": "rf-ef35lp04-q20",
@@ -316,7 +392,11 @@
         "Vai nevar"
       ],
       "explicacao": "João pegou o guarda-chuva, então provavelmente vai chover.",
-      "origem": "lp-008"
+      "origem": "lp-008",
+      "porque": [
+        "Para sol forte levamos chapéu ou óculos, não guarda-chuva antes de sair.",
+        "O guarda-chuva é a pista comum de chuva esperada, não de neve."
+      ]
     },
     {
       "id": "rf-ef35lp04-q21",
@@ -332,7 +412,11 @@
         "Que o algodão não serve para plantar."
       ],
       "explicacao": "A diferença entre o feijão na janela e no armário prova que a luz do sol é essencial para a planta.",
-      "origem": "lp-3108"
+      "origem": "lp-3108",
+      "porque": [
+        "O feijão do armário escuro ficou pálido e fraquinho, o oposto de crescer melhor.",
+        "O mesmo algodão fez o feijão da janela crescer forte; o que mudou foi a luz."
+      ]
     },
     {
       "id": "rf-ef35lp04-q22",
@@ -347,7 +431,11 @@
         "Guardar a pá e o balde em casa"
       ],
       "explicacao": "Pá e balde na areia servem para construir um castelo.",
-      "origem": "lp-080"
+      "origem": "lp-080",
+      "porque": [
+        "A frase não cita o pai nem entrada na água; foque na areia, pá e balde.",
+        "Ele está levando os brinquedos para a areia, não guardando em casa."
+      ]
     },
     {
       "id": "rf-ef35lp04-q23",
@@ -363,7 +451,11 @@
         "A aula de canto."
       ],
       "explicacao": "Folhas viradas para baixo em silêncio indicam início de avaliação.",
-      "origem": "lp-3500"
+      "origem": "lp-3500",
+      "porque": [
+        "No recreio há movimento e conversa, não silêncio e folhas viradas para baixo.",
+        "Para cantar não se pede silêncio nem se entregam folhas viradas."
+      ]
     },
     {
       "id": "rf-ef35lp04-q24",
@@ -379,7 +471,11 @@
         "Com a velocidade."
       ],
       "explicacao": "Equipamentos de proteção previnem machucados em quedas.",
-      "origem": "lp-3502"
+      "origem": "lp-3502",
+      "porque": [
+        "Capacete e joelheiras são equipamentos de proteção, sem ligação com cor da roupa.",
+        "Esses itens não aumentam a velocidade; eles protegem contra machucados."
+      ]
     },
     {
       "id": "rf-ef35lp04-q25",
@@ -395,7 +491,11 @@
         "Devolver à loja."
       ],
       "explicacao": "O marcador indica a página exata para continuar depois.",
-      "origem": "lp-3503"
+      "origem": "lp-3503",
+      "porque": [
+        "O marcador fica dentro do livro fechado, não visível como enfeite na estante.",
+        "Não há sinal de compra ou loja; o marcador guarda a página da leitura."
+      ]
     },
     {
       "id": "rf-ef35lp04-q26",
@@ -411,7 +511,11 @@
         "Seco e parado."
       ],
       "explicacao": "Placa balançando e boné voando mostram vento forte.",
-      "origem": "lp-3504"
+      "origem": "lp-3504",
+      "porque": [
+        "Tempo abafado não derruba boné nem balança placa; note a pista 'vento forte'.",
+        "Placa balançando prova que o ar não está parado."
+      ]
     },
     {
       "id": "rf-ef35lp04-q27",
@@ -427,7 +531,11 @@
         "Limpar a colher."
       ],
       "explicacao": "Provar o caldo garante que o sabor e o sal estejam certos.",
-      "origem": "lp-3505"
+      "origem": "lp-3505",
+      "porque": [
+        "Provar uma colher não esfria a panela inteira; o foco é checar o sabor.",
+        "Colocar na boca serve para testar o caldo, não para limpar o talher."
+      ]
     },
     {
       "id": "rf-ef35lp04-q28",
@@ -443,7 +551,11 @@
         "Não entenderam nada."
       ],
       "explicacao": "Aplaudir no fim mostra aprovação e alegria.",
-      "origem": "lp-3511"
+      "origem": "lp-3511",
+      "porque": [
+        "Se achassem demorada, não comemorariam com palmas no final.",
+        "A comemoração com palmas mostra que gostaram e acompanharam bem a peça."
+      ]
     },
     {
       "id": "rf-ef35lp04-q29",
@@ -459,7 +571,11 @@
         "Leitura em voz alta."
       ],
       "explicacao": "Ouvir sem interromper demonstra respeito na conversa.",
-      "origem": "lp-3506"
+      "origem": "lp-3506",
+      "porque": [
+        "Formar roda para conversar e ouvir não envolve correr pelo pátio.",
+        "O texto destaca ouvir o colega sem interromper, atitude de escuta e respeito."
+      ]
     },
     {
       "id": "rf-ef35lp04-q30",
@@ -475,7 +591,74 @@
         "Porque esqueceu a chave."
       ],
       "explicacao": "Desviar da poça evita molhar os sapatos.",
-      "origem": "lp-3510"
+      "origem": "lp-3510",
+      "porque": [
+        "Dar meia volta é evitar o obstáculo, não pular sobre a poça.",
+        "O motivo escrito é ver a poça funda bloqueando a calçada, não uma chave."
+      ]
     }
+  ],
+  "clau": "Mesmo quando o texto não diz tudo com todas as letras, eu junto as pistas com o que já conheço para descobrir o sentido.",
+  "objetivos": [
+    "Vou aprender a juntar as pistas do texto com o que já sei do dia a dia.",
+    "Vou aprender a descobrir sentimentos, lugares e momentos sugeridos pela cena.",
+    "Vou aprender a prever o que vai acontecer e conferir se tudo combina."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Pistas mais o que já sabemos",
+      "texto": "Fazer uma **inferência** é descobrir uma ideia que não está escrita diretamente no texto. Para isso, você soma as pistas das frases com o que já conhece da vida. Assim, entende o que o autor deixou nas entrelinhas.",
+      "exemplo": "Texto: 'Camila apagou a luz, puxou o cobertor e fechou os olhos.' Pistas: luz apagada + cobertor + olhos fechados. Concluímos: Camila vai dormir."
+    },
+    {
+      "titulo": "Pistas de sentimento",
+      "texto": "Os textos costumam mostrar **sentimentos** pelas ações e expressões do corpo, sem escrever a palavra 'feliz' ou 'nervoso'. Sorrisos, pulos e palmas indicam alegria. Lágrimas, suspiros e ombros baixos podem indicar tristeza ou cansaço.",
+      "exemplo": "Texto: 'Quando ouviu seu nome no sorteio, Helena deu um salto e abriu um sorrisão.' Mesmo sem a palavra 'alegre', as ações mostram que ela ficou muito feliz."
+    },
+    {
+      "titulo": "Pistas de tempo e de lugar",
+      "texto": "Objetos, sons e roupas dão **pistas de ambiente** que revelam onde e quando a cena acontece. Toalha, areia e conchas apontam para a praia. Quadro, carteiras e giz indicam uma sala de aula.",
+      "exemplo": "Texto: 'Felipe pegou o bilhete, sentou na poltrona escura e começou a comer pipoca diante da tela gigante.' As pistas mostram que ele está no cinema."
+    },
+    {
+      "titulo": "Descobrir o que vai acontecer",
+      "texto": "Juntando as pistas do começo da cena, podemos fazer uma **previsão** sobre o próximo passo. Pense em para que servem os objetos ou atitudes citados na frase. Isso ajuda a antecipar o resultado lógico.",
+      "exemplo": "Texto: 'Marcelo colocou a massa da pizza na forma, espalhou o molho e ligou o forno.' O próximo passo lógico é assar a pizza."
+    },
+    {
+      "titulo": "Confira todas as pistas juntas",
+      "texto": "Nunca decida olhando só uma palavra solta. Faça a **conferência completa**: a sua ideia precisa combinar com todas as pistas do texto ao mesmo tempo. Se contradizer qualquer detalhe, escolha outra opção.",
+      "exemplo": "Texto: 'As folhas tremiam, o céu estava cinza e Renata abriu o guarda-chuva.' A ideia 'dia de sol forte' ignora o céu cinza e o guarda-chuva; a conclusão certa é chuva chegando."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Inventar uma resposta que não se apoia em nenhuma pista escrita na frase.",
+    "Usar apenas uma pista isolada e ignorar o restante do contexto do texto.",
+    "Escolher justamente o contrário do que o gesto, o objeto ou o clima estão indicando."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Inferência",
+      "significado": "Descoberta de uma informação não escrita, feita ao juntar pistas do texto com conhecimentos do dia a dia."
+    },
+    {
+      "termo": "Pista textual",
+      "significado": "Palavra ou detalhe da frase que ajuda a deduzir o que está implícito."
+    },
+    {
+      "termo": "Previsão",
+      "significado": "Ideia lógica sobre o que provavelmente vai acontecer em seguida, com base nas pistas."
+    },
+    {
+      "termo": "Conferência completa",
+      "significado": "Verificação para garantir que a conclusão combina com todas as informações do texto."
+    }
+  ],
+  "resumao": [
+    "Quando o texto não diz algo de forma direta, junte as pistas das frases com o que você já sabe.",
+    "Ações e expressões corporais ajudam a descobrir como os personagens estão se sentindo.",
+    "Objetos, roupas e sons funcionam como pistas de lugar, de horário e de clima.",
+    "Use as pistas para prever o próximo acontecimento ou entender o motivo de uma atitude.",
+    "Confira sempre se a resposta escolhida combina com todas as pistas, sem contradizer nenhuma."
   ]
 }

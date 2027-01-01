@@ -21,7 +21,11 @@
         "48"
       ],
       "explicacao": "Antes do 58 vem o 57.",
-      "origem": "mat-2938"
+      "origem": "mat-2938",
+      "porque": [
+        "59 é o número que vem depois de 58 (58 + 1); a pergunta pede o anterior.",
+        "48 é 58 − 10 (uma dezena a menos), não o número logo antes (58 − 1)."
+      ]
     },
     {
       "id": "rf-ef02ma01-q02",
@@ -36,7 +40,11 @@
         "25"
       ],
       "explicacao": "O menor entre 15, 51 e 25 é 15.",
-      "origem": "mat-2949"
+      "origem": "mat-2949",
+      "porque": [
+        "51 tem 5 dezenas e é o maior dos três; procure quem tem menos dezenas.",
+        "25 tem 2 dezenas, mas 15 tem apenas 1 dezena e é menor."
+      ]
     },
     {
       "id": "rf-ef02ma01-q03",
@@ -51,7 +59,11 @@
         "24"
       ],
       "explicacao": "O maior entre 14, 41 e 24 é 41.",
-      "origem": "mat-2939"
+      "origem": "mat-2939",
+      "porque": [
+        "14 tem apenas 1 dezena e é o menor; compare o primeiro algarismo de cada um.",
+        "24 tem 2 dezenas, menos que as 4 dezenas de 41."
+      ]
     },
     {
       "id": "rf-ef02ma01-q04",
@@ -66,7 +78,11 @@
         "58"
       ],
       "explicacao": "O maior entre 68, 86 e 58 é 86.",
-      "origem": "mat-2948"
+      "origem": "mat-2948",
+      "porque": [
+        "68 tem 6 dezenas, menos que as 8 dezenas de 86; olhe o algarismo da esquerda.",
+        "58 tem 5 dezenas e é o menor entre 68, 86 e 58."
+      ]
     },
     {
       "id": "rf-ef02ma01-q05",
@@ -81,7 +97,11 @@
         "47"
       ],
       "explicacao": "O menor entre 27, 72 e 47 é 27.",
-      "origem": "mat-2950"
+      "origem": "mat-2950",
+      "porque": [
+        "72 tem 7 dezenas e é o maior do trio; a pergunta pede o menor.",
+        "47 tem 4 dezenas, mais que as 2 dezenas de 27."
+      ]
     },
     {
       "id": "rf-ef02ma01-q06",
@@ -96,7 +116,11 @@
         "59"
       ],
       "explicacao": "O menor entre 39, 93 e 59 é 39.",
-      "origem": "mat-2951"
+      "origem": "mat-2951",
+      "porque": [
+        "93 tem 9 dezenas e é o maior do trio; procure quem tem menos dezenas.",
+        "59 tem 5 dezenas, mas 39 tem apenas 3 dezenas e é menor."
+      ]
     },
     {
       "id": "rf-ef02ma01-q07",
@@ -111,7 +135,11 @@
         "51"
       ],
       "explicacao": "O maior entre 61, 16 e 51 é 61.",
-      "origem": "mat-2943"
+      "origem": "mat-2943",
+      "porque": [
+        "16 tem apenas 1 dezena e é o menor; compare primeiro o algarismo da esquerda.",
+        "51 tem 5 dezenas, menos que as 6 dezenas de 61."
+      ]
     },
     {
       "id": "rf-ef02ma01-q08",
@@ -126,7 +154,11 @@
         "22"
       ],
       "explicacao": "Depois do 12 vem o 13.",
-      "origem": "mat-2909"
+      "origem": "mat-2909",
+      "porque": [
+        "11 é 12 − 1 (vem antes); para o número logo depois, some 1 a 12.",
+        "22 é 12 + 10 (uma dezena a mais), não o próximo número logo após 12."
+      ]
     },
     {
       "id": "rf-ef02ma01-q09",
@@ -141,7 +173,11 @@
         "16"
       ],
       "explicacao": "Antes do 26 vem o 25.",
-      "origem": "mat-2929"
+      "origem": "mat-2929",
+      "porque": [
+        "27 é 26 + 1 (vem depois); a pergunta pede o número logo antes de 26.",
+        "16 é 26 − 10 (uma dezena a menos), não 26 − 1."
+      ]
     },
     {
       "id": "rf-ef02ma01-q10",
@@ -156,7 +192,11 @@
         "25"
       ],
       "explicacao": "Antes do 35 vem o 34.",
-      "origem": "mat-2932"
+      "origem": "mat-2932",
+      "porque": [
+        "36 é 35 + 1 (vem depois); para o número anterior, faça 35 − 1.",
+        "25 é 35 − 10 (uma dezena a menos), não o número imediatamente antes."
+      ]
     },
     {
       "id": "rf-ef02ma01-q11",
@@ -171,7 +211,11 @@
         "20"
       ],
       "explicacao": "Começando pelo menor algarismo (2) e depois o 6, formamos 26.",
-      "origem": "mat-1709"
+      "origem": "mat-1709",
+      "porque": [
+        "O algarismo 7 não foi dado na pergunta; use apenas os algarismos 6 e 2.",
+        "O algarismo 0 não foi dado; forme o menor número usando 2 e 6."
+      ]
     },
     {
       "id": "rf-ef02ma01-q12",
@@ -183,10 +227,14 @@
       "alternativas": [
         "18",
         "25",
-        "19"
+        "32"
       ],
       "explicacao": "18 vem antes de 23, portanto é menor.",
-      "origem": "mat-1924"
+      "origem": "mat-1924",
+      "porque": [
+        "25 vem depois de 23, então é maior que 23.",
+        "32 usa os mesmos algarismos de 23, mas tem 3 dezenas; 3 dezenas é mais que 2."
+      ]
     },
     {
       "id": "rf-ef02ma01-q13",
@@ -201,7 +249,11 @@
         "18º"
       ],
       "explicacao": "Oitava corresponde ao número ordinal 8º.",
-      "origem": "mat-1925"
+      "origem": "mat-1925",
+      "porque": [
+        "8 sem o símbolo º indica quantidade, não posição na fila.",
+        "18º se lê décimo oitavo, não oitava."
+      ]
     },
     {
       "id": "rf-ef02ma01-q14",
@@ -216,7 +268,11 @@
         "90, 60 e 30"
       ],
       "explicacao": "Do menor para o maior temos 30, 60 e 90.",
-      "origem": "mat-1723"
+      "origem": "mat-1723",
+      "porque": [
+        "60 é maior que 30, então não está na ordem do menor para o maior.",
+        "Essa sequência vai do maior para o menor, ao contrário do que foi pedido."
+      ]
     },
     {
       "id": "rf-ef02ma01-q15",
@@ -231,7 +287,11 @@
         "31"
       ],
       "explicacao": "Em 28, a dezena é 2 e a unidade é 8, e 2 é menor que 8.",
-      "origem": "mat-1720"
+      "origem": "mat-1720",
+      "porque": [
+        "Em 21, a dezena (2) é maior que a unidade (1), não menor.",
+        "Em 31, a dezena (3) é maior que a unidade (1)."
+      ]
     },
     {
       "id": "rf-ef02ma01-q16",
@@ -246,7 +306,11 @@
         "55"
       ],
       "explicacao": "48 é maior que 45 e menor que 52.",
-      "origem": "mat-584"
+      "origem": "mat-584",
+      "porque": [
+        "42 é menor que 45, então fica antes do intervalo pedido.",
+        "55 é maior que 52, então passa do intervalo pedido."
+      ]
     },
     {
       "id": "rf-ef02ma01-q17",
@@ -261,7 +325,11 @@
         "10º lugar"
       ],
       "explicacao": "Depois do 8º lugar vem o 9º lugar.",
-      "origem": "mat-1721"
+      "origem": "mat-1721",
+      "porque": [
+        "7º lugar é antes do 8º; quem chega logo depois avança para o próximo.",
+        "10º lugar pula uma posição; depois do 8º vem o número seguinte (8 + 1)."
+      ]
     },
     {
       "id": "rf-ef02ma01-q18",
@@ -276,7 +344,11 @@
         "Vigésimo"
       ],
       "explicacao": "O ordinal 10º se lê décimo.",
-      "origem": "mat-597"
+      "origem": "mat-597",
+      "porque": [
+        "'Dez' é a leitura do número 10 sem º (quantidade), não do ordinal 10º.",
+        "'Vigésimo' corresponde ao ordinal 20º, não a 10º."
+      ]
     },
     {
       "id": "rf-ef02ma01-q19",
@@ -291,7 +363,11 @@
         "59"
       ],
       "explicacao": "Depois do 49 vem o número 50.",
-      "origem": "mat-1920"
+      "origem": "mat-1920",
+      "porque": [
+        "48 é o antecessor (49 − 1); sucessor é o número logo depois (49 + 1).",
+        "59 é 49 + 10 (uma dezena a mais), não 49 + 1."
+      ]
     },
     {
       "id": "rf-ef02ma01-q20",
@@ -306,7 +382,11 @@
         "De jogos (39)"
       ],
       "explicacao": "19 é o menor número entre 19, 29 e 39.",
-      "origem": "mat-1718"
+      "origem": "mat-1718",
+      "porque": [
+        "29 tem 2 dezenas, mais que 19 (1 dezena); procure o menor número.",
+        "39 tem 3 dezenas e é a coleção com mais livros, não menos."
+      ]
     },
     {
       "id": "rf-ef02ma01-q21",
@@ -321,7 +401,11 @@
         "88"
       ],
       "explicacao": "Escolhendo os dois maiores algarismos diferentes (8 e 5), formamos 85.",
-      "origem": "mat-1938"
+      "origem": "mat-1938",
+      "porque": [
+        "58 inverteu as dezenas e unidades de 85; ponha o maior algarismo na esquerda.",
+        "88 repete o algarismo 8, mas a pergunta exige dois algarismos diferentes."
+      ]
     },
     {
       "id": "rf-ef02ma01-q22",
@@ -336,7 +420,11 @@
         "7º lugar"
       ],
       "explicacao": "Quem está logo na frente do 9º ocupa o 8º lugar.",
-      "origem": "mat-1955"
+      "origem": "mat-1955",
+      "porque": [
+        "Quem está em 10º fica atrás do 9º; na frente significa uma posição antes.",
+        "7º lugar fica duas posições à frente do 9º, não logo na frente."
+      ]
     },
     {
       "id": "rf-ef02ma01-q23",
@@ -351,7 +439,11 @@
         "90"
       ],
       "explicacao": "O antecessor de 100 é 99.",
-      "origem": "mat-1954"
+      "origem": "mat-1954",
+      "porque": [
+        "98 fica duas unidades antes de 100 (100 − 2 = 98); tire apenas 1.",
+        "90 é 100 − 10 (uma dezena antes), não o número logo antes de 100."
+      ]
     },
     {
       "id": "rf-ef02ma01-q24",
@@ -366,7 +458,11 @@
         "78"
       ],
       "explicacao": "Entre 87 e 89, 89 tem mais unidades.",
-      "origem": "mat-1958"
+      "origem": "mat-1958",
+      "porque": [
+        "87 e 89 têm 8 dezenas, mas 7 unidades é menos que 9 unidades.",
+        "78 tem 7 dezenas, menos que as 8 dezenas de 87 e 89."
+      ]
     },
     {
       "id": "rf-ef02ma01-q25",
@@ -381,7 +477,11 @@
         "12º"
       ],
       "explicacao": "Décimo primeiro é 11º.",
-      "origem": "mat-1949"
+      "origem": "mat-1949",
+      "porque": [
+        "10º se lê décimo; some uma posição para décimo primeiro.",
+        "12º se lê décimo segundo, uma posição depois de décimo primeiro."
+      ]
     },
     {
       "id": "rf-ef02ma01-q26",
@@ -396,7 +496,11 @@
         "Tiago (88)"
       ],
       "explicacao": "79 tem 7 dezenas, sendo menor que 84 e 88.",
-      "origem": "mat-1946"
+      "origem": "mat-1946",
+      "porque": [
+        "84 tem 8 dezenas, mais que as 7 dezenas de 79.",
+        "88 tem 8 dezenas e 8 unidades, sendo o maior valor dos três."
+      ]
     },
     {
       "id": "rf-ef02ma01-q27",
@@ -411,7 +515,11 @@
         "29 °C, 18 °C e 34 °C"
       ],
       "explicacao": "Do menor para o maior: 18 °C, 29 °C e 34 °C.",
-      "origem": "mat-1941"
+      "origem": "mat-1941",
+      "porque": [
+        "Essa ordem começa pela mais alta (34 °C), ao contrário do pedido.",
+        "29 °C não é menor que 18 °C; comece pelo número com menos dezenas."
+      ]
     },
     {
       "id": "rf-ef02ma01-q28",
@@ -426,7 +534,11 @@
         "67, 62 e 69"
       ],
       "explicacao": "Todas têm 6 dezenas; olhando as unidades: 2, 7 e 9.",
-      "origem": "mat-1937"
+      "origem": "mat-1937",
+      "porque": [
+        "Essa ordem vai do maior para o menor, o oposto de 'menor para o maior'.",
+        "67 é maior que 62; com dezenas empatadas, ordene as unidades (2, 7 e 9)."
+      ]
     },
     {
       "id": "rf-ef02ma01-q29",
@@ -441,7 +553,11 @@
         "80"
       ],
       "explicacao": "Antes do 90 vem o número 89.",
-      "origem": "mat-1936"
+      "origem": "mat-1936",
+      "porque": [
+        "91 é o sucessor (90 + 1); antecessor é o que vem antes (90 − 1).",
+        "80 é 90 − 10 (uma dezena a menos), não 90 − 1."
+      ]
     },
     {
       "id": "rf-ef02ma01-q30",
@@ -456,7 +572,79 @@
         "89"
       ],
       "explicacao": "Depois de 79 vem 80.",
-      "origem": "mat-1945"
+      "origem": "mat-1945",
+      "porque": [
+        "78 é 79 − 1 (antecessor); para o sucessor, faça 79 + 1.",
+        "89 é 79 + 10 (uma dezena a mais), não 79 + 1."
+      ]
     }
+  ],
+  "clau": "Para comparar números sem errar, eu olho primeiro as dezenas e só depois comparo as unidades.",
+  "objetivos": [
+    "Vou aprender a comparar números olhando primeiro as dezenas e depois as unidades.",
+    "Vou aprender a achar o antecessor, o sucessor e colocar números em ordem.",
+    "Vou aprender a ler e escrever números ordinais como 1º, 2º e 10º."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Compare primeiro as dezenas",
+      "texto": "Em números de dois algarismos, o da esquerda mostra as **dezenas** (grupos de 10) e o da direita mostra as **unidades**. Para saber qual número é maior, compare sempre as dezenas primeiro. Só olhe as unidades se as dezenas forem iguais.",
+      "exemplo": "Entre 47 e 74: 47 tem 4 dezenas e 74 tem 7 dezenas. Como 7 dezenas é mais que 4, 74 é maior que 47. Já entre 52 e 56, ambos têm 5 dezenas; olhando as unidades, 6 é maior que 2, então 56 > 52."
+    },
+    {
+      "titulo": "Antecessor e sucessor",
+      "texto": "O **antecessor** é o número que vem logo antes: basta tirar 1. O **sucessor** é o número que vem logo depois: basta somar 1. Quando o número termina em 0, o antecessor termina em 9 na dezena anterior.",
+      "exemplo": "Para 40: antecessor é 40 − 1 = 39 (dezena anterior, termina em 9). Sucessor é 40 + 1 = 41. Para 65: antecessor é 64 e sucessor é 66."
+    },
+    {
+      "titulo": "Colocar em ordem",
+      "texto": "Para ordenar **do menor para o maior** (ordem crescente), escolha o número com menos dezenas primeiro. Depois continue até sobrar o maior. Leia o enunciado com cuidado para não montar a ordem ao contrário.",
+      "exemplo": "Ordene 71, 24 e 49 do menor para o maior. Dezenas: 2 (em 24), 4 (em 49) e 7 (em 71). A ordem crescente fica: 24, 49 e 71."
+    },
+    {
+      "titulo": "Montar o maior ou o menor número",
+      "texto": "Quando você precisa formar um número usando dois algarismos dados, a **posição** muda tudo. Para o maior número, ponha o maior algarismo nas dezenas. Para o menor, ponha o menor algarismo nas dezenas.",
+      "exemplo": "Com os algarismos 3 e 7: para o maior, colocamos 7 na dezena e 3 na unidade (73). Para o menor, colocamos 3 na dezena e 7 na unidade (37)."
+    },
+    {
+      "titulo": "Números ordinais (posição na fila)",
+      "texto": "Os **números ordinais** mostram a ordem ou posição em uma fila ou corrida, como 1º (primeiro), 2º (segundo) e 10º (décimo). Eles levam o símbolo º (ou ª no feminino). Não confunda o ordinal com o número de quantidade.",
+      "exemplo": "Se Pedro está em 5º lugar e Lia está logo na frente, Lia ocupa a posição anterior: o 4º lugar (quarto lugar). Quem está logo atrás ocupa o 6º lugar."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Olhar apenas o algarismo das unidades e achar que 29 é maior que 31.",
+    "Trocar antecessor (vem antes, − 1) por sucessor (vem depois, + 1).",
+    "Confundir a ordem crescente (menor para maior) com a decrescente (maior para menor).",
+    "Inverter os algarismos na hora de montar o maior ou menor número possível."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Dezena",
+      "significado": "Grupo de 10 unidades; em números de dois algarismos, fica na casa da esquerda."
+    },
+    {
+      "termo": "Antecessor",
+      "significado": "Número que vem imediatamente antes de outro (resultado de tirar 1)."
+    },
+    {
+      "termo": "Sucessor",
+      "significado": "Número que vem imediatamente depois de outro (resultado de somar 1)."
+    },
+    {
+      "termo": "Ordem crescente",
+      "significado": "Organização dos números do menor para o maior."
+    },
+    {
+      "termo": "Número ordinal",
+      "significado": "Número que indica posição ou lugar em uma fila ou sequência (1º, 2º, 10º)."
+    }
+  ],
+  "resumao": [
+    "Compare sempre as dezenas primeiro; só olhe as unidades se as dezenas empatarem.",
+    "Antecessor é o número logo antes (− 1); sucessor é o número logo depois (+ 1).",
+    "Na ordem do menor para o maior, comece pelo número com menos dezenas.",
+    "Inverter a posição dos algarismos muda o valor do número (ex.: 37 é diferente de 73).",
+    "Números ordinais levam º ou ª e indicam a posição em uma fila ou classificação."
   ]
 }

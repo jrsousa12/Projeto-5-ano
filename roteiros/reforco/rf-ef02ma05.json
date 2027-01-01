@@ -21,7 +21,11 @@
         "16"
       ],
       "explicacao": "11 − 5 = 6. Tire 5 de 11 e conte o que sobra: 6.",
-      "origem": "mat-2902"
+      "origem": "mat-2902",
+      "porque": [
+        "14 + 5 dá 19, bem acima de 11. Tire 5 de 11 para achar 6. Confira: 6 + 5 = 11.",
+        "16 é 11 + 5 (somou em vez de tirar). A conta pedida é 11 − 5 = 6."
+      ]
     },
     {
       "id": "rf-ef02ma05-q02",
@@ -36,7 +40,11 @@
         "10"
       ],
       "explicacao": "9 − 1 = 8. Tire 1 de 9 e conte o que sobra: 8.",
-      "origem": "mat-2884"
+      "origem": "mat-2884",
+      "porque": [
+        "9 é 9 − 0 (não tirou 1). Tirando 1 de 9, voltamos para 8.",
+        "10 é 9 + 1 (somou em vez de tirar). A conta pedida é 9 − 1 = 8."
+      ]
     },
     {
       "id": "rf-ef02ma05-q03",
@@ -51,7 +59,11 @@
         "51"
       ],
       "explicacao": "3 + 12 = 15. Some dezenas com dezenas e unidades com unidades: 0 + 10 = 10 e 3 + 2 = 5. Depois, 10 + 5 = 15.",
-      "origem": "mat-2849"
+      "origem": "mat-2849",
+      "porque": [
+        "Você somou 1 a mais: 12 + 3 = 15 (não 16). Confira: 2 + 3 = 5.",
+        "51 inverteu os algarismos de 15. A soma de 12 + 3 dá 1 dezena e 5 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma05-q04",
@@ -66,7 +78,11 @@
         "10"
       ],
       "explicacao": "3 + 7 = 10, então faltam 7.",
-      "origem": "mat-3096"
+      "origem": "mat-3096",
+      "porque": [
+        "3 + 8 dá 11 e passa de 10. Para fechar 10, faça 10 − 3 = 7.",
+        "3 + 10 dá 13, não 10. Falta apenas 7 para completar 10."
+      ]
     },
     {
       "id": "rf-ef02ma05-q05",
@@ -81,7 +97,11 @@
         "12"
       ],
       "explicacao": "11 + 9 = 20, então faltam 9.",
-      "origem": "mat-3102"
+      "origem": "mat-3102",
+      "porque": [
+        "11 + 10 dá 21, passando 1 de 20. O certo é 20 − 11 = 9.",
+        "11 + 12 dá 23, muito acima de 20. Confira fazendo 11 + 9 = 20."
+      ]
     },
     {
       "id": "rf-ef02ma05-q06",
@@ -96,7 +116,11 @@
         "9"
       ],
       "explicacao": "4 + 6 = 10, então faltam 6.",
-      "origem": "mat-3097"
+      "origem": "mat-3097",
+      "porque": [
+        "4 + 7 dá 11 e passa de 10. Para completar 10, faltam 10 − 4 = 6.",
+        "4 + 9 dá 13, acima de 10. O par que fecha 10 com 4 é 6."
+      ]
     },
     {
       "id": "rf-ef02ma05-q07",
@@ -111,7 +135,11 @@
         "71"
       ],
       "explicacao": "9 + 8 = 17. Clara ficou com 17 livros.",
-      "origem": "mat-1827"
+      "origem": "mat-1827",
+      "porque": [
+        "18 é 9 + 9; aqui é 9 + 8 = 17 (um a menos que 9 + 9).",
+        "71 inverteu os algarismos de 17. A soma de 9 + 8 tem 1 dezena e 7 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma05-q08",
@@ -126,7 +154,11 @@
         "31"
       ],
       "explicacao": "7 + 6 = 13. Havia 13 pintinhos ao todo.",
-      "origem": "mat-1826"
+      "origem": "mat-1826",
+      "porque": [
+        "14 é 7 + 7; como a segunda parcela é 6, 7 + 6 = 13.",
+        "31 inverteu os algarismos de 13. Juntando 7 + 6, formam-se 13 pintinhos."
+      ]
     },
     {
       "id": "rf-ef02ma05-q09",
@@ -141,7 +173,11 @@
         "9"
       ],
       "explicacao": "7 + 8 = 15, então falta 8.",
-      "origem": "mat-837"
+      "origem": "mat-837",
+      "porque": [
+        "7 + 7 dá 14, faltando 1 para chegar a 15. Faça 15 − 7 = 8.",
+        "7 + 9 dá 16, passando 1 de 15. O número correto é 8."
+      ]
     },
     {
       "id": "rf-ef02ma05-q10",
@@ -156,7 +192,11 @@
         "6"
       ],
       "explicacao": "9 + 5 = 14, então falta 5.",
-      "origem": "mat-838"
+      "origem": "mat-838",
+      "porque": [
+        "9 + 4 dá 13, faltando 1 para 14. Confira fazendo 14 − 9 = 5.",
+        "9 + 6 dá 15, passando 1 de 14. O valor certo é 5."
+      ]
     },
     {
       "id": "rf-ef02ma05-q11",
@@ -171,7 +211,11 @@
         "21"
       ],
       "explicacao": "7 + 5 = 12. Bia ficou com 12 maçãs.",
-      "origem": "mat-1595"
+      "origem": "mat-1595",
+      "porque": [
+        "7 + 6 dá 13; para 7 + 5, tire 1 e obtenha 12.",
+        "21 inverteu os algarismos de 12. 7 + 5 fecha 10 com 3 e sobram 2: 12."
+      ]
     },
     {
       "id": "rf-ef02ma05-q12",
@@ -186,7 +230,11 @@
         "21"
       ],
       "explicacao": "8 + 4 = 12. Lucas encheu 12 balões.",
-      "origem": "mat-1596"
+      "origem": "mat-1596",
+      "porque": [
+        "13 é 8 + 5; como são 4 amarelos, 8 + 4 = 12.",
+        "21 inverteu os algarismos de 12. Complete 10 (8 + 2) e junte os outros 2: 12."
+      ]
     },
     {
       "id": "rf-ef02ma05-q13",
@@ -201,7 +249,11 @@
         "10"
       ],
       "explicacao": "6 + 9 = 15, por isso o número que falta é 9.",
-      "origem": "mat-1849"
+      "origem": "mat-1849",
+      "porque": [
+        "6 + 7 dá 13, ainda faltam 2 para 15. Faça 15 − 6 = 9.",
+        "6 + 10 dá 16, passando 1 de 15. O certo é 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q14",
@@ -216,7 +268,11 @@
         "6"
       ],
       "explicacao": "15 + 5 = 20, então faltam 5.",
-      "origem": "mat-1848"
+      "origem": "mat-1848",
+      "porque": [
+        "15 + 3 dá 18, ainda faltam 2 para 20. Faça 20 − 15 = 5.",
+        "15 + 6 dá 21, passando 1 de 20. O certo é 5."
+      ]
     },
     {
       "id": "rf-ef02ma05-q15",
@@ -231,7 +287,11 @@
         "27"
       ],
       "explicacao": "20 − 7 = 13. Faltam 13 páginas para terminar.",
-      "origem": "mat-1843"
+      "origem": "mat-1843",
+      "porque": [
+        "14 + 7 dá 21, passando 1 página. A conta certa é 20 − 7 = 13.",
+        "27 é 20 + 7 (somou em vez de tirar). Para o que falta, faça 20 − 7 = 13."
+      ]
     },
     {
       "id": "rf-ef02ma05-q16",
@@ -246,7 +306,11 @@
         "17"
       ],
       "explicacao": "11 − 6 = 5. Ficaram 5 patinhos na água.",
-      "origem": "mat-1841"
+      "origem": "mat-1841",
+      "porque": [
+        "15 + 6 dá 21, bem acima de 11. Tire 6 de 11 para achar 5.",
+        "17 é 11 + 6 (somou em vez de tirar). A conta correta é 11 − 6 = 5."
+      ]
     },
     {
       "id": "rf-ef02ma05-q17",
@@ -261,7 +325,11 @@
         "27"
       ],
       "explicacao": "18 − 9 = 9. Ainda faltam 9 peças.",
-      "origem": "mat-1840"
+      "origem": "mat-1840",
+      "porque": [
+        "11 + 9 dá 20, não 18. Confira fazendo 18 − 9 = 9.",
+        "27 é 18 + 9 (somou em vez de tirar). Para as que faltam, faça 18 − 9 = 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q18",
@@ -276,7 +344,11 @@
         "6 + 5"
       ],
       "explicacao": "7 + 5 = 12.",
-      "origem": "mat-840"
+      "origem": "mat-840",
+      "porque": [
+        "7 + 6 dá 13, passou 1 de 12. Procure a soma que fecha exatamente 12.",
+        "6 + 5 dá 11, faltou 1 para 12. A soma correta é 7 + 5 = 12."
+      ]
     },
     {
       "id": "rf-ef02ma05-q19",
@@ -291,7 +363,11 @@
         "14 − 7"
       ],
       "explicacao": "14 − 6 = 8.",
-      "origem": "mat-841"
+      "origem": "mat-841",
+      "porque": [
+        "14 − 5 dá 9, pois 9 + 5 = 14. Para obter 8, tire 6.",
+        "14 − 7 dá 7, pois 7 + 7 = 14. A conta que dá 8 é 14 − 6."
+      ]
     },
     {
       "id": "rf-ef02ma05-q20",
@@ -306,7 +382,11 @@
         "20"
       ],
       "explicacao": "13 − 7 = 6. Sobraram 6 bolinhos.",
-      "origem": "mat-1836"
+      "origem": "mat-1836",
+      "porque": [
+        "14 + 7 dá 21, acima de 13. Confira fazendo 13 − 7 = 6.",
+        "20 é 13 + 7 (somou em vez de tirar). Subtraia os 7 comidos: 13 − 7 = 6."
+      ]
     },
     {
       "id": "rf-ef02ma05-q21",
@@ -321,7 +401,11 @@
         "25"
       ],
       "explicacao": "16 − 9 = 7. Bia ficou com 7 balas.",
-      "origem": "mat-1834"
+      "origem": "mat-1834",
+      "porque": [
+        "13 + 9 dá 22, não 16. A subtração correta é 16 − 9 = 7.",
+        "25 é 16 + 9 (somou em vez de tirar). Faça 16 − 9 = 7."
+      ]
     },
     {
       "id": "rf-ef02ma05-q22",
@@ -336,7 +420,11 @@
         "19"
       ],
       "explicacao": "14 − 5 = 9. Ficaram 9 passarinhos no fio.",
-      "origem": "mat-1835"
+      "origem": "mat-1835",
+      "porque": [
+        "11 + 5 dá 16, acima de 14. Tire os 5 que voaram: 14 − 5 = 9.",
+        "19 é 14 + 5 (somou em vez de tirar). A conta correta é 14 − 5 = 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q23",
@@ -351,7 +439,11 @@
         "61"
       ],
       "explicacao": "8 + 8 = 16. Havia 16 biscoitos ao todo.",
-      "origem": "mat-1829"
+      "origem": "mat-1829",
+      "porque": [
+        "17 é 8 + 9; aqui os dois números são 8, então 8 + 8 = 16.",
+        "61 inverteu os algarismos de 16. Juntando 8 + 8, temos 1 dezena e 6 unidades."
+      ]
     },
     {
       "id": "rf-ef02ma05-q24",
@@ -366,7 +458,11 @@
         "31"
       ],
       "explicacao": "4 + 9 = 13. Davi tem 13 carrinhos.",
-      "origem": "mat-1832"
+      "origem": "mat-1832",
+      "porque": [
+        "14 é 5 + 9; como há 4 carrinhos na garagem, 4 + 9 = 13.",
+        "31 inverteu os algarismos de 13. A soma de 4 + 9 dá 13."
+      ]
     },
     {
       "id": "rf-ef02ma05-q25",
@@ -381,7 +477,11 @@
         "9 + 9"
       ],
       "explicacao": "9 + 8 = 17.",
-      "origem": "mat-1895"
+      "origem": "mat-1895",
+      "porque": [
+        "8 + 8 dá 16, faltando 1 para 17. A soma certa é 9 + 8 = 17.",
+        "9 + 9 dá 18, passando 1 de 17. Confira: 9 + 8 = 17."
+      ]
     },
     {
       "id": "rf-ef02ma05-q26",
@@ -396,7 +496,11 @@
         "11"
       ],
       "explicacao": "De 8 para chegar a 17 faltam 9 (8 + 9 = 17).",
-      "origem": "mat-1886"
+      "origem": "mat-1886",
+      "porque": [
+        "8 + 8 dá 16, faltando 1 para 17. Faça 17 − 8 = 9.",
+        "8 + 11 dá 19, passando 2 de 17. O número que falta é 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q27",
@@ -411,7 +515,11 @@
         "6"
       ],
       "explicacao": "19 − 8 = 11.",
-      "origem": "mat-1898"
+      "origem": "mat-1898",
+      "porque": [
+        "19 − 9 dá 10, um a menos que 11. Confira fazendo 19 − 8 = 11.",
+        "19 − 6 dá 13, passando 2 de 11. O valor tirado foi 8."
+      ]
     },
     {
       "id": "rf-ef02ma05-q28",
@@ -426,7 +534,11 @@
         "11"
       ],
       "explicacao": "9 + 9 = 18.",
-      "origem": "mat-1916"
+      "origem": "mat-1916",
+      "porque": [
+        "9 + 8 dá 17, faltando 1 para 18. O dobro de 9 é 18.",
+        "9 + 11 dá 20, passando 2 de 18. Faça 18 − 9 = 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q29",
@@ -441,7 +553,11 @@
         "11"
       ],
       "explicacao": "15 − 9 = 6.",
-      "origem": "mat-1911"
+      "origem": "mat-1911",
+      "porque": [
+        "15 − 8 dá 7, um a mais que 6. Confira fazendo 15 − 9 = 6.",
+        "15 − 11 dá 4, bem menos que 6. O número tirado foi 9."
+      ]
     },
     {
       "id": "rf-ef02ma05-q30",
@@ -456,7 +572,69 @@
         "11"
       ],
       "explicacao": "7 + 9 = 16.",
-      "origem": "mat-1901"
+      "origem": "mat-1901",
+      "porque": [
+        "7 + 8 dá 15, faltando 1 para 16. Faça 16 − 7 = 9.",
+        "7 + 11 dá 18, passando 2 de 16. O número que completa é 9."
+      ]
     }
+  ],
+  "clau": "Quando eu completo 10 primeiro e confiro a subtração com a adição, as contas de cabeça ficam muito mais rápidas.",
+  "objetivos": [
+    "Vou aprender a completar 10 e 20 para somar mais rápido de cabeça.",
+    "Vou aprender a descobrir quanto falta usando uma subtração.",
+    "Vou aprender a conferir qualquer subtração fazendo a adição inversa."
+  ],
+  "cartoes": [
+    {
+      "titulo": "Completar 10 para somar",
+      "texto": "A estratégia de **completar 10** quebra a segunda parcela em duas partes: uma fecha 10 com o primeiro número, e a outra soma o que sobrou. Isso evita contar de um em um e reduz erros.",
+      "exemplo": "Quanto é 8 + 5? De 8 para 10 faltam 2. Tire 2 do 5 (sobram 3). Agora some: 10 + 3 = 13."
+    },
+    {
+      "titulo": "Completar até 20",
+      "texto": "Os pares que formam **10** também ajudam a fechar **20**. Se você está acima de 10, veja quantas unidades faltam para completar a próxima dezena inteira.",
+      "exemplo": "Quanto falta para 13 completar 20? De 3 para 10 faltam 7. Logo, 13 + 7 = 20. Faltam 7."
+    },
+    {
+      "titulo": "Quanto falta é uma subtração",
+      "texto": "Quando uma pergunta diz 'quanto falta' ou mostra um **espaço vazio** na soma (como 5 + ___ = 12), você pode descobrir a resposta fazendo uma subtração: tire a parte conhecida do total.",
+      "exemplo": "Em 5 + ___ = 12: faça 12 − 5 = 7. Ou conte do 5 até o 12 sem contar o 5: 6, 7, 8, 9, 10, 11, 12 (são 7 passos)."
+    },
+    {
+      "titulo": "Conferir a subtração com a adição",
+      "texto": "A **adição** e a **subtração** são operações inversas. Sempre que fizer uma conta de menos, confira somando o resultado ao número que você tirou: tem de voltar ao total inicial.",
+      "exemplo": "Para conferir 15 − 6 = 9: some 9 + 6. Como 9 + 6 = 15, a subtração está exata."
+    }
+  ],
+  "fiqueDeOlho": [
+    "Errar por 1 ao contar de cabeça (contar o número de onde partiu em vez de começar do próximo).",
+    "Somar os dois números quando o enunciado pede para tirar ou descobrir quanto sobra.",
+    "Inverter os algarismos do resultado (escrever 51 no lugar de 15 ou 31 no lugar de 13)."
+  ],
+  "palavrasChave": [
+    {
+      "termo": "Completar 10",
+      "significado": "Estratégia que separa um número para formar 10 primeiro e depois somar o restante."
+    },
+    {
+      "termo": "Operações inversas",
+      "significado": "Contas opostas que se conferem entre si, como somar e subtrair."
+    },
+    {
+      "termo": "Parcela",
+      "significado": "Cada número que é somado em uma adição."
+    },
+    {
+      "termo": "Diferença",
+      "significado": "Resultado de uma subtração, mostrando quanto sobra ou quanto falta."
+    }
+  ],
+  "resumao": [
+    "Quebre o segundo número para completar 10 primeiro e somar o que sobrou.",
+    "Use os pares que fecham 10 para descobrir rápido quanto falta até 20.",
+    "Perguntas de 'quanto falta' ou somas com espaço vazio se resolvem tirando a parte conhecida do total.",
+    "Confira toda subtração somando o resultado ao número que foi tirado.",
+    "Ao contar passos, não conte o número de partida; comece sempre do próximo."
   ]
 }
