@@ -36,7 +36,7 @@ function montarLote(ids, montarPrompt) {
     .replace('revise:', `revise cada um dos ${ids.length} JSONs:`).replace('da lista acima', 'da lista do respectivo assunto');
   const n = ids.length;
   return [
-    `Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de **${n} assuntos** para um aplicativo de revisão para as provas. O aplicativo se chama **Estude com a Clau**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.`,
+    `Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. Escreva o conteúdo de estudo de **${n} assuntos** para um aplicativo de revisão para as provas. O aplicativo se chama **Bora Estudar!**, e a mascote é a **Clau, uma corujinha** que conversa com as alunas.`,
     'Cada assunto vira um JSON independente, com suas próprias habilidades, suas próprias 20 questões e seus próprios ids. Não misture o conteúdo de um assunto com o do outro.',
     ...assuntos,
     comum,

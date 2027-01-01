@@ -44,7 +44,7 @@ export function montarPromptMais(id, montarPrompt, n = 20) {
   const exemploQ = base.slice(ini, base.indexOf('\n  ]\n}', ini) + 4).replaceAll('lp-exemplo', id).replaceAll('EF35LP14', foco?.hab || a.habilidades[0])
     .replaceAll('"nivel":', foco ? `"descritor": "${foco.exemplo}", "nivel":` : '"nivel":');
   return [
-    `Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Estude com a Clau** (mascote: a **Clau, uma corujinha**) já tem a lição e ${a.questoes.length} questões deste assunto. Agora escreva **${n} questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.`,
+    `Você é professor do 5º ano do Ensino Fundamental e autor de material didático alinhado à **BNCC**. O aplicativo de revisão **Bora Estudar!** (mascote: a **Clau, uma corujinha**) já tem a lição e ${a.questoes.length} questões deste assunto. Agora escreva **${n} questões NOVAS** para as alunas treinarem mais para a prova. Não escreva lição, cartões nem resumo: **só as questões**.`,
     cabeca,
     `### Questões que JÁ EXISTEM (não repita nenhuma, nem com outras palavras)\n${existentes}\n\n${foco ? 'Use outras situações e outros números.' : 'Cubra principalmente o que as questões acima ainda não cobrem do material de sala, com outros exemplos e outros ângulos.'}`,
     foco && `### O que as questões novas devem treinar (isto manda mais que as regras abaixo)\n${foco.texto}`,

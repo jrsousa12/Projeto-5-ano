@@ -18,13 +18,13 @@ export const botaoRelatorio = () => `<div class="enviar-relatorio">
 export function ligarRelatorio(app, raiz) {
   raiz.querySelectorAll('[data-relatorio]').forEach((b) => b.addEventListener('click', async () => {
     const link = linkRelatorio(app.estado);
-    const texto = `🦉 Relatório de estudos da ${app.estado.nome} (Estude com a Clau):`;
+    const texto = `🦉 Relatório de estudos da ${app.estado.nome} (Bora Estudar!):`;
     if (b.dataset.relatorio === 'copiar') {
       try { await navigator.clipboard.writeText(link); toast('Link copiado! Cole no WhatsApp do professor. 📋'); } catch { prompt('Copie o link:', link); }
       return;
     }
     if (navigator.share) {
-      try { await navigator.share({ title: 'Relatório da Clau', text: texto, url: link }); return; } catch (e) { if (e?.name === 'AbortError') return; }
+      try { await navigator.share({ title: 'Relatório do Bora Estudar!', text: texto, url: link }); return; } catch (e) { if (e?.name === 'AbortError') return; }
     }
     window.open(`https://wa.me/?text=${encodeURIComponent(`${texto}\n${link}`)}`, '_blank', 'noopener');
   }));

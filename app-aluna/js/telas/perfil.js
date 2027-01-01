@@ -124,6 +124,6 @@ export function telaPerfil(app) {
   document.onfullscreenchange = () => { const c = document.querySelector('#telaCheia'); if (c) c.checked = Boolean(document.fullscreenElement); };
   t.querySelector('#clauMomento').addEventListener('change', (ev) => { a.clauMomento = ev.target.checked; app.salvar(); app.aplicarAjustes(); });
   t.querySelector('#instalar')?.addEventListener('click', async () => {
-    if (await instalar()) toast('App instalado! Procure a Clau na sua tela inicial. 🦉');
+    if (await instalar()) toast('App instalado! Procure o Bora Estudar na sua tela inicial. 🦉');
   });
 }

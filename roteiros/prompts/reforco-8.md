@@ -1,6 +1,6 @@
 # Pacote 8 de 11 do reforço: Calendário e semana · Moedas e cédulas
 
-Você é professor dos anos iniciais e autor de material didático alinhado à **BNCC**. O aplicativo **Estude com a Clau** tem uma trilha de reforço para alunas do 5º ano que precisam retomar uma ideia mais simples. As questões já estão prontas. Você vai escrever, para cada um dos 2 assuntos abaixo:
+Você é professor dos anos iniciais e autor de material didático alinhado à **BNCC**. O aplicativo **Bora Estudar!** tem uma trilha de reforço para alunas do 5º ano que precisam retomar uma ideia mais simples. As questões já estão prontas. Você vai escrever, para cada um dos 2 assuntos abaixo:
 
 1. **os textos de estudo** (o que a aluna lê antes de treinar);
 2. **o "porquê" de cada alternativa errada** (120 frases neste pacote).

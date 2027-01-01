@@ -22,7 +22,7 @@ export function resumoSemana(r, titulo) {
 }
 
 export function textoSemana(nome, s) {
-  const linhas = [`Estude com a Clau: semana de ${nome} (${dataBonita(s.desde)} a ${dataBonita(s.ate)})`];
+  const linhas = [`Bora Estudar!: semana de ${nome} (${dataBonita(s.desde)} a ${dataBonita(s.ate)})`];
   if (!s.dias && !s.praticas) linhas.push('Ainda sem estudo no app nesta semana. Que tal 10 minutos hoje?');
   else {
     linhas.push(`Estudou em ${quantos(s.dias, 'dia', 'dias')} e fez ${s.muitas ? 'pelo menos ' : ''}${quantos(s.praticas, 'prática', 'práticas')}${s.taxa === null ? '' : `, com ${Math.round(s.taxa * 100)}% de acertos`}.`);

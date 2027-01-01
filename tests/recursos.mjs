@@ -134,7 +134,7 @@ try {
   off.on('pageerror', (e) => erros.push(e.message));
   await off.goto(`${srv.url}/painel-professor/`);
   const man = await off.evaluate(async () => (await fetch(document.querySelector('link[rel="manifest"]').href)).json());
-  conferir(man.short_name === 'Painel Clau' && man.display === 'standalone', 'painel tem manifesto de aplicativo');
+  conferir(man.short_name === 'Painel' && man.display === 'standalone', 'painel tem manifesto de aplicativo');
   await off.evaluate(() => navigator.serviceWorker.ready);
   await off.reload();
   await off.waitForSelector('#pin');

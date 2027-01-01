@@ -5,9 +5,9 @@ import { toast } from './comum.js';
 
 const PADRAO = {
   chave: 'clau-instalar-dispensa',
-  android: '<b>Instale o app da Clau</b> e estude mais rápido, até sem internet!',
+  android: '<b>Instale o Bora Estudar!</b> e estude mais rápido, até sem internet!',
   ios: '<b>Instale o app!</b> Toque em <b>Compartilhar</b> ⬆️ e depois em <b>"Adicionar à Tela de Início"</b>.',
-  pronto: 'App instalado! Procure a Clau na sua tela inicial. 🦉',
+  pronto: 'App instalado! Procure o Bora Estudar na sua tela inicial. 🦉',
 };
 let op = PADRAO;
 const DIAS_SEM_INSISTIR = 3;

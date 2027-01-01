@@ -104,7 +104,7 @@ export function telaCalendario(painel, editar) {
     painel.gravar();
     t.querySelector('#falta-mandar')?.remove();
     mostrarLink(t.querySelector('#pronto'), {
-      titulo: '✅ Link criado!', rotulo: 'Link do calendário', texto: '🦉 Calendário de provas e trabalhos da Clau! Abra:',
+      titulo: '✅ Link criado!', rotulo: 'Link do calendário', texto: '🦉 Calendário de provas e trabalhos do Bora Estudar! Abra:',
       link: linkParaAluna('c', calendarioParaLink(cal, hoje())),
     });
   });

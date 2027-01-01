@@ -2,7 +2,7 @@
 
 > ✅ **Os 11 pacotes do reforço já foram feitos e encaixados (01/01/2027).** Não há pacote pendente. Se o professor disser "próximo", avise que a fila acabou.
 
-Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Estude com a Clau** (5º ano). Este arquivo diz o que fazer e em que ordem. O pedido completo de cada pacote está no arquivo indicado na tabela.
+Você é o Gemini e vai escrever conteúdo de estudo para o aplicativo **Bora Estudar!** (5º ano). Este arquivo diz o que fazer e em que ordem. O pedido completo de cada pacote está no arquivo indicado na tabela.
 
 Nesta fila **as questões já estão prontas**. Você escreve, para cada assunto, os textos de estudo e o "porquê" de cada alternativa errada. Não crie questões novas.
 

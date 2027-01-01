@@ -37,7 +37,7 @@ export function montarPedido(lote, ficha, n, total) {
   const frases = lote.reduce((s, a) => s + a.questoes.reduce((t, x) => t + x.alternativas.length - 1, 0), 0);
   return `# Pacote ${n} de ${total} do reforço: ${lote.map((a) => a.titulo).join(' · ')}
 
-Você é professor dos anos iniciais e autor de material didático alinhado à **BNCC**. O aplicativo **Estude com a Clau** tem uma trilha de reforço para alunas do 5º ano que precisam retomar uma ideia mais simples. As questões já estão prontas. Você vai escrever, para ${lote.length === 1 ? 'o assunto' : `cada um dos ${lote.length} assuntos`} abaixo:
+Você é professor dos anos iniciais e autor de material didático alinhado à **BNCC**. O aplicativo **Bora Estudar!** tem uma trilha de reforço para alunas do 5º ano que precisam retomar uma ideia mais simples. As questões já estão prontas. Você vai escrever, para ${lote.length === 1 ? 'o assunto' : `cada um dos ${lote.length} assuntos`} abaixo:
 
 1. **os textos de estudo** (o que a aluna lê antes de treinar);
 2. **o "porquê" de cada alternativa errada** (${frases} frases neste pacote).

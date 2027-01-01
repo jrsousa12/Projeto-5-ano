@@ -57,7 +57,7 @@ export async function telaExercicios(painel, aid) {
         <button class="btn sec" type="button" id="outras">🔀 Sortear outras</button>
         <button class="btn" type="button" id="imprimir">🖨️ Imprimir</button></div>
       <article class="folha-exercicios">
-        <header><p>Estude com a Clau 🦉 · ${esc(m.nome)} · Habilidades: ${a.habilidades.join(', ')}</p><h1>${esc(a.titulo)}</h1>
+        <header><p>Bora Estudar! 🦉 · ${esc(m.nome)} · Habilidades: ${a.habilidades.join(', ')}</p><h1>${esc(a.titulo)}</h1>
           <p class="nome-data">Nome: ______________________________ &nbsp; Data: ____/____</p></header>
         <ol class="questoes-papel">${qs.map(({ q, f }) => `<li>${f.html}<small class="cod">${q.habilidade || ''}</small></li>`).join('')}</ol>
         <section class="gabarito"><h2>Gabarito · ${esc(a.titulo)}</h2>

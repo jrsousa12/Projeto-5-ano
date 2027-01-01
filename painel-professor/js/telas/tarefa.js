@@ -55,7 +55,7 @@ export function telaTarefa(painel) {
     guardarTarefa(painel.dados, tarefa);
     painel.gravar();
     mostrarLink(t.querySelector('#pronto'), {
-      titulo: '✅ Tarefa criada!', rotulo: 'Link da tarefa', texto: `🦉 Tarefa da Clau: ${tarefa.m || 'estude estes assuntos!'}`,
+      titulo: '✅ Tarefa criada!', rotulo: 'Link da tarefa', texto: `🦉 Tarefa do Bora Estudar!: ${tarefa.m || 'estude estes assuntos!'}`,
       link: linkParaAluna('t', tarefa),
     });
   });

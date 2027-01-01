@@ -1,7 +1,7 @@
-# Estude com a Clau — planejamento e guia do projeto
+# Bora Estudar! — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Dono: escolher o nome novo do app (hoje: Estude com a Clau) — modelo **Opus**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Dono: conferir no celular o nome Bora Estudar!, o ícone novo e a escolha do bichinho (reinstalar o app se o nome antigo continuar) — modelo **Haiku**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 
@@ -9,7 +9,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 
 ## 0. Contexto do Projeto
 
-- **O que é**: plataforma de estudo (PWA) para **alunas do 5º ano** revisarem o conteúdo das avaliações. **O ano letivo encerrou; o app é preparado para o próximo (fevereiro ou março), sem datas de prova no app** (as datas entram pelo calendário do painel). Mascote: **Clau, a corujinha** 🦉. Hoje são **2 alunas**.
+- **O que é**: plataforma de estudo (PWA) para **alunas do 5º ano** revisarem o conteúdo das avaliações. **O ano letivo encerrou; o app é preparado para o próximo (fevereiro ou março), sem datas de prova no app** (as datas entram pelo calendário do painel). Nome do app: **Bora Estudar!** (antes "Estude com a Clau"; 01/01/2027). Mascotes: **corujinha ou capivara**, com o nome que a aluna der (nos textos escreve-se "Clau" e o app troca) 🦉. Hoje são **2 alunas**.
 - **Matérias**: Língua Portuguesa, Matemática, História, Geografia, e Ciências (Arte e Ensino Religioso foram removidos, 02/12/2026). **1ª entrega: só os temas da prova** (ver `MATRIZ.md`); o resto aparece com o aviso "🦉 Ainda estamos construindo isso!".
 - **Base pedagógica**: BNCC, **foco total nas habilidades**. Todo texto, questão e jogo aponta o código da habilidade (ex.: `EF05MA06`). Temas acima do 5º ano (ex.: subjuntivo, sujeito e predicado) usam a habilidade do ano seguinte, adaptada; ver `MATRIZ.md`.
 - **Stack**: PWA estático em HTML, CSS e JavaScript puro (módulos ES), sem build, framework nem servidor. Offline com `sw.js` ("rede primeiro"). Publicação automática no GitHub Pages pelo GitHub Actions (`.github/workflows/publicar.yml`: confere a cada envio; publica só no ramo `main`).
@@ -38,7 +38,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
 - **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (PIN, relatório `#r=`, tarefas `#t=`, exercícios para imprimir; reaproveita `app-aluna/js`) · `ferramentas/` motores · `tests/`.
 - **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js` e do `painel-professor/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
 - **Publicar no `main` (autorização permanente do dono, 04/12/2026)**: sempre que for preciso subir ao `main`, subir sem perguntar (`git push origin HEAD:main`, depois do `preparar` verde).
-- **Código "separe o artefato" (dono, 08/12/2026)**: quando o dono escrever isso, tirar da publicação principal o app temporário de revisão de LP (pasta `revisao-lp-6ano/` no `main`; publicada em `/revisao-lp-6ano/`), deixando só o app "Estude com a Clau". Passos: `git rm -r revisao-lp-6ano` e tirar `revisao-lp-6ano` do `cp` em `.github/workflows/publicar.yml` → conferir se algo no `index.html`, no `sw.js` ou no workflow cita a pasta → `node ferramentas/preparar.js` verde → `git push origin HEAD:main` (autorização permanente acima). **Não apagar** o ramo `revisao-lp-8ano` (backup antigo, 77 questões) nem o artefato "Revisão LP 6º Ano" no claude.ai: são a cópia de segurança. Só executar quando o dono disser o código.
+- **Código "separe o artefato" (dono, 08/12/2026)**: quando o dono escrever isso, tirar da publicação principal o app temporário de revisão de LP (pasta `revisao-lp-6ano/` no `main`; publicada em `/revisao-lp-6ano/`), deixando só o app "Bora Estudar!". Passos: `git rm -r revisao-lp-6ano` e tirar `revisao-lp-6ano` do `cp` em `.github/workflows/publicar.yml` → conferir se algo no `index.html`, no `sw.js` ou no workflow cita a pasta → `node ferramentas/preparar.js` verde → `git push origin HEAD:main` (autorização permanente acima). **Não apagar** o ramo `revisao-lp-8ano` (backup antigo, 77 questões) nem o artefato "Revisão LP 6º Ano" no claude.ai: são a cópia de segurança. Só executar quando o dono disser o código.
 - **Regra de ouro do dono**: **só escrever código quando o dono autorizar** (decisão de 02/12/2026). Planejar e documentar pode; código, não.
 - **Convenções**:
   - Dois apps separados, como no Conta Comigo (Projeto-Sophie) e no 9º ano: `app-aluna/` e `painel-professor/` + página de entrada na raiz.

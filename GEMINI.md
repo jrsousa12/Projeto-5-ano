@@ -1,4 +1,4 @@
-# Orientação ao Gemini — Estude com a Clau (5º ano)
+# Orientação ao Gemini — Bora Estudar! (5º ano)
 
 App de revisão escolar. Você ajuda escrevendo conteúdo (e código, só quando o professor pedir). Responda em português do Brasil, simples.
 

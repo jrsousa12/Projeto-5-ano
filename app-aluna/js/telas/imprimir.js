@@ -14,7 +14,7 @@ export async function telaImprimir(app, id) {
   app.tela.innerHTML = `${cabecalho('Resumão para imprimir', `#assunto/${id}`, `var(--${m.id})`)}
     <div class="so-tela"><button class="btn grande" type="button" onclick="window.print()">🖨️ Imprimir ou salvar em PDF</button></div>
     <article class="folha">
-      <header><p>Estude com a Clau 🦉 · ${esc(m.nome)}</p><h1>${esc(a.titulo)}</h1>
+      <header><p>Bora Estudar! 🦉 · ${esc(m.nome)}</p><h1>${esc(a.titulo)}</h1>
       <p class="habs">Habilidades BNCC: ${a.habilidades.join(', ')}</p></header>
       <h2>🎯 O que vou aprender</h2><ul>${a.objetivos.map((o) => `<li>${md(o)}</li>`).join('')}</ul>
       <h2>📖 Explicação</h2>${a.cartoes.map((c, i) => `<h3>${esc(c.titulo)}</h3><p>${md(c.texto)}</p>${ilustracao(a.id, i)}${c.exemplo ? `<p class="ex">Exemplo: ${md(c.exemplo)}</p>` : ''}`).join('')}

@@ -27,7 +27,7 @@ export function ligarBackup(app, raiz) {
     arquivo.value = '';
     if (!f) return;
     const estado = lerBackup(await f.text());
-    if (!estado) { toast('Esse arquivo não é uma cópia do app da Clau. Escolha outro. 🦉'); return; }
+    if (!estado) { toast('Esse arquivo não é uma cópia do app Bora Estudar!. Escolha outro. 🦉'); return; }
     const ok = await perguntar({
       titulo: 'Restaurar este progresso?',
       texto: `Vai trocar o progresso deste aparelho pelo de ${estado.nome || 'o arquivo'}.`,

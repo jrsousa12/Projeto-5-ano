@@ -74,7 +74,7 @@ export function telaAluna(painel, k) {
     <div class="so-tela acoes-linha"><button class="btn" type="button" id="imprimir">🖨️ Imprimir relatório</button>
       <button class="btn sec" type="button" id="apagar">🗑️ Apagar aluna</button></div>
     <article class="relatorio">
-      <p class="so-papel">Estude com a Clau 🦉 · Relatório de <b>${esc(al.nome)}</b> · ${dataBonita(r.d)}</p>
+      <p class="so-papel">Bora Estudar! 🦉 · Relatório de <b>${esc(al.nome)}</b> · ${dataBonita(r.d)}</p>
       ${numeros(r)}
       <div class="so-tela"><h2 class="titulo-secao">💬 Resumo da semana para a família</h2>
         <p class="resumo-semana">${esc(semana).replace(/\n/g, '<br>')}</p>

@@ -71,6 +71,6 @@ window.addEventListener('hashchange', () => { painel.rotear(); window.scrollTo({
     chave: 'clau-painel-instalar-dispensa',
     android: '<b>Instale o painel</b> como aplicativo: abre mais rápido, até sem internet!',
     ios: '<b>Instale o painel!</b> Toque em <b>Compartilhar</b> ⬆️ e depois em <b>"Adicionar à Tela de Início"</b>.',
-    pronto: 'Painel instalado! Procure o “Painel Clau” na tela inicial. 👨‍🏫',
+    pronto: 'Painel instalado! Procure o “Painel” na tela inicial. 👨‍🏫',
   });
 })();

@@ -3,7 +3,7 @@
 > Preencher os trechos entre `< >` e colar no Gemini. O Claude escreve o prompt; o dono só cola.
 
 ## Papel
-Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor. Projeto: "Estude com a Clau" (alunas do 5º ano, PT-BR, tom leve, mascote Clau 🦉).
+Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor. Projeto: "Bora Estudar!" (alunas do 5º ano, PT-BR, tom leve, mascote Clau 🦉).
 
 ## Tarefa
 <descrição curta e objetiva do que fazer>

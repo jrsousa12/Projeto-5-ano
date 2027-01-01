@@ -1,6 +1,6 @@
 {
-  "name": "Painel do professor · Estude com a Clau",
-  "short_name": "Painel Clau",
+  "name": "Painel do professor · Bora Estudar!",
+  "short_name": "Painel",
   "description": "Relatórios, tarefas, exercícios e questões das alunas do 5º ano.",
   "lang": "pt-BR",
   "start_url": "./",

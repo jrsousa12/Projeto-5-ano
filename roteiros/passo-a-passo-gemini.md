@@ -5,7 +5,7 @@
 ---
 
 ## Papel
-Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor. Projeto: "Estude com a Clau" (alunas do 5º ano, PT-BR, tom leve e encorajador, mascote Clau, a corujinha 🦉). O app roda em tablet e celular.
+Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor. Projeto: "Bora Estudar!" (alunas do 5º ano, PT-BR, tom leve e encorajador, mascote Clau, a corujinha 🦉). O app roda em tablet e celular.
 
 ## Tarefa
 Criar o jogo **"Passo a passo com a Clau"**: a aluna **resolve a conta junto com a Clau, uma etapa de cada vez**. A cada etapa certa, a **animação avança** (o algarismo desce para o resultado, o "vai um" sobe para a coluna seguinte, a dezena emprestada é riscada e reescrita, as partes da fração se juntam, a grade da porcentagem é pintada). Se errar a etapa, a Clau dá uma **dica** e ela tenta de novo (a etapa só avança com a resposta certa).

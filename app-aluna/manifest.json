@@ -1,7 +1,7 @@
 {
-  "name": "Estude com a Clau",
-  "short_name": "Clau",
-  "description": "Estudo para as provas do 5º ano com a Clau, a corujinha.",
+  "name": "Bora Estudar!",
+  "short_name": "Bora Estudar",
+  "description": "Estudo para as provas do 5º ano com a corujinha e a capivara.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

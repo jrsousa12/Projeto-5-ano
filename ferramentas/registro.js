@@ -23,7 +23,7 @@ export function atualizarRegistro({ conferir = false } = {}) {
     gravarPendencias(lista);
   }
   const a = trocarBloco(NOTAS, 'PROXIMA', blocoNotas(lista), '# Notas', conferir);
-  const b = trocarBloco(CLAUDE, 'PROXIMA', blocoClaude(lista), '# Estude com a Clau', conferir);
+  const b = trocarBloco(CLAUDE, 'PROXIMA', blocoClaude(lista), '# Bora Estudar!', conferir);
   return a && b;
 }
 

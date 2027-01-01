@@ -2,7 +2,7 @@
 
 ```
 ## Papel
-Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor, e também um bom ilustrador de SVG. Projeto: "Estude com a Clau" (alunas do 5º ano, PT-BR, tom leve, mascote Clau, uma corujinha).
+Você é um programador sênior de PWA em HTML, CSS e JavaScript puro (módulos ES), sem build, sem framework e sem servidor, e também um bom ilustrador de SVG. Projeto: "Bora Estudar!" (alunas do 5º ano, PT-BR, tom leve, mascote Clau, uma corujinha).
 
 ## Tarefa
 Redesenhar, em SVG, a BALANÇA DE PRATOS do jogo "Laboratório de medidas" (Matemática, habilidade BNCC EF05MA19). O desenho atual ficou feio. Quero uma balança bonita, clara e "de verdade", no estilo de livro didático infantil: traço limpo, cantos arredondados, cores suaves, fácil de entender no celular (tela de 390 px de largura).

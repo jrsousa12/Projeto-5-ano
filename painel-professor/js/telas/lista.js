@@ -49,7 +49,7 @@ export function telaLista(painel) {
   painel.tela.querySelector('#colar-relatorio').addEventListener('click', () => {
     const txt = String(prompt('Cole aqui o link do relatório:') || '');
     const i = txt.indexOf('#r=');
-    if (i >= 0) location.hash = txt.slice(i).trim(); else if (txt) toast('Este não é um link de relatório da Clau.');
+    if (i >= 0) location.hash = txt.slice(i).trim(); else if (txt) toast('Este não é um link de relatório do Bora Estudar!.');
   });
   painel.tela.querySelector('#sair').addEventListener('click', () => { fecharSessao(); painel.rotear(); });
 }
