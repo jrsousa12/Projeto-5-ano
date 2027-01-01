@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: e670896 -->
+<!-- ultimo-commit: be68372 -->
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -16,6 +16,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 👍 Aprovado pelo dono: lp-verbo-por
 - 👍 Aprovado pelo dono: lp-verbos-auxiliares
 - ✅ Resolvido: Dono: aprovar as 180 questões novas de Português (ou pedir: revise e aprove) — 180 questões novas de Português revisadas e aprovadas (9 assuntos passam a ter 40); cerca de 25 ajustes na revisão
+- ✅ Resolvido: Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini) — Dono decidiu: as questões de 2º e 3º ano do Ler e Brincar entram no reforço. Conferido no repositório: hoje são 6729 questões em 39 temas (1901 era número antigo); 22 temas têm descritor do Saeb e servem à trilha
+- 📦 `be68372` Revisa e aprova as 180 questões novas de Português
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho

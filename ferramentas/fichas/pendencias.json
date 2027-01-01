@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmyanvuqt",
-      "tipo": "decisao",
+      "id": "pmydc61ws",
+      "tipo": "planejamento",
       "detalhes": [],
-      "texto": "Dono: decidir se as 1901 questões de 2º e 3º ano do Ler e Brincar entram na trilha de reforço (faltam o porquê das erradas e os textos de estudo, com o Gemini)"
+      "texto": "Dono: aprovar o plano do reforço de 2º e 3º ano (22 temas × 30 questões = 660, num passo 'Degrau' da trilha); plano no NOTAS.md de 01/01/2027"
     }
   ]
 }
