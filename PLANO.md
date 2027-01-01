@@ -13,7 +13,7 @@ _Atualizado em 01/01._
 ### 👉 Próxima tarefa
 - Dono: testar no celular o passo Degrau (Minha trilha) e dizer se algo precisa mudar
 - **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 10.5: Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens — modelo indicado: **Opus**.
+- **Em paralelo**: Etapa 12: Acompanhamento: diário e observações do professor — modelo indicado: **Opus**.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |
@@ -34,7 +34,7 @@ _Atualizado em 01/01._
 | 8 | Plano da véspera, caça ao sujeito, conjugador, álbum dos animais, prêmio colorível, Clau do momento, pizza/loja e mapa dos climas | ✅ feito (04/12) | Opus |
 | 9 | Botão "← Anterior" na prática, curiosidade do dia na tela inicial e jogo "Mitos ou verdades?" | ✅ feito (04/12) | Opus |
 | 10 | Acompanhamento: metas (80%) e alertas por habilidade BNCC em LP e Matemática | ✅ feito (29/12) | Opus |
-| 10.5 | Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens | 🔄 andamento | Opus |
+| 10.5 | Matriz Saeb 2027 (5º ano): descritores de LP e Matemática, metas por descritor e recomposição das aprendizagens | ✅ feito | Opus |
 | 11 | Acompanhamento: calendário de provas e tarefas | ✅ feito | Opus |
 | 12 | Acompanhamento: diário e observações do professor | ⏳ pendente | Opus |
 | 13 | Acompanhamento: visão dos pais (sem servidor, por link) | ⏳ pendente | Opus |
