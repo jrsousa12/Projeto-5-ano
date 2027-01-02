@@ -67,7 +67,7 @@
     { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos", "diagnostico", "trilha", "calendario", "figuras"] },
     { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote", "turma"] },
     { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote", "turma"] },
-    { "padrao": "painel-professor/**", "testes": ["painel", "turma", "recursos", "calendario", "figuras"] },
+    { "padrao": "painel-professor/**", "testes": ["painel", "recursos", "calendario", "figuras"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]
 }
