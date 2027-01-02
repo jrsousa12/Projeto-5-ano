@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 1dc3e87 -->
+<!-- ultimo-commit: e8a9813 -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -12,6 +12,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `1013ad3` Registro: o projeto vai conectar a um banco de dados
 - ✅ Resolvido: Planejar a conexão com banco de dados (decisão do dono, 02/01/2027): usos, serviço, login, consentimento dos responsáveis e regras de acesso — Plano do banco feito (PLANO-BANCO.md): Supabase gratuito em São Paulo, acessos, tabelas, regras e etapas B1 a B7
 - 📦 `1dc3e87` Banco de dados: usos e regras de acesso decididos pelo dono
+- ✅ Resolvido: Banco: dono responde quem responde pelos dados, por quanto tempo guardar e se haverá meninos; depois autoriza a etapa B1 (PLANO-BANCO.md) — Etapa B1 do banco: projeto bora-estudar (São Paulo), 12 tabelas, regras de acesso e códigos; prova de isolamento com 28 verificações OK
+- 📦 `e8a9813` Plano do banco de dados (Supabase, São Paulo)
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos

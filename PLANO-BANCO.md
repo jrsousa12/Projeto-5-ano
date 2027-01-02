@@ -1,6 +1,6 @@
 # Plano do banco de dados (Supabase)
 
-Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). Este documento é só o plano: nenhum código e nenhum projeto no Supabase foi criado.
+Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1 feita** (projeto, tabelas, regras e prova em `banco/`); o app ainda não usa o banco.
 
 ## 1. Para que serve
 - Progresso da criança em mais de um aparelho.
@@ -47,7 +47,8 @@ Não guardar: sobrenome, escola, data de nascimento, foto, endereço.
 | Tarefas e calendário | tudo | ler | ler |
 | Convites e consentimentos | tudo | aceitar e cancelar o seu | nada |
 
-- **Sem consentimento ativo, o banco recusa gravar** relatório e progresso daquela criança.
+- **Sem consentimento ativo, o banco recusa gravar** relatório, progresso e observação daquela criança.
+- Com dois responsáveis, o aceite de um deles basta e o cancelamento de um não derruba o do outro (conferir na revisão jurídica).
 - No app vai só a chave pública do projeto. A chave secreta nunca entra no repositório.
 
 ## 5. Funcionamento sem internet

@@ -20,3 +20,6 @@ Cada script ou roteiro novo ganha aqui uma linha: o que é e quando usar.
 ## Texto oficial da BNCC
 
 `ferramentas/fichas/bncc-oficial.json`: texto literal das habilidades de Língua Portuguesa e Matemática do 1º ao 5º ano (do PDF do MEC). Use quando precisar citar uma habilidade; não escreva o texto de memória.
+
+## Banco de dados (Supabase)
+`banco/` tem as tabelas e regras de acesso (`banco/CLAUDE.md`); o plano está em `PLANO-BANCO.md`. Não mudar regra de acesso sem a prova `banco/testes/isolamento.sql`. Nunca colocar chave secreta nem dados de alunos no repositório.
