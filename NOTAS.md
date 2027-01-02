@@ -6,7 +6,7 @@
 - Modelo indicado: **Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
 
 ### Depois, nesta ordem
-2. Planejar a conexão com banco de dados (decisão do dono, 02/01/2027): usos, serviço, login, consentimento dos responsáveis e regras de acesso — modelo **Opus**
+2. Banco: dono responde quem responde pelos dados, por quanto tempo guardar e se haverá meninos; depois autoriza a etapa B1 (PLANO-BANCO.md) — modelo **Opus**
 
 _Resolveu? `node ferramentas/registro.js --resolver 1 "o que foi feito"` (tira daqui, grava no `HISTORICO.md` e traz a próxima)._
 <!-- PROXIMA:FIM -->
