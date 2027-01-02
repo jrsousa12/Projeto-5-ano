@@ -3,11 +3,13 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 1232be0 -->
+<!-- ultimo-commit: 1013ad3 -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
 - 📦 `1232be0` Pergunta do nome do bichinho: ao seu mascotinho
+- 🔧 Banco de dados: usos (3), vários alunos, cada responsável vê só os seus, professor vê todos, com consentimento; recomendado Supabase São Paulo (aguarda o dono confirmar)
+- 📦 `1013ad3` Registro: o projeto vai conectar a um banco de dados
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
