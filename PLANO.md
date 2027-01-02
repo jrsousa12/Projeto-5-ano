@@ -8,7 +8,7 @@ A parte abaixo é **gerada** por `node ferramentas/situacao.js` (roda sozinha no
 Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferramentas/fichas/modelos.json`.
 
 <!-- SITUACAO:INICIO (gerado por ferramentas/situacao.js; não editar à mão) -->
-_Atualizado em 01/01._
+_Atualizado em 02/01._
 
 ### 👉 Próxima tarefa
 - Dono: conferir no celular o nome Bora Estudar!, o ícone novo e a escolha do bichinho (reinstalar o app se o nome antigo continuar)

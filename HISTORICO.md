@@ -3,7 +3,10 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: ac6b140 -->
+<!-- ultimo-commit: 6fcf543 -->
+
+## 02/01/2027
+- 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
@@ -40,6 +43,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `0152d06` Registro: Degrau aprovado; capivara aguardando aprovação do plano
 - ✅ Resolvido: Dono: escolher o nome novo do app (hoje: Estude com a Clau) — Nome novo do app: Bora Estudar!, com ícone dos dois bichinhos
 - 📦 `ac6b140` Bichinho da aluna: corujinha ou capivara, com o nome que ela der
+- 📦 `6fcf543` Novo nome do app: Bora Estudar!, com ícone dos dois bichinhos
 
 ## 31/12/2026
 - 🔧 Testes do botão Copiar resumo e da Tela cheia; a opção Tela cheia agora desmarca ao sair pelo botão do aparelho

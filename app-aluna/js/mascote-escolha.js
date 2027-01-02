@@ -9,7 +9,7 @@ export function escolhaHtml(m) {
   const opcoes = Object.entries(BICHOS).map(([id, b]) => `<label class="bicho"><input type="radio" name="bicho" value="${id}" ${id === m.bicho ? 'checked' : ''}>
     <span>${bicho(id, 'feliz', 84, 'laco')}<strong>${b.rotulo}</strong></span></label>`).join('');
   return `<fieldset class="escolha-bicho"><legend>Quem vai estudar com você?</legend><div class="bichos">${opcoes}</div></fieldset>
-    <label for="nome-bicho">Que nome você dá?</label>
+    <label for="nome-bicho">Qual nome você dá ao seu mascotinho?</label>
     <input id="nome-bicho" name="nome-bicho" data-sem-nome maxlength="${NOME_MAXIMO}" autocomplete="off" value="${esc(nome)}" placeholder="${BICHOS[m.bicho].padrao}">`;
 }
 
