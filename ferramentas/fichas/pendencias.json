@@ -2,16 +2,16 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
+      "id": "pmydv3p0l",
+      "tipo": "planejamento",
+      "detalhes": [],
+      "texto": "Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1"
+    },
+    {
       "id": "pmydmi3rs",
       "tipo": "revisar",
       "detalhes": [],
       "texto": "Dono: conferir no celular o nome Bora Estudar!, o ícone novo e a escolha do bichinho (reinstalar o app se o nome antigo continuar)"
-    },
-    {
-      "id": "pmydrvsb4",
-      "tipo": "planejamento",
-      "detalhes": [],
-      "texto": "Banco: dono responde quem responde pelos dados, por quanto tempo guardar e se haverá meninos; depois autoriza a B2 (login do professor e cadastro)"
     }
   ]
 }

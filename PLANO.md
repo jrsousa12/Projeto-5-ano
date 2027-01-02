@@ -11,9 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/01._
 
 ### 👉 Próxima tarefa
-- Dono: conferir no celular o nome Bora Estudar!, o ícone novo e a escolha do bichinho (reinstalar o app se o nome antigo continuar)
-- **Modelo indicado: Haiku** (só rodar o aprovar.js depois que o dono ler o relatório). Trocar com `/model`.
-- **Em paralelo**: Etapa 12: Acompanhamento: diário e observações do professor — modelo indicado: **Opus**.
+- Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1
+- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

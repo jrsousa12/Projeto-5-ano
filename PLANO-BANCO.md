@@ -79,3 +79,22 @@ O termo precisa dizer: quem é o responsável pelos dados e como falar com essa 
 1. **Quem responde pelos dados:** o professor, como pessoa, ou a escola?
 2. **Por quanto tempo guardar:** sugestão, apagar até 3 meses depois do fim do ano letivo.
 3. **Meninos também?** Se sim, ajustar os textos no feminino.
+
+## 10. Acessos por papel (proposta de 02/01/2027, aguarda o dono; vem antes da B3)
+**Pedido do dono:** turmas com 1 ou 2 professores; e-mail e senha no lugar do PIN; só o dono adiciona e remove; painéis dos pais, professores, coordenação escolar (uma ou mais escolas), Semed e controle geral (dono, que não é professor do 5º ano).
+
+**Proposta:** um só endereço de painel para a equipe; o login decide o que abre. Estrutura: escola → turma → criança, e cada pessoa da equipe ligada ao que pode ver.
+
+| Papel | Alcance | Vê | Faz |
+|---|---|---|---|
+| Controle (dono) | tudo | cadastros e acessos; desempenho não aparece na tela | cria e remove escolas, turmas, equipe e crianças |
+| Semed | todas as escolas | só números por escola, turma e habilidade, sem nomes; grupo com menos de 5 crianças fica oculto | consulta |
+| Coordenação escolar | uma ou mais escolas | turmas e crianças dessas escolas | consulta |
+| Professor | suas turmas | crianças da turma | tarefas, observações, códigos da própria turma |
+| Responsável | seus filhos | relatório e observações compartilhadas | consentimento |
+
+- **Senha de novo** só em ação séria (apagar, remover acesso, baixar dados). **Segunda etapa no login** (aplicativo autenticador) para controle e Semed.
+- **Registro de acessos**: quem criou, removeu, apagou ou baixou.
+- Criar conta pelo painel exige uma função no servidor do Supabase (a chave secreta nunca vai ao navegador).
+- **Espaço** (estimativa): relatório cheio tem ~7 KB; um por dia letivo dá ~1,3 MB por criança ao ano. Guardar os diários de 30 dias e depois só um por semana.
+- **Ordem:** A1 escolas, turmas, papéis e prova de isolamento → A2 login no lugar do PIN → A3 painel de controle → B3 → B4 → B5 → A4 coordenação escolar → A5 Semed.
