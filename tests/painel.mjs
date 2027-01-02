@@ -1,17 +1,18 @@
 // Teste de ponta a ponta do painel do professor (etapa 5), em tela de celular:
-// aluna envia relatório (#r=) → professor cria PIN e recebe → manda tarefa (#t=) → aluna recebe e faz →
-// novo relatório mostra a tarefa feita → PIN errado/certo → exercícios com gabarito.
+// aluna envia relatório (#r=) → professor entra e recebe → manda tarefa (#t=) → aluna recebe e faz →
+// novo relatório mostra a tarefa feita → sair e entrar de novo → exercícios com gabarito.
 // Uso: node tests/painel.mjs   (FOTOS=pasta salva capturas)
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
+import { simularBanco, entrarPainel } from './ajudantes/banco.mjs';
 
-const PIN = String(1000 + Math.floor(Math.random() * 9000)); // PIN de teste, sorteado (nunca o PIN real)
 
 const srv = await iniciarServidor();
 const nav = await chromium.launch();
 const opcoes = { viewport: { width: 390, height: 844 }, serviceWorkers: 'block' };
 const aluna = await (await nav.newContext(opcoes)).newPage();
 const prof = await (await nav.newContext({ ...opcoes, permissions: ['clipboard-read', 'clipboard-write'] })).newPage();
+await simularBanco(prof);
 const erros = [];
 [aluna, prof].forEach((p) => { p.on('pageerror', (e) => erros.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); }); });
 
@@ -37,14 +38,12 @@ try {
   await aluna.goto(`${srv.url}/app-aluna/#perfil`);
   conferir(await aluna.getByRole('button', { name: /Enviar meu relatório/ }).isVisible(), 'perfil da aluna tem "Enviar meu relatório"');
 
-  // Professor abre o link: cria o PIN e recebe o relatório.
+  // Professor abre o link: entra e recebe o relatório.
   await prof.goto(srv.url + caminho(await linkDaAluna()));
-  await prof.locator('#pin').fill(PIN);
-  await prof.locator('#pin2').fill(PIN);
-  await foto(prof, 'p1-criar-pin');
-  await prof.getByRole('button', { name: 'Criar PIN e entrar' }).click();
+  await foto(prof, 'p1-entrar');
+  await entrarPainel(prof);
   await prof.waitForSelector('.relatorio');
-  conferir((await prof.locator('.topo h1').innerText()).includes('Bia'), 'relatório da Bia aberto depois de criar o PIN');
+  conferir((await prof.locator('.topo h1').innerText()).includes('Bia'), 'relatório da Bia aberto depois de entrar');
   conferir(await prof.locator('.avisos li', { hasText: 'EF03CI06' }).count() === 1, 'ponto de atenção da habilidade fraca');
   conferir(await prof.locator('.avisos li', { hasText: 'caderno de erros' }).count() === 1, 'ponto de atenção do caderno de erros');
   const semana = await prof.locator('.resumo-semana').innerText();
@@ -81,8 +80,6 @@ try {
   conferir(await prof.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), 'relatório não rola para o lado no celular');
   await prof.locator('.recomposicao').scrollIntoViewIfNeeded();
   await foto(prof, 'p2b-recomposicao');
-  const guardado = await prof.evaluate(() => localStorage.getItem('clau-painel'));
-  conferir(!guardado.includes(PIN) && JSON.parse(guardado).pin.hash.length === 64, 'PIN guardado só como hash');
   await foto(prof, 'p2-relatorio');
 
   // Tarefa: professor cria o link, aluna abre.
@@ -106,16 +103,12 @@ try {
   await prof.waitForSelector('.relatorio');
   conferir((await prof.locator('.relatorio').innerText()).includes('2 de 2 feitos'), 'painel mostra a tarefa feita (2 de 2)');
 
-  // Sair e entrar: PIN errado não entra; certo entra.
+  // Sair e entrar de novo: os relatórios continuam lá.
   await prof.goto(`${srv.url}/painel-professor/#inicio`);
   await prof.locator('#sair').click();
-  await prof.locator('#pin').fill(PIN === '1234' ? '4321' : '1234');
-  await prof.getByRole('button', { name: 'Entrar' }).click();
-  conferir((await prof.locator('.aviso').innerText()).includes('PIN errado'), 'PIN errado não entra');
-  await prof.locator('#pin').fill(PIN);
-  await prof.getByRole('button', { name: 'Entrar' }).click();
+  await entrarPainel(prof);
   await prof.waitForSelector('.aluna-cartao');
-  conferir(await prof.locator('.aluna-cartao').count() === 1, 'PIN certo entra e mostra 1 aluna');
+  conferir(await prof.locator('.aluna-cartao').count() === 1, 'entrar de novo mostra a mesma aluna');
   await foto(prof, 'p5-inicio');
 
   // Exercícios para imprimir com gabarito.

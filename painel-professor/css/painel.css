@@ -7,7 +7,7 @@
 .form-pin label, .form-tarefa > label { display: grid; gap: .3rem; font-weight: 700; }
 .form-pin input, .form-tarefa select, .form-tarefa textarea, .form-tarefa input[type="date"], .link-pronto input, .acoes-linha select {
   font: inherit; padding: .6rem .8rem; border: 2px solid var(--linha); border-radius: 12px; background: #fff; }
-.form-pin input { font-size: 1.4rem; letter-spacing: .3em; text-align: center; }
+#pin { font-size: 1.4rem; letter-spacing: .3em; text-align: center; }
 .aviso { color: var(--erro); font-weight: 700; min-height: 1.2em; margin: 0; }
 
 .atalhos { display: grid; gap: .6rem; margin: 1rem 0; }

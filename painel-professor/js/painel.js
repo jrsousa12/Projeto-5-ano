@@ -1,8 +1,8 @@
-// Painel do professor: PIN, relatórios das alunas (#r=...), tarefas por link, exercícios para imprimir e edição de questões.
-import { ler, gravar, guardarRelatorio } from './armazem.js';
-import { sessaoAberta, abrirSessao } from './pin.js';
+// Painel do professor: login (acesso.js), relatórios das alunas (#r=...), tarefas por link, exercícios para imprimir e edição de questões.
+import { ler, gravar, guardarRelatorio, antigo } from './armazem.js';
+import { acesso, reconferir } from './acesso.js';
 import { iniciarConteudo, definirAjustes, definirCalendario } from './conteudo.js';
-import { telaEntrar } from './telas/entrar.js';
+import { telaEntrar, telaAntigo } from './telas/entrar.js';
 import { telaLista } from './telas/lista.js';
 import { telaAluna } from './telas/aluna.js';
 import { telaTarefa } from './telas/tarefa.js';
@@ -24,16 +24,35 @@ const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calenda
 const PENDENTE = 'clau-painel-relatorio';
 
 const painel = {
-  dados: ler(),
+  uid: null,
+  dados: null,
+  antigoVisto: false,
   tela: document.getElementById('tela'),
-  gravar() { gravar(this.dados); },
+  gravar() { gravar(this.uid, this.dados); },
+  // Cada conta tem os seus dados neste aparelho.
+  abrirConta(uid) {
+    if (this.uid === uid) return;
+    this.uid = uid;
+    this.dados = ler(uid);
+    this.antigoVisto = false;
+    this.usarDados();
+  },
+  usarDados() { definirAjustes(this.dados.ajustes); definirCalendario(this.dados.calendario); },
+  fechar(aviso = '') { this.uid = null; this.dados = null; telaEntrar(this, () => this.rotear(), aviso); },
   async rotear() {
-    // Relatório chegando por link: guarda até o PIN ser digitado.
+    // Relatório chegando por link: guarda até a pessoa entrar.
     if (location.hash.startsWith('#r=')) {
       sessionStorage.setItem(PENDENTE, location.hash.slice(3));
       history.replaceState(null, '', '#inicio');
     }
-    if (!sessaoAberta()) { telaEntrar(this, () => { abrirSessao(); this.rotear(); }); return; }
+    const quem = acesso();
+    if (!quem) { this.fechar(); return; }
+    this.abrirConta(quem.uid);
+    if (!this.antigoVisto && antigo()) {
+      telaAntigo(this, () => { this.antigoVisto = true; this.usarDados(); this.rotear(); });
+      return;
+    }
+    reconferir().then((aviso) => { if (aviso) this.fechar(aviso); });
     const cod = sessionStorage.getItem(PENDENTE);
     if (cod) {
       sessionStorage.removeItem(PENDENTE);
@@ -60,8 +79,6 @@ window.addEventListener('hashchange', () => { painel.rotear(); window.scrollTo({
 (async () => {
   try {
     await iniciarConteudo();
-    definirAjustes(painel.dados.ajustes);
-    definirCalendario(painel.dados.calendario);
   } catch {
     painel.tela.innerHTML = '<p class="erro-geral">Não consegui abrir o conteúdo. Confira a internet e abra de novo.</p>';
     return;

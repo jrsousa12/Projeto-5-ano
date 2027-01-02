@@ -11,7 +11,7 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/01._
 
 ### 👉 Próxima tarefa
-- Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar
+- Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar
 - **Modelo indicado: undefined** (undefined). Trocar com `/model`.
 
 ### Etapas
@@ -63,13 +63,13 @@ Legenda: ✅ aprovado e no app · 🔎 importado, falta o dono aprovar · 📝 f
 - **Motores de produção**: prompt do Gemini, importador, validador, relatório de revisão, aprovar, índice, lista offline, ícones, situação do plano, comando único `preparar`; testes dos motores e de navegador (celular).
 - **Conteúdo**: 25 assuntos cadastrados (todos caem na prova), texto oficial das habilidades em `app-aluna/conteudo/habilidades.json`, material de sala transcrito de Português e Ciências.
 - **Publicação**: ramo `main` + GitHub Pages ligado pelo dono; conferência automática a cada envio.
-- **Entrada**: "Sou aluna" / "Sou professor" (painel em `painel-professor/`: PIN, relatórios por link, tarefas por link, exercícios e relatório para imprimir).
+- **Entrada**: "Sou aluna" / "Sou professor" (painel em `painel-professor/`: login, relatórios por link, tarefas por link, exercícios e relatório para imprimir).
 
 ## Visão e arquitetura
 - PWA para as alunas do 5º ano estudarem para as avaliações finais, pelo **celular ou tablet**, offline, com a **Clau**. O professor acompanha pelo **painel sem banco de dados**.
 - Dois apps (como Conta Comigo e 9º ano): `app-aluna/` e `painel-professor/`; o painel lê o conteúdo da pasta da aluna.
 - Progresso no `localStorage` da aluna. **Relatório por link** (aluna → WhatsApp → `painel-professor/#r=…`) e **tarefas por link** (professor → `app-aluna/#t=…`).
-- **PIN do painel**: criado pelo professor no 1º acesso; só o hash, só no aparelho. Nunca no Git.
+- **Entrada do painel**: e-mail e senha (banco). Senha nunca no Git.
 - Visual: Clau em SVG (normal, feliz, festa, pensando, triste); cor por matéria; estilo caderno escolar, letra grande.
 
 ## Etapa 6 — feita em 04/12 (dono disse "sim para todos")

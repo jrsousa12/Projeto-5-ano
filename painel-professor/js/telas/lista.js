@@ -2,11 +2,10 @@
 import { esc } from '../../../app-aluna/js/util/html.js';
 import { dataBonita } from '../../../app-aluna/js/util/datas.js';
 import { clauFala } from '../../../app-aluna/js/clau.js';
-import { fecharSessao } from '../pin.js';
+import { sair } from '../acesso.js';
 import { ultimo } from '../armazem.js';
 import { resumo } from '../analise.js';
 import { toast } from '../../../app-aluna/js/comum.js';
-import { nuvem } from '../turma-dados.js';
 import { hoje } from '../../../app-aluna/js/util/datas.js';
 import { listaMaterias, pronto, textoHabilidade } from '../conteudo.js';
 import { planilhaAssuntos, planilhaHabilidades, paraCsv, baixar } from '../planilha.js';
@@ -38,7 +37,7 @@ export function telaLista(painel) {
         <button class="btn sec" type="button" data-planilha="habilidades">📊 Planilha das habilidades</button></div>` : ''}
       <details class="sobre" ${alunas.length ? '' : 'open'}><summary>📥 Como receber os relatórios</summary>
         <p>1. No app, a aluna abre <b>Perfil</b> (🦉) e toca em <b>“Enviar meu relatório ao professor”</b>.</p>
-        <p>2. Ela manda o link pelo WhatsApp. 3. Você abre o link <b>neste aparelho</b> e digita o PIN: o relatório fica guardado aqui.</p>
+        <p>2. Ela manda o link pelo WhatsApp. 3. Você abre o link <b>neste aparelho</b> e entra no painel: o relatório fica guardado aqui.</p>
         <p>Nada vai para a internet: o relatório vai dentro do próprio link e fica só neste aparelho.</p>
         <p><b>Painel instalado</b> (principalmente no iPhone): se o link abrir no navegador e não no painel, copie o link no WhatsApp e cole aqui:</p>
         <button class="btn sec" type="button" id="colar-relatorio">📥 Colar o link do relatório</button></details>
@@ -53,5 +52,5 @@ export function telaLista(painel) {
     const i = txt.indexOf('#r=');
     if (i >= 0) location.hash = txt.slice(i).trim(); else if (txt) toast('Este não é um link de relatório do Bora Estudar!.');
   });
-  painel.tela.querySelector('#sair').addEventListener('click', () => { nuvem.sair(); fecharSessao(); painel.rotear(); });
+  painel.tela.querySelector('#sair').addEventListener('click', () => { sair(); painel.rotear(); });
 }

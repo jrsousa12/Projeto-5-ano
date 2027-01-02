@@ -4,6 +4,7 @@
 import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { chromium, conferir, foto, FOTOS, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
+import { simularBanco, entrarPainel } from './ajudantes/banco.mjs';
 
 const roteiro = readFileSync(new URL('../roteiros/regras-figuras.md', import.meta.url), 'utf8');
 const modelos = [...roteiro.matchAll(/```json\n(.*)\n```/g)].map((m) => JSON.parse(m[1]));
@@ -52,10 +53,10 @@ try {
   await foto(aluna, 'fig-escuro');
 
   const prof = await novaPagina(nav, erros);
+  await simularBanco(prof);
   await comFiguras(prof);
   await prof.goto(PAINEL);
-  for (const c of ['#pin', '#pin2']) await prof.locator(c).fill('2580');
-  await prof.getByRole('button', { name: 'Criar PIN e entrar' }).click();
+  await entrarPainel(prof);
   await prof.waitForSelector('a[href="#questoes"]');
   await prof.goto(`${PAINEL}#questoes/ma-medidas`);
   await prof.waitForSelector('.lista-questoes .figura');

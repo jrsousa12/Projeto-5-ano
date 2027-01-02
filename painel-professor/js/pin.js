@@ -1,7 +1,5 @@
-// PIN do painel: criado pelo professor no 1º acesso. Fica só o resumo (hash SHA-256 com sal), só neste aparelho.
-// O número nunca é gravado em arquivo do projeto. Sessão aberta = até fechar a aba.
-const SESSAO = 'clau-painel-ok';
-
+// PIN antigo do painel (até 01/2027 era a entrada; hoje é e-mail e senha, em acesso.js).
+// Só serve para provar, uma última vez, de quem são os dados guardados neste aparelho. Fica o resumo (SHA-256 com sal).
 async function resumo(texto) {
   if (globalThis.crypto?.subtle) {
     const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(texto));
@@ -12,17 +10,6 @@ async function resumo(texto) {
   return `f${(h >>> 0).toString(16)}`;
 }
 
-export const pinValido = (pin) => /^\d{4,8}$/.test(pin);
-
-export async function criarPin(d, pin) {
-  const sal = [...crypto.getRandomValues(new Uint8Array(8))].map((x) => x.toString(16).padStart(2, '0')).join('');
-  d.pin = { sal, hash: await resumo(sal + pin) };
-}
-
 export async function conferirPin(d, pin) {
-  return Boolean(d.pin) && d.pin.hash === await resumo(d.pin.sal + pin);
+  return Boolean(d?.pin) && d.pin.hash === await resumo(d.pin.sal + pin);
 }
-
-export const sessaoAberta = () => sessionStorage.getItem(SESSAO) === '1';
-export const abrirSessao = () => sessionStorage.setItem(SESSAO, '1');
-export const fecharSessao = () => sessionStorage.removeItem(SESSAO);

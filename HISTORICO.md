@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 0b66e98 -->
+<!-- ultimo-commit: b9e5781 -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -26,6 +26,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - ✅ Resolvido: Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1 — A1 do banco: redes, escolas, turmas e papéis, com prova de 53 verificações e 6 furos de propósito; decisões do dono registradas (PLANO-BANCO.md §10)
 - 📦 `5695d7a` Plano do banco: proposta de acessos por papel
 - 📦 `0b66e98` Banco A1: redes, escolas, turmas e papéis, com prova local e furos de propósito
+- ✅ Resolvido: Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar — A2 do banco: painel entra com e-mail e senha no lugar do PIN, dados separados por conta, senha de novo para apagar cadastro
+- 📦 `b9e5781` Mapa de testes: regra da tela de crianças e códigos
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos

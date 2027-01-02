@@ -1,7 +1,7 @@
 # Bora Estudar! — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar — modelo **—**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar — modelo **—**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 
@@ -35,7 +35,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Validar conteúdo: `node ferramentas/validar.js` · Ícones (da Clau em `js/clau.js`): `node ferramentas/icones.js`
   - **Distratores das lacunas**: `node ferramentas/porques.js` → lotes em `roteiros/porques/lote-N.md` (25 lacunas cada) · colar a resposta do Gemini e rodar `node ferramentas/porques.js --aplicar <arquivo>`
   - **Matemática**: conferidor de contas `node ferramentas/conferir-contas.js [id]` (recalcula contas dos textos e gabaritos; já roda no `validar`/`ciclo`/relatório) · números sorteados: ver `app-aluna/CLAUDE.md` · amostra para o dono ler: `node ferramentas/amostra-sorteio.js [n]` → `relatorios/amostra-sorteio.md`
-- **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (PIN, relatório `#r=`, tarefas `#t=`, exercícios para imprimir; reaproveita `app-aluna/js`) · `ferramentas/` motores · `banco/` Supabase (plano em `PLANO-BANCO.md`) · `tests/`.
+- **Estrutura**: `index.html` (entrada) · `app-aluna/` (`js/app.js` rotas; `js/telas/` uma tela por arquivo; `js/questoes/` tipos de questão + `corrigir.js` regra única de resposta certa; `js/motor/` revisão espaçada, prática, estrelas, medalhas; `conteudo/` JSON) · `painel-professor/` (login, relatório `#r=`, tarefas `#t=`, exercícios para imprimir; reaproveita `app-aluna/js`) · `ferramentas/` motores · `banco/` Supabase (plano em `PLANO-BANCO.md`) · `tests/`.
 - **Gerados (não editar à mão)**: `roteiros/prompts/*`, `app-aluna/conteudo/indice.json`, `ARQUIVOS` e `VERSAO` do `app-aluna/sw.js` e do `painel-professor/sw.js`, `app-aluna/icons/*`, `relatorios/*`.
 - **Publicar no `main` (autorização permanente do dono, 04/12/2026)**: sempre que for preciso subir ao `main`, subir sem perguntar (`git push origin HEAD:main`, depois do `preparar` verde).
 - **Código "separe o artefato" (dono, 08/12/2026)**: quando o dono escrever isso, tirar da publicação principal o app temporário de revisão de LP (pasta `revisao-lp-6ano/` no `main`; publicada em `/revisao-lp-6ano/`), deixando só o app "Bora Estudar!". Passos: `git rm -r revisao-lp-6ano` e tirar `revisao-lp-6ano` do `cp` em `.github/workflows/publicar.yml` → conferir se algo no `index.html`, no `sw.js` ou no workflow cita a pasta → `node ferramentas/preparar.js` verde → `git push origin HEAD:main` (autorização permanente acima). **Não apagar** o ramo `revisao-lp-8ano` (backup antigo, 77 questões) nem o artefato "Revisão LP 6º Ano" no claude.ai: são a cópia de segurança. Só executar quando o dono disser o código.
@@ -46,7 +46,7 @@ Segue o **protocolo-token** (economia de contexto e tokens), de cumprimento obri
   - Nomes de arquivos, variáveis e comentários em português.
   - Formato do conteúdo: `roteiros/conteudo-gemini.md` (regras) + exemplo `app-aluna/conteudo/portugues/lp-pronomes-retos.json`. Na `multipla`/`lacuna` a 1ª alternativa é a certa (o app embaralha). Nunca ler os JSON de conteúdo inteiros: usar validador/relatório.
   - Regras de cada pasta: `app-aluna/CLAUDE.md`, `painel-professor/CLAUDE.md`, `ferramentas/CLAUDE.md` (ler só o da pasta da tarefa).
-- **PIN do painel**: **nunca** gravar o PIN no repositório nem em nenhum arquivo do projeto (nem aqui). O professor cria o PIN no primeiro acesso ao painel; fica só no aparelho dela (hash no `localStorage`). Ver `NOTAS.md`.
+- **Entrada do painel**: e-mail e senha no Supabase (`painel-professor/js/acesso.js`; substituiu o PIN em 02/01/2027). **Nunca** gravar senha, e-mail nem o PIN antigo no repositório nem em nenhum arquivo do projeto.
 - **Privacidade (LGPD)**: só o primeiro nome da aluna; nada vai para servidor; não registrar nomes de alunas, contatos nem a escola no repositório (o repositório é público). **Fotos de folhas e cadernos nunca vão para o Git** (têm nomes): transcrever o conteúdo, sem nomes, em `roteiros/material-sala/`.
 - **Assunto extra** (fora do roteiro da prova): `"prova": false` em `materias.json` → aparece em "📚 Para saber mais".
 - **Documentos do projeto** (ler só o que a tarefa pede):

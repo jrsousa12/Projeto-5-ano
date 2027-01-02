@@ -46,3 +46,11 @@ test('separa senha errada, falta de internet e sessão vencida', async () => {
   await assert.rejects(c.cliente.ler('criancas'), { tipo: 'sessao' });
   assert.equal(c.cliente.entrou(), false);
 });
+
+test('pedidos ao mesmo tempo renovam uma vez só', async () => {
+  const { cliente, pedidos, passar } = montar([resposta(200, login), resposta(200, { ...login, access_token: 'a2' }), resposta(200, []), resposta(200, [])]);
+  await cliente.entrar('a@b.c', 'x');
+  passar(3600000);
+  await Promise.all([cliente.ler('perfis'), cliente.ler('equipe')]);
+  assert.equal(pedidos.filter((p) => p.url.includes('refresh_token')).length, 1);
+});

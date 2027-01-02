@@ -3,6 +3,7 @@
 // Uso: node tests/calendario.mjs   (FOTOS=pasta salva capturas)
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { chromium, conferir, foto, novaPagina, parou, encerrar } from './ajudantes/teste.mjs';
+import { simularBanco, entrarPainel } from './ajudantes/banco.mjs';
 import { hoje, somarDias } from '../app-aluna/js/util/datas.js';
 
 const srv = await iniciarServidor();
@@ -10,6 +11,7 @@ const nav = await chromium.launch();
 const erros = [];
 const aluna = await novaPagina(nav, erros);
 const prof = await novaPagina(nav, erros);
+await simularBanco(prof);
 const PAINEL = `${srv.url}/painel-professor/`;
 const APP = `${srv.url}/app-aluna/`;
 const dia = (n) => somarDias(hoje(), n);
@@ -33,8 +35,7 @@ const abrirNaAluna = async (link) => { await aluna.goto('about:blank'); await al
 
 try {
   await prof.goto(PAINEL);
-  for (const c of ['#pin', '#pin2']) await prof.locator(c).fill('2580');
-  await prof.getByRole('button', { name: 'Criar PIN e entrar' }).click();
+  await entrarPainel(prof);
   await prof.getByRole('link', { name: /Calendário de provas/ }).click();
   await prof.waitForSelector('.form-calendario');
   conferir(await prof.locator('[data-materia]:visible').count() === 1, 'prova mostra os assuntos só da matéria escolhida');

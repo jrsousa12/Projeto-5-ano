@@ -6,10 +6,10 @@ import { readFileSync } from 'node:fs';
 import { iniciarServidor } from './ajudantes/servidor.mjs';
 import { semMarcas } from '../app-aluna/js/util/html.js';
 import { chromium, conferir, falhas, foto } from './ajudantes/teste.mjs';
+import { simularBanco, entrarPainel } from './ajudantes/banco.mjs';
 import { exato } from './ajudantes/responder.mjs';
 
 const HIST = JSON.parse(readFileSync(new URL('../app-aluna/conteudo/historia/hi-constituicao.json', import.meta.url)));
-const PIN = String(1000 + Math.floor(Math.random() * 9000)); // PIN de teste, sorteado (nunca o PIN real)
 
 const limpo = (t) => semMarcas(t).replace(/lacuna/g, '').replace(/[^a-zà-ú0-9]/gi, '').slice(0, 30);
 
@@ -18,6 +18,7 @@ const nav = await chromium.launch();
 const opcoes = { viewport: { width: 390, height: 844 }, serviceWorkers: 'block', acceptDownloads: true };
 const aluna = await (await nav.newContext(opcoes)).newPage();
 const prof = await (await nav.newContext(opcoes)).newPage();
+await simularBanco(prof);
 const erros = [];
 [aluna, prof].forEach((p) => { p.on('pageerror', (e) => erros.push(e.message)); p.on('console', (m) => { if (m.type() === 'error') erros.push(m.text()); }); });
 await aluna.clock.install();
@@ -55,11 +56,9 @@ try {
   conferir((await aluna.locator('.atividade.feita').count()) === 1 && Boolean((await estado()).casa['casa-direitos']), 'atividade de casa marcada como feita');
   await foto(aluna, 'r2-casa');
 
-  // Professor: cria PIN, esconde uma questão, cria outra (do zero e por modelo) e manda o link.
+  // Professor: entra, esconde uma questão, cria outra (do zero e por modelo) e manda o link.
   await prof.goto(`${srv.url}/painel-professor/#questoes/hi-constituicao`);
-  await prof.locator('#pin').fill(PIN);
-  await prof.locator('#pin2').fill(PIN);
-  await prof.getByRole('button', { name: 'Criar PIN e entrar' }).click();
+  await entrarPainel(prof);
   await prof.goto(`${srv.url}/painel-professor/#questoes/hi-constituicao`);
   await prof.waitForSelector('.lista-questoes');
   const escondida = HIST.questoes[0].id;
@@ -130,17 +129,20 @@ try {
 
   // Painel como aplicativo: manifesto e abre sem internet (service worker ligado).
   const ctxOff = await nav.newContext({ viewport: { width: 390, height: 844 } });
+  await simularBanco(ctxOff);
   const off = await ctxOff.newPage();
   off.on('pageerror', (e) => erros.push(e.message));
   await off.goto(`${srv.url}/painel-professor/`);
   const man = await off.evaluate(async () => (await fetch(document.querySelector('link[rel="manifest"]').href)).json());
   conferir(man.short_name === 'Painel' && man.display === 'standalone', 'painel tem manifesto de aplicativo');
   await off.evaluate(() => navigator.serviceWorker.ready);
+  await entrarPainel(off);
+  await off.waitForSelector('#sair');
   await off.reload();
-  await off.waitForSelector('#pin');
+  await off.waitForSelector('#sair');
   await ctxOff.setOffline(true);
   await off.reload();
-  conferir(await off.waitForSelector('#pin', { timeout: 5000 }).then(() => true, () => false), 'painel abre sem internet');
+  conferir(await off.waitForSelector('#sair', { timeout: 5000 }).then(() => true, () => false), 'painel abre sem internet, já dentro da conta');
   await ctxOff.close();
   conferir(erros.length === 0, `sem erros no console${erros.length ? `: ${erros.slice(0, 3).join(' | ')}` : ''}`);
 } catch (err) {

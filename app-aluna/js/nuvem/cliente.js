@@ -1,5 +1,5 @@
 // Conversa com o banco (Supabase) só com fetch: entrar, renovar, ler, gravar e chamar funções.
-// A sessão fica onde quem chama mandar (o painel usa sessionStorage: fechou a aba, saiu).
+// A sessão fica onde quem chama mandar (o painel usa localStorage: lembra o login até sair). A senha nunca é guardada.
 import { NUVEM } from './config.js';
 
 const FOLGA = 60000; // renova 1 minuto antes de vencer
@@ -28,21 +28,28 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
     let dados = null;
     try { dados = texto ? JSON.parse(texto) : null; } catch { /* resposta que não é JSON */ }
     if (!r.ok) {
-      const tipo = r.status === 401 ? 'sessao' : r.status >= 500 ? 'rede' : 'banco';
+      const tipo = r.status === 401 ? 'sessao' : r.status >= 500 || r.status === 429 ? 'rede' : 'banco';
       throw new ErroNuvem(tipo, dados?.msg || dados?.message || dados?.error_description || `erro ${r.status}`);
     }
     return dados;
   }
 
   function guardar(s) {
-    const sessao = { token: s.access_token, renovar: s.refresh_token, vence: agora() + s.expires_in * 1000, usuario: s.user.id };
+    const sessao = { token: s.access_token, renovar: s.refresh_token, vence: agora() + s.expires_in * 1000, usuario: s.user.id, email: s.user.email };
     guarda.setItem(chaveSessao, JSON.stringify(sessao));
     return sessao;
   }
 
+  // Vários pedidos ao mesmo tempo: uma renovação só (o código de renovar vale uma vez).
+  let renovando = null;
   async function sessao() {
     const s = ler();
     if (!s || s.vence - FOLGA > agora()) return s;
+    renovando ||= renovar(s).finally(() => { renovando = null; });
+    return renovando;
+  }
+
+  async function renovar(s) {
     try {
       return guardar(await chamar('/auth/v1/token?grant_type=refresh_token', { method: 'POST', corpo: { refresh_token: s.renovar } }));
     } catch (e) {
@@ -62,6 +69,8 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
   return {
     entrou: () => Boolean(ler()),
     usuario: () => ler()?.usuario || null,
+    // Pede a senha de novo antes de uma ação séria.
+    async confirmarSenha(senha) { await this.entrar(ler()?.email || '', senha); },
     async entrar(email, senha) {
       try {
         return guardar(await chamar('/auth/v1/token?grant_type=password', { method: 'POST', corpo: { email, password: senha } }));
@@ -73,7 +82,7 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
     async sair() {
       const s = ler();
       apagar();
-      if (s) await chamar('/auth/v1/logout', { method: 'POST', token: s.token }).catch(() => {});
+      if (s) await chamar('/auth/v1/logout?scope=local', { method: 'POST', token: s.token }).catch(() => {});
     },
     ler: (consulta) => comSessao(`/rest/v1/${consulta}`),
     inserir: (tabela, linha) => comSessao(`/rest/v1/${tabela}`, { method: 'POST', corpo: linha, cabecalhos: GRAVAR }),

@@ -1,32 +1,14 @@
 // Crianças e códigos (#turma): o controle cadastra; o professor gera os códigos da própria turma.
-// É a única tela do painel que precisa de internet; o resto continua só neste aparelho.
+// Precisa de internet: os dados vêm do banco (os relatórios por link continuam só neste aparelho).
 import { esc } from '../../../app-aluna/js/util/html.js';
 import { toast } from '../../../app-aluna/js/comum.js';
 import { perguntar } from '../../../app-aluna/js/dialogo.js';
 import { copiar } from '../link-pronto.js';
-import {
-  nuvem, entrarEquipe, souControle, listarTurmas, listarCriancas, cadastrar, apagarCrianca, gerarCodigo, desligarAparelhos, codigoBonito, mensagem,
-} from '../turma-dados.js';
+import { acesso, mensagem } from '../acesso.js';
+import { pedirSenha } from '../pedir-senha.js';
+import { listarTurmas, listarCriancas, cadastrar, apagarCrianca, gerarCodigo, desligarAparelhos, codigoBonito } from '../turma-dados.js';
 
 const TOPO = '<header class="topo"><a class="voltar" href="#inicio" aria-label="Voltar">←</a><h1>👨‍👩‍👧 Crianças e códigos</h1></header>';
-
-function telaLogin(painel, aviso = '') {
-  painel.tela.innerHTML = `${TOPO}<form class="cartao turma-form" id="login">
-    <p>Entre com o e-mail e a senha que você criou no banco (Supabase). A senha não fica guardada.</p>
-    <label for="email">E-mail</label><input id="email" type="email" autocomplete="username" required>
-    <label for="senha">Senha</label><input id="senha" type="password" autocomplete="current-password" required>
-    <p class="erro-campo" role="alert">${esc(aviso)}</p>
-    <button class="btn grande" type="submit">Entrar</button></form>`;
-  const f = painel.tela.querySelector('#login');
-  f.addEventListener('submit', async (ev) => {
-    ev.preventDefault();
-    f.querySelector('button').disabled = true;
-    try {
-      await entrarEquipe(f.email.value.trim(), f.senha.value);
-      await telaTurma(painel);
-    } catch (e) { telaLogin(painel, mensagem(e)); }
-  });
-}
 
 function cartao(c, controle) {
   const ligados = c.aparelhos.filter((a) => !a.desligado_em).length;
@@ -62,7 +44,7 @@ async function agir(painel, botao) {
     await desligarAparelhos(id);
     await telaTurma(painel);
   } else if (botao.matches('[data-apagar]')) {
-    if (!await perguntar({ titulo: `Apagar o cadastro de ${nome}?`, texto: 'Apaga do banco tudo desta criança. Não dá para desfazer.', sim: 'Apagar', nao: 'Cancelar' })) return;
+    if (!await pedirSenha({ titulo: `Apagar o cadastro de ${nome}?`, texto: 'Apaga do banco tudo desta criança. Não dá para desfazer.', sim: 'Apagar' })) return;
     await apagarCrianca(id);
     toast('Cadastro apagado.');
     await telaTurma(painel);
@@ -70,11 +52,11 @@ async function agir(painel, botao) {
 }
 
 export async function telaTurma(painel) {
-  if (!nuvem.entrou()) { telaLogin(painel); return; }
+  const { controle } = acesso();
   painel.tela.innerHTML = `${TOPO}<p class="carregando">🦉 Carregando…</p>`;
-  let criancas; let turmas; let controle;
-  try { [criancas, turmas, controle] = await Promise.all([listarCriancas(), listarTurmas(), souControle()]); } catch (e) {
-    if (e.tipo === 'sessao') { telaLogin(painel, mensagem(e)); return; }
+  let criancas; let turmas;
+  try { [criancas, turmas] = await Promise.all([listarCriancas(), listarTurmas()]); } catch (e) {
+    if (e.tipo === 'sessao') { painel.fechar(mensagem(e)); return; }
     painel.tela.innerHTML = `${TOPO}<p class="erro-geral">${esc(mensagem(e))}</p><button class="btn grande" type="button" id="de-novo">Tentar de novo</button>`;
     painel.tela.querySelector('#de-novo').addEventListener('click', () => telaTurma(painel));
     return;
@@ -87,9 +69,8 @@ export async function telaTurma(painel) {
       <label for="apelido">Para diferenciar nomes iguais (opcional)</label><input id="apelido" maxlength="30" autocomplete="off">
       <button class="btn grande" type="submit">Cadastrar</button></form>` : ''}
     <h2 class="titulo-secao">Cadastradas (${criancas.length})</h2>
-    <div id="turma">${criancas.map((c) => cartao(c, controle)).join('') || '<p class="nota">Nenhuma criança ainda.</p>'}</div>
-    <button class="btn sec" type="button" id="sair-banco">Sair do banco</button>`;
-  const falhou = (e) => { if (e.tipo === 'sessao') telaLogin(painel, mensagem(e)); else toast(esc(mensagem(e))); };
+    <div id="turma">${criancas.map((c) => cartao(c, controle)).join('') || '<p class="nota">Nenhuma criança ainda.</p>'}</div>`;
+  const falhou = (e) => { if (e.tipo === 'sessao') painel.fechar(mensagem(e)); else toast(esc(mensagem(e))); };
   const f = painel.tela.querySelector('#nova');
   f?.addEventListener('submit', async (ev) => {
     ev.preventDefault();
@@ -101,5 +82,4 @@ export async function telaTurma(painel) {
     const b = ev.target.closest('button[data-codigo], button[data-desligar], button[data-apagar]');
     if (b) agir(painel, b).catch(falhou);
   });
-  painel.tela.querySelector('#sair-banco').addEventListener('click', async () => { await nuvem.sair(); telaLogin(painel); });
 }

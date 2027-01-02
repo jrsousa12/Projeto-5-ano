@@ -2,7 +2,7 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar**
+**Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar**
 - Modelo indicado: **—** (). Trocar com `/model`.
 
 ### Depois, nesta ordem
@@ -58,7 +58,7 @@ Para não perguntar de novo ao dono. Acima de ~150 linhas, mover o antigo para `
 - **Conteúdo**: temas do roteiro da escola + opção B (BNCC do 5º ano para completar). BNCC norteia textos e atividades, **foco nas habilidades**. PDF da BNCC enviado pelo dono (não guardado no repositório: 3 MB).
 - **Quem escreve**: textos pelo dono no **Gemini**, a partir do roteiro do Claude; o Claude importa e confere com motores. Código: Claude; se o limite semanal acabar, roteiro para outra IA.
 - **Painel do professor**: sem banco de dados, no modelo do Conta Comigo (relatório e tarefas por link).
-- **PIN do painel**: definido pelo dono, **fica fora do Git**. Solução: o professor digita o PIN no 1º acesso; o painel guarda só o hash no aparelho. O número **não** é anotado em nenhum arquivo do projeto.
+- **Entrada do painel (02/01/2027)**: e-mail e senha no lugar do PIN. O aparelho lembra o login até Sair e abre sem internet (até 30 dias sem conferir); dados separados por conta; apagar cadastro pede a senha de novo. O PIN antigo só serve para trazer, uma vez, os dados que já estavam no aparelho.
 - **Extras aprovados**: ouvir em voz alta, estrelas e medalhas, imprimir resumão.
 - **Protocolo-token**: cópia integral de `projeto-plataforma-de-fisica/.claude/skills/protocolo-token/` + barra de contexto.
 - **Regra**: só codar com autorização do dono.

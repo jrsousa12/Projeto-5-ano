@@ -25,6 +25,7 @@
     "novos": "node tests/jogos-novos.mjs",
     "mascote": "node tests/mascote.mjs",
     "turma": "node tests/turma.mjs",
+    "entrar": "node tests/entrar.mjs",
     "banco": "node ferramentas/banco-prova.js"
   },
   "regras": [
@@ -60,6 +61,12 @@
     { "padrao": "tests/jogos-novos.mjs", "testes": ["novos"] },
     { "padrao": "tests/mascote.mjs", "testes": ["mascote"] },
     { "padrao": "tests/turma.mjs", "testes": ["turma"] },
+    { "padrao": "tests/entrar.mjs", "testes": ["entrar"] },
+    { "padrao": "painel-professor/js/acesso.js", "testes": ["entrar"] },
+    { "padrao": "painel-professor/js/armazem.js", "testes": ["entrar"] },
+    { "padrao": "painel-professor/js/pin.js", "testes": ["entrar"] },
+    { "padrao": "painel-professor/js/telas/entrar.js", "testes": ["entrar"] },
+    { "padrao": "app-aluna/js/nuvem/**", "testes": ["entrar", "turma"] },
     { "padrao": "painel-professor/**/*turma*", "testes": ["turma"] },
     { "padrao": "banco/**", "testes": ["banco"] },
     { "padrao": "ferramentas/banco-prova.js", "testes": ["banco"] },

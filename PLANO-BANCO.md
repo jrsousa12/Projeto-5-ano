@@ -1,6 +1,6 @@
 # Plano do banco de dados (Supabase)
 
-Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1 e B2 feitas** (banco com regras em `banco/`; painel `#turma` com login, cadastro e códigos). O app da criança ainda não usa o banco. O PIN do painel continua para o restante, que fica só no aparelho.
+Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1, B2, A1 e A2 feitas** (banco com regras e papéis em `banco/`; o painel inteiro entra com e-mail e senha; `#turma` com cadastro e códigos). O app da criança ainda não usa o banco; relatórios, tarefas e calendário do painel continuam só no aparelho, até a B3.
 
 ## 1. Para que serve
 - Progresso da criança em mais de um aparelho.
@@ -11,7 +11,7 @@ Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Pa
 
 | Quem | Como entra | O que pode |
 |---|---|---|
-| Professor | e-mail e senha | vê e edita tudo |
+| Professor | e-mail e senha | vê a própria turma (papéis na seção 10) |
 | Responsável | e-mail, senha e **código de convite** | vê só a(s) própria(s) criança(s) |
 | Criança (aparelho dela) | **código do aparelho**, digitado uma vez; sem e-mail | grava o próprio progresso; lê tarefas e calendário |
 
@@ -74,7 +74,7 @@ O termo precisa dizer: quem é o responsável pelos dados e como falar com essa 
 3. **Meninos também?** Se sim, ajustar os textos no feminino.
 
 ## 10. Acessos por papel (aprovado pelo dono em 02/01/2027; vem antes da B3)
-**Situação: A1 feita.** Decidido: Semed sem nomes; coordenação escolar com nomes; professor gera códigos da própria turma; **começa com uma escola**. O dono pensa em transformar o projeto em **produto**: por isso existe o nível **rede** (cliente: uma Semed ou rede particular), e uma rede nunca vê a outra.
+**Situação: A1 e A2 feitas.** A senha é pedida de novo só em ação séria (apagar cadastro). Decidido: Semed sem nomes; coordenação escolar com nomes; professor gera códigos da própria turma; **começa com uma escola**. O dono pensa em transformar o projeto em **produto**: por isso existe o nível **rede** (cliente: uma Semed ou rede particular), e uma rede nunca vê a outra.
 **Pedido do dono:** turmas com 1 ou 2 professores; e-mail e senha no lugar do PIN; só o dono adiciona e remove; painéis dos pais, professores, coordenação escolar (uma ou mais escolas), Semed e controle geral (dono, que não é professor do 5º ano).
 
 **Proposta:** um só endereço de painel para a equipe; o login decide o que abre. Estrutura: rede → escola → turma → criança, e cada pessoa da equipe ligada ao que pode ver.
