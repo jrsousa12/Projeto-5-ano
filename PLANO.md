@@ -11,8 +11,8 @@ Para mudar etapas ou modelos, editar `ferramentas/fichas/etapas.json` e `ferrame
 _Atualizado em 02/01._
 
 ### 👉 Próxima tarefa
-- Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1
-- **Modelo indicado: Opus** (plano, decisões pedagógicas e de estrutura). Trocar com `/model`.
+- Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar
+- **Modelo indicado: undefined** (undefined). Trocar com `/model`.
 
 ### Etapas
 | # | Etapa | Situação | Modelo |

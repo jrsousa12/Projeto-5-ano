@@ -8,7 +8,7 @@ const nav = await chromium.launch();
 const erros = [];
 const p = await novaPagina(nav, erros, { permissions: ['clipboard-read', 'clipboard-write'] });
 
-const banco = { criancas: [], pedidos: [], papel: 'professor' };
+const banco = { criancas: [], pedidos: [], papel: 'controle', equipe: [] };
 await p.route('https://*.supabase.co/**', async (rota) => {
   const req = rota.request();
   const url = new URL(req.url());
@@ -21,9 +21,11 @@ await p.route('https://*.supabase.co/**', async (rota) => {
   }
   if (url.pathname.endsWith('/logout')) return json(undefined, 204);
   if (url.pathname.endsWith('/perfis')) return json(banco.papel ? [{ papel: banco.papel }] : []);
+  if (url.pathname.endsWith('/equipe')) return json(banco.equipe);
+  if (url.pathname.endsWith('/turmas')) return json([{ id: 'ta', nome: 'Turma A', ano: 2027, escolas: { nome: 'Escola 1' } }]);
   if (url.pathname.endsWith('/rpc/criar_convite')) return json('ABCD2345');
   if (url.pathname.endsWith('/criancas')) {
-    if (req.method() === 'POST') banco.criancas.push({ id: 'c1', ...corpo, aparelhos: [], vinculos: [], consentimentos: [] });
+    if (req.method() === 'POST') banco.criancas.push({ id: 'c1', ...corpo, turmas: { nome: 'Turma A' }, aparelhos: [], vinculos: [], consentimentos: [] });
     if (req.method() === 'DELETE') banco.criancas = [];
     return json(req.method() === 'GET' ? banco.criancas : undefined, req.method() === 'GET' ? 200 : 201);
   }
@@ -48,9 +50,9 @@ try {
   await p.locator('#email').fill('prof@exemplo.com');
   await p.locator('#senha').fill('certa');
   await p.getByRole('button', { name: 'Entrar' }).click();
-  await p.locator('.erro-campo', { hasText: 'não é de professor' }).waitFor();
-  conferir(true, 'conta que não é de professor não entra');
-  banco.papel = 'professor';
+  await p.locator('.erro-campo', { hasText: 'não tem acesso' }).waitFor();
+  conferir(true, 'conta sem acesso não entra');
+  banco.papel = 'controle';
   await p.locator('#email').fill('prof@exemplo.com');
   await p.locator('#senha').fill('certa');
   await p.getByRole('button', { name: 'Entrar' }).click();
@@ -61,7 +63,7 @@ try {
   await p.locator('#nome').fill('  Lia Souza ');
   await p.getByRole('button', { name: 'Cadastrar' }).click();
   await p.locator('.turma-crianca').waitFor();
-  conferir(banco.criancas[0].primeiro_nome === 'Lia' && banco.criancas[0].apelido === null, 'só o primeiro nome vai para o banco');
+  conferir(banco.criancas[0].primeiro_nome === 'Lia' && banco.criancas[0].apelido === null && banco.criancas[0].turma_id === 'ta', 'só o primeiro nome vai para o banco');
   await p.getByRole('button', { name: 'Código do aparelho' }).click();
   conferir((await p.locator('.codigo').innerText()) === 'ABCD-2345', 'mostra o código');
   await p.locator('[data-copiar]').click();
@@ -79,6 +81,15 @@ try {
   await p.getByRole('button', { name: 'Sair do banco' }).click();
   await p.locator('#login').waitFor();
   conferir(await p.evaluate(() => sessionStorage.getItem('painel-nuvem')) === null, 'sair apaga a sessão');
+
+  // Professor: gera códigos, mas não cadastra nem apaga.
+  banco.papel = null; banco.equipe = [{ id: 'q1' }];
+  banco.criancas = [{ id: 'c2', primeiro_nome: 'Bia', turmas: { nome: 'Turma A' }, aparelhos: [], vinculos: [], consentimentos: [] }];
+  await p.locator('#email').fill('prof@exemplo.com');
+  await p.locator('#senha').fill('certa');
+  await p.getByRole('button', { name: 'Entrar' }).click();
+  await p.locator('.turma-crianca').waitFor();
+  conferir(await p.locator('#nova, [data-apagar]').count() === 0 && await p.locator('[data-codigo]').count() === 2, 'professor só vê os códigos da turma');
   semEsperados();
 } catch (e) { parou(e); }
 await encerrar({ erros, nav, srv, ok: 'Crianças e códigos ok' });

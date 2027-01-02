@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydv3p0l",
-      "tipo": "planejamento",
+      "id": "pmydvph2n",
+      "tipo": "codigo",
       "detalhes": [],
-      "texto": "Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1"
+      "texto": "Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar"
     },
     {
       "id": "pmydmi3rs",

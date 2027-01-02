@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 4dff989 -->
+<!-- ultimo-commit: 5695d7a -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -23,6 +23,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `10f235d` Registro: conta de professor marcada no banco
 - ✅ Resolvido: Banco: dono responde quem responde pelos dados, por quanto tempo guardar e se haverá meninos; depois autoriza a B2 (login do professor e cadastro) — B2 concluída; novo pedido do dono: acessos por papel (PLANO-BANCO.md §10)
 - 📦 `4dff989` Registro: B2 testada pelo dono
+- ✅ Resolvido: Banco: dono decide os acessos por papel (PLANO-BANCO.md §10: Semed sem nomes, coordenação com nomes, professor gera códigos da turma) e quem responde pelos dados; depois autoriza a A1 — A1 do banco: redes, escolas, turmas e papéis, com prova de 53 verificações e 6 furos de propósito; decisões do dono registradas (PLANO-BANCO.md §10)
+- 📦 `5695d7a` Plano do banco: proposta de acessos por papel
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos

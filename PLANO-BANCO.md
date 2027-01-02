@@ -38,17 +38,10 @@ Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Pa
 Não guardar: sobrenome, escola, data de nascimento, foto, endereço.
 
 ## 4. Regras de acesso (no próprio banco, "RLS")
-
-| Dado | Professor | Responsável | Aparelho da criança |
-|---|---|---|---|
-| Criança e relatórios | todas | só os seus (ler) | só a sua (gravar relatório) |
-| Progresso | ler | ler o dos seus | ler e gravar o seu |
-| Observações | tudo | só as compartilhadas dos seus | nada |
-| Tarefas e calendário | tudo | ler | ler |
-| Convites e consentimentos | tudo | aceitar e cancelar o seu | nada |
-
+Valem as da seção 10 (papéis), aplicadas em `banco/04-papeis-e-turmas.sql`.
 - **Sem consentimento ativo, o banco recusa gravar** relatório, progresso e observação daquela criança.
 - Com dois responsáveis, o aceite de um deles basta e o cancelamento de um não derruba o do outro (conferir na revisão jurídica).
+- O progresso completo só a família lê; a escola vê o relatório.
 - No app vai só a chave pública do projeto. A chave secreta nunca entra no repositório.
 
 ## 5. Funcionamento sem internet
@@ -80,16 +73,17 @@ O termo precisa dizer: quem é o responsável pelos dados e como falar com essa 
 2. **Por quanto tempo guardar:** sugestão, apagar até 3 meses depois do fim do ano letivo.
 3. **Meninos também?** Se sim, ajustar os textos no feminino.
 
-## 10. Acessos por papel (proposta de 02/01/2027, aguarda o dono; vem antes da B3)
+## 10. Acessos por papel (aprovado pelo dono em 02/01/2027; vem antes da B3)
+**Situação: A1 feita.** Decidido: Semed sem nomes; coordenação escolar com nomes; professor gera códigos da própria turma; **começa com uma escola**. O dono pensa em transformar o projeto em **produto**: por isso existe o nível **rede** (cliente: uma Semed ou rede particular), e uma rede nunca vê a outra.
 **Pedido do dono:** turmas com 1 ou 2 professores; e-mail e senha no lugar do PIN; só o dono adiciona e remove; painéis dos pais, professores, coordenação escolar (uma ou mais escolas), Semed e controle geral (dono, que não é professor do 5º ano).
 
-**Proposta:** um só endereço de painel para a equipe; o login decide o que abre. Estrutura: escola → turma → criança, e cada pessoa da equipe ligada ao que pode ver.
+**Proposta:** um só endereço de painel para a equipe; o login decide o que abre. Estrutura: rede → escola → turma → criança, e cada pessoa da equipe ligada ao que pode ver.
 
 | Papel | Alcance | Vê | Faz |
 |---|---|---|---|
 | Controle (dono) | tudo | cadastros e acessos; desempenho não aparece na tela | cria e remove escolas, turmas, equipe e crianças |
 | Semed | todas as escolas | só números por escola, turma e habilidade, sem nomes; grupo com menos de 5 crianças fica oculto | consulta |
-| Coordenação escolar | uma ou mais escolas | turmas e crianças dessas escolas | consulta |
+| Coordenação escolar | uma ou mais escolas | turmas e crianças dessas escolas; observação só se compartilhada | consulta |
 | Professor | suas turmas | crianças da turma | tarefas, observações, códigos da própria turma |
 | Responsável | seus filhos | relatório e observações compartilhadas | consentimento |
 

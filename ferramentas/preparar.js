@@ -63,6 +63,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste do Meu ponto de part
 if (!process.argv.includes('--sem-navegador')) rodar('Teste da Minha trilha (reforço)', 'node tests/trilha.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do bichinho (coruja ou capivara)', 'node tests/mascote.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste de Crianças e códigos (banco simulado)', 'node tests/turma.mjs');
+rodar('Prova das regras do banco (Postgres local)', 'node ferramentas/banco-prova.js');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do calendário (professor → aluna)', 'node tests/calendario.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste das figuras (tabela, gráfico, reta, malha, mapa, formas, tirinha, cartaz)', 'node tests/figuras.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste dos ícones, jogos e jornada (do Ler e Brincar)', 'node tests/jogos-novos.mjs');

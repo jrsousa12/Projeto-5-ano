@@ -3,21 +3,28 @@ import { criarCliente, ErroNuvem } from '../../app-aluna/js/nuvem/cliente.js';
 
 export const nuvem = criarCliente({ guarda: sessionStorage, chaveSessao: 'painel-nuvem' });
 
-export async function entrarProfessor(email, senha) {
-  await nuvem.entrar(email, senha);
+// Controle (dono do projeto) cadastra; professor só gera códigos e desliga aparelhos da própria turma.
+export async function souControle() {
   const perfil = await nuvem.ler(`perfis?select=papel&id=eq.${nuvem.usuario()}`);
-  if (perfil?.[0]?.papel !== 'professor') {
+  return perfil?.[0]?.papel === 'controle';
+}
+
+export async function entrarEquipe(email, senha) {
+  await nuvem.entrar(email, senha);
+  const professor = async () => (await nuvem.ler(`equipe?select=id&papel=eq.professor&usuario_id=eq.${nuvem.usuario()}`)).length > 0;
+  if (!await souControle() && !await professor()) {
     await nuvem.sair();
-    throw new ErroNuvem('entrada', 'nao-professor');
+    throw new ErroNuvem('entrada', 'sem-acesso');
   }
 }
 
-const CAMPOS = 'id,primeiro_nome,apelido,aparelhos(usuario_id,desligado_em),vinculos(responsavel_id),consentimentos(cancelado_em)';
+const CAMPOS = 'id,primeiro_nome,apelido,turmas(nome),aparelhos(usuario_id,desligado_em),vinculos(responsavel_id),consentimentos(cancelado_em)';
+export const listarTurmas = () => nuvem.ler('turmas?select=id,nome,ano,escolas(nome)&order=nome');
 export const listarCriancas = () => nuvem.ler(`criancas?select=${CAMPOS}&order=primeiro_nome`);
 
 // Só o primeiro nome vai para o banco, mesmo que digitem o nome inteiro.
 export const soPrimeiroNome = (nome) => String(nome).trim().split(/\s+/)[0].slice(0, 30);
-export const cadastrar = (nome, apelido) => nuvem.inserir('criancas', { primeiro_nome: soPrimeiroNome(nome), apelido: apelido.trim() || null });
+export const cadastrar = (turma, nome, apelido) => nuvem.inserir('criancas', { turma_id: turma, primeiro_nome: soPrimeiroNome(nome), apelido: apelido.trim() || null });
 export const apagarCrianca = (id) => nuvem.apagar(`criancas?id=eq.${id}`);
 export const gerarCodigo = (id, tipo) => nuvem.funcao('criar_convite', { p_crianca: id, p_tipo: tipo });
 export const desligarAparelhos = (id) => nuvem.mudar(`aparelhos?crianca_id=eq.${id}&desligado_em=is.null`, { desligado_em: new Date().toISOString() });
@@ -25,7 +32,7 @@ export const desligarAparelhos = (id) => nuvem.mudar(`aparelhos?crianca_id=eq.${
 export const codigoBonito = (c) => `${c.slice(0, 4)}-${c.slice(4)}`;
 
 export function mensagem(erro) {
-  if (erro.message === 'nao-professor') return 'Esta conta não é de professor.';
+  if (erro.message === 'sem-acesso') return 'Esta conta não tem acesso ao painel.';
   if (/not confirmed/i.test(erro.message)) return 'Essa conta ainda não está confirmada. No Supabase, confirme o e-mail do usuário.';
   if (erro.tipo === 'entrada') return 'E-mail ou senha não conferem.';
   if (erro.tipo === 'sessao') return 'Sua entrada venceu. Entre de novo.';
