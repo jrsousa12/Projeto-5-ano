@@ -3,10 +3,11 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 6fcf543 -->
+<!-- ultimo-commit: 1232be0 -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
+- 📦 `1232be0` Pergunta do nome do bichinho: ao seu mascotinho
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos

@@ -103,7 +103,7 @@ Modelo: **Opus** para escrever o código; o dono pode mandar itens para o Gemini
 | 12 | **Diário e observações do professor**, por aluna, com data e habilidade opcional. Só o marcado como "compartilhar" chega aos pais. | Só o primeiro nome da aluna; nada no Git. |
 | 13 | **Visão dos pais**: tela simples, sem PIN de professor, com progresso, alertas, calendário e observações compartilhadas. | Por link/arquivo; servidor só se for realmente preciso (ver abaixo). |
 
-**Servidor (adiado):** sincronizar entre aparelhos exigiria banco (ex.: Supabase), login de pais e professor e consentimento dos responsáveis (LGPD, dados de crianças). Reavaliar depois da etapa 13; hoje a decisão é **não usar**.
+**Banco de dados (decisão nova do dono, 02/01/2027):** o projeto **vai conectar a um banco de dados** (antes: adiado, sem servidor). Falta planejar: para que serve, qual serviço (candidato: Supabase), login, consentimento dos responsáveis (LGPD, dados de crianças) e regras de acesso (o repositório é público). Até a conexão existir, nada vai para servidor. As etapas 12 e 13 devem nascer prontas para sincronizar.
 **Antes de cada etapa:** o dono autoriza o código (regra de ouro). Modelo indicado: Sonnet para a etapa 10; Opus para planejar o servidor, se um dia entrar.
 
 ## Ideias para as próximas etapas (não aprovadas)
