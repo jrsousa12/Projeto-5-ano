@@ -1,6 +1,6 @@
 # Plano do banco de dados (Supabase)
 
-Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1 feita** (projeto, tabelas, regras e prova em `banco/`); o app ainda não usa o banco.
+Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1 e B2 feitas** (banco com regras em `banco/`; painel `#turma` com login, cadastro e códigos). O app da criança ainda não usa o banco. O PIN do painel continua para o restante, que fica só no aparelho.
 
 ## 1. Para que serve
 - Progresso da criança em mais de um aparelho.

@@ -10,8 +10,8 @@ export function linkParaAluna(letra, dados) {
   return url.href;
 }
 
-export async function copiar(link) {
-  try { await navigator.clipboard.writeText(link); toast('Link copiado! 📋'); } catch { prompt('Copie o link:', link); }
+export async function copiar(texto, que = 'Link') {
+  try { await navigator.clipboard.writeText(texto); toast(`${que} copiado! 📋`); } catch { prompt(`${que} para copiar:`, texto); }
 }
 
 export function mostrarLink(el, { titulo, rotulo, texto, link }) {

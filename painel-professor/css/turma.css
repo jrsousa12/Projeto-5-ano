@@ -1,0 +1,7 @@
+/* Crianças e códigos (#turma). */
+.turma-form { display: flex; flex-direction: column; gap: 8px; }
+.turma-form label { font-weight: 700; }
+.turma-form input { font: inherit; padding: 12px; border: 2px solid var(--linha); border-radius: var(--raio); background: var(--papel); color: inherit; }
+.turma-crianca .acoes-linha { flex-wrap: wrap; gap: 8px; }
+.turma-codigo .codigo { font-size: 1.6rem; letter-spacing: 2px; white-space: nowrap; user-select: all; }
+.turma-aviso { border-left: 6px solid var(--amarelo); }

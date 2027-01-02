@@ -6,6 +6,7 @@ import { fecharSessao } from '../pin.js';
 import { ultimo } from '../armazem.js';
 import { resumo } from '../analise.js';
 import { toast } from '../../../app-aluna/js/comum.js';
+import { nuvem } from '../turma-dados.js';
 import { hoje } from '../../../app-aluna/js/util/datas.js';
 import { listaMaterias, pronto, textoHabilidade } from '../conteudo.js';
 import { planilhaAssuntos, planilhaHabilidades, paraCsv, baixar } from '../planilha.js';
@@ -29,6 +30,7 @@ export function telaLista(painel) {
         <a class="btn grande sec" href="#calendario">📅 Calendário de provas</a>
         <a class="btn grande sec" href="#exercicios">🖨️ Exercícios para imprimir</a>
         <a class="btn grande sec" href="#questoes">🛠️ Editar questões</a>
+        <a class="btn grande sec" href="#turma">👨‍👩‍👧 Crianças e códigos</a>
       </div>
       <h2 class="titulo-secao">Alunas</h2>
       ${alunas.map(([k, al]) => cartaoAluna(k, al)).join('') || '<p class="nota">Nenhuma aluna ainda.</p>'}
@@ -51,5 +53,5 @@ export function telaLista(painel) {
     const i = txt.indexOf('#r=');
     if (i >= 0) location.hash = txt.slice(i).trim(); else if (txt) toast('Este não é um link de relatório do Bora Estudar!.');
   });
-  painel.tela.querySelector('#sair').addEventListener('click', () => { fecharSessao(); painel.rotear(); });
+  painel.tela.querySelector('#sair').addEventListener('click', () => { nuvem.sair(); fecharSessao(); painel.rotear(); });
 }

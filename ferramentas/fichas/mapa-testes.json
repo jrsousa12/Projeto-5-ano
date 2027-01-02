@@ -23,7 +23,8 @@
     "calendario": "node tests/calendario.mjs",
     "figuras": "node tests/figuras.mjs",
     "novos": "node tests/jogos-novos.mjs",
-    "mascote": "node tests/mascote.mjs"
+    "mascote": "node tests/mascote.mjs",
+    "turma": "node tests/turma.mjs"
   },
   "regras": [
     { "padrao": "**/*.md", "testes": [] },
@@ -56,11 +57,11 @@
     { "padrao": "tests/calendario.mjs", "testes": ["calendario"] },
     { "padrao": "tests/figuras.mjs", "testes": ["figuras"] },
     { "padrao": "tests/jogos-novos.mjs", "testes": ["novos"] },
-    { "padrao": "tests/mascote.mjs", "testes": ["mascote"] },
-    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote"] },
+    { "padrao": "tests/mascote.mjs", "testes": ["mascote", "turma"] },
+    { "padrao": "tests/ajudantes/**", "testes": ["navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote", "turma"] },
     { "padrao": "app-aluna/conteudo/**", "testes": ["conteudo", "motores", "navegador", "painel", "jogos", "celular", "recursos", "diagnostico", "trilha", "calendario", "figuras"] },
-    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote"] },
-    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote"] },
+    { "padrao": "app-aluna/js/**", "testes": ["motores", "navegador", "voz", "painel", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote", "turma"] },
+    { "padrao": "app-aluna/**", "testes": ["navegador", "voz", "jogos", "celular", "recursos", "usabilidade", "extras", "ideias", "mercadinho", "ligar", "medidas", "passoapasso", "chefao", "ciclo", "diagnostico", "trilha", "calendario", "figuras", "novos", "mascote", "turma"] },
     { "padrao": "painel-professor/**", "testes": ["painel", "recursos", "calendario", "figuras"] },
     { "padrao": "index.html", "testes": ["navegador"] }
   ]

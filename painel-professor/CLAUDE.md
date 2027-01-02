@@ -2,7 +2,8 @@
 
 - **Entrada**: `js/painel.js`; uma tela por arquivo em `js/telas/` (entrar, lista, aluna, tarefa, exercícios).
 - **PIN** (`js/pin.js`): criado no 1º acesso; só o hash (SHA-256 com sal) no `localStorage`. **Nunca** gravar o número em arquivo do projeto.
-- **Dados** (`js/armazem.js`): só neste aparelho; sem servidor nem banco.
+- **Dados** (`js/armazem.js`): relatórios, tarefas e calendário ficam só neste aparelho.
+- **Crianças e códigos** (`#turma`, `telas/turma.js` + `turma-dados.js`): única tela que usa o banco (`app-aluna/js/nuvem/`, regras em `banco/`); entra com e-mail e senha do Supabase (sessão até fechar a aba). Testes: `tests/nuvem.test.js`, `tests/turma.mjs` (banco simulado).
 - **Relatório** chega por link `#r=`; **tarefa** sai por link `#t=` (formato em `app-aluna/js/util/link.js`).
 - **Ponto de partida e trilha** (`js/recomposicao.js` regras + `telas/recomposicao.js` tabela): vem do relatório (`p` e `l`); fase da trilha na data do relatório; "avançou/caiu" só com 4+ questões.
 - **Calendário** (`#calendario`, `telas/calendario.js`): `dados.calendario` { id, itens, enviado }, um só para todas as alunas; sai inteiro por link `#c=`; id novo a cada mudança. Caixa de link comum: `js/link-pronto.js`.

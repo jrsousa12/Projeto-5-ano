@@ -9,6 +9,7 @@ import { telaTarefa } from './telas/tarefa.js';
 import { telaCalendario } from './telas/calendario.js';
 import { telaExercicios } from './telas/exercicios.js';
 import { telaQuestoes } from './telas/questoes.js';
+import { telaTurma } from './telas/turma.js';
 import { decodificar } from '../../app-aluna/js/util/link.js';
 import { relatorioValido } from '../../app-aluna/js/motor/relatorio.js';
 import { toast } from '../../app-aluna/js/comum.js';
@@ -19,7 +20,7 @@ import { ligarIcones } from '../../app-aluna/js/icones.js';
 
 ligarIcones();
 
-const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calendario: telaCalendario, exercicios: telaExercicios, questoes: telaQuestoes };
+const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calendario: telaCalendario, exercicios: telaExercicios, questoes: telaQuestoes, turma: telaTurma };
 const PENDENTE = 'clau-painel-relatorio';
 
 const painel = {
