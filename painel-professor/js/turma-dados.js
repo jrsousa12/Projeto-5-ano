@@ -26,6 +26,7 @@ export const codigoBonito = (c) => `${c.slice(0, 4)}-${c.slice(4)}`;
 
 export function mensagem(erro) {
   if (erro.message === 'nao-professor') return 'Esta conta não é de professor.';
+  if (/not confirmed/i.test(erro.message)) return 'Essa conta ainda não está confirmada. No Supabase, confirme o e-mail do usuário.';
   if (erro.tipo === 'entrada') return 'E-mail ou senha não conferem.';
   if (erro.tipo === 'sessao') return 'Sua entrada venceu. Entre de novo.';
   if (erro.tipo === 'rede') return 'Não consegui falar com o banco. Confira a internet. Se o projeto estiver pausado, toque em "Resume project" no painel do Supabase.';

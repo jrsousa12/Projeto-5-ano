@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: 275d094 -->
+<!-- ultimo-commit: dffc855 -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -16,6 +16,7 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `e8a9813` Plano do banco de dados (Supabase, São Paulo)
 - 📦 `275d094` Banco B1: tabelas, regras de acesso, códigos de convite e prova de isolamento
 - 🔧 Banco B2: painel com login do professor, cadastro de crianças e códigos (falta marcar a conta do dono como professor e testar no banco real)
+- 📦 `dffc855` Banco B2: login do professor, cadastro de crianças e códigos no painel
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
