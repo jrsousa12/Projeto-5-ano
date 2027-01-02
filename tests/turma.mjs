@@ -45,12 +45,12 @@ try {
 
   await p.locator('summary', { hasText: 'Mais' }).click();
   await p.getByRole('button', { name: 'Apagar cadastro' }).click();
-  await p.locator('#ps-senha').fill('errada');
+  await p.locator('#cx-senha').fill('errada');
   await p.getByRole('button', { name: 'Apagar', exact: true }).click();
   await p.locator('.dialogo .aviso', { hasText: 'Senha errada' }).waitFor();
   conferir(banco.criancas.length === 1, 'senha errada não apaga o cadastro');
   await foto(p, 't3-senha');
-  await p.locator('#ps-senha').fill('certa');
+  await p.locator('#cx-senha').fill('certa');
   await p.getByRole('button', { name: 'Apagar', exact: true }).click();
   await p.locator('h2', { hasText: '(0)' }).waitFor();
   conferir(banco.pedidos.some((x) => x.startsWith('DELETE /rest/v1/criancas?id=eq.c1')), 'apaga só o cadastro escolhido');
@@ -59,7 +59,7 @@ try {
   await p.locator('#sair').click();
 
   // Professor: gera códigos, mas não cadastra nem apaga.
-  banco.papel = null; banco.equipe = [{ id: 'q1' }];
+  banco.papel = null; banco.equipe = [{ papel: 'professor' }];
   banco.criancas = [{ id: 'c2', primeiro_nome: 'Bia', turmas: { nome: 'Turma A' }, aparelhos: [], vinculos: [], consentimentos: [] }];
   await entrarPainel(p);
   await p.getByRole('link', { name: /Crianças e códigos/ }).click();

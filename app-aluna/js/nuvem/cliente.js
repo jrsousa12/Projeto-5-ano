@@ -5,7 +5,7 @@ import { NUVEM } from './config.js';
 const FOLGA = 60000; // renova 1 minuto antes de vencer
 
 export class ErroNuvem extends Error {
-  constructor(tipo, mensagem) { super(mensagem); this.tipo = tipo; } // 'rede' | 'entrada' | 'sessao' | 'banco'
+  constructor(tipo, mensagem, codigo) { super(mensagem); this.tipo = tipo; this.codigo = codigo; } // 'rede' | 'entrada' | 'sessao' | 'banco'
 }
 
 export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...a), agora = () => Date.now() }) {
@@ -29,13 +29,13 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
     try { dados = texto ? JSON.parse(texto) : null; } catch { /* resposta que não é JSON */ }
     if (!r.ok) {
       const tipo = r.status === 401 ? 'sessao' : r.status >= 500 || r.status === 429 ? 'rede' : 'banco';
-      throw new ErroNuvem(tipo, dados?.msg || dados?.message || dados?.error_description || `erro ${r.status}`);
+      throw new ErroNuvem(tipo, dados?.msg || dados?.message || dados?.error_description || `erro ${r.status}`, dados?.code);
     }
     return dados;
   }
 
   function guardar(s) {
-    const sessao = { token: s.access_token, renovar: s.refresh_token, vence: agora() + s.expires_in * 1000, usuario: s.user.id, email: s.user.email };
+    const sessao = { token: s.access_token, renovar: s.refresh_token, vence: agora() + s.expires_in * 1000, usuario: s.user.id, email: s.user.email, provisoria: Boolean(s.user.app_metadata?.trocar_senha) };
     guarda.setItem(chaveSessao, JSON.stringify(sessao));
     return sessao;
   }
@@ -69,6 +69,8 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
   return {
     entrou: () => Boolean(ler()),
     usuario: () => ler()?.usuario || null,
+    email: () => ler()?.email || '',
+    senhaProvisoria: () => Boolean(ler()?.provisoria),
     // Pede a senha de novo antes de uma ação séria.
     async confirmarSenha(senha) { await this.entrar(ler()?.email || '', senha); },
     async entrar(email, senha) {
@@ -88,6 +90,7 @@ export function criarCliente({ guarda, chaveSessao, buscar = (...a) => fetch(...
     inserir: (tabela, linha) => comSessao(`/rest/v1/${tabela}`, { method: 'POST', corpo: linha, cabecalhos: GRAVAR }),
     mudar: (consulta, campos) => comSessao(`/rest/v1/${consulta}`, { method: 'PATCH', corpo: campos, cabecalhos: GRAVAR }),
     apagar: (consulta) => comSessao(`/rest/v1/${consulta}`, { method: 'DELETE', cabecalhos: GRAVAR }),
+    servidor: (nome, dados) => comSessao(`/functions/v1/${nome}`, { method: 'POST', corpo: dados }),
     funcao: (nome, dados) => comSessao(`/rest/v1/rpc/${nome}`, { method: 'POST', corpo: dados }),
   };
 }

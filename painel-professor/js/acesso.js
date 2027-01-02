@@ -19,12 +19,12 @@ export function acesso() {
 // Controle = dono do projeto. Professor = tem turma na equipe. (A tela só esconde botões: quem barra é o banco.)
 async function buscarAcesso() {
   const uid = nuvem.usuario();
-  const [perfil, turmas] = await Promise.all([
-    nuvem.ler(`perfis?select=papel&id=eq.${uid}`), nuvem.ler(`equipe?select=id&papel=eq.professor&usuario_id=eq.${uid}`)]);
-  const a = { uid, controle: perfil[0]?.papel === 'controle', professor: turmas.length > 0, visto: Date.now() };
+  const [perfil, equipe] = await Promise.all([
+    nuvem.ler(`perfis?select=papel&id=eq.${uid}`), nuvem.ler(`equipe?select=papel&usuario_id=eq.${uid}`)]);
+  const a = { uid, controle: perfil[0]?.papel === 'controle', professor: equipe.some((x) => x.papel === 'professor'), visto: Date.now() };
   if (!a.controle && !a.professor) {
     await sair();
-    throw new ErroNuvem('entrada', 'sem-acesso');
+    throw new ErroNuvem('entrada', equipe.length ? 'em-construcao' : 'sem-acesso');
   }
   localStorage.setItem(ACESSO, JSON.stringify(a));
 }
@@ -32,6 +32,13 @@ async function buscarAcesso() {
 export async function entrar(email, senha) {
   await nuvem.entrar(email, senha);
   await buscarAcesso();
+}
+
+export async function trocarSenha(atual, nova) {
+  const email = nuvem.email();
+  await nuvem.confirmarSenha(atual);
+  await nuvem.servidor('equipe', { acao: 'minha-senha', nova });
+  await nuvem.entrar(email, nova); // a troca derruba as sessões antigas, em todos os aparelhos
 }
 
 export async function sair() {
@@ -43,7 +50,7 @@ export async function sair() {
 export async function reconferir() {
   if (Date.now() - (ler()?.visto || 0) < RECONFERIR) return '';
   try { await buscarAcesso(); return ''; } catch (e) {
-    if (e.tipo !== 'sessao' && e.message !== 'sem-acesso') return '';
+    if (e.tipo !== 'sessao' && !['sem-acesso', 'em-construcao'].includes(e.message)) return '';
     localStorage.removeItem(ACESSO);
     return mensagem(e);
   }
@@ -51,6 +58,7 @@ export async function reconferir() {
 
 export function mensagem(erro) {
   if (erro.message === 'sem-acesso') return 'Esta conta não tem acesso ao painel. Fale com o responsável pelo projeto.';
+  if (erro.message === 'em-construcao') return 'Sua conta está certa, mas o painel da coordenação ainda está em construção.';
   if (/not confirmed/i.test(erro.message)) return 'Essa conta ainda não está confirmada. Fale com o responsável pelo projeto.';
   if (erro.tipo === 'entrada') return 'E-mail ou senha não conferem.';
   if (erro.tipo === 'sessao') return 'Sua entrada venceu. Entre de novo.';

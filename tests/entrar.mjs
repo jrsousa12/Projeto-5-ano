@@ -31,8 +31,13 @@ try {
   await p.locator('.aviso', { hasText: 'não tem acesso' }).waitFor();
   conferir(await doAparelho('painel-nuvem') === null, 'conta sem acesso não entra nem fica guardada');
 
+  banco.equipe = [{ papel: 'escola' }];
+  await entrarPainel(p);
+  await p.locator('.aviso', { hasText: 'em construção' }).waitFor();
+  conferir(await doAparelho('painel-nuvem') === null, 'coordenação recebe o aviso de painel em construção');
+
   // Professor de uma turma: entra e traz os dados do tempo do PIN.
-  banco.equipe = [{ id: 'q1' }];
+  banco.equipe = [{ papel: 'professor' }];
   await entrarPainel(p);
   await p.locator('#pin').fill('1111');
   await foto(p, 'e2-antigo');

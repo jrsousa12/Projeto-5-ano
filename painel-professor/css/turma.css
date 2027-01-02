@@ -7,3 +7,16 @@
 .turma-aviso { border-left: 6px solid var(--amarelo); }
 dialog.dialogo { border: 0; width: calc(100% - 2rem); margin: auto; }
 dialog.dialogo::backdrop { background: rgba(0,0,0,.5); }
+/* Painel de controle (#controle, #equipe, #registro) e caixas (caixa.js) */
+.dialogo .turma-form { text-align: left; }
+.dialogo .turma-form h2, .dialogo .turma-form > p { text-align: center; }
+.turma-form input, .turma-form select { width: 100%; min-width: 0; }
+.lugar-rede h2, .lugar-escola h3, .lugar-turmas li { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 0; overflow-wrap: anywhere; }
+.lugar-turmas .btn { flex: none; white-space: nowrap; }
+.lugar-acoes { display: flex; gap: 6px; flex: none; }
+.lugar-escola { border-left: 4px solid var(--linha); padding-left: 12px; margin: 14px 0; }
+.lugar-turmas { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
+.conta-email { overflow-wrap: anywhere; }
+.senha-pronta { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; user-select: all; }
+.registro { list-style: none; padding: 0; display: grid; gap: 10px; }
+.registro li { border-bottom: 1px solid var(--linha); padding-bottom: 8px; }

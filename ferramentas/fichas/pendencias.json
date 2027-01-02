@@ -2,10 +2,10 @@
   "_leia": "Fila de pendências: a 1ª é a próxima tarefa. Editar com node ferramentas/registro.js (--nova, --resolver, --lista). tipo liga ao modelo indicado (modelos.json). aprovar: ids que somem sozinhos quando o dono aprova.",
   "pendencias": [
     {
-      "id": "pmydwb0vr",
+      "id": "pmydwmi60",
       "tipo": "codigo",
       "detalhes": [],
-      "texto": "Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar"
+      "texto": "Banco A3b: segunda etapa no login do controle (aplicativo autenticador), antes de dados reais; depois B3 (app da criança e consentimento). Aguarda o dono autorizar"
     },
     {
       "id": "pmydmi3rs",

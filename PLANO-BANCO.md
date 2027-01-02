@@ -1,6 +1,6 @@
 # Plano do banco de dados (Supabase)
 
-Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1, B2, A1 e A2 feitas** (banco com regras e papéis em `banco/`; o painel inteiro entra com e-mail e senha; `#turma` com cadastro e códigos). O app da criança ainda não usa o banco; relatórios, tarefas e calendário do painel continuam só no aparelho, até a B3.
+Decidido pelo dono em 02/01/2027: **Supabase, plano gratuito, região de São Paulo** (`sa-east-1`). **Situação (02/01/2027): B1, B2, A1, A2 e A3 feitas** (banco com regras e papéis em `banco/`; o painel inteiro entra com e-mail e senha; `#turma` com cadastro e códigos). O app da criança ainda não usa o banco; relatórios, tarefas e calendário do painel continuam só no aparelho, até a B3.
 
 ## 1. Para que serve
 - Progresso da criança em mais de um aparelho.
@@ -74,7 +74,7 @@ O termo precisa dizer: quem é o responsável pelos dados e como falar com essa 
 3. **Meninos também?** Se sim, ajustar os textos no feminino.
 
 ## 10. Acessos por papel (aprovado pelo dono em 02/01/2027; vem antes da B3)
-**Situação: A1 e A2 feitas.** A senha é pedida de novo só em ação séria (apagar cadastro). Decidido: Semed sem nomes; coordenação escolar com nomes; professor gera códigos da própria turma; **começa com uma escola**. O dono pensa em transformar o projeto em **produto**: por isso existe o nível **rede** (cliente: uma Semed ou rede particular), e uma rede nunca vê a outra.
+**Situação: A1, A2 e A3 feitas** (A3 no painel: `#controle`, `#equipe`, `#registro`). A senha é pedida de novo só em ação séria (apagar cadastro). Decidido: Semed sem nomes; coordenação escolar com nomes; professor gera códigos da própria turma; **começa com uma escola**. O dono pensa em transformar o projeto em **produto**: por isso existe o nível **rede** (cliente: uma Semed ou rede particular), e uma rede nunca vê a outra.
 **Pedido do dono:** turmas com 1 ou 2 professores; e-mail e senha no lugar do PIN; só o dono adiciona e remove; painéis dos pais, professores, coordenação escolar (uma ou mais escolas), Semed e controle geral (dono, que não é professor do 5º ano).
 
 **Proposta:** um só endereço de painel para a equipe; o login decide o que abre. Estrutura: rede → escola → turma → criança, e cada pessoa da equipe ligada ao que pode ver.
@@ -91,4 +91,4 @@ O termo precisa dizer: quem é o responsável pelos dados e como falar com essa 
 - **Registro de acessos**: quem criou, removeu, apagou ou baixou.
 - Criar conta pelo painel exige uma função no servidor do Supabase (a chave secreta nunca vai ao navegador).
 - **Espaço** (estimativa): relatório cheio tem ~7 KB; um por dia letivo dá ~1,3 MB por criança ao ano. Guardar os diários de 30 dias e depois só um por semana.
-- **Ordem:** A1 escolas, turmas, papéis e prova de isolamento → A2 login no lugar do PIN → A3 painel de controle → B3 → B4 → B5 → A4 coordenação escolar → A5 Semed.
+- **Ordem:** A1 escolas, turmas, papéis e prova de isolamento → A2 login no lugar do PIN → A3 painel de controle → A3b segunda etapa no login do controle → B3 → B4 → B5 → A4 coordenação escolar → A5 Semed.

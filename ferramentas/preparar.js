@@ -64,6 +64,7 @@ if (!process.argv.includes('--sem-navegador')) rodar('Teste da Minha trilha (ref
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do bichinho (coruja ou capivara)', 'node tests/mascote.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste de Crianças e códigos (banco simulado)', 'node tests/turma.mjs');
 rodar('Teste da entrada do painel (banco simulado)', 'node tests/entrar.mjs');
+rodar('Teste do painel de controle (banco simulado)', 'node tests/controle.mjs');
 rodar('Prova das regras do banco (Postgres local)', 'node ferramentas/banco-prova.js');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste do calendário (professor → aluna)', 'node tests/calendario.mjs');
 if (!process.argv.includes('--sem-navegador')) rodar('Teste das figuras (tabela, gráfico, reta, malha, mapa, formas, tirinha, cartaz)', 'node tests/figuras.mjs');

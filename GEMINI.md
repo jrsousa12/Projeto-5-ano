@@ -23,4 +23,4 @@ Cada script ou roteiro novo ganha aqui uma linha: o que é e quando usar.
 
 ## Banco de dados (Supabase)
 `banco/` tem as tabelas e regras de acesso (`banco/CLAUDE.md`); o plano está em `PLANO-BANCO.md`. Não mudar regra de acesso sem a prova `banco/testes/isolamento.sql`. Nunca colocar chave secreta nem dados de alunos no repositório.
-Prova das regras sem internet: `node ferramentas/banco-prova.js`.
+Prova das regras sem internet: `node ferramentas/banco-prova.js`. Contas da equipe: função do servidor em `banco/funcoes/equipe/` (teste: `tests/funcao-equipe.test.js`).

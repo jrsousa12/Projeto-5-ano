@@ -26,6 +26,7 @@
     "mascote": "node tests/mascote.mjs",
     "turma": "node tests/turma.mjs",
     "entrar": "node tests/entrar.mjs",
+    "controle": "node tests/controle.mjs",
     "banco": "node ferramentas/banco-prova.js"
   },
   "regras": [
@@ -62,6 +63,15 @@
     { "padrao": "tests/mascote.mjs", "testes": ["mascote"] },
     { "padrao": "tests/turma.mjs", "testes": ["turma"] },
     { "padrao": "tests/entrar.mjs", "testes": ["entrar"] },
+    { "padrao": "tests/controle.mjs", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/controle-dados.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/caixa.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/carregar.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/pedir-senha.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/telas/controle.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/telas/equipe.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/telas/registro.js", "testes": ["controle"] },
+    { "padrao": "painel-professor/js/telas/senha.js", "testes": ["controle"] },
     { "padrao": "painel-professor/js/acesso.js", "testes": ["entrar"] },
     { "padrao": "painel-professor/js/armazem.js", "testes": ["entrar"] },
     { "padrao": "painel-professor/js/pin.js", "testes": ["entrar"] },

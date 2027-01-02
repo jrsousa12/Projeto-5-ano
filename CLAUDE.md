@@ -1,7 +1,7 @@
 # Bora Estudar! — planejamento e guia do projeto
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
-> 👉 **Próxima tarefa**: Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar — modelo **—**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
+> 👉 **Próxima tarefa**: Banco A3b: segunda etapa no login do controle (aplicativo autenticador), antes de dados reais; depois B3 (app da criança e consentimento). Aguarda o dono autorizar — modelo **—**. Detalhes e fila: topo do `NOTAS.md`. Histórico: `HISTORICO.md`.
 > Ao resolver algo: `node ferramentas/registro.js --resolver 1 "o que foi feito"`; ajuste avulso: `--feito "texto"`.
 <!-- PROXIMA:FIM -->
 

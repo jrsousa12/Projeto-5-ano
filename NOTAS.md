@@ -2,7 +2,7 @@
 
 <!-- PROXIMA:INICIO (gerado por ferramentas/registro.js; não editar à mão) -->
 ## 👉 Próxima tarefa (ler primeiro)
-**Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar**
+**Banco A3b: segunda etapa no login do controle (aplicativo autenticador), antes de dados reais; depois B3 (app da criança e consentimento). Aguarda o dono autorizar**
 - Modelo indicado: **—** (). Trocar com `/model`.
 
 ### Depois, nesta ordem

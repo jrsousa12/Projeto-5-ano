@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: b9e5781 -->
+<!-- ultimo-commit: e22324b -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -28,6 +28,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `0b66e98` Banco A1: redes, escolas, turmas e papéis, com prova local e furos de propósito
 - ✅ Resolvido: Banco A2: entrar no painel com e-mail e senha no lugar do PIN (PLANO-BANCO.md §10), depois A3 painel de controle; aguarda o dono autorizar — A2 do banco: painel entra com e-mail e senha no lugar do PIN, dados separados por conta, senha de novo para apagar cadastro
 - 📦 `b9e5781` Mapa de testes: regra da tela de crianças e códigos
+- ✅ Resolvido: Banco A3: painel de controle do dono (escolas, turmas, criar contas da equipe e das coordenações, crianças, registro de acessos), PLANO-BANCO.md §10; aguarda o dono autorizar — A3 do banco: painel de controle (redes, escolas, turmas, contas e acessos da equipe, quem fez o quê), senha provisória e troca de senha; função do servidor equipe publicada e testada no Supabase
+- 📦 `e22324b` Banco A2: painel entra com e-mail e senha no lugar do PIN
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos

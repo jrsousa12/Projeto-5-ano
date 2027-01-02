@@ -2,7 +2,7 @@
 import { esc } from '../../../app-aluna/js/util/html.js';
 import { dataBonita } from '../../../app-aluna/js/util/datas.js';
 import { clauFala } from '../../../app-aluna/js/clau.js';
-import { sair } from '../acesso.js';
+import { acesso, sair } from '../acesso.js';
 import { ultimo } from '../armazem.js';
 import { resumo } from '../analise.js';
 import { toast } from '../../../app-aluna/js/comum.js';
@@ -25,6 +25,7 @@ export function telaLista(painel) {
     <section class="painel-inicio">
       ${clauFala(alunas.length ? `Oi, professor! Tenho relatório de <strong>${alunas.length}</strong> aluna(s).` : 'Oi, professor! Ainda não chegou nenhum relatório.', 'feliz')}
       <div class="atalhos">
+        ${acesso()?.controle ? '<a class="btn grande" href="#controle">🏫 Painel de controle</a>' : ''}
         <a class="btn grande" href="#tarefa">📌 Mandar tarefa</a>
         <a class="btn grande sec" href="#calendario">📅 Calendário de provas</a>
         <a class="btn grande sec" href="#exercicios">🖨️ Exercícios para imprimir</a>
@@ -41,6 +42,7 @@ export function telaLista(painel) {
         <p>Nada vai para a internet: o relatório vai dentro do próprio link e fica só neste aparelho.</p>
         <p><b>Painel instalado</b> (principalmente no iPhone): se o link abrir no navegador e não no painel, copie o link no WhatsApp e cole aqui:</p>
         <button class="btn sec" type="button" id="colar-relatorio">📥 Colar o link do relatório</button></details>
+      <p class="nota"><a href="#senha">🔑 Trocar a minha senha</a></p>
     </section>`;
   painel.tela.querySelectorAll('[data-planilha]').forEach((b) => b.addEventListener('click', () => {
     const materias = listaMaterias().map((m) => ({ ...m, assuntos: m.assuntos.filter((a) => pronto(a.id)) })).filter((m) => m.assuntos.length);

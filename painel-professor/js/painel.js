@@ -1,6 +1,6 @@
 // Painel do professor: login (acesso.js), relatórios das alunas (#r=...), tarefas por link, exercícios para imprimir e edição de questões.
 import { ler, gravar, guardarRelatorio, antigo } from './armazem.js';
-import { acesso, reconferir } from './acesso.js';
+import { acesso, reconferir, nuvem } from './acesso.js';
 import { iniciarConteudo, definirAjustes, definirCalendario } from './conteudo.js';
 import { telaEntrar, telaAntigo } from './telas/entrar.js';
 import { telaLista } from './telas/lista.js';
@@ -10,6 +10,10 @@ import { telaCalendario } from './telas/calendario.js';
 import { telaExercicios } from './telas/exercicios.js';
 import { telaQuestoes } from './telas/questoes.js';
 import { telaTurma } from './telas/turma.js';
+import { telaControle } from './telas/controle.js';
+import { telaEquipe } from './telas/equipe.js';
+import { telaRegistro } from './telas/registro.js';
+import { telaSenha } from './telas/senha.js';
 import { decodificar } from '../../app-aluna/js/util/link.js';
 import { relatorioValido } from '../../app-aluna/js/motor/relatorio.js';
 import { toast } from '../../app-aluna/js/comum.js';
@@ -20,7 +24,8 @@ import { ligarIcones } from '../../app-aluna/js/icones.js';
 
 ligarIcones();
 
-const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calendario: telaCalendario, exercicios: telaExercicios, questoes: telaQuestoes, turma: telaTurma };
+const ROTAS = { inicio: telaLista, aluna: telaAluna, tarefa: telaTarefa, calendario: telaCalendario, exercicios: telaExercicios, questoes: telaQuestoes, turma: telaTurma, senha: telaSenha };
+const SO_CONTROLE = { controle: telaControle, equipe: telaEquipe, registro: telaRegistro };
 const PENDENTE = 'clau-painel-relatorio';
 
 const painel = {
@@ -38,8 +43,9 @@ const painel = {
     this.usarDados();
   },
   usarDados() { definirAjustes(this.dados.ajustes); definirCalendario(this.dados.calendario); },
-  fechar(aviso = '') { this.uid = null; this.dados = null; telaEntrar(this, () => this.rotear(), aviso); },
+  fechar(aviso = '') { this.uid = null; this.dados = null; this.tela.onclick = null; telaEntrar(this, () => this.rotear(), aviso); },
   async rotear() {
+    this.tela.onclick = null; // cada tela liga os seus próprios toques
     // Relatório chegando por link: guarda até a pessoa entrar.
     if (location.hash.startsWith('#r=')) {
       sessionStorage.setItem(PENDENTE, location.hash.slice(3));
@@ -52,6 +58,8 @@ const painel = {
       telaAntigo(this, () => { this.antigoVisto = true; this.usarDados(); this.rotear(); });
       return;
     }
+    // Senha provisória (criada pelo controle): troca antes de qualquer coisa.
+    if (nuvem.senhaProvisoria()) { telaSenha(this); return; }
     reconferir().then((aviso) => { if (aviso) this.fechar(aviso); });
     const cod = sessionStorage.getItem(PENDENTE);
     if (cod) {
@@ -66,7 +74,7 @@ const painel = {
     }
     const [nome, param] = (location.hash.slice(1) || 'inicio').split('/');
     try {
-      await (ROTAS[nome] || telaLista)(this, param && decodeURIComponent(param));
+      await (ROTAS[nome] || (quem.controle && SO_CONTROLE[nome]) || telaLista)(this, param && decodeURIComponent(param));
     } catch (erro) {
       console.error(erro);
       this.tela.innerHTML = '<p class="erro-geral">Ops! Algo deu errado. <a href="#inicio">Voltar ao início</a></p>';
