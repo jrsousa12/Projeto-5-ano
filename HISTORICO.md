@@ -3,7 +3,7 @@
 Tudo o que foi feito, ajustado ou decidido, do mais novo para o mais antigo. **Gerado e mantido por
 `node ferramentas/registro.js`** (não apagar linhas; para acrescentar: `--feito "texto"` ou `--resolver`).
 Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprovado · 📦 commit do Git
-<!-- ultimo-commit: f0bcbe3 -->
+<!-- ultimo-commit: 10f235d -->
 
 ## 02/01/2027
 - 🔧 Pergunta do nome do bichinho: "Qual nome você dá ao seu mascotinho?"
@@ -19,6 +19,8 @@ Legenda: ✅ resolvido · 🔧 ajuste · 📥 conteúdo importado · 👍 aprova
 - 📦 `dffc855` Banco B2: login do professor, cadastro de crianças e códigos no painel
 - 🔧 Banco: usuário do dono marcado como professor
 - 📦 `f0bcbe3` Painel: aviso para conta não confirmada
+- 🔧 Banco B2 testado pelo dono no painel publicado: funcionou
+- 📦 `10f235d` Registro: conta de professor marcada no banco
 
 ## 01/01/2027
 - 👍 Aprovado pelo dono: lp-pronomes-retos
